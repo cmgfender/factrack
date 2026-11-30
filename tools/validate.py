@@ -69,7 +69,7 @@ def note_problems(n: dict, runtime: int | None = None) -> list[str]:
                        f"allow at least {need:g} s)")
     for s in n.get("sources") or []:
         if isinstance(s, dict) and copied_from(texts[0][1], str(s.get("quote", ""))):
-            out.append(f"note {nid}: reword it; it copies the source sentence")
+            out.append(f"note {nid}: reword it; it copies the source sentence. Write the fact in your own words (never copy IMDb or other trivia text)")
     if (n.get("translations") or {}).get(n.get("lang", "en")):
         out.append(f"note {nid}: a translation can't be in the note's own language")
     if runtime and isinstance(n.get("start_ms"), int) and n["start_ms"] > runtime:

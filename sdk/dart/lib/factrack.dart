@@ -52,21 +52,56 @@ Future<dynamic> _getJson(String url, http.Client? client) async {
 Future<Json> fetchIndex({String base = dist, http.Client? client}) async =>
     (await _getJson('$base/index.json', client) as Json?) ?? {'titles': []};
 
-/// The title, its official master and every note; null if nobody has written notes for it yet.
-Future<Json?> fetchBundle(String imdb, {int? season, int? episode, String base = dist, http.Client? client}) async =>
-    await _getJson('$base/${titlePath(imdb, season: season, episode: episode)}/bundle.json', client) as Json?;
+/// Where notes come from. community: the shared repository. server: your own factrack-server only.
+/// both: your server, which adds the community notes fitted to its copy; the community if the server has none.
+const sources = ['community', 'server', 'both'];
 
-/// A prebuilt, ready-to-play track: one GET, nothing to compute.
+Future<Json?> _fromSource(
+    String source, String? server, String serverPath, String communityUrl, http.Client? client) async {
+  if (!sources.contains(source)) throw ArgumentError('source must be one of ${sources.join(', ')}');
+  if (source == 'community') return await _getJson(communityUrl, client) as Json?;
+  if (server == null || server.isEmpty) {
+    throw ArgumentError('source "$source" needs server, the address of your factrack-server');
+  }
+  final sep = serverPath.contains('?') ? '&' : '?';
+  final root = server.replaceAll(RegExp(r'/+$'), '');
+  Json? found;
+  try {
+    found = await _getJson('$root/api/v1/tracks/$serverPath${sep}source=$source', client) as Json?;
+  } catch (e) {
+    if (source == 'server') rethrow; // with both, a server that's down falls back to the community
+  }
+  if (found != null || source == 'server') return found;
+  return await _getJson(communityUrl, client) as Json?;
+}
+
+/// The title, its official master and every note; null if nobody has written notes for it yet.
+Future<Json?> fetchBundle(String imdb,
+    {int? season,
+    int? episode,
+    String base = dist,
+    String source = 'community',
+    String? server,
+    http.Client? client}) {
+  final path = titlePath(imdb, season: season, episode: episode);
+  return _fromSource(source, server, '$path/bundle', '$base/$path/bundle.json', client);
+}
+
+/// A ready-to-play track: one GET, nothing to compute.
 Future<Json?> fetchTrack(String imdb,
-        {int? season,
-        int? episode,
-        String set = 'official',
-        String level = 'medium',
-        String lang = 'en',
-        String base = dist,
-        http.Client? client}) async =>
-    await _getJson('$base/${titlePath(imdb, season: season, episode: episode)}/$set-$level.$lang.json', client)
-        as Json?;
+    {int? season,
+    int? episode,
+    String set = 'official',
+    String level = 'medium',
+    String lang = 'en',
+    String base = dist,
+    String source = 'community',
+    String? server,
+    http.Client? client}) {
+  final path = titlePath(imdb, season: season, episode: episode);
+  return _fromSource(source, server, '$path?set=$set&level=$level&lang=$lang',
+      '$base/$path/$set-$level.$lang.json', client);
+}
 
 // ------------------------------------------------------------ picking notes
 
@@ -162,9 +197,9 @@ List<Json> notesAt(Json track, int ms) => [
 // ------------------------------------------------------------ matching dialogue lines
 
 const _foldFrom =
-    'àáâãäåçèéêëìíîïñòóôõöùúûüýÿāăąćĉċčďēĕėęěĝğġģĥĩīĭįĵķĺļľŀńņňŉōŏőŕŗřśŝşšţťũūŭůűųŵŷźżžſơưǎǐǒǔǖǘǚǜǟǡǧǩǫǭǰǵǹǻȁȃȅȇȉȋȍȏȑȓȕȗșțȟȧȩȫȭȯȱȳ';
+    'ςàáâãäåçèéêëìíîïñòóôõöùúûüýÿāăąćĉċčďēĕėęěĝğġģĥĩīĭįĵķĺļľŀńņňŉōŏőŕŗřśŝşšţťũūŭůűųŵŷźżžſơưǎǐǒǔǖǘǚǜǟǡǧǩǫǭǰǵǹǻȁȃȅȇȉȋȍȏȑȓȕȗșțȟȧȩȫȭȯȱȳ';
 const _foldTo =
-    'aaaaaaceeeeiiiinooooouuuuyyaaaccccdeeeeegggghiiiijkllllnnnnooorrrssssttuuuuuuwyzzzsouaiouuuuuaagkoojgnaaaeeiioorruusthaeooooy';
+    'σaaaaaaceeeeiiiinooooouuuuyyaaaccccdeeeeegggghiiiijkllllnnnnooorrrssssttuuuuuuwyzzzsouaiouuuuuaagkoojgnaaaeeiioorruusthaeooooy';
 final Map<int, int> _fold = () {
   final from = _foldFrom.runes.toList(), to = _foldTo.runes.toList();
   return {for (var i = 0; i < from.length; i++) from[i]: to[i]};
@@ -206,7 +241,7 @@ bool similar(String a, String b) {
 
 // ------------------------------------------------------------ fitting to a copy
 
-const _agreeMs = 1500, _windowMs = 15 * 60000, _joinGapMs = 1500;
+const _agreeMs = 1500, _windowMs = 15 * 60000, _joinGapMs = 1500, _wrongLineMs = 10000;
 const speeds = [1.0, 24000 / 25025, 25025 / 24000];
 
 class Cue {
@@ -222,17 +257,19 @@ class SyncResult {
   const SyncResult(this.track, this.stats);
 }
 
+/// Where this copy says [text] within 15 minutes of [expected]: the start for exactly one place, null for none
+/// or several (a repeated line like "Zihuatanejo." can't pin a moment). Single cues first, then joined pairs.
+const _ambiguous = -1; // the line was found several times
+
+/// The one start time where the copy says [text], [_ambiguous], or null when it isn't there at all.
 int? _match(String text, int expected, List<List<MapEntry<int, String>>> groups) {
   for (final group in groups) {
-    int? best;
+    final hits = <int>{};
     for (final c in group) {
-      if ((c.key - expected).abs() <= _windowMs &&
-          (best == null || (c.key - expected).abs() < (best - expected).abs()) &&
-          similar(text, c.value)) {
-        best = c.key;
-      }
+      if ((c.key - expected).abs() <= _windowMs && similar(text, c.value)) hits.add(c.key);
     }
-    if (best != null) return best;
+    if (hits.length == 1) return hits.first;
+    if (hits.isNotEmpty) return _ambiguous;
   }
   return null;
 }
@@ -262,14 +299,19 @@ SyncResult sync(Json track, List<Cue> cues) {
   ];
   final groups = [singles, pairs];
   final found = <int, List<int>>{};
+  final absent = <int>{}; // notes with near lines, none of which this copy has: their scene was cut
   for (var i = 0; i < notes.length; i++) {
-    for (final a in _anchors(notes[i])) {
+    final lines = _anchors(notes[i]);
+    var none = 0;
+    for (final a in lines) {
       final at = _match(a.key, a.value, groups);
-      if (at != null) {
+      if (at != null && at != _ambiguous) {
         found[i] = [a.value, at];
         break;
       }
+      if (at == null) none++;
     }
+    if (lines.length > 1 && none == lines.length) absent.add(i);
   }
   final idx = found.keys.toList()..sort();
   var speed = 1.0;
@@ -295,7 +337,16 @@ SyncResult sync(Json track, List<Cue> cues) {
     final ratio = (ref != null && ref != 0 && cues.isNotEmpty) ? cues.last.endMs / ref : 1.0;
     speed = speeds.firstWhere((sp) => (ratio - sp).abs() <= 0.01, orElse: () => 1.0);
   }
-  final offsets = {for (final i in idx) i: found[i]![1] - (found[i]![0] * speed).truncate()};
+  final all = {for (final i in idx) i: found[i]![1] - (found[i]![0] * speed).truncate()};
+  // A match that disagrees with both neighbours, while they agree with each other, found the wrong copy of a
+  // repeated line: drop it, and the note borrows its neighbours' shift instead.
+  final wrong = <int>{};
+  for (var k = 1; k + 1 < idx.length; k++) {
+    final p = all[idx[k - 1]]!, o = all[idx[k]]!, q = all[idx[k + 1]]!;
+    if ((p - q).abs() <= _agreeMs && (o - p).abs() > _wrongLineMs && (o - q).abs() > _wrongLineMs) wrong.add(idx[k]);
+  }
+  final offsets = {for (final i in idx) if (!wrong.contains(i)) i: all[i]!};
+  final kept0 = offsets.keys.toList();
   final vals = offsets.values.toList();
   final uniform = vals.isNotEmpty &&
       vals.reduce((a, b) => a > b ? a : b) - vals.reduce((a, b) => a < b ? a : b) <= _agreeMs;
@@ -307,9 +358,12 @@ SyncResult sync(Json track, List<Cue> cues) {
     if (offsets.containsKey(i)) {
       shift = offsets[i]!;
       method = 'anchor';
-    } else if (idx.isNotEmpty) {
-      final before = idx.where((j) => j < i).toList();
-      final after = idx.where((j) => j > i).toList();
+    } else if (kept0.isNotEmpty && absent.contains(i)) {
+      hidden.add(n['id'] as String); // the scenes around it, but not a word of this one
+      continue;
+    } else if (kept0.isNotEmpty) {
+      final before = kept0.where((j) => j < i).toList();
+      final after = kept0.where((j) => j > i).toList();
       final sides = [
         if (before.isNotEmpty) offsets[before.last]!,
         if (after.isNotEmpty) offsets[after.first]!,
@@ -346,6 +400,10 @@ SyncResult sync(Json track, List<Cue> cues) {
 
 // ------------------------------------------------------------ subtitles in and out
 
+// Whitespace exactly as JavaScript's \s. (Dart's String.trim also strips U+0085, which the spec doesn't.)
+final _wsEnds = RegExp(r'^\s+|\s+$');
+String _trim(String s) => s.replaceAll(_wsEnds, '');
+
 final _time = RegExp(r'(\d+):(\d{2}):(\d{2})[,.](\d{1,3})');
 final _tags = RegExp(r'<[^>]+>|\{\\[^}]*\}');
 
@@ -353,8 +411,8 @@ final _tags = RegExp(r'<[^>]+>|\{\\[^}]*\}');
 List<Cue> parseSrt(String text) {
   final cues = <Cue>[];
   var t0 = text.startsWith('﻿') ? text.substring(1) : text;
-  for (final block in t0.trim().split(RegExp(r'\r?\n\s*\r?\n'))) {
-    final lines = block.split(RegExp(r'\r?\n')).where((l) => l.trim().isNotEmpty).toList();
+  for (final block in _trim(t0).split(RegExp(r'\r?\n\s*\r?\n'))) {
+    final lines = block.split(RegExp(r'\r?\n')).where((l) => _trim(l).isNotEmpty).toList();
     final t = lines.indexWhere((l) => l.contains('-->'));
     if (t < 0) continue;
     final i = lines[t].indexOf('-->');
@@ -362,7 +420,7 @@ List<Cue> parseSrt(String text) {
     if (ms[0] == null || ms[1] == null) continue;
     int toMs(RegExpMatch m) =>
         ((int.parse(m[1]!) * 60 + int.parse(m[2]!)) * 60 + int.parse(m[3]!)) * 1000 + int.parse(m[4]!.padRight(3, '0'));
-    final body = lines.sublist(t + 1).map((l) => l.replaceAll(_tags, '').trim()).where((l) => l.isNotEmpty).toList();
+    final body = lines.sublist(t + 1).map((l) => _trim(l.replaceAll(_tags, ''))).where((l) => l.isNotEmpty).toList();
     if (body.isNotEmpty) cues.add(Cue(toMs(ms[0]!), toMs(ms[1]!), body.join(' '), body));
   }
   return cues;
@@ -378,7 +436,7 @@ String fmt(int ms) {
   return '${p(ms ~/ 3600000, 2)}:${p(ms ~/ 60000 % 60, 2)}:${p(ms ~/ 1000 % 60, 2)},${p(ms % 1000, 3)}';
 }
 
-String _clean(String t) => t.replaceAll(RegExp(r'\s+'), ' ').trim();
+String _clean(String t) => _trim(t.replaceAll(RegExp(r'\s+'), ' '));
 
 List<String> wrap(String text, [int width = _lineWidth]) {
   final lines = <String>[];
@@ -421,7 +479,7 @@ List<List<dynamic>> _notePages(Json track, String prefix) {
     });
   final out = <List<dynamic>>[];
   for (final note in notes) {
-    final text = prefix.trim().isNotEmpty ? _clean(prefix + _clean(note['text'] as String)) : _clean(note['text'] as String);
+    final text = _trim(prefix).isNotEmpty ? _clean(prefix + _clean(note['text'] as String)) : _clean(note['text'] as String);
     final pl = pages(text);
     final sizes = [for (final p in pl) p.fold<int>(0, (n, l) => n + _cps(l))];
     final total = sizes.fold<int>(0, (a, b) => a + b) == 0 ? 1 : sizes.fold<int>(0, (a, b) => a + b);

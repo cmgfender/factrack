@@ -8,6 +8,24 @@ detail as its viewers want.
 
 Pick the depth that fits. Every way gives the same notes at the same moments.
 
+**Where the notes come from is one option, too.** Out of the box, apps read the community repository directly: no
+server, no account, nothing to set up. Apps whose viewers run [factrack-server](https://github.com/cmgfender/factrack-server)
+can read from it instead, or from both:
+
+| `source` | Reads | Setup |
+| --- | --- | --- |
+| `community` (default) | The shared community repository | None |
+| `server` | Only the viewer's own factrack-server (its AI-written and hand-edited notes) | The server's address |
+| `both` | The viewer's server, plus every community note it doesn't have yet, fitted to that server's copy. If the server is unreachable, the community alone | The server's address |
+
+```js
+await factrack.fetchTrack("tt0111161");                                                   // community
+await factrack.fetchTrack("tt0111161", { source: "server", server: "http://nas:8484" }); // server only
+await factrack.fetchTrack("tt0111161", { source: "both",   server: "http://nas:8484" }); // both
+```
+
+Python (`source=`, `server=`) and Dart (`source:`, `server:`) take the same options.
+
 ### 1. One URL, no code to speak of
 
 Prebuilt, ready-to-play files for every title, at every level, in every language:

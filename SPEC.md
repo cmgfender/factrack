@@ -38,6 +38,17 @@ Built from that on every change to `main`, on the `dist` branch:
 index.json                           every title, its languages and note counts
 ```
 
+### Where apps get notes
+
+Apps choose a **source**: `community` (the files above; the default, nothing to set up), `server` (a viewer's own
+factrack-server, at `{server}/api/v1/tracks/{path}` for a track and `{path}/bundle` for a bundle, each taking
+`?set=&level=&lang=&source=`), or `both`. With `both` the server returns its own bundle plus every community note it
+doesn't have: its notes and its ranking come first, then the community master's. When the two were timed on different
+copies (different `reference.runtime_ms`), the community notes are first fitted to the server's copy with its dialogue
+(see "Fitting to a copy"), and their anchor times move with them; notes whose scene that copy lacks are left out, and
+without that copy's dialogue none are added. An app asking for `both` falls back to `community` when the server is
+unreachable or has nothing for the title. `merge_bundles` in the reference library is the rule.
+
 ## A note
 
 ```json
@@ -144,8 +155,8 @@ six notes looks much the same at every level, and one with sixty shows a handful
 Copies drift: extra studio logos, extended cuts, PAL speed-up. Before showing a track, apps can fit it to their copy
 using the copy's own dialogue subtitles. All times are integers in milliseconds.
 
-**Words of a line.** Lowercase it; replace each accented Latin letter by its base letter (the exact table is
-`FOLD_FROM`/`FOLD_TO` in the reference library); turn every character that isn't a Unicode letter or digit into a
+**Words of a line.** Lowercase it; replace each accented Latin letter by its base letter, and final ς by σ (the exact
+table is `FOLD_FROM`/`FOLD_TO` in the reference library); turn every character that isn't a Unicode letter or digit into a
 space; split on spaces.
 
 **Two lines say the same thing** when, with A the line with fewer words and B the other:
@@ -156,18 +167,22 @@ each shared word as often as it occurs in both, `shared × 10 ≥ 9 × |A|` (A a
 **Steps:**
 
 1. Sort notes by `start_ms`, then `id`. For each note try its anchor line, then each `near` line, in order. Look among
-   the copy's cues starting within 15 minutes of that line's `cue_start_ms`, picking the nearest that says the same
-   thing. If none does, try pairs of back-to-back cues (the second starting at most 1,500 ms after the first ends;
-   text joined with a space, time of the first). The first line that matches gives the note a match.
+   the copy's cues starting within 15 minutes of that line's `cue_start_ms` for those that say the same thing. If
+   none does, look the same way among pairs of back-to-back cues (the second starting at most 1,500 ms after the
+   first ends; text joined with a space, time of the first). A line found at exactly one start time gives the note
+   its match. A line found at several ("Zihuatanejo.") is ambiguous: skip it and try the next line.
 2. **Speed.** Try 1, 24000/25025 (a film released at PAL 25 fps) and 25025/24000. For each, the offset of a matched
    note is `copy time − floor(reference time × speed)`. Count jumps: neighbouring matched notes whose offsets differ by
    more than 1,500. Use the speed with the fewest jumps, then the smallest spread of offsets, then the earlier in that
    list. With no matches at all, use the speed within 0.01 of (copy's last cue end ÷ `reference.runtime_ms`), or 1.
-3. A matched note's shift is its offset. An unmatched note takes the nearest matched notes before and after it: if
+3. **Wrong lines.** Going through matched notes in order, drop a match whose offset differs by more than 10,000 from
+   both its neighbours' while those two differ from each other by at most 1,500 (decided on the offsets before any
+   are dropped). It found the line said again somewhere else; the note is treated as unmatched.
+4. A matched note's shift is its offset. An unmatched note takes the nearest matched notes before and after it: if
    both exist and differ by at most 1,500, the shift is their average rounded down; if only one exists and every
    matched note's offset is within 1,500 of every other's, it takes that one. Otherwise its scene may not exist in
    this copy, so it is **hidden**. With no matches at all, every shift is 0.
-4. New start = `max(0, floor(start_ms × speed) + shift)`. Durations don't change.
+5. New start = `max(0, floor(start_ms × speed) + shift)`. Durations don't change.
 
 Showing a note on the wrong scene is worse than not showing it. Only what's shown changes; the files stay as written.
 
@@ -176,7 +191,9 @@ Showing a note on the wrong scene is worse than not showing it. Only what's show
 Any player can show a track as a normal subtitle file. Converters follow these steps exactly:
 
 1. Sort notes by `start_ms`, then by `id`.
-2. Text = prefix + note text, then collapse every run of whitespace to one space and trim. The default prefix is `ⓘ ` (U+24D8 and a space).
+2. Text = prefix + note text, then collapse every run of whitespace to one space and trim. "Whitespace" is exactly
+   JavaScript's `\s`: tab, LF, VT, FF, CR, space, U+00A0, U+1680, U+2000–U+200A, U+2028, U+2029, U+202F, U+205F,
+   U+3000, U+FEFF (not U+0085). Every library uses this set wherever it trims, collapses or splits. The default prefix is `ⓘ ` (U+24D8 and a space).
 3. Wrap greedily at **42 characters** per line, counting Unicode code points, breaking only at spaces. A word longer than the width gets its own line.
 4. If that gives one line, the note is one page of one line. Otherwise it needs P = ceil(lines ÷ 2) pages. Re-wrap at the widest width from 42 down to 1 that gives exactly 2 × P lines; if none does, keep the 42-character wrap. Each pair of lines is one page, one cue.
 5. Share the note's duration between its pages in proportion to their character counts. Page *k* starts at `start_ms + floor(duration_ms × chars_before_k / total_chars)`; the last page ends exactly at `start_ms + duration_ms`.

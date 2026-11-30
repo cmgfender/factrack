@@ -40,6 +40,10 @@ def test_sync_vectors_say_what_they_claim():
     assert get("02-scene-added")["hidden"] == ["n-unanchored"]
     assert get("03-pal-speedup")["speed"] == 0.959 and get("03-pal-speedup")["hidden"] == []
     assert get("04-no-matches")["anchored"] == 0
+    rep = json.loads((VEC / "sync" / "05-repeated-line.json").read_text(encoding="utf-8"))["expected"]["track"]
+    assert {n["id"]: n["start_ms"] for n in rep["notes"]}["r2"] == 180000  # the second "Zihuatanejo.", not the first
+    assert get("06-uneven-drift")["anchored"] == 12 and get("06-uneven-drift")["hidden"] == []
+    assert get("07-last-scene-cut")["hidden"] == ["n11"]
 
 
 @pytest.mark.parametrize("vec", VECTORS, ids=lambda p: p.stem)

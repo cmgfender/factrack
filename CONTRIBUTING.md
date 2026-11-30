@@ -15,13 +15,32 @@ A note is one fact, for one moment, with its proof. Three ways to add one, easie
 
 - **Proof.** A link to the exact version of the page you read (on Wikipedia: Tools › Permanent link) and the sentence
   that supports the note, copied word for word. The note may say only what that sentence says.
-- **Your own words.** Paste source text only into the proof, never into the note. Copying fails the checks.
+- **Your own words.** Paste source text only into the proof, never into the note. Copying fails the checks. This
+  matters most for IMDb and other trivia sites (see below).
 - **The right moment.** The subtitle line spoken at that moment, copied exactly. Other copies of the film use it to
   find the same moment.
 - **Short.** 200 characters at most; one or two sentences.
 - **No spoilers** for anything that hasn't happened yet at that point.
 
 Fewer solid notes beat many shaky ones.
+
+### Sources, and why you can't copy trivia
+
+Factrack is shared under CC-BY-SA, so every note's words must be free to share. Most trivia sites, including IMDb,
+don't allow that: their trivia text belongs to them.
+
+- **Never copy trivia word for word** from IMDb or any other trivia site, and don't lightly reshuffle it either. Read
+  it, then write the fact in your own words.
+- **IMDb is fine as proof.** You can link an IMDb trivia item and paste its sentence as the proof quote. The quote is
+  shown only to reviewers to check the fact; your note is what gets shared.
+- **Better still, find the fact somewhere reusable.** IMDb trivia is often unsourced. Where it's possible, back it
+  with Wikipedia, an interview, a commentary track or a book, and link that instead of (or as well as) IMDb.
+- **No bulk imports.** Don't add notes for a whole film from one trivia page. One person, one fact, one note.
+- **AI-written notes are held to the same rule.** factrack-server and other tools may use any source to write notes
+  privately, but a note shared here must still be in fresh words with its proof attached.
+
+The checks reject a note whose wording matches its own proof quote too closely (60% or more, word for word), but they
+can't see every page on the web. Reviewers will reject notes that read like copied trivia.
 
 ## Translate a note
 

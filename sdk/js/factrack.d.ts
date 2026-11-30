@@ -19,7 +19,10 @@ export interface Title {
 export interface Bundle extends Title { format: "factrack-bundle/0.2"; official: string[]; notes: BundleNote[] }
 export interface Track extends Title { format: "factrack/0.2"; language: string; selection: { set: NoteSet; level: Level }; notes: Note[] }
 export interface Cue { start_ms: number; end_ms: number; text: string; lines: string[] }
-export interface FetchOptions { season?: number; episode?: number; base?: string; fetch?: typeof globalThis.fetch }
+export type Source = "community" | "server" | "both";
+export const SOURCES: Source[];
+/** source: community (default), server (your factrack-server only) or both (server, then community). */
+export interface FetchOptions { season?: number; episode?: number; base?: string; source?: Source; server?: string; fetch?: typeof globalThis.fetch }
 
 export const DIST: string;
 export const LEVELS: Record<Level, number>;

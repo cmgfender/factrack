@@ -1,0 +1,77 @@
+"""Where notes come from: community (default, no server), server only, or both."""
+import sys
+import urllib.error
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).parent.parent / "sdk" / "python" / "src"))
+import factrack_client as f  # noqa: E402
+
+
+def routes(monkeypatch, table, seen):
+    def get(url, timeout=20):
+        seen.append(url)
+        for prefix, value in table.items():
+            if url.startswith(prefix):
+                if value == "down":
+                    raise urllib.error.URLError("refused")
+                return value
+        return None
+    monkeypatch.setattr(f, "_get_json", get)
+
+
+def test_community_is_the_default(monkeypatch):
+    seen = []
+    routes(monkeypatch, {f.DIST: {"from": "community"}}, seen)
+    assert f.fetch_track("tt1", level="light")["from"] == "community"
+    assert seen == [f"{f.DIST}/movies/tt1/official-light.en.json"]
+
+
+def test_server_only(monkeypatch):
+    seen = []
+    routes(monkeypatch, {"http://srv": {"from": "server"}}, seen)
+    assert f.fetch_track("tt1", source="server", server="http://srv/")["from"] == "server"
+    assert seen == ["http://srv/api/v1/tracks/movies/tt1?set=official&level=medium&lang=en&source=server"]
+    with pytest.raises(ValueError):
+        f.fetch_track("tt1", source="server")
+    with pytest.raises(ValueError):
+        f.fetch_track("tt1", source="nope", server="http://srv")
+    routes(monkeypatch, {"http://srv": "down"}, [])
+    with pytest.raises(urllib.error.URLError):
+        f.fetch_bundle("tt1", source="server", server="http://srv")
+
+
+def test_both_falls_back_to_the_community(monkeypatch):
+    seen = []
+    routes(monkeypatch, {"http://srv": {"from": "server"}}, seen)
+    assert f.fetch_bundle("tt1", source="both", server="http://srv")["from"] == "server"
+    assert seen == ["http://srv/api/v1/tracks/movies/tt1/bundle?source=both"]
+    routes(monkeypatch, {"http://srv": "down", f.DIST: {"from": "community"}}, [])
+    assert f.fetch_bundle("tt1", source="both", server="http://srv")["from"] == "community"
+    routes(monkeypatch, {f.DIST: {"from": "community"}}, [])
+    assert f.fetch_bundle("tt1", source="both", server="http://srv")["from"] == "community"
+
+
+def _note(i, start, line):
+    return {"id": i, "start_ms": start, "duration_ms": 5000, "anchor": {"text": line, "cue_start_ms": start},
+            "lang": "en", "text": f"Note {i}.", "origin": "human", "reviewed": True}
+
+
+def test_merge_fits_community_notes_to_your_copy():
+    lines = ["The storm rolled in at dusk tonight.", "Light the lamp before the ship arrives.",
+             "Nobody has kept this light for years."]
+    community = {"reference": {"runtime_ms": 1_000_000}, "official": ["c1", "c2"],
+                 "notes": [_note("c1", 100_000, lines[0]), _note("c2", 400_000, lines[2])]}
+    own = {"reference": {"runtime_ms": 1_012_000}, "official": ["mine"], "notes": [_note("mine", 252_000, lines[1])]}
+    cues = [{"start_ms": s, "end_ms": s + 3000, "text": t, "lines": [t]}
+            for s, t in [(112_000, lines[0]), (252_000, lines[1]), (412_000, lines[2]), (1_009_000, "The end.")]]
+    both = f.merge_bundles(own, community, cues)
+    assert both["official"] == ["mine", "c1", "c2"]
+    assert {n["id"]: n["start_ms"] for n in both["notes"]} == {"mine": 252_000, "c1": 112_000, "c2": 412_000}
+    assert both["notes"][1]["anchor"]["cue_start_ms"] == 112_000  # anchors move with the note
+    assert "sync" not in both["notes"][1]
+    assert [n["id"] for n in f.merge_bundles(own, community)["notes"]] == ["mine"]  # no dialogue: nothing added
+    assert f.merge_bundles(None, community) == community and f.merge_bundles(own, None) == own
+    same = dict(own, reference=community["reference"])
+    assert [n["id"] for n in f.merge_bundles(same, community)["notes"]] == ["mine", "c1", "c2"]
