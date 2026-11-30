@@ -36,12 +36,10 @@ def expected_path(track: dict) -> str | None:
     imdb = (track.get("ids") or {}).get("imdb")
     if not imdb:
         return None
-    edition = track.get("edition")
-    suffix = f".{edition}" if edition and edition != "theatrical" else ""
     ep = track.get("episode")
     if ep:
-        return f"tv/{imdb}/s{ep['season']:02}e{ep['episode']:02}{suffix}.json"
-    return f"movies/{imdb}{suffix}.json"
+        return f"tv/{imdb}/s{ep['season']:02}e{ep['episode']:02}.json"
+    return f"movies/{imdb}.json"
 
 
 def check(track: dict, path: Path | None = None) -> list[str]:
