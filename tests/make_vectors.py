@@ -40,6 +40,15 @@ COMPILE = {
         note("i", 6400, lang="es", text="Escrita en español.", translations={"en": {"text": "Written in Spanish.", "origin": "human", "reviewed": True}}),
     ], ["b", "a", "c", "d", "f", "g", "zz-missing"]),
     "02-empty-master": bundle([note("x", 100, reviewed=False, origin="ai"), note("y", 50)], []),
+    # Files from a newer 0.x version, or written by hand: unknown fields and categories are carried along and
+    # ignored; a missing origin reads as "ai", anything but true as not reviewed; a malformed translation is skipped.
+    "03-tolerant-reading": dict(bundle([
+        note("t1", 100, category="a-future-category", future_field={"x": 1}, reviewed="yes"),
+        {k: v for k, v in note("t2", 500).items() if k not in ("origin", "reviewed", "lang")},
+        note("t3", 900, translations={"es": "not an object", "fr": {"text": "Une note.", "reviewed": 1}}),
+        note("t4", 2000, reviewed="yes", origin="ai"),  # "yes" isn't true: ranks after t5, which is reviewed
+        note("t5", 2010, origin="ai"),
+    ], ["t1", "t2", "t3"]), future_top_level=True),
 }
 
 LINES = [(8, "Welcome to Gull Rock, Mr. Hale."), (35, "The last keeper left in a hurry."),
@@ -117,7 +126,7 @@ def drift_case():
 def category_cases():
     notes = [note("p", 60, category="production"), note("c", 400, category="continuity"),
              note("m", 900, category="music"), note("e", 1400, category="easter-egg"), note("u", 2000),
-             note("g", 2600, category="crew-visible", reviewed=False, origin="ai")]
+             note("g", 2600, category="crew-visible", reviewed=False, origin="ai"), note("z", 3200, category="")]
     notes[4].pop("category", None)  # no category: counts as "other"
     b = bundle(notes, ["c", "p", "m", "e", "u"])
     out = []

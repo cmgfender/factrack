@@ -178,16 +178,18 @@ Future<Json?> fetchTrack(String imdb,
 // ------------------------------------------------------------ picking notes
 
 Json? noteText(Json note, String lang) {
-  if ((note['lang'] ?? 'en') == lang) {
-    return {'text': note['text'], 'origin': note['origin'], 'reviewed': note['reviewed']};
+  String orDefault(dynamic v, String d) => (v is String && v.isNotEmpty) ? v : d;
+  final own = orDefault(note['lang'], 'en');
+  if (own == lang) {
+    return {'text': note['text'], 'origin': orDefault(note['origin'], 'ai'), 'reviewed': note['reviewed'] == true};
   }
-  final tr = (note['translations'] as Map?)?[lang] as Map?;
-  if (tr != null && (tr['text'] ?? '') != '') {
+  final tr = (note['translations'] as Map?)?[lang];
+  if (tr is Map && tr['text'] is String && (tr['text'] as String).isNotEmpty) {
     return {
       'text': tr['text'],
-      'origin': tr['origin'] ?? 'ai',
+      'origin': orDefault(tr['origin'], 'ai'),
       'reviewed': tr['reviewed'] == true,
-      'translated_from': note['lang'] ?? 'en',
+      'translated_from': own,
     };
   }
   return null;
@@ -225,7 +227,8 @@ Json compileTrack(Json bundle,
   if (gap == null) throw ArgumentError('level must be one of ${levels.keys}');
   final chosen = <Json>[];
   for (final note in ranked(bundle, set)) {
-    if (wanted != null && !wanted.contains(note['category'] ?? 'other')) continue;
+    final cat = note['category'];
+    if (wanted != null && !wanted.contains(cat is String && cat.isNotEmpty ? cat : 'other')) continue;
     final words = noteText(note, lang);
     if (words == null) continue;
     final s = note['start_ms'] as int, e = s + (note['duration_ms'] as int);
@@ -258,9 +261,10 @@ Json compileTrack(Json bundle,
 List<String> languages(Json bundle) {
   final langs = <String>{};
   for (final n in (bundle['notes'] as List? ?? []).cast<Json>()) {
-    langs.add((n['lang'] ?? 'en') as String);
+    final own = n['lang'];
+    langs.add(own is String && own.isNotEmpty ? own : 'en');
     (n['translations'] as Map? ?? {}).forEach((k, v) {
-      if (((v as Map)['text'] ?? '') != '') langs.add(k as String);
+      if (v is Map && v['text'] is String && (v['text'] as String).isNotEmpty) langs.add(k as String);
     });
   }
   return langs.toList()..sort();

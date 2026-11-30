@@ -122,10 +122,11 @@ export async function fetchTrack(imdb, { season, episode, set = "official", leve
 // ------------------------------------------------------------ picking notes
 
 export function noteText(note, lang) {
-  if ((note.lang || "en") === lang) return { text: note.text, origin: note.origin, reviewed: note.reviewed };
+  const own = note.lang || "en";
+  if (own === lang) return { text: note.text, origin: note.origin || "ai", reviewed: note.reviewed === true };
   const tr = (note.translations || {})[lang];
-  if (tr && tr.text) {
-    return { text: tr.text, origin: tr.origin || "ai", reviewed: !!tr.reviewed, translated_from: note.lang || "en" };
+  if (tr && typeof tr === "object" && tr.text) {
+    return { text: tr.text, origin: tr.origin || "ai", reviewed: tr.reviewed === true, translated_from: own };
   }
   return null;
 }
@@ -135,7 +136,7 @@ export function ranked(bundle, set) {
   const official = (bundle.official || []).filter(id => byId.has(id)).map(id => byId.get(id));
   if (set === "official") return official;
   const seen = new Set(official.map(n => n.id));
-  const key = n => [n.reviewed ? 0 : 1, n.origin === "human" ? 0 : 1, n.start_ms];
+  const key = n => [n.reviewed === true ? 0 : 1, n.origin === "human" ? 0 : 1, n.start_ms];
   const rest = [...byId.values()].filter(n => !seen.has(n.id)).sort((a, b) => {
     const ka = key(a), kb = key(b);
     for (let i = 0; i < ka.length; i++) if (ka[i] !== kb[i]) return ka[i] - kb[i];
@@ -176,7 +177,7 @@ export function languages(bundle) {
   const langs = new Set();
   for (const n of bundle.notes || []) {
     langs.add(n.lang || "en");
-    for (const [k, v] of Object.entries(n.translations || {})) if (v.text) langs.add(k);
+    for (const [k, v] of Object.entries(n.translations || {})) if (v && typeof v === "object" && v.text) langs.add(k);
   }
   return [...langs].sort(cmpStr);
 }

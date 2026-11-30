@@ -146,13 +146,15 @@ def contribute_url(note: dict, title: dict, repo: str = COMMUNITY_REPO) -> str:
 
 
 def note_text(note: dict, lang: str) -> dict | None:
-    """The note's wording in `lang` as {text, origin, reviewed[, translated_from]}, or None."""
-    if note.get("lang", DEFAULT_LANG) == lang:
-        return {"text": note["text"], "origin": note["origin"], "reviewed": note["reviewed"]}
+    """The note's wording in `lang` as {text, origin, reviewed[, translated_from]}, or None.
+    Read tolerantly: a missing origin counts as "ai", anything but true as not reviewed."""
+    own = note.get("lang") or DEFAULT_LANG
+    if own == lang:
+        return {"text": note["text"], "origin": note.get("origin") or "ai", "reviewed": note.get("reviewed") is True}
     tr = (note.get("translations") or {}).get(lang)
-    if tr and tr.get("text"):
-        return {"text": tr["text"], "origin": tr.get("origin", "ai"), "reviewed": bool(tr.get("reviewed")),
-                "translated_from": note.get("lang", DEFAULT_LANG)}
+    if isinstance(tr, dict) and tr.get("text"):
+        return {"text": tr["text"], "origin": tr.get("origin") or "ai", "reviewed": tr.get("reviewed") is True,
+                "translated_from": own}
     return None
 
 
@@ -164,7 +166,7 @@ def ranked(bundle: dict, which: str) -> list[dict]:
         return official
     seen = {n["id"] for n in official}
     rest = sorted((n for n in by_id.values() if n["id"] not in seen),
-                  key=lambda n: (not n.get("reviewed"), n.get("origin") != "human", n["start_ms"], n["id"]))
+                  key=lambda n: (n.get("reviewed") is not True, n.get("origin") != "human", n["start_ms"], n["id"]))
     return official + rest
 
 
@@ -220,8 +222,8 @@ def compile_track(bundle: dict, set: str = DEFAULT_SET, level: str = DEFAULT_LEV
 def languages(bundle: dict) -> list[str]:
     langs = set()
     for n in bundle.get("notes", []):
-        langs.add(n.get("lang", DEFAULT_LANG))
-        langs.update(k for k, v in (n.get("translations") or {}).items() if v.get("text"))
+        langs.add(n.get("lang") or DEFAULT_LANG)
+        langs.update(k for k, v in (n.get("translations") or {}).items() if isinstance(v, dict) and v.get("text"))
     return sorted(langs)
 
 

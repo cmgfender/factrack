@@ -165,6 +165,13 @@ def test_category_vectors():
     ids = {(tuple(c["args"]["categories"]), c["args"]["set"]): [n["id"] for n in c["expected"]["notes"]] for c in cases}
     assert ids[(("goofs",), "all")] == ["c", "g"] and ids[(("goofs",), "official")] == ["c"]
     assert ids[(("other",), "official")] == ["u"]  # a note without a category counts as other
+    assert ids[(("other",), "all")] == ["u", "z"]  # and so does an empty one
     assert ids[(("music", "details"), "official")] == ["m", "e"]
     with pytest.raises(ValueError):
         fk.compile_track(cases[0]["bundle"], categories=["bloopers"])
+
+
+def test_tolerant_reading_vector():
+    exp = json.loads((VEC / "compile" / "03-tolerant-reading.json").read_text(encoding="utf-8"))["expected"]
+    assert [n["id"] for n in exp["all-heavy.en"]["notes"]][-1] == "t5"  # t4's reviewed: "yes" doesn't count
+    assert exp["official-heavy.en"]["notes"][0]["category"] == "a-future-category"
