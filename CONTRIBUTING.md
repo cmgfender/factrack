@@ -21,6 +21,9 @@ A note is one fact, for one moment, with its proof. Three ways to add one, easie
   find the same moment.
 - **Short.** 200 characters at most; one or two sentences.
 - **No spoilers** for anything that hasn't happened yet at that point.
+- **The right kind.** Pick a category: trivia (behind the scenes, cast, music...), a goof (continuity error, crew in
+  shot, anachronism...) or a detail (easter egg, reference, a fact about the line just spoken). Goofs need proof too:
+  a source that describes the mistake, not just your own eyes.
 
 Fewer solid notes beat many shaky ones.
 

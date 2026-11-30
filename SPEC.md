@@ -88,12 +88,25 @@ unreachable or has nothing for the title. `merge_bundles` in the reference libra
 | `anchor.near` | no | Up to 4 nearby lines and their start times, used when another release words the anchor line differently |
 | `lang` | yes | Language of `text` (ISO 639, e.g. `en`, `es`, `pt-BR`) |
 | `text` | yes | One line of plain text, 1 to 200 characters, in the author's own words. No markup, braces, links or line breaks |
-| `category` | no | `production`, `cast`, `music`, `location`, `reception`, `history`, `other` |
+| `category` | no | What kind of fact it is (below). Missing means `other` |
 | `sources` | yes | At least one proof (below) |
 | `origin` | yes | `ai` or `human` |
 | `reviewed` | yes | `true` only once a person has checked the note against its proof |
 | `translations` | no | `{lang: {text, origin, reviewed}}`. Same text rules. The proof stays in the original language |
 | `author` | no | Who wrote it, e.g. a GitHub username |
+
+### Categories
+
+Grouped so apps can offer a few switches (Trivia, Goofs, Details) or every category:
+
+| Group | Categories |
+| --- | --- |
+| `trivia` | `production` (behind the scenes), `cast`, `music`, `location`, `adaptation` (changes from the book or source), `history` (the real events), `reception` (box office, awards) |
+| `goofs` | `continuity`, `factual-error`, `crew-visible` (crew or equipment in shot), `anachronism`, `revealing-mistake` |
+| `details` | `easter-egg` (hidden details), `reference` (homages and nods to other works), `quote` (about the line just spoken) |
+| `other` | `other` |
+
+A goof needs proof like any other note: a source that describes the mistake.
 
 ### Proof
 
@@ -144,7 +157,10 @@ A track is picked from a bundle for one **set**, **level** and **language**:
    screen at the same time as one (`s < c.start + c.duration` and `c.start < s + duration`).
 3. Each picked note keeps every field except `lang`, `translations`, `author`; its `text`, `origin` and `reviewed`
    come from the chosen language, plus `translated_from` when that was a translation.
-4. Sort picked notes by `start_ms`, then `id`. The track has `format: "factrack/0.2"`, the title fields, `language`,
+4. **Categories (optional).** An app may ask for some categories or groups only, e.g. `["goofs", "music"]`. Then step 1
+   also skips every note whose `category` (or `other`, when it has none) isn't among them, and the track's
+   `selection.categories` lists the categories asked for, expanded and sorted. An empty list means every category.
+5. Sort picked notes by `start_ms`, then `id`. The track has `format: "factrack/0.2"`, the title fields, `language`,
    `selection: {set, level}` and `notes`.
 
 Because the master is ranked, every level shows the best notes first, and the result scales on its own: a film with

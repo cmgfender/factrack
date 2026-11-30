@@ -114,6 +114,20 @@ def drift_case():
     return track, srt(lines)
 
 
+def category_cases():
+    notes = [note("p", 60, category="production"), note("c", 400, category="continuity"),
+             note("m", 900, category="music"), note("e", 1400, category="easter-egg"), note("u", 2000),
+             note("g", 2600, category="crew-visible", reviewed=False, origin="ai")]
+    notes[4].pop("category", None)  # no category: counts as "other"
+    b = bundle(notes, ["c", "p", "m", "e", "u"])
+    out = []
+    for cats in (["goofs"], ["music", "details"], ["trivia"], ["other"], ["continuity", "goofs"], []):
+        for s in fk.SETS:
+            args = {"set": s, "level": "heavy", "lang": "en", "categories": cats}
+            out.append({"bundle": b, "args": args, "expected": fk.compile_track(b, s, "heavy", "en", cats)})
+    return out
+
+
 def contribute_cases():
     movie = {"title": "The Shawshank Redemption", "ids": {"imdb": "tt0111161"}, "episode": None}
     show = {"title": "Breaking Bad", "ids": {"imdb": "tt0903747"}, "episode": {"season": 1, "episode": 2},
@@ -134,6 +148,8 @@ def contribute_cases():
 
 def main():
     vdir = ROOT / "tests" / "vectors"
+    (vdir / "compile-categories.json").write_text(json.dumps(category_cases(), indent=2, ensure_ascii=False) + "\n",
+                                                  encoding="utf-8")
     (vdir / "contribute.json").write_text(json.dumps(contribute_cases(), indent=2, ensure_ascii=False) + "\n",
                                           encoding="utf-8")
     for name, b in COMPILE.items():

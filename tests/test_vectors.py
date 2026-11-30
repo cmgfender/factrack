@@ -155,3 +155,16 @@ def test_contribute_vectors():
         url = fk.contribute_url(case["note"], case["title"])
         assert url == case["url"]
         assert urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query, keep_blank_values=True) == [tuple(p) for p in case["params"]]
+
+
+def test_category_vectors():
+    cases = json.loads((VEC / "compile-categories.json").read_text(encoding="utf-8"))
+    for c in cases:
+        a = c["args"]
+        assert fk.compile_track(c["bundle"], a["set"], a["level"], a["lang"], a["categories"]) == c["expected"]
+    ids = {(tuple(c["args"]["categories"]), c["args"]["set"]): [n["id"] for n in c["expected"]["notes"]] for c in cases}
+    assert ids[(("goofs",), "all")] == ["c", "g"] and ids[(("goofs",), "official")] == ["c"]
+    assert ids[(("other",), "official")] == ["u"]  # a note without a category counts as other
+    assert ids[(("music", "details"), "official")] == ["m", "e"]
+    with pytest.raises(ValueError):
+        fk.compile_track(cases[0]["bundle"], categories=["bloopers"])

@@ -43,3 +43,11 @@ test("contribute links fill the community form exactly like the reference", () =
     assert.deepEqual([...url.searchParams], c.params);
   }
 });
+
+test("category filters pick exactly like the reference", () => {
+  for (const c of json(join(VEC, "compile-categories.json"))) {
+    const { set, level, lang, categories } = c.args;
+    assert.deepEqual(compileTrack(c.bundle, { set, level, lang, categories }), c.expected);
+  }
+  assert.throws(() => compileTrack({ notes: [] }, { categories: ["bloopers"] }), /unknown category/);
+});

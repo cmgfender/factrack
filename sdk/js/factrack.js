@@ -14,6 +14,32 @@
 export const COMMUNITY_REPO = "cmgfender/factrack";
 export const DIST = `https://raw.githubusercontent.com/${COMMUNITY_REPO}/dist`;
 export const LEVELS = { light: 12 * 60000, medium: 5 * 60000, heavy: 20000 };
+// What kind of fact a note is, in groups an app can offer as switches. A note without one counts as "other".
+export const CATEGORY_GROUPS = {
+  trivia: ["production", "cast", "music", "location", "adaptation", "history", "reception"],
+  goofs: ["continuity", "factual-error", "crew-visible", "anachronism", "revealing-mistake"],
+  details: ["easter-egg", "reference", "quote"],
+  other: ["other"],
+};
+export const CATEGORIES = {  // names to show people
+  production: "Behind the scenes", cast: "Cast and casting", music: "Music and sound",
+  location: "Filming locations", adaptation: "Changes from the source material", history: "The real history",
+  reception: "Box office and awards", continuity: "Continuity errors", "factual-error": "Factual errors",
+  "crew-visible": "Crew or equipment in shot", anachronism: "Anachronisms",
+  "revealing-mistake": "Revealing mistakes", "easter-egg": "Easter eggs and hidden details",
+  reference: "References and homages", quote: "About this line", other: "Other",
+};
+
+/** Categories and group names (e.g. ["goofs", "music"]) to the sorted list of categories they cover. */
+export function expandCategories(names) {
+  const out = new Set();
+  for (const name of names) {
+    if (Object.hasOwn(CATEGORY_GROUPS, name)) CATEGORY_GROUPS[name].forEach(c => out.add(c));
+    else if (Object.hasOwn(CATEGORIES, name)) out.add(name);
+    else throw new Error(`unknown category ${JSON.stringify(name)}`);
+  }
+  return [...out].sort();
+}
 export const SETS = ["official", "all"];
 // Where notes come from. community: the shared repository. server: your own factrack-server only.
 // both: your server, which adds the community notes fitted to its copy; the community if the server has none.
@@ -118,15 +144,18 @@ export function ranked(bundle, set) {
   return official.concat(rest);
 }
 
-/** Pick the notes for one set, level and language. Returns a ready-to-play track (factrack/0.2). */
-export function compileTrack(bundle, { set = "official", level = "medium", lang = "en" } = {}) {
+/** Pick the notes for one set, level and language, optionally only some categories or groups (e.g. ["goofs"]).
+ *  Returns a ready-to-play track (factrack/0.2). */
+export function compileTrack(bundle, { set = "official", level = "medium", lang = "en", categories } = {}) {
   if (!SETS.includes(set)) throw new Error(`set must be one of ${SETS}`);
-  if (!(level in LEVELS)) throw new Error(`level must be one of ${Object.keys(LEVELS)}`);
+  if (!Object.hasOwn(LEVELS, level)) throw new Error(`level must be one of ${Object.keys(LEVELS)}`);
+  const wanted = categories && categories.length ? expandCategories(categories) : null;
   // Nobody has checked and ranked this title's notes yet: show them all rather than none.
   if (set === "official" && !ranked(bundle, "official").length) set = "all";
   const gap = LEVELS[level];
   const chosen = [];
   for (const note of ranked(bundle, set)) {
+    if (wanted && !wanted.includes(note.category || "other")) continue;
     const words = noteText(note, lang);
     if (!words) continue;
     const s = note.start_ms, e = s + note.duration_ms;
@@ -138,7 +167,9 @@ export function compileTrack(bundle, { set = "official", level = "medium", lang 
   chosen.sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
   const track = { format: "factrack/0.2" };
   for (const k of TITLE_FIELDS) if (k in bundle) track[k] = bundle[k];
-  return Object.assign(track, { language: lang, selection: { set, level }, notes: chosen });
+  const selection = { set, level };
+  if (wanted) selection.categories = wanted;
+  return Object.assign(track, { language: lang, selection, notes: chosen });
 }
 
 export function languages(bundle) {

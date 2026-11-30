@@ -22,6 +22,39 @@ const communityRepo = 'cmgfender/factrack';
 const dist = 'https://raw.githubusercontent.com/$communityRepo/dist';
 const levels = {'light': 12 * 60000, 'medium': 5 * 60000, 'heavy': 20000};
 const sets = ['official', 'all'];
+
+/// What kind of fact a note is, in groups an app can offer as switches. A note without one counts as "other".
+const categoryGroups = {
+  'trivia': ['production', 'cast', 'music', 'location', 'adaptation', 'history', 'reception'],
+  'goofs': ['continuity', 'factual-error', 'crew-visible', 'anachronism', 'revealing-mistake'],
+  'details': ['easter-egg', 'reference', 'quote'],
+  'other': ['other'],
+};
+
+/// Every category and the name to show people.
+const categories = {
+  'production': 'Behind the scenes', 'cast': 'Cast and casting', 'music': 'Music and sound',
+  'location': 'Filming locations', 'adaptation': 'Changes from the source material', 'history': 'The real history',
+  'reception': 'Box office and awards', 'continuity': 'Continuity errors', 'factual-error': 'Factual errors',
+  'crew-visible': 'Crew or equipment in shot', 'anachronism': 'Anachronisms',
+  'revealing-mistake': 'Revealing mistakes', 'easter-egg': 'Easter eggs and hidden details',
+  'reference': 'References and homages', 'quote': 'About this line', 'other': 'Other',
+};
+
+/// Categories and group names (e.g. ['goofs', 'music']) to the sorted list of categories they cover.
+List<String> expandCategories(Iterable<String> names) {
+  final out = <String>{};
+  for (final name in names) {
+    if (categoryGroups.containsKey(name)) {
+      out.addAll(categoryGroups[name]!);
+    } else if (categories.containsKey(name)) {
+      out.add(name);
+    } else {
+      throw ArgumentError('unknown category "$name"');
+    }
+  }
+  return out.toList()..sort();
+}
 const _titleFields = ['title', 'ids', 'episode', 'reference', 'license'];
 
 typedef Json = Map<String, dynamic>;
@@ -180,15 +213,19 @@ List<Json> ranked(Json bundle, String set) {
   return [...official, ...rest];
 }
 
-/// Pick the notes for one set, level and language. Returns a ready-to-play track (factrack/0.2).
-Json compileTrack(Json bundle, {String set = 'official', String level = 'medium', String lang = 'en'}) {
+/// Pick the notes for one set, level and language, optionally only some [categories] or groups (e.g. ['goofs']).
+/// Returns a ready-to-play track (factrack/0.2).
+Json compileTrack(Json bundle,
+    {String set = 'official', String level = 'medium', String lang = 'en', List<String>? categories}) {
   if (!sets.contains(set)) throw ArgumentError('set must be one of $sets');
+  final wanted = categories != null && categories.isNotEmpty ? expandCategories(categories) : null;
   // Nobody has checked and ranked this title's notes yet: show them all rather than none.
   if (set == 'official' && ranked(bundle, 'official').isEmpty) set = 'all';
   final gap = levels[level];
   if (gap == null) throw ArgumentError('level must be one of ${levels.keys}');
   final chosen = <Json>[];
   for (final note in ranked(bundle, set)) {
+    if (wanted != null && !wanted.contains(note['category'] ?? 'other')) continue;
     final words = noteText(note, lang);
     if (words == null) continue;
     final s = note['start_ms'] as int, e = s + (note['duration_ms'] as int);
@@ -213,7 +250,7 @@ Json compileTrack(Json bundle, {String set = 'official', String level = 'medium'
     if (bundle.containsKey(k)) track[k] = bundle[k];
   }
   track['language'] = lang;
-  track['selection'] = {'set': set, 'level': level};
+  track['selection'] = <String, dynamic>{'set': set, 'level': level, if (wanted != null) 'categories': wanted};
   track['notes'] = chosen;
   return track;
 }

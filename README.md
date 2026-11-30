@@ -42,6 +42,10 @@ https://raw.githubusercontent.com/cmgfender/factrack/dist/movies/tt0111161/offic
 | `level` | `light` (a few of the best, 12+ minutes apart), `medium` (about one every 5 minutes), `heavy` (everything that fits) |
 | `lang` | `en`, and any language the notes have been translated into |
 
+Every note has a category: trivia (behind the scenes, cast, music, locations, adaptation, history, reception), goofs
+(continuity, factual errors, crew in shot, anachronisms, revealing mistakes) or details (easter eggs, references,
+quotes). The libraries and factrack-server can pick only some, e.g. goofs only; see [SPEC.md](SPEC.md#categories).
+
 Each file is a list of notes with `start_ms`, `duration_ms` and `text`. Show `text` while
 `start_ms <= position < start_ms + duration_ms`. That's it. [`dist/index.json`](https://raw.githubusercontent.com/cmgfender/factrack/dist/index.json)
 lists every title, its languages and how many notes each level has.
@@ -56,6 +60,7 @@ line them up with the viewer's own subtitles, hiding a note rather than showing 
 import * as factrack from "factrack";
 const bundle = await factrack.fetchBundle("tt0111161");                  // every note + the official master
 let track = factrack.compileTrack(bundle, { level: "light", lang: "en" }); // or "medium", "heavy"
+// Only some kinds of fact? { categories: ["goofs"] }, or ["trivia", "details"], or single ones like "continuity"
 track = factrack.sync(track, factrack.parseSrt(dialogueSrt)).track;       // optional: fit to this copy
 const timeline = new factrack.NoteTimeline(track, note => showPopup(note)); // note is null when none
 video.ontimeupdate = () => timeline.update(video.currentTime * 1000);

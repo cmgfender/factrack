@@ -45,7 +45,10 @@ body:
     validations: { required: true }
   - type: dropdown
     id: category
-    attributes: { label: Kind of fact, options: [production, cast, music, location, reception, history, other] }
+    attributes:
+      label: Kind of fact
+      description: "Trivia: production (behind the scenes), cast, music, location, adaptation (changes from the book or source), history, reception. Goofs: continuity, factual-error, crew-visible, anachronism, revealing-mistake. Details: easter-egg, reference (homages), quote (about this line)."
+      options: [production, cast, music, location, adaptation, history, reception, continuity, factual-error, crew-visible, anachronism, revealing-mistake, easter-egg, reference, quote, other]
   - type: input
     id: lang
     attributes: { label: Language you wrote it in, placeholder: en }

@@ -23,7 +23,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import validate  # noqa: E402
 
-CATEGORIES = ["production", "cast", "music", "location", "reception", "history", "other"]
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
+from factrack_client import CATEGORIES  # noqa: E402  (the one list, shared with every library)
 
 
 def parse_time(s: str) -> int:
@@ -58,7 +59,8 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--source", help="source name, e.g. 'Wikipedia: The Shawshank Redemption'")
     ap.add_argument("--url", help="link to the exact version you read (Wikipedia: the 'Permanent link')")
     ap.add_argument("--quote", help="the sentence on that page that proves the note, copied word for word")
-    ap.add_argument("--category", choices=CATEGORIES, default="other")
+    ap.add_argument("--category", choices=list(CATEGORIES), default="other",
+                    help="kind of fact: " + ", ".join(f"{k} ({v.lower()})" for k, v in CATEGORIES.items()))
     ap.add_argument("--lang", default="en", help="language you wrote the note in (default en)")
     ap.add_argument("--id", help="short name for the note (default: made from the text)")
     ap.add_argument("--author", help="your GitHub username (optional)")

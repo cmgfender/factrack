@@ -60,4 +60,17 @@ void main() {
       expect(url.queryParameters, {for (final p in c['params'] as List) p[0]: p[1]});
     }
   });
+
+  test('category filters pick exactly like the reference', () {
+    for (final c in load(File('${vec.path}/compile-categories.json')) as List) {
+      final a = c['args'] as Map<String, dynamic>;
+      final got = compileTrack(c['bundle'] as Map<String, dynamic>,
+          set: a['set'] as String,
+          level: a['level'] as String,
+          lang: a['lang'] as String,
+          categories: (a['categories'] as List).cast<String>());
+      expect(canon(got), canon(c['expected']));
+    }
+    expect(() => compileTrack({'notes': []}, categories: ['bloopers']), throwsArgumentError);
+  });
 }
