@@ -26,6 +26,10 @@ await factrack.fetchTrack("tt0111161", { source: "both",   server: "http://nas:8
 
 Python (`source=`, `server=`) and Dart (`source:`, `server:`) take the same options.
 
+**A different community.** The main repository is only the default. A fork, or a group running its own, is one
+option away: pass `base: "https://raw.githubusercontent.com/{owner}/{repo}/dist"` to the fetch functions and
+`repo: "{owner}/{repo}"` to `contributeUrl`. factrack-server has the same choice under Settings › Trivia sources.
+
 ### 1. One URL, no code to speak of
 
 Prebuilt, ready-to-play files for every title, at every level, in every language:
