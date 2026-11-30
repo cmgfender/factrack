@@ -128,10 +128,31 @@ String contributeUrl(Json note, Json title, {String repo = communityRepo}) {
 /// both: your server, which adds the community notes fitted to its copy; the community if the server has none.
 const sources = ['community', 'server', 'both'];
 
+/// Where a note repository's files are read from: "owner/name" (on GitHub) or a files URL as is.
+String repoBase(String repo) => RegExp(r'^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$').hasMatch(repo)
+    ? 'https://raw.githubusercontent.com/$repo/dist'
+    : repo.replaceAll(RegExp(r'/+$'), '');
+
+Future<Json?> _community(String path, String file, String base, List<String> extra, List<Cue>? cues,
+    Map<String, String>? pick, http.Client? client) async {
+  if (extra.isEmpty) return await _getJson('$base/$path/$file', client) as Json?;
+  final bundles = <Json?>[];
+  for (final b in [base, ...extra]) {
+    try {
+      bundles.add(await _getJson('${repoBase(b)}/$path/bundle.json', client) as Json?);
+    } catch (e) {
+      if (b == base) rethrow; // an extra repository that's down is skipped
+    }
+  }
+  final merged = mergeAll(bundles, cues);
+  if (merged == null || pick == null) return merged;
+  return compileTrack(merged, set: pick['set']!, level: pick['level']!, lang: pick['lang']!);
+}
+
 Future<Json?> _fromSource(
-    String source, String? server, String serverPath, String communityUrl, http.Client? client) async {
+    String source, String? server, String serverPath, Future<Json?> Function() community, http.Client? client) async {
   if (!sources.contains(source)) throw ArgumentError('source must be one of ${sources.join(', ')}');
-  if (source == 'community') return await _getJson(communityUrl, client) as Json?;
+  if (source == 'community') return await community();
   if (server == null || server.isEmpty) {
     throw ArgumentError('source "$source" needs server, the address of your factrack-server');
   }
@@ -144,22 +165,27 @@ Future<Json?> _fromSource(
     if (source == 'server') rethrow; // with both, a server that's down falls back to the community
   }
   if (found != null || source == 'server') return found;
-  return await _getJson(communityUrl, client) as Json?;
+  return await community();
 }
 
 /// The title, its official master and every note; null if nobody has written notes for it yet.
+/// [extra]: more note repositories ("owner/name" or a files URL), read after [base] and merged with it. Pass
+/// [cues] (this copy's dialogue, from [parseSrt]) so notes timed on a different copy can be fitted and added.
 Future<Json?> fetchBundle(String imdb,
     {int? season,
     int? episode,
     String base = dist,
     String source = 'community',
     String? server,
+    List<String> extra = const [],
+    List<Cue>? cues,
     http.Client? client}) {
   final path = titlePath(imdb, season: season, episode: episode);
-  return _fromSource(source, server, '$path/bundle', '$base/$path/bundle.json', client);
+  return _fromSource(source, server, '$path/bundle',
+      () => _community(path, 'bundle.json', base, extra, cues, null, client), client);
 }
 
-/// A ready-to-play track: one GET, nothing to compute.
+/// A ready-to-play track: one GET, nothing to compute (with [extra] repositories, built here from them all).
 Future<Json?> fetchTrack(String imdb,
     {int? season,
     int? episode,
@@ -169,10 +195,14 @@ Future<Json?> fetchTrack(String imdb,
     String base = dist,
     String source = 'community',
     String? server,
+    List<String> extra = const [],
+    List<Cue>? cues,
     http.Client? client}) {
   final path = titlePath(imdb, season: season, episode: episode);
   return _fromSource(source, server, '$path?set=$set&level=$level&lang=$lang',
-      '$base/$path/$set-$level.$lang.json', client);
+      () => _community(path, '$set-$level.$lang.json', base, extra, cues,
+          {'set': set, 'level': level, 'lang': lang}, client),
+      client);
 }
 
 // ------------------------------------------------------------ picking notes
@@ -478,6 +508,79 @@ SyncResult sync(Json track, List<Cue> cues) {
     'hidden': hidden,
     'speed': (speed * 10000).round() / 10000,
   });
+}
+
+// ------------------------------------------------------------ several sources
+
+dynamic _runtimeOf(Json b) => (b['reference'] as Map?)?['runtime_ms'];
+
+/// Source "both": your own bundle (a factrack-server's) plus the community notes it doesn't have. Your notes and
+/// ranking win. Community notes timed on a different copy are fitted to yours with your copy's dialogue ([cues]);
+/// without [cues] none of those are added, because their times would be wrong.
+Json? mergeBundles(Json? own, Json? community, [List<Cue>? cues]) {
+  if (own == null || community == null) {
+    final one = own ?? community;
+    return one == null ? null : _clone(one);
+  }
+  final out = _clone(own);
+  final notes = ((out['notes'] as List?) ?? []).cast<Json>().toList();
+  final have = {for (final n in notes) n['id']};
+  var extra = [
+    for (final n in ((community['notes'] as List?) ?? []).cast<Json>())
+      if (!have.contains(n['id'])) _clone(n)
+  ];
+  if (extra.isNotEmpty && _runtimeOf(own) != _runtimeOf(community)) {
+    if (cues == null || cues.isEmpty) {
+      extra = [];
+    } else {
+      final before = {for (final n in extra) n['id']: n['start_ms'] as int};
+      final fitted = sync({...community, 'notes': extra}, cues).track;
+      extra = [];
+      for (final n in (fitted['notes'] as List).cast<Json>()) {
+        n.remove('sync');
+        final moved = (n['start_ms'] as int) - before[n['id']]!;
+        final anchor = n['anchor'] as Map;
+        for (final line in [anchor, ...((anchor['near'] as List?) ?? []).cast<Map>()]) {
+          final v = (line['cue_start_ms'] as int) + moved;
+          line['cue_start_ms'] = v < 0 ? 0 : v;
+        }
+        extra.add(n);
+      }
+    }
+  }
+  final all = [...notes, ...extra];
+  out['notes'] = all;
+  final ids = {for (final n in all) n['id']};
+  final mine = [for (final i in ((out['official'] as List?) ?? [])) if (ids.contains(i)) i];
+  out['official'] = [
+    ...mine,
+    for (final i in ((community['official'] as List?) ?? [])) if (ids.contains(i) && !mine.contains(i)) i
+  ];
+  return out;
+}
+
+/// Several note repositories' bundles for one title, in the viewer's order, merged into one (see SPEC.md).
+Json? mergeAll(List<Json?> bundles, [List<Cue>? cues]) {
+  final list = bundles.whereType<Json>().toList();
+  if (list.isEmpty) return null;
+  if (list.every((b) => _runtimeOf(b) == _runtimeOf(list[0])) || cues == null || cues.isEmpty) {
+    var merged = _clone(list[0]);
+    for (final b in list.skip(1)) {
+      merged = mergeBundles(merged, b, cues)!;
+    }
+    return merged;
+  }
+  var merged = <String, dynamic>{
+    for (final e in list[0].entries)
+      if (!const ['notes', 'official', 'rejected'].contains(e.key)) e.key: jsonDecode(jsonEncode(e.value))
+  };
+  merged['notes'] = <Json>[];
+  merged['official'] = <dynamic>[];
+  merged['reference'] = {...((list[0]['reference'] as Map?) ?? {}), 'runtime_ms': cues.last.endMs};
+  for (final b in list) {
+    merged = mergeBundles(merged, b, cues)!;
+  }
+  return (merged['notes'] as List).isNotEmpty ? merged : _clone(list[0]);
 }
 
 // ------------------------------------------------------------ subtitles in and out

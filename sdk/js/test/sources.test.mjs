@@ -41,3 +41,14 @@ test("both asks the server, and falls back to the community when the server is d
   assert.equal(b.from, "community");
   await assert.rejects(fetchBundle("tt1", { source: "server", server: "http://srv", fetch: fakeFetch({ "http://srv": "down" }, []) }));
 });
+
+test("extra repositories are merged without a server", async () => {
+  const { readFileSync } = await import("node:fs");
+  const { compileTrack } = await import("../factrack.js");
+  const v = JSON.parse(readFileSync(new URL("../../../tests/vectors/merge.json", import.meta.url), "utf-8"));
+  const c = v.merge_all[0], seen = [];
+  const f = fakeFetch({ [DIST]: c.bundles[0], "https://raw.githubusercontent.com/friend/notes/dist": c.bundles[1], "https://down.example": "down" }, seen);
+  assert.deepEqual(await fetchBundle("tt1", { extra: ["friend/notes", "https://down.example/"], fetch: f }), c.expected);
+  assert.equal(seen.length, 3);
+  assert.deepEqual(await fetchTrack("tt1", { level: "heavy", extra: ["friend/notes"], fetch: f }), compileTrack(c.expected, { level: "heavy" }));
+});

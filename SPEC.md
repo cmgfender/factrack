@@ -53,7 +53,8 @@ unreachable or has nothing for the title. `merge_bundles` in the reference libra
 A reader may read more than one, in an order the viewer chooses. They merge like `both`: each repository adds the
 notes the ones before it don't have (the first to have a note id wins), and its ranking follows theirs. Notes timed on
 a different copy are fitted first, exactly as above. The first repository is the **default**: shared notes are sent to
-it (see "Proof" and the contribute link).
+it (see "Proof" and the contribute link). `merge_all` in the reference library is the rule; `tests/vectors/merge.json`
+pins it.
 
 ## A note
 

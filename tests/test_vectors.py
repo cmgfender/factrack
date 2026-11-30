@@ -175,3 +175,13 @@ def test_tolerant_reading_vector():
     exp = json.loads((VEC / "compile" / "03-tolerant-reading.json").read_text(encoding="utf-8"))["expected"]
     assert [n["id"] for n in exp["all-heavy.en"]["notes"]][-1] == "t5"  # t4's reviewed: "yes" doesn't count
     assert exp["official-heavy.en"]["notes"][0]["category"] == "a-future-category"
+
+
+def test_merge_vectors():
+    import json
+    v = json.loads((VEC / "merge.json").read_text(encoding="utf-8"))
+    for case in v["merge_all"]:
+        cues = fk.parse_srt(case["srt"]) if case["srt"] else None
+        assert fk.merge_all(case["bundles"], cues) == case["expected"], case["name"]
+    for case in v["merge_bundles"]:
+        assert fk.merge_bundles(case["own"], case["community"], fk.parse_srt(case["srt"])) == case["expected"], case["name"]

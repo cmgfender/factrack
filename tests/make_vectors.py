@@ -155,10 +155,45 @@ def contribute_cases():
     return out
 
 
+def merge_cases():
+    """Several note repositories (merge_all) and a server plus the community (merge_bundles)."""
+    def at(nid, k, shift_ms=0, text=None):
+        t, line = LINES[k]
+        near = [{"text": LINES[j][1], "cue_start_ms": LINES[j][0] * 1000 + shift_ms} for j in (k - 1, k + 1)
+                if 0 <= j < len(LINES)]
+        n = note(nid, 0, text or f"Note {nid} at {line}", anchor={"text": line, "cue_start_ms": t * 1000 + shift_ms,
+                                                                "near": near})
+        n["start_ms"] = t * 1000 + shift_ms
+        return n
+    ref = 523200
+    default = bundle([at("a", 1), at("b", 5)], ["b", "a"], runtime=ref)
+    same = bundle([at("b", 5, text="Another repository's wording; the default's wins."), at("c", 8)], ["c", "b"],
+                  runtime=ref)
+    later = bundle([at("d", 3, 5000), at("a", 1, 5000)], ["d"], runtime=ref + 5000)  # timed on a copy 5 s later
+    cues = fk.parse_srt(srt(copy_lines(12000)))  # this viewer's copy: 12 s later than the default's
+    cases = [
+        {"name": "same copy: first to have an id wins, rankings follow in order",
+         "bundles": [default, same], "srt": None},
+        {"name": "different copies with this copy's dialogue: all fitted to it",
+         "bundles": [default, same, later], "srt": srt(copy_lines(12000))},
+        {"name": "different copies without dialogue: only those timed like the first add notes",
+         "bundles": [default, later, same], "srt": None},
+        {"name": "missing repositories are skipped", "bundles": [None, later, None], "srt": None},
+    ]
+    for c in cases:
+        c["expected"] = fk.merge_all(c["bundles"], fk.parse_srt(c["srt"]) if c["srt"] else None)
+    own = bundle([at("mine", 7, 12000)], ["mine"], runtime=cues[-1]["end_ms"])
+    both = {"name": "a server's own notes plus the community's, fitted to the server's copy",
+            "own": own, "community": default, "srt": srt(copy_lines(12000))}
+    both["expected"] = fk.merge_bundles(own, default, cues)
+    return {"merge_all": cases, "merge_bundles": [both]}
+
+
 def main():
     vdir = ROOT / "tests" / "vectors"
     (vdir / "compile-categories.json").write_text(json.dumps(category_cases(), indent=2, ensure_ascii=False) + "\n",
                                                   encoding="utf-8")
+    (vdir / "merge.json").write_text(json.dumps(merge_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "contribute.json").write_text(json.dumps(contribute_cases(), indent=2, ensure_ascii=False) + "\n",
                                           encoding="utf-8")
     for name, b in COMPILE.items():

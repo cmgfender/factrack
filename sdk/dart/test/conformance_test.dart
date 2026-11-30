@@ -73,4 +73,17 @@ void main() {
     }
     expect(() => compileTrack({'notes': []}, categories: ['bloopers']), throwsArgumentError);
   });
+  test('several repositories merge exactly like the reference', () {
+    final v = load(File('${vec.path}/merge.json')) as Map<String, dynamic>;
+    for (final c in (v['merge_all'] as List).cast<Map<String, dynamic>>()) {
+      final bundles = (c['bundles'] as List).map((b) => b as Map<String, dynamic>?).toList();
+      final cues = c['srt'] == null ? null : parseSrt(c['srt'] as String);
+      expect(canon(mergeAll(bundles, cues)), canon(c['expected']), reason: c['name'] as String);
+    }
+    for (final c in (v['merge_bundles'] as List).cast<Map<String, dynamic>>()) {
+      final got = mergeBundles(c['own'] as Map<String, dynamic>, c['community'] as Map<String, dynamic>,
+          parseSrt(c['srt'] as String));
+      expect(canon(got), canon(c['expected']), reason: c['name'] as String);
+    }
+  });
 }

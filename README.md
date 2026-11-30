@@ -6,7 +6,31 @@ detail as its viewers want.
 
 ## Show Factrack in your app
 
-Pick the depth that fits. Every way gives the same notes at the same moments.
+Pick the depth that fits, from one URL to a full integration. Every way gives the same notes at the same moments,
+and you can start small and go deeper later without changing anything you've built.
+
+| Depth | What you write | What your viewers get |
+| --- | --- | --- |
+| **Nothing** | No code. factrack-server writes a subtitle track next to every video | Notes as a subtitle option in Plex, Infuse, Plezy and any player |
+| **Bare minimum** | One GET of a ready-made file, show `text` between `start_ms` and its end ([1](#1-one-url-no-code-to-speak-of)) | The community's best notes at one level |
+| **A library** | `fetchBundle`, `compileTrack`, `NoteTimeline` ([2](#2-a-library-let-viewers-choose-and-fit-notes-to-their-exact-copy)) | Light, Medium or Heavy, a language, kinds of notes, all on their own settings screen |
+| **Fitted** | Add `sync` with the copy's own subtitles | Notes that land on the right line in any cut, rip or PAL copy, or stay hidden |
+| **Deep** | Everything below, as much as you want | Their own server's notes, several note repositories, a "Share this note" button or QR code, dialogue + trivia subtitles, your own UI |
+
+**Every choice, and who makes it.** All of these can be set by you, or handed to your viewers as settings:
+
+| Choice | Options | Option name |
+| --- | --- | --- |
+| Where notes come from | `community` (default), `server`, `both` | `source`, `server` |
+| Which community | The main repository, a fork, a mirror, or your own | `base` (files URL), `repo` (for contribute links) |
+| More repositories | Any number, read after the first, merged and fitted | `extra` (`"owner/name"` or a files URL), plus `cues` to fit them |
+| Which notes | `official` (checked and ranked) or `all` | `set` |
+| How many | `light`, `medium`, `heavy` | `level` |
+| Language | `en` and any translation | `lang` |
+| Kinds of notes | 16 categories in groups: trivia, goofs, details, other | `categories` |
+| Fit to this copy | On with the copy's dialogue, or off | `sync(track, cues)` |
+| How they look | Your own UI, or subtitles with a prefix, at the top or bottom, alone or with dialogue | `toSrt`, `toCombinedSrt` |
+| Sharing | A prefilled "Add a trivia note" link for any note, to any repository | `contributeUrl(note, title, { repo })` |
 
 **Where the notes come from is one option, too.** Out of the box, apps read the community repository directly: no
 server, no account, nothing to set up. Apps whose viewers run [factrack-server](https://github.com/cmgfender/factrack-server)
@@ -29,6 +53,18 @@ Python (`source=`, `server=`) and Dart (`source:`, `server:`) take the same opti
 **A different community.** The main repository is only the default. A fork, or a group running its own, is one
 option away: pass `base: "https://raw.githubusercontent.com/{owner}/{repo}/dist"` to the fetch functions and
 `repo: "{owner}/{repo}"` to `contributeUrl`. factrack-server has the same choice under Settings › Trivia sources.
+
+**Several repositories, no server needed.** Pass `extra` to read more after the first. Each adds the notes the ones
+before it don't have, and with `cues` (the copy's dialogue) notes timed on another copy are fitted and added too:
+
+```js
+const bundle = await factrack.fetchBundle("tt0111161", {
+  extra: ["a-friend/factrack-notes", "https://notes.example.org"],  // "owner/name" on GitHub, or any files URL
+  cues: factrack.parseSrt(dialogueSrt),                            // optional: fit notes from other copies
+});
+```
+
+`mergeAll(bundles, cues)` / `merge_all` does the same for bundles you fetched yourself.
 
 ### 1. One URL, no code to speak of
 

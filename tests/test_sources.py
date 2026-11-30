@@ -75,3 +75,17 @@ def test_merge_fits_community_notes_to_your_copy():
     assert f.merge_bundles(None, community) == community and f.merge_bundles(own, None) == own
     same = dict(own, reference=community["reference"])
     assert [n["id"] for n in f.merge_bundles(same, community)["notes"]] == ["mine", "c1", "c2"]
+
+
+def test_extra_repositories_are_merged_without_a_server(monkeypatch):
+    import json
+    v = json.loads((Path(__file__).parent / "vectors" / "merge.json").read_text(encoding="utf-8"))
+    case = v["merge_all"][0]  # two repositories timed on the same copy
+    seen = []
+    routes(monkeypatch, {f.DIST: case["bundles"][0], "https://raw.githubusercontent.com/friend/notes/dist": case["bundles"][1],
+                         "https://down.example": "down"}, seen)
+    assert f.fetch_bundle("tt1", extra=["friend/notes", "https://down.example/"]) == case["expected"]
+    assert seen == [f"{f.DIST}/movies/tt1/bundle.json", "https://raw.githubusercontent.com/friend/notes/dist/movies/tt1/bundle.json",
+                    "https://down.example/movies/tt1/bundle.json"]
+    track = f.fetch_track("tt1", level="heavy", extra=["friend/notes"])
+    assert track == f.compile_track(case["expected"], "official", "heavy", "en")

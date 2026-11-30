@@ -22,7 +22,11 @@ export interface Cue { start_ms: number; end_ms: number; text: string; lines: st
 export type Source = "community" | "server" | "both";
 export const SOURCES: Source[];
 /** source: community (default), server (your factrack-server only) or both (server, then community). */
-export interface FetchOptions { season?: number; episode?: number; base?: string; source?: Source; server?: string; fetch?: typeof globalThis.fetch }
+export interface FetchOptions { season?: number; episode?: number; base?: string; source?: Source; server?: string;
+  /** More note repositories ("owner/name" or a files URL), read after `base` and merged with it. */
+  extra?: string[];
+  /** This copy's dialogue (parseSrt), so notes from repositories timed on another copy can be fitted and added. */
+  cues?: Cue[]; fetch?: typeof globalThis.fetch }
 
 export const DIST: string;
 export const LEVELS: Record<Level, number>;
@@ -64,3 +68,6 @@ export const CATEGORY_GROUPS: Record<"trivia" | "goofs" | "details" | "other", s
 export const CATEGORIES: Record<string, string>;
 /** Categories and group names (e.g. ["goofs", "music"]) to the sorted list of categories they cover. */
 export function expandCategories(names: string[]): string[];
+export function repoBase(repo: string): string;
+export function mergeBundles(own: Bundle | null, community: Bundle | null, cues?: Cue[]): Bundle | null;
+export function mergeAll(bundles: (Bundle | null)[], cues?: Cue[]): Bundle | null;

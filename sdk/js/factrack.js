@@ -69,9 +69,25 @@ export async function fetchIndex({ base = DIST, fetch } = {}) {
   return (await getJson(`${base}/index.json`, fetch)) || { titles: [] };
 }
 
-async function fromSource(source, server, serverPath, communityUrl, fetchImpl) {
+/** Where a note repository's files are read from: "owner/name" (on GitHub) or a files URL as is. */
+export function repoBase(repo) {
+  return /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repo) ? `https://raw.githubusercontent.com/${repo}/dist` : repo.replace(/\/+$/, "");
+}
+
+async function community(path, file, base, extra, cues, pick, fetchImpl) {
+  if (!extra || !extra.length) return getJson(`${base}/${path}/${file}`, fetchImpl);
+  const bundles = [];
+  for (const b of [base, ...extra]) {
+    try { bundles.push(await getJson(`${repoBase(b)}/${path}/bundle.json`, fetchImpl)); }
+    catch (e) { if (b === base) throw e; }  // an extra repository that's down is skipped
+  }
+  const merged = mergeAll(bundles, cues);
+  return merged === null || !pick ? merged : compileTrack(merged, pick);
+}
+
+async function fromSource(source, server, serverPath, communityFn, fetchImpl) {
   if (!SOURCES.includes(source)) throw new Error(`source must be one of ${SOURCES}`);
-  if (source === "community") return getJson(communityUrl, fetchImpl);
+  if (source === "community") return communityFn();
   if (!server) throw new Error(`source "${source}" needs server, the address of your factrack-server`);
   const sep = serverPath.includes("?") ? "&" : "?";
   let found = null;
@@ -81,7 +97,7 @@ async function fromSource(source, server, serverPath, communityUrl, fetchImpl) {
     if (source === "server") throw e;  // with both, a server that's down falls back to the community
   }
   if (found !== null || source === "server") return found;
-  return getJson(communityUrl, fetchImpl);
+  return communityFn();
 }
 
 const AI_ORIGIN_ANSWER = "An AI, and I checked it against the proof";
@@ -108,15 +124,19 @@ export function contributeUrl(note, title, { repo = COMMUNITY_REPO } = {}) {
   return `https://github.com/${repo}/issues/new?${new URLSearchParams(contributeParams(note, title))}`;
 }
 
-/** The title, its official master and every note; null if nobody has written notes for it yet. */
-export async function fetchBundle(imdb, { season, episode, base = DIST, source = "community", server, fetch } = {}) {
+/** The title, its official master and every note; null if nobody has written notes for it yet.
+ *  `extra`: more note repositories ("owner/name" or a files URL), read after `base` and merged with it. Pass `cues`
+ *  (this copy's dialogue, from parseSrt) so notes timed on a different copy can be fitted and added. */
+export async function fetchBundle(imdb, { season, episode, base = DIST, source = "community", server, extra, cues, fetch } = {}) {
   const path = titlePath(imdb, { season, episode });
-  return fromSource(source, server, `${path}/bundle`, `${base}/${path}/bundle.json`, fetch);
+  return fromSource(source, server, `${path}/bundle`, () => community(path, "bundle.json", base, extra, cues, null, fetch), fetch);
 }
 
-export async function fetchTrack(imdb, { season, episode, set = "official", level = "medium", lang = "en", base = DIST, source = "community", server, fetch } = {}) {
+/** A ready-to-play track: one GET, nothing to compute (with `extra` repositories, built here from them all). */
+export async function fetchTrack(imdb, { season, episode, set = "official", level = "medium", lang = "en", base = DIST, source = "community", server, extra, cues, fetch } = {}) {
   const path = titlePath(imdb, { season, episode });
-  return fromSource(source, server, `${path}?set=${set}&level=${level}&lang=${lang}`, `${base}/${path}/${set}-${level}.${lang}.json`, fetch);
+  return fromSource(source, server, `${path}?set=${set}&level=${level}&lang=${lang}`,
+    () => community(path, `${set}-${level}.${lang}.json`, base, extra, cues, { set, level, lang }, fetch), fetch);
 }
 
 // ------------------------------------------------------------ picking notes
@@ -332,6 +352,52 @@ export function sync(track, cues) {
 
 const TIME = /(\d+):(\d{2}):(\d{2})[,.](\d{1,3})/;
 const TAGS = /<[^>]+>|\{\\[^}]*\}/g;
+
+const runtimeOf = b => (b.reference || {}).runtime_ms;
+
+/** Source "both": your own bundle (a factrack-server's) plus the community notes it doesn't have. Your notes and
+ *  ranking win. Community notes timed on a different copy are fitted to yours with your copy's dialogue (`cues`);
+ *  without `cues` none of those are added, because their times would be wrong. */
+export function mergeBundles(own, community, cues) {
+  if (own == null || community == null) return own != null ? clone(own) : community != null ? clone(community) : null;
+  const out = clone(own);
+  const have = new Set((out.notes || []).map(n => n.id));
+  let extra = (community.notes || []).filter(n => !have.has(n.id)).map(clone);
+  if (extra.length && runtimeOf(own) !== runtimeOf(community)) {
+    if (!cues || !cues.length) extra = [];
+    else {
+      const before = Object.fromEntries(extra.map(n => [n.id, n.start_ms]));
+      const fitted = sync({ ...community, notes: extra }, cues).track;
+      extra = fitted.notes.map(n => {
+        delete n.sync;
+        const moved = n.start_ms - before[n.id];
+        for (const line of [n.anchor, ...(n.anchor.near || [])]) line.cue_start_ms = Math.max(0, line.cue_start_ms + moved);
+        return n;
+      });
+    }
+  }
+  out.notes = (out.notes || []).concat(extra);
+  const ids = new Set(out.notes.map(n => n.id));
+  const mine = (out.official || []).filter(i => ids.has(i));
+  out.official = mine.concat((community.official || []).filter(i => ids.has(i) && !mine.includes(i)));
+  return out;
+}
+
+/** Several note repositories' bundles for one title, in the viewer's order, merged into one (see SPEC.md). */
+export function mergeAll(bundles, cues) {
+  bundles = bundles.filter(b => b);
+  if (!bundles.length) return null;
+  if (bundles.every(b => runtimeOf(b) === runtimeOf(bundles[0])) || !cues || !cues.length) {
+    let merged = clone(bundles[0]);
+    for (const b of bundles.slice(1)) merged = mergeBundles(merged, b, cues);
+    return merged;
+  }
+  let merged = {};
+  for (const [k, v] of Object.entries(bundles[0])) if (!["notes", "official", "rejected"].includes(k)) merged[k] = clone(v);
+  Object.assign(merged, { notes: [], official: [], reference: { ...(bundles[0].reference || {}), runtime_ms: cues[cues.length - 1].end_ms } });
+  for (const b of bundles) merged = mergeBundles(merged, b, cues);
+  return merged.notes.length ? merged : clone(bundles[0]);
+}
 
 /** A copy's dialogue subtitles as [{ start_ms, end_ms, text, lines }], tags removed. */
 export function parseSrt(text) {

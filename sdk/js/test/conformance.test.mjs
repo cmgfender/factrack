@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { compileTrack, parseSrt, sync, toSrt, contributeParams, contributeUrl } from "../factrack.js";
+import { compileTrack, parseSrt, sync, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles } from "../factrack.js";
 
 const VEC = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "tests", "vectors");
 const files = (sub, ext) => readdirSync(join(VEC, sub)).filter(f => f.endsWith(ext)).sort().map(f => join(VEC, sub, f));
@@ -50,4 +50,10 @@ test("category filters pick exactly like the reference", () => {
     assert.deepEqual(compileTrack(c.bundle, { set, level, lang, categories }), c.expected);
   }
   assert.throws(() => compileTrack({ notes: [] }, { categories: ["bloopers"] }), /unknown category/);
+});
+
+test("several repositories merge exactly like the reference", () => {
+  const v = json(join(VEC, "merge.json"));
+  for (const c of v.merge_all) assert.deepEqual(mergeAll(c.bundles, c.srt ? parseSrt(c.srt) : null), c.expected, c.name);
+  for (const c of v.merge_bundles) assert.deepEqual(mergeBundles(c.own, c.community, parseSrt(c.srt)), c.expected, c.name);
 });
