@@ -8,6 +8,7 @@ body:
       value: |
         Fill this in and press **Submit**. A bot checks it, turns it into a file and opens a pull request, then tells you here if anything needs fixing.
         The rules: say it in your own words, and paste the sentence that proves it from a page anyone can open.
+        **Never copy trivia word for word from IMDb or another trivia site.** You can link it as your proof, but write the note yourself. [Why](../blob/main/CONTRIBUTING.md#sources-and-why-you-cant-copy-trivia)
   - type: input
     id: imdb
     attributes: { label: IMDb ID, description: "From the IMDb address, e.g. tt0111161. For TV, the show's ID.", placeholder: tt0111161 }
@@ -28,11 +29,11 @@ body:
     validations: { required: true }
   - type: textarea
     id: text
-    attributes: { label: The note, description: "Your own words, one or two short sentences, 200 characters at most. No spoilers for later scenes." }
+    attributes: { label: The note, description: "Your own words, one or two short sentences, 200 characters at most. Never copied from IMDb or any trivia site. No spoilers for later scenes." }
     validations: { required: true }
   - type: input
     id: source
-    attributes: { label: Source name, placeholder: "Wikipedia: The Shawshank Redemption" }
+    attributes: { label: Source name, description: "Wikipedia, an interview or a book is best. IMDb trivia is fine as proof, as long as the note is in your own words.", placeholder: "Wikipedia: The Shawshank Redemption" }
     validations: { required: true }
   - type: input
     id: url
@@ -48,3 +49,10 @@ body:
   - type: input
     id: lang
     attributes: { label: Language you wrote it in, placeholder: en }
+  - type: checkboxes
+    id: own-words
+    attributes:
+      label: Your own words
+      options:
+        - label: I wrote this note myself. It isn't copied from IMDb or any other trivia site, and I'm happy to share it under CC-BY-SA 4.0.
+          required: true
