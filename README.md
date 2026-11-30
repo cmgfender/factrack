@@ -121,4 +121,7 @@ notes into the title's official master. More in [CONTRIBUTING.md](CONTRIBUTING.m
 ## Licenses
 
 Notes are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): anyone can use them, including in apps,
-as long as they credit Factrack and share changes alike. The spec, schemas, libraries and tools are MIT.
+as long as they credit Factrack and share changes alike ([`tracks/LICENSE.md`](tracks/LICENSE.md)). The spec, schemas,
+libraries and tools are MIT.
+
+Factrack is meant to outlive its developers: see [If development stops](docs/IF-DEVELOPMENT-STOPS.md).

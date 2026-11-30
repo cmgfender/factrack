@@ -49,6 +49,12 @@ copies (different `reference.runtime_ms`), the community notes are first fitted 
 without that copy's dialogue none are added. An app asking for `both` falls back to `community` when the server is
 unreachable or has nothing for the title. `merge_bundles` in the reference library is the rule.
 
+**Several repositories.** Anyone can run a community repository: a fork, a language group, a private set of notes.
+A reader may read more than one, in an order the viewer chooses. They merge like `both`: each repository adds the
+notes the ones before it don't have (the first to have a note id wins), and its ranking follows theirs. Notes timed on
+a different copy are fitted first, exactly as above. The first repository is the **default**: shared notes are sent to
+it (see "Proof" and the contribute link).
+
 ## A note
 
 ```json
@@ -226,6 +232,24 @@ the trivia page's lines wrapped in `<i>…</i>`, then the dialogue lines; join n
 
 `Movie Name (Year).{code}.srt` next to each video file. Use `zxx` for trivia only and `mis` for dialogue + trivia so
 neither is mistaken for real subtitles. Converters must never read a file they wrote as the film's dialogue.
+
+## Versions and compatibility
+
+Every file names its format and version in `format`, such as `factrack-note/0.2`. These rules let a file written
+today be read by an app written years from now, and the other way round:
+
+- **Readers are tolerant.** A reader keeps and ignores fields it doesn't know, treats an unknown category as
+  `other`, skips a translation or note it can't use instead of refusing the whole title, and reads any `0.x` file of
+  a kind it knows. `tests/vectors/compile/03-tolerant-reading` pins this.
+- **Minor versions only add.** A `0.3` may add optional fields, categories or levels. It never removes a field,
+  changes what one means, or changes the output of an existing vector. A file valid in `0.2` stays valid.
+- **Breaking changes get a new major version** (`1.x`), a new schema file next to the old ones, and new vectors.
+  The old schemas, vectors and the `dist` files built from them stay published, so old apps keep working.
+- **Writers write the oldest version that can hold the data**, so older readers can read it.
+
+Nothing here depends on a service staying up. The notes are plain JSON in a git repository, the ready-made files are
+static files on any web host, and the libraries need nothing beyond their language's standard library (the Dart one
+also uses the `http` package for downloads).
 
 ## Checking files
 
