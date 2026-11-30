@@ -183,6 +183,8 @@ List<Json> ranked(Json bundle, String set) {
 /// Pick the notes for one set, level and language. Returns a ready-to-play track (factrack/0.2).
 Json compileTrack(Json bundle, {String set = 'official', String level = 'medium', String lang = 'en'}) {
   if (!sets.contains(set)) throw ArgumentError('set must be one of $sets');
+  // Nobody has checked and ranked this title's notes yet: show them all rather than none.
+  if (set == 'official' && ranked(bundle, 'official').isEmpty) set = 'all';
   final gap = levels[level];
   if (gap == null) throw ArgumentError('level must be one of ${levels.keys}');
   final chosen = <Json>[];

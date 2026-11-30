@@ -122,6 +122,8 @@ export function ranked(bundle, set) {
 export function compileTrack(bundle, { set = "official", level = "medium", lang = "en" } = {}) {
   if (!SETS.includes(set)) throw new Error(`set must be one of ${SETS}`);
   if (!(level in LEVELS)) throw new Error(`level must be one of ${Object.keys(LEVELS)}`);
+  // Nobody has checked and ranked this title's notes yet: show them all rather than none.
+  if (set === "official" && !ranked(bundle, "official").length) set = "all";
   const gap = LEVELS[level];
   const chosen = [];
   for (const note of ranked(bundle, set)) {

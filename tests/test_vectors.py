@@ -34,6 +34,11 @@ def test_sync_vectors(vec):
     assert track == v["expected"]["track"] and stats == v["expected"]["stats"]
 
 
+def test_an_unranked_title_shows_every_note_rather_than_none():
+    exp = json.loads((VEC / "compile" / "02-empty-master.json").read_text(encoding="utf-8"))["expected"]
+    assert exp["official-heavy.en"]["selection"]["set"] == "all" and len(exp["official-heavy.en"]["notes"]) == 2
+
+
 def test_sync_vectors_say_what_they_claim():
     get = lambda name: json.loads((VEC / "sync" / f"{name}.json").read_text(encoding="utf-8"))["expected"]["stats"]
     assert get("01-logo-shift-split-and-reworded")["hidden"] == [] and get("01-logo-shift-split-and-reworded")["anchored"] == 6
