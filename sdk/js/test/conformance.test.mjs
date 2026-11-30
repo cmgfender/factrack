@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { compileTrack, parseSrt, sync, toSrt } from "../factrack.js";
+import { compileTrack, parseSrt, sync, toSrt, contributeParams, contributeUrl } from "../factrack.js";
 
 const VEC = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "tests", "vectors");
 const files = (sub, ext) => readdirSync(join(VEC, sub)).filter(f => f.endsWith(ext)).sort().map(f => join(VEC, sub, f));
@@ -33,3 +33,13 @@ for (const f of files("sync", ".json")) {
     assert.deepEqual(got.stats, expected.stats);
   });
 }
+
+test("contribute links fill the community form exactly like the reference", () => {
+  const cases = json(join(VEC, "contribute.json"));
+  for (const c of cases) {
+    assert.deepEqual(contributeParams(c.note, c.title), c.params);
+    const url = new URL(contributeUrl(c.note, c.title));
+    assert.equal(url.origin + url.pathname, "https://github.com/cmgfender/factrack/issues/new");
+    assert.deepEqual([...url.searchParams], c.params);
+  }
+});

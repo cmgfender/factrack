@@ -129,7 +129,7 @@ A track is picked from a bundle for one **set**, **level** and **language**:
 
 | Set | Candidates, in order |
 | --- | --- |
-| `official` | The notes in `official`, in that order (ids with no note are skipped) |
+| `official` | The notes in `official`, in that order (ids with no note are skipped). If that leaves none (nobody has ranked this title yet), the set is `all` instead, and the track's `selection.set` says so |
 | `all` | The `official` notes, then every other note sorted by: reviewed first, then `human` before `ai`, then `start_ms`, then `id` |
 
 | Level | Least time between the starts of two picked notes |

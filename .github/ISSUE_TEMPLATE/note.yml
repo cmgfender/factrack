@@ -49,10 +49,17 @@ body:
   - type: input
     id: lang
     attributes: { label: Language you wrote it in, placeholder: en }
+  - type: dropdown
+    id: origin
+    attributes:
+      label: Who wrote the words
+      description: "Notes written by an AI (for example in factrack-server) are welcome once you've checked them against the proof."
+      options: ["Me", "An AI, and I checked it against the proof"]
+      default: 0
   - type: checkboxes
     id: own-words
     attributes:
-      label: Your own words
+      label: Fresh words
       options:
-        - label: I wrote this note myself. It isn't copied from IMDb or any other trivia site, and I'm happy to share it under CC-BY-SA 4.0.
+        - label: The note isn't copied from IMDb or any other trivia site, and I'm happy to share it under CC-BY-SA 4.0.
           required: true

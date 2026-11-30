@@ -19,7 +19,7 @@ import new_note  # noqa: E402
 FIELDS = {"IMDb ID": "imdb", "Title": "title", "Season and episode (TV only)": "episode", "When it appears": "time",
           "Subtitle line at that moment": "line", "The note": "text", "Source name": "source",
           "Link to the exact version you read": "url", "The sentence that proves it": "quote",
-          "Kind of fact": "category", "Language you wrote it in": "lang"}
+          "Kind of fact": "category", "Language you wrote it in": "lang", "Who wrote the words": "origin"}
 
 
 def parse_form(body: str) -> dict[str, str]:
@@ -43,7 +43,8 @@ def main(event_path: str) -> int:
     args = [f.get("imdb", "").strip(), "--at", f.get("time", ""), "--line", f.get("line", ""),
             "--text", " ".join(f.get("text", "").split()), "--source", f.get("source", ""), "--url", f.get("url", ""),
             "--quote", " ".join(f.get("quote", "").split()), "--category", f.get("category") or "other",
-            "--lang", (f.get("lang") or "en").strip(), "--author", issue["user"]["login"]]
+            "--lang", (f.get("lang") or "en").strip(), "--author", issue["user"]["login"],
+            "--origin", "ai" if (f.get("origin") or "").lower().startswith("an ai") else "human"]
     ep = re.match(r"(?i)s(\d+)\s*e(\d+)", f.get("episode", "").strip())
     if ep:
         args += ["--season", ep.group(1), "--episode", ep.group(2)]

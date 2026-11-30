@@ -62,6 +62,8 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--lang", default="en", help="language you wrote the note in (default en)")
     ap.add_argument("--id", help="short name for the note (default: made from the text)")
     ap.add_argument("--author", help="your GitHub username (optional)")
+    ap.add_argument("--origin", choices=("human", "ai"), default="human",
+                    help="who wrote the words: human (you) or ai (an AI wrote them and you checked them)")
     ap.add_argument("--title", help="title, only needed for the first note of a new title")
     a = ap.parse_args(argv)
 
@@ -88,7 +90,7 @@ def main(argv: list[str]) -> int:
         "sources": [{"name": ask(a.source, "Source name"), "url": ask(a.url, "Link to the exact version"),
                      "quote": ask(a.quote, "Sentence that proves it, copied word for word"),
                      "retrieved": date.today().isoformat()}],
-        "origin": "human", "reviewed": False,
+        "origin": a.origin, "reviewed": False,
     }
     if a.author:
         note["author"] = a.author

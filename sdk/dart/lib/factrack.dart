@@ -18,7 +18,8 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 
-const dist = 'https://raw.githubusercontent.com/cmgfender/factrack/dist';
+const communityRepo = 'cmgfender/factrack';
+const dist = 'https://raw.githubusercontent.com/$communityRepo/dist';
 const levels = {'light': 12 * 60000, 'medium': 5 * 60000, 'heavy': 20000};
 const sets = ['official', 'all'];
 const _titleFields = ['title', 'ids', 'episode', 'reference', 'license'];
@@ -51,6 +52,44 @@ Future<dynamic> _getJson(String url, http.Client? client) async {
 /// Every title with notes, its languages and how many notes each level shows.
 Future<Json> fetchIndex({String base = dist, http.Client? client}) async =>
     (await _getJson('$base/index.json', client) as Json?) ?? {'titles': []};
+
+const _aiOriginAnswer = 'An AI, and I checked it against the proof';
+String _pad2(int n) => n.toString().padLeft(2, '0');
+
+/// The fields of the community's "Add a trivia note" form, filled in from a note (see [contributeUrl]).
+List<MapEntry<String, String>> contributeParams(Json note, Json title) {
+  final ms = note['start_ms'] as int;
+  final sources = (note['sources'] as List?) ?? const [];
+  final src = sources.isEmpty ? const {} : sources.first as Map;
+  final ep = title['episode'] as Map?;
+  final text = note['text'] as String;
+  return [
+    const MapEntry('template', 'note.yml'),
+    const MapEntry('labels', 'note'),
+    MapEntry('title', 'Note: ${String.fromCharCodes(text.runes.take(60))}'),
+    MapEntry('imdb', ((title['ids'] as Map?)?['imdb'] ?? '') as String),
+    MapEntry('film', (title['title'] ?? '') as String),
+    MapEntry('episode', ep == null ? '' : 'S${_pad2(ep['season'] as int)}E${_pad2(ep['episode'] as int)}'),
+    MapEntry('time', '${ms ~/ 3600000}:${_pad2(ms ~/ 60000 % 60)}:${_pad2(ms ~/ 1000 % 60)}'),
+    MapEntry('line', ((note['anchor'] as Map?)?['text'] ?? '') as String),
+    MapEntry('text', text),
+    MapEntry('source', (src['name'] ?? '') as String),
+    MapEntry('url', (src['url'] ?? '') as String),
+    MapEntry('quote', (src['quote'] ?? '') as String),
+    MapEntry('category', (note['category'] ?? 'other') as String),
+    MapEntry('lang', (note['lang'] ?? title['language'] ?? 'en') as String),
+    MapEntry('origin', note['origin'] == 'ai' ? _aiOriginAnswer : 'Me'),
+  ];
+}
+
+/// A link that opens the community's "Add a trivia note" form already filled in with this note, its moment and
+/// its proof. Submitting it makes the pull request; nobody needs git. Show it as a button, or a QR code on a TV.
+String contributeUrl(Json note, Json title, {String repo = communityRepo}) {
+  final q = contributeParams(note, title)
+      .map((e) => '${Uri.encodeQueryComponent(e.key)}=${Uri.encodeQueryComponent(e.value)}')
+      .join('&');
+  return 'https://github.com/$repo/issues/new?$q';
+}
 
 /// Where notes come from. community: the shared repository. server: your own factrack-server only.
 /// both: your server, which adds the community notes fitted to its copy; the community if the server has none.
@@ -144,6 +183,8 @@ List<Json> ranked(Json bundle, String set) {
 /// Pick the notes for one set, level and language. Returns a ready-to-play track (factrack/0.2).
 Json compileTrack(Json bundle, {String set = 'official', String level = 'medium', String lang = 'en'}) {
   if (!sets.contains(set)) throw ArgumentError('set must be one of $sets');
+  // Nobody has checked and ranked this title's notes yet: show them all rather than none.
+  if (set == 'official' && ranked(bundle, 'official').isEmpty) set = 'all';
   final gap = levels[level];
   if (gap == null) throw ArgumentError('level must be one of ${levels.keys}');
   final chosen = <Json>[];

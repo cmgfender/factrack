@@ -52,3 +52,9 @@ export class NoteTimeline {
   current: Note | null;
   update(ms: number): Note | null;
 }
+
+export const COMMUNITY_REPO: string;
+/** The community's "Add a trivia note" form fields for a note, in order. */
+export function contributeParams(note: any, title: any): [string, string][];
+/** A link to the community's note form, already filled in with this note. Show as a button or a QR code. */
+export function contributeUrl(note: any, title: any, opts?: { repo?: string }): string;
