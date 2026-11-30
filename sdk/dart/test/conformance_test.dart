@@ -50,4 +50,14 @@ void main() {
       expect(canon(got.stats), canon(v['expected']['stats']));
     });
   }
+
+  test('contribute links fill the community form exactly like the reference', () {
+    for (final c in load(File('${vec.path}/contribute.json')) as List) {
+      final params = contributeParams(c['note'] as Map<String, dynamic>, c['title'] as Map<String, dynamic>);
+      expect([for (final e in params) [e.key, e.value]], c['params']);
+      final url = Uri.parse(contributeUrl(c['note'] as Map<String, dynamic>, c['title'] as Map<String, dynamic>));
+      expect('${url.origin}${url.path}', 'https://github.com/cmgfender/factrack/issues/new');
+      expect(url.queryParameters, {for (final p in c['params'] as List) p[0]: p[1]});
+    }
+  });
 }

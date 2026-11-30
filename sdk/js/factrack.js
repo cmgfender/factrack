@@ -11,7 +11,8 @@
 //   let t = factrack.compileTrack(bundle, { set: "all", level: "heavy", lang: "en" });
 //   t = factrack.sync(t, factrack.parseSrt(dialogueSrtText)).track;   // fit to the user's exact copy
 
-export const DIST = "https://raw.githubusercontent.com/cmgfender/factrack/dist";
+export const COMMUNITY_REPO = "cmgfender/factrack";
+export const DIST = `https://raw.githubusercontent.com/${COMMUNITY_REPO}/dist`;
 export const LEVELS = { light: 12 * 60000, medium: 5 * 60000, heavy: 20000 };
 export const SETS = ["official", "all"];
 // Where notes come from. community: the shared repository. server: your own factrack-server only.
@@ -55,6 +56,30 @@ async function fromSource(source, server, serverPath, communityUrl, fetchImpl) {
   }
   if (found !== null || source === "server") return found;
   return getJson(communityUrl, fetchImpl);
+}
+
+const AI_ORIGIN_ANSWER = "An AI, and I checked it against the proof";
+const pad2 = n => String(n).padStart(2, "0");
+
+/** The fields of the community's "Add a trivia note" form, filled in from a note (see contributeUrl). */
+export function contributeParams(note, title) {
+  const ms = note.start_ms, src = (note.sources || [])[0] || {}, ep = title.episode;
+  return [
+    ["template", "note.yml"], ["labels", "note"], ["title", "Note: " + Array.from(note.text).slice(0, 60).join("")],
+    ["imdb", (title.ids || {}).imdb || ""], ["film", title.title || ""],
+    ["episode", ep ? `S${pad2(ep.season)}E${pad2(ep.episode)}` : ""],
+    ["time", `${Math.floor(ms / 3600000)}:${pad2(Math.floor(ms / 60000) % 60)}:${pad2(Math.floor(ms / 1000) % 60)}`],
+    ["line", (note.anchor || {}).text || ""], ["text", note.text],
+    ["source", src.name || ""], ["url", src.url || ""], ["quote", src.quote || ""],
+    ["category", note.category || "other"], ["lang", note.lang || title.language || "en"],
+    ["origin", note.origin === "ai" ? AI_ORIGIN_ANSWER : "Me"],
+  ];
+}
+
+/** A link that opens the community's "Add a trivia note" form already filled in with this note, its moment and
+ *  its proof. Submitting it makes the pull request; nobody needs git. Show it as a button, or a QR code on a TV. */
+export function contributeUrl(note, title, { repo = COMMUNITY_REPO } = {}) {
+  return `https://github.com/${repo}/issues/new?${new URLSearchParams(contributeParams(note, title))}`;
 }
 
 /** The title, its official master and every note; null if nobody has written notes for it yet. */

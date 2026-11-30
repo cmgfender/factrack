@@ -141,3 +141,12 @@ def test_title_folder_and_build(tmp_path):
     problems = validate.check_title_dir(d)
     assert any("file name must be the note id" in p for p in problems)
     assert any("e is in the official list but isn't reviewed" in p for p in problems)
+
+
+def test_contribute_vectors():
+    import urllib.parse
+    for case in json.loads((VEC / "contribute.json").read_text(encoding="utf-8")):
+        assert [list(p) for p in fk.contribute_params(case["note"], case["title"])] == case["params"]
+        url = fk.contribute_url(case["note"], case["title"])
+        assert url == case["url"]
+        assert urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query, keep_blank_values=True) == [tuple(p) for p in case["params"]]

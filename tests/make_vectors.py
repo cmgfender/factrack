@@ -114,8 +114,28 @@ def drift_case():
     return track, srt(lines)
 
 
+def contribute_cases():
+    movie = {"title": "The Shawshank Redemption", "ids": {"imdb": "tt0111161"}, "episode": None}
+    show = {"title": "Breaking Bad", "ids": {"imdb": "tt0903747"}, "episode": {"season": 1, "episode": 2},
+            "language": "es"}
+    a = note("rock-hammer", 1540.664, "Andy's first approach to Red, asking for a rock hammer, took nine hours to film.",
+             anchor={"text": "I wonder if you might get me a rock hammer.", "cue_start_ms": 1540664}, category="production")
+    b = note("long-ai", 3725.5, "Ünïcode & symbols: 🎬 \"quotes\", 100% + plus = equals; a long note that runs well past sixty characters in all.",
+             origin="ai", anchor={"text": "Say my name.", "cue_start_ms": 3725500})
+    b.pop("lang")  # a compiled track's note: the language comes from the track
+    a["start_ms"], b["start_ms"] = 1540664, 3725500
+    c = {"id": "bare", "start_ms": 0, "duration_ms": 5000, "text": "x", "origin": "human", "reviewed": False}
+    out = []
+    for n, t in ((a, movie), (b, show), (c, movie)):
+        out.append({"note": n, "title": t, "params": [list(p) for p in fk.contribute_params(n, t)],
+                    "url": fk.contribute_url(n, t)})
+    return out
+
+
 def main():
     vdir = ROOT / "tests" / "vectors"
+    (vdir / "contribute.json").write_text(json.dumps(contribute_cases(), indent=2, ensure_ascii=False) + "\n",
+                                          encoding="utf-8")
     for name, b in COMPILE.items():
         expected = {f"{s}-{lv}.{lang}": fk.compile_track(b, s, lv, lang)
                     for s in fk.SETS for lv in fk.LEVELS for lang in fk.languages(b)}
