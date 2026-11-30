@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
-"""Check Factrack files. Usage: python tools/validate.py tracks/movies/tt0111161.json [more files...]
+"""Check Factrack files.
 
-Needs `pip install jsonschema`. Prints plain-English problems and exits 1 if any file fails.
+    python tools/validate.py                         # every title under tracks/
+    python tools/validate.py tracks/movies/tt0111161 # one title folder
+    python tools/validate.py some-note.json          # single files (note, title, bundle or track)
+
+Needs `pip install jsonschema`. Prints plain-English problems and exits 1 if anything fails.
 """
 
 from __future__ import annotations
@@ -15,7 +19,13 @@ from pathlib import Path
 
 import jsonschema
 
-SCHEMA = Path(__file__).resolve().parent.parent / "schema" / "factrack-0.1.schema.json"
+SCHEMAS = Path(__file__).resolve().parent.parent / "schema"
+KINDS = {
+    "factrack-note/0.2": "factrack-note-0.2",
+    "factrack-title/0.2": "factrack-title-0.2",
+    "factrack-bundle/0.2": "factrack-bundle-0.2",
+    "factrack/0.2": "factrack-0.2",
+}
 MAX_CPS = 20  # characters per second a viewer can comfortably read
 
 
@@ -32,67 +42,132 @@ def copied_from(text: str, quote: str) -> bool:
     return m.find_longest_match(0, len(a), 0, len(b)).size >= 0.6 * len(a)
 
 
-def expected_path(track: dict) -> str | None:
-    imdb = (track.get("ids") or {}).get("imdb")
-    if not imdb:
-        return None
-    ep = track.get("episode")
-    if ep:
-        return f"tv/{imdb}/s{ep['season']:02}e{ep['episode']:02}.json"
-    return f"movies/{imdb}.json"
-
-
-def check(track: dict, path: Path | None = None) -> list[str]:
-    schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
-    problems = []
-    for err in sorted(jsonschema.Draft202012Validator(schema).iter_errors(track), key=lambda e: list(e.path)):
+def schema_problems(obj: dict) -> list[str]:
+    kind = KINDS.get(obj.get("format")) if isinstance(obj, dict) else None
+    if kind is None:
+        return [f"format must be one of: {', '.join(KINDS)}"]
+    schema = json.loads((SCHEMAS / f"{kind}.schema.json").read_text(encoding="utf-8"))
+    out = []
+    for err in sorted(jsonschema.Draft202012Validator(schema).iter_errors(obj), key=lambda e: list(e.path)):
         where = "/".join(str(p) for p in err.path) or "(top level)"
-        problems.append(f"{where}: {err.message}")
-    notes = [n for n in track.get("notes") or [] if isinstance(n, dict)]
-    ids = [n.get("id") for n in notes]
-    dupes = sorted({str(i) for i in ids if ids.count(i) > 1})
-    if dupes:
-        problems.append("duplicate note ids: " + ", ".join(dupes))
-    ordered = sorted((n for n in notes if isinstance(n.get("start_ms"), int)), key=lambda n: n["start_ms"])
-    for a, b in zip(ordered, ordered[1:]):
-        if a["start_ms"] + (a.get("duration_ms") or 0) > b["start_ms"]:
-            problems.append(f"notes {a.get('id')} and {b.get('id')} overlap on screen")
-    runtime = track.get("reference_runtime_ms")
-    for n in ordered:
-        nid, text, dur = n.get("id"), str(n.get("text", "")), n.get("duration_ms") or 0
-        if runtime and n["start_ms"] > runtime:
-            problems.append(f"note {nid} starts after the end of the film")
+        out.append(f"{where}: {err.message}")
+    return out
+
+
+def note_problems(n: dict, runtime: int | None = None) -> list[str]:
+    """Rules a schema can't express, for one note."""
+    out, nid = [], n.get("id")
+    dur = n.get("duration_ms") or 0
+    texts = [(n.get("lang", "en"), str(n.get("text", "")))]
+    texts += [(lang, str(t.get("text", ""))) for lang, t in (n.get("translations") or {}).items() if isinstance(t, dict)]
+    for lang, text in texts:
         if re.search(r"https?://", text):
-            problems.append(f"note {nid}: put links in sources, not in the note text")
+            out.append(f"note {nid} ({lang}): put links in sources, not in the note text")
         if dur and len(text) * 1000 / dur > MAX_CPS:
             need = -(-len(text) * 1000 // MAX_CPS) / 1000
-            problems.append(f"note {nid}: too fast to read ({len(text)} characters in {dur / 1000:g} s; allow at least {need:g} s)")
-        for s in n.get("sources") or []:
-            if isinstance(s, dict) and copied_from(text, str(s.get("quote", ""))):
-                problems.append(f"note {nid}: reword it; it copies the source sentence")
-    if path is not None:
-        parts = path.resolve().as_posix().split("/")
-        if "tracks" in parts:
-            rel = "/".join(parts[len(parts) - parts[::-1].index("tracks"):])
-            exp = expected_path(track)
-            if exp and rel != exp:
-                problems.append(f"file should be at tracks/{exp} (it's at tracks/{rel})")
+            out.append(f"note {nid} ({lang}): too fast to read ({len(text)} characters in {dur / 1000:g} s; "
+                       f"allow at least {need:g} s)")
+    for s in n.get("sources") or []:
+        if isinstance(s, dict) and copied_from(texts[0][1], str(s.get("quote", ""))):
+            out.append(f"note {nid}: reword it; it copies the source sentence")
+    if (n.get("translations") or {}).get(n.get("lang", "en")):
+        out.append(f"note {nid}: a translation can't be in the note's own language")
+    if runtime and isinstance(n.get("start_ms"), int) and n["start_ms"] > runtime:
+        out.append(f"note {nid} starts after the end of the film")
+    return out
+
+
+def title_problems(title: dict, notes: dict[str, dict]) -> list[str]:
+    out = []
+    for nid in title.get("official", []):
+        if nid not in notes:
+            out.append(f"official list names note {nid}, which doesn't exist")
+        elif not notes[nid].get("reviewed"):
+            out.append(f"note {nid} is in the official list but isn't reviewed")
+    return out
+
+
+def expected_dir(title: dict) -> str | None:
+    imdb = (title.get("ids") or {}).get("imdb")
+    if not imdb:
+        return None
+    ep = title.get("episode")
+    return f"tv/{imdb}/s{ep['season']:02}e{ep['episode']:02}" if ep else f"movies/{imdb}"
+
+
+def check_title_dir(d: Path) -> list[str]:
+    """A title folder: title.json plus notes/{id}.json."""
+    problems = []
+    tpath = d / "title.json"
+    try:
+        title = json.loads(tpath.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return ["missing title.json"]
+    except json.JSONDecodeError as e:
+        return [f"title.json is not valid JSON: {e}"]
+    problems += [f"title.json: {p}" for p in schema_problems(title)]
+    parts = d.resolve().as_posix().split("/")
+    if "tracks" in parts:
+        rel = "/".join(parts[len(parts) - parts[::-1].index("tracks"):])
+        exp = expected_dir(title)
+        if exp and rel != exp:
+            problems.append(f"folder should be tracks/{exp} (it's tracks/{rel})")
+    notes = {}
+    runtime = (title.get("reference") or {}).get("runtime_ms")
+    for p in sorted((d / "notes").glob("*.json")):
+        try:
+            n = json.loads(p.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            problems.append(f"notes/{p.name}: not valid JSON: {e}")
+            continue
+        found = schema_problems(n) + note_problems(n, runtime)
+        if n.get("id") != p.stem:
+            found.append(f"the file name must be the note id ({n.get('id')}.json)")
+        problems += [f"notes/{p.name}: {x}" for x in found]
+        notes[p.stem] = n
+    problems += title_problems(title, notes)
+    for other in sorted(set(d.iterdir()) - {tpath, d / "notes"}):
+        problems.append(f"unexpected file {other.name}: a title folder holds title.json and notes/ only")
     return problems
 
 
+def check_file(path: Path) -> list[str]:
+    try:
+        obj = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        return [f"not valid JSON: {e}"]
+    return check_file_obj(obj)
+
+
+def check_file_obj(obj: dict) -> list[str]:
+    problems = schema_problems(obj)
+    if obj.get("format") == "factrack-note/0.2":
+        problems += note_problems(obj)
+    elif obj.get("format") in ("factrack-bundle/0.2", "factrack/0.2"):
+        runtime = (obj.get("reference") or {}).get("runtime_ms")
+        for n in obj.get("notes") or []:
+            problems += note_problems(n, runtime)
+        if obj.get("format") == "factrack-bundle/0.2":
+            problems += title_problems(obj, {n.get("id"): n for n in obj.get("notes") or []})
+    return problems
+
+
+def title_dirs(root: Path) -> list[Path]:
+    return sorted(p.parent for p in root.rglob("title.json"))
+
+
 def main(argv: list[str]) -> int:
-    files = [Path(a) for a in argv] or sorted(Path("tracks").rglob("*.json"))
+    targets = [Path(a) for a in argv] or title_dirs(Path("tracks"))
     failed = 0
-    for f in files:
-        try:
-            problems = check(json.loads(f.read_text(encoding="utf-8")), f)
-        except json.JSONDecodeError as e:
-            problems = [f"not valid JSON: {e}"]
-        print(("✗ " if problems else "✓ ") + str(f))
-        for p in problems:
-            print("    " + p)
-        failed += bool(problems)
-    print(f"\n{len(files) - failed} of {len(files)} files passed.")
+    for t in targets:
+        dirs = [t] if (t / "title.json").exists() else title_dirs(t) if t.is_dir() else None
+        for item in dirs if dirs is not None else [t]:
+            problems = check_title_dir(item) if item.is_dir() else check_file(item)
+            print(("✗ " if problems else "✓ ") + str(item))
+            for p in problems:
+                print("    " + p)
+            failed += bool(problems)
+    print("\nAll good." if not failed else f"\n{failed} failed.")
     return 1 if failed else 0
 
 

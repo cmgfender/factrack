@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Regenerate the compile and sync test vectors from the Python reference library.
+
+Run only when the spec changes on purpose; then every library (Python, JavaScript, Dart) must match the new
+files. Render vectors are hand-checked and are not regenerated here.
+"""
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "sdk" / "python" / "src"))
+import factrack_client as fk  # noqa: E402
+
+PROOF = [{"name": "Wikipedia: Example", "url": "https://en.wikipedia.org/w/index.php?oldid=1",
+          "quote": "A passage from the source that is long enough to count."}]
+
+
+def note(nid, start_s, text="A note about this scene.", reviewed=True, origin="human", anchor=None, **extra):
+    n = {"id": nid, "start_ms": start_s * 1000, "duration_ms": 8000,
+         "anchor": anchor or {"text": "line", "cue_start_ms": start_s * 1000}, "lang": "en", "text": text,
+         "sources": PROOF, "origin": origin, "reviewed": reviewed}
+    n.update(extra)
+    return n
+
+
+def bundle(notes, official, runtime=7_200_000):
+    return {"format": "factrack-bundle/0.2", "title": "Example", "ids": {"imdb": "tt0000001"},
+            "license": "CC-BY-SA-4.0", "reference": {"runtime_ms": runtime}, "official": official, "notes": notes}
+
+
+COMPILE = {
+    "01-levels-and-languages": bundle([
+        note("a", 60), note("b", 400), note("c", 1000), note("d", 1030),
+        note("e", 3000, reviewed=False, origin="ai"),
+        note("f", 5000, translations={"es": {"text": "Una nota sobre esta escena.", "origin": "ai", "reviewed": False}}),
+        note("g", 5004, text="Overlaps f on screen, ranked lower."),
+        note("h", 6500, origin="ai"),
+        note("i", 6400, lang="es", text="Escrita en español.", translations={"en": {"text": "Written in Spanish.", "origin": "human", "reviewed": True}}),
+    ], ["b", "a", "c", "d", "f", "g", "zz-missing"]),
+    "02-empty-master": bundle([note("x", 100, reviewed=False, origin="ai"), note("y", 50)], []),
+}
+
+LINES = [(8, "Welcome to Gull Rock, Mr. Hale."), (35, "The last keeper left in a hurry."),
+         (70, "Nobody stays out here past October."), (110, "Light the lamp before the ferry comes in."),
+         (150, "You hear that? The foghorn's off again."), (195, "My father built this tower in 1898."),
+         (240, "Don't go down to the lower rooms."), (290, "The storm's coming in from the east."),
+         (340, "I always knew the old map was a fake."), (395, "Get to the boat. Now!"),
+         (450, "The light is still burning."), (520, "Some say he's still out there, keeping watch.")]
+
+
+def srt(lines):
+    return "\n".join(f"{i}\n{fk.fmt(s)} --> {fk.fmt(e)}\n{t}\n" for i, (s, e, t) in enumerate(lines, 1))
+
+
+def ref_track():
+    notes = []
+    for k, (t, text) in enumerate(LINES):
+        if k in (0, 3, 5, 7, 9, 11):
+            near = [{"text": LINES[j][1], "cue_start_ms": LINES[j][0] * 1000} for j in (k - 1, k + 1) if 0 <= j < len(LINES)]
+            notes.append(note(f"n{k:02}", t, f"Note at {text}", anchor={"text": text, "cue_start_ms": t * 1000, "near": near}))
+    notes.append(note("n-unanchored", 215, "A note whose line no copy has.", anchor={"text": "zzz qqq xxx www", "cue_start_ms": 215000}))
+    return fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=523200), "all", "heavy")
+
+
+def copy_lines(shift=0, scale=1.0, insert_at=None, insert_ms=0, edits=None):
+    out = []
+    for k, (t, text) in enumerate(LINES):
+        ms = int((t * 1000 + shift) * scale) + (insert_ms if insert_at is not None and k >= insert_at else 0)
+        text = (edits or {}).get(k, text)
+        if isinstance(text, tuple):  # one line split across two cues
+            out += [(ms, ms + 1500, text[0]), (ms + 1600, ms + 3200, text[1])]
+        else:
+            out.append((ms, ms + 3200, text))
+    return out
+
+
+SYNC = {
+    "01-logo-shift-split-and-reworded": copy_lines(12000, edits={
+        0: ("Welcome to Gull Rock,", "Mr. Hale."), 3: "Light that lamp before the ferry gets in.",
+        5: "Mine was the father who built this tower, 1898.", 4: "You hear that? The foghorn is off again."}),
+    "02-scene-added": copy_lines(insert_at=6, insert_ms=45000),
+    "03-pal-speedup": copy_lines(scale=0.96),
+    "04-no-matches": [(s, e, "Bonjour tout le monde, ceci est une autre langue.") for s, e, _ in copy_lines(3000)],
+}
+
+
+def main():
+    vdir = ROOT / "tests" / "vectors"
+    for name, b in COMPILE.items():
+        expected = {f"{s}-{lv}.{lang}": fk.compile_track(b, s, lv, lang)
+                    for s in fk.SETS for lv in fk.LEVELS for lang in fk.languages(b)}
+        (vdir / "compile").mkdir(parents=True, exist_ok=True)
+        (vdir / "compile" / f"{name}.json").write_text(
+            json.dumps({"bundle": b, "expected": expected}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    track = ref_track()
+    for name, lines in SYNC.items():
+        dialogue = srt(lines)
+        fitted, stats = fk.sync(track, fk.parse_srt(dialogue))
+        (vdir / "sync").mkdir(parents=True, exist_ok=True)
+        (vdir / "sync" / f"{name}.json").write_text(json.dumps(
+            {"track": track, "dialogue_srt": dialogue, "expected": {"track": fitted, "stats": stats}},
+            indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(name, stats, [(n["id"], n["start_ms"], n["sync"]["method"]) for n in fitted["notes"]])
+
+
+if __name__ == "__main__":
+    main()

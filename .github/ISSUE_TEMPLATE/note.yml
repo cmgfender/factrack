@@ -1,0 +1,50 @@
+name: Add a trivia note
+description: One fact for one moment of a movie or episode. No git needed; a pull request is made for you.
+title: "Note: "
+labels: ["note"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and press **Submit**. A bot checks it, turns it into a file and opens a pull request, then tells you here if anything needs fixing.
+        The rules: say it in your own words, and paste the sentence that proves it from a page anyone can open.
+  - type: input
+    id: imdb
+    attributes: { label: IMDb ID, description: "From the IMDb address, e.g. tt0111161. For TV, the show's ID.", placeholder: tt0111161 }
+    validations: { required: true }
+  - type: input
+    id: film
+    attributes: { label: Title, description: "Only needed if this is the first note for the title.", placeholder: The Shawshank Redemption }
+  - type: input
+    id: episode
+    attributes: { label: Season and episode (TV only), placeholder: "S01E02" }
+  - type: input
+    id: time
+    attributes: { label: When it appears, description: "Time in your copy, e.g. 25:40 or 1:02:03", placeholder: "25:40" }
+    validations: { required: true }
+  - type: input
+    id: line
+    attributes: { label: Subtitle line at that moment, description: "Copy it from the subtitles, so other copies of the film can find the same moment." }
+    validations: { required: true }
+  - type: textarea
+    id: text
+    attributes: { label: The note, description: "Your own words, one or two short sentences, 200 characters at most. No spoilers for later scenes." }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Source name, placeholder: "Wikipedia: The Shawshank Redemption" }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Link to the exact version you read, description: "On Wikipedia use Tools › Permanent link." }
+    validations: { required: true }
+  - type: textarea
+    id: quote
+    attributes: { label: The sentence that proves it, description: "Copied word for word from that page." }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes: { label: Kind of fact, options: [production, cast, music, location, reception, history, other] }
+  - type: input
+    id: lang
+    attributes: { label: Language you wrote it in, placeholder: en }

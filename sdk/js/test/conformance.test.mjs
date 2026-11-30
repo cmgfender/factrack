@@ -1,0 +1,35 @@
+// Every vector in tests/vectors must come out exactly as the Python reference says. Run: node --test
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { compileTrack, parseSrt, sync, toSrt } from "../factrack.js";
+
+const VEC = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "tests", "vectors");
+const files = (sub, ext) => readdirSync(join(VEC, sub)).filter(f => f.endsWith(ext)).sort().map(f => join(VEC, sub, f));
+const json = p => JSON.parse(readFileSync(p, "utf8"));
+
+for (const f of files("render", ".json")) {
+  test(`render ${f.split("/").pop()}`, () => {
+    assert.equal(toSrt(json(f)), readFileSync(f.replace(/\.json$/, ".srt"), "utf8"));
+  });
+}
+for (const f of files("compile", ".json")) {
+  test(`compile ${f.split("/").pop()}`, () => {
+    const { bundle, expected } = json(f);
+    for (const [key, want] of Object.entries(expected)) {
+      const [setLevel, lang] = key.split(".");
+      const [set, level] = setLevel.split("-");
+      assert.deepEqual(compileTrack(bundle, { set, level, lang }), want, key);
+    }
+  });
+}
+for (const f of files("sync", ".json")) {
+  test(`sync ${f.split("/").pop()}`, () => {
+    const { track, dialogue_srt, expected } = json(f);
+    const got = sync(track, parseSrt(dialogue_srt));
+    assert.deepEqual(got.track, expected.track);
+    assert.deepEqual(got.stats, expected.stats);
+  });
+}

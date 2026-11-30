@@ -1,17 +1,97 @@
 # Factrack
 
-Open, community-made trivia tracks for movies and TV: short, sourced notes that pop up at the right moment while you
-watch, like AMC's Story Notes or Pop-Up Video.
+Open, community-made trivia for movies and TV: short, sourced notes that pop up at the right moment while you watch,
+like AMC's Story Notes or Pop-Up Video. Every note carries its proof. Any app can show them, in as little or as much
+detail as its viewers want.
 
-A **Factrack** is one plain JSON file per movie or episode. Any player, server or tool can read it. This repo holds
-the format and the community's tracks, so the tracks stay useful no matter which apps come and go.
+## Show Factrack in your app
 
-- **The format:** [SPEC.md](SPEC.md) and the JSON Schema in [`schema/`](schema/)
-- **The tracks:** [`tracks/`](tracks/)
-- **Make tracks for your own library:** [factrack-server](https://github.com/cmgfender/factrack-server)
-- **Contribute:** [CONTRIBUTING.md](CONTRIBUTING.md)
+Pick the depth that fits. Every way gives the same notes at the same moments.
+
+### 1. One URL, no code to speak of
+
+Prebuilt, ready-to-play files for every title, at every level, in every language:
+
+```
+https://raw.githubusercontent.com/cmgfender/factrack/dist/movies/tt0111161/official-light.en.json
+                                                         movies/{imdb}/{set}-{level}.{lang}.json
+                                                         tv/{show imdb}/s01e02/{set}-{level}.{lang}.json
+```
+
+| | |
+| --- | --- |
+| `set` | `official` (the community's checked, ranked master) or `all` (adds every note not yet in the master) |
+| `level` | `light` (a few of the best, 12+ minutes apart), `medium` (about one every 5 minutes), `heavy` (everything that fits) |
+| `lang` | `en`, and any language the notes have been translated into |
+
+Each file is a list of notes with `start_ms`, `duration_ms` and `text`. Show `text` while
+`start_ms <= position < start_ms + duration_ms`. That's it. [`dist/index.json`](https://raw.githubusercontent.com/cmgfender/factrack/dist/index.json)
+lists every title, its languages and how many notes each level has.
+
+### 2. A library: let viewers choose, and fit notes to their exact copy
+
+Copies of a film differ (an extra logo, a different cut, PAL speed-up). The libraries pick notes for any level and
+line them up with the viewer's own subtitles, hiding a note rather than showing it on the wrong scene.
+
+**JavaScript / TypeScript** (browsers, Node, React Native): [`sdk/js`](sdk/js)
+```js
+import * as factrack from "factrack";
+const bundle = await factrack.fetchBundle("tt0111161");                  // every note + the official master
+let track = factrack.compileTrack(bundle, { level: "light", lang: "en" }); // or "medium", "heavy"
+track = factrack.sync(track, factrack.parseSrt(dialogueSrt)).track;       // optional: fit to this copy
+const timeline = new factrack.NoteTimeline(track, note => showPopup(note)); // note is null when none
+video.ontimeupdate = () => timeline.update(video.currentTime * 1000);
+```
+
+**Dart / Flutter** (Plezy and friends): [`sdk/dart`](sdk/dart)
+```dart
+final bundle = await factrack.fetchBundle('tt0111161');
+var track = factrack.compileTrack(bundle!, level: 'light');
+track = factrack.sync(track, factrack.parseSrt(dialogueSrt)).track;
+final timeline = factrack.NoteTimeline(track, (note) => setState(() => current = note));
+player.positionStream.listen((p) => timeline.update(p.inMilliseconds));
+```
+
+**Python**: [`sdk/python`](sdk/python)
+```python
+import factrack_client as fk
+track = fk.compile_track(fk.fetch_bundle("tt0111161"), level="light")
+fk.notes_at(track, position_ms)
+```
+
+All three are dependency-free (Dart uses `package:http`), single files you can also copy straight into a project, and
+they're tested against the same [vectors](tests/vectors/) on every change, so they never disagree.
+
+### 3. No app changes at all: subtitles
+
+Players that only show subtitles (Plex, Infuse, Plezy today) can show Factrack as a subtitle track.
+[factrack-server](https://github.com/cmgfender/factrack-server) writes a fitted `.srt` next to every video in a Plex
+library, and the libraries above have `toSrt()` / `to_srt()` for anything else. Its API also serves notes already
+fitted to a Plex item: `GET /api/v1/plex/{ratingKey}/notes?level=light`.
+
+## Add notes
+
+One note is one small file, so adding one never conflicts with anyone else's.
+
+- **No git:** [Add a trivia note](../../issues/new?template=note.yml). Fill in the form; a bot checks it and opens the pull request for you.
+- **From factrack-server:** every note on a title's page has a **Share** button that opens that form already filled in.
+- **With git:** `python tools/new_note.py tt0111161 --at 25:40 --line "..." --text "..." --source "..." --url "..." --quote "..."`, then open a pull request.
+
+Every note needs proof: a link to the exact page version and the sentence that supports it, copied word for word.
+Maintainers check the proof (`python tools/review.py tracks/movies/tt0111161` walks through it) and rank the best
+notes into the title's official master. More in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## What's here
+
+| | |
+| --- | --- |
+| [SPEC.md](SPEC.md) | The format and the exact rules for picking, fitting and rendering notes |
+| [`schema/`](schema/) | JSON Schemas for a note, a title, a bundle and a ready-to-play track |
+| [`tracks/`](tracks/) | The community's notes: `tracks/movies/{imdb}/title.json` and `notes/*.json` |
+| [`sdk/`](sdk/) | JavaScript, Dart and Python libraries |
+| [`tools/`](tools/) | `validate.py`, `new_note.py`, `review.py`, `build.py`, `to_srt.py` |
 
 ## Licenses
 
-Tracks are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), so anyone can use them, including in
-apps, as long as they credit Factrack and share changes alike. The spec and schema are MIT.
+Notes are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): anyone can use them, including in apps,
+as long as they credit Factrack and share changes alike. The spec, schemas, libraries and tools are MIT.

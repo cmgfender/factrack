@@ -1,18 +1,61 @@
-name: Check tracks
+name: Check and publish
 on:
   pull_request:
   push:
     branches: [main]
+permissions:
+  contents: read
 jobs:
-  check:
+  notes:
+    name: Notes are valid
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+        with: { python-version: "3.12" }
       - run: pip install jsonschema pytest
-      - name: Validate every track
-        run: python tools/validate.py $(find tracks -name '*.json')
-      - name: Subtitle conversion matches the spec
+      - name: Validate every title and note
+        run: python tools/validate.py
+      - name: Python library matches the spec
         run: pytest -q tests
+
+  javascript:
+    name: JavaScript library matches the spec
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm test
+        working-directory: sdk/js
+
+  dart:
+    name: Dart library matches the spec
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+      - run: dart pub get && dart test
+        working-directory: sdk/dart
+
+  publish:
+    name: Publish ready-to-play files to the dist branch
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [notes, javascript, dart]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python tools/build.py /tmp/dist
+      - name: Push to dist
+        run: |
+          cd /tmp/dist
+          git init -q -b dist
+          git config user.name "factrack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Build from ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" dist

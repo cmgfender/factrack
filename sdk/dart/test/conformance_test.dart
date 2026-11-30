@@ -1,0 +1,53 @@
+// Every vector in tests/vectors must come out exactly as the Python reference says. Run: dart test
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:factrack/factrack.dart';
+import 'package:test/test.dart';
+
+final vec = Directory('../../tests/vectors');
+
+List<File> files(String sub, String ext) =>
+    (Directory('${vec.path}/$sub').listSync().whereType<File>().where((f) => f.path.endsWith(ext)).toList()
+      ..sort((a, b) => a.path.compareTo(b.path)));
+
+dynamic load(File f) => jsonDecode(f.readAsStringSync());
+
+/// JSON with keys sorted and whole-valued doubles written as ints, so 1.0 == 1 and key order doesn't matter.
+String canon(dynamic v) {
+  if (v is Map) {
+    final keys = v.keys.map((k) => k as String).toList()..sort();
+    return '{${keys.map((k) => '${jsonEncode(k)}:${canon(v[k])}').join(',')}}';
+  }
+  if (v is List) return '[${v.map(canon).join(',')}]';
+  if (v is double && v == v.truncateToDouble()) return v.toInt().toString();
+  return jsonEncode(v);
+}
+
+void main() {
+  for (final f in files('render', '.json')) {
+    test('render ${f.uri.pathSegments.last}', () {
+      final want = File(f.path.replaceAll(RegExp(r'\.json$'), '.srt')).readAsStringSync();
+      expect(toSrt(load(f) as Map<String, dynamic>), want);
+    });
+  }
+  for (final f in files('compile', '.json')) {
+    test('compile ${f.uri.pathSegments.last}', () {
+      final v = load(f) as Map<String, dynamic>;
+      (v['expected'] as Map<String, dynamic>).forEach((key, want) {
+        final parts = key.split('.');
+        final sl = parts[0].split('-');
+        final got = compileTrack(v['bundle'] as Map<String, dynamic>, set: sl[0], level: sl[1], lang: parts[1]);
+        expect(canon(got), canon(want), reason: key);
+      });
+    });
+  }
+  for (final f in files('sync', '.json')) {
+    test('sync ${f.uri.pathSegments.last}', () {
+      final v = load(f) as Map<String, dynamic>;
+      final got = sync(v['track'] as Map<String, dynamic>, parseSrt(v['dialogue_srt'] as String));
+      expect(canon(got.track), canon(v['expected']['track']));
+      expect(canon(got.stats), canon(v['expected']['stats']));
+    });
+  }
+}

@@ -1,0 +1,51 @@
+export type Level = "light" | "medium" | "heavy";
+export type NoteSet = "official" | "all";
+export interface Pick { set?: NoteSet; level?: Level; lang?: string }
+export interface Source { name: string; url: string; quote: string; retrieved?: string }
+export interface Anchor { text: string; cue_start_ms?: number; near?: { text: string; cue_start_ms: number }[] }
+export interface Note {
+  id: string; start_ms: number; duration_ms: number; anchor: Anchor; text: string; category?: string;
+  sources: Source[]; origin: "ai" | "human"; reviewed: boolean; translated_from?: string; sync?: { method: string };
+}
+export interface BundleNote extends Note {
+  lang: string; author?: string;
+  translations?: Record<string, { text: string; origin: "ai" | "human"; reviewed: boolean; author?: string }>;
+}
+export interface Title {
+  title: string; ids: { imdb?: string; tmdb?: number; tvdb?: number };
+  episode?: { season: number; episode: number } | null;
+  reference?: { runtime_ms?: number; edition?: string | null; release?: string }; license?: string;
+}
+export interface Bundle extends Title { format: "factrack-bundle/0.2"; official: string[]; notes: BundleNote[] }
+export interface Track extends Title { format: "factrack/0.2"; language: string; selection: { set: NoteSet; level: Level }; notes: Note[] }
+export interface Cue { start_ms: number; end_ms: number; text: string; lines: string[] }
+export interface FetchOptions { season?: number; episode?: number; base?: string; fetch?: typeof globalThis.fetch }
+
+export const DIST: string;
+export const LEVELS: Record<Level, number>;
+export const SETS: NoteSet[];
+export const SPEEDS: number[];
+export const DEFAULT_PREFIX: string;
+export function titlePath(imdb: string, opts?: { season?: number; episode?: number }): string;
+export function fetchIndex(opts?: { base?: string; fetch?: typeof globalThis.fetch }): Promise<{ titles: any[] }>;
+export function fetchBundle(imdb: string, opts?: FetchOptions): Promise<Bundle | null>;
+export function fetchTrack(imdb: string, opts?: FetchOptions & Pick): Promise<Track | null>;
+export function compileTrack(bundle: Bundle, pick?: Pick): Track;
+export function languages(bundle: Bundle): string[];
+export function noteText(note: BundleNote, lang: string): { text: string; origin: string; reviewed: boolean; translated_from?: string } | null;
+export function ranked(bundle: Bundle, set: NoteSet): BundleNote[];
+export function notesAt(track: Track, ms: number): Note[];
+export function normalize(text: string): string[];
+export function similar(a: string, b: string): boolean;
+export function sync(track: Track, cues: Cue[]): { track: Track; stats: { notes: number; anchored: number; hidden: string[]; speed: number } };
+export function parseSrt(text: string): Cue[];
+export function fmt(ms: number): string;
+export function wrap(text: string, width?: number): string[];
+export function pages(text: string): string[][];
+export function toSrt(track: Track, opts?: { prefix?: string; top?: boolean }): string;
+export function toCombinedSrt(track: Track, dialogue: Cue[], opts?: { prefix?: string; italic?: boolean }): string;
+export class NoteTimeline {
+  constructor(track: Track, onChange: (note: Note | null) => void);
+  current: Note | null;
+  update(ms: number): Note | null;
+}

@@ -1,4 +1,5 @@
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -6,15 +7,44 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
+import build  # noqa: E402
+import factrack_compile as fc  # noqa: E402
 import factrack_render  # noqa: E402
 import validate  # noqa: E402
 
-VECTORS = sorted((ROOT / "tests" / "vectors").glob("*.json"))
+sys.path.insert(0, str(ROOT / "sdk" / "python" / "src"))
+import factrack_client as fk  # noqa: E402
+
+VEC = ROOT / "tests" / "vectors"
+VECTORS = sorted((VEC / "render").glob("*.json"))
+
+
+@pytest.mark.parametrize("vec", sorted((VEC / "compile").glob("*.json")), ids=lambda p: p.stem)
+def test_compile_vectors(vec):
+    v = json.loads(vec.read_text(encoding="utf-8"))
+    for key, want in v["expected"].items():
+        (which, level), lang = key.split(".")[0].split("-"), key.split(".")[1]
+        assert fk.compile_track(v["bundle"], which, level, lang) == want, key
+
+
+@pytest.mark.parametrize("vec", sorted((VEC / "sync").glob("*.json")), ids=lambda p: p.stem)
+def test_sync_vectors(vec):
+    v = json.loads(vec.read_text(encoding="utf-8"))
+    track, stats = fk.sync(v["track"], fk.parse_srt(v["dialogue_srt"]))
+    assert track == v["expected"]["track"] and stats == v["expected"]["stats"]
+
+
+def test_sync_vectors_say_what_they_claim():
+    get = lambda name: json.loads((VEC / "sync" / f"{name}.json").read_text(encoding="utf-8"))["expected"]["stats"]
+    assert get("01-logo-shift-split-and-reworded")["hidden"] == [] and get("01-logo-shift-split-and-reworded")["anchored"] == 6
+    assert get("02-scene-added")["hidden"] == ["n-unanchored"]
+    assert get("03-pal-speedup")["speed"] == 0.959 and get("03-pal-speedup")["hidden"] == []
+    assert get("04-no-matches")["anchored"] == 0
 
 
 @pytest.mark.parametrize("vec", VECTORS, ids=lambda p: p.stem)
 def test_vector_is_valid(vec):
-    assert validate.check(json.loads(vec.read_text(encoding="utf-8"))) == []
+    assert validate.check_file(vec) == []
 
 
 @pytest.mark.parametrize("vec", VECTORS, ids=lambda p: p.stem)
@@ -23,7 +53,87 @@ def test_vector_renders_exactly(vec):
     assert factrack_render.to_srt(json.loads(vec.read_text(encoding="utf-8"))) == expected
 
 
-def test_all_tracks_valid():
-    files = sorted((ROOT / "tracks").rglob("*.json"))
-    bad = {str(f): p for f in files if (p := validate.check(json.loads(f.read_text(encoding="utf-8")), f))}
+def test_all_titles_valid():
+    dirs = validate.title_dirs(ROOT / "tracks")
+    bad = {str(d): p for d in dirs if (p := validate.check_title_dir(d))}
     assert not bad, bad
+
+
+# ---- picking notes ----
+
+def _note(nid, start_s, text="A note about this scene.", reviewed=True, origin="human", **extra):
+    n = {"id": nid, "start_ms": start_s * 1000, "duration_ms": 8000,
+         "anchor": {"text": "line", "cue_start_ms": start_s * 1000}, "lang": "en", "text": text,
+         "sources": [{"name": "S", "url": "https://example.org/x", "quote": "A passage long enough to count."}],
+         "origin": origin, "reviewed": reviewed}
+    n.update(extra)
+    return n
+
+
+BUNDLE = {
+    "format": "factrack-bundle/0.2", "title": "T", "ids": {"imdb": "tt0000001"}, "license": "CC-BY-SA-4.0",
+    "reference": {"runtime_ms": 7_200_000},
+    # master, best first
+    "official": ["b", "a", "c", "d"],
+    "notes": [
+        _note("a", 60), _note("b", 400), _note("c", 1000), _note("d", 1030),
+        _note("e", 3000, reviewed=False, origin="ai"),
+        _note("f", 5000, translations={"es": {"text": "Una nota.", "origin": "ai", "reviewed": False}}),
+    ],
+}
+
+
+def ids(track):
+    return [n["id"] for n in track["notes"]]
+
+
+def test_bundle_is_valid():
+    assert validate.schema_problems(BUNDLE) == []
+
+
+def test_levels_follow_master_rank_and_spacing():
+    # light: 12 min apart. b first; a (5m33s from b) too close; c (10 min from b) too close; d too close.
+    assert ids(fc.compile_track(BUNDLE, "official", "light")) == ["b"]
+    # medium: 5 min apart. b, a (340 s) ok, c ok (600 s from b), d too close to c
+    assert ids(fc.compile_track(BUNDLE, "official", "medium")) == ["a", "b", "c"]
+    # heavy: 20 s apart and no overlap: all four
+    assert ids(fc.compile_track(BUNDLE, "official", "heavy")) == ["a", "b", "c", "d"]
+
+
+def test_all_adds_community_notes_after_the_master():
+    assert ids(fc.compile_track(BUNDLE, "all", "heavy")) == ["a", "b", "c", "d", "e", "f"]
+    assert "e" not in ids(fc.compile_track(BUNDLE, "official", "heavy"))
+
+
+def test_languages():
+    es = fc.compile_track(BUNDLE, "all", "heavy", "es")
+    assert ids(es) == ["f"] and es["notes"][0]["text"] == "Una nota." and es["language"] == "es"
+    assert es["notes"][0]["translated_from"] == "en" and es["notes"][0]["reviewed"] is False
+    assert fc.languages(BUNDLE) == ["en", "es"]
+
+
+def test_compiled_track_is_valid_and_renders():
+    t = fc.compile_track(BUNDLE, "all", "heavy")
+    assert validate.check_file_obj(t) == []
+    assert factrack_render.to_srt(t).startswith("1\n00:01:00,000 --> ")
+
+
+def test_title_folder_and_build(tmp_path):
+    d = tmp_path / "tracks" / "movies" / "tt0000001"
+    (d / "notes").mkdir(parents=True)
+    title = {k: v for k, v in BUNDLE.items() if k != "notes"} | {"format": "factrack-title/0.2"}
+    (d / "title.json").write_text(json.dumps(title))
+    for n in BUNDLE["notes"]:
+        (d / "notes" / f"{n['id']}.json").write_text(json.dumps({"format": "factrack-note/0.2"} | n))
+    assert validate.check_title_dir(d) == []
+    idx = build.build(tmp_path / "tracks", tmp_path / "dist")
+    assert idx["titles"][0]["counts"]["official-medium.en"] == 3
+    assert (tmp_path / "dist/movies/tt0000001/official-medium.en.json").exists()
+    assert (tmp_path / "dist/movies/tt0000001/all-heavy.es.json").exists()
+    # a note named wrongly, and a master that names an unreviewed note
+    shutil.copy(d / "notes" / "a.json", d / "notes" / "zz.json")
+    title["official"].append("e")
+    (d / "title.json").write_text(json.dumps(title))
+    problems = validate.check_title_dir(d)
+    assert any("file name must be the note id" in p for p in problems)
+    assert any("e is in the official list but isn't reviewed" in p for p in problems)
