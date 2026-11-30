@@ -93,11 +93,19 @@ def main(argv: list[str]) -> int:
     if a.author:
         note["author"] = a.author
     path = d / "notes" / f"{nid}.json"
-    if path.exists():
-        print(f"{path} already exists. Pick another --id.", file=sys.stderr)
+    if path.exists() and a.id:
+        print(f"  ✗ A note called {nid} already exists for this title. Pick another --id.")
         return 1
+    n = 2
+    while path.exists():  # another note was made from similar words: number this one
+        nid = f"{nid[:48 - len(str(n)) - 1].rstrip('-')}-{n}" if n == 2 else f"{nid.rsplit('-', 1)[0]}-{n}"
+        path = d / "notes" / f"{nid}.json"
+        n += 1
+    note["id"] = nid
     path.write_text(json.dumps(note, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    problems = validate.check_file(path) + [p for p in validate.check_title_dir(d) if "official" not in p]
+    # This note's own problems, plus any title-wide ones (not other notes' problems, which aren't yours to fix).
+    problems = validate.check_file(path) + [p for p in validate.check_title_dir(d)
+                                            if "official" not in p and not p.startswith("notes/")]
     print(f"Wrote {path}")
     for p in problems:
         print("  ✗ " + p)

@@ -83,7 +83,35 @@ SYNC = {
     "02-scene-added": copy_lines(insert_at=6, insert_ms=45000),
     "03-pal-speedup": copy_lines(scale=0.96),
     "04-no-matches": [(s, e, "Bonjour tout le monde, ceci est une autre langue.") for s, e, _ in copy_lines(3000)],
+    # A copy missing its last scene: every other note agrees on one shift, but not a word of n11's scene is
+    # there, so n11 is hidden instead of borrowing that shift.
+    "07-last-scene-cut": copy_lines(12000)[:10],
 }
+
+
+# A short line said twice, 50 s apart, in a copy running 30 s late: the nearest "Zihuatanejo." to where the
+# second one is expected is really the first one. The neighbours disagree with it, so the match is dropped.
+REPEAT_LINES = [(40, "Hope is a good thing."), (100, "Zihuatanejo."), (150, "Zihuatanejo."),
+                (200, "A little place on the Pacific."), (260, "Get busy living.")]
+
+
+def repeat_case():
+    notes = [note(f"r{k}", t, f"Note {k}", anchor={"text": text, "cue_start_ms": t * 1000})
+             for k, (t, text) in enumerate(REPEAT_LINES) if k != 1]
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=263200), "all", "heavy")
+    lines = [((t + 30) * 1000, (t + 30) * 1000 + 3200, text) for t, text in REPEAT_LINES]
+    return track, srt(lines)
+
+
+def drift_case():
+    """Subtitles timed by a different hand drift a few seconds, unevenly (as in a real YIFY release). Every match
+    is right and must be kept: drift is not a wrong line."""
+    drift = [400, 200, -400, -1900, -4800, -3200, -5700, -6000, -5400, -5500, -6300, -6200]
+    notes = [note(f"d{k:02}", t * 10, f"Drift note {k}", anchor={"text": text, "cue_start_ms": t * 10000})
+             for k, (t, text) in enumerate(LINES)]
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=5_300_000), "all", "heavy")
+    lines = [(t * 10000 + d, t * 10000 + d + 3200, text) for (t, text), d in zip(LINES, drift)]
+    return track, srt(lines)
 
 
 def main():
@@ -99,6 +127,12 @@ def main():
         dialogue = srt(lines)
         fitted, stats = fk.sync(track, fk.parse_srt(dialogue))
         (vdir / "sync").mkdir(parents=True, exist_ok=True)
+        (vdir / "sync" / f"{name}.json").write_text(json.dumps(
+            {"track": track, "dialogue_srt": dialogue, "expected": {"track": fitted, "stats": stats}},
+            indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(name, stats, [(n["id"], n["start_ms"], n["sync"]["method"]) for n in fitted["notes"]])
+    for name, (track, dialogue) in {"05-repeated-line": repeat_case(), "06-uneven-drift": drift_case()}.items():
+        fitted, stats = fk.sync(track, fk.parse_srt(dialogue))
         (vdir / "sync" / f"{name}.json").write_text(json.dumps(
             {"track": track, "dialogue_srt": dialogue, "expected": {"track": fitted, "stats": stats}},
             indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

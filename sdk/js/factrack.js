@@ -14,6 +14,9 @@
 export const DIST = "https://raw.githubusercontent.com/cmgfender/factrack/dist";
 export const LEVELS = { light: 12 * 60000, medium: 5 * 60000, heavy: 20000 };
 export const SETS = ["official", "all"];
+// Where notes come from. community: the shared repository. server: your own factrack-server only.
+// both: your server, which adds the community notes fitted to its copy; the community if the server has none.
+export const SOURCES = ["community", "server", "both"];
 const TITLE_FIELDS = ["title", "ids", "episode", "reference", "license"];
 const cmpStr = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
 const clone = o => JSON.parse(JSON.stringify(o));
@@ -39,14 +42,30 @@ export async function fetchIndex({ base = DIST, fetch } = {}) {
   return (await getJson(`${base}/index.json`, fetch)) || { titles: [] };
 }
 
-/** The title, its official master and every note; null if nobody has written notes for it yet. */
-export async function fetchBundle(imdb, { season, episode, base = DIST, fetch } = {}) {
-  return getJson(`${base}/${titlePath(imdb, { season, episode })}/bundle.json`, fetch);
+async function fromSource(source, server, serverPath, communityUrl, fetchImpl) {
+  if (!SOURCES.includes(source)) throw new Error(`source must be one of ${SOURCES}`);
+  if (source === "community") return getJson(communityUrl, fetchImpl);
+  if (!server) throw new Error(`source "${source}" needs server, the address of your factrack-server`);
+  const sep = serverPath.includes("?") ? "&" : "?";
+  let found = null;
+  try {
+    found = await getJson(`${server.replace(/\/+$/, "")}/api/v1/tracks/${serverPath}${sep}source=${source}`, fetchImpl);
+  } catch (e) {
+    if (source === "server") throw e;  // with both, a server that's down falls back to the community
+  }
+  if (found !== null || source === "server") return found;
+  return getJson(communityUrl, fetchImpl);
 }
 
-/** A prebuilt, ready-to-play track: one GET, nothing to compute. */
-export async function fetchTrack(imdb, { season, episode, set = "official", level = "medium", lang = "en", base = DIST, fetch } = {}) {
-  return getJson(`${base}/${titlePath(imdb, { season, episode })}/${set}-${level}.${lang}.json`, fetch);
+/** The title, its official master and every note; null if nobody has written notes for it yet. */
+export async function fetchBundle(imdb, { season, episode, base = DIST, source = "community", server, fetch } = {}) {
+  const path = titlePath(imdb, { season, episode });
+  return fromSource(source, server, `${path}/bundle`, `${base}/${path}/bundle.json`, fetch);
+}
+
+export async function fetchTrack(imdb, { season, episode, set = "official", level = "medium", lang = "en", base = DIST, source = "community", server, fetch } = {}) {
+  const path = titlePath(imdb, { season, episode });
+  return fromSource(source, server, `${path}?set=${set}&level=${level}&lang=${lang}`, `${base}/${path}/${set}-${level}.${lang}.json`, fetch);
 }
 
 // ------------------------------------------------------------ picking notes
@@ -111,8 +130,8 @@ export function notesAt(track, ms) {
 
 // ------------------------------------------------------------ matching dialogue lines
 
-const FOLD_FROM = "àáâãäåçèéêëìíîïñòóôõöùúûüýÿāăąćĉċčďēĕėęěĝğġģĥĩīĭįĵķĺļľŀńņňŉōŏőŕŗřśŝşšţťũūŭůűųŵŷźżžſơưǎǐǒǔǖǘǚǜǟǡǧǩǫǭǰǵǹǻȁȃȅȇȉȋȍȏȑȓȕȗșțȟȧȩȫȭȯȱȳ";
-const FOLD_TO = "aaaaaaceeeeiiiinooooouuuuyyaaaccccdeeeeegggghiiiijkllllnnnnooorrrssssttuuuuuuwyzzzsouaiouuuuuaagkoojgnaaaeeiioorruusthaeooooy";
+const FOLD_FROM = "ςàáâãäåçèéêëìíîïñòóôõöùúûüýÿāăąćĉċčďēĕėęěĝğġģĥĩīĭįĵķĺļľŀńņňŉōŏőŕŗřśŝşšţťũūŭůűųŵŷźżžſơưǎǐǒǔǖǘǚǜǟǡǧǩǫǭǰǵǹǻȁȃȅȇȉȋȍȏȑȓȕȗșțȟȧȩȫȭȯȱȳ";
+const FOLD_TO = "σaaaaaaceeeeiiiinooooouuuuyyaaaccccdeeeeegggghiiiijkllllnnnnooorrrssssttuuuuuuwyzzzsouaiouuuuuaagkoojgnaaaeeiioorruusthaeooooy";
 const FOLD = new Map([...FOLD_FROM].map((c, i) => [c, FOLD_TO[i]]));
 const ALNUM = /[\p{L}\p{N}]/u;
 
@@ -144,7 +163,7 @@ export function similar(a, b) {
 
 // ------------------------------------------------------------ fitting to a copy
 
-const AGREE_MS = 1500, WINDOW_MS = 15 * 60000, JOIN_GAP_MS = 1500;
+const AGREE_MS = 1500, WINDOW_MS = 15 * 60000, JOIN_GAP_MS = 1500, WRONG_LINE_MS = 10000;
 export const SPEEDS = [1.0, 24000 / 25025, 25025 / 24000];
 
 function candidates(cues) {
@@ -156,16 +175,16 @@ function candidates(cues) {
   return [singles, pairs];
 }
 
+// Where this copy says `text` within 15 minutes of `expected`: [start] for exactly one place, [] for none or
+// several (a repeated line like "Zihuatanejo." can't pin a moment). Single cues first, then joined pairs.
 function match(text, expected, groups) {
   for (const group of groups) {
-    let best = null;
-    for (const [start, line] of group) {
-      if (Math.abs(start - expected) <= WINDOW_MS && (best === null || Math.abs(start - expected) < Math.abs(best - expected))
-          && similar(text, line)) best = start;
-    }
-    if (best !== null) return best;
+    const hits = new Set();
+    for (const [start, line] of group) if (Math.abs(start - expected) <= WINDOW_MS && similar(text, line)) hits.add(start);
+    if (hits.size === 1) return [...hits];  // found once: a match
+    if (hits.size) return null;             // found several times: ambiguous
   }
-  return null;
+  return [];                                // not found at all
 }
 
 function anchors(note) {
@@ -185,11 +204,16 @@ export function sync(track, cues) {
   const notes = out.notes.slice().sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
   const groups = candidates(cues);
   const found = new Map();
+  const absent = new Set();  // notes with near lines, none of which this copy has: their scene was cut
   notes.forEach((n, i) => {
-    for (const [text, refMs] of anchors(n)) {
+    const lines = anchors(n);
+    let none = 0;
+    for (const [text, refMs] of lines) {
       const at = match(text, refMs, groups);
-      if (at !== null) { found.set(i, [refMs, at]); break; }
+      if (at && at.length) { found.set(i, [refMs, at[0]]); break; }
+      if (at) none++;
     }
+    if (lines.length > 1 && none === lines.length) absent.add(i);
   });
   const idx = [...found.keys()].sort((a, b) => a - b);
   let speed = 1.0;
@@ -209,16 +233,26 @@ export function sync(track, cues) {
     const ratio = ref && cues.length ? cues[cues.length - 1].end_ms / ref : 1.0;
     speed = SPEEDS.find(sp => Math.abs(ratio - sp) <= 0.01) ?? 1.0;
   }
-  const offsets = new Map(idx.map(i => [i, found.get(i)[1] - Math.trunc(found.get(i)[0] * speed)]));
+  const all = new Map(idx.map(i => [i, found.get(i)[1] - Math.trunc(found.get(i)[0] * speed)]));
+  // A match that disagrees with both neighbours, while they agree with each other, found the wrong copy of a
+  // repeated line: drop it, and the note borrows its neighbours' shift instead.
+  const wrong = new Set();
+  for (let k = 1; k + 1 < idx.length; k++) {
+    const p = all.get(idx[k - 1]), o = all.get(idx[k]), q = all.get(idx[k + 1]);
+    if (Math.abs(p - q) <= AGREE_MS && Math.abs(o - p) > WRONG_LINE_MS && Math.abs(o - q) > WRONG_LINE_MS) wrong.add(idx[k]);
+  }
+  const offsets = new Map([...all].filter(([i]) => !wrong.has(i)));
   const vals = [...offsets.values()];
   const uniform = vals.length > 0 && Math.max(...vals) - Math.min(...vals) <= AGREE_MS;
   const kept = [], hidden = [];
   notes.forEach((n, i) => {
     let shift, method;
     if (offsets.has(i)) { shift = offsets.get(i); method = "anchor"; }
-    else if (idx.length) {
-      const before = idx.filter(j => j < i).pop();
-      const after = idx.find(j => j > i);
+    else if (offsets.size && absent.has(i)) { hidden.push(n.id); return; }  // the scenes around it, not a word of it
+    else if (offsets.size) {
+      const keys = [...offsets.keys()];
+      const before = keys.filter(j => j < i).pop();
+      const after = keys.find(j => j > i);
       const sides = [before, after].filter(j => j !== undefined).map(j => offsets.get(j));
       if (sides.length === 2 && Math.abs(sides[0] - sides[1]) <= AGREE_MS) shift = Math.floor((sides[0] + sides[1]) / 2);
       else if (sides.length === 1 && uniform) shift = sides[0];
@@ -331,7 +365,7 @@ export function toSrt(track, { prefix = DEFAULT_PREFIX, top = false } = {}) {
 /** One track with the copy's dialogue (from parseSrt) and the trivia together, never overlapping. */
 export function toCombinedSrt(track, dialogue, { prefix = DEFAULT_PREFIX, italic = true } = {}) {
   const events = notePages(track, prefix).map(([s, e, lines]) => [s, e, "t", lines]);
-  for (const c of dialogue) if (c.end_ms > c.start_ms) events.push([c.start_ms, c.end_ms, "d", c.lines || [c.text]]);
+  for (const c of dialogue) if (c.end_ms > c.start_ms) events.push([c.start_ms, c.end_ms, "d", c.lines && c.lines.length ? c.lines : [c.text]]);
   const cuts = [...new Set(events.flatMap(([s, e]) => [s, e]))].sort((a, b) => a - b);
   const slices = [];
   for (let k = 0; k + 1 < cuts.length; k++) {
