@@ -14,7 +14,8 @@ concurrency:
   cancel-in-progress: true
 jobs:
   make-pr:
-    if: contains(github.event.issue.labels.*.name, 'note')
+    # Only open issues: editing one that's already closed (its PR merged) mustn't make a second PR.
+    if: contains(github.event.issue.labels.*.name, 'note') && github.event.issue.state == 'open'
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
