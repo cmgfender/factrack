@@ -2,6 +2,10 @@
 
 Timed movie trivia for any player. No dependencies; browsers, Node 18+, Deno, Bun, React Native. Types included.
 
+```sh
+npm install factrack
+```
+
 ```js
 import * as factrack from "factrack";   // or copy factrack.js into your project
 

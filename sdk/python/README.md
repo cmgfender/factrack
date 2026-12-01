@@ -2,6 +2,10 @@
 
 Timed movie trivia for Python apps and scripts. Standard library only; one file you can also copy.
 
+```sh
+pip install factrack-client
+```
+
 ```python
 import factrack_client as fk
 

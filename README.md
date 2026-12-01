@@ -126,7 +126,9 @@ track = fk.compile_track(fk.fetch_bundle("tt0111161"), level="light")
 fk.notes_at(track, position_ms)
 ```
 
-All three are dependency-free (Dart uses `package:http`), single files you can also copy straight into a project, and
+Install with `npm install factrack`, `pip install factrack-client` or `dart pub add factrack` (published from
+version 0.2.0, see [releasing](docs/RELEASING.md)). All three are dependency-free (Dart uses `package:http`), single
+files you can also copy straight into a project, and
 they're tested against the same [vectors](tests/vectors/) on every change, so they never disagree.
 
 ### 3. No app changes at all: subtitles

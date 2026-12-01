@@ -2,6 +2,10 @@
 
 Timed movie trivia for Flutter players such as Plezy. One file, `lib/factrack.dart`; depends only on `package:http`.
 
+```sh
+dart pub add factrack   # or: flutter pub add factrack
+```
+
 ```dart
 import 'package:factrack/factrack.dart' as factrack;
 
