@@ -662,10 +662,12 @@ Things this version deliberately leaves to implementations, and may cover later:
 | `spoiler` | `Yes, it gives away something later`, only when `spoiler` is `true` (otherwise left out) |
 
 To share many notes at once, the repository also offers an "Add several notes" form
-(`.github/ISSUE_TEMPLATE/notes.yml`, label `note`) with `imdb`, `film`, `episode`, `lang` and a `notes` field
+(`.github/ISSUE_TEMPLATE/notes.yml`, label `note`) with `imdb`, `film`, `episode`, `runtime` (`H:MM:SS[.mmm]`, the
+running time of the copy the times come from), `release`, `lang` and a `notes` field
 holding a JSON list. Each item has `time` (`H:MM:SS`), `line`, `text`, `category`, `spoiler`, `origin` (`ai` or
 `human`), an optional `lang`, and `source` (`name`, `url`, `quote`). The workflow adds all of them or none, and skips
-notes whose text the repository already has.
+notes whose text the repository already has. A title's `reference.runtime_ms` and `reference.release` are taken
+from the first submission that gives them and never changed by later ones.
 
 `contribute.json` pins this for the reference libraries.
 

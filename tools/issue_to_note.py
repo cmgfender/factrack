@@ -20,7 +20,8 @@ FIELDS = {"IMDb ID": "imdb", "Title": "title", "Season and episode (TV only)": "
           "Subtitle line at that moment": "line", "The note": "text", "Source name": "source",
           "Link to the exact version you read": "url", "The sentence that proves it": "quote",
           "Kind of fact": "category", "Language you wrote it in": "lang", "Who wrote the words": "origin",
-          "Spoiler": "spoiler", "Notes": "notes"}
+          "Spoiler": "spoiler", "Notes": "notes", "Running time of your copy": "runtime",
+          "Which release": "release"}
 
 
 def parse_form(body: str) -> dict[str, str]:
@@ -63,6 +64,11 @@ def _common(f: dict[str, str], issue: dict) -> tuple[list[str], str | None]:
         args += ["--season", ep.group(1), "--episode", ep.group(2)]
     if f.get("title"):
         args += ["--title", f["title"].strip()]
+    rt = (f.get("runtime") or "").strip()
+    if re.fullmatch(r"\d{1,2}:\d{2}:\d{2}(\.\d{1,3})?|\d+", rt):
+        args += ["--runtime", rt if ":" in rt else f"0:00:{int(rt) / 1000:.3f}"]
+    if (f.get("release") or "").strip():
+        args += ["--release", " ".join(f["release"].split())[:80]]
     return args, None
 
 
