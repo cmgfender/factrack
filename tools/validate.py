@@ -59,6 +59,9 @@ def schema_problems(obj: dict) -> list[str]:
     return out
 
 
+MAX_QUOTE = 400  # quotes are published with the note: keep them to what proves it
+
+
 def note_problems(n: dict, runtime: int | None = None) -> list[str]:
     """Rules a schema can't express, for one note."""
     out, nid = [], n.get("id")
@@ -74,7 +77,13 @@ def note_problems(n: dict, runtime: int | None = None) -> list[str]:
             out.append(f"note {nid} ({lang}): too fast to read ({width} characters in {dur / 1000:g} s; "
                        f"allow at least {need:g} s)")
     for s in n.get("sources") or []:
-        if isinstance(s, dict) and copied_from(texts[0][1], str(s.get("quote", ""))):
+        if not isinstance(s, dict):
+            continue
+        if len(str(s.get("quote", ""))) > MAX_QUOTE:
+            out.append(f"note {nid}: the proof quote is longer than {MAX_QUOTE} characters; quote only the sentence or two that proves it")
+        if s.get("url") and not re.match(r"https?://", str(s["url"])):
+            out.append(f"note {nid}: a source link must start with https:// or http://")
+        if copied_from(texts[0][1], str(s.get("quote", ""))):
             out.append(f"note {nid}: reword it; it copies the source sentence. Write the fact in your own words (never copy IMDb or other trivia text)")
     if (n.get("translations") or {}).get(n.get("lang", "en")):
         out.append(f"note {nid}: a translation can't be in the note's own language")
