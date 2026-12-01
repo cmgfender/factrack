@@ -429,8 +429,15 @@ nothing.
   `notes` and `official` empty, and `reference.runtime_ms` set to the end of the last cue; merge every bundle into it,
   in order. If the result has no notes, it is a copy of the first bundle.
 
-The first bundle to have a note id wins, and each source's ranking follows the ones before it. A **server** merges its
-own saved bundle first (unchanged), then each repository.
+The first bundle to have a note id wins, and each source's ranking follows the ones before it.
+
+A **server** keeps its own layer apart from the repositories and never copies repository notes into it. The layer
+holds notes written on the server and the server's edits of repository notes, saved under the repository note's id,
+plus a list of repository note ids the server hides. To serve a title with `source` `both`, a server merges its
+layer first (so its edits win), then each repository; removes hidden ids from `notes` and `official`; and then
+SHOULD rank repository notes ahead of its own: `official` lists the ids that some repository has, in merged order,
+then the rest. A server MAY also drop an own note (not an edit) that states the same fact as a repository note. With
+`source` `server` it serves the layer alone, and with `community` the repositories alone.
 
 ## 8. Subtitles
 
@@ -652,6 +659,13 @@ Things this version deliberately leaves to implementations, and may cover later:
 | `text`, `category`, `lang` | The note's (`other` and the track's language when absent) |
 | `source`, `url`, `quote` | The first proof's |
 | `origin` | `An AI, and I checked it against the proof` for `ai`, else `Me` |
+| `spoiler` | `Yes, it gives away something later`, only when `spoiler` is `true` (otherwise left out) |
+
+To share many notes at once, the repository also offers an "Add several notes" form
+(`.github/ISSUE_TEMPLATE/notes.yml`, label `note`) with `imdb`, `film`, `episode`, `lang` and a `notes` field
+holding a JSON list. Each item has `time` (`H:MM:SS`), `line`, `text`, `category`, `spoiler`, `origin` (`ai` or
+`human`), an optional `lang`, and `source` (`name`, `url`, `quote`). The workflow adds all of them or none, and skips
+notes whose text the repository already has.
 
 `contribute.json` pins this for the reference libraries.
 

@@ -88,6 +88,7 @@ Future<Json> fetchIndex({String base = dist, http.Client? client}) async =>
     (await _getJson('$base/index.json', client) as Json?) ?? {'titles': []};
 
 const _aiOriginAnswer = 'An AI, and I checked it against the proof';
+const _spoilerAnswer = 'Yes, it gives away something later';
 String _pad2(int n) => n.toString().padLeft(2, '0');
 
 /// The fields of the community's "Add a trivia note" form, filled in from a note (see [contributeUrl]).
@@ -113,6 +114,7 @@ List<MapEntry<String, String>> contributeParams(Json note, Json title) {
     MapEntry('category', (note['category'] ?? 'other') as String),
     MapEntry('lang', (note['lang'] ?? title['language'] ?? 'en') as String),
     MapEntry('origin', note['origin'] == 'ai' ? _aiOriginAnswer : 'Me'),
+    if (note['spoiler'] == true) const MapEntry('spoiler', _spoilerAnswer),
   ];
 }
 

@@ -1,6 +1,5 @@
 """The issue forms: one note, or several pasted as JSON (what factrack-server's Share my notes fills in)."""
 import json
-import os
 import sys
 from pathlib import Path
 

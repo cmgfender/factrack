@@ -162,7 +162,7 @@ fitted to a Plex item: `GET /api/v1/plex/{ratingKey}/notes?level=light`.
 One note is one small file, so adding one never conflicts with anyone else's.
 
 - **No git:** [Add a trivia note](../../issues/new?template=note.yml). Fill in the form; a bot checks it and opens the pull request for you.
-- **From factrack-server:** every note on a title's page has a **Share** button that opens that form already filled in.
+- **From factrack-server:** every note on a title's page has a **Share** button that opens that form already filled in, and **Share my notes** sends all of yours at once through the [Add several notes](../../issues/new?template=notes.yml) form.
 - **With git:** `python tools/new_note.py tt0111161 --at 25:40 --line "..." --text "..." --source "..." --url "..." --quote "..."`, then open a pull request.
 
 Every note needs proof: a link to the exact page version and the sentence that supports it, copied word for word.
