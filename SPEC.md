@@ -253,7 +253,8 @@ some note has text in, sorted.
 | `official` | The notes named in `official`, in that order. If this leaves no notes, use the `all` set instead and record `all` in `selection.set` |
 | `all` | The `official` candidates, then every other note sorted by: reviewed first, then `human` before `ai`, then `start_ms`, then `id` |
 
-**Levels** set the least time between the starts of two picked notes:
+**Levels** are a volume setting: they decide how many notes show, never which kinds (that is categories, 3.3). A
+level sets the least time between the starts of two picked notes:
 
 | Level | Gap |
 | --- | --- |
