@@ -15,7 +15,7 @@ and you can start small and go deeper later without changing anything you've bui
 | --- | --- | --- |
 | **Nothing** | No code. factrack-server writes a subtitle track next to every video | Notes as a subtitle option in Plex, Infuse, Plezy and any player |
 | **Bare minimum** | One GET of a ready-made file, show `text` between `start_ms` and its end ([1](#1-one-url-no-code-to-speak-of)) | The community's best notes at one level |
-| **A library** | `fetchBundle`, `compileTrack`, `NoteTimeline` ([2](#2-a-library-let-viewers-choose-and-fit-notes-to-their-exact-copy)) | Light, Medium or Heavy, a language, kinds of notes, all on their own settings screen |
+| **A library** | `fetchBundle`, `compileTrack`, `NoteTimeline` ([2](#2-a-library-let-viewers-choose-and-fit-notes-to-their-exact-copy)) | How many notes (Light, Medium or Heavy), a language and which kinds of notes, each its own setting |
 | **Fitted** | Add `sync` with the copy's own subtitles | Notes that land on the right line in any cut, rip or PAL copy, or stay hidden |
 | **Deep** | Everything below, as much as you want | Their own server's notes, several note repositories, a "Share this note" button or QR code, dialogue + trivia subtitles, your own UI |
 
@@ -27,7 +27,7 @@ and you can start small and go deeper later without changing anything you've bui
 | Which community | The main repository, a fork, a mirror, or your own | `base` (files URL), `repo` (for contribute links) |
 | More repositories | Any number, read after the first, merged and fitted | `extra` (`"owner/name"` or a files URL), plus `cues` to fit them |
 | Which notes | `official` (checked and ranked) or `all` | `set` |
-| How many | `light`, `medium`, `heavy` | `level` |
+| How many (volume) | `light`, `medium`, `heavy`: how many notes show, not which kinds | `level` |
 | Language | `en` and any translation | `lang` |
 | Kinds of notes | 16 categories in groups: trivia, goofs, details, other | `categories` |
 | Spoilers | Shown, or left out for first-time viewers | `spoilers` |
