@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factrack player example</title>
+<style>
+  body { font: 16px system-ui, sans-serif; margin: 0 auto; max-width: 900px; padding: 16px; color: #161a22; background: #f6f7f9; }
+  label { display: block; font-size: 13px; color: #555; margin: 10px 0 3px; }
+  input, select { font: inherit; padding: 6px 8px; width: 100%; box-sizing: border-box; }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0 12px; }
+  .stage { position: relative; background: #000; aspect-ratio: 16/9; margin-top: 16px; border-radius: 8px; overflow: hidden; }
+  video { width: 100%; height: 100%; }
+  .note { position: absolute; top: 12px; right: 12px; max-width: 45%; background: rgba(0,0,0,.75); color: #fff;
+    padding: 10px 14px; border-radius: 8px; font-size: 15px; line-height: 1.35; }
+  .note[hidden] { display: none; }
+  #status { margin-top: 10px; color: #555; }
+</style>
+</head>
+<body>
+<h1>Factrack player example</h1>
+<p>Pick a video and the film it is. Notes pop up in the corner at the right moments. This page is the whole
+  integration: read the script at the bottom.</p>
+<div class="row">
+  <div><label for="imdb">IMDb id of the film</label><input id="imdb" value="tt0111161"></div>
+  <div><label for="level">How many notes</label><select id="level">
+    <option value="light">Light</option><option value="medium" selected>Medium</option><option value="heavy">Heavy</option></select></div>
+  <div><label for="server">Your factrack-server (optional)</label><input id="server" placeholder="http://nas:8642"></div>
+</div>
+<div class="row">
+  <div><label for="video">Video file</label><input id="video" type="file" accept="video/*"></div>
+  <div><label for="subs">Its subtitles, .srt or .vtt (optional: lines notes up with your exact copy)</label><input id="subs" type="file" accept=".srt,.vtt"></div>
+</div>
+<div class="stage"><video id="player" controls></video><div class="note" id="note" hidden></div></div>
+<div id="status"></div>
+
+<script type="module">
+// Copy sdk/js/factrack.js next to your page, or use: https://cdn.jsdelivr.net/gh/cmgfender/factrack@main/sdk/js/factrack.js
+import * as factrack from "../../sdk/js/factrack.js";
+
+const $ = id => document.getElementById(id);
+let track = null, cues = null;
+
+async function load() {
+  const server = $("server").value.trim();
+  $("status").textContent = "Loading notes…";
+  try {
+    // No server: notes come straight from the community. With one: the viewer's server plus the community.
+    track = await factrack.fetchTrack($("imdb").value.trim(), {
+      level: $("level").value,
+      ...(server ? { source: "both", server } : {}),
+      ...(cues ? { cues } : {}),
+    });
+    $("status").textContent = track ? `${track.notes.length} notes ready.` : "Nobody has written notes for this film yet.";
+  } catch (e) { $("status").textContent = "Couldn't load notes: " + e.message; }
+}
+
+// The only thing a player has to do: on every time update, show the note for this moment (or none).
+$("player").ontimeupdate = () => {
+  const note = track && factrack.notesAt(track, $("player").currentTime * 1000)[0];
+  $("note").hidden = !note;
+  if (note) $("note").textContent = note.text;
+};
+
+$("video").onchange = e => { const f = e.target.files[0]; if (f) $("player").src = URL.createObjectURL(f); };
+$("subs").onchange = async e => { const f = e.target.files[0]; cues = f ? factrack.parseSrt(await f.text()) : null; load(); };
+for (const id of ["imdb", "level", "server"]) $(id).onchange = load;
+load();
+</script>
+</body>
+</html>

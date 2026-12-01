@@ -34,6 +34,8 @@ jobs:
       - name: Package builds
         run: npm pack --dry-run
         working-directory: sdk/js
+      - name: README quick start runs against the live community files
+        run: node examples/quickstart.mjs
 
   dart:
     name: Dart library matches the spec
