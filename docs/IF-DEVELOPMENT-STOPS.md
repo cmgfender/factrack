@@ -18,7 +18,7 @@ is for whoever wants to keep it going: a user, a fork, or a group that picks it 
 | What happened | What to do |
 | --- | --- |
 | The AI model was retired | Pick another model in the server's Settings. Any OpenAI-compatible or local (Ollama) model works too, or turn AI off and use community notes only. |
-| This repository was deleted or archived | Use a fork. In the server: Settings > Trivia sources > Community repository, enter the fork's `owner/name`. In the libraries, pass `base=` (files URL) and `repo=` (where shared notes go). |
+| This repository was deleted or archived | Use a fork. In the server: Settings > Advanced settings > Community notes > Community repository, enter the fork's `owner/name`. In the libraries, pass `base=` (files URL) and `repo=` (where shared notes go). |
 | GitHub stops serving raw files | Build the files yourself (below) and host the folder anywhere that serves static files. Point the server's Community tracks URL, or the libraries' `base`, at it. |
 | Nobody reviews pull requests | Fork, review and merge there, and point readers at the fork. The server can read several repositories at once, so you can add yours next to the original. |
 | The server image won't pull | Build it from source: `docker build -t factrack-server .` in a copy of factrack-server. |

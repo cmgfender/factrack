@@ -6,6 +6,38 @@ Open, community-made trivia for movies and TV: short, sourced notes that pop up 
 like AMC's Story Notes or Pop-Up Video. Every note carries its proof. Any app can show them, in as little or as much
 detail as its viewers want.
 
+## Quick start: notes in your player in 5 minutes
+
+Copy [`sdk/js/factrack.js`](sdk/js/factrack.js) into your project (one file, no dependencies), then:
+
+```js
+import * as factrack from "./factrack.js";
+
+const track = await factrack.fetchTrack("tt0111161");          // the film's IMDb id
+video.ontimeupdate = () => {
+  const note = factrack.notesAt(track, video.currentTime * 1000)[0];
+  popup.textContent = note ? note.text : "";                   // show it however you like
+};
+```
+
+That's the whole integration. No server, no account, no key: notes come from the community repository.
+
+**If your viewer runs [factrack-server](https://github.com/cmgfender/factrack-server)**, add its address and nothing
+else changes. You get their own notes plus the community's, and if their server is down, the community's alone:
+
+```js
+const track = await factrack.fetchTrack("tt0111161", { source: "both", server: "http://nas:8642" });
+```
+
+Try both now:
+- `node examples/quickstart.mjs` prints the notes for a few moments of a film.
+- [`examples/web/index.html`](examples/web/index.html) is a complete player page (serve the repository folder,
+  e.g. `python3 -m http.server`, and open `/examples/web/`). Pick a video, and notes pop up in the corner. It has a box
+  for a factrack-server address and one for the video's subtitles, which lines notes up with that exact copy.
+
+Python and Dart work the same way ([below](#2-a-library-let-viewers-choose-and-fit-notes-to-their-exact-copy)).
+Everything else in this section is optional.
+
 ## Show Factrack in your app
 
 Pick the depth that fits, from one URL to a full integration. Every way gives the same notes at the same moments,
@@ -75,7 +107,7 @@ it for any other language.
 
 **A different community.** The main repository is only the default. A fork, or a group running its own, is one
 option away: pass `base: "https://raw.githubusercontent.com/{owner}/{repo}/dist"` to the fetch functions and
-`repo: "{owner}/{repo}"` to `contributeUrl`. factrack-server has the same choice under Settings › Trivia sources.
+`repo: "{owner}/{repo}"` to `contributeUrl`. factrack-server has the same choice under Settings › Advanced settings › Community notes.
 
 **Several repositories, no server needed.** Pass `extra` to read more after the first. Each adds the notes the ones
 before it don't have, and with `cues` (the copy's dialogue) notes timed on another copy are fitted and added too:
