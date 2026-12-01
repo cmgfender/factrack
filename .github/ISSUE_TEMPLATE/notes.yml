@@ -1,0 +1,38 @@
+name: Add several notes
+description: Many notes for one movie or episode at once, as JSON. factrack-server's "Share my notes" fills this in for you.
+title: "Notes: "
+labels: ["note"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If factrack-server sent you here, everything is filled in: check it and press **Submit**. A bot checks every note, then opens one pull request with all of them, or tells you here which ones need fixing (nothing is added until they all pass).
+        Each note needs a time and the subtitle line spoken then, your own words, and a source with the sentence that proves it.
+        **Never copy trivia word for word from IMDb or another trivia site.** [Why](../blob/main/CONTRIBUTING.md#sources-and-why-you-cant-copy-trivia)
+  - type: input
+    id: imdb
+    attributes: { label: IMDb ID, description: "From the IMDb address, e.g. tt0111161. For TV, the show's ID.", placeholder: tt0111161 }
+    validations: { required: true }
+  - type: input
+    id: film
+    attributes: { label: Title, description: "Only needed if these are the first notes for the title.", placeholder: The Shawshank Redemption }
+  - type: input
+    id: episode
+    attributes: { label: Season and episode (TV only), placeholder: "S01E02" }
+  - type: input
+    id: lang
+    attributes: { label: Language you wrote it in, description: "For notes that don't say their own language.", placeholder: en }
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: 'A JSON list. Each note: {"time": "0:25:40", "line": "subtitle line", "text": "your words", "category": "production", "spoiler": false, "origin": "human" or "ai", "source": {"name": "...", "url": "...", "quote": "..."}}'
+      render: json
+    validations: { required: true }
+  - type: checkboxes
+    id: own-words
+    attributes:
+      label: Fresh words
+      options:
+        - label: These notes aren't copied from IMDb or any other trivia site, any written by an AI were checked against their proof, and I'm happy to share them under CC-BY-SA 4.0.
+          required: true
