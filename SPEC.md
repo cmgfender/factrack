@@ -520,8 +520,9 @@ title, the repositories). Several repositories merge as in 7, in the order the v
 **default**: new notes are contributed there (Appendix A).
 
 Either way, the app fits what it gets to the copy being played with that copy's own dialogue (6), on the device. So
-an app works the same with or without a server: a server changes where notes come from, never how they're fitted,
-and no dialogue leaves the device. The reference libraries do both in one call (fetch with the copy's cues), or as
+an app works the same with or without a server: a server changes where notes come from, never how they're fitted.
+An app that would rather not fit notes itself can send the dialogue to a server's fit endpoint (10) instead, and
+gets the same result. The reference libraries do both in one call (fetch with the copy's cues), or as
 a session fed while the copy plays (6.5).
 
 ## 10. Server API
