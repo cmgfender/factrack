@@ -40,6 +40,8 @@ don't allow that: their trivia text belongs to them.
   shown only to reviewers to check the fact; your note is what gets shared.
 - **Better still, find the fact somewhere reusable.** IMDb trivia is often unsourced. Where it's possible, back it
   with Wikipedia, an interview, a commentary track or a book, and link that instead of (or as well as) IMDb.
+- **Keep proof quotes short.** Quote only the sentence or two that proves the fact, never whole paragraphs,
+  especially from news sites and reviews.
 - **No bulk imports.** Don't add notes for a whole film from one trivia page. One person, one fact, one note.
 - **AI-written notes are held to the same rule.** factrack-server and other tools may use any source to write notes
   privately, but a note shared here must still be in fresh words with its proof attached.

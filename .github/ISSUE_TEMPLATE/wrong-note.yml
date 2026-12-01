@@ -1,0 +1,33 @@
+name: Report a wrong note
+description: A note is false, at the wrong moment, a spoiler without the flag, or copied from somewhere. A maintainer fixes it.
+title: "Wrong note: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. Every note should be true, at the right moment and backed by its proof, so reports like this matter.
+        The note's id is in its file name (`tracks/movies/{imdb}/notes/{id}.json`); if you don't know it, its words are enough.
+  - type: input
+    id: imdb
+    attributes: { label: IMDb ID, placeholder: tt0111161 }
+    validations: { required: true }
+  - type: textarea
+    id: note
+    attributes: { label: The note, description: "Its id, or its words as you saw them." }
+    validations: { required: true }
+  - type: dropdown
+    id: what
+    attributes:
+      label: What's wrong
+      options:
+        - It isn't true, or the proof doesn't say it
+        - It shows at the wrong moment
+        - It gives something away without the spoiler flag
+        - It's copied from IMDb or another site
+        - It repeats another note
+        - Something else
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes: { label: Details, description: "What's right instead, the correct moment (e.g. 36:18) or a link that shows it." }

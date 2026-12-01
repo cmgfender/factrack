@@ -84,15 +84,54 @@ def _flat(v) -> str:
     return " ".join(str(v or "").split())
 
 
-def _already_there(d: Path, text: str) -> bool:
-    """True when a note with exactly these words is already in the repo (shared before, or twice in one issue)."""
-    for p in (d / "notes").glob("*.json"):
+_WORD = re.compile(r"[a-z0-9]+")
+_COMMON = {"that", "this", "with", "from", "were", "was", "have", "been", "they", "their", "there", "which", "when",
+           "what", "into", "about", "after", "before", "only", "also", "than", "then", "them", "film", "movie",
+           "scene", "here", "made", "came", "many", "more", "most", "some", "used", "while"}
+NEAR_MS = 5 * 60_000
+
+
+def _words(text: str) -> set[str]:
+    out = set()
+    for w in _WORD.findall(text.lower().replace("'", "")):
+        if len(w) > 3 and w not in _COMMON:
+            out.add(w[:-1] if w.endswith("s") and len(w) > 4 else w)  # "giants" and "giant" are the same word
+    return out
+
+
+def same_fact(a: str, b: str, near: bool = False) -> bool:
+    """Do two notes say the same thing? Most of the shorter note's telling words appear in the other; for two notes
+    within five minutes of each other (near), a third of them is enough, which catches rewordings. The same rule
+    factrack-server uses when it merges its own notes with the community's."""
+    wa, wb = _words(a), _words(b)
+    short = min(len(wa), len(wb))
+    if short < 3:
+        return False  # too few words to judge: treat as different
+    shared = len(wa & wb)
+    return (short >= 4 and shared / short >= 0.5) or (near and shared >= 3 and shared / short >= 0.3)
+
+
+def _at_ms(t) -> int | None:
+    try:
+        return new_note.parse_time(str(t)) if t not in (None, "") else None
+    except (ValueError, TypeError):
+        return None
+
+
+def _already_there(d: Path, text: str, at_ms: int | None = None) -> str | None:
+    """The text of a note already in the repo that says the same thing (shared before, reworded, or twice in one
+    issue), or None."""
+    for p in sorted((d / "notes").glob("*.json")):
         try:
-            if _flat(json.loads(p.read_text(encoding="utf-8")).get("text")) == text:
-                return True
+            n = json.loads(p.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
-    return False
+        other = _flat(n.get("text"))
+        start = n.get("start_ms")
+        near = at_ms is not None and isinstance(start, int) and abs(start - at_ms) <= NEAR_MS
+        if other == text or same_fact(text, other, near):
+            return other
+    return None
 
 
 def one(f: dict[str, str], issue: dict) -> dict:
@@ -142,8 +181,9 @@ def several(f: dict[str, str], issue: dict) -> dict:
             problems.append(f"{label}: isn't a note.")
             continue
         text = _flat(n.get("text"))
-        if text and _already_there(d, text):
-            skipped.append(text)
+        twin = _already_there(d, text, _at_ms(n.get("time"))) if text else None
+        if twin:
+            skipped.append(text if twin == text else f"{text} (says the same as: {twin})")
             continue
         src = n.get("source") if isinstance(n.get("source"), dict) else {}
         t = n.get("time", "")
