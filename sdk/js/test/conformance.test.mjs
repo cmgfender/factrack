@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { compileTrack, parseSrt, sync, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles } from "../factrack.js";
+import { compileTrack, parseSrt, sync, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt } from "../factrack.js";
 
 const VEC = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "tests", "vectors");
 const files = (sub, ext) => readdirSync(join(VEC, sub)).filter(f => f.endsWith(ext)).sort().map(f => join(VEC, sub, f));
@@ -57,3 +57,11 @@ test("several repositories merge exactly like the reference", () => {
   for (const c of v.merge_all) assert.deepEqual(mergeAll(c.bundles, c.srt ? parseSrt(c.srt) : null), c.expected, c.name);
   for (const c of v.merge_bundles) assert.deepEqual(mergeBundles(c.own, c.community, parseSrt(c.srt)), c.expected, c.name);
 });
+
+for (const f of files("render-combined", ".json")) {
+  test(`combined ${f.split("/").pop()}`, () => {
+    const v = json(f), cues = parseSrt(v.dialogue_srt);
+    assert.equal(toCombinedSrt(v.track, cues), v.expected_srt);
+    assert.equal(toCombinedSrt(v.track, cues, { italic: false }), v.expected_srt_no_italic);
+  });
+}

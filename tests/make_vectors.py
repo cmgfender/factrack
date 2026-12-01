@@ -48,7 +48,17 @@ COMPILE = {
         note("t3", 900, translations={"es": "not an object", "fr": {"text": "Une note.", "reviewed": 1}}),
         note("t4", 2000, reviewed="yes", origin="ai"),  # "yes" isn't true: ranks after t5, which is reviewed
         note("t5", 2010, origin="ai"),
-    ], ["t1", "t2", "t3"]), future_top_level=True),
+        # Notes a reader can't use are skipped, never an error; the first note with an id wins.
+        {k: v for k, v in note("u1", 3000).items() if k != "start_ms"},
+        note("u2", 3100, duration_ms=True),
+        dict(note("u3", 3200), start_ms="3200"),
+        note("u4", 3300, text=""),
+        "not a note",
+        note("t1", 3400, text="A second note with the id t1: ignored."),
+        note("t6", 4000, translations=["not", "an", "object"], lang=7),
+        # Ids beyond the writer's pattern still sort by code point: U+FF61 before U+1F600 (UTF-16 order differs).
+        note("z\U0001F600", 5000, text="Sorted second."), note("z\uFF61", 5000, text="Sorted first, so picked."),
+    ], ["t1", "t2", "t1", 5, "t3"]), future_top_level=True),
 }
 
 LINES = [(8, "Welcome to Gull Rock, Mr. Hale."), (35, "The last keeper left in a hurry."),
@@ -179,6 +189,9 @@ def merge_cases():
         {"name": "different copies without dialogue: only those timed like the first add notes",
          "bundles": [default, later, same], "srt": None},
         {"name": "missing repositories are skipped", "bundles": [None, later, None], "srt": None},
+        {"name": "untrusted: notes a reader can't use, repeated ids and odd master entries are ignored",
+         "bundles": [default, bundle(["junk", {"id": "x"}, at("c", 8), at("c", 9, text="A second c: ignored."),
+                                      at("e", 10)], ["e", 3, "e", "c", "nope"], runtime=ref)], "srt": None},
     ]
     for c in cases:
         c["expected"] = fk.merge_all(c["bundles"], fk.parse_srt(c["srt"]) if c["srt"] else None)
@@ -189,10 +202,34 @@ def merge_cases():
     return {"merge_all": cases, "merge_bundles": [both]}
 
 
+def render_cases():
+    """Rendering vectors written from code (the older render/ vectors are hand-written)."""
+    base = json.loads((ROOT / "tests" / "vectors" / "render" / "01-basic.json").read_text(encoding="utf-8"))
+    def track(*notes):
+        return dict(base, notes=[dict(base["notes"][0], id=i, start_ms=s, duration_ms=d, text=t) for i, s, d, t in notes])
+    markup = track(("m1", 10000, 6000, "Players read <i>tags</i> and {\\an8} codes as styling; here they're just text."),
+                   ("m2", 30000, 6000, "x<y and z>w"))
+    combined = track(("c1", 9000, 8000, "The lighthouse in this scene is a real one on the coast of Maine, still working today."),
+                     ("c2", 30000, 5000, "Short note."))
+    dialogue = srt([(8000, 11000, "Welcome to Gull Rock, Mr. Hale."), (12000, 14500, "<i>The keeper's gone.</i>"),
+                    (29000, 31000, "Light the lamp."), (31000, 34000, "Before the ferry comes in.")])
+    return {"06-untrusted-markup": markup}, {"01-overlaps": (combined, dialogue)}
+
+
 def main():
     vdir = ROOT / "tests" / "vectors"
     (vdir / "compile-categories.json").write_text(json.dumps(category_cases(), indent=2, ensure_ascii=False) + "\n",
                                                   encoding="utf-8")
+    plain_cases, combined_cases = render_cases()
+    for name, t in plain_cases.items():
+        (vdir / "render" / f"{name}.json").write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        (vdir / "render" / f"{name}.srt").write_text(fk.to_srt(t), encoding="utf-8")
+    (vdir / "render-combined").mkdir(exist_ok=True)
+    for name, (t, dialogue) in combined_cases.items():
+        (vdir / "render-combined" / f"{name}.json").write_text(json.dumps(
+            {"track": t, "dialogue_srt": dialogue, "expected_srt": fk.to_combined_srt(t, fk.parse_srt(dialogue)),
+             "expected_srt_no_italic": fk.to_combined_srt(t, fk.parse_srt(dialogue), italic=False)},
+            indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "merge.json").write_text(json.dumps(merge_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "contribute.json").write_text(json.dumps(contribute_cases(), indent=2, ensure_ascii=False) + "\n",
                                           encoding="utf-8")

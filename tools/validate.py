@@ -25,6 +25,7 @@ KINDS = {
     "factrack-title/0.2": "factrack-title-0.2",
     "factrack-bundle/0.2": "factrack-bundle-0.2",
     "factrack/0.2": "factrack-0.2",
+    "factrack-index/0.2": "factrack-index-0.2",
 }
 MAX_CPS = 20  # characters per second a viewer can comfortably read
 

@@ -1,62 +1,120 @@
-# Factrack format, version 0.2 (draft)
+# The Factrack format
 
-Factrack is timed trivia for movies and TV. Two rules matter more than anything else here:
+**Version 0.2 · Draft standard · [Change process](GOVERNANCE.md) · [Conformance tests](tests/vectors/README.md)**
 
-1. **Every note carries its proof**: a link to the exact source version and the passage that supports it.
-2. **Every app gets the same result.** Picking notes, fitting them to a copy and rendering them as subtitles follow
-   exact rules. The Python library in [`sdk/python`](sdk/python) is the reference; [`tests/vectors/`](tests/vectors/)
-   pins its output, and every library must reproduce it exactly.
+Factrack is an open format for timed trivia: short notes that appear at the right moment while someone watches a
+movie or an episode, each one carrying the proof that it's true. This document defines the files, how a player picks
+and shows notes, how notes are fitted to any copy of a film, how they become subtitles, and how a server offers them.
+Anyone may implement it, without permission or payment.
 
-## The pieces
+Two promises shape every rule here:
 
-| Thing | Format | What it is |
-| --- | --- | --- |
-| **Note** | `factrack-note/0.2` | One fact, at one moment, with proof. One file each. |
-| **Title** | `factrack-title/0.2` | A movie or episode, the copy its times were made on, and its **official master**: the note ids the community has checked and ranked, best first. |
-| **Bundle** | `factrack-bundle/0.2` | A title plus all its notes in one file. What apps download to offer choices. |
-| **Track** | `factrack/0.2` | What a player shows: the notes picked for one **set**, **level** and **language**, ready to play. |
+1. **Every note carries its proof**: a link to the exact version of a source, and the passage that supports it.
+2. **Every implementation gives the same result.** Given the same files, two conforming apps show the same notes at
+   the same moments, in the same words.
 
-Schemas: [`schema/`](schema/).
+## Contents
 
-## Where files live
+1. [Conformance](#1-conformance)
+2. [Conventions](#2-conventions)
+3. [Files](#3-files)
+4. [Picking notes](#4-picking-notes)
+5. [Showing notes](#5-showing-notes)
+6. [Fitting to a copy](#6-fitting-to-a-copy)
+7. [Merging sources](#7-merging-sources)
+8. [Subtitles](#8-subtitles)
+9. [Repositories](#9-repositories)
+10. [Server API](#10-server-api)
+11. [Versions and compatibility](#11-versions-and-compatibility)
+12. [Security and privacy](#12-security-and-privacy)
+13. [Licensing and credit](#13-licensing-and-credit)
 
+Appendices: [A. Contribute links](#appendix-a-contribute-links) · [B. Reference implementations](#appendix-b-reference-implementations)
+
+## 1. Conformance
+
+The key words **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT** and **MAY** are to be read as described in
+[RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174) when, and
+only when, they appear in bold capitals. Sections and passages marked *(informative)* explain; everything else is
+normative.
+
+An implementation claims one or more **conformance classes**. Each class names the sections it must follow and the
+[test vectors](tests/vectors/README.md) it must reproduce exactly:
+
+| Class | Does | Sections | Vectors |
+| --- | --- | --- | --- |
+| **Player** | Shows a ready-made track | 3.5, 5 | none (behaviour only) |
+| **Reader** | Reads bundles and picks a track | 3, 4, 5 | `compile/`, `compile-categories.json` |
+| **Fitter** | Fits a track to a copy's dialogue | 6 | `sync/` |
+| **Merger** | Combines bundles from several sources | 7 | `merge.json` |
+| **Renderer** | Writes subtitle files | 8 | `render/`, `render-combined/` |
+| **Writer** | Creates or edits notes and titles | 3, 13 | every file it writes passes `schema/` and 3.3–3.4 |
+| **Repository** | Publishes notes for others to read | 9 | its `index.json` and files pass `schema/` |
+| **Server** | Offers notes over HTTP | 10, plus Reader and Merger | as Reader and Merger |
+
+The prose of this document and the test vectors are both normative. If they disagree, that is a defect in this
+document: report it (see [GOVERNANCE.md](GOVERNANCE.md)). Until it is resolved, implementations **MUST** follow the
+vectors, so that every app keeps giving the same result.
+
+## 2. Conventions
+
+- **JSON.** Every file is a JSON object ([RFC 8259](https://www.rfc-editor.org/rfc/rfc8259)) encoded as UTF-8
+  without a byte-order mark. Object member names are unique. Writers **SHOULD** indent with two spaces and end the
+  file with a newline; readers **MUST NOT** depend on formatting or member order.
+- **Text.** Strings **SHOULD** be in Unicode Normalization Form C. A *character* is one Unicode code point; lengths
+  and widths count code points.
+- **Times** are non-negative integers, in milliseconds from the start of the video.
+- **Integer arithmetic.** `floor(x)` rounds toward negative infinity; for the non-negative values in this document it
+  equals truncation. Speeds (6.3) are IEEE 754 binary64 values computed as the quotients written there.
+- **Ordering.** "Sorted by `id`" and every other string ordering compares Unicode code points, not locale rules.
+- **Languages** are tags of the form `ll`, `lll`, `ll-RR` or `lll-RR` (a [BCP 47](https://www.rfc-editor.org/info/bcp47)
+  subset: an ISO 639 language in lowercase, optionally an ISO 3166 region in uppercase). Tags are compared exactly.
+- **Whitespace** means exactly these code points, the set JavaScript's `\s` matches: U+0009–U+000D, U+0020, U+00A0,
+  U+1680, U+2000–U+200A, U+2028, U+2029, U+202F, U+205F, U+3000, U+FEFF. (U+0085 is not whitespace here.)
+  *Trimming* removes whitespace from both ends; *collapsing* replaces each run of whitespace with one U+0020.
+- **IMDb ids** match `tt` followed by 7 to 9 digits. A movie is identified by its own id, an episode by its show's id
+  plus its season and episode numbers.
+
+## 3. Files
+
+Five kinds of file, each with a JSON Schema in [`schema/`](schema/):
+
+| Kind | `format` | Schema | What it is |
+| --- | --- | --- | --- |
+| Note | `factrack-note/0.2` | `factrack-note-0.2` | One fact, at one moment, with proof |
+| Title | `factrack-title/0.2` | `factrack-title-0.2` | A movie or episode, the copy its times were made on, and its official master |
+| Bundle | `factrack-bundle/0.2` | `factrack-bundle-0.2` | A title and all its notes, in one file |
+| Track | `factrack/0.2` | `factrack-0.2` | The notes picked for one set, level and language, ready to play |
+| Index | `factrack-index/0.2` | `factrack-index-0.2` | Every title a repository publishes |
+
+Writers **MUST** produce files that validate against their schema and follow the rules below that a schema can't
+express. Readers follow 11.1, which is more forgiving.
+
+### 3.1 Title
+
+```json
+{
+  "format": "factrack-title/0.2",
+  "title": "The Shawshank Redemption",
+  "ids": { "imdb": "tt0111161", "tmdb": 278 },
+  "episode": null,
+  "reference": { "runtime_ms": 8264797, "edition": "theatrical", "release": "Blu-ray" },
+  "license": "CC-BY-SA-4.0",
+  "official": ["rock-hammer-nine-hours", "ohio-state-reformatory", "freeman-glotzer"]
+}
 ```
-tracks/movies/{imdb}/title.json
-tracks/movies/{imdb}/notes/{note id}.json
-tracks/tv/{show imdb}/s{season:02}e{episode:02}/title.json
-tracks/tv/{show imdb}/s{season:02}e{episode:02}/notes/{note id}.json
-```
 
-There is one title folder per movie or episode, whatever the release, cut or rip. Apps fit the notes to their own copy
-(see "Fitting to a copy"), so nobody picks between versions.
+| Member | Required | Type | Rule |
+| --- | --- | --- | --- |
+| `format` | yes | string | `factrack-title/0.2` |
+| `title` | yes | string | The movie's title, or for an episode the show's title |
+| `ids` | yes | object | At least one of `imdb` (string), `tmdb` (integer), `tvdb` (integer). For an episode these identify the show |
+| `episode` | no | object or null | `{"season": n, "episode": n}`, integers ≥ 0, for an episode; absent or null for a movie |
+| `reference` | no | object | The copy the notes' times were made on: `runtime_ms` (integer, the end of its last subtitle or its running time), `edition`, `release` (free text) |
+| `license` | yes | string | An [SPDX](https://spdx.org/licenses/) identifier. Community repositories use `CC-BY-SA-4.0` (13) |
+| `official` | yes | array of strings | The **official master**: note ids, best first, each at most once. May be empty |
 
-Built from that on every change to `main`, on the `dist` branch:
-
-```
-{path}/bundle.json                   the bundle
-{path}/{set}-{level}.{lang}.json     every ready-to-play track
-index.json                           every title, its languages and note counts
-```
-
-### Where apps get notes
-
-Apps choose a **source**: `community` (the files above; the default, nothing to set up), `server` (a viewer's own
-factrack-server, at `{server}/api/v1/tracks/{path}` for a track and `{path}/bundle` for a bundle, each taking
-`?set=&level=&lang=&source=`), or `both`. With `both` the server returns its own bundle plus every community note it
-doesn't have: its notes and its ranking come first, then the community master's. When the two were timed on different
-copies (different `reference.runtime_ms`), the community notes are first fitted to the server's copy with its dialogue
-(see "Fitting to a copy"), and their anchor times move with them; notes whose scene that copy lacks are left out, and
-without that copy's dialogue none are added. An app asking for `both` falls back to `community` when the server is
-unreachable or has nothing for the title. `merge_bundles` in the reference library is the rule.
-
-**Several repositories.** Anyone can run a community repository: a fork, a language group, a private set of notes.
-A reader may read more than one, in an order the viewer chooses. They merge like `both`: each repository adds the
-notes the ones before it don't have (the first to have a note id wins), and its ranking follows theirs. Notes timed on
-a different copy are fitted first, exactly as above. The first repository is the **default**: shared notes are sent to
-it (see "Proof" and the contribute link). `merge_all` in the reference library is the rule; `tests/vectors/merge.json`
-pins it.
-
-## A note
+### 3.2 Note
 
 ```json
 {
@@ -77,7 +135,7 @@ pins it.
   "category": "production",
   "sources": [{
     "name": "Wikipedia: The Shawshank Redemption",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=…",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1188000123",
     "quote": "the scene where Andy first approaches Red to procure a rock hammer took nine hours to film",
     "retrieved": "2026-11-30"
   }],
@@ -87,176 +145,427 @@ pins it.
 }
 ```
 
-| Field | Required | Rule |
-| --- | --- | --- |
-| `id` | yes | Lowercase letters, digits and `-`, up to 48 characters. Unique in the title; also the file name |
-| `start_ms`, `duration_ms` | yes | Times in the title's reference copy. Duration 3,000 to 20,000, and at most 20 characters per second |
-| `anchor.text`, `anchor.cue_start_ms` | yes | The subtitle line spoken at that moment and when it starts in the reference copy |
-| `anchor.near` | no | Up to 4 nearby lines and their start times, used when another release words the anchor line differently |
-| `lang` | yes | Language of `text` (ISO 639, e.g. `en`, `es`, `pt-BR`) |
-| `text` | yes | One line of plain text, 1 to 200 characters, in the author's own words. No markup, braces, links or line breaks |
-| `category` | no | What kind of fact it is (below). Missing means `other` |
-| `sources` | yes | At least one proof (below) |
-| `origin` | yes | `ai` or `human` |
-| `reviewed` | yes | `true` only once a person has checked the note against its proof |
-| `translations` | no | `{lang: {text, origin, reviewed}}`. Same text rules. The proof stays in the original language |
-| `author` | no | Who wrote it, e.g. a GitHub username |
+| Member | Required | Type | Rule |
+| --- | --- | --- | --- |
+| `format` | in a note file | string | `factrack-note/0.2`. Omitted inside bundles and tracks |
+| `id` | yes | string | `[a-z0-9][a-z0-9-]{0,47}`. Unique within the title, and the note file's name |
+| `start_ms` | yes | integer | When the note appears, in the reference copy |
+| `duration_ms` | yes | integer | 3,000 to 20,000, and at least 50 ms per character of `text` (at most 20 characters a second) |
+| `anchor` | yes | object | The dialogue line spoken at `start_ms`: `text` (non-empty) and `cue_start_ms` (when that line starts in the reference copy) |
+| `anchor.near` | no | array | Up to 4 nearby lines, `{"text", "cue_start_ms"}`, used when another release words the anchor line differently |
+| `lang` | yes | string | Language of `text` |
+| `text` | yes | string | 1 to 200 characters of plain text in the writer's own words (3.4). No line breaks, tabs, `<`, `>`, `{`, `}` or links (put those in `sources`) |
+| `category` | no | string | One of the categories in 3.3. Absent means `other` |
+| `sources` | yes | array | At least one proof (3.4) |
+| `origin` | yes | string | `ai` if a machine wrote the words, `human` if a person did |
+| `reviewed` | yes | boolean | `true` only once a person has checked the note against its proof |
+| `translations` | no | object | Language tag → `{"text", "origin", "reviewed", "author"?}`, with the same text rules. The proof stays in the original language |
+| `author` | no | string | Who wrote it, e.g. a username |
 
-### Categories
+A note **MUST NOT** contain other members, have a translation in its own `lang`, or start after its title's
+`reference.runtime_ms`. A note in a title's `official` master **MUST** be `reviewed` in a community
+repository.
 
-Grouped so apps can offer a few switches (Trivia, Goofs, Details) or every category:
+### 3.3 Categories
+
+Every note is one kind of fact. Apps offer groups as a few switches, or every category:
 
 | Group | Categories |
 | --- | --- |
-| `trivia` | `production` (behind the scenes), `cast`, `music`, `location`, `adaptation` (changes from the book or source), `history` (the real events), `reception` (box office, awards) |
+| `trivia` | `production` (behind the scenes), `cast`, `music`, `location`, `adaptation` (changes from the source work), `history` (the real events), `reception` (box office, awards, reviews) |
 | `goofs` | `continuity`, `factual-error`, `crew-visible` (crew or equipment in shot), `anachronism`, `revealing-mistake` |
 | `details` | `easter-egg` (hidden details), `reference` (homages and nods to other works), `quote` (about the line just spoken) |
 | `other` | `other` |
 
+Group and category names never collide. **Expanding** a list of names replaces each group by its categories, keeps
+each category, removes duplicates and sorts the result. An unknown name in a request is an error. New categories are
+added only in a new minor version (11.2), always into an existing group or a new one.
+
 A goof needs proof like any other note: a source that describes the mistake.
 
-### Proof
+### 3.4 Proof
 
-| Field | Required | Rule |
+| Member | Required | Type | Rule |
+| --- | --- | --- | --- |
+| `name` | yes | string | What the source is, e.g. `Wikipedia: The Shawshank Redemption` |
+| `url` | yes | string | An `https` (or `http`) link to the exact version that was checked. For Wikipedia, a permanent `index.php?oldid=` link |
+| `quote` | yes | string | At least 25 characters copied word for word from that version, enough on its own to support the note |
+| `retrieved` | no | string | `YYYY-MM-DD` |
+
+The note's `text` **MUST** be a rewrite, never a copy. To test: reduce both the text and the quote to ASCII
+(Unicode NFKD, then drop non-ASCII), lowercase, turn every character other than `a`–`z` and `0`–`9` into a space,
+and collapse spaces. If the reduced text is at least 40 characters long and its longest common substring with the
+reduced quote is at least 60% of its length, it is a copy. Text from sources that don't allow reuse (IMDb trivia, for example) **MAY** be quoted
+as proof only. A Writer **MUST NOT** set `reviewed` for a note whose proof it hasn't shown to a person.
+
+### 3.5 Bundle and Track
+
+A **bundle** is a title (every title member, with `format: "factrack-bundle/0.2"`) plus `notes`: every note of the
+title, without their `format` member.
+
+A **track** is what a Player needs and nothing more:
+
+| Member | Required | Rule |
 | --- | --- | --- |
-| `name` | yes | What the source is, e.g. `Wikipedia: The Shawshank Redemption` |
-| `url` | yes | A link to the exact version that was checked. For Wikipedia, a permanent `index.php?oldid=` link |
-| `quote` | yes | The passage that supports the note, copied word for word (at least 25 characters) |
-| `retrieved` | no | `YYYY-MM-DD` |
+| `format` | yes | `factrack/0.2` |
+| `title`, `ids`, `episode`, `reference`, `license` | as in the title | Copied from the bundle when present |
+| `language` | yes | The language every note's `text` is in |
+| `selection` | yes | `{"set", "level"}` and, when a category filter was used, `categories` (4) |
+| `notes` | yes | Notes sorted by `start_ms`, then `id`. Each has the note's members except `format`, `lang`, `translations` and `author`, plus `translated_from` (a language tag) when its text is a translation. A fitted track's notes also have `sync` (6.5) |
 
-The note's `text` must be a rewrite: if 60% or more of it matches its quote word for word, it fails validation.
-Trivia from sites that don't allow reuse (IMDb, for example) can be a source, quoted only as proof.
+In a track, at most one note is on screen at any moment.
 
-## A title
+### 3.6 Index
 
-```json
-{
-  "format": "factrack-title/0.2",
-  "title": "The Shawshank Redemption",
-  "ids": { "imdb": "tt0111161", "tmdb": 278 },
-  "episode": null,
-  "reference": { "runtime_ms": 8264797, "edition": "theatrical", "release": "Blu-ray" },
-  "license": "CC-BY-SA-4.0",
-  "official": ["rock-hammer-nine-hours", "ohio-state-reformatory", "freeman-glotzer"]
-}
-```
+`{"format": "factrack-index/0.2", "titles": [...]}`. Each entry has `path` (9.1), `title`, `ids`, `episode`,
+`languages` (sorted), `notes` (how many in the bundle), `official` (how many in the master) and `counts` (how many
+notes each ready-made track holds, keyed `{set}-{level}.{lang}`).
 
-`official` is the official master, best first. In this repository every note in it must be `reviewed`.
+## 4. Picking notes
 
-## Picking notes
+A Reader turns a bundle into a track for one **set**, one **level**, one **language** and, optionally, a list of
+**categories**.
 
-A track is picked from a bundle for one **set**, **level** and **language**:
+**Usable notes.** A Reader uses only notes that are objects with a non-empty string `id`, integer `start_ms` ≥ 0,
+integer `duration_ms` ≥ 1 and a non-empty string `text`; it ignores the rest (11.1). If several usable notes share an
+id, the first is used. In `official`, ids that aren't strings, name no usable note, or repeat an earlier entry are
+ignored. A non-object `translations`, or a non-string `lang` or `origin`, counts as absent.
 
-| Set | Candidates, in order |
+**Notes in a language.** A note has text in language L if its `lang` is L (absent or empty `lang` counts as `en`),
+using its own `text`, `origin` and `reviewed`; otherwise if `translations[L]` is an object with a non-empty `text`,
+using that object's `text`, `origin` and `reviewed`, with `translated_from` set to the note's `lang`. `origin`
+absent counts as `ai`. Only the JSON value `true` counts as reviewed. **Languages of a bundle** are every language
+some note has text in, sorted.
+
+**Candidates** for each set, in order:
+
+| Set | Candidates |
 | --- | --- |
-| `official` | The notes in `official`, in that order (ids with no note are skipped). If that leaves none (nobody has ranked this title yet), the set is `all` instead, and the track's `selection.set` says so |
-| `all` | The `official` notes, then every other note sorted by: reviewed first, then `human` before `ai`, then `start_ms`, then `id` |
+| `official` | The notes named in `official`, in that order. If this leaves no notes, use the `all` set instead and record `all` in `selection.set` |
+| `all` | The `official` candidates, then every other note sorted by: reviewed first, then `human` before `ai`, then `start_ms`, then `id` |
 
-| Level | Least time between the starts of two picked notes |
+**Levels** set the least time between the starts of two picked notes:
+
+| Level | Gap |
 | --- | --- |
 | `light` | 720,000 ms (12 minutes) |
 | `medium` | 300,000 ms (5 minutes) |
 | `heavy` | 20,000 ms |
 
-1. Go through the candidates in order. Skip a note with no text in the language (its `text` if `lang` matches,
-   otherwise `translations[lang].text`).
-2. Pick it unless its start is closer than the level's gap to an already-picked note's start, or it would be on
-   screen at the same time as one (`s < c.start + c.duration` and `c.start < s + duration`).
-3. Each picked note keeps every field except `lang`, `translations`, `author`; its `text`, `origin` and `reviewed`
-   come from the chosen language, plus `translated_from` when that was a translation.
-4. **Categories (optional).** An app may ask for some categories or groups only, e.g. `["goofs", "music"]`. Then step 1
-   also skips every note whose `category` (or `other`, when it has none) isn't among them, and the track's
-   `selection.categories` lists the categories asked for, expanded and sorted. An empty list means every category.
-5. Sort picked notes by `start_ms`, then `id`. The track has `format: "factrack/0.2"`, the title fields, `language`,
-   `selection: {set, level}` and `notes`.
+**Steps.**
 
-Because the master is ranked, every level shows the best notes first, and the result scales on its own: a film with
-six notes looks much the same at every level, and one with sixty shows a handful at Light and plenty at Heavy.
+1. If categories were asked for, expand them (3.3). An empty list means no filter.
+2. Go through the candidates in order. Skip a note that has no text in the language, or, with a filter, whose
+   `category` (`other` when absent or empty) isn't in the expanded list.
+3. Pick the note unless, for some note C already picked, `|start − C.start| < gap`, or the two would be on screen
+   together: `start < C.start + C.duration` and `C.start < start + duration`.
+4. Each picked note becomes a track note (3.5) with the text, origin and reviewed of the chosen language.
+5. Sort the picked notes by `start_ms`, then `id`. `selection` is `{"set", "level"}`, plus `"categories"`: the
+   expanded list, when a non-empty filter was given.
 
-## Fitting to a copy
+*(informative)* Because the master is ranked, every level shows the best notes, and the result scales on its own: a
+film with six notes looks much the same at every level, one with sixty shows a handful at Light and plenty at Heavy.
 
-Copies drift: extra studio logos, extended cuts, PAL speed-up. Before showing a track, apps can fit it to their copy
-using the copy's own dialogue subtitles. All times are integers in milliseconds.
+## 5. Showing notes
 
-**Words of a line.** Lowercase it; replace each accented Latin letter by its base letter, and final ς by σ (the exact
-table is `FOLD_FROM`/`FOLD_TO` in the reference library); turn every character that isn't a Unicode letter or digit into a
-space; split on spaces.
+A Player:
 
-**Two lines say the same thing** when, with A the line with fewer words and B the other:
-A's words equal B's; or A has at least 3 words and they appear as a run in B; or A has at least 3 words and, counting
-each shared word as often as it occurs in both, `shared × 10 ≥ 9 × |A|` (A at least 4 words) or
-`shared × 20 ≥ 8 × (|A| + |B|)`.
+- **MUST** show a note while `start_ms ≤ position < start_ms + duration_ms`, where position is the playback position
+  in milliseconds, and show at most one note at a time.
+- **MUST** show `text` as plain text. It **MUST NOT** interpret any part of it as markup, a link or a command.
+- **SHOULD** make each note's proof reachable (for example a button, or a QR code on a TV) and **SHOULD** show the
+  credit in 13.
+- **SHOULD** let the viewer choose the level, and turn notes off.
+- **MAY** fit the track to the copy being played first (6). Without fitting, it shows the times as written.
 
-**Steps:**
+## 6. Fitting to a copy
 
-1. Sort notes by `start_ms`, then `id`. For each note try its anchor line, then each `near` line, in order. Look among
-   the copy's cues starting within 15 minutes of that line's `cue_start_ms` for those that say the same thing. If
-   none does, look the same way among pairs of back-to-back cues (the second starting at most 1,500 ms after the
-   first ends; text joined with a space, time of the first). A line found at exactly one start time gives the note
-   its match. A line found at several ("Zihuatanejo.") is ambiguous: skip it and try the next line.
-2. **Speed.** Try 1, 24000/25025 (a film released at PAL 25 fps) and 25025/24000. For each, the offset of a matched
-   note is `copy time − floor(reference time × speed)`. Count jumps: neighbouring matched notes whose offsets differ by
-   more than 1,500. Use the speed with the fewest jumps, then the smallest spread of offsets, then the earlier in that
-   list. With no matches at all, use the speed within 0.01 of (copy's last cue end ÷ `reference.runtime_ms`), or 1.
-3. **Wrong lines.** Going through matched notes in order, drop a match whose offset differs by more than 10,000 from
-   both its neighbours' while those two differ from each other by at most 1,500 (decided on the offsets before any
-   are dropped). It found the line said again somewhere else; the note is treated as unmatched.
-4. A matched note's shift is its offset. An unmatched note takes the nearest matched notes before and after it: if
-   both exist and differ by at most 1,500, the shift is their average rounded down; if only one exists and every
-   matched note's offset is within 1,500 of every other's, it takes that one. Otherwise its scene may not exist in
-   this copy, so it is **hidden**. With no matches at all, every shift is 0.
-5. New start = `max(0, floor(start_ms × speed) + shift)`. Durations don't change.
+Copies of a film differ: extra studio logos, an extended cut, PAL speed-up. A Fitter moves a track's notes onto
+another copy using that copy's own dialogue subtitles, and hides any note it can't place with confidence. Showing a
+note on the wrong scene is worse than not showing it.
 
-Showing a note on the wrong scene is worse than not showing it. Only what's shown changes; the files stay as written.
+### 6.1 Dialogue
 
-## Rendering as subtitles
+The copy's dialogue is a list of **cues** `(start, end, text)` in file order. From SubRip (`.srt`) text: remove a
+leading U+FEFF; split into blocks at blank lines (a line break, optional whitespace, a line break); in each block
+find the first line containing `-->` and read the two times on either side as `H:MM:SS,mmm` (hours of any length;
+`.` also accepted for `,`; 1 to 3 fraction digits, right-padded with zeros); skip a block without one. Each later line
+has every `<…>` tag and `{\…}` override removed and is trimmed; empty lines are dropped, and a block with no lines
+left is skipped. The cue's text is its lines joined by one space.
 
-Any player can show a track as a normal subtitle file. Converters follow these steps exactly:
+### 6.2 Matching lines
 
-1. Sort notes by `start_ms`, then by `id`.
-2. Text = prefix + note text, then collapse every run of whitespace to one space and trim. "Whitespace" is exactly
-   JavaScript's `\s`: tab, LF, VT, FF, CR, space, U+00A0, U+1680, U+2000–U+200A, U+2028, U+2029, U+202F, U+205F,
-   U+3000, U+FEFF (not U+0085). Every library uses this set wherever it trims, collapses or splits. The default prefix is `ⓘ ` (U+24D8 and a space).
-3. Wrap greedily at **42 characters** per line, counting Unicode code points, breaking only at spaces. A word longer than the width gets its own line.
-4. If that gives one line, the note is one page of one line. Otherwise it needs P = ceil(lines ÷ 2) pages. Re-wrap at the widest width from 42 down to 1 that gives exactly 2 × P lines; if none does, keep the 42-character wrap. Each pair of lines is one page, one cue.
-5. Share the note's duration between its pages in proportion to their character counts. Page *k* starts at `start_ms + floor(duration_ms × chars_before_k / total_chars)`; the last page ends exactly at `start_ms + duration_ms`.
-6. Number cues from 1. Times are `HH:MM:SS,mmm`. Each cue is `number`, `start --> end`, its lines, then a blank line between cues. UTF-8 without a byte-order mark, `\n` line endings.
-7. Optional: `{\an8}` before a cue's text asks players that support it to show it at the top of the screen.
+**Words of a line.** Lowercase it (Unicode default full case mapping, as JavaScript's `toLowerCase()`), then replace
+each character of the first string below by the character at the same position in the second, then replace every
+character that is not a Unicode letter or number (General Category L or N) by a space, and split on spaces into
+words, dropping empty ones.
 
-### Dialogue + trivia track (optional)
-
-Most players show one subtitle track at a time, so a converter may also write one track holding the copy's dialogue
-and the trivia together: cut the timeline at every start and end; for each slice where anything shows, the text is
-the trivia page's lines wrapped in `<i>…</i>`, then the dialogue lines; join neighbouring slices with identical text.
-
-### Sidecar file names
-
-`Movie Name (Year).{code}.srt` next to each video file. Use `zxx` for trivia only and `mis` for dialogue + trivia so
-neither is mistaken for real subtitles. Converters must never read a file they wrote as the film's dialogue.
-
-## Versions and compatibility
-
-Every file names its format and version in `format`, such as `factrack-note/0.2`. These rules let a file written
-today be read by an app written years from now, and the other way round:
-
-- **Readers are tolerant.** A reader keeps and ignores fields it doesn't know, treats an unknown category as
-  `other`, skips a translation or note it can't use instead of refusing the whole title, and reads any `0.x` file of
-  a kind it knows. `tests/vectors/compile/03-tolerant-reading` pins this.
-- **Minor versions only add.** A `0.3` may add optional fields, categories or levels. It never removes a field,
-  changes what one means, or changes the output of an existing vector. A file valid in `0.2` stays valid.
-- **Breaking changes get a new major version** (`1.x`), a new schema file next to the old ones, and new vectors.
-  The old schemas, vectors and the `dist` files built from them stay published, so old apps keep working.
-- **Writers write the oldest version that can hold the data**, so older readers can read it.
-
-Nothing here depends on a service staying up. The notes are plain JSON in a git repository, the ready-made files are
-static files on any web host, and the libraries need nothing beyond their language's standard library (the Dart one
-also uses the `http` package for downloads).
-
-## Checking files
-
-```bash
-pip install jsonschema
-python tools/validate.py                                  # everything
-python tools/validate.py tracks/movies/tt0111161          # one title
-python tools/to_srt.py tracks/movies/tt0111161 out.srt --level light
 ```
+ςàáâãäåçèéêëìíîïñòóôõöùúûüýÿāăąćĉċčďēĕėęěĝğġģĥĩīĭįĵķĺļľŀńņňŉōŏőŕŗřśŝşšţťũūŭůűųŵŷźżžſơưǎǐǒǔǖǘǚǜǟǡǧǩǫǭǰǵǹǻȁȃȅȇȉȋȍȏȑȓȕȗșțȟȧȩȫȭȯȱȳ
+σaaaaaaceeeeiiiinooooouuuuyyaaaccccdeeeeegggghiiiijkllllnnnnooorrrssssttuuuuuuwyzzzsouaiouuuuuaagkoojgnaaaeeiioorruusthaeooooy
+```
+
+**Two lines say the same thing** when both have words and, with A the one with fewer words (the first on a tie) and
+B the other: A's words equal B's; or A has at least 3 words and they appear consecutively in B; or A has at least 3
+words and, with *shared* the size of the multiset intersection of their words, either A has at least 4 words and
+`shared × 10 ≥ 9 × |A|`, or `shared × 20 ≥ 8 × (|A| + |B|)`.
+
+**Finding a line.** To find a line expected at time T: look among the cues whose start is within 900,000 ms of T
+(`|start − T| ≤ 900000`) for those that say the same thing. If that finds none, do the same among **joined pairs**:
+each two consecutive cues where the second starts at most 1,500 ms after the first ends, with text `first + " " +
+second` and the first's start. The result is **one** (every hit has the same start: that start), **many** (hits at
+different starts), or **none**.
+
+### 6.3 Steps
+
+Constants: AGREE = 1,500, WRONG = 10,000, SPEEDS = (1, 24000/25025, 25025/24000).
+
+1. **Match.** Sort the notes by `start_ms`, then `id`. For each note, try its lines in order: the anchor
+   (`anchor.text` at `anchor.cue_start_ms`, or at `start_ms` if that is absent), then each `near` line that has both
+   members. Lines with empty text are skipped. The first line found **one** gives the note its match: the pair (that
+   line's reference time, the copy time found). A note that tried two or more lines and found **none** for every one
+   is **absent**.
+2. **Speed.** If any note matched, for each speed S compute each matched note's offset `copy − floor(ref × S)`, in
+   note order; count *jumps* (consecutive offsets differing by more than AGREE) and the *spread* (largest offset
+   minus smallest). Use the speed with the fewest jumps, then the smallest spread, then the earliest in SPEEDS. If
+   none matched: with cues and a `reference.runtime_ms` R, let ratio = (end of the last cue) ÷ R and use the first
+   speed within 0.01 of it, else 1; otherwise 1.
+3. **Wrong lines.** With offsets computed at that speed, for every three consecutive matched notes P, M, Q (in note
+   order): if `|P − Q| ≤ AGREE` and M differs from both P and Q by more than WRONG, M's match is wrong. Decide every
+   triple first, then remove all wrong matches; those notes are now unmatched (and not absent).
+4. **Shift.** A matched note's shift is its offset. If no note is matched, every note's shift is 0 (method
+   `scaled`). Otherwise, an absent note is **hidden**; for any other unmatched note take the nearest matched note
+   before it and after it: if both exist and their offsets differ by at most AGREE, the shift is `floor((before +
+   after) ÷ 2)`; if only one exists and all matched offsets lie within AGREE of each other (largest − smallest ≤
+   AGREE), the shift is that one's offset; otherwise the note is **hidden** (method `neighbour` when not hidden).
+5. **Move.** Each note that isn't hidden gets `start_ms = max(0, floor(start_ms × speed) + shift)` and
+   `sync: {"method": "anchor" | "neighbour" | "scaled"}`. Durations don't change. The fitted track keeps note order,
+   leaves hidden notes out, and, if there were cues, sets `reference.runtime_ms` to the end of the last cue.
+
+### 6.4 Report
+
+Alongside the fitted track a Fitter reports `{"notes": shown, "anchored": matched after step 3, "hidden": [ids, in
+note order], "speed": the speed rounded to 4 decimal places}`.
+
+### 6.5 Notes on behaviour *(informative)*
+
+A repeated short line ("Zihuatanejo.") is never trusted, because it is found in several places. A note whose lines
+appear nowhere in a copy that otherwise matches belongs to a scene that copy doesn't have. Files are never changed:
+only what is shown moves.
+
+## 7. Merging sources
+
+Notes can come from a viewer's own server and from one or more repositories. A Merger combines bundles so that
+every app sees the same result.
+
+**Merge two** (`own`, `other`, optional cues):
+
+1. If either is missing, the result is a copy of the other (or nothing).
+2. *Extra* notes are `other`'s usable notes (4) whose ids no usable note of `own` has, in `other`'s order, each id
+   once.
+3. If there are extra notes and the two bundles' `reference.runtime_ms` differ: without cues, there are no extra
+   notes. With cues, fit `other` restricted to the extra notes (6.3), drop each fitted note's `sync`, and move every
+   one of its anchor and near integer `cue_start_ms` values by the amount its `start_ms` moved (never below 0).
+   Hidden notes are dropped.
+4. The result is `own` with the extra notes appended. Its `official` is `own`'s official entries, then `other`'s,
+   keeping only strings that name a usable note in the result, each once.
+
+**Merge several** (bundles in the viewer's order, optional cues). Ignore missing bundles; with none, the result is
+nothing.
+
+- If all have the same `reference.runtime_ms`, or there are no cues: start from a copy of the first and merge each
+  next one into it, in order.
+- Otherwise: start from an empty bundle with every member of the first except `notes`, `official` and `rejected`,
+  `notes` and `official` empty, and `reference.runtime_ms` set to the end of the last cue; merge every bundle into it,
+  in order. If the result has no notes, it is a copy of the first bundle.
+
+The first bundle to have a note id wins, and each source's ranking follows the ones before it. A **server** merges its
+own saved bundle first (unchanged), then each repository.
+
+## 8. Subtitles
+
+### 8.1 Trivia track
+
+A Renderer writes a track as SubRip text:
+
+1. Sort notes by `start_ms`, then `id`.
+2. Collapse and trim the note's `text`. Replace `<` by `‹` (U+2039), `>` by `›` (U+203A), `{` by `(` and `}` by `)`,
+   so a note can never restyle or move the subtitles. If the prefix (default `ⓘ `, U+24D8 U+0020) isn't empty after
+   trimming, the text is prefix + text, collapsed and trimmed again.
+3. **Wrap** greedily at 42 characters: words are separated by single spaces; add each word to the current line if
+   the line stays within the width, else start a new line. A word longer than the width gets a line of its own.
+4. One line is one page. Otherwise the note needs P = ceil(lines ÷ 2) pages: re-wrap at each width from 42 down to 1
+   and use the first that gives exactly 2 × P lines; if none does, keep the 42-character wrap. Pages are consecutive
+   pairs of lines.
+5. With c<sub>k</sub> the number of characters on page k's lines (not counting line breaks) and C their total (1 if
+   0), page k starts at `start + floor(duration × (c₀ + … + c<sub>k−1</sub>) ÷ C)` and ends where the next page
+   starts; the last page ends at `start + duration`.
+6. Number cues from 1. A cue is its number, a line `HH:MM:SS,mmm --> HH:MM:SS,mmm` (hours at least two digits), its
+   lines, each followed by `\n`. Cues are separated by one empty line. UTF-8, no byte-order mark.
+7. Optionally, `{\an8}` at the start of each cue's text asks players to show it at the top of the screen.
+
+### 8.2 Dialogue + trivia track
+
+Most players show one subtitle track at a time, so a Renderer **MAY** also write one holding a copy's dialogue (6.1)
+and the trivia together. Events are the trivia pages from 8.1 (with their lines) and every dialogue cue whose end is
+after its start (with its lines). Cut the timeline at every event start and end. For each slice between consecutive
+cut points, the active events are those that start at or before the slice's start and end at or after its end; skip
+slices with none. The slice's text is every active trivia line (each wrapped as `<i>…</i>` unless italics are off),
+then every active dialogue line, in event order. A slice whose text equals the previous slice's text and which starts
+where that one ends extends it. Write the slices as cues as in 8.1 step 6.
+
+### 8.3 File names
+
+A sidecar subtitle file is named `{video name}.{code}.srt` next to the video, with code `zxx` for trivia only and
+`mis` for dialogue + trivia, so neither is mistaken for real subtitles. A Fitter **MUST NOT** read a file it or another
+Factrack Renderer wrote (codes `zxx`, `mis`) as a copy's dialogue.
+
+## 9. Repositories
+
+### 9.1 Layout
+
+A repository keeps one folder per movie or episode, whatever the release, cut or rip:
+
+```
+tracks/movies/{imdb}/title.json
+tracks/movies/{imdb}/notes/{note id}.json
+tracks/tv/{show imdb}/s{season}e{episode}/title.json          season and episode: at least 2 digits, zero-padded
+tracks/tv/{show imdb}/s{season}e{episode}/notes/{note id}.json
+```
+
+The part after `tracks/` is the title's **path**. A note's file name is its `id` plus `.json`.
+
+### 9.2 Published files
+
+A repository publishes, under one base URL, files built from its `tracks/` folder:
+
+```
+{base}/index.json                          the index
+{base}/{path}/bundle.json                  each title's bundle
+{base}/{path}/{set}-{level}.{lang}.json    a track for every set, level and language of each title
+```
+
+Every published track **MUST** be exactly what 4 gives for its bundle. Publishers **SHOULD** serve them as
+`application/json` with permissive CORS (`Access-Control-Allow-Origin: *`). The community repository's base is
+`https://raw.githubusercontent.com/cmgfender/factrack/dist`; any other base is equally valid.
+
+### 9.3 Sources an app reads *(informative)*
+
+An app chooses a **source**: `community` (repositories only; nothing to set up), `server` (a viewer's own server, 10),
+or `both` (the server, which merges in repositories itself; if the server can't be reached or has nothing for the
+title, the repositories). Several repositories merge as in 7, in the order the viewer chose. The first is the
+**default**: new notes are contributed there (Appendix A).
+
+## 10. Server API
+
+A Server offers notes to apps on a local network or the internet, over HTTP. All responses are JSON
+(`application/json`) unless stated; errors use a 4xx or 5xx status and `{"detail": "a sentence a person can read"}`.
+GET endpoints **MUST** allow cross-origin requests from any origin. `{path}` is a title path (9.1); a Server **MAY**
+also accept a bare IMDb id for a movie.
+
+**Common query parameters** (all optional; when absent, the server's own settings apply):
+
+| Parameter | Values |
+| --- | --- |
+| `source` | `server` (only notes saved on this server), `community`, `both` |
+| `set` | `official`, `all` |
+| `level` | `light`, `medium`, `heavy` |
+| `lang` | A language tag |
+| `categories` | Comma-separated categories and groups; empty means every category |
+
+An unknown value for any of these is a 400.
+
+| Endpoint | Returns |
+| --- | --- |
+| `GET /api/v1/tracks` | `{"tracks": [{"id", "title", "ids", "languages", "notes", "official"}], "sets", "levels", "sources", "categories", "category_groups", "default": {"source", "set", "level", "lang", "categories"}}` |
+| `GET /api/v1/tracks/{path}` | The track (3.5) picked per 4 |
+| `GET /api/v1/tracks/{path}/bundle` | The bundle, merged per `source` (7) |
+| `GET /api/v1/tracks/{path}/notes?from_ms=&to_ms=` | `{"notes": [...]}`: the track's notes on screen at any time from `from_ms` (default 0) to `to_ms` (default the end) |
+| `GET /api/v1/tracks/{path}.srt?top=` | The track as SubRip (8.1), `text/plain; charset=utf-8`; `top=true` adds `{\an8}` |
+
+A title with no notes from the chosen source is a 404. Servers tied to a media library **MAY** add endpoints keyed by
+that library's own ids (factrack-server's `GET /api/v1/plex/{ratingKey}/notes` returns notes already fitted to that
+file, each with a `contribute_url`); such endpoints are outside this standard.
+
+## 11. Versions and compatibility
+
+Every file names its kind and version in `format`: `factrack-{kind}/{major}.{minor}`, or `factrack/{major}.{minor}`
+for a track.
+
+### 11.1 Reading
+
+So that a file written today can be read by an app written years from now, and the other way round, a Reader:
+
+- **MUST** read any file whose `format` has a kind it knows and a major version it supports, whatever the minor
+  version;
+- **MUST** keep and otherwise ignore members it doesn't know, and keep an unknown category as it is (a category
+  filter never matches it, so it is shown only when no filter is used);
+- **MUST** skip a note or a translation it can't use (missing or mistyped required members) instead of refusing the
+  whole title, as `compile/03-tolerant-reading` shows;
+- **MUST NOT** refuse a file because it fails a Writer-only rule (length limits, proof rules, the `reviewed`
+  master rule).
+
+### 11.2 Changing the format
+
+- A **minor** version only adds: optional members, categories, levels. It never removes a member, changes what one
+  means, or changes the expected output of an existing vector. Every file valid in `0.2` stays valid in `0.3`.
+- Anything else is a **major** version, with new schema files beside the old ones and new vectors. Old schemas,
+  vectors and published files stay where they are, so old apps keep working.
+- Writers **SHOULD** write the oldest version that can hold their data.
+- Changes follow [GOVERNANCE.md](GOVERNANCE.md).
+
+Nothing in this standard depends on a service staying up: the notes are plain files in a git repository, published
+files are static, and the reference libraries need only their language's standard library (the Dart one also uses
+`package:http`).
+
+## 12. Security and privacy
+
+- **Untrusted text.** Notes come from anyone. Players show text as plain text (5); Renderers neutralise markup (8.1);
+  apps **MUST NOT** pass note text to an HTML renderer, shell or query without escaping it.
+- **Links.** Apps **SHOULD** open only `https` and `http` proof links, and **SHOULD** show the address before opening
+  one on a device where that's unusual (a TV, a car).
+- **Size.** Readers **SHOULD** refuse a file larger than 16 MB, or a bundle with more than 10,000 notes.
+- **Privacy.** Fetching a title's files tells the host what someone is watching. Apps **SHOULD** fetch only what the
+  viewer opens, send no identifiers beyond the request itself, and cache what they fetch. A Server **SHOULD NOT**
+  log which titles were requested longer than it needs to. Proof links lead to third-party sites, which see the visit.
+- **Servers** that write notes with an AI spend money: they **SHOULD** let their owner decide when that happens and
+  set limits.
+
+## 13. Licensing and credit
+
+Notes in community repositories are licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Anyone may use them, including in commercial apps, as long as they credit "Factrack contributors" and share changed
+or added notes under the same license. An app that shows community notes **SHOULD** credit Factrack where it lists
+its sources or settings. A repository **MAY** use another license for its own notes and **MUST** say which in each
+title's `license`.
+
+This document, the schemas, the vectors and the reference libraries are MIT licensed
+([LICENSE-spec](LICENSE-spec)).
+
+## Appendix A. Contribute links
+
+*(informative)* A community repository on GitHub offers an "Add a trivia note" issue form
+(`.github/ISSUE_TEMPLATE/note.yml`) that a workflow turns into a pull request. An app links to it, filled in, at
+`https://github.com/{repo}/issues/new?` plus these query parameters, URL-encoded, in this order:
+
+| Parameter | Value |
+| --- | --- |
+| `template` | `note.yml` |
+| `labels` | `note` |
+| `title` | `Note: ` + the first 60 characters of the text |
+| `imdb`, `film` | The title's IMDb id and title |
+| `episode` | `S01E02`, or empty for a movie |
+| `time` | `start_ms` as `H:MM:SS` |
+| `line` | `anchor.text` |
+| `text`, `category`, `lang` | The note's (`other` and the track's language when absent) |
+| `source`, `url`, `quote` | The first proof's |
+| `origin` | `An AI, and I checked it against the proof` for `ai`, else `Me` |
+
+`contribute.json` pins this for the reference libraries.
+
+## Appendix B. Reference implementations
+
+*(informative)* Python ([`sdk/python`](sdk/python), the reference), JavaScript ([`sdk/js`](sdk/js)) and Dart
+([`sdk/dart`](sdk/dart)) implement every class except Server and Repository, and pass every vector on every change.
+[factrack-server](https://github.com/cmgfender/factrack-server) implements Server. `tools/validate.py` checks Writer
+and Repository rules; `tools/build.py` builds a repository's published files.

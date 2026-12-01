@@ -45,7 +45,22 @@ export const SETS = ["official", "all"];
 // both: your server, which adds the community notes fitted to its copy; the community if the server has none.
 export const SOURCES = ["community", "server", "both"];
 const TITLE_FIELDS = ["title", "ids", "episode", "reference", "license"];
-const cmpStr = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+// Strings compare by Unicode code point (SPEC 2), which isn't what < does for characters beyond U+FFFF.
+function cmpStr(a, b) {
+  if (a === b) return 0;
+  const x = Array.from(a), y = Array.from(b);
+  for (let i = 0; i < Math.min(x.length, y.length); i++) {
+    const d = x[i].codePointAt(0) - y[i].codePointAt(0);
+    if (d) return d < 0 ? -1 : 1;
+  }
+  return x.length < y.length ? -1 : x.length > y.length ? 1 : 0;
+}
+const isInt = (v, least) => Number.isInteger(v) && v >= least;
+/** Can a reader use this note at all? Anything else is skipped, never an error (SPEC 11.1). */
+export const usable = n => !!n && typeof n === "object" && !Array.isArray(n) && typeof n.id === "string" && n.id !== ""
+  && isInt(n.start_ms, 0) && isInt(n.duration_ms, 1) && typeof n.text === "string" && n.text !== "";
+const translationsOf = n => (n.translations && typeof n.translations === "object" && !Array.isArray(n.translations)) ? n.translations : {};
+const str = (v, d) => (typeof v === "string" && v ? v : d);
 const clone = o => JSON.parse(JSON.stringify(o));
 
 // ------------------------------------------------------------ where things live
@@ -142,18 +157,22 @@ export async function fetchTrack(imdb, { season, episode, set = "official", leve
 // ------------------------------------------------------------ picking notes
 
 export function noteText(note, lang) {
-  const own = note.lang || "en";
-  if (own === lang) return { text: note.text, origin: note.origin || "ai", reviewed: note.reviewed === true };
-  const tr = (note.translations || {})[lang];
-  if (tr && typeof tr === "object" && tr.text) {
-    return { text: tr.text, origin: tr.origin || "ai", reviewed: tr.reviewed === true, translated_from: own };
+  const own = str(note.lang, "en");
+  if (own === lang) return { text: note.text, origin: str(note.origin, "ai"), reviewed: note.reviewed === true };
+  const tr = Object.hasOwn(translationsOf(note), lang) ? translationsOf(note)[lang] : undefined;
+  if (tr && typeof tr === "object" && !Array.isArray(tr) && typeof tr.text === "string" && tr.text) {
+    return { text: tr.text, origin: str(tr.origin, "ai"), reviewed: tr.reviewed === true, translated_from: own };
   }
   return null;
 }
 
 export function ranked(bundle, set) {
-  const byId = new Map((bundle.notes || []).map(n => [n.id, n]));
-  const official = (bundle.official || []).filter(id => byId.has(id)).map(id => byId.get(id));
+  const byId = new Map();
+  for (const n of Array.isArray(bundle.notes) ? bundle.notes : []) if (usable(n) && !byId.has(n.id)) byId.set(n.id, n);
+  const official = [], listed = new Set();
+  for (const id of Array.isArray(bundle.official) ? bundle.official : []) {
+    if (typeof id === "string" && byId.has(id) && !listed.has(id)) { official.push(byId.get(id)); listed.add(id); }
+  }
   if (set === "official") return official;
   const seen = new Set(official.map(n => n.id));
   const key = n => [n.reviewed === true ? 0 : 1, n.origin === "human" ? 0 : 1, n.start_ms];
@@ -195,9 +214,12 @@ export function compileTrack(bundle, { set = "official", level = "medium", lang 
 
 export function languages(bundle) {
   const langs = new Set();
-  for (const n of bundle.notes || []) {
-    langs.add(n.lang || "en");
-    for (const [k, v] of Object.entries(n.translations || {})) if (v && typeof v === "object" && v.text) langs.add(k);
+  for (const n of Array.isArray(bundle.notes) ? bundle.notes : []) {
+    if (!usable(n)) continue;
+    langs.add(str(n.lang, "en"));
+    for (const [k, v] of Object.entries(translationsOf(n))) {
+      if (v && typeof v === "object" && !Array.isArray(v) && typeof v.text === "string" && v.text) langs.add(k);
+    }
   }
   return [...langs].sort(cmpStr);
 }
@@ -361,8 +383,11 @@ const runtimeOf = b => (b.reference || {}).runtime_ms;
 export function mergeBundles(own, community, cues) {
   if (own == null || community == null) return own != null ? clone(own) : community != null ? clone(community) : null;
   const out = clone(own);
-  const have = new Set((out.notes || []).map(n => n.id));
-  let extra = (community.notes || []).filter(n => !have.has(n.id)).map(clone);
+  const have = new Set((Array.isArray(out.notes) ? out.notes : []).filter(usable).map(n => n.id));
+  let extra = [];
+  for (const n of Array.isArray(community.notes) ? community.notes : []) {
+    if (usable(n) && !have.has(n.id) && !extra.some(e => e.id === n.id)) extra.push(clone(n));
+  }
   if (extra.length && runtimeOf(own) !== runtimeOf(community)) {
     if (!cues || !cues.length) extra = [];
     else {
@@ -371,15 +396,21 @@ export function mergeBundles(own, community, cues) {
       extra = fitted.notes.map(n => {
         delete n.sync;
         const moved = n.start_ms - before[n.id];
-        for (const line of [n.anchor, ...(n.anchor.near || [])]) line.cue_start_ms = Math.max(0, line.cue_start_ms + moved);
+        const a = n.anchor && typeof n.anchor === "object" && !Array.isArray(n.anchor) ? n.anchor : {};
+        for (const line of [a, ...(Array.isArray(a.near) ? a.near : [])]) {
+          if (line && typeof line === "object" && Number.isInteger(line.cue_start_ms)) line.cue_start_ms = Math.max(0, line.cue_start_ms + moved);
+        }
         return n;
       });
     }
   }
-  out.notes = (out.notes || []).concat(extra);
-  const ids = new Set(out.notes.map(n => n.id));
-  const mine = (out.official || []).filter(i => ids.has(i));
-  out.official = mine.concat((community.official || []).filter(i => ids.has(i) && !mine.includes(i)));
+  out.notes = (Array.isArray(out.notes) ? out.notes : []).concat(extra);
+  const ids = new Set(out.notes.filter(usable).map(n => n.id));
+  const official = [];
+  for (const list of [out.official, community.official]) {
+    for (const i of Array.isArray(list) ? list : []) if (typeof i === "string" && ids.has(i) && !official.includes(i)) official.push(i);
+  }
+  out.official = official;
   return out;
 }
 
@@ -427,6 +458,9 @@ export function fmt(ms) {
 }
 
 const clean = t => t.replace(/\s+/g, " ").trim();
+// Characters subtitle players read as markup are shown as lookalikes, so a note can never restyle the subtitles.
+const PLAIN = { "<": "\u2039", ">": "\u203a", "{": "(", "}": ")" };
+const plain = t => t.replace(/[<>{}]/g, c => PLAIN[c]);
 
 export function wrap(text, width = LINE_WIDTH) {
   const lines = [];
@@ -473,7 +507,8 @@ function notePages(track, prefix) {
   const out = [];
   const notes = (track.notes || []).slice().sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
   for (const note of notes) {
-    const text = prefix.trim() ? clean(prefix + clean(note.text)) : clean(note.text);
+    const body = plain(clean(note.text));
+    const text = prefix.trim() ? clean(prefix + body) : body;
     const pl = pages(text);
     splitDuration(note.start_ms, note.duration_ms, pl).forEach(([s, e], i) => out.push([s, e, pl[i]]));
   }

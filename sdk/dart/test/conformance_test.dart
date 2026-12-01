@@ -86,4 +86,12 @@ void main() {
       expect(canon(got), canon(c['expected']), reason: c['name'] as String);
     }
   });
+  for (final f in files('render-combined', '.json')) {
+    test('combined ${f.uri.pathSegments.last}', () {
+      final v = load(f) as Map<String, dynamic>;
+      final cues = parseSrt(v['dialogue_srt'] as String);
+      expect(toCombinedSrt(v['track'] as Map<String, dynamic>, cues), v['expected_srt']);
+      expect(toCombinedSrt(v['track'] as Map<String, dynamic>, cues, italic: false), v['expected_srt_no_italic']);
+    });
+  }
 }

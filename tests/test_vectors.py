@@ -53,6 +53,9 @@ def test_sync_vectors_say_what_they_claim():
 
 @pytest.mark.parametrize("vec", VECTORS, ids=lambda p: p.stem)
 def test_vector_is_valid(vec):
+    if "untrusted" in vec.stem:  # deliberately invalid input: renderers must cope with files from anywhere
+        assert validate.check_file(vec) != []
+        return
     assert validate.check_file(vec) == []
 
 
@@ -173,7 +176,11 @@ def test_category_vectors():
 
 def test_tolerant_reading_vector():
     exp = json.loads((VEC / "compile" / "03-tolerant-reading.json").read_text(encoding="utf-8"))["expected"]
-    assert [n["id"] for n in exp["all-heavy.en"]["notes"]][-1] == "t5"  # t4's reviewed: "yes" doesn't count
+    notes = exp["all-heavy.en"]["notes"]
+    # t4's reviewed: "yes" doesn't count, so reviewed t5 wins their overlap; u1-u4 can't be used; t6's broken
+    # translations and lang are ignored; the second t1 is ignored.
+    assert [n["id"] for n in notes] == ["t1", "t2", "t3", "t5", "t6", "z\uff61"]
+    assert notes[0]["start_ms"] == 100_000
     assert exp["official-heavy.en"]["notes"][0]["category"] == "a-future-category"
 
 
@@ -185,3 +192,11 @@ def test_merge_vectors():
         assert fk.merge_all(case["bundles"], cues) == case["expected"], case["name"]
     for case in v["merge_bundles"]:
         assert fk.merge_bundles(case["own"], case["community"], fk.parse_srt(case["srt"])) == case["expected"], case["name"]
+
+
+def test_combined_vectors():
+    for f in sorted((VEC / "render-combined").glob("*.json")):
+        v = json.loads(f.read_text(encoding="utf-8"))
+        cues = fk.parse_srt(v["dialogue_srt"])
+        assert fk.to_combined_srt(v["track"], cues) == v["expected_srt"], f.name
+        assert fk.to_combined_srt(v["track"], cues, italic=False) == v["expected_srt_no_italic"], f.name

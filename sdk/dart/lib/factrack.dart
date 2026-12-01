@@ -207,17 +207,41 @@ Future<Json?> fetchTrack(String imdb,
 
 // ------------------------------------------------------------ picking notes
 
-Json? noteText(Json note, String lang) {
-  String orDefault(dynamic v, String d) => (v is String && v.isNotEmpty) ? v : d;
-  final own = orDefault(note['lang'], 'en');
-  if (own == lang) {
-    return {'text': note['text'], 'origin': orDefault(note['origin'], 'ai'), 'reviewed': note['reviewed'] == true};
+/// Strings compare by Unicode code point (SPEC 2), which isn't what [String.compareTo] does beyond U+FFFF.
+int _cmpStr(String a, String b) {
+  final x = a.runes.toList(), y = b.runes.toList();
+  for (var i = 0; i < x.length && i < y.length; i++) {
+    if (x[i] != y[i]) return x[i] < y[i] ? -1 : 1;
   }
-  final tr = (note['translations'] as Map?)?[lang];
+  return x.length.compareTo(y.length);
+}
+
+String _str(dynamic v, String d) => (v is String && v.isNotEmpty) ? v : d;
+
+/// Can a reader use this note at all? Anything else is skipped, never an error (SPEC 11.1).
+bool usable(dynamic n) =>
+    n is Map &&
+    n['id'] is String &&
+    (n['id'] as String).isNotEmpty &&
+    n['start_ms'] is int &&
+    (n['start_ms'] as int) >= 0 &&
+    n['duration_ms'] is int &&
+    (n['duration_ms'] as int) >= 1 &&
+    n['text'] is String &&
+    (n['text'] as String).isNotEmpty;
+
+Map _translationsOf(Map n) => n['translations'] is Map ? n['translations'] as Map : const {};
+
+Json? noteText(Json note, String lang) {
+  final own = _str(note['lang'], 'en');
+  if (own == lang) {
+    return {'text': note['text'], 'origin': _str(note['origin'], 'ai'), 'reviewed': note['reviewed'] == true};
+  }
+  final tr = _translationsOf(note)[lang];
   if (tr is Map && tr['text'] is String && (tr['text'] as String).isNotEmpty) {
     return {
       'text': tr['text'],
-      'origin': orDefault(tr['origin'], 'ai'),
+      'origin': _str(tr['origin'], 'ai'),
       'reviewed': tr['reviewed'] == true,
       'translated_from': own,
     };
@@ -226,21 +250,26 @@ Json? noteText(Json note, String lang) {
 }
 
 List<Json> ranked(Json bundle, String set) {
-  final byId = <String, Json>{for (final n in (bundle['notes'] as List? ?? [])) (n as Json)['id'] as String: n};
-  final official = [
-    for (final id in (bundle['official'] as List? ?? []))
-      if (byId.containsKey(id)) byId[id]!
-  ];
+  final byId = <String, Json>{};
+  final notes = bundle['notes'];
+  for (final n in notes is List ? notes : const []) {
+    if (usable(n) && !byId.containsKey(n['id'])) byId[n['id'] as String] = (n as Map).cast<String, dynamic>();
+  }
+  final official = <Json>[];
+  final listed = <String>{};
+  final off = bundle['official'];
+  for (final id in off is List ? off : const []) {
+    if (id is String && byId.containsKey(id) && listed.add(id)) official.add(byId[id]!);
+  }
   if (set == 'official') return official;
-  final seen = official.map((n) => n['id']).toSet();
-  final rest = byId.values.where((n) => !seen.contains(n['id'])).toList()
+  final rest = byId.values.where((n) => !listed.contains(n['id'])).toList()
     ..sort((a, b) {
       final ka = [a['reviewed'] == true ? 0 : 1, a['origin'] == 'human' ? 0 : 1, a['start_ms'] as int];
       final kb = [b['reviewed'] == true ? 0 : 1, b['origin'] == 'human' ? 0 : 1, b['start_ms'] as int];
       for (var i = 0; i < ka.length; i++) {
         if (ka[i] != kb[i]) return ka[i] - kb[i];
       }
-      return (a['id'] as String).compareTo(b['id'] as String);
+      return _cmpStr(a['id'] as String, b['id'] as String);
     });
   return [...official, ...rest];
 }
@@ -276,7 +305,7 @@ Json compileTrack(Json bundle,
   }
   chosen.sort((a, b) {
     final d = (a['start_ms'] as int) - (b['start_ms'] as int);
-    return d != 0 ? d : (a['id'] as String).compareTo(b['id'] as String);
+    return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
   });
   final track = <String, dynamic>{'format': 'factrack/0.2'};
   for (final k in _titleFields) {
@@ -290,14 +319,15 @@ Json compileTrack(Json bundle,
 
 List<String> languages(Json bundle) {
   final langs = <String>{};
-  for (final n in (bundle['notes'] as List? ?? []).cast<Json>()) {
-    final own = n['lang'];
-    langs.add(own is String && own.isNotEmpty ? own : 'en');
-    (n['translations'] as Map? ?? {}).forEach((k, v) {
-      if (v is Map && v['text'] is String && (v['text'] as String).isNotEmpty) langs.add(k as String);
+  final notes = bundle['notes'];
+  for (final n in notes is List ? notes : const []) {
+    if (!usable(n)) continue;
+    langs.add(_str(n['lang'], 'en'));
+    _translationsOf(n as Map).forEach((k, v) {
+      if (k is String && v is Map && v['text'] is String && (v['text'] as String).isNotEmpty) langs.add(k);
     });
   }
-  return langs.toList()..sort();
+  return langs.toList()..sort(_cmpStr);
 }
 
 /// Notes on screen at [ms] (zero or one in a compiled track).
@@ -402,7 +432,7 @@ SyncResult sync(Json track, List<Cue> cues) {
   final notes = (out['notes'] as List).cast<Json>().toList()
     ..sort((a, b) {
       final d = (a['start_ms'] as int) - (b['start_ms'] as int);
-      return d != 0 ? d : (a['id'] as String).compareTo(b['id'] as String);
+      return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
     });
   final singles = [for (final c in cues) MapEntry(c.startMs, c.text)];
   final pairs = [
@@ -523,12 +553,13 @@ Json? mergeBundles(Json? own, Json? community, [List<Cue>? cues]) {
     return one == null ? null : _clone(one);
   }
   final out = _clone(own);
-  final notes = ((out['notes'] as List?) ?? []).cast<Json>().toList();
-  final have = {for (final n in notes) n['id']};
-  var extra = [
-    for (final n in ((community['notes'] as List?) ?? []).cast<Json>())
-      if (!have.contains(n['id'])) _clone(n)
-  ];
+  final notes = out['notes'] is List ? (out['notes'] as List).toList() : <dynamic>[];
+  final have = {for (final n in notes) if (usable(n)) n['id']};
+  var extra = <Json>[];
+  final seen = <dynamic>{};
+  for (final n in community['notes'] is List ? community['notes'] as List : const []) {
+    if (usable(n) && !have.contains(n['id']) && seen.add(n['id'])) extra.add(_clone((n as Map).cast<String, dynamic>()));
+  }
   if (extra.isNotEmpty && _runtimeOf(own) != _runtimeOf(community)) {
     if (cues == null || cues.isEmpty) {
       extra = [];
@@ -539,10 +570,13 @@ Json? mergeBundles(Json? own, Json? community, [List<Cue>? cues]) {
       for (final n in (fitted['notes'] as List).cast<Json>()) {
         n.remove('sync');
         final moved = (n['start_ms'] as int) - before[n['id']]!;
-        final anchor = n['anchor'] as Map;
-        for (final line in [anchor, ...((anchor['near'] as List?) ?? []).cast<Map>()]) {
-          final v = (line['cue_start_ms'] as int) + moved;
-          line['cue_start_ms'] = v < 0 ? 0 : v;
+        final anchor = n['anchor'] is Map ? n['anchor'] as Map : <String, dynamic>{};
+        final near = anchor['near'] is List ? anchor['near'] as List : const [];
+        for (final line in [anchor, ...near]) {
+          if (line is Map && line['cue_start_ms'] is int) {
+            final v = (line['cue_start_ms'] as int) + moved;
+            line['cue_start_ms'] = v < 0 ? 0 : v;
+          }
         }
         extra.add(n);
       }
@@ -550,12 +584,14 @@ Json? mergeBundles(Json? own, Json? community, [List<Cue>? cues]) {
   }
   final all = [...notes, ...extra];
   out['notes'] = all;
-  final ids = {for (final n in all) n['id']};
-  final mine = [for (final i in ((out['official'] as List?) ?? [])) if (ids.contains(i)) i];
-  out['official'] = [
-    ...mine,
-    for (final i in ((community['official'] as List?) ?? [])) if (ids.contains(i) && !mine.contains(i)) i
-  ];
+  final ids = {for (final n in all) if (usable(n)) n['id']};
+  final official = <String>[];
+  for (final list in [out['official'], community['official']]) {
+    for (final i in list is List ? list : const []) {
+      if (i is String && ids.contains(i) && !official.contains(i)) official.add(i);
+    }
+  }
+  out['official'] = official;
   return out;
 }
 
@@ -623,6 +659,10 @@ String fmt(int ms) {
 
 String _clean(String t) => _trim(t.replaceAll(RegExp(r'\s+'), ' '));
 
+// Characters subtitle players read as markup are shown as lookalikes, so a note can never restyle the subtitles.
+const _plainMap = {'<': '\u2039', '>': '\u203a', '{': '(', '}': ')'};
+String _plain(String t) => t.replaceAllMapped(RegExp(r'[<>{}]'), (m) => _plainMap[m[0]]!);
+
 List<String> wrap(String text, [int width = _lineWidth]) {
   final lines = <String>[];
   var line = '';
@@ -660,11 +700,12 @@ List<List<dynamic>> _notePages(Json track, String prefix) {
   final notes = (track['notes'] as List? ?? []).cast<Json>().toList()
     ..sort((a, b) {
       final d = (a['start_ms'] as int) - (b['start_ms'] as int);
-      return d != 0 ? d : (a['id'] as String).compareTo(b['id'] as String);
+      return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
     });
   final out = <List<dynamic>>[];
   for (final note in notes) {
-    final text = _trim(prefix).isNotEmpty ? _clean(prefix + _clean(note['text'] as String)) : _clean(note['text'] as String);
+    final body = _plain(_clean(note['text'] as String));
+    final text = _trim(prefix).isNotEmpty ? _clean(prefix + body) : body;
     final pl = pages(text);
     final sizes = [for (final p in pl) p.fold<int>(0, (n, l) => n + _cps(l))];
     final total = sizes.fold<int>(0, (a, b) => a + b) == 0 ? 1 : sizes.fold<int>(0, (a, b) => a + b);

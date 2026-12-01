@@ -1,5 +1,7 @@
 # Factrack
 
+**An open standard for timed, sourced trivia** ([spec](SPEC.md) · [conformance tests](tests/vectors/README.md) · [governance](GOVERNANCE.md))
+
 Open, community-made trivia for movies and TV: short, sourced notes that pop up at the right moment while you watch,
 like AMC's Story Notes or Pop-Up Video. Every note carries its proof. Any app can show them, in as little or as much
 detail as its viewers want.
@@ -84,7 +86,7 @@ https://raw.githubusercontent.com/cmgfender/factrack/dist/movies/tt0111161/offic
 
 Every note has a category: trivia (behind the scenes, cast, music, locations, adaptation, history, reception), goofs
 (continuity, factual errors, crew in shot, anachronisms, revealing mistakes) or details (easter eggs, references,
-quotes). The libraries and factrack-server can pick only some, e.g. goofs only; see [SPEC.md](SPEC.md#categories).
+quotes). The libraries and factrack-server can pick only some, e.g. goofs only; see [SPEC.md](SPEC.md#33-categories).
 
 Each file is a list of notes with `start_ms`, `duration_ms` and `text`. Show `text` while
 `start_ms <= position < start_ms + duration_ms`. That's it. [`dist/index.json`](https://raw.githubusercontent.com/cmgfender/factrack/dist/index.json)
@@ -148,8 +150,10 @@ notes into the title's official master. More in [CONTRIBUTING.md](CONTRIBUTING.m
 
 | | |
 | --- | --- |
-| [SPEC.md](SPEC.md) | The format and the exact rules for picking, fitting and rendering notes |
-| [`schema/`](schema/) | JSON Schemas for a note, a title, a bundle and a ready-to-play track |
+| [SPEC.md](SPEC.md) | The standard: files, and the exact rules for picking, fitting, merging, rendering and serving notes, with conformance classes |
+| [`tests/vectors/`](tests/vectors/) | The conformance tests: any implementation in any language must reproduce them exactly ([how](tests/vectors/README.md)) |
+| [`schema/`](schema/) | JSON Schemas for a note, a title, a bundle, a ready-to-play track and an index |
+| [GOVERNANCE.md](GOVERNANCE.md) | How the format changes without breaking existing apps |
 | [`tracks/`](tracks/) | The community's notes: `tracks/movies/{imdb}/title.json` and `notes/*.json` |
 | [`sdk/`](sdk/) | JavaScript, Dart and Python libraries |
 | [`tools/`](tools/) | `validate.py`, `new_note.py`, `review.py`, `build.py`, `to_srt.py` |
