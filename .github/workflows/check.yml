@@ -3,6 +3,7 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:  # the issue bot starts this on its branches: GitHub doesn't run checks for PRs a workflow opens
 permissions:
   contents: read
 jobs:
