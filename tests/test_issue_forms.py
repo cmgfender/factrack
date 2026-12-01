@@ -85,3 +85,16 @@ def test_one_note_form_still_works(repo):
     assert "notes" not in f
     r = issue_to_note.one(f, {"user": {"login": "someone"}, "body": b})
     assert r["ok"], r
+
+
+def test_the_first_notes_record_the_copys_running_time(repo):
+    b = body([note("Filming took under three weeks, all of it outdoors.")]).replace(
+        "### Notes", "### Running time of your copy\n\n1:43:02.500\n\n### Which release\n\nBlu-ray 1080p\n\n### Notes")
+    assert run(b)["ok"]
+    t = json.loads((repo / "tracks/movies/tt0000007/title.json").read_text())
+    assert t["reference"] == {"runtime_ms": 6_182_500, "release": "Blu-ray 1080p"}
+    b2 = body([note("Most of the crew camped on location the whole time.", time="0:20:00")]).replace(
+        "### Notes", "### Running time of your copy\n\n2:00:00\n\n### Notes")
+    assert run(b2)["ok"]
+    t = json.loads((repo / "tracks/movies/tt0000007/title.json").read_text())
+    assert t["reference"]["runtime_ms"] == 6_182_500  # the first copy's stays

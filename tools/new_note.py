@@ -68,6 +68,9 @@ def main(argv: list[str]) -> int:
                     help="who wrote the words: human (you) or ai (an AI wrote them and you checked them)")
     ap.add_argument("--title", help="title, only needed for the first note of a new title")
     ap.add_argument("--spoiler", action="store_true", help="the note gives away something that happens later")
+    ap.add_argument("--runtime", help="running time of the copy your times come from, e.g. 1:43:02 (recorded "
+                                      "once per title, so other copies can tell how theirs differs)")
+    ap.add_argument("--release", help="which release that copy is, e.g. 'Blu-ray 1080p' (recorded once per title)")
     a = ap.parse_args(argv)
 
     ep = a.season is not None and a.episode is not None
@@ -81,6 +84,17 @@ def main(argv: list[str]) -> int:
         (d / "notes").mkdir(parents=True, exist_ok=True)
         (d / "title.json").write_text(json.dumps(title, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"Started {d}/title.json")
+    if a.runtime or a.release:  # what the times were made on: recorded by the first note that says so
+        tpath = d / "title.json"
+        title = json.loads(tpath.read_text(encoding="utf-8"))
+        ref = dict(title.get("reference") or {})
+        if a.runtime and not ref.get("runtime_ms"):
+            ref["runtime_ms"] = parse_time(a.runtime)
+        if a.release and not ref.get("release"):
+            ref["release"] = a.release.strip()
+        if ref != (title.get("reference") or {}):
+            title["reference"] = ref
+            tpath.write_text(json.dumps(title, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     start = parse_time(ask(a.at, "When does it appear (e.g. 25:40)"))
     text = ask(a.text, "The note, in your own words")

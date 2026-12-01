@@ -20,6 +20,12 @@ body:
     id: episode
     attributes: { label: Season and episode (TV only), placeholder: "S01E02" }
   - type: input
+    id: runtime
+    attributes: { label: Running time of your copy, description: "H:MM:SS. The times in your notes come from this copy; it's recorded with the first notes for a title so other copies can line up.", placeholder: "1:43:02" }
+  - type: input
+    id: release
+    attributes: { label: Which release, description: "Optional, e.g. Blu-ray 1080p, 4K Remastered, Director's Cut.", placeholder: "Blu-ray 1080p" }
+  - type: input
     id: lang
     attributes: { label: Language you wrote it in, description: "For notes that don't say their own language.", placeholder: en }
   - type: textarea
