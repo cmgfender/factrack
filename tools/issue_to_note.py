@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn an "Add a trivia note" issue into a note file. Used by .github/workflows/note-from-issue.yml.
+"""Turn an "Add a trivia note" or "Add several notes" issue into note files. Used by .github/workflows/note-from-issue.yml.
 
     python tools/issue_to_note.py $GITHUB_EVENT_PATH   # writes the files, prints a JSON summary
 
@@ -20,7 +20,7 @@ FIELDS = {"IMDb ID": "imdb", "Title": "title", "Season and episode (TV only)": "
           "Subtitle line at that moment": "line", "The note": "text", "Source name": "source",
           "Link to the exact version you read": "url", "The sentence that proves it": "quote",
           "Kind of fact": "category", "Language you wrote it in": "lang", "Who wrote the words": "origin",
-          "Spoiler": "spoiler"}
+          "Spoiler": "spoiler", "Notes": "notes"}
 
 
 def parse_form(body: str) -> dict[str, str]:
@@ -37,25 +37,8 @@ def parse_form(body: str) -> dict[str, str]:
     return out
 
 
-def main(event_path: str) -> int:
-    event = json.loads(Path(event_path).read_text(encoding="utf-8"))
-    issue = event["issue"]
-    f = parse_form(issue.get("body") or "")
-    args = [f.get("imdb", "").strip(), "--at", f.get("time", ""), "--line", f.get("line", ""),
-            "--text", " ".join(f.get("text", "").split()), "--source", f.get("source", ""), "--url", f.get("url", ""),
-            "--quote", " ".join(f.get("quote", "").split()), "--category", f.get("category") or "other",
-            "--lang", (f.get("lang") or "en").strip(), "--author", issue["user"]["login"],
-            "--origin", "ai" if (f.get("origin") or "").lower().startswith("an ai") else "human"]
-    if (f.get("spoiler") or "").lower().startswith("yes"):
-        args.append("--spoiler")
-    ep = re.match(r"(?i)s(\d+)\s*e(\d+)", f.get("episode", "").strip())
-    if ep:
-        args += ["--season", ep.group(1), "--episode", ep.group(2)]
-    if f.get("title"):
-        args += ["--title", f["title"].strip()]
-    if not re.fullmatch(r"tt\d{7,9}", args[0]):
-        print(json.dumps({"ok": False, "problems": ["The IMDb ID should look like tt0111161."]}))
-        return 1
+def _run(args: list[str]) -> tuple[int, str | None, list[str]]:
+    """Run new_note with these answers; returns (exit code, file written, problems)."""
     import contextlib
     import io
     buf = io.StringIO()
@@ -63,13 +46,128 @@ def main(event_path: str) -> int:
         with contextlib.redirect_stdout(buf):
             code = new_note.main(args)
     except (SystemExit, EOFError, ValueError) as e:  # a required answer was missing or unreadable
-        print(json.dumps({"ok": False, "problems": [f"Couldn't read the form: {e}"]}))
-        return 1
+        return 1, None, [f"Couldn't read it: {e}"]
     lines = buf.getvalue().splitlines()
     path = next((x[len("Wrote "):] for x in lines if x.startswith("Wrote ")), None)
-    problems = [x.strip()[2:] for x in lines if x.strip().startswith("✗")]
-    print(json.dumps({"ok": code == 0, "path": path, "problems": problems}))
-    return code
+    return code, path, [x.strip()[2:] for x in lines if x.strip().startswith("✗")]
+
+
+def _common(f: dict[str, str], issue: dict) -> tuple[list[str], str | None]:
+    """The answers every note in the issue shares (title, episode, author). Returns (args, problem)."""
+    imdb = f.get("imdb", "").strip()
+    if not re.fullmatch(r"tt\d{7,9}", imdb):
+        return [], "The IMDb ID should look like tt0111161."
+    args = [imdb, "--author", issue["user"]["login"]]
+    ep = re.match(r"(?i)s(\d+)\s*e(\d+)", f.get("episode", "").strip())
+    if ep:
+        args += ["--season", ep.group(1), "--episode", ep.group(2)]
+    if f.get("title"):
+        args += ["--title", f["title"].strip()]
+    return args, None
+
+
+def _note_dir(common: list[str]) -> Path:
+    imdb = common[0]
+    if "--season" in common:
+        s, e = int(common[common.index("--season") + 1]), int(common[common.index("--episode") + 1])
+        return Path("tracks") / "tv" / imdb / f"s{s:02}e{e:02}"
+    return Path("tracks") / "movies" / imdb
+
+
+def _flat(v) -> str:
+    return " ".join(str(v or "").split())
+
+
+def _already_there(d: Path, text: str) -> bool:
+    """True when a note with exactly these words is already in the repo (shared before, or twice in one issue)."""
+    for p in (d / "notes").glob("*.json"):
+        try:
+            if _flat(json.loads(p.read_text(encoding="utf-8")).get("text")) == text:
+                return True
+        except (OSError, ValueError):
+            continue
+    return False
+
+
+def one(f: dict[str, str], issue: dict) -> dict:
+    common, bad = _common(f, issue)
+    if bad:
+        return {"ok": False, "problems": [bad]}
+    args = common + ["--at", f.get("time", ""), "--line", f.get("line", ""), "--text", _flat(f.get("text")),
+                     "--source", f.get("source", ""), "--url", f.get("url", ""), "--quote", _flat(f.get("quote")),
+                     "--category", f.get("category") or "other", "--lang", (f.get("lang") or "en").strip(),
+                     "--origin", "ai" if (f.get("origin") or "").lower().startswith("an ai") else "human"]
+    if (f.get("spoiler") or "").lower().startswith("yes"):
+        args.append("--spoiler")
+    code, path, problems = _run(args)
+    return {"ok": code == 0, "paths": [path] if path else [], "count": 1 if code == 0 else 0, "problems": problems}
+
+
+def _notes_json(raw: str):
+    raw = raw.strip()
+    m = re.search(r"```(?:json)?\s*\n(.*?)```", raw, re.S)  # pasted with a chat's code block around it
+    if m:
+        raw = m.group(1)
+    data = json.loads(raw)
+    if isinstance(data, dict):
+        data = data.get("notes")
+    if not isinstance(data, list) or not data:
+        raise ValueError("expected a list of notes")
+    return data
+
+
+def several(f: dict[str, str], issue: dict) -> dict:
+    """The "Add several notes" form: a JSON list of notes in the factrack-server paste format.
+    All or nothing: if any note has a problem, nothing is written to the pull request."""
+    common, bad = _common(f, issue)
+    if bad:
+        return {"ok": False, "problems": [bad]}
+    try:
+        notes = _notes_json(f.get("notes", ""))
+    except ValueError as e:
+        return {"ok": False, "problems": [f"The notes box isn't a list of notes in JSON ({e}). "
+                                          "Paste what factrack-server's Share my notes filled in, unchanged."]}
+    lang = (f.get("lang") or "en").strip() or "en"
+    d = _note_dir(common)
+    paths, problems, skipped = [], [], 0
+    for i, n in enumerate(notes, 1):
+        label = f"Note {i}" + (f" (“{_flat(n.get('text'))[:40]}”)" if isinstance(n, dict) and n.get("text") else "")
+        if not isinstance(n, dict):
+            problems.append(f"{label}: isn't a note.")
+            continue
+        text = _flat(n.get("text"))
+        if text and _already_there(d, text):
+            skipped += 1
+            continue
+        src = n.get("source") if isinstance(n.get("source"), dict) else {}
+        t = n.get("time", "")
+        args = common + ["--at", str(t) if t not in (None, "") else "", "--line", _flat(n.get("line")),
+                         "--text", text, "--source", _flat(src.get("name")), "--url", _flat(src.get("url")),
+                         "--quote", _flat(src.get("quote")), "--category", n.get("category") or "other",
+                         "--lang", _flat(n.get("lang")) or lang,
+                         "--origin", "ai" if n.get("origin") == "ai" else "human"]
+        if n.get("spoiler") is True:
+            args.append("--spoiler")
+        code, path, probs = _run(args)
+        if path:
+            paths.append(path)
+        problems += [f"{label}: {p}" for p in (probs or ([] if code == 0 else ["couldn't be read."]))]
+    if problems:  # all or nothing: leave the checkout as it was
+        for p in paths:
+            Path(p).unlink(missing_ok=True)
+    elif not paths:
+        problems = ["Every note in this issue is already in the community repo. Nothing to add."]
+    return {"ok": not problems, "paths": [] if problems else paths, "count": 0 if problems else len(paths),
+            "skipped": skipped, "problems": problems}
+
+
+def main(event_path: str) -> int:
+    event = json.loads(Path(event_path).read_text(encoding="utf-8"))
+    issue = event["issue"]
+    f = parse_form(issue.get("body") or "")
+    result = several(f, issue) if "notes" in f else one(f, issue)
+    print(json.dumps(result, ensure_ascii=False))
+    return 0 if result["ok"] else 1
 
 
 if __name__ == "__main__":

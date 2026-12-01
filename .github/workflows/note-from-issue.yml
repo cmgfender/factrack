@@ -1,4 +1,4 @@
-# Turns an "Add a trivia note" issue into a pull request, so contributors never need git.
+# Turns an "Add a trivia note" or "Add several notes" issue into a pull request, so contributors never need git.
 # Repo setting needed once: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
 name: Note from issue
 on:
@@ -49,14 +49,16 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -q -b "$branch"
           git add tracks
-          git commit -qm "Add note from issue #${ISSUE}"
+          n=$(python -c 'import json;print(json.load(open("/tmp/result.json")).get("count",1))')
+          if [ "$n" = "1" ]; then what="note"; else what="$n notes"; fi
+          git commit -qm "Add ${what} from issue #${ISSUE}"
           git push -qf origin "$branch"
           existing=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?head=${GITHUB_REPOSITORY_OWNER}:${branch}&state=open" --jq '.[0].html_url')
           if [ -z "$existing" ]; then
-            printf 'Closes #%s\n\nMade from the issue form. A maintainer checks the proof, sets `"reviewed": true` and can add it to the official master in `title.json`.\n' "$ISSUE" > /tmp/pr.md
-            url=$(gh api "repos/${GITHUB_REPOSITORY}/pulls" -f title="Add note from issue #${ISSUE}" -f head="$branch" -f base=main -F body=@/tmp/pr.md --jq .html_url)
+            printf 'Closes #%s\n\nMade from the issue form. A maintainer checks each proof, sets `"reviewed": true` and can add the notes to the official master in `title.json`.\n' "$ISSUE" > /tmp/pr.md
+            url=$(gh api "repos/${GITHUB_REPOSITORY}/pulls" -f title="Add ${what} from issue #${ISSUE}" -f head="$branch" -f base=main -F body=@/tmp/pr.md --jq .html_url)
           else
             url="$existing"
           fi
-          printf 'Looks good. I turned this into a pull request: %s\n\n---\n_Checked automatically by the Factrack bot._\n' "$url" > /tmp/comment.md
+          printf 'Looks good. I turned this into a pull request (%s): %s\n\n---\n_Checked automatically by the Factrack bot._\n' "$what" "$url" > /tmp/comment.md
           gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}/comments" -F body=@/tmp/comment.md
