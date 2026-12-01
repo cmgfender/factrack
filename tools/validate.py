@@ -19,6 +19,9 @@ from pathlib import Path
 
 import jsonschema
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
+from factrack_client import columns  # noqa: E402
+
 SCHEMAS = Path(__file__).resolve().parent.parent / "schema"
 KINDS = {
     "factrack-note/0.2": "factrack-note-0.2",
@@ -31,13 +34,14 @@ MAX_CPS = 20  # characters per second a viewer can comfortably read
 
 
 def normalize(s: str) -> str:
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
-    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", s.lower())).strip()
+    """SPEC 3.4: decompose, drop accents, lowercase, keep only letters and digits (any script)."""
+    s = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.category(c).startswith("M")).lower()
+    return re.sub(r" +", " ", "".join(c if c.isalnum() else " " for c in s)).strip()
 
 
 def copied_from(text: str, quote: str) -> bool:
     a, b = normalize(text), normalize(quote)
-    if len(a) < 40:
+    if columns(a) < 40:
         return False
     m = difflib.SequenceMatcher(None, a, b, autojunk=False)
     return m.find_longest_match(0, len(a), 0, len(b)).size >= 0.6 * len(a)
@@ -64,9 +68,10 @@ def note_problems(n: dict, runtime: int | None = None) -> list[str]:
     for lang, text in texts:
         if re.search(r"https?://", text):
             out.append(f"note {nid} ({lang}): put links in sources, not in the note text")
-        if dur and len(text) * 1000 / dur > MAX_CPS:
-            need = -(-len(text) * 1000 // MAX_CPS) / 1000
-            out.append(f"note {nid} ({lang}): too fast to read ({len(text)} characters in {dur / 1000:g} s; "
+        width = columns(text)  # Chinese and Japanese characters count two: they take longer to read
+        if dur and width * 1000 / dur > MAX_CPS:
+            need = -(-width * 1000 // MAX_CPS) / 1000
+            out.append(f"note {nid} ({lang}): too fast to read ({width} characters in {dur / 1000:g} s; "
                        f"allow at least {need:g} s)")
     for s in n.get("sources") or []:
         if isinstance(s, dict) and copied_from(texts[0][1], str(s.get("quote", ""))):
@@ -89,11 +94,14 @@ def title_problems(title: dict, notes: dict[str, dict]) -> list[str]:
 
 
 def expected_dir(title: dict) -> str | None:
-    imdb = (title.get("ids") or {}).get("imdb")
-    if not imdb:
-        return None
+    """SPEC 9.1: the IMDb id when there is one, else tmdb-{id} (or tvdb-{id} for a show)."""
+    ids = title.get("ids") or {}
     ep = title.get("episode")
-    return f"tv/{imdb}/s{ep['season']:02}e{ep['episode']:02}" if ep else f"movies/{imdb}"
+    key = ids.get("imdb") or (f"tmdb-{ids['tmdb']}" if ids.get("tmdb") else None) or (
+        f"tvdb-{ids['tvdb']}" if ep and ids.get("tvdb") else None)
+    if not key:
+        return None
+    return f"tv/{key}/s{ep['season']:02}e{ep['episode']:02}" if ep else f"movies/{key}"
 
 
 def check_title_dir(d: Path) -> list[str]:

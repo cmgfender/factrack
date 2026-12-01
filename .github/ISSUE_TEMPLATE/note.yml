@@ -59,6 +59,13 @@ body:
       description: "Notes written by an AI (for example in factrack-server) are welcome once you've checked them against the proof."
       options: ["Me", "An AI, and I checked it against the proof"]
       default: 0
+  - type: dropdown
+    id: spoiler
+    attributes:
+      label: Spoiler
+      description: Does the note give away something that happens later (a twist, the ending, who survives)? Apps let viewers hide these.
+      options: ["No", "Yes, it gives away something later"]
+      default: 0
   - type: checkboxes
     id: own-words
     attributes:

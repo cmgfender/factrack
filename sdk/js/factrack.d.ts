@@ -1,6 +1,8 @@
 export type Level = "light" | "medium" | "heavy";
 export type NoteSet = "official" | "all";
-export interface Pick { set?: NoteSet; level?: Level; lang?: string }
+export interface Pick { set?: NoteSet; level?: Level; lang?: string; categories?: string[];
+  /** false leaves out notes that give away something that happens later in the film. */
+  spoilers?: boolean }
 export interface Source { name: string; url: string; quote: string; retrieved?: string }
 export interface Anchor { text: string; cue_start_ms?: number; near?: { text: string; cue_start_ms: number }[] }
 export interface Note {
@@ -71,3 +73,10 @@ export function expandCategories(names: string[]): string[];
 export function repoBase(repo: string): string;
 export function mergeBundles(own: Bundle | null, community: Bundle | null, cues?: Cue[]): Bundle | null;
 export function mergeAll(bundles: (Bundle | null)[], cues?: Cue[]): Bundle | null;
+/** The track as WebVTT, for browsers, HLS and Apple players. */
+export function toVtt(track: Track, opts?: { prefix?: string; top?: boolean }): string;
+/** parseSrt reads WebVTT too; this is the same function. */
+export function parseVtt(text: string): Cue[];
+export function columns(text: string): number;
+export function isWide(ch: string): boolean;
+export function usable(note: unknown): boolean;

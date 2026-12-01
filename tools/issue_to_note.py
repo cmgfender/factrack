@@ -19,7 +19,8 @@ import new_note  # noqa: E402
 FIELDS = {"IMDb ID": "imdb", "Title": "title", "Season and episode (TV only)": "episode", "When it appears": "time",
           "Subtitle line at that moment": "line", "The note": "text", "Source name": "source",
           "Link to the exact version you read": "url", "The sentence that proves it": "quote",
-          "Kind of fact": "category", "Language you wrote it in": "lang", "Who wrote the words": "origin"}
+          "Kind of fact": "category", "Language you wrote it in": "lang", "Who wrote the words": "origin",
+          "Spoiler": "spoiler"}
 
 
 def parse_form(body: str) -> dict[str, str]:
@@ -45,6 +46,8 @@ def main(event_path: str) -> int:
             "--quote", " ".join(f.get("quote", "").split()), "--category", f.get("category") or "other",
             "--lang", (f.get("lang") or "en").strip(), "--author", issue["user"]["login"],
             "--origin", "ai" if (f.get("origin") or "").lower().startswith("an ai") else "human"]
+    if (f.get("spoiler") or "").lower().startswith("yes"):
+        args.append("--spoiler")
     ep = re.match(r"(?i)s(\d+)\s*e(\d+)", f.get("episode", "").strip())
     if ep:
         args += ["--season", ep.group(1), "--episode", ep.group(2)]

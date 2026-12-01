@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { compileTrack, parseSrt, sync, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt } from "../factrack.js";
+import { compileTrack, parseSrt, sync, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt, toVtt } from "../factrack.js";
 
 const VEC = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "tests", "vectors");
 const files = (sub, ext) => readdirSync(join(VEC, sub)).filter(f => f.endsWith(ext)).sort().map(f => join(VEC, sub, f));
@@ -13,6 +13,7 @@ const json = p => JSON.parse(readFileSync(p, "utf8"));
 for (const f of files("render", ".json")) {
   test(`render ${f.split("/").pop()}`, () => {
     assert.equal(toSrt(json(f)), readFileSync(f.replace(/\.json$/, ".srt"), "utf8"));
+    assert.equal(toVtt(json(f)), readFileSync(f.replace(/\.json$/, ".vtt"), "utf8"));
   });
 }
 for (const f of files("compile", ".json")) {
@@ -45,9 +46,9 @@ test("contribute links fill the community form exactly like the reference", () =
 });
 
 test("category filters pick exactly like the reference", () => {
-  for (const c of json(join(VEC, "compile-categories.json"))) {
-    const { set, level, lang, categories } = c.args;
-    assert.deepEqual(compileTrack(c.bundle, { set, level, lang, categories }), c.expected);
+  for (const c of json(join(VEC, "compile-options.json"))) {
+    const { set, level, lang, categories, spoilers } = c.args;
+    assert.deepEqual(compileTrack(c.bundle, { set, level, lang, categories, spoilers }), c.expected);
   }
   assert.throws(() => compileTrack({ notes: [] }, { categories: ["bloopers"] }), /unknown category/);
 });

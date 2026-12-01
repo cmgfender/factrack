@@ -30,8 +30,10 @@ and you can start small and go deeper later without changing anything you've bui
 | How many | `light`, `medium`, `heavy` | `level` |
 | Language | `en` and any translation | `lang` |
 | Kinds of notes | 16 categories in groups: trivia, goofs, details, other | `categories` |
+| Spoilers | Shown, or left out for first-time viewers | `spoilers` |
 | Fit to this copy | On with the copy's dialogue, or off | `sync(track, cues)` |
-| How they look | Your own UI, or subtitles with a prefix, at the top or bottom, alone or with dialogue | `toSrt`, `toCombinedSrt` |
+| How they look | Your own UI, or SubRip / WebVTT subtitles with a prefix, at the top or bottom, alone or with dialogue | `toSrt`, `toVtt`, `toCombinedSrt` |
+| Dialogue to fit with | The copy's SubRip or WebVTT subtitles | `parseSrt` reads both |
 | Sharing | A prefilled "Add a trivia note" link for any note, to any repository | `contributeUrl(note, title, { repo })` |
 
 **Where the notes come from is one option, too.** Out of the box, apps read the community repository directly: no

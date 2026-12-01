@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import validate  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
-from factrack_client import CATEGORIES  # noqa: E402  (the one list, shared with every library)
+from factrack_client import columns, CATEGORIES  # noqa: E402  (the one list, shared with every library)
 
 
 def parse_time(s: str) -> int:
@@ -67,6 +67,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--origin", choices=("human", "ai"), default="human",
                     help="who wrote the words: human (you) or ai (an AI wrote them and you checked them)")
     ap.add_argument("--title", help="title, only needed for the first note of a new title")
+    ap.add_argument("--spoiler", action="store_true", help="the note gives away something that happens later")
     a = ap.parse_args(argv)
 
     ep = a.season is not None and a.episode is not None
@@ -84,7 +85,7 @@ def main(argv: list[str]) -> int:
     start = parse_time(ask(a.at, "When does it appear (e.g. 25:40)"))
     text = ask(a.text, "The note, in your own words")
     nid = a.id or slug(text)
-    duration = max(6000, min(16000, -(-len(text) * 1000 // 15)))
+    duration = max(6000, min(16000, -(-columns(text) * 1000 // 15)))  # wide characters count two
     note = {
         "format": "factrack-note/0.2", "id": nid, "start_ms": start, "duration_ms": duration,
         "anchor": {"text": ask(a.line, "Subtitle line spoken right then"), "cue_start_ms": start},
@@ -96,6 +97,8 @@ def main(argv: list[str]) -> int:
     }
     if a.author:
         note["author"] = a.author
+    if a.spoiler:
+        note["spoiler"] = True
     path = d / "notes" / f"{nid}.json"
     if path.exists() and a.id:
         print(f"  ✗ A note called {nid} already exists for this title. Pick another --id.")

@@ -77,3 +77,14 @@ branch are rebuilt automatically.
 The Python library in `sdk/python` is the reference. If a rule changes on purpose, update SPEC.md and the Python
 library, run `python tests/make_vectors.py`, and make the JavaScript and Dart libraries pass the new vectors
 (`npm test` in `sdk/js`, `dart test` in `sdk/dart`).
+
+## Spoilers
+
+If your note gives away something that happens later (a twist, the ending, who survives), mark it as a spoiler: the
+form has a "Spoiler" question, and `tools/new_note.py` takes `--spoiler`. Apps let viewers watching for the first time
+leave these out. A spoiler can still be a great note; it just needs the flag.
+
+## Notes in other languages
+
+Chinese and Japanese notes count each character as two columns, so they may hold about half as many characters
+as an English note of the same length on screen, and need about twice as long per character to read.

@@ -28,6 +28,7 @@ Two promises shape every rule here:
 11. [Versions and compatibility](#11-versions-and-compatibility)
 12. [Security and privacy](#12-security-and-privacy)
 13. [Licensing and credit](#13-licensing-and-credit)
+14. [Out of scope](#14-out-of-scope-informative)
 
 Appendices: [A. Contribute links](#appendix-a-contribute-links) · [B. Reference implementations](#appendix-b-reference-implementations)
 
@@ -44,10 +45,10 @@ An implementation claims one or more **conformance classes**. Each class names t
 | Class | Does | Sections | Vectors |
 | --- | --- | --- | --- |
 | **Player** | Shows a ready-made track | 3.5, 5 | none (behaviour only) |
-| **Reader** | Reads bundles and picks a track | 3, 4, 5 | `compile/`, `compile-categories.json` |
+| **Reader** | Reads bundles and picks a track | 3, 4, 5 | `compile/`, `compile-options.json` |
 | **Fitter** | Fits a track to a copy's dialogue | 6 | `sync/` |
 | **Merger** | Combines bundles from several sources | 7 | `merge.json` |
-| **Renderer** | Writes subtitle files | 8 | `render/`, `render-combined/` |
+| **Renderer** | Writes subtitle files | 8 | `render/` (`.srt` and `.vtt`), `render-combined/` |
 | **Writer** | Creates or edits notes and titles | 3, 13 | every file it writes passes `schema/` and 3.3–3.4 |
 | **Repository** | Publishes notes for others to read | 9 | its `index.json` and files pass `schema/` |
 | **Server** | Offers notes over HTTP | 10, plus Reader and Merger | as Reader and Merger |
@@ -62,7 +63,7 @@ vectors, so that every app keeps giving the same result.
   without a byte-order mark. Object member names are unique. Writers **SHOULD** indent with two spaces and end the
   file with a newline; readers **MUST NOT** depend on formatting or member order.
 - **Text.** Strings **SHOULD** be in Unicode Normalization Form C. A *character* is one Unicode code point; lengths
-  and widths count code points.
+  count code points, and widths on screen count columns (below).
 - **Times** are non-negative integers, in milliseconds from the start of the video.
 - **Integer arithmetic.** `floor(x)` rounds toward negative infinity; for the non-negative values in this document it
   equals truncation. Speeds (6.3) are IEEE 754 binary64 values computed as the quotients written there.
@@ -72,8 +73,13 @@ vectors, so that every app keeps giving the same result.
 - **Whitespace** means exactly these code points, the set JavaScript's `\s` matches: U+0009–U+000D, U+0020, U+00A0,
   U+1680, U+2000–U+200A, U+2028, U+2029, U+202F, U+205F, U+3000, U+FEFF. (U+0085 is not whitespace here.)
   *Trimming* removes whitespace from both ends; *collapsing* replaces each run of whitespace with one U+0020.
-- **IMDb ids** match `tt` followed by 7 to 9 digits. A movie is identified by its own id, an episode by its show's id
-  plus its season and episode numbers.
+- **Wide characters** are those in U+2E80–U+2FFF, U+3001–U+303F, U+3040–U+31FF, U+3400–U+4DBF, U+4E00–U+9FFF,
+  U+F900–U+FAFF, U+FE30–U+FE4F, U+FF00–U+FFEF and U+20000–U+3FFFF: Chinese, Japanese and their punctuation, which are
+  written without spaces between words and take two columns on screen. The **columns** of a string are its
+  characters, counting each wide character twice.
+- **Title keys.** A movie is identified by its IMDb id (`tt` and 7 to 9 digits), or if it has none by `tmdb-` and its
+  TMDB id. An episode is identified by its show's key (IMDb id, else `tmdb-` or `tvdb-` and the show's id) plus its
+  season and episode numbers.
 
 ## 3. Files
 
@@ -150,12 +156,13 @@ express. Readers follow 11.1, which is more forgiving.
 | `format` | in a note file | string | `factrack-note/0.2`. Omitted inside bundles and tracks |
 | `id` | yes | string | `[a-z0-9][a-z0-9-]{0,47}`. Unique within the title, and the note file's name |
 | `start_ms` | yes | integer | When the note appears, in the reference copy |
-| `duration_ms` | yes | integer | 3,000 to 20,000, and at least 50 ms per character of `text` (at most 20 characters a second) |
+| `duration_ms` | yes | integer | 3,000 to 20,000, and at least 50 ms per column of `text` (at most 20 columns a second, so 10 Chinese or Japanese characters) |
 | `anchor` | yes | object | The dialogue line spoken at `start_ms`: `text` (non-empty) and `cue_start_ms` (when that line starts in the reference copy) |
 | `anchor.near` | no | array | Up to 4 nearby lines, `{"text", "cue_start_ms"}`, used when another release words the anchor line differently |
 | `lang` | yes | string | Language of `text` |
 | `text` | yes | string | 1 to 200 characters of plain text in the writer's own words (3.4). No line breaks, tabs, `<`, `>`, `{`, `}` or links (put those in `sources`) |
 | `category` | no | string | One of the categories in 3.3. Absent means `other` |
+| `spoiler` | no | boolean | `true` if the note gives away something that happens later in the film or show (a twist, an ending, who survives). Absent means `false` |
 | `sources` | yes | array | At least one proof (3.4) |
 | `origin` | yes | string | `ai` if a machine wrote the words, `human` if a person did |
 | `reviewed` | yes | boolean | `true` only once a person has checked the note against its proof |
@@ -192,10 +199,10 @@ A goof needs proof like any other note: a source that describes the mistake.
 | `quote` | yes | string | At least 25 characters copied word for word from that version, enough on its own to support the note |
 | `retrieved` | no | string | `YYYY-MM-DD` |
 
-The note's `text` **MUST** be a rewrite, never a copy. To test: reduce both the text and the quote to ASCII
-(Unicode NFKD, then drop non-ASCII), lowercase, turn every character other than `a`–`z` and `0`–`9` into a space,
-and collapse spaces. If the reduced text is at least 40 characters long and its longest common substring with the
-reduced quote is at least 60% of its length, it is a copy. Text from sources that don't allow reuse (IMDb trivia, for example) **MAY** be quoted
+The note's `text` **MUST** be a rewrite, never a copy. To test: reduce both the text and the quote (Unicode NFKD;
+remove combining marks; lowercase; turn every character that isn't a letter or number into a space; collapse
+spaces). If the reduced text is at least 40 columns wide and its longest common substring with the reduced quote is
+at least 60% of its length, it is a copy. Text from sources that don't allow reuse (IMDb trivia, for example) **MAY** be quoted
 as proof only. A Writer **MUST NOT** set `reviewed` for a note whose proof it hasn't shown to a person.
 
 ### 3.5 Bundle and Track
@@ -210,7 +217,7 @@ A **track** is what a Player needs and nothing more:
 | `format` | yes | `factrack/0.2` |
 | `title`, `ids`, `episode`, `reference`, `license` | as in the title | Copied from the bundle when present |
 | `language` | yes | The language every note's `text` is in |
-| `selection` | yes | `{"set", "level"}` and, when a category filter was used, `categories` (4) |
+| `selection` | yes | `{"set", "level"}`, plus `categories` when a category filter was used and `"spoilers": false` when spoilers were left out (4) |
 | `notes` | yes | Notes sorted by `start_ms`, then `id`. Each has the note's members except `format`, `lang`, `translations` and `author`, plus `translated_from` (a language tag) when its text is a translation. A fitted track's notes also have `sync` (6.5) |
 
 In a track, at most one note is on screen at any moment.
@@ -219,12 +226,14 @@ In a track, at most one note is on screen at any moment.
 
 `{"format": "factrack-index/0.2", "titles": [...]}`. Each entry has `path` (9.1), `title`, `ids`, `episode`,
 `languages` (sorted), `notes` (how many in the bundle), `official` (how many in the master) and `counts` (how many
-notes each ready-made track holds, keyed `{set}-{level}.{lang}`).
+notes each ready-made track holds, keyed `{set}-{level}.{lang}`). An index **SHOULD** also have `repository`: `name`
+(shown to viewers as where the notes come from), and optionally `contribute` (the GitHub `owner/name` that takes new
+notes, Appendix A), `homepage`, `license` and `languages`.
 
 ## 4. Picking notes
 
 A Reader turns a bundle into a track for one **set**, one **level**, one **language** and, optionally, a list of
-**categories**.
+**categories** and a **no spoilers** choice.
 
 **Usable notes.** A Reader uses only notes that are objects with a non-empty string `id`, integer `start_ms` ≥ 0,
 integer `duration_ms` ≥ 1 and a non-empty string `text`; it ignores the rest (11.1). If several usable notes share an
@@ -255,13 +264,14 @@ some note has text in, sorted.
 **Steps.**
 
 1. If categories were asked for, expand them (3.3). An empty list means no filter.
-2. Go through the candidates in order. Skip a note that has no text in the language, or, with a filter, whose
-   `category` (`other` when absent or empty) isn't in the expanded list.
+2. Go through the candidates in order. Skip a note that has no text in the language; with a filter, whose
+   `category` (`other` when absent or empty) isn't in the expanded list; and with no spoilers, whose `spoiler` is
+   `true`.
 3. Pick the note unless, for some note C already picked, `|start − C.start| < gap`, or the two would be on screen
    together: `start < C.start + C.duration` and `C.start < start + duration`.
 4. Each picked note becomes a track note (3.5) with the text, origin and reviewed of the chosen language.
 5. Sort the picked notes by `start_ms`, then `id`. `selection` is `{"set", "level"}`, plus `"categories"`: the
-   expanded list, when a non-empty filter was given.
+   expanded list, when a non-empty filter was given, plus `"spoilers": false` when spoilers were left out.
 
 *(informative)* Because the master is ranked, every level shows the best notes, and the result scales on its own: a
 film with six notes looks much the same at every level, one with sixty shows a handful at Light and plenty at Heavy.
@@ -275,7 +285,12 @@ A Player:
 - **MUST** show `text` as plain text. It **MUST NOT** interpret any part of it as markup, a link or a command.
 - **SHOULD** make each note's proof reachable (for example a button, or a QR code on a TV) and **SHOULD** show the
   credit in 13.
-- **SHOULD** let the viewer choose the level, and turn notes off.
+- **SHOULD** let the viewer choose the level, leave out spoilers, and turn notes off.
+- Follows the playback position whatever the playback speed, and after a seek shows whichever note's window holds
+  the new position. While paused, the note on screen stays.
+- **SHOULD** expose the note's text to the platform's accessibility features (a screen reader announces it as it
+  appears), and **SHOULD** let viewers pause on a note to finish reading it.
+- **SHOULD NOT** cover burned-in text or the dialogue subtitles: if both are shown, notes go at the top.
 - **MAY** fit the track to the copy being played first (6). Without fitting, it shows the times as written.
 
 ## 6. Fitting to a copy
@@ -286,19 +301,22 @@ note on the wrong scene is worse than not showing it.
 
 ### 6.1 Dialogue
 
-The copy's dialogue is a list of **cues** `(start, end, text)` in file order. From SubRip (`.srt`) text: remove a
-leading U+FEFF; split into blocks at blank lines (a line break, optional whitespace, a line break); in each block
-find the first line containing `-->` and read the two times on either side as `H:MM:SS,mmm` (hours of any length;
-`.` also accepted for `,`; 1 to 3 fraction digits, right-padded with zeros); skip a block without one. Each later line
-has every `<…>` tag and `{\…}` override removed and is trimmed; empty lines are dropped, and a block with no lines
-left is skipped. The cue's text is its lines joined by one space.
+The copy's dialogue is a list of **cues** `(start, end, text)` in file order, read from SubRip (`.srt`) or WebVTT
+(`.vtt`) text the same way: remove a leading U+FEFF; the text is WebVTT if it then starts with `WEBVTT`. Split into
+blocks at blank lines (a line break, optional whitespace, a line break); in each block find the first line containing
+`-->` and read the first time on each side of it as `[H:]MM:SS,mmm` (hours of any length and optional; `.` also
+accepted for `,`; 1 to 3 fraction digits, right-padded with zeros); skip a block without one (a WebVTT header,
+`NOTE` or `STYLE` block). Anything after the end time (WebVTT cue settings) is ignored. Each later line has every
+`<…>` tag and `{\…}` override removed; in WebVTT, the character references `&amp;` `&lt;` `&gt;` `&quot;` `&apos;`
+`&nbsp;` `&lrm;` `&rlm;` and numeric `&#…;` / `&#x…;` are then decoded. Lines are trimmed; empty lines are dropped,
+and a block with no lines left is skipped. The cue's text is its lines joined by one space.
 
 ### 6.2 Matching lines
 
 **Words of a line.** Lowercase it (Unicode default full case mapping, as JavaScript's `toLowerCase()`), then replace
 each character of the first string below by the character at the same position in the second, then replace every
-character that is not a Unicode letter or number (General Category L or N) by a space, and split on spaces into
-words, dropping empty ones.
+character that is not a Unicode letter or number (General Category L or N) by a space, put a space on both sides of
+every wide character (so each counts as a word), and split on spaces into words, dropping empty ones.
 
 ```
 ςàáâãäåçèéêëìíîïñòóôõöùúûüýÿāăąćĉċčďēĕėęěĝğġģĥĩīĭįĵķĺļľŀńņňŉōŏőŕŗřśŝşšţťũūŭůűųŵŷźżžſơưǎǐǒǔǖǘǚǜǟǡǧǩǫǭǰǵǹǻȁȃȅȇȉȋȍȏȑȓȕȗșțȟȧȩȫȭȯȱȳ
@@ -392,8 +410,15 @@ A Renderer writes a track as SubRip text:
 2. Collapse and trim the note's `text`. Replace `<` by `‹` (U+2039), `>` by `›` (U+203A), `{` by `(` and `}` by `)`,
    so a note can never restyle or move the subtitles. If the prefix (default `ⓘ `, U+24D8 U+0020) isn't empty after
    trimming, the text is prefix + text, collapsed and trimmed again.
-3. **Wrap** greedily at 42 characters: words are separated by single spaces; add each word to the current line if
-   the line stays within the width, else start a new line. A word longer than the width gets a line of its own.
+3. **Wrap** greedily at 42 columns. Split the text at spaces into words. Within a word, a line may also break before
+   or after a wide character, except before a character of the first set below or after one of the second (kinsoku
+   shori). Add each piece to the current line (with its space, if it began a word) when the line's columns stay
+   within the width; otherwise start a new line with it. A piece wider than the width gets a line of its own.
+
+   ```
+   no line starts with:  、。，．・：；？！ー）」』】〕〉》〙〗｝］〟’”ゝゞヽヾぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ
+   no line ends with:    （「『【〔〈《〘〖｛［〝‘“
+   ```
 4. One line is one page. Otherwise the note needs P = ceil(lines ÷ 2) pages: re-wrap at each width from 42 down to 1
    and use the first that gives exactly 2 × P lines; if none does, keep the 42-character wrap. Pages are consecutive
    pairs of lines.
@@ -414,7 +439,13 @@ slices with none. The slice's text is every active trivia line (each wrapped as 
 then every active dialogue line, in event order. A slice whose text equals the previous slice's text and which starts
 where that one ends extends it. Write the slices as cues as in 8.1 step 6.
 
-### 8.3 File names
+### 8.3 WebVTT
+
+A Renderer **MAY** write the same cues as WebVTT, for browsers, HLS and Apple players: the text `WEBVTT`, an empty
+line, then the cues of 8.1 with times as `HH:MM:SS.mmm` and every `&` in their lines written `&amp;`. Instead of
+`{\an8}`, ` line:0` after the end time asks for the top of the screen.
+
+### 8.4 File names
 
 A sidecar subtitle file is named `{video name}.{code}.srt` next to the video, with code `zxx` for trivia only and
 `mis` for dialogue + trivia, so neither is mistaken for real subtitles. A Fitter **MUST NOT** read a file it or another
@@ -427,10 +458,10 @@ Factrack Renderer wrote (codes `zxx`, `mis`) as a copy's dialogue.
 A repository keeps one folder per movie or episode, whatever the release, cut or rip:
 
 ```
-tracks/movies/{imdb}/title.json
-tracks/movies/{imdb}/notes/{note id}.json
-tracks/tv/{show imdb}/s{season}e{episode}/title.json          season and episode: at least 2 digits, zero-padded
-tracks/tv/{show imdb}/s{season}e{episode}/notes/{note id}.json
+tracks/movies/{key}/title.json                               key: the IMDb id, else tmdb-{id} (2)
+tracks/movies/{key}/notes/{note id}.json
+tracks/tv/{show key}/s{season}e{episode}/title.json          season and episode: at least 2 digits, zero-padded
+tracks/tv/{show key}/s{season}e{episode}/notes/{note id}.json
 ```
 
 The part after `tracks/` is the title's **path**. A note's file name is its `id` plus `.json`.
@@ -472,6 +503,7 @@ also accept a bare IMDb id for a movie.
 | `level` | `light`, `medium`, `heavy` |
 | `lang` | A language tag |
 | `categories` | Comma-separated categories and groups; empty means every category |
+| `spoilers` | `false` leaves out notes marked `spoiler` |
 
 An unknown value for any of these is a 400.
 
@@ -482,8 +514,14 @@ An unknown value for any of these is a 400.
 | `GET /api/v1/tracks/{path}/bundle` | The bundle, merged per `source` (7) |
 | `GET /api/v1/tracks/{path}/notes?from_ms=&to_ms=` | `{"notes": [...]}`: the track's notes on screen at any time from `from_ms` (default 0) to `to_ms` (default the end) |
 | `GET /api/v1/tracks/{path}.srt?top=` | The track as SubRip (8.1), `text/plain; charset=utf-8`; `top=true` adds `{\an8}` |
+| `GET /api/v1/tracks/{path}.vtt?top=` | The track as WebVTT (8.3), `text/vtt; charset=utf-8`; `top=true` adds `line:0` |
 
-A title with no notes from the chosen source is a 404. Servers tied to a media library **MAY** add endpoints keyed by
+A title with no notes from the chosen source is a 404.
+
+**Discovery.** A Server **MUST** answer `GET /.well-known/factrack` with `{"factrack": "0.2", "name", "api":
+"/api/v1", "classes", "sources", "formats", "repositories": [{"name", "url"}]}`, so an app given only an address can
+tell it is a Factrack server and what it offers. A Server on a local network **MAY** also advertise itself with
+DNS-SD as service type `_factrack._tcp`, with a TXT record `path=/.well-known/factrack`. Servers tied to a media library **MAY** add endpoints keyed by
 that library's own ids (factrack-server's `GET /api/v1/plex/{ratingKey}/notes` returns notes already fitted to that
 file, each with a `contribute_url`); such endpoints are outside this standard.
 
@@ -541,6 +579,21 @@ title's `license`.
 
 This document, the schemas, the vectors and the reference libraries are MIT licensed
 ([LICENSE-spec](LICENSE-spec)).
+
+## 14. Out of scope *(informative)*
+
+Things this version deliberately leaves to implementations, and may cover later:
+
+- **Scripts that need a dictionary to break lines**, such as Thai, Lao, Khmer and Burmese. Their notes wrap only at
+  spaces, so writers should keep them short.
+- **Right-to-left text** (Arabic, Hebrew) needs nothing special in the files. Players lay it out with the platform's
+  bidirectional algorithm; the prefix is a neutral symbol and takes the text's direction.
+- **A file holding several episodes**, live TV and streams without a stable title: each episode is its own title,
+  and switching titles mid-file is up to the player.
+- **Notes about a show or a franchise as a whole**, rather than one moment of one title.
+- **Images, audio, or links inside notes.** Notes are one line of plain text, on purpose.
+- **Accounts, ratings and voting.** The official master is ranked by a repository's maintainers; how they decide is
+  their own process.
 
 ## Appendix A. Contribute links
 

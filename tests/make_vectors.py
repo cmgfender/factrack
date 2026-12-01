@@ -133,8 +133,8 @@ def drift_case():
     return track, srt(lines)
 
 
-def category_cases():
-    notes = [note("p", 60, category="production"), note("c", 400, category="continuity"),
+def option_cases():
+    notes = [note("p", 60, category="production", spoiler=True), note("c", 400, category="continuity"),
              note("m", 900, category="music"), note("e", 1400, category="easter-egg"), note("u", 2000),
              note("g", 2600, category="crew-visible", reviewed=False, origin="ai"), note("z", 3200, category="")]
     notes[4].pop("category", None)  # no category: counts as "other"
@@ -144,6 +144,12 @@ def category_cases():
         for s in fk.SETS:
             args = {"set": s, "level": "heavy", "lang": "en", "categories": cats}
             out.append({"bundle": b, "args": args, "expected": fk.compile_track(b, s, "heavy", "en", cats)})
+    # Spoilers: p gives away the ending. Left out only when the viewer asks for no spoilers.
+    for cats in ([], ["trivia"]):
+        for spoilers in (True, False):
+            args = {"set": "official", "level": "heavy", "lang": "en", "categories": cats, "spoilers": spoilers}
+            out.append({"bundle": b, "args": args,
+                        "expected": fk.compile_track(b, "official", "heavy", "en", cats, spoilers=spoilers)})
     return out
 
 
@@ -213,17 +219,56 @@ def render_cases():
                      ("c2", 30000, 5000, "Short note."))
     dialogue = srt([(8000, 11000, "Welcome to Gull Rock, Mr. Hale."), (12000, 14500, "<i>The keeper's gone.</i>"),
                     (29000, 31000, "Light the lamp."), (31000, 34000, "Before the ferry comes in.")])
-    return {"06-untrusted-markup": markup}, {"01-overlaps": (combined, dialogue)}
+    wide = track(("w1", 10000, 9000, "この灯台は実際にメイン州の海岸にあり、今も現役で使われています。撮影には三週間かかりました。"),
+                 ("w2", 30000, 8000, "这座灯塔真实存在，位于缅因州海岸，至今仍在使用。"),
+                 ("w3", 50000, 8000, "「ショーシャンクの空に」は、Blu-ray版で約142分です。"))
+    wide["language"] = "ja"
+    return {"06-untrusted-markup": markup, "07-wide-scripts": wide}, {"01-overlaps": (combined, dialogue)}
+
+
+JA_LINES = [(10, "ようこそ、ガル・ロックへ。"), (60, "前の灯台守は急いで出て行った。"), (120, "フェリーが来る前に灯りをつけろ。"),
+            (200, "この塔は父が1898年に建てたんだ。"), (300, "嵐が東から来るぞ。"), (420, "灯りはまだ燃えている。")]
+
+
+def webvtt_case():
+    """The copy's dialogue as WebVTT: a header, NOTE and STYLE blocks, cue settings, times without hours,
+    voice and class tags, and character references."""
+    notes = [note(f"v{k}", t, f"Note {k}", anchor={"text": text, "cue_start_ms": t * 1000})
+             for k, (t, text) in enumerate(LINES) if k % 3 == 0]
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=523200), "all", "heavy")
+    def t(ms):
+        return f"{ms // 60000:02}:{ms // 1000 % 60:02}.{ms % 1000:03}"
+    out = ["WEBVTT - a release's dialogue", "", "NOTE made by hand for this test", "", "STYLE", "::cue { color: yellow }", ""]
+    for k, (sec, text) in enumerate(LINES):
+        ms = sec * 1000 + 7000
+        text = text.replace("'", "&apos;").replace("Mr.", "Mr.&nbsp;").replace("Hale", "<v Keeper>Hale</v>")
+        out += [f"cue-{k}", f"{t(ms)} --> {t(ms + 3200)} align:start position:10%", f"<c.dialogue>{text}</c>", ""]
+    return track, "\n".join(out)
+
+
+def japanese_case():
+    """Japanese has no spaces between words: lines still match, even reworded, a character at a time."""
+    notes = [note(f"j{k}", t, f"Note {k}", anchor={"text": text, "cue_start_ms": t * 1000})
+             for k, (t, text) in enumerate(JA_LINES) if k % 2 == 0]
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=423200), "all", "heavy")
+    copy = [((t + 8) * 1000, (t + 8) * 1000 + 3000, text) for t, text in JA_LINES]
+    copy[2] = (128000, 131000, "フェリーが来る前に、灯りをつけるんだ。")  # reworded in this release's subtitles
+    return track, srt(copy)
 
 
 def main():
     vdir = ROOT / "tests" / "vectors"
-    (vdir / "compile-categories.json").write_text(json.dumps(category_cases(), indent=2, ensure_ascii=False) + "\n",
+    (vdir / "compile-categories.json").unlink(missing_ok=True)  # renamed: it holds every picking option now
+    (vdir / "compile-options.json").write_text(json.dumps(option_cases(), indent=2, ensure_ascii=False) + "\n",
                                                   encoding="utf-8")
     plain_cases, combined_cases = render_cases()
+    for f in sorted((vdir / "render").glob("*.json")):  # every render vector also as WebVTT
+        if f.stem not in plain_cases:
+            f.with_suffix(".vtt").write_text(fk.to_vtt(json.loads(f.read_text(encoding="utf-8"))), encoding="utf-8")
     for name, t in plain_cases.items():
         (vdir / "render" / f"{name}.json").write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         (vdir / "render" / f"{name}.srt").write_text(fk.to_srt(t), encoding="utf-8")
+        (vdir / "render" / f"{name}.vtt").write_text(fk.to_vtt(t), encoding="utf-8")
     (vdir / "render-combined").mkdir(exist_ok=True)
     for name, (t, dialogue) in combined_cases.items():
         (vdir / "render-combined" / f"{name}.json").write_text(json.dumps(
@@ -248,7 +293,8 @@ def main():
             {"track": track, "dialogue_srt": dialogue, "expected": {"track": fitted, "stats": stats}},
             indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(name, stats, [(n["id"], n["start_ms"], n["sync"]["method"]) for n in fitted["notes"]])
-    for name, (track, dialogue) in {"05-repeated-line": repeat_case(), "06-uneven-drift": drift_case()}.items():
+    for name, (track, dialogue) in {"05-repeated-line": repeat_case(), "06-uneven-drift": drift_case(),
+                                    "08-japanese": japanese_case(), "09-webvtt-dialogue": webvtt_case()}.items():
         fitted, stats = fk.sync(track, fk.parse_srt(dialogue))
         (vdir / "sync" / f"{name}.json").write_text(json.dumps(
             {"track": track, "dialogue_srt": dialogue, "expected": {"track": fitted, "stats": stats}},

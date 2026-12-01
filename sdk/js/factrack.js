@@ -186,7 +186,7 @@ export function ranked(bundle, set) {
 
 /** Pick the notes for one set, level and language, optionally only some categories or groups (e.g. ["goofs"]).
  *  Returns a ready-to-play track (factrack/0.2). */
-export function compileTrack(bundle, { set = "official", level = "medium", lang = "en", categories } = {}) {
+export function compileTrack(bundle, { set = "official", level = "medium", lang = "en", categories, spoilers = true } = {}) {
   if (!SETS.includes(set)) throw new Error(`set must be one of ${SETS}`);
   if (!Object.hasOwn(LEVELS, level)) throw new Error(`level must be one of ${Object.keys(LEVELS)}`);
   const wanted = categories && categories.length ? expandCategories(categories) : null;
@@ -196,6 +196,7 @@ export function compileTrack(bundle, { set = "official", level = "medium", lang 
   const chosen = [];
   for (const note of ranked(bundle, set)) {
     if (wanted && !wanted.includes(note.category || "other")) continue;
+    if (!spoilers && note.spoiler === true) continue;  // it gives away something that happens later
     const words = noteText(note, lang);
     if (!words) continue;
     const s = note.start_ms, e = s + note.duration_ms;
@@ -209,6 +210,7 @@ export function compileTrack(bundle, { set = "official", level = "medium", lang 
   for (const k of TITLE_FIELDS) if (k in bundle) track[k] = bundle[k];
   const selection = { set, level };
   if (wanted) selection.categories = wanted;
+  if (!spoilers) selection.spoilers = false;
   return Object.assign(track, { language: lang, selection, notes: chosen });
 }
 
@@ -237,11 +239,20 @@ const FOLD = new Map([...FOLD_FROM].map((c, i) => [c, FOLD_TO[i]]));
 const ALNUM = /[\p{L}\p{N}]/u;
 
 /** Words of a line for matching: lowercase, accents folded, anything but letters and digits is a space. */
+// Chinese and Japanese write without spaces, so each of their characters counts as a word when matching lines, may
+// start a new subtitle line, and takes two columns of width (SPEC 2, "Wide scripts").
+const WIDE = [[0x2E80, 0x2FFF], [0x3001, 0x303F], [0x3040, 0x31FF], [0x3400, 0x4DBF], [0x4E00, 0x9FFF],
+  [0xF900, 0xFAFF], [0xFE30, 0xFE4F], [0xFF00, 0xFFEF], [0x20000, 0x3FFFF]];
+export function isWide(ch) {
+  const o = ch.codePointAt(0);
+  return WIDE.some(([a, b]) => a <= o && o <= b);
+}
+
 export function normalize(text) {
   let s = "";
   for (const ch of text.toLowerCase()) {
     const c = FOLD.get(ch) || ch;
-    s += ALNUM.test(c) ? c : " ";
+    s += ALNUM.test(c) ? (isWide(c) ? ` ${c} ` : c) : " ";
   }
   return s.split(/\s+/).filter(Boolean);
 }
@@ -372,7 +383,14 @@ export function sync(track, cues) {
 
 // ------------------------------------------------------------ subtitles in and out
 
-const TIME = /(\d+):(\d{2}):(\d{2})[,.](\d{1,3})/;
+const TIME = /(?:(\d+):)?(\d{2}):(\d{2})[,.](\d{1,3})/;  // WebVTT may leave out the hours
+const ENTITY = /&(amp|lt|gt|quot|apos|nbsp|lrm|rlm);|&#([0-9]+);|&#[xX]([0-9a-fA-F]+);/g;
+const NAMED = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: "\u00a0", lrm: "\u200e", rlm: "\u200f" };
+const entity = (m, name, dec, hex) => {
+  if (name) return NAMED[name];
+  const cp = dec ? parseInt(dec, 10) : parseInt(hex, 16);
+  return cp > 0 && cp <= 0x10FFFF && !(cp >= 0xD800 && cp <= 0xDFFF) ? String.fromCodePoint(cp) : m;
+};
 const TAGS = /<[^>]+>|\{\\[^}]*\}/g;
 
 const runtimeOf = b => (b.reference || {}).runtime_ms;
@@ -431,17 +449,20 @@ export function mergeAll(bundles, cues) {
 }
 
 /** A copy's dialogue subtitles as [{ start_ms, end_ms, text, lines }], tags removed. */
+/** A copy's dialogue subtitles, SubRip or WebVTT, as [{start_ms, end_ms, text, lines}], tags removed. */
 export function parseSrt(text) {
   const cues = [];
-  for (const block of text.replace(/^﻿/, "").trim().split(/\r?\n\s*\r?\n/)) {
+  text = text.replace(/^﻿/, "");
+  const vtt = text.startsWith("WEBVTT");
+  for (const block of text.trim().split(/\r?\n\s*\r?\n/)) {
     const lines = block.split(/\r?\n/).filter(l => l.trim());
     const t = lines.findIndex(l => l.includes("-->"));
     if (t < 0) continue;
     const i = lines[t].indexOf("-->");
     const times = [lines[t].slice(0, i), lines[t].slice(i + 3)].map(x => x.match(TIME));
     if (!times[0] || !times[1]) continue;
-    const [start, end] = times.map(m => ((+m[1] * 60 + +m[2]) * 60 + +m[3]) * 1000 + +m[4].padEnd(3, "0"));
-    const body = lines.slice(t + 1).map(l => l.replace(TAGS, "").trim()).filter(Boolean);
+    const [start, end] = times.map(m => ((+(m[1] || 0) * 60 + +m[2]) * 60 + +m[3]) * 1000 + +m[4].padEnd(3, "0"));
+    const body = lines.slice(t + 1).map(l => { l = l.replace(TAGS, ""); return (vtt ? l.replace(ENTITY, entity) : l).trim(); }).filter(Boolean);
     if (body.length) cues.push({ start_ms: start, end_ms: end, text: body.join(" "), lines: body });
   }
   return cues;
@@ -462,13 +483,39 @@ const clean = t => t.replace(/\s+/g, " ").trim();
 const PLAIN = { "<": "\u2039", ">": "\u203a", "{": "(", "}": ")" };
 const plain = t => t.replace(/[<>{}]/g, c => PLAIN[c]);
 
+// A line may not start with closing punctuation, or end with opening punctuation (kinsoku shori).
+const NO_START = new Set(Array.from("、。，．・：；？！ー）」』】〕〉》〙〗｝］〟’”ゝゞヽヾぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ"));
+const NO_END = new Set(Array.from("（「『【〔〈《〘〖｛［〝‘“"));
+
+/** How wide a line is: wide (Chinese and Japanese) characters count two, everything else one. */
+export function columns(text) {
+  let n = 0;
+  for (const c of text) n += isWide(c) ? 2 : 1;
+  return n;
+}
+
+function units(text) {
+  const out = [];
+  for (const word of text.split(" ")) {
+    let piece = "", sep = " ", prev = "";
+    for (const ch of word) {
+      if (piece && (isWide(ch) || isWide(prev)) && !NO_START.has(ch) && !NO_END.has(prev)) {
+        out.push([sep, piece]); piece = ""; sep = "";
+      }
+      piece += ch; prev = ch;
+    }
+    out.push([sep, piece]);
+  }
+  return out;
+}
+
 export function wrap(text, width = LINE_WIDTH) {
   const lines = [];
   let line = "";
-  for (const word of text.split(" ")) {
-    if (!line) line = word;
-    else if (cps(line) + 1 + cps(word) <= width) line += " " + word;
-    else { lines.push(line); line = word; }
+  for (const [sep, piece] of units(text)) {
+    if (!line) line = piece;
+    else if (columns(line) + columns(sep) + columns(piece) <= width) line += sep + piece;
+    else { lines.push(line); line = piece; }
   }
   if (line) lines.push(line);
   return lines;
@@ -519,6 +566,16 @@ function notePages(track, prefix) {
 export function toSrt(track, { prefix = DEFAULT_PREFIX, top = false } = {}) {
   return notePages(track, prefix)
     .map(([s, e, page], i) => `${i + 1}\n${fmt(s)} --> ${fmt(e)}\n${top ? "{\\an8}" : ""}${page.join("\n")}\n`)
+    .join("\n");
+}
+
+export const parseVtt = parseSrt;
+const fmtVtt = ms => fmt(ms).replace(",", ".");
+
+/** The track as a WebVTT file (SPEC 8.4): the same cues as toSrt. */
+export function toVtt(track, { prefix = DEFAULT_PREFIX, top = false } = {}) {
+  return ["WEBVTT\n"].concat(notePages(track, prefix)
+    .map(([s, e, page], i) => `${i + 1}\n${fmtVtt(s)} --> ${fmtVtt(e)}${top ? " line:0" : ""}\n${page.map(l => l.replace(/&/g, "&amp;")).join("\n")}\n`))
     .join("\n");
 }
 

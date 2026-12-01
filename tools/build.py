@@ -27,6 +27,9 @@ def write(path: Path, obj) -> None:
 
 def build(src: Path, out: Path) -> dict:
     index = {"format": "factrack-index/0.2", "titles": []}
+    about = src.parent / "repository.json"  # who publishes these notes, and where new ones go (SPEC 3.6)
+    if about.exists():
+        index["repository"] = json.loads(about.read_text(encoding="utf-8"))
     for title_json in sorted(src.rglob("title.json")):
         d = title_json.parent
         rel = d.relative_to(src).as_posix()

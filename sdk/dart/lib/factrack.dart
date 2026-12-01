@@ -277,7 +277,11 @@ List<Json> ranked(Json bundle, String set) {
 /// Pick the notes for one set, level and language, optionally only some [categories] or groups (e.g. ['goofs']).
 /// Returns a ready-to-play track (factrack/0.2).
 Json compileTrack(Json bundle,
-    {String set = 'official', String level = 'medium', String lang = 'en', List<String>? categories}) {
+    {String set = 'official',
+    String level = 'medium',
+    String lang = 'en',
+    List<String>? categories,
+    bool spoilers = true}) {
   if (!sets.contains(set)) throw ArgumentError('set must be one of $sets');
   final wanted = categories != null && categories.isNotEmpty ? expandCategories(categories) : null;
   // Nobody has checked and ranked this title's notes yet: show them all rather than none.
@@ -288,6 +292,7 @@ Json compileTrack(Json bundle,
   for (final note in ranked(bundle, set)) {
     final cat = note['category'];
     if (wanted != null && !wanted.contains(cat is String && cat.isNotEmpty ? cat : 'other')) continue;
+    if (!spoilers && note['spoiler'] == true) continue; // it gives away something that happens later
     final words = noteText(note, lang);
     if (words == null) continue;
     final s = note['start_ms'] as int, e = s + (note['duration_ms'] as int);
@@ -312,7 +317,12 @@ Json compileTrack(Json bundle,
     if (bundle.containsKey(k)) track[k] = bundle[k];
   }
   track['language'] = lang;
-  track['selection'] = <String, dynamic>{'set': set, 'level': level, if (wanted != null) 'categories': wanted};
+  track['selection'] = <String, dynamic>{
+    'set': set,
+    'level': level,
+    if (wanted != null) 'categories': wanted,
+    if (!spoilers) 'spoilers': false,
+  };
   track['notes'] = chosen;
   return track;
 }
@@ -349,11 +359,21 @@ final Map<int, int> _fold = () {
 final _alnum = RegExp(r'[\p{L}\p{N}]', unicode: true);
 
 /// Words of a line for matching: lowercase, accents folded, anything but letters and digits is a space.
+// Chinese and Japanese write without spaces, so each of their characters counts as a word when matching lines, may
+// start a new subtitle line, and takes two columns of width (SPEC 2, "Wide scripts").
+const _wide = [
+  [0x2E80, 0x2FFF], [0x3001, 0x303F], [0x3040, 0x31FF], [0x3400, 0x4DBF], [0x4E00, 0x9FFF], //
+  [0xF900, 0xFAFF], [0xFE30, 0xFE4F], [0xFF00, 0xFFEF], [0x20000, 0x3FFFF],
+];
+bool _isWideRune(int o) => _wide.any((r) => r[0] <= o && o <= r[1]);
+bool isWide(String ch) => _isWideRune(ch.runes.first);
+
 List<String> normalize(String text) {
   final sb = StringBuffer();
   for (final r in text.toLowerCase().runes) {
-    final c = String.fromCharCode(_fold[r] ?? r);
-    sb.write(_alnum.hasMatch(c) ? c : ' ');
+    final f = _fold[r] ?? r;
+    final c = String.fromCharCode(f);
+    sb.write(_alnum.hasMatch(c) ? (_isWideRune(f) ? ' $c ' : c) : ' ');
   }
   return sb.toString().split(RegExp(r'\s+')).where((w) => w.isNotEmpty).toList();
 }
@@ -625,13 +645,21 @@ Json? mergeAll(List<Json?> bundles, [List<Cue>? cues]) {
 final _wsEnds = RegExp(r'^\s+|\s+$');
 String _trim(String s) => s.replaceAll(_wsEnds, '');
 
-final _time = RegExp(r'(\d+):(\d{2}):(\d{2})[,.](\d{1,3})');
+final _time = RegExp(r'(?:(\d+):)?(\d{2}):(\d{2})[,.](\d{1,3})'); // WebVTT may leave out the hours
+final _entity = RegExp(r'&(amp|lt|gt|quot|apos|nbsp|lrm|rlm);|&#([0-9]+);|&#[xX]([0-9a-fA-F]+);');
+const _named = {'amp': '&', 'lt': '<', 'gt': '>', 'quot': '"', 'apos': "'", 'nbsp': '\u00a0', 'lrm': '\u200e', 'rlm': '\u200f'};
+String _decode(String s) => s.replaceAllMapped(_entity, (m) {
+      if (m[1] != null) return _named[m[1]]!;
+      final cp = m[2] != null ? int.parse(m[2]!) : int.parse(m[3]!, radix: 16);
+      return cp > 0 && cp <= 0x10FFFF && !(cp >= 0xD800 && cp <= 0xDFFF) ? String.fromCharCode(cp) : m[0]!;
+    });
 final _tags = RegExp(r'<[^>]+>|\{\\[^}]*\}');
 
 /// A copy's dialogue subtitles, tags removed.
 List<Cue> parseSrt(String text) {
   final cues = <Cue>[];
   var t0 = text.startsWith('﻿') ? text.substring(1) : text;
+  final vtt = t0.startsWith('WEBVTT');
   for (final block in _trim(t0).split(RegExp(r'\r?\n\s*\r?\n'))) {
     final lines = block.split(RegExp(r'\r?\n')).where((l) => _trim(l).isNotEmpty).toList();
     final t = lines.indexWhere((l) => l.contains('-->'));
@@ -640,8 +668,11 @@ List<Cue> parseSrt(String text) {
     final ms = [lines[t].substring(0, i), lines[t].substring(i + 3)].map((x) => _time.firstMatch(x)).toList();
     if (ms[0] == null || ms[1] == null) continue;
     int toMs(RegExpMatch m) =>
-        ((int.parse(m[1]!) * 60 + int.parse(m[2]!)) * 60 + int.parse(m[3]!)) * 1000 + int.parse(m[4]!.padRight(3, '0'));
-    final body = lines.sublist(t + 1).map((l) => _trim(l.replaceAll(_tags, ''))).where((l) => l.isNotEmpty).toList();
+        ((int.parse(m[1] ?? '0') * 60 + int.parse(m[2]!)) * 60 + int.parse(m[3]!)) * 1000 + int.parse(m[4]!.padRight(3, '0'));
+    final body = lines.sublist(t + 1).map((l) {
+      final x = l.replaceAll(_tags, '');
+      return _trim(vtt ? _decode(x) : x);
+    }).where((l) => l.isNotEmpty).toList();
     if (body.isNotEmpty) cues.add(Cue(toMs(ms[0]!), toMs(ms[1]!), body.join(' '), body));
   }
   return cues;
@@ -663,17 +694,44 @@ String _clean(String t) => _trim(t.replaceAll(RegExp(r'\s+'), ' '));
 const _plainMap = {'<': '\u2039', '>': '\u203a', '{': '(', '}': ')'};
 String _plain(String t) => t.replaceAllMapped(RegExp(r'[<>{}]'), (m) => _plainMap[m[0]]!);
 
+// A line may not start with closing punctuation, or end with opening punctuation (kinsoku shori).
+final _noStart = '、。，．・：；？！ー）」』】〕〉》〙〗｝］〟’”ゝゞヽヾぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ'.runes.toSet();
+final _noEnd = '（「『【〔〈《〘〖｛［〝‘“'.runes.toSet();
+
+/// How wide a line is: wide (Chinese and Japanese) characters count two, everything else one.
+int columns(String text) => text.runes.fold(0, (n, r) => n + (_isWideRune(r) ? 2 : 1));
+
+List<List<String>> _units(String text) {
+  final out = <List<String>>[];
+  for (final word in text.split(' ')) {
+    var piece = '', sep = ' ';
+    int? prev;
+    for (final r in word.runes) {
+      if (piece.isNotEmpty && (_isWideRune(r) || _isWideRune(prev!)) && !_noStart.contains(r) && !_noEnd.contains(prev)) {
+        out.add([sep, piece]);
+        piece = '';
+        sep = '';
+      }
+      piece += String.fromCharCode(r);
+      prev = r;
+    }
+    out.add([sep, piece]);
+  }
+  return out;
+}
+
 List<String> wrap(String text, [int width = _lineWidth]) {
   final lines = <String>[];
   var line = '';
-  for (final word in text.split(' ')) {
+  for (final u in _units(text)) {
+    final sep = u[0], piece = u[1];
     if (line.isEmpty) {
-      line = word;
-    } else if (_cps(line) + 1 + _cps(word) <= width) {
-      line += ' $word';
+      line = piece;
+    } else if (columns(line) + columns(sep) + columns(piece) <= width) {
+      line += sep + piece;
     } else {
       lines.add(line);
-      line = word;
+      line = piece;
     }
   }
   if (line.isNotEmpty) lines.add(line);
@@ -727,6 +785,22 @@ String toSrt(Json track, {String prefix = defaultPrefix, bool top = false}) {
   return [
     for (var i = 0; i < p.length; i++)
       '${i + 1}\n${fmt(p[i][0] as int)} --> ${fmt(p[i][1] as int)}\n${top ? r'{\an8}' : ''}${(p[i][2] as List<String>).join('\n')}\n'
+  ].join('\n');
+}
+
+/// parseSrt reads WebVTT too; this is the same function.
+List<Cue> parseVtt(String text) => parseSrt(text);
+
+String _fmtVtt(int ms) => fmt(ms).replaceFirst(',', '.');
+
+/// The track as WebVTT (SPEC 8.4), for browsers, HLS and Apple players: the same cues as [toSrt].
+String toVtt(Json track, {String prefix = defaultPrefix, bool top = false}) {
+  final p = _notePages(track, prefix);
+  return [
+    'WEBVTT\n',
+    for (var i = 0; i < p.length; i++)
+      '${i + 1}\n${_fmtVtt(p[i][0] as int)} --> ${_fmtVtt(p[i][1] as int)}${top ? ' line:0' : ''}\n'
+          '${(p[i][2] as List<String>).map((l) => l.replaceAll('&', '&amp;')).join('\n')}\n'
   ].join('\n');
 }
 

@@ -161,10 +161,15 @@ def test_contribute_vectors():
 
 
 def test_category_vectors():
-    cases = json.loads((VEC / "compile-categories.json").read_text(encoding="utf-8"))
+    cases = json.loads((VEC / "compile-options.json").read_text(encoding="utf-8"))
     for c in cases:
         a = c["args"]
-        assert fk.compile_track(c["bundle"], a["set"], a["level"], a["lang"], a["categories"]) == c["expected"]
+        assert fk.compile_track(c["bundle"], a["set"], a["level"], a["lang"], a["categories"],
+                                spoilers=a.get("spoilers", True)) == c["expected"]
+    spoil = {(tuple(c["args"]["categories"]), c["args"]["spoilers"]): [n["id"] for n in c["expected"]["notes"]]
+             for c in cases if "spoilers" in c["args"]}
+    assert "p" in spoil[((), True)] and "p" not in spoil[((), False)] and spoil[(("trivia",), False)] == ["m"]
+    cases = [c for c in cases if "spoilers" not in c["args"]]
     ids = {(tuple(c["args"]["categories"]), c["args"]["set"]): [n["id"] for n in c["expected"]["notes"]] for c in cases}
     assert ids[(("goofs",), "all")] == ["c", "g"] and ids[(("goofs",), "official")] == ["c"]
     assert ids[(("other",), "official")] == ["u"]  # a note without a category counts as other
@@ -200,3 +205,8 @@ def test_combined_vectors():
         cues = fk.parse_srt(v["dialogue_srt"])
         assert fk.to_combined_srt(v["track"], cues) == v["expected_srt"], f.name
         assert fk.to_combined_srt(v["track"], cues, italic=False) == v["expected_srt_no_italic"], f.name
+
+
+@pytest.mark.parametrize("vec", VECTORS, ids=lambda p: p.stem)
+def test_vector_renders_webvtt_exactly(vec):
+    assert fk.to_vtt(json.loads(vec.read_text(encoding="utf-8"))) == vec.with_suffix(".vtt").read_text(encoding="utf-8")

@@ -29,6 +29,8 @@ void main() {
     test('render ${f.uri.pathSegments.last}', () {
       final want = File(f.path.replaceAll(RegExp(r'\.json$'), '.srt')).readAsStringSync();
       expect(toSrt(load(f) as Map<String, dynamic>), want);
+      expect(toVtt(load(f) as Map<String, dynamic>),
+          File(f.path.replaceAll(RegExp(r'\.json$'), '.vtt')).readAsStringSync());
     });
   }
   for (final f in files('compile', '.json')) {
@@ -62,13 +64,14 @@ void main() {
   });
 
   test('category filters pick exactly like the reference', () {
-    for (final c in load(File('${vec.path}/compile-categories.json')) as List) {
+    for (final c in load(File('${vec.path}/compile-options.json')) as List) {
       final a = c['args'] as Map<String, dynamic>;
       final got = compileTrack(c['bundle'] as Map<String, dynamic>,
           set: a['set'] as String,
           level: a['level'] as String,
           lang: a['lang'] as String,
-          categories: (a['categories'] as List).cast<String>());
+          categories: (a['categories'] as List).cast<String>(),
+          spoilers: a['spoilers'] as bool? ?? true);
       expect(canon(got), canon(c['expected']));
     }
     expect(() => compileTrack({'notes': []}, categories: ['bloopers']), throwsArgumentError);
