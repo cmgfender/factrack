@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "box-office",
+  "start_ms": 5587290,
+  "duration_ms": 8000,
+  "anchor": {
+    "text": "Play ball!",
+    "cue_start_ms": 5587290,
+    "near": [
+      {
+        "text": "Don't drop that!",
+        "cue_start_ms": 5537280
+      },
+      {
+        "text": "Merry Christmas, Sparky.",
+        "cue_start_ms": 5596840
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Christmas Vacation made $78.9 million on a $25 million budget, the best showing of any film in the series.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: National Lampoon's Christmas Vacation",
+      "url": "https://en.wikipedia.org/wiki/National_Lampoon%27s_Christmas_Vacation",
+      "quote": "It performed well at the box office, grossing $78.9 million against a $25 million budget.",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "name": "Wikipedia: National Lampoon's Christmas Vacation",
+      "url": "https://en.wikipedia.org/wiki/National_Lampoon%27s_Christmas_Vacation",
+      "quote": "It was the highest-grossing film in the series",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
