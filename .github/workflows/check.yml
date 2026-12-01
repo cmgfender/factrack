@@ -52,6 +52,11 @@ jobs:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: [notes, javascript, dart]
     runs-on: ubuntu-latest
+    # One publish at a time: two merges close together used to race ("cannot lock ref dist"). A newer run waiting
+    # replaces an older one, and it builds from a newer main, so nothing is lost.
+    concurrency:
+      group: publish-dist
+      cancel-in-progress: false
     permissions:
       contents: write
     steps:
