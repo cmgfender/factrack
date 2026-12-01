@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Add one note to a title. Asks for anything you leave out, then writes and checks the file.
+
+    python tools/new_note.py tt0111161 --at 25:40 --line "I wonder if you might get me a rock hammer." \\
+        --text "Andy's first approach to Red took nine hours to film." \\
+        --source "Wikipedia: The Shawshank Redemption" \\
+        --url "https://en.wikipedia.org/w/index.php?oldid=1234567890" \\
+        --quote "the scene where Andy first approaches Red to procure a rock hammer took nine hours to film"
+
+TV: python tools/new_note.py tt0903747 --season 1 --episode 2 ...
+The title folder (and its title.json) is created if it's the first note for that title.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import validate  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
+from factrack_client import columns, CATEGORIES  # noqa: E402  (the one list, shared with every library)
+
+
+def parse_time(s: str) -> int:
+    parts = [float(p) for p in s.replace(",", ".").split(":")]
+    secs = 0.0
+    for p in parts:
+        secs = secs * 60 + p
+    return int(round(secs * 1000))
+
+
+def slug(text: str) -> str:
+    words = re.sub(r"[^a-z0-9 ]+", "", text.lower()).split()
+    return "-".join(words[:6])[:48].strip("-") or "note"
+
+
+def ask(value, prompt: str, default: str | None = None) -> str:
+    if not value and not sys.stdin.isatty() and default is None:
+        raise ValueError(f"missing: {prompt}")
+    while not value:
+        value = input(f"{prompt}{f' [{default}]' if default else ''}: ").strip() or (default or "")
+    return value
+
+
+def main(argv: list[str]) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("imdb", help="IMDb id of the movie or show, e.g. tt0111161")
+    ap.add_argument("--season", type=int)
+    ap.add_argument("--episode", type=int)
+    ap.add_argument("--at", help="when the note appears, e.g. 25:40 or 1:02:03.5")
+    ap.add_argument("--line", help="the subtitle line spoken at that moment, copied exactly")
+    ap.add_argument("--text", help="the note, in your own words (200 characters at most)")
+    ap.add_argument("--source", help="source name, e.g. 'Wikipedia: The Shawshank Redemption'")
+    ap.add_argument("--url", help="link to the exact version you read (Wikipedia: the 'Permanent link')")
+    ap.add_argument("--quote", help="the sentence on that page that proves the note, copied word for word")
+    ap.add_argument("--category", choices=list(CATEGORIES), default="other",
+                    help="kind of fact: " + ", ".join(f"{k} ({v.lower()})" for k, v in CATEGORIES.items()))
+    ap.add_argument("--lang", default="en", help="language you wrote the note in (default en)")
+    ap.add_argument("--id", help="short name for the note (default: made from the text)")
+    ap.add_argument("--author", help="your GitHub username (optional)")
+    ap.add_argument("--origin", choices=("human", "ai"), default="human",
+                    help="who wrote the words: human (you) or ai (an AI wrote them and you checked them)")
+    ap.add_argument("--title", help="title, only needed for the first note of a new title")
+    ap.add_argument("--spoiler", action="store_true", help="the note gives away something that happens later")
+    a = ap.parse_args(argv)
+
+    ep = a.season is not None and a.episode is not None
+    d = Path("tracks") / ("tv" if ep else "movies") / a.imdb
+    if ep:
+        d = d / f"s{a.season:02}e{a.episode:02}"
+    if not (d / "title.json").exists():
+        title = {"format": "factrack-title/0.2", "title": ask(a.title, "Title"), "ids": {"imdb": a.imdb},
+                 "episode": {"season": a.season, "episode": a.episode} if ep else None,
+                 "license": "CC-BY-SA-4.0", "official": []}
+        (d / "notes").mkdir(parents=True, exist_ok=True)
+        (d / "title.json").write_text(json.dumps(title, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"Started {d}/title.json")
+
+    start = parse_time(ask(a.at, "When does it appear (e.g. 25:40)"))
+    text = ask(a.text, "The note, in your own words")
+    nid = a.id or slug(text)
+    duration = max(6000, min(16000, -(-columns(text) * 1000 // 15)))  # wide characters count two
+    note = {
+        "format": "factrack-note/0.2", "id": nid, "start_ms": start, "duration_ms": duration,
+        "anchor": {"text": ask(a.line, "Subtitle line spoken right then"), "cue_start_ms": start},
+        "lang": a.lang, "text": text, "category": a.category,
+        "sources": [{"name": ask(a.source, "Source name"), "url": ask(a.url, "Link to the exact version"),
+                     "quote": ask(a.quote, "Sentence that proves it, copied word for word"),
+                     "retrieved": date.today().isoformat()}],
+        "origin": a.origin, "reviewed": False,
+    }
+    if a.author:
+        note["author"] = a.author
+    if a.spoiler:
+        note["spoiler"] = True
+    path = d / "notes" / f"{nid}.json"
+    if path.exists() and a.id:
+        print(f"  ✗ A note called {nid} already exists for this title. Pick another --id.")
+        return 1
+    n = 2
+    while path.exists():  # another note was made from similar words: number this one
+        nid = f"{nid[:48 - len(str(n)) - 1].rstrip('-')}-{n}" if n == 2 else f"{nid.rsplit('-', 1)[0]}-{n}"
+        path = d / "notes" / f"{nid}.json"
+        n += 1
+    note["id"] = nid
+    path.write_text(json.dumps(note, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    # This note's own problems, plus any title-wide ones (not other notes' problems, which aren't yours to fix).
+    problems = validate.check_file(path) + [p for p in validate.check_title_dir(d)
+                                            if "official" not in p and not p.startswith("notes/")]
+    print(f"Wrote {path}")
+    for p in problems:
+        print("  ✗ " + p)
+    if not problems:
+        print("  ✓ Looks good. Commit this one file and open a pull request.")
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

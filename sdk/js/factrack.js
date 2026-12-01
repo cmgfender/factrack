@@ -1,0 +1,617 @@
+// Factrack for JavaScript apps: fetch, pick (Light / Medium / Heavy), fit to your copy, render as subtitles.
+// No dependencies. Works in browsers, Node 18+, Deno, Bun and React Native.
+// Must give identical results to the Python reference on tests/vectors (CI checks it).
+//
+//   import * as factrack from "factrack";
+//   const track = await factrack.fetchTrack("tt0111161", { level: "light" });  // one GET, ready to play
+//   factrack.notesAt(track, video.currentTime * 1000);                          // what to show right now
+//
+// More control:
+//   const bundle = await factrack.fetchBundle("tt0111161");          // every note + the official master
+//   let t = factrack.compileTrack(bundle, { set: "all", level: "heavy", lang: "en" });
+//   t = factrack.sync(t, factrack.parseSrt(dialogueSrtText)).track;   // fit to the user's exact copy
+
+export const COMMUNITY_REPO = "cmgfender/factrack";
+export const DIST = `https://raw.githubusercontent.com/${COMMUNITY_REPO}/dist`;
+export const LEVELS = { light: 12 * 60000, medium: 5 * 60000, heavy: 20000 };
+// What kind of fact a note is, in groups an app can offer as switches. A note without one counts as "other".
+export const CATEGORY_GROUPS = {
+  trivia: ["production", "cast", "music", "location", "adaptation", "history", "reception"],
+  goofs: ["continuity", "factual-error", "crew-visible", "anachronism", "revealing-mistake"],
+  details: ["easter-egg", "reference", "quote"],
+  other: ["other"],
+};
+export const CATEGORIES = {  // names to show people
+  production: "Behind the scenes", cast: "Cast and casting", music: "Music and sound",
+  location: "Filming locations", adaptation: "Changes from the source material", history: "The real history",
+  reception: "Box office and awards", continuity: "Continuity errors", "factual-error": "Factual errors",
+  "crew-visible": "Crew or equipment in shot", anachronism: "Anachronisms",
+  "revealing-mistake": "Revealing mistakes", "easter-egg": "Easter eggs and hidden details",
+  reference: "References and homages", quote: "About this line", other: "Other",
+};
+
+/** Categories and group names (e.g. ["goofs", "music"]) to the sorted list of categories they cover. */
+export function expandCategories(names) {
+  const out = new Set();
+  for (const name of names) {
+    if (Object.hasOwn(CATEGORY_GROUPS, name)) CATEGORY_GROUPS[name].forEach(c => out.add(c));
+    else if (Object.hasOwn(CATEGORIES, name)) out.add(name);
+    else throw new Error(`unknown category ${JSON.stringify(name)}`);
+  }
+  return [...out].sort();
+}
+export const SETS = ["official", "all"];
+// Where notes come from. community: the shared repository. server: your own factrack-server only.
+// both: your server, which adds the community notes fitted to its copy; the community if the server has none.
+export const SOURCES = ["community", "server", "both"];
+const TITLE_FIELDS = ["title", "ids", "episode", "reference", "license"];
+// Strings compare by Unicode code point (SPEC 2), which isn't what < does for characters beyond U+FFFF.
+function cmpStr(a, b) {
+  if (a === b) return 0;
+  const x = Array.from(a), y = Array.from(b);
+  for (let i = 0; i < Math.min(x.length, y.length); i++) {
+    const d = x[i].codePointAt(0) - y[i].codePointAt(0);
+    if (d) return d < 0 ? -1 : 1;
+  }
+  return x.length < y.length ? -1 : x.length > y.length ? 1 : 0;
+}
+const isInt = (v, least) => Number.isInteger(v) && v >= least;
+/** Can a reader use this note at all? Anything else is skipped, never an error (SPEC 11.1). */
+export const usable = n => !!n && typeof n === "object" && !Array.isArray(n) && typeof n.id === "string" && n.id !== ""
+  && isInt(n.start_ms, 0) && isInt(n.duration_ms, 1) && typeof n.text === "string" && n.text !== "";
+const translationsOf = n => (n.translations && typeof n.translations === "object" && !Array.isArray(n.translations)) ? n.translations : {};
+const str = (v, d) => (typeof v === "string" && v ? v : d);
+const clone = o => JSON.parse(JSON.stringify(o));
+
+// ------------------------------------------------------------ where things live
+
+export function titlePath(imdb, { season, episode } = {}) {
+  if (season != null && episode != null) {
+    return `tv/${imdb}/s${String(season).padStart(2, "0")}e${String(episode).padStart(2, "0")}`;
+  }
+  return `movies/${imdb}`;
+}
+
+async function getJson(url, fetchImpl = globalThis.fetch) {
+  const r = await fetchImpl(url);
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error(`Factrack: ${r.status} for ${url}`);
+  return r.json();
+}
+
+/** Every title with notes, its languages and how many notes each level shows. */
+export async function fetchIndex({ base = DIST, fetch } = {}) {
+  return (await getJson(`${base}/index.json`, fetch)) || { titles: [] };
+}
+
+/** Where a note repository's files are read from: "owner/name" (on GitHub) or a files URL as is. */
+export function repoBase(repo) {
+  return /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repo) ? `https://raw.githubusercontent.com/${repo}/dist` : repo.replace(/\/+$/, "");
+}
+
+async function community(path, file, base, extra, cues, pick, fetchImpl) {
+  if (!extra || !extra.length) return getJson(`${base}/${path}/${file}`, fetchImpl);
+  const bundles = [];
+  for (const b of [base, ...extra]) {
+    try { bundles.push(await getJson(`${repoBase(b)}/${path}/bundle.json`, fetchImpl)); }
+    catch (e) { if (b === base) throw e; }  // an extra repository that's down is skipped
+  }
+  const merged = mergeAll(bundles, cues);
+  return merged === null || !pick ? merged : compileTrack(merged, pick);
+}
+
+async function fromSource(source, server, serverPath, communityFn, fetchImpl) {
+  if (!SOURCES.includes(source)) throw new Error(`source must be one of ${SOURCES}`);
+  if (source === "community") return communityFn();
+  if (!server) throw new Error(`source "${source}" needs server, the address of your factrack-server`);
+  const sep = serverPath.includes("?") ? "&" : "?";
+  let found = null;
+  try {
+    found = await getJson(`${server.replace(/\/+$/, "")}/api/v1/tracks/${serverPath}${sep}source=${source}`, fetchImpl);
+  } catch (e) {
+    if (source === "server") throw e;  // with both, a server that's down falls back to the community
+  }
+  if (found !== null || source === "server") return found;
+  return communityFn();
+}
+
+const AI_ORIGIN_ANSWER = "An AI, and I checked it against the proof";
+const pad2 = n => String(n).padStart(2, "0");
+
+/** The fields of the community's "Add a trivia note" form, filled in from a note (see contributeUrl). */
+export function contributeParams(note, title) {
+  const ms = note.start_ms, src = (note.sources || [])[0] || {}, ep = title.episode;
+  return [
+    ["template", "note.yml"], ["labels", "note"], ["title", "Note: " + Array.from(note.text).slice(0, 60).join("")],
+    ["imdb", (title.ids || {}).imdb || ""], ["film", title.title || ""],
+    ["episode", ep ? `S${pad2(ep.season)}E${pad2(ep.episode)}` : ""],
+    ["time", `${Math.floor(ms / 3600000)}:${pad2(Math.floor(ms / 60000) % 60)}:${pad2(Math.floor(ms / 1000) % 60)}`],
+    ["line", (note.anchor || {}).text || ""], ["text", note.text],
+    ["source", src.name || ""], ["url", src.url || ""], ["quote", src.quote || ""],
+    ["category", note.category || "other"], ["lang", note.lang || title.language || "en"],
+    ["origin", note.origin === "ai" ? AI_ORIGIN_ANSWER : "Me"],
+  ];
+}
+
+/** A link that opens the community's "Add a trivia note" form already filled in with this note, its moment and
+ *  its proof. Submitting it makes the pull request; nobody needs git. Show it as a button, or a QR code on a TV. */
+export function contributeUrl(note, title, { repo = COMMUNITY_REPO } = {}) {
+  return `https://github.com/${repo}/issues/new?${new URLSearchParams(contributeParams(note, title))}`;
+}
+
+/** The title, its official master and every note; null if nobody has written notes for it yet.
+ *  `extra`: more note repositories ("owner/name" or a files URL), read after `base` and merged with it. Pass `cues`
+ *  (this copy's dialogue, from parseSrt) so notes timed on a different copy can be fitted and added. */
+export async function fetchBundle(imdb, { season, episode, base = DIST, source = "community", server, extra, cues, fetch } = {}) {
+  const path = titlePath(imdb, { season, episode });
+  return fromSource(source, server, `${path}/bundle`, () => community(path, "bundle.json", base, extra, cues, null, fetch), fetch);
+}
+
+/** A ready-to-play track: one GET, nothing to compute (with `extra` repositories, built here from them all). */
+export async function fetchTrack(imdb, { season, episode, set = "official", level = "medium", lang = "en", base = DIST, source = "community", server, extra, cues, fetch } = {}) {
+  const path = titlePath(imdb, { season, episode });
+  return fromSource(source, server, `${path}?set=${set}&level=${level}&lang=${lang}`,
+    () => community(path, `${set}-${level}.${lang}.json`, base, extra, cues, { set, level, lang }, fetch), fetch);
+}
+
+// ------------------------------------------------------------ picking notes
+
+export function noteText(note, lang) {
+  const own = str(note.lang, "en");
+  if (own === lang) return { text: note.text, origin: str(note.origin, "ai"), reviewed: note.reviewed === true };
+  const tr = Object.hasOwn(translationsOf(note), lang) ? translationsOf(note)[lang] : undefined;
+  if (tr && typeof tr === "object" && !Array.isArray(tr) && typeof tr.text === "string" && tr.text) {
+    return { text: tr.text, origin: str(tr.origin, "ai"), reviewed: tr.reviewed === true, translated_from: own };
+  }
+  return null;
+}
+
+export function ranked(bundle, set) {
+  const byId = new Map();
+  for (const n of Array.isArray(bundle.notes) ? bundle.notes : []) if (usable(n) && !byId.has(n.id)) byId.set(n.id, n);
+  const official = [], listed = new Set();
+  for (const id of Array.isArray(bundle.official) ? bundle.official : []) {
+    if (typeof id === "string" && byId.has(id) && !listed.has(id)) { official.push(byId.get(id)); listed.add(id); }
+  }
+  if (set === "official") return official;
+  const seen = new Set(official.map(n => n.id));
+  const key = n => [n.reviewed === true ? 0 : 1, n.origin === "human" ? 0 : 1, n.start_ms];
+  const rest = [...byId.values()].filter(n => !seen.has(n.id)).sort((a, b) => {
+    const ka = key(a), kb = key(b);
+    for (let i = 0; i < ka.length; i++) if (ka[i] !== kb[i]) return ka[i] - kb[i];
+    return cmpStr(a.id, b.id);
+  });
+  return official.concat(rest);
+}
+
+/** Pick the notes for one set, level and language, optionally only some categories or groups (e.g. ["goofs"]).
+ *  Returns a ready-to-play track (factrack/0.2). */
+export function compileTrack(bundle, { set = "official", level = "medium", lang = "en", categories, spoilers = true } = {}) {
+  if (!SETS.includes(set)) throw new Error(`set must be one of ${SETS}`);
+  if (!Object.hasOwn(LEVELS, level)) throw new Error(`level must be one of ${Object.keys(LEVELS)}`);
+  const wanted = categories && categories.length ? expandCategories(categories) : null;
+  // Nobody has checked and ranked this title's notes yet: show them all rather than none.
+  if (set === "official" && !ranked(bundle, "official").length) set = "all";
+  const gap = LEVELS[level];
+  const chosen = [];
+  for (const note of ranked(bundle, set)) {
+    if (wanted && !wanted.includes(note.category || "other")) continue;
+    if (!spoilers && note.spoiler === true) continue;  // it gives away something that happens later
+    const words = noteText(note, lang);
+    if (!words) continue;
+    const s = note.start_ms, e = s + note.duration_ms;
+    if (chosen.some(c => Math.abs(s - c.start_ms) < gap || (s < c.start_ms + c.duration_ms && c.start_ms < e))) continue;
+    const out = {};
+    for (const [k, v] of Object.entries(note)) if (!["lang", "translations", "author", "format"].includes(k)) out[k] = v;
+    chosen.push(Object.assign(out, words));
+  }
+  chosen.sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
+  const track = { format: "factrack/0.2" };
+  for (const k of TITLE_FIELDS) if (k in bundle) track[k] = bundle[k];
+  const selection = { set, level };
+  if (wanted) selection.categories = wanted;
+  if (!spoilers) selection.spoilers = false;
+  return Object.assign(track, { language: lang, selection, notes: chosen });
+}
+
+export function languages(bundle) {
+  const langs = new Set();
+  for (const n of Array.isArray(bundle.notes) ? bundle.notes : []) {
+    if (!usable(n)) continue;
+    langs.add(str(n.lang, "en"));
+    for (const [k, v] of Object.entries(translationsOf(n))) {
+      if (v && typeof v === "object" && !Array.isArray(v) && typeof v.text === "string" && v.text) langs.add(k);
+    }
+  }
+  return [...langs].sort(cmpStr);
+}
+
+/** Notes on screen at `ms` (zero or one in a compiled track). */
+export function notesAt(track, ms) {
+  return track.notes.filter(n => n.start_ms <= ms && ms < n.start_ms + n.duration_ms);
+}
+
+// ------------------------------------------------------------ matching dialogue lines
+
+const FOLD_FROM = "ςàáâãäåçèéêëìíîïñòóôõöùúûüýÿāăąćĉċčďēĕėęěĝğġģĥĩīĭįĵķĺļľŀńņňŉōŏőŕŗřśŝşšţťũūŭůűųŵŷźżžſơưǎǐǒǔǖǘǚǜǟǡǧǩǫǭǰǵǹǻȁȃȅȇȉȋȍȏȑȓȕȗșțȟȧȩȫȭȯȱȳ";
+const FOLD_TO = "σaaaaaaceeeeiiiinooooouuuuyyaaaccccdeeeeegggghiiiijkllllnnnnooorrrssssttuuuuuuwyzzzsouaiouuuuuaagkoojgnaaaeeiioorruusthaeooooy";
+const FOLD = new Map([...FOLD_FROM].map((c, i) => [c, FOLD_TO[i]]));
+const ALNUM = /[\p{L}\p{N}]/u;
+
+/** Words of a line for matching: lowercase, accents folded, anything but letters and digits is a space. */
+// Chinese and Japanese write without spaces, so each of their characters counts as a word when matching lines, may
+// start a new subtitle line, and takes two columns of width (SPEC 2, "Wide scripts").
+const WIDE = [[0x2E80, 0x2FFF], [0x3001, 0x303F], [0x3040, 0x31FF], [0x3400, 0x4DBF], [0x4E00, 0x9FFF],
+  [0xF900, 0xFAFF], [0xFE30, 0xFE4F], [0xFF00, 0xFFEF], [0x20000, 0x3FFFF]];
+export function isWide(ch) {
+  const o = ch.codePointAt(0);
+  return WIDE.some(([a, b]) => a <= o && o <= b);
+}
+
+export function normalize(text) {
+  let s = "";
+  for (const ch of text.toLowerCase()) {
+    const c = FOLD.get(ch) || ch;
+    s += ALNUM.test(c) ? (isWide(c) ? ` ${c} ` : c) : " ";
+  }
+  return s.split(/\s+/).filter(Boolean);
+}
+
+/** Do two subtitle lines say the same thing? Tolerates splits, small rewordings and punctuation. */
+export function similar(a, b) {
+  const wa = normalize(a), wb = normalize(b);
+  if (!wa.length || !wb.length) return false;
+  if (wa.join(" ") === wb.join(" ")) return true;
+  const [short, long] = wa.length <= wb.length ? [wa, wb] : [wb, wa];
+  if (short.length < 3) return false;
+  if ((" " + long.join(" ") + " ").includes(" " + short.join(" ") + " ")) return true;
+  const pool = new Map();
+  for (const w of long) pool.set(w, (pool.get(w) || 0) + 1);
+  let common = 0;
+  for (const w of short) if (pool.get(w)) { pool.set(w, pool.get(w) - 1); common++; }
+  if (short.length >= 4 && common * 10 >= 9 * short.length) return true;
+  return common * 2 * 10 >= 8 * (short.length + long.length);
+}
+
+// ------------------------------------------------------------ fitting to a copy
+
+const AGREE_MS = 1500, WINDOW_MS = 15 * 60000, JOIN_GAP_MS = 1500, WRONG_LINE_MS = 10000;
+export const SPEEDS = [1.0, 24000 / 25025, 25025 / 24000];
+
+function candidates(cues) {
+  const singles = cues.map(c => [c.start_ms, c.text]);
+  const pairs = [];
+  for (let i = 0; i + 1 < cues.length; i++) {
+    if (cues[i + 1].start_ms - cues[i].end_ms <= JOIN_GAP_MS) pairs.push([cues[i].start_ms, cues[i].text + " " + cues[i + 1].text]);
+  }
+  return [singles, pairs];
+}
+
+// Where this copy says `text` within 15 minutes of `expected`: [start] for exactly one place, [] for none or
+// several (a repeated line like "Zihuatanejo." can't pin a moment). Single cues first, then joined pairs.
+function match(text, expected, groups) {
+  for (const group of groups) {
+    const hits = new Set();
+    for (const [start, line] of group) if (Math.abs(start - expected) <= WINDOW_MS && similar(text, line)) hits.add(start);
+    if (hits.size === 1) return [...hits];  // found once: a match
+    if (hits.size) return null;             // found several times: ambiguous
+  }
+  return [];                                // not found at all
+}
+
+function anchors(note) {
+  const a = note.anchor || {};
+  const out = [[a.text || "", a.cue_start_ms ?? note.start_ms]];
+  for (const x of a.near || []) if (x.cue_start_ms != null) out.push([x.text || "", x.cue_start_ms]);
+  return out.filter(([t]) => t);
+}
+
+/**
+ * Fit a compiled track to this copy using its own dialogue subtitles (from parseSrt).
+ * Returns { track, stats }. Notes whose scene may be missing from this copy are hidden, never shown on the
+ * wrong scene. The input is not modified.
+ */
+export function sync(track, cues) {
+  const out = clone(track);
+  const notes = out.notes.slice().sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
+  const groups = candidates(cues);
+  const found = new Map();
+  const absent = new Set();  // notes with near lines, none of which this copy has: their scene was cut
+  notes.forEach((n, i) => {
+    const lines = anchors(n);
+    let none = 0;
+    for (const [text, refMs] of lines) {
+      const at = match(text, refMs, groups);
+      if (at && at.length) { found.set(i, [refMs, at[0]]); break; }
+      if (at) none++;
+    }
+    if (lines.length > 1 && none === lines.length) absent.add(i);
+  });
+  const idx = [...found.keys()].sort((a, b) => a - b);
+  let speed = 1.0;
+  if (idx.length) {
+    let bestKey = null;
+    SPEEDS.forEach((sp, k) => {
+      const offs = idx.map(i => found.get(i)[1] - Math.trunc(found.get(i)[0] * sp));
+      let jumps = 0;
+      for (let j = 0; j + 1 < offs.length; j++) if (Math.abs(offs[j] - offs[j + 1]) > AGREE_MS) jumps++;
+      const key = [jumps, Math.max(...offs) - Math.min(...offs), k];
+      if (!bestKey || key[0] < bestKey[0] || (key[0] === bestKey[0] && (key[1] < bestKey[1] || (key[1] === bestKey[1] && key[2] < bestKey[2])))) {
+        bestKey = key; speed = sp;
+      }
+    });
+  } else {
+    const ref = (track.reference || {}).runtime_ms || track.reference_runtime_ms;
+    const ratio = ref && cues.length ? cues[cues.length - 1].end_ms / ref : 1.0;
+    speed = SPEEDS.find(sp => Math.abs(ratio - sp) <= 0.01) ?? 1.0;
+  }
+  const all = new Map(idx.map(i => [i, found.get(i)[1] - Math.trunc(found.get(i)[0] * speed)]));
+  // A match that disagrees with both neighbours, while they agree with each other, found the wrong copy of a
+  // repeated line: drop it, and the note borrows its neighbours' shift instead.
+  const wrong = new Set();
+  for (let k = 1; k + 1 < idx.length; k++) {
+    const p = all.get(idx[k - 1]), o = all.get(idx[k]), q = all.get(idx[k + 1]);
+    if (Math.abs(p - q) <= AGREE_MS && Math.abs(o - p) > WRONG_LINE_MS && Math.abs(o - q) > WRONG_LINE_MS) wrong.add(idx[k]);
+  }
+  const offsets = new Map([...all].filter(([i]) => !wrong.has(i)));
+  const vals = [...offsets.values()];
+  const uniform = vals.length > 0 && Math.max(...vals) - Math.min(...vals) <= AGREE_MS;
+  const kept = [], hidden = [];
+  notes.forEach((n, i) => {
+    let shift, method;
+    if (offsets.has(i)) { shift = offsets.get(i); method = "anchor"; }
+    else if (offsets.size && absent.has(i)) { hidden.push(n.id); return; }  // the scenes around it, not a word of it
+    else if (offsets.size) {
+      const keys = [...offsets.keys()];
+      const before = keys.filter(j => j < i).pop();
+      const after = keys.find(j => j > i);
+      const sides = [before, after].filter(j => j !== undefined).map(j => offsets.get(j));
+      if (sides.length === 2 && Math.abs(sides[0] - sides[1]) <= AGREE_MS) shift = Math.floor((sides[0] + sides[1]) / 2);
+      else if (sides.length === 1 && uniform) shift = sides[0];
+      else { hidden.push(n.id); return; }
+      method = "neighbour";
+    } else { shift = 0; method = "scaled"; }
+    n.start_ms = Math.max(0, Math.trunc(n.start_ms * speed) + shift);
+    n.sync = { method };
+    kept.push(n);
+  });
+  out.notes = kept;
+  if (cues.length) out.reference = Object.assign({}, out.reference || {}, { runtime_ms: cues[cues.length - 1].end_ms });
+  const stats = { notes: kept.length, anchored: offsets.size, hidden, speed: Math.round(speed * 10000) / 10000 };
+  return { track: out, stats };
+}
+
+// ------------------------------------------------------------ subtitles in and out
+
+const TIME = /(?:(\d+):)?(\d{2}):(\d{2})[,.](\d{1,3})/;  // WebVTT may leave out the hours
+const ENTITY = /&(amp|lt|gt|quot|apos|nbsp|lrm|rlm);|&#([0-9]+);|&#[xX]([0-9a-fA-F]+);/g;
+const NAMED = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: "\u00a0", lrm: "\u200e", rlm: "\u200f" };
+const entity = (m, name, dec, hex) => {
+  if (name) return NAMED[name];
+  const cp = dec ? parseInt(dec, 10) : parseInt(hex, 16);
+  return cp > 0 && cp <= 0x10FFFF && !(cp >= 0xD800 && cp <= 0xDFFF) ? String.fromCodePoint(cp) : m;
+};
+const TAGS = /<[^>]+>|\{\\[^}]*\}/g;
+
+const runtimeOf = b => (b.reference || {}).runtime_ms;
+
+/** Source "both": your own bundle (a factrack-server's) plus the community notes it doesn't have. Your notes and
+ *  ranking win. Community notes timed on a different copy are fitted to yours with your copy's dialogue (`cues`);
+ *  without `cues` none of those are added, because their times would be wrong. */
+export function mergeBundles(own, community, cues) {
+  if (own == null || community == null) return own != null ? clone(own) : community != null ? clone(community) : null;
+  const out = clone(own);
+  const have = new Set((Array.isArray(out.notes) ? out.notes : []).filter(usable).map(n => n.id));
+  let extra = [];
+  for (const n of Array.isArray(community.notes) ? community.notes : []) {
+    if (usable(n) && !have.has(n.id) && !extra.some(e => e.id === n.id)) extra.push(clone(n));
+  }
+  if (extra.length && runtimeOf(own) !== runtimeOf(community)) {
+    if (!cues || !cues.length) extra = [];
+    else {
+      const before = Object.fromEntries(extra.map(n => [n.id, n.start_ms]));
+      const fitted = sync({ ...community, notes: extra }, cues).track;
+      extra = fitted.notes.map(n => {
+        delete n.sync;
+        const moved = n.start_ms - before[n.id];
+        const a = n.anchor && typeof n.anchor === "object" && !Array.isArray(n.anchor) ? n.anchor : {};
+        for (const line of [a, ...(Array.isArray(a.near) ? a.near : [])]) {
+          if (line && typeof line === "object" && Number.isInteger(line.cue_start_ms)) line.cue_start_ms = Math.max(0, line.cue_start_ms + moved);
+        }
+        return n;
+      });
+    }
+  }
+  out.notes = (Array.isArray(out.notes) ? out.notes : []).concat(extra);
+  const ids = new Set(out.notes.filter(usable).map(n => n.id));
+  const official = [];
+  for (const list of [out.official, community.official]) {
+    for (const i of Array.isArray(list) ? list : []) if (typeof i === "string" && ids.has(i) && !official.includes(i)) official.push(i);
+  }
+  out.official = official;
+  return out;
+}
+
+/** Several note repositories' bundles for one title, in the viewer's order, merged into one (see SPEC.md). */
+export function mergeAll(bundles, cues) {
+  bundles = bundles.filter(b => b);
+  if (!bundles.length) return null;
+  if (bundles.every(b => runtimeOf(b) === runtimeOf(bundles[0])) || !cues || !cues.length) {
+    let merged = clone(bundles[0]);
+    for (const b of bundles.slice(1)) merged = mergeBundles(merged, b, cues);
+    return merged;
+  }
+  let merged = {};
+  for (const [k, v] of Object.entries(bundles[0])) if (!["notes", "official", "rejected"].includes(k)) merged[k] = clone(v);
+  Object.assign(merged, { notes: [], official: [], reference: { ...(bundles[0].reference || {}), runtime_ms: cues[cues.length - 1].end_ms } });
+  for (const b of bundles) merged = mergeBundles(merged, b, cues);
+  return merged.notes.length ? merged : clone(bundles[0]);
+}
+
+/** A copy's dialogue subtitles as [{ start_ms, end_ms, text, lines }], tags removed. */
+/** A copy's dialogue subtitles, SubRip or WebVTT, as [{start_ms, end_ms, text, lines}], tags removed. */
+export function parseSrt(text) {
+  const cues = [];
+  text = text.replace(/^﻿/, "");
+  const vtt = text.startsWith("WEBVTT");
+  for (const block of text.trim().split(/\r?\n\s*\r?\n/)) {
+    const lines = block.split(/\r?\n/).filter(l => l.trim());
+    const t = lines.findIndex(l => l.includes("-->"));
+    if (t < 0) continue;
+    const i = lines[t].indexOf("-->");
+    const times = [lines[t].slice(0, i), lines[t].slice(i + 3)].map(x => x.match(TIME));
+    if (!times[0] || !times[1]) continue;
+    const [start, end] = times.map(m => ((+(m[1] || 0) * 60 + +m[2]) * 60 + +m[3]) * 1000 + +m[4].padEnd(3, "0"));
+    const body = lines.slice(t + 1).map(l => { l = l.replace(TAGS, ""); return (vtt ? l.replace(ENTITY, entity) : l).trim(); }).filter(Boolean);
+    if (body.length) cues.push({ start_ms: start, end_ms: end, text: body.join(" "), lines: body });
+  }
+  return cues;
+}
+
+export const DEFAULT_PREFIX = "ⓘ ";
+const LINE_WIDTH = 42, LINES_PER_PAGE = 2;
+const cps = s => [...s].length; // count code points, like Python
+
+export function fmt(ms) {
+  ms = Math.max(0, Math.trunc(ms));
+  const p = (n, w) => String(n).padStart(w, "0");
+  return `${p(Math.floor(ms / 3600000), 2)}:${p(Math.floor(ms / 60000) % 60, 2)}:${p(Math.floor(ms / 1000) % 60, 2)},${p(ms % 1000, 3)}`;
+}
+
+const clean = t => t.replace(/\s+/g, " ").trim();
+// Characters subtitle players read as markup are shown as lookalikes, so a note can never restyle the subtitles.
+const PLAIN = { "<": "\u2039", ">": "\u203a", "{": "(", "}": ")" };
+const plain = t => t.replace(/[<>{}]/g, c => PLAIN[c]);
+
+// A line may not start with closing punctuation, or end with opening punctuation (kinsoku shori).
+const NO_START = new Set(Array.from("、。，．・：；？！ー）」』】〕〉》〙〗｝］〟’”ゝゞヽヾぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ"));
+const NO_END = new Set(Array.from("（「『【〔〈《〘〖｛［〝‘“"));
+
+/** How wide a line is: wide (Chinese and Japanese) characters count two, everything else one. */
+export function columns(text) {
+  let n = 0;
+  for (const c of text) n += isWide(c) ? 2 : 1;
+  return n;
+}
+
+function units(text) {
+  const out = [];
+  for (const word of text.split(" ")) {
+    let piece = "", sep = " ", prev = "";
+    for (const ch of word) {
+      if (piece && (isWide(ch) || isWide(prev)) && !NO_START.has(ch) && !NO_END.has(prev)) {
+        out.push([sep, piece]); piece = ""; sep = "";
+      }
+      piece += ch; prev = ch;
+    }
+    out.push([sep, piece]);
+  }
+  return out;
+}
+
+export function wrap(text, width = LINE_WIDTH) {
+  const lines = [];
+  let line = "";
+  for (const [sep, piece] of units(text)) {
+    if (!line) line = piece;
+    else if (columns(line) + columns(sep) + columns(piece) <= width) line += sep + piece;
+    else { lines.push(line); line = piece; }
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+
+export function pages(text) {
+  const lines = wrap(text);
+  if (lines.length <= 1) return [lines.length ? lines : [""]];
+  const target = 2 * Math.ceil(lines.length / LINES_PER_PAGE);
+  let best = lines;
+  for (let w = LINE_WIDTH; w > 0; w--) {
+    const cand = wrap(text, w);
+    if (cand.length === target) { best = cand; break; }
+    if (cand.length > target) break;
+  }
+  const out = [];
+  for (let i = 0; i < best.length; i += LINES_PER_PAGE) out.push(best.slice(i, i + LINES_PER_PAGE));
+  return out;
+}
+
+function splitDuration(start, duration, pageList) {
+  const sizes = pageList.map(p => p.reduce((n, l) => n + cps(l), 0));
+  const total = sizes.reduce((a, b) => a + b, 0) || 1;
+  const spans = [];
+  let acc = 0;
+  sizes.forEach((size, i) => {
+    const s = start + Math.floor((duration * acc) / total);
+    acc += size;
+    const e = i === sizes.length - 1 ? start + duration : start + Math.floor((duration * acc) / total);
+    spans.push([s, e]);
+  });
+  return spans;
+}
+
+function notePages(track, prefix) {
+  const out = [];
+  const notes = (track.notes || []).slice().sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
+  for (const note of notes) {
+    const body = plain(clean(note.text));
+    const text = prefix.trim() ? clean(prefix + body) : body;
+    const pl = pages(text);
+    splitDuration(note.start_ms, note.duration_ms, pl).forEach(([s, e], i) => out.push([s, e, pl[i]]));
+  }
+  return out;
+}
+
+/** The track as an .srt file, exactly per the spec. */
+export function toSrt(track, { prefix = DEFAULT_PREFIX, top = false } = {}) {
+  return notePages(track, prefix)
+    .map(([s, e, page], i) => `${i + 1}\n${fmt(s)} --> ${fmt(e)}\n${top ? "{\\an8}" : ""}${page.join("\n")}\n`)
+    .join("\n");
+}
+
+export const parseVtt = parseSrt;
+const fmtVtt = ms => fmt(ms).replace(",", ".");
+
+/** The track as a WebVTT file (SPEC 8.4): the same cues as toSrt. */
+export function toVtt(track, { prefix = DEFAULT_PREFIX, top = false } = {}) {
+  return ["WEBVTT\n"].concat(notePages(track, prefix)
+    .map(([s, e, page], i) => `${i + 1}\n${fmtVtt(s)} --> ${fmtVtt(e)}${top ? " line:0" : ""}\n${page.map(l => l.replace(/&/g, "&amp;")).join("\n")}\n`))
+    .join("\n");
+}
+
+/** One track with the copy's dialogue (from parseSrt) and the trivia together, never overlapping. */
+export function toCombinedSrt(track, dialogue, { prefix = DEFAULT_PREFIX, italic = true } = {}) {
+  const events = notePages(track, prefix).map(([s, e, lines]) => [s, e, "t", lines]);
+  for (const c of dialogue) if (c.end_ms > c.start_ms) events.push([c.start_ms, c.end_ms, "d", c.lines && c.lines.length ? c.lines : [c.text]]);
+  const cuts = [...new Set(events.flatMap(([s, e]) => [s, e]))].sort((a, b) => a - b);
+  const slices = [];
+  for (let k = 0; k + 1 < cuts.length; k++) {
+    const a = cuts[k], b = cuts[k + 1];
+    const active = events.filter(ev => ev[0] <= a && ev[1] >= b);
+    if (!active.length) continue;
+    let t = active.filter(ev => ev[2] === "t").flatMap(ev => ev[3]);
+    const d = active.filter(ev => ev[2] === "d").flatMap(ev => ev[3]);
+    if (italic) t = t.map(l => `<i>${l}</i>`);
+    const body = t.concat(d).join("\n");
+    const last = slices[slices.length - 1];
+    if (last && last[1] === a && last[2] === body) last[1] = b;
+    else slices.push([a, b, body]);
+  }
+  return slices.map(([a, b, body], i) => `${i + 1}\n${fmt(a)} --> ${fmt(b)}\n${body}\n`).join("\n");
+}
+
+// ------------------------------------------------------------ playback helper
+
+/**
+ * Feed it the playback position; it tells you when the note on screen changes.
+ *   const timeline = new NoteTimeline(track, note => show(note));   // note is null when nothing is on screen
+ *   video.ontimeupdate = () => timeline.update(video.currentTime * 1000);
+ */
+export class NoteTimeline {
+  constructor(track, onChange) { this.track = track; this.onChange = onChange; this.current = null; }
+  update(ms) {
+    const now = notesAt(this.track, ms)[0] || null;
+    if ((now && now.id) !== (this.current && this.current.id)) { this.current = now; this.onChange(now); }
+    return now;
+  }
+}

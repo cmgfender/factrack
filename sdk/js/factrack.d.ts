@@ -1,0 +1,82 @@
+export type Level = "light" | "medium" | "heavy";
+export type NoteSet = "official" | "all";
+export interface Pick { set?: NoteSet; level?: Level; lang?: string; categories?: string[];
+  /** false leaves out notes that give away something that happens later in the film. */
+  spoilers?: boolean }
+export interface Source { name: string; url: string; quote: string; retrieved?: string }
+export interface Anchor { text: string; cue_start_ms?: number; near?: { text: string; cue_start_ms: number }[] }
+export interface Note {
+  id: string; start_ms: number; duration_ms: number; anchor: Anchor; text: string; category?: string;
+  sources: Source[]; origin: "ai" | "human"; reviewed: boolean; translated_from?: string; sync?: { method: string };
+}
+export interface BundleNote extends Note {
+  lang: string; author?: string;
+  translations?: Record<string, { text: string; origin: "ai" | "human"; reviewed: boolean; author?: string }>;
+}
+export interface Title {
+  title: string; ids: { imdb?: string; tmdb?: number; tvdb?: number };
+  episode?: { season: number; episode: number } | null;
+  reference?: { runtime_ms?: number; edition?: string | null; release?: string }; license?: string;
+}
+export interface Bundle extends Title { format: "factrack-bundle/0.2"; official: string[]; notes: BundleNote[] }
+export interface Track extends Title { format: "factrack/0.2"; language: string; selection: { set: NoteSet; level: Level }; notes: Note[] }
+export interface Cue { start_ms: number; end_ms: number; text: string; lines: string[] }
+export type Source = "community" | "server" | "both";
+export const SOURCES: Source[];
+/** source: community (default), server (your factrack-server only) or both (server, then community). */
+export interface FetchOptions { season?: number; episode?: number; base?: string; source?: Source; server?: string;
+  /** More note repositories ("owner/name" or a files URL), read after `base` and merged with it. */
+  extra?: string[];
+  /** This copy's dialogue (parseSrt), so notes from repositories timed on another copy can be fitted and added. */
+  cues?: Cue[]; fetch?: typeof globalThis.fetch }
+
+export const DIST: string;
+export const LEVELS: Record<Level, number>;
+export const SETS: NoteSet[];
+export const SPEEDS: number[];
+export const DEFAULT_PREFIX: string;
+export function titlePath(imdb: string, opts?: { season?: number; episode?: number }): string;
+export function fetchIndex(opts?: { base?: string; fetch?: typeof globalThis.fetch }): Promise<{ titles: any[] }>;
+export function fetchBundle(imdb: string, opts?: FetchOptions): Promise<Bundle | null>;
+export function fetchTrack(imdb: string, opts?: FetchOptions & Pick): Promise<Track | null>;
+export function compileTrack(bundle: Bundle, pick?: Pick): Track;
+export function languages(bundle: Bundle): string[];
+export function noteText(note: BundleNote, lang: string): { text: string; origin: string; reviewed: boolean; translated_from?: string } | null;
+export function ranked(bundle: Bundle, set: NoteSet): BundleNote[];
+export function notesAt(track: Track, ms: number): Note[];
+export function normalize(text: string): string[];
+export function similar(a: string, b: string): boolean;
+export function sync(track: Track, cues: Cue[]): { track: Track; stats: { notes: number; anchored: number; hidden: string[]; speed: number } };
+export function parseSrt(text: string): Cue[];
+export function fmt(ms: number): string;
+export function wrap(text: string, width?: number): string[];
+export function pages(text: string): string[][];
+export function toSrt(track: Track, opts?: { prefix?: string; top?: boolean }): string;
+export function toCombinedSrt(track: Track, dialogue: Cue[], opts?: { prefix?: string; italic?: boolean }): string;
+export class NoteTimeline {
+  constructor(track: Track, onChange: (note: Note | null) => void);
+  current: Note | null;
+  update(ms: number): Note | null;
+}
+
+export const COMMUNITY_REPO: string;
+/** The community's "Add a trivia note" form fields for a note, in order. */
+export function contributeParams(note: any, title: any): [string, string][];
+/** A link to the community's note form, already filled in with this note. Show as a button or a QR code. */
+export function contributeUrl(note: any, title: any, opts?: { repo?: string }): string;
+
+export const CATEGORY_GROUPS: Record<"trivia" | "goofs" | "details" | "other", string[]>;
+/** Every category and the name to show people. */
+export const CATEGORIES: Record<string, string>;
+/** Categories and group names (e.g. ["goofs", "music"]) to the sorted list of categories they cover. */
+export function expandCategories(names: string[]): string[];
+export function repoBase(repo: string): string;
+export function mergeBundles(own: Bundle | null, community: Bundle | null, cues?: Cue[]): Bundle | null;
+export function mergeAll(bundles: (Bundle | null)[], cues?: Cue[]): Bundle | null;
+/** The track as WebVTT, for browsers, HLS and Apple players. */
+export function toVtt(track: Track, opts?: { prefix?: string; top?: boolean }): string;
+/** parseSrt reads WebVTT too; this is the same function. */
+export function parseVtt(text: string): Cue[];
+export function columns(text: string): number;
+export function isWide(ch: string): boolean;
+export function usable(note: unknown): boolean;

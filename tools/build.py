@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Build the files apps download. Usage: python tools/build.py [out_dir=dist]
+
+For every title folder under tracks/ it writes, at the same relative path under the output folder:
+
+    bundle.json                        the title, its official master and every note (for apps that offer choices)
+    {set}-{level}.{lang}.json          ready to play (for apps that just want the master)
+
+and one dist/index.json listing every title. CI runs this on every push to main and publishes the result
+to the `dist` branch.
+"""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from factrack_compile import LEVELS, SETS, compile_track, languages, load_bundle  # noqa: E402
+
+
+def write(path: Path, obj) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def build(src: Path, out: Path) -> dict:
+    index = {"format": "factrack-index/0.2", "titles": []}
+    about = src.parent / "repository.json"  # who publishes these notes, and where new ones go (SPEC 3.6)
+    if about.exists():
+        index["repository"] = json.loads(about.read_text(encoding="utf-8"))
+    for title_json in sorted(src.rglob("title.json")):
+        d = title_json.parent
+        rel = d.relative_to(src).as_posix()
+        bundle = load_bundle(d)
+        write(out / rel / "bundle.json", bundle)
+        counts = {}
+        for lang in languages(bundle):
+            for which in SETS:
+                for level in LEVELS:
+                    t = compile_track(bundle, which, level, lang)
+                    write(out / rel / f"{which}-{level}.{lang}.json", t)
+                    counts[f"{which}-{level}.{lang}"] = len(t["notes"])
+        index["titles"].append({"path": rel, "title": bundle["title"], "ids": bundle["ids"],
+                                "episode": bundle.get("episode"), "languages": languages(bundle),
+                                "notes": len(bundle["notes"]), "official": len(bundle["official"]),
+                                "counts": counts})
+    write(out / "index.json", index)
+    return index
+
+
+if __name__ == "__main__":
+    out = Path(sys.argv[1] if len(sys.argv) > 1 else "dist")
+    idx = build(Path("tracks"), out)
+    print(f"Built {len(idx['titles'])} titles into {out}/")

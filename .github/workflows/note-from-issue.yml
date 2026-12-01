@@ -1,0 +1,62 @@
+# Turns an "Add a trivia note" issue into a pull request, so contributors never need git.
+# Repo setting needed once: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
+name: Note from issue
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency:
+  group: note-issue-${{ github.event.issue.number }}
+  cancel-in-progress: true
+jobs:
+  make-pr:
+    if: contains(github.event.issue.labels.*.name, 'note')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install jsonschema
+      - name: Read the form (as data only)
+        id: note
+        run: |
+          set +e
+          python tools/issue_to_note.py "$GITHUB_EVENT_PATH" < /dev/null > /tmp/result.json
+          echo "ok=$(python -c 'import json;print(str(json.load(open("/tmp/result.json"))["ok"]).lower())')" >> "$GITHUB_OUTPUT"
+      - name: Tell the contributor what to fix
+        if: steps.note.outputs.ok != 'true'
+        run: |
+          python - <<'PY'
+          import json
+          r = json.load(open("/tmp/result.json"))
+          body = "Thanks! A couple of things to fix before this can become a note (edit the issue and I'll check again):\n\n"
+          body += "\n".join(f"- {p}" for p in r.get("problems", []))
+          body += "\n\n---\n_Checked automatically by the Factrack bot._"
+          open("/tmp/comment.md", "w").write(body)
+          PY
+          gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}/comments" -F body=@/tmp/comment.md
+      - name: Open or update the pull request
+        if: steps.note.outputs.ok == 'true'
+        run: |
+          branch="note/issue-${ISSUE}"
+          git config user.name "factrack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b "$branch"
+          git add tracks
+          git commit -qm "Add note from issue #${ISSUE}"
+          git push -qf origin "$branch"
+          existing=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?head=${GITHUB_REPOSITORY_OWNER}:${branch}&state=open" --jq '.[0].html_url')
+          if [ -z "$existing" ]; then
+            printf 'Closes #%s\n\nMade from the issue form. A maintainer checks the proof, sets `"reviewed": true` and can add it to the official master in `title.json`.\n' "$ISSUE" > /tmp/pr.md
+            url=$(gh api "repos/${GITHUB_REPOSITORY}/pulls" -f title="Add note from issue #${ISSUE}" -f head="$branch" -f base=main -F body=@/tmp/pr.md --jq .html_url)
+          else
+            url="$existing"
+          fi
+          printf 'Looks good. I turned this into a pull request: %s\n\n---\n_Checked automatically by the Factrack bot._\n' "$url" > /tmp/comment.md
+          gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}/comments" -F body=@/tmp/comment.md

@@ -1,0 +1,306 @@
+#!/usr/bin/env python3
+"""Regenerate the compile and sync test vectors from the Python reference library.
+
+Run only when the spec changes on purpose; then every library (Python, JavaScript, Dart) must match the new
+files. Render vectors are hand-checked and are not regenerated here.
+"""
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "sdk" / "python" / "src"))
+import factrack_client as fk  # noqa: E402
+
+PROOF = [{"name": "Wikipedia: Example", "url": "https://en.wikipedia.org/w/index.php?oldid=1",
+          "quote": "A passage from the source that is long enough to count."}]
+
+
+def note(nid, start_s, text="A note about this scene.", reviewed=True, origin="human", anchor=None, **extra):
+    n = {"id": nid, "start_ms": start_s * 1000, "duration_ms": 8000,
+         "anchor": anchor or {"text": "line", "cue_start_ms": start_s * 1000}, "lang": "en", "text": text,
+         "sources": PROOF, "origin": origin, "reviewed": reviewed}
+    n.update(extra)
+    return n
+
+
+def bundle(notes, official, runtime=7_200_000):
+    return {"format": "factrack-bundle/0.2", "title": "Example", "ids": {"imdb": "tt0000001"},
+            "license": "CC-BY-SA-4.0", "reference": {"runtime_ms": runtime}, "official": official, "notes": notes}
+
+
+COMPILE = {
+    "01-levels-and-languages": bundle([
+        note("a", 60), note("b", 400), note("c", 1000), note("d", 1030),
+        note("e", 3000, reviewed=False, origin="ai"),
+        note("f", 5000, translations={"es": {"text": "Una nota sobre esta escena.", "origin": "ai", "reviewed": False}}),
+        note("g", 5004, text="Overlaps f on screen, ranked lower."),
+        note("h", 6500, origin="ai"),
+        note("i", 6400, lang="es", text="Escrita en español.", translations={"en": {"text": "Written in Spanish.", "origin": "human", "reviewed": True}}),
+    ], ["b", "a", "c", "d", "f", "g", "zz-missing"]),
+    "02-empty-master": bundle([note("x", 100, reviewed=False, origin="ai"), note("y", 50)], []),
+    # Files from a newer 0.x version, or written by hand: unknown fields and categories are carried along and
+    # ignored; a missing origin reads as "ai", anything but true as not reviewed; a malformed translation is skipped.
+    "03-tolerant-reading": dict(bundle([
+        note("t1", 100, category="a-future-category", future_field={"x": 1}, reviewed="yes"),
+        {k: v for k, v in note("t2", 500).items() if k not in ("origin", "reviewed", "lang")},
+        note("t3", 900, translations={"es": "not an object", "fr": {"text": "Une note.", "reviewed": 1}}),
+        note("t4", 2000, reviewed="yes", origin="ai"),  # "yes" isn't true: ranks after t5, which is reviewed
+        note("t5", 2010, origin="ai"),
+        # Notes a reader can't use are skipped, never an error; the first note with an id wins.
+        {k: v for k, v in note("u1", 3000).items() if k != "start_ms"},
+        note("u2", 3100, duration_ms=True),
+        dict(note("u3", 3200), start_ms="3200"),
+        note("u4", 3300, text=""),
+        "not a note",
+        note("t1", 3400, text="A second note with the id t1: ignored."),
+        note("t6", 4000, translations=["not", "an", "object"], lang=7),
+        # Ids beyond the writer's pattern still sort by code point: U+FF61 before U+1F600 (UTF-16 order differs).
+        note("z\U0001F600", 5000, text="Sorted second."), note("z\uFF61", 5000, text="Sorted first, so picked."),
+    ], ["t1", "t2", "t1", 5, "t3"]), future_top_level=True),
+}
+
+LINES = [(8, "Welcome to Gull Rock, Mr. Hale."), (35, "The last keeper left in a hurry."),
+         (70, "Nobody stays out here past October."), (110, "Light the lamp before the ferry comes in."),
+         (150, "You hear that? The foghorn's off again."), (195, "My father built this tower in 1898."),
+         (240, "Don't go down to the lower rooms."), (290, "The storm's coming in from the east."),
+         (340, "I always knew the old map was a fake."), (395, "Get to the boat. Now!"),
+         (450, "The light is still burning."), (520, "Some say he's still out there, keeping watch.")]
+
+
+def srt(lines):
+    return "\n".join(f"{i}\n{fk.fmt(s)} --> {fk.fmt(e)}\n{t}\n" for i, (s, e, t) in enumerate(lines, 1))
+
+
+def ref_track():
+    notes = []
+    for k, (t, text) in enumerate(LINES):
+        if k in (0, 3, 5, 7, 9, 11):
+            near = [{"text": LINES[j][1], "cue_start_ms": LINES[j][0] * 1000} for j in (k - 1, k + 1) if 0 <= j < len(LINES)]
+            notes.append(note(f"n{k:02}", t, f"Note at {text}", anchor={"text": text, "cue_start_ms": t * 1000, "near": near}))
+    notes.append(note("n-unanchored", 215, "A note whose line no copy has.", anchor={"text": "zzz qqq xxx www", "cue_start_ms": 215000}))
+    return fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=523200), "all", "heavy")
+
+
+def copy_lines(shift=0, scale=1.0, insert_at=None, insert_ms=0, edits=None):
+    out = []
+    for k, (t, text) in enumerate(LINES):
+        ms = int((t * 1000 + shift) * scale) + (insert_ms if insert_at is not None and k >= insert_at else 0)
+        text = (edits or {}).get(k, text)
+        if isinstance(text, tuple):  # one line split across two cues
+            out += [(ms, ms + 1500, text[0]), (ms + 1600, ms + 3200, text[1])]
+        else:
+            out.append((ms, ms + 3200, text))
+    return out
+
+
+SYNC = {
+    "01-logo-shift-split-and-reworded": copy_lines(12000, edits={
+        0: ("Welcome to Gull Rock,", "Mr. Hale."), 3: "Light that lamp before the ferry gets in.",
+        5: "Mine was the father who built this tower, 1898.", 4: "You hear that? The foghorn is off again."}),
+    "02-scene-added": copy_lines(insert_at=6, insert_ms=45000),
+    "03-pal-speedup": copy_lines(scale=0.96),
+    "04-no-matches": [(s, e, "Bonjour tout le monde, ceci est une autre langue.") for s, e, _ in copy_lines(3000)],
+    # A copy missing its last scene: every other note agrees on one shift, but not a word of n11's scene is
+    # there, so n11 is hidden instead of borrowing that shift.
+    "07-last-scene-cut": copy_lines(12000)[:10],
+}
+
+
+# A short line said twice, 50 s apart, in a copy running 30 s late: the nearest "Zihuatanejo." to where the
+# second one is expected is really the first one. The neighbours disagree with it, so the match is dropped.
+REPEAT_LINES = [(40, "Hope is a good thing."), (100, "Zihuatanejo."), (150, "Zihuatanejo."),
+                (200, "A little place on the Pacific."), (260, "Get busy living.")]
+
+
+def repeat_case():
+    notes = [note(f"r{k}", t, f"Note {k}", anchor={"text": text, "cue_start_ms": t * 1000})
+             for k, (t, text) in enumerate(REPEAT_LINES) if k != 1]
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=263200), "all", "heavy")
+    lines = [((t + 30) * 1000, (t + 30) * 1000 + 3200, text) for t, text in REPEAT_LINES]
+    return track, srt(lines)
+
+
+def drift_case():
+    """Subtitles timed by a different hand drift a few seconds, unevenly (as in a real YIFY release). Every match
+    is right and must be kept: drift is not a wrong line."""
+    drift = [400, 200, -400, -1900, -4800, -3200, -5700, -6000, -5400, -5500, -6300, -6200]
+    notes = [note(f"d{k:02}", t * 10, f"Drift note {k}", anchor={"text": text, "cue_start_ms": t * 10000})
+             for k, (t, text) in enumerate(LINES)]
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=5_300_000), "all", "heavy")
+    lines = [(t * 10000 + d, t * 10000 + d + 3200, text) for (t, text), d in zip(LINES, drift)]
+    return track, srt(lines)
+
+
+def option_cases():
+    notes = [note("p", 60, category="production", spoiler=True), note("c", 400, category="continuity"),
+             note("m", 900, category="music"), note("e", 1400, category="easter-egg"), note("u", 2000),
+             note("g", 2600, category="crew-visible", reviewed=False, origin="ai"), note("z", 3200, category="")]
+    notes[4].pop("category", None)  # no category: counts as "other"
+    b = bundle(notes, ["c", "p", "m", "e", "u"])
+    out = []
+    for cats in (["goofs"], ["music", "details"], ["trivia"], ["other"], ["continuity", "goofs"], []):
+        for s in fk.SETS:
+            args = {"set": s, "level": "heavy", "lang": "en", "categories": cats}
+            out.append({"bundle": b, "args": args, "expected": fk.compile_track(b, s, "heavy", "en", cats)})
+    # Spoilers: p gives away the ending. Left out only when the viewer asks for no spoilers.
+    for cats in ([], ["trivia"]):
+        for spoilers in (True, False):
+            args = {"set": "official", "level": "heavy", "lang": "en", "categories": cats, "spoilers": spoilers}
+            out.append({"bundle": b, "args": args,
+                        "expected": fk.compile_track(b, "official", "heavy", "en", cats, spoilers=spoilers)})
+    return out
+
+
+def contribute_cases():
+    movie = {"title": "The Shawshank Redemption", "ids": {"imdb": "tt0111161"}, "episode": None}
+    show = {"title": "Breaking Bad", "ids": {"imdb": "tt0903747"}, "episode": {"season": 1, "episode": 2},
+            "language": "es"}
+    a = note("rock-hammer", 1540.664, "Andy's first approach to Red, asking for a rock hammer, took nine hours to film.",
+             anchor={"text": "I wonder if you might get me a rock hammer.", "cue_start_ms": 1540664}, category="production")
+    b = note("long-ai", 3725.5, "Ünïcode & symbols: 🎬 \"quotes\", 100% + plus = equals; a long note that runs well past sixty characters in all.",
+             origin="ai", anchor={"text": "Say my name.", "cue_start_ms": 3725500})
+    b.pop("lang")  # a compiled track's note: the language comes from the track
+    a["start_ms"], b["start_ms"] = 1540664, 3725500
+    c = {"id": "bare", "start_ms": 0, "duration_ms": 5000, "text": "x", "origin": "human", "reviewed": False}
+    out = []
+    for n, t in ((a, movie), (b, show), (c, movie)):
+        out.append({"note": n, "title": t, "params": [list(p) for p in fk.contribute_params(n, t)],
+                    "url": fk.contribute_url(n, t)})
+    return out
+
+
+def merge_cases():
+    """Several note repositories (merge_all) and a server plus the community (merge_bundles)."""
+    def at(nid, k, shift_ms=0, text=None):
+        t, line = LINES[k]
+        near = [{"text": LINES[j][1], "cue_start_ms": LINES[j][0] * 1000 + shift_ms} for j in (k - 1, k + 1)
+                if 0 <= j < len(LINES)]
+        n = note(nid, 0, text or f"Note {nid} at {line}", anchor={"text": line, "cue_start_ms": t * 1000 + shift_ms,
+                                                                "near": near})
+        n["start_ms"] = t * 1000 + shift_ms
+        return n
+    ref = 523200
+    default = bundle([at("a", 1), at("b", 5)], ["b", "a"], runtime=ref)
+    same = bundle([at("b", 5, text="Another repository's wording; the default's wins."), at("c", 8)], ["c", "b"],
+                  runtime=ref)
+    later = bundle([at("d", 3, 5000), at("a", 1, 5000)], ["d"], runtime=ref + 5000)  # timed on a copy 5 s later
+    cues = fk.parse_srt(srt(copy_lines(12000)))  # this viewer's copy: 12 s later than the default's
+    cases = [
+        {"name": "same copy: first to have an id wins, rankings follow in order",
+         "bundles": [default, same], "srt": None},
+        {"name": "different copies with this copy's dialogue: all fitted to it",
+         "bundles": [default, same, later], "srt": srt(copy_lines(12000))},
+        {"name": "different copies without dialogue: only those timed like the first add notes",
+         "bundles": [default, later, same], "srt": None},
+        {"name": "missing repositories are skipped", "bundles": [None, later, None], "srt": None},
+        {"name": "untrusted: notes a reader can't use, repeated ids and odd master entries are ignored",
+         "bundles": [default, bundle(["junk", {"id": "x"}, at("c", 8), at("c", 9, text="A second c: ignored."),
+                                      at("e", 10)], ["e", 3, "e", "c", "nope"], runtime=ref)], "srt": None},
+    ]
+    for c in cases:
+        c["expected"] = fk.merge_all(c["bundles"], fk.parse_srt(c["srt"]) if c["srt"] else None)
+    own = bundle([at("mine", 7, 12000)], ["mine"], runtime=cues[-1]["end_ms"])
+    both = {"name": "a server's own notes plus the community's, fitted to the server's copy",
+            "own": own, "community": default, "srt": srt(copy_lines(12000))}
+    both["expected"] = fk.merge_bundles(own, default, cues)
+    return {"merge_all": cases, "merge_bundles": [both]}
+
+
+def render_cases():
+    """Rendering vectors written from code (the older render/ vectors are hand-written)."""
+    base = json.loads((ROOT / "tests" / "vectors" / "render" / "01-basic.json").read_text(encoding="utf-8"))
+    def track(*notes):
+        return dict(base, notes=[dict(base["notes"][0], id=i, start_ms=s, duration_ms=d, text=t) for i, s, d, t in notes])
+    markup = track(("m1", 10000, 6000, "Players read <i>tags</i> and {\\an8} codes as styling; here they're just text."),
+                   ("m2", 30000, 6000, "x<y and z>w"))
+    combined = track(("c1", 9000, 8000, "The lighthouse in this scene is a real one on the coast of Maine, still working today."),
+                     ("c2", 30000, 5000, "Short note."))
+    dialogue = srt([(8000, 11000, "Welcome to Gull Rock, Mr. Hale."), (12000, 14500, "<i>The keeper's gone.</i>"),
+                    (29000, 31000, "Light the lamp."), (31000, 34000, "Before the ferry comes in.")])
+    wide = track(("w1", 10000, 9000, "この灯台は実際にメイン州の海岸にあり、今も現役で使われています。撮影には三週間かかりました。"),
+                 ("w2", 30000, 8000, "这座灯塔真实存在，位于缅因州海岸，至今仍在使用。"),
+                 ("w3", 50000, 8000, "「ショーシャンクの空に」は、Blu-ray版で約142分です。"))
+    wide["language"] = "ja"
+    return {"06-untrusted-markup": markup, "07-wide-scripts": wide}, {"01-overlaps": (combined, dialogue)}
+
+
+JA_LINES = [(10, "ようこそ、ガル・ロックへ。"), (60, "前の灯台守は急いで出て行った。"), (120, "フェリーが来る前に灯りをつけろ。"),
+            (200, "この塔は父が1898年に建てたんだ。"), (300, "嵐が東から来るぞ。"), (420, "灯りはまだ燃えている。")]
+
+
+def webvtt_case():
+    """The copy's dialogue as WebVTT: a header, NOTE and STYLE blocks, cue settings, times without hours,
+    voice and class tags, and character references."""
+    notes = [note(f"v{k}", t, f"Note {k}", anchor={"text": text, "cue_start_ms": t * 1000})
+             for k, (t, text) in enumerate(LINES) if k % 3 == 0]
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=523200), "all", "heavy")
+    def t(ms):
+        return f"{ms // 60000:02}:{ms // 1000 % 60:02}.{ms % 1000:03}"
+    out = ["WEBVTT - a release's dialogue", "", "NOTE made by hand for this test", "", "STYLE", "::cue { color: yellow }", ""]
+    for k, (sec, text) in enumerate(LINES):
+        ms = sec * 1000 + 7000
+        text = text.replace("'", "&apos;").replace("Mr.", "Mr.&nbsp;").replace("Hale", "<v Keeper>Hale</v>")
+        out += [f"cue-{k}", f"{t(ms)} --> {t(ms + 3200)} align:start position:10%", f"<c.dialogue>{text}</c>", ""]
+    return track, "\n".join(out)
+
+
+def japanese_case():
+    """Japanese has no spaces between words: lines still match, even reworded, a character at a time."""
+    notes = [note(f"j{k}", t, f"Note {k}", anchor={"text": text, "cue_start_ms": t * 1000})
+             for k, (t, text) in enumerate(JA_LINES) if k % 2 == 0]
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=423200), "all", "heavy")
+    copy = [((t + 8) * 1000, (t + 8) * 1000 + 3000, text) for t, text in JA_LINES]
+    copy[2] = (128000, 131000, "フェリーが来る前に、灯りをつけるんだ。")  # reworded in this release's subtitles
+    return track, srt(copy)
+
+
+def main():
+    vdir = ROOT / "tests" / "vectors"
+    (vdir / "compile-categories.json").unlink(missing_ok=True)  # renamed: it holds every picking option now
+    (vdir / "compile-options.json").write_text(json.dumps(option_cases(), indent=2, ensure_ascii=False) + "\n",
+                                                  encoding="utf-8")
+    plain_cases, combined_cases = render_cases()
+    for f in sorted((vdir / "render").glob("*.json")):  # every render vector also as WebVTT
+        if f.stem not in plain_cases:
+            f.with_suffix(".vtt").write_text(fk.to_vtt(json.loads(f.read_text(encoding="utf-8"))), encoding="utf-8")
+    for name, t in plain_cases.items():
+        (vdir / "render" / f"{name}.json").write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        (vdir / "render" / f"{name}.srt").write_text(fk.to_srt(t), encoding="utf-8")
+        (vdir / "render" / f"{name}.vtt").write_text(fk.to_vtt(t), encoding="utf-8")
+    (vdir / "render-combined").mkdir(exist_ok=True)
+    for name, (t, dialogue) in combined_cases.items():
+        (vdir / "render-combined" / f"{name}.json").write_text(json.dumps(
+            {"track": t, "dialogue_srt": dialogue, "expected_srt": fk.to_combined_srt(t, fk.parse_srt(dialogue)),
+             "expected_srt_no_italic": fk.to_combined_srt(t, fk.parse_srt(dialogue), italic=False)},
+            indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (vdir / "merge.json").write_text(json.dumps(merge_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (vdir / "contribute.json").write_text(json.dumps(contribute_cases(), indent=2, ensure_ascii=False) + "\n",
+                                          encoding="utf-8")
+    for name, b in COMPILE.items():
+        expected = {f"{s}-{lv}.{lang}": fk.compile_track(b, s, lv, lang)
+                    for s in fk.SETS for lv in fk.LEVELS for lang in fk.languages(b)}
+        (vdir / "compile").mkdir(parents=True, exist_ok=True)
+        (vdir / "compile" / f"{name}.json").write_text(
+            json.dumps({"bundle": b, "expected": expected}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    track = ref_track()
+    for name, lines in SYNC.items():
+        dialogue = srt(lines)
+        fitted, stats = fk.sync(track, fk.parse_srt(dialogue))
+        (vdir / "sync").mkdir(parents=True, exist_ok=True)
+        (vdir / "sync" / f"{name}.json").write_text(json.dumps(
+            {"track": track, "dialogue_srt": dialogue, "expected": {"track": fitted, "stats": stats}},
+            indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(name, stats, [(n["id"], n["start_ms"], n["sync"]["method"]) for n in fitted["notes"]])
+    for name, (track, dialogue) in {"05-repeated-line": repeat_case(), "06-uneven-drift": drift_case(),
+                                    "08-japanese": japanese_case(), "09-webvtt-dialogue": webvtt_case()}.items():
+        fitted, stats = fk.sync(track, fk.parse_srt(dialogue))
+        (vdir / "sync" / f"{name}.json").write_text(json.dumps(
+            {"track": track, "dialogue_srt": dialogue, "expected": {"track": fitted, "stats": stats}},
+            indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(name, stats, [(n["id"], n["start_ms"], n["sync"]["method"]) for n in fitted["notes"]])
+
+
+if __name__ == "__main__":
+    main()

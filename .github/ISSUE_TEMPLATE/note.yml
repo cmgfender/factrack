@@ -1,0 +1,75 @@
+name: Add a trivia note
+description: One fact for one moment of a movie or episode. No git needed; a pull request is made for you.
+title: "Note: "
+labels: ["note"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and press **Submit**. A bot checks it, turns it into a file and opens a pull request, then tells you here if anything needs fixing.
+        The rules: say it in your own words, and paste the sentence that proves it from a page anyone can open.
+        **Never copy trivia word for word from IMDb or another trivia site.** You can link it as your proof, but write the note yourself. [Why](../blob/main/CONTRIBUTING.md#sources-and-why-you-cant-copy-trivia)
+  - type: input
+    id: imdb
+    attributes: { label: IMDb ID, description: "From the IMDb address, e.g. tt0111161. For TV, the show's ID.", placeholder: tt0111161 }
+    validations: { required: true }
+  - type: input
+    id: film
+    attributes: { label: Title, description: "Only needed if this is the first note for the title.", placeholder: The Shawshank Redemption }
+  - type: input
+    id: episode
+    attributes: { label: Season and episode (TV only), placeholder: "S01E02" }
+  - type: input
+    id: time
+    attributes: { label: When it appears, description: "Time in your copy, e.g. 25:40 or 1:02:03", placeholder: "25:40" }
+    validations: { required: true }
+  - type: input
+    id: line
+    attributes: { label: Subtitle line at that moment, description: "Copy it from the subtitles, so other copies of the film can find the same moment." }
+    validations: { required: true }
+  - type: textarea
+    id: text
+    attributes: { label: The note, description: "Your own words, one or two short sentences, 200 characters at most. Never copied from IMDb or any trivia site. No spoilers for later scenes." }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Source name, description: "Wikipedia, an interview or a book is best. IMDb trivia is fine as proof, as long as the note is in your own words.", placeholder: "Wikipedia: The Shawshank Redemption" }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Link to the exact version you read, description: "On Wikipedia use Tools › Permanent link." }
+    validations: { required: true }
+  - type: textarea
+    id: quote
+    attributes: { label: The sentence that proves it, description: "Copied word for word from that page." }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kind of fact
+      description: "Trivia: production (behind the scenes), cast, music, location, adaptation (changes from the book or source), history, reception. Goofs: continuity, factual-error, crew-visible, anachronism, revealing-mistake. Details: easter-egg, reference (homages), quote (about this line)."
+      options: [production, cast, music, location, adaptation, history, reception, continuity, factual-error, crew-visible, anachronism, revealing-mistake, easter-egg, reference, quote, other]
+  - type: input
+    id: lang
+    attributes: { label: Language you wrote it in, placeholder: en }
+  - type: dropdown
+    id: origin
+    attributes:
+      label: Who wrote the words
+      description: "Notes written by an AI (for example in factrack-server) are welcome once you've checked them against the proof."
+      options: ["Me", "An AI, and I checked it against the proof"]
+      default: 0
+  - type: dropdown
+    id: spoiler
+    attributes:
+      label: Spoiler
+      description: Does the note give away something that happens later (a twist, the ending, who survives)? Apps let viewers hide these.
+      options: ["No", "Yes, it gives away something later"]
+      default: 0
+  - type: checkboxes
+    id: own-words
+    attributes:
+      label: Fresh words
+      options:
+        - label: The note isn't copied from IMDb or any other trivia site, and I'm happy to share it under CC-BY-SA 4.0.
+          required: true

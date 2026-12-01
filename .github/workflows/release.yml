@@ -1,0 +1,76 @@
+# Publishes the three libraries when a version tag such as v0.2.0 is pushed.
+# Every registry uses trusted publishing (no tokens stored here). One-time setup is in docs/RELEASING.md.
+name: Release libraries
+on:
+  push:
+    tags: ["v*.*.*"]
+permissions:
+  contents: read
+concurrency:
+  group: release-${{ github.ref }}
+jobs:
+  check:
+    name: Tag matches every library, and every library passes the vectors
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: dart-lang/setup-dart@v1
+      - id: v
+        name: Versions agree
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          py=$(python -c "import tomllib;print(tomllib.load(open('sdk/python/pyproject.toml','rb'))['project']['version'])")
+          js=$(node -p "require('./sdk/js/package.json').version")
+          dart=$(sed -n 's/^version: *//p' sdk/dart/pubspec.yaml)
+          echo "tag=$tag python=$py js=$js dart=$dart"
+          [ "$tag" = "$py" ] && [ "$tag" = "$js" ] && [ "$tag" = "$dart" ] || { echo "::error::Set every library's version to $tag before tagging"; exit 1; }
+          echo "version=$tag" >> "$GITHUB_OUTPUT"
+      - run: pip install jsonschema pytest && pytest -q tests
+      - run: npm test
+        working-directory: sdk/js
+      - run: dart pub get && dart test
+        working-directory: sdk/dart
+
+  pypi:
+    name: Python to PyPI (factrack-client)
+    needs: check
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install build && python -m build sdk/python --outdir dist
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
+  npm:
+    name: JavaScript to npm (factrack)
+    needs: check
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", registry-url: "https://registry.npmjs.org" }
+      - run: npm install -g npm@latest  # trusted publishing needs npm 11.5.1 or later
+      - run: npm publish --provenance --access public
+        working-directory: sdk/js
+
+  pub:
+    name: Dart to pub.dev (factrack)
+    needs: check
+    permissions:
+      id-token: write
+    uses: dart-lang/setup-dart/.github/workflows/publish.yml@v1
+    with:
+      working-directory: sdk/dart

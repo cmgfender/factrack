@@ -1,0 +1,68 @@
+// Every vector in tests/vectors must come out exactly as the Python reference says. Run: node --test
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { compileTrack, parseSrt, sync, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt, toVtt } from "../factrack.js";
+
+const VEC = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "tests", "vectors");
+const files = (sub, ext) => readdirSync(join(VEC, sub)).filter(f => f.endsWith(ext)).sort().map(f => join(VEC, sub, f));
+const json = p => JSON.parse(readFileSync(p, "utf8"));
+
+for (const f of files("render", ".json")) {
+  test(`render ${f.split("/").pop()}`, () => {
+    assert.equal(toSrt(json(f)), readFileSync(f.replace(/\.json$/, ".srt"), "utf8"));
+    assert.equal(toVtt(json(f)), readFileSync(f.replace(/\.json$/, ".vtt"), "utf8"));
+  });
+}
+for (const f of files("compile", ".json")) {
+  test(`compile ${f.split("/").pop()}`, () => {
+    const { bundle, expected } = json(f);
+    for (const [key, want] of Object.entries(expected)) {
+      const [setLevel, lang] = key.split(".");
+      const [set, level] = setLevel.split("-");
+      assert.deepEqual(compileTrack(bundle, { set, level, lang }), want, key);
+    }
+  });
+}
+for (const f of files("sync", ".json")) {
+  test(`sync ${f.split("/").pop()}`, () => {
+    const { track, dialogue_srt, expected } = json(f);
+    const got = sync(track, parseSrt(dialogue_srt));
+    assert.deepEqual(got.track, expected.track);
+    assert.deepEqual(got.stats, expected.stats);
+  });
+}
+
+test("contribute links fill the community form exactly like the reference", () => {
+  const cases = json(join(VEC, "contribute.json"));
+  for (const c of cases) {
+    assert.deepEqual(contributeParams(c.note, c.title), c.params);
+    const url = new URL(contributeUrl(c.note, c.title));
+    assert.equal(url.origin + url.pathname, "https://github.com/cmgfender/factrack/issues/new");
+    assert.deepEqual([...url.searchParams], c.params);
+  }
+});
+
+test("category filters pick exactly like the reference", () => {
+  for (const c of json(join(VEC, "compile-options.json"))) {
+    const { set, level, lang, categories, spoilers } = c.args;
+    assert.deepEqual(compileTrack(c.bundle, { set, level, lang, categories, spoilers }), c.expected);
+  }
+  assert.throws(() => compileTrack({ notes: [] }, { categories: ["bloopers"] }), /unknown category/);
+});
+
+test("several repositories merge exactly like the reference", () => {
+  const v = json(join(VEC, "merge.json"));
+  for (const c of v.merge_all) assert.deepEqual(mergeAll(c.bundles, c.srt ? parseSrt(c.srt) : null), c.expected, c.name);
+  for (const c of v.merge_bundles) assert.deepEqual(mergeBundles(c.own, c.community, parseSrt(c.srt)), c.expected, c.name);
+});
+
+for (const f of files("render-combined", ".json")) {
+  test(`combined ${f.split("/").pop()}`, () => {
+    const v = json(f), cues = parseSrt(v.dialogue_srt);
+    assert.equal(toCombinedSrt(v.track, cues), v.expected_srt);
+    assert.equal(toCombinedSrt(v.track, cues, { italic: false }), v.expected_srt_no_italic);
+  });
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/cmgfender/factrack/schema/factrack-index-0.2.schema.json",
+  "title": "Factrack index 0.2 (every title a repository publishes)",
+  "type": "object",
+  "required": [
+    "format",
+    "titles"
+  ],
+  "properties": {
+    "format": {
+      "const": "factrack-index/0.2"
+    },
+    "titles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "title",
+          "ids",
+          "languages",
+          "notes",
+          "official",
+          "counts"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^(movies/(tt[0-9]{7,9}|tmdb-[0-9]+)|tv/(tt[0-9]{7,9}|tmdb-[0-9]+|tvdb-[0-9]+)/s[0-9]{2,}e[0-9]{2,})$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ids": {
+            "type": "object"
+          },
+          "episode": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+            },
+            "uniqueItems": true
+          },
+          "notes": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Notes in the bundle"
+          },
+          "official": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Notes in the official master"
+          },
+          "counts": {
+            "type": "object",
+            "description": "Notes in each ready-made track, keyed {set}-{level}.{lang}",
+            "propertyNames": {
+              "pattern": "^(official|all)-(light|medium|heavy)\\.[a-z]{2,3}(-[A-Z]{2})?$"
+            },
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "repository": {
+      "type": "object",
+      "description": "Who publishes these notes, and where new ones go",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contribute": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$",
+          "description": "GitHub owner/name that takes new notes (Appendix A)"
+        },
+        "homepage": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "license": {
+          "type": "string"
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+          }
+        }
+      }
+    }
+  }
+}

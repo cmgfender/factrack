@@ -1,0 +1,854 @@
+/// Factrack for Dart and Flutter apps (Plezy and friends): fetch, pick Light / Medium / Heavy, fit to the
+/// user's copy, render as subtitles. Must give identical results to the Python reference on tests/vectors.
+///
+/// ```dart
+/// import 'package:factrack/factrack.dart' as factrack;
+///
+/// final track = await factrack.fetchTrack('tt0111161', level: 'light');   // one GET, ready to play
+/// final now = factrack.notesAt(track!, position.inMilliseconds);          // what to show right now
+///
+/// // More control: every note, then pick and fit to this exact file's dialogue.
+/// final bundle = await factrack.fetchBundle('tt0111161');
+/// var t = factrack.compileTrack(bundle!, set: 'all', level: 'heavy', lang: 'en');
+/// t = factrack.sync(t, factrack.parseSrt(dialogueSrt)).track;
+/// ```
+library factrack;
+
+import 'dart:convert';
+
+import 'package:http/http.dart' as http;
+
+const communityRepo = 'cmgfender/factrack';
+const dist = 'https://raw.githubusercontent.com/$communityRepo/dist';
+const levels = {'light': 12 * 60000, 'medium': 5 * 60000, 'heavy': 20000};
+const sets = ['official', 'all'];
+
+/// What kind of fact a note is, in groups an app can offer as switches. A note without one counts as "other".
+const categoryGroups = {
+  'trivia': ['production', 'cast', 'music', 'location', 'adaptation', 'history', 'reception'],
+  'goofs': ['continuity', 'factual-error', 'crew-visible', 'anachronism', 'revealing-mistake'],
+  'details': ['easter-egg', 'reference', 'quote'],
+  'other': ['other'],
+};
+
+/// Every category and the name to show people.
+const categories = {
+  'production': 'Behind the scenes', 'cast': 'Cast and casting', 'music': 'Music and sound',
+  'location': 'Filming locations', 'adaptation': 'Changes from the source material', 'history': 'The real history',
+  'reception': 'Box office and awards', 'continuity': 'Continuity errors', 'factual-error': 'Factual errors',
+  'crew-visible': 'Crew or equipment in shot', 'anachronism': 'Anachronisms',
+  'revealing-mistake': 'Revealing mistakes', 'easter-egg': 'Easter eggs and hidden details',
+  'reference': 'References and homages', 'quote': 'About this line', 'other': 'Other',
+};
+
+/// Categories and group names (e.g. ['goofs', 'music']) to the sorted list of categories they cover.
+List<String> expandCategories(Iterable<String> names) {
+  final out = <String>{};
+  for (final name in names) {
+    if (categoryGroups.containsKey(name)) {
+      out.addAll(categoryGroups[name]!);
+    } else if (categories.containsKey(name)) {
+      out.add(name);
+    } else {
+      throw ArgumentError('unknown category "$name"');
+    }
+  }
+  return out.toList()..sort();
+}
+const _titleFields = ['title', 'ids', 'episode', 'reference', 'license'];
+
+typedef Json = Map<String, dynamic>;
+
+Json _clone(Json o) => jsonDecode(jsonEncode(o)) as Json;
+
+// ------------------------------------------------------------ where things live
+
+String titlePath(String imdb, {int? season, int? episode}) {
+  if (season != null && episode != null) {
+    return 'tv/$imdb/s${season.toString().padLeft(2, '0')}e${episode.toString().padLeft(2, '0')}';
+  }
+  return 'movies/$imdb';
+}
+
+Future<dynamic> _getJson(String url, http.Client? client) async {
+  final c = client ?? http.Client();
+  try {
+    final r = await c.get(Uri.parse(url));
+    if (r.statusCode == 404) return null;
+    if (r.statusCode != 200) throw Exception('Factrack: ${r.statusCode} for $url');
+    return jsonDecode(utf8.decode(r.bodyBytes));
+  } finally {
+    if (client == null) c.close();
+  }
+}
+
+/// Every title with notes, its languages and how many notes each level shows.
+Future<Json> fetchIndex({String base = dist, http.Client? client}) async =>
+    (await _getJson('$base/index.json', client) as Json?) ?? {'titles': []};
+
+const _aiOriginAnswer = 'An AI, and I checked it against the proof';
+String _pad2(int n) => n.toString().padLeft(2, '0');
+
+/// The fields of the community's "Add a trivia note" form, filled in from a note (see [contributeUrl]).
+List<MapEntry<String, String>> contributeParams(Json note, Json title) {
+  final ms = note['start_ms'] as int;
+  final sources = (note['sources'] as List?) ?? const [];
+  final src = sources.isEmpty ? const {} : sources.first as Map;
+  final ep = title['episode'] as Map?;
+  final text = note['text'] as String;
+  return [
+    const MapEntry('template', 'note.yml'),
+    const MapEntry('labels', 'note'),
+    MapEntry('title', 'Note: ${String.fromCharCodes(text.runes.take(60))}'),
+    MapEntry('imdb', ((title['ids'] as Map?)?['imdb'] ?? '') as String),
+    MapEntry('film', (title['title'] ?? '') as String),
+    MapEntry('episode', ep == null ? '' : 'S${_pad2(ep['season'] as int)}E${_pad2(ep['episode'] as int)}'),
+    MapEntry('time', '${ms ~/ 3600000}:${_pad2(ms ~/ 60000 % 60)}:${_pad2(ms ~/ 1000 % 60)}'),
+    MapEntry('line', ((note['anchor'] as Map?)?['text'] ?? '') as String),
+    MapEntry('text', text),
+    MapEntry('source', (src['name'] ?? '') as String),
+    MapEntry('url', (src['url'] ?? '') as String),
+    MapEntry('quote', (src['quote'] ?? '') as String),
+    MapEntry('category', (note['category'] ?? 'other') as String),
+    MapEntry('lang', (note['lang'] ?? title['language'] ?? 'en') as String),
+    MapEntry('origin', note['origin'] == 'ai' ? _aiOriginAnswer : 'Me'),
+  ];
+}
+
+/// A link that opens the community's "Add a trivia note" form already filled in with this note, its moment and
+/// its proof. Submitting it makes the pull request; nobody needs git. Show it as a button, or a QR code on a TV.
+String contributeUrl(Json note, Json title, {String repo = communityRepo}) {
+  final q = contributeParams(note, title)
+      .map((e) => '${Uri.encodeQueryComponent(e.key)}=${Uri.encodeQueryComponent(e.value)}')
+      .join('&');
+  return 'https://github.com/$repo/issues/new?$q';
+}
+
+/// Where notes come from. community: the shared repository. server: your own factrack-server only.
+/// both: your server, which adds the community notes fitted to its copy; the community if the server has none.
+const sources = ['community', 'server', 'both'];
+
+/// Where a note repository's files are read from: "owner/name" (on GitHub) or a files URL as is.
+String repoBase(String repo) => RegExp(r'^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$').hasMatch(repo)
+    ? 'https://raw.githubusercontent.com/$repo/dist'
+    : repo.replaceAll(RegExp(r'/+$'), '');
+
+Future<Json?> _community(String path, String file, String base, List<String> extra, List<Cue>? cues,
+    Map<String, String>? pick, http.Client? client) async {
+  if (extra.isEmpty) return await _getJson('$base/$path/$file', client) as Json?;
+  final bundles = <Json?>[];
+  for (final b in [base, ...extra]) {
+    try {
+      bundles.add(await _getJson('${repoBase(b)}/$path/bundle.json', client) as Json?);
+    } catch (e) {
+      if (b == base) rethrow; // an extra repository that's down is skipped
+    }
+  }
+  final merged = mergeAll(bundles, cues);
+  if (merged == null || pick == null) return merged;
+  return compileTrack(merged, set: pick['set']!, level: pick['level']!, lang: pick['lang']!);
+}
+
+Future<Json?> _fromSource(
+    String source, String? server, String serverPath, Future<Json?> Function() community, http.Client? client) async {
+  if (!sources.contains(source)) throw ArgumentError('source must be one of ${sources.join(', ')}');
+  if (source == 'community') return await community();
+  if (server == null || server.isEmpty) {
+    throw ArgumentError('source "$source" needs server, the address of your factrack-server');
+  }
+  final sep = serverPath.contains('?') ? '&' : '?';
+  final root = server.replaceAll(RegExp(r'/+$'), '');
+  Json? found;
+  try {
+    found = await _getJson('$root/api/v1/tracks/$serverPath${sep}source=$source', client) as Json?;
+  } catch (e) {
+    if (source == 'server') rethrow; // with both, a server that's down falls back to the community
+  }
+  if (found != null || source == 'server') return found;
+  return await community();
+}
+
+/// The title, its official master and every note; null if nobody has written notes for it yet.
+/// [extra]: more note repositories ("owner/name" or a files URL), read after [base] and merged with it. Pass
+/// [cues] (this copy's dialogue, from [parseSrt]) so notes timed on a different copy can be fitted and added.
+Future<Json?> fetchBundle(String imdb,
+    {int? season,
+    int? episode,
+    String base = dist,
+    String source = 'community',
+    String? server,
+    List<String> extra = const [],
+    List<Cue>? cues,
+    http.Client? client}) {
+  final path = titlePath(imdb, season: season, episode: episode);
+  return _fromSource(source, server, '$path/bundle',
+      () => _community(path, 'bundle.json', base, extra, cues, null, client), client);
+}
+
+/// A ready-to-play track: one GET, nothing to compute (with [extra] repositories, built here from them all).
+Future<Json?> fetchTrack(String imdb,
+    {int? season,
+    int? episode,
+    String set = 'official',
+    String level = 'medium',
+    String lang = 'en',
+    String base = dist,
+    String source = 'community',
+    String? server,
+    List<String> extra = const [],
+    List<Cue>? cues,
+    http.Client? client}) {
+  final path = titlePath(imdb, season: season, episode: episode);
+  return _fromSource(source, server, '$path?set=$set&level=$level&lang=$lang',
+      () => _community(path, '$set-$level.$lang.json', base, extra, cues,
+          {'set': set, 'level': level, 'lang': lang}, client),
+      client);
+}
+
+// ------------------------------------------------------------ picking notes
+
+/// Strings compare by Unicode code point (SPEC 2), which isn't what [String.compareTo] does beyond U+FFFF.
+int _cmpStr(String a, String b) {
+  final x = a.runes.toList(), y = b.runes.toList();
+  for (var i = 0; i < x.length && i < y.length; i++) {
+    if (x[i] != y[i]) return x[i] < y[i] ? -1 : 1;
+  }
+  return x.length.compareTo(y.length);
+}
+
+String _str(dynamic v, String d) => (v is String && v.isNotEmpty) ? v : d;
+
+/// Can a reader use this note at all? Anything else is skipped, never an error (SPEC 11.1).
+bool usable(dynamic n) =>
+    n is Map &&
+    n['id'] is String &&
+    (n['id'] as String).isNotEmpty &&
+    n['start_ms'] is int &&
+    (n['start_ms'] as int) >= 0 &&
+    n['duration_ms'] is int &&
+    (n['duration_ms'] as int) >= 1 &&
+    n['text'] is String &&
+    (n['text'] as String).isNotEmpty;
+
+Map _translationsOf(Map n) => n['translations'] is Map ? n['translations'] as Map : const {};
+
+Json? noteText(Json note, String lang) {
+  final own = _str(note['lang'], 'en');
+  if (own == lang) {
+    return {'text': note['text'], 'origin': _str(note['origin'], 'ai'), 'reviewed': note['reviewed'] == true};
+  }
+  final tr = _translationsOf(note)[lang];
+  if (tr is Map && tr['text'] is String && (tr['text'] as String).isNotEmpty) {
+    return {
+      'text': tr['text'],
+      'origin': _str(tr['origin'], 'ai'),
+      'reviewed': tr['reviewed'] == true,
+      'translated_from': own,
+    };
+  }
+  return null;
+}
+
+List<Json> ranked(Json bundle, String set) {
+  final byId = <String, Json>{};
+  final notes = bundle['notes'];
+  for (final n in notes is List ? notes : const []) {
+    if (usable(n) && !byId.containsKey(n['id'])) byId[n['id'] as String] = (n as Map).cast<String, dynamic>();
+  }
+  final official = <Json>[];
+  final listed = <String>{};
+  final off = bundle['official'];
+  for (final id in off is List ? off : const []) {
+    if (id is String && byId.containsKey(id) && listed.add(id)) official.add(byId[id]!);
+  }
+  if (set == 'official') return official;
+  final rest = byId.values.where((n) => !listed.contains(n['id'])).toList()
+    ..sort((a, b) {
+      final ka = [a['reviewed'] == true ? 0 : 1, a['origin'] == 'human' ? 0 : 1, a['start_ms'] as int];
+      final kb = [b['reviewed'] == true ? 0 : 1, b['origin'] == 'human' ? 0 : 1, b['start_ms'] as int];
+      for (var i = 0; i < ka.length; i++) {
+        if (ka[i] != kb[i]) return ka[i] - kb[i];
+      }
+      return _cmpStr(a['id'] as String, b['id'] as String);
+    });
+  return [...official, ...rest];
+}
+
+/// Pick the notes for one set, level and language, optionally only some [categories] or groups (e.g. ['goofs']).
+/// Returns a ready-to-play track (factrack/0.2).
+Json compileTrack(Json bundle,
+    {String set = 'official',
+    String level = 'medium',
+    String lang = 'en',
+    List<String>? categories,
+    bool spoilers = true}) {
+  if (!sets.contains(set)) throw ArgumentError('set must be one of $sets');
+  final wanted = categories != null && categories.isNotEmpty ? expandCategories(categories) : null;
+  // Nobody has checked and ranked this title's notes yet: show them all rather than none.
+  if (set == 'official' && ranked(bundle, 'official').isEmpty) set = 'all';
+  final gap = levels[level];
+  if (gap == null) throw ArgumentError('level must be one of ${levels.keys}');
+  final chosen = <Json>[];
+  for (final note in ranked(bundle, set)) {
+    final cat = note['category'];
+    if (wanted != null && !wanted.contains(cat is String && cat.isNotEmpty ? cat : 'other')) continue;
+    if (!spoilers && note['spoiler'] == true) continue; // it gives away something that happens later
+    final words = noteText(note, lang);
+    if (words == null) continue;
+    final s = note['start_ms'] as int, e = s + (note['duration_ms'] as int);
+    final clash = chosen.any((c) {
+      final cs = c['start_ms'] as int, ce = cs + (c['duration_ms'] as int);
+      return (s - cs).abs() < gap || (s < ce && cs < e);
+    });
+    if (clash) continue;
+    final out = <String, dynamic>{};
+    note.forEach((k, v) {
+      if (!const ['lang', 'translations', 'author', 'format'].contains(k)) out[k] = v;
+    });
+    out.addAll(words);
+    chosen.add(out);
+  }
+  chosen.sort((a, b) {
+    final d = (a['start_ms'] as int) - (b['start_ms'] as int);
+    return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
+  });
+  final track = <String, dynamic>{'format': 'factrack/0.2'};
+  for (final k in _titleFields) {
+    if (bundle.containsKey(k)) track[k] = bundle[k];
+  }
+  track['language'] = lang;
+  track['selection'] = <String, dynamic>{
+    'set': set,
+    'level': level,
+    if (wanted != null) 'categories': wanted,
+    if (!spoilers) 'spoilers': false,
+  };
+  track['notes'] = chosen;
+  return track;
+}
+
+List<String> languages(Json bundle) {
+  final langs = <String>{};
+  final notes = bundle['notes'];
+  for (final n in notes is List ? notes : const []) {
+    if (!usable(n)) continue;
+    langs.add(_str(n['lang'], 'en'));
+    _translationsOf(n as Map).forEach((k, v) {
+      if (k is String && v is Map && v['text'] is String && (v['text'] as String).isNotEmpty) langs.add(k);
+    });
+  }
+  return langs.toList()..sort(_cmpStr);
+}
+
+/// Notes on screen at [ms] (zero or one in a compiled track).
+List<Json> notesAt(Json track, int ms) => [
+      for (final n in (track['notes'] as List).cast<Json>())
+        if ((n['start_ms'] as int) <= ms && ms < (n['start_ms'] as int) + (n['duration_ms'] as int)) n
+    ];
+
+// ------------------------------------------------------------ matching dialogue lines
+
+const _foldFrom =
+    'ςàáâãäåçèéêëìíîïñòóôõöùúûüýÿāăąćĉċčďēĕėęěĝğġģĥĩīĭįĵķĺļľŀńņňŉōŏőŕŗřśŝşšţťũūŭůűųŵŷźżžſơưǎǐǒǔǖǘǚǜǟǡǧǩǫǭǰǵǹǻȁȃȅȇȉȋȍȏȑȓȕȗșțȟȧȩȫȭȯȱȳ';
+const _foldTo =
+    'σaaaaaaceeeeiiiinooooouuuuyyaaaccccdeeeeegggghiiiijkllllnnnnooorrrssssttuuuuuuwyzzzsouaiouuuuuaagkoojgnaaaeeiioorruusthaeooooy';
+final Map<int, int> _fold = () {
+  final from = _foldFrom.runes.toList(), to = _foldTo.runes.toList();
+  return {for (var i = 0; i < from.length; i++) from[i]: to[i]};
+}();
+final _alnum = RegExp(r'[\p{L}\p{N}]', unicode: true);
+
+/// Words of a line for matching: lowercase, accents folded, anything but letters and digits is a space.
+// Chinese and Japanese write without spaces, so each of their characters counts as a word when matching lines, may
+// start a new subtitle line, and takes two columns of width (SPEC 2, "Wide scripts").
+const _wide = [
+  [0x2E80, 0x2FFF], [0x3001, 0x303F], [0x3040, 0x31FF], [0x3400, 0x4DBF], [0x4E00, 0x9FFF], //
+  [0xF900, 0xFAFF], [0xFE30, 0xFE4F], [0xFF00, 0xFFEF], [0x20000, 0x3FFFF],
+];
+bool _isWideRune(int o) => _wide.any((r) => r[0] <= o && o <= r[1]);
+bool isWide(String ch) => _isWideRune(ch.runes.first);
+
+List<String> normalize(String text) {
+  final sb = StringBuffer();
+  for (final r in text.toLowerCase().runes) {
+    final f = _fold[r] ?? r;
+    final c = String.fromCharCode(f);
+    sb.write(_alnum.hasMatch(c) ? (_isWideRune(f) ? ' $c ' : c) : ' ');
+  }
+  return sb.toString().split(RegExp(r'\s+')).where((w) => w.isNotEmpty).toList();
+}
+
+/// Do two subtitle lines say the same thing? Tolerates splits, small rewordings and punctuation.
+bool similar(String a, String b) {
+  final wa = normalize(a), wb = normalize(b);
+  if (wa.isEmpty || wb.isEmpty) return false;
+  if (wa.join(' ') == wb.join(' ')) return true;
+  final short = wa.length <= wb.length ? wa : wb, long = wa.length <= wb.length ? wb : wa;
+  if (short.length < 3) return false;
+  if (' ${long.join(' ')} '.contains(' ${short.join(' ')} ')) return true;
+  final pool = <String, int>{};
+  for (final w in long) {
+    pool[w] = (pool[w] ?? 0) + 1;
+  }
+  var common = 0;
+  for (final w in short) {
+    if ((pool[w] ?? 0) > 0) {
+      pool[w] = pool[w]! - 1;
+      common++;
+    }
+  }
+  if (short.length >= 4 && common * 10 >= 9 * short.length) return true;
+  return common * 2 * 10 >= 8 * (short.length + long.length);
+}
+
+// ------------------------------------------------------------ fitting to a copy
+
+const _agreeMs = 1500, _windowMs = 15 * 60000, _joinGapMs = 1500, _wrongLineMs = 10000;
+const speeds = [1.0, 24000 / 25025, 25025 / 24000];
+
+class Cue {
+  final int startMs, endMs;
+  final String text;
+  final List<String> lines;
+  const Cue(this.startMs, this.endMs, this.text, this.lines);
+}
+
+class SyncResult {
+  final Json track;
+  final Json stats;
+  const SyncResult(this.track, this.stats);
+}
+
+/// Where this copy says [text] within 15 minutes of [expected]: the start for exactly one place, null for none
+/// or several (a repeated line like "Zihuatanejo." can't pin a moment). Single cues first, then joined pairs.
+const _ambiguous = -1; // the line was found several times
+
+/// The one start time where the copy says [text], [_ambiguous], or null when it isn't there at all.
+int? _match(String text, int expected, List<List<MapEntry<int, String>>> groups) {
+  for (final group in groups) {
+    final hits = <int>{};
+    for (final c in group) {
+      if ((c.key - expected).abs() <= _windowMs && similar(text, c.value)) hits.add(c.key);
+    }
+    if (hits.length == 1) return hits.first;
+    if (hits.isNotEmpty) return _ambiguous;
+  }
+  return null;
+}
+
+List<MapEntry<String, int>> _anchors(Json note) {
+  final a = (note['anchor'] as Map?) ?? {};
+  final out = [MapEntry((a['text'] ?? '') as String, (a['cue_start_ms'] ?? note['start_ms']) as int)];
+  for (final x in (a['near'] as List? ?? []).cast<Map>()) {
+    if (x['cue_start_ms'] != null) out.add(MapEntry((x['text'] ?? '') as String, x['cue_start_ms'] as int));
+  }
+  return out.where((e) => e.key.isNotEmpty).toList();
+}
+
+/// Fit a compiled track to this copy using its own dialogue subtitles (from [parseSrt]).
+/// Notes whose scene may be missing from this copy are hidden, never shown on the wrong scene.
+SyncResult sync(Json track, List<Cue> cues) {
+  final out = _clone(track);
+  final notes = (out['notes'] as List).cast<Json>().toList()
+    ..sort((a, b) {
+      final d = (a['start_ms'] as int) - (b['start_ms'] as int);
+      return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
+    });
+  final singles = [for (final c in cues) MapEntry(c.startMs, c.text)];
+  final pairs = [
+    for (var i = 0; i + 1 < cues.length; i++)
+      if (cues[i + 1].startMs - cues[i].endMs <= _joinGapMs) MapEntry(cues[i].startMs, '${cues[i].text} ${cues[i + 1].text}')
+  ];
+  final groups = [singles, pairs];
+  final found = <int, List<int>>{};
+  final absent = <int>{}; // notes with near lines, none of which this copy has: their scene was cut
+  for (var i = 0; i < notes.length; i++) {
+    final lines = _anchors(notes[i]);
+    var none = 0;
+    for (final a in lines) {
+      final at = _match(a.key, a.value, groups);
+      if (at != null && at != _ambiguous) {
+        found[i] = [a.value, at];
+        break;
+      }
+      if (at == null) none++;
+    }
+    if (lines.length > 1 && none == lines.length) absent.add(i);
+  }
+  final idx = found.keys.toList()..sort();
+  var speed = 1.0;
+  if (idx.isNotEmpty) {
+    List<int>? bestKey;
+    for (var k = 0; k < speeds.length; k++) {
+      final offs = [for (final i in idx) found[i]![1] - (found[i]![0] * speeds[k]).truncate()];
+      var jumps = 0;
+      for (var j = 0; j + 1 < offs.length; j++) {
+        if ((offs[j] - offs[j + 1]).abs() > _agreeMs) jumps++;
+      }
+      final spread = offs.reduce((a, b) => a > b ? a : b) - offs.reduce((a, b) => a < b ? a : b);
+      final key = [jumps, spread, k];
+      if (bestKey == null ||
+          key[0] < bestKey[0] ||
+          (key[0] == bestKey[0] && (key[1] < bestKey[1] || (key[1] == bestKey[1] && key[2] < bestKey[2])))) {
+        bestKey = key;
+        speed = speeds[k];
+      }
+    }
+  } else {
+    final ref = ((track['reference'] as Map?)?['runtime_ms'] ?? track['reference_runtime_ms']) as int?;
+    final ratio = (ref != null && ref != 0 && cues.isNotEmpty) ? cues.last.endMs / ref : 1.0;
+    speed = speeds.firstWhere((sp) => (ratio - sp).abs() <= 0.01, orElse: () => 1.0);
+  }
+  final all = {for (final i in idx) i: found[i]![1] - (found[i]![0] * speed).truncate()};
+  // A match that disagrees with both neighbours, while they agree with each other, found the wrong copy of a
+  // repeated line: drop it, and the note borrows its neighbours' shift instead.
+  final wrong = <int>{};
+  for (var k = 1; k + 1 < idx.length; k++) {
+    final p = all[idx[k - 1]]!, o = all[idx[k]]!, q = all[idx[k + 1]]!;
+    if ((p - q).abs() <= _agreeMs && (o - p).abs() > _wrongLineMs && (o - q).abs() > _wrongLineMs) wrong.add(idx[k]);
+  }
+  final offsets = {for (final i in idx) if (!wrong.contains(i)) i: all[i]!};
+  final kept0 = offsets.keys.toList();
+  final vals = offsets.values.toList();
+  final uniform = vals.isNotEmpty &&
+      vals.reduce((a, b) => a > b ? a : b) - vals.reduce((a, b) => a < b ? a : b) <= _agreeMs;
+  final kept = <Json>[], hidden = <String>[];
+  for (var i = 0; i < notes.length; i++) {
+    final n = notes[i];
+    int shift;
+    String method;
+    if (offsets.containsKey(i)) {
+      shift = offsets[i]!;
+      method = 'anchor';
+    } else if (kept0.isNotEmpty && absent.contains(i)) {
+      hidden.add(n['id'] as String); // the scenes around it, but not a word of this one
+      continue;
+    } else if (kept0.isNotEmpty) {
+      final before = kept0.where((j) => j < i).toList();
+      final after = kept0.where((j) => j > i).toList();
+      final sides = [
+        if (before.isNotEmpty) offsets[before.last]!,
+        if (after.isNotEmpty) offsets[after.first]!,
+      ];
+      if (sides.length == 2 && (sides[0] - sides[1]).abs() <= _agreeMs) {
+        shift = ((sides[0] + sides[1]) / 2).floor();
+      } else if (sides.length == 1 && uniform) {
+        shift = sides[0];
+      } else {
+        hidden.add(n['id'] as String);
+        continue;
+      }
+      method = 'neighbour';
+    } else {
+      shift = 0;
+      method = 'scaled';
+    }
+    final start = ((n['start_ms'] as int) * speed).truncate() + shift;
+    n['start_ms'] = start < 0 ? 0 : start;
+    n['sync'] = {'method': method};
+    kept.add(n);
+  }
+  out['notes'] = kept;
+  if (cues.isNotEmpty) {
+    out['reference'] = {...((out['reference'] as Map?) ?? {}), 'runtime_ms': cues.last.endMs};
+  }
+  return SyncResult(out, {
+    'notes': kept.length,
+    'anchored': offsets.length,
+    'hidden': hidden,
+    'speed': (speed * 10000).round() / 10000,
+  });
+}
+
+// ------------------------------------------------------------ several sources
+
+dynamic _runtimeOf(Json b) => (b['reference'] as Map?)?['runtime_ms'];
+
+/// Source "both": your own bundle (a factrack-server's) plus the community notes it doesn't have. Your notes and
+/// ranking win. Community notes timed on a different copy are fitted to yours with your copy's dialogue ([cues]);
+/// without [cues] none of those are added, because their times would be wrong.
+Json? mergeBundles(Json? own, Json? community, [List<Cue>? cues]) {
+  if (own == null || community == null) {
+    final one = own ?? community;
+    return one == null ? null : _clone(one);
+  }
+  final out = _clone(own);
+  final notes = out['notes'] is List ? (out['notes'] as List).toList() : <dynamic>[];
+  final have = {for (final n in notes) if (usable(n)) n['id']};
+  var extra = <Json>[];
+  final seen = <dynamic>{};
+  for (final n in community['notes'] is List ? community['notes'] as List : const []) {
+    if (usable(n) && !have.contains(n['id']) && seen.add(n['id'])) extra.add(_clone((n as Map).cast<String, dynamic>()));
+  }
+  if (extra.isNotEmpty && _runtimeOf(own) != _runtimeOf(community)) {
+    if (cues == null || cues.isEmpty) {
+      extra = [];
+    } else {
+      final before = {for (final n in extra) n['id']: n['start_ms'] as int};
+      final fitted = sync({...community, 'notes': extra}, cues).track;
+      extra = [];
+      for (final n in (fitted['notes'] as List).cast<Json>()) {
+        n.remove('sync');
+        final moved = (n['start_ms'] as int) - before[n['id']]!;
+        final anchor = n['anchor'] is Map ? n['anchor'] as Map : <String, dynamic>{};
+        final near = anchor['near'] is List ? anchor['near'] as List : const [];
+        for (final line in [anchor, ...near]) {
+          if (line is Map && line['cue_start_ms'] is int) {
+            final v = (line['cue_start_ms'] as int) + moved;
+            line['cue_start_ms'] = v < 0 ? 0 : v;
+          }
+        }
+        extra.add(n);
+      }
+    }
+  }
+  final all = [...notes, ...extra];
+  out['notes'] = all;
+  final ids = {for (final n in all) if (usable(n)) n['id']};
+  final official = <String>[];
+  for (final list in [out['official'], community['official']]) {
+    for (final i in list is List ? list : const []) {
+      if (i is String && ids.contains(i) && !official.contains(i)) official.add(i);
+    }
+  }
+  out['official'] = official;
+  return out;
+}
+
+/// Several note repositories' bundles for one title, in the viewer's order, merged into one (see SPEC.md).
+Json? mergeAll(List<Json?> bundles, [List<Cue>? cues]) {
+  final list = bundles.whereType<Json>().toList();
+  if (list.isEmpty) return null;
+  if (list.every((b) => _runtimeOf(b) == _runtimeOf(list[0])) || cues == null || cues.isEmpty) {
+    var merged = _clone(list[0]);
+    for (final b in list.skip(1)) {
+      merged = mergeBundles(merged, b, cues)!;
+    }
+    return merged;
+  }
+  var merged = <String, dynamic>{
+    for (final e in list[0].entries)
+      if (!const ['notes', 'official', 'rejected'].contains(e.key)) e.key: jsonDecode(jsonEncode(e.value))
+  };
+  merged['notes'] = <Json>[];
+  merged['official'] = <dynamic>[];
+  merged['reference'] = {...((list[0]['reference'] as Map?) ?? {}), 'runtime_ms': cues.last.endMs};
+  for (final b in list) {
+    merged = mergeBundles(merged, b, cues)!;
+  }
+  return (merged['notes'] as List).isNotEmpty ? merged : _clone(list[0]);
+}
+
+// ------------------------------------------------------------ subtitles in and out
+
+// Whitespace exactly as JavaScript's \s. (Dart's String.trim also strips U+0085, which the spec doesn't.)
+final _wsEnds = RegExp(r'^\s+|\s+$');
+String _trim(String s) => s.replaceAll(_wsEnds, '');
+
+final _time = RegExp(r'(?:(\d+):)?(\d{2}):(\d{2})[,.](\d{1,3})'); // WebVTT may leave out the hours
+final _entity = RegExp(r'&(amp|lt|gt|quot|apos|nbsp|lrm|rlm);|&#([0-9]+);|&#[xX]([0-9a-fA-F]+);');
+const _named = {'amp': '&', 'lt': '<', 'gt': '>', 'quot': '"', 'apos': "'", 'nbsp': '\u00a0', 'lrm': '\u200e', 'rlm': '\u200f'};
+String _decode(String s) => s.replaceAllMapped(_entity, (m) {
+      if (m[1] != null) return _named[m[1]]!;
+      final cp = m[2] != null ? int.parse(m[2]!) : int.parse(m[3]!, radix: 16);
+      return cp > 0 && cp <= 0x10FFFF && !(cp >= 0xD800 && cp <= 0xDFFF) ? String.fromCharCode(cp) : m[0]!;
+    });
+final _tags = RegExp(r'<[^>]+>|\{\\[^}]*\}');
+
+/// A copy's dialogue subtitles, tags removed.
+List<Cue> parseSrt(String text) {
+  final cues = <Cue>[];
+  var t0 = text.startsWith('﻿') ? text.substring(1) : text;
+  final vtt = t0.startsWith('WEBVTT');
+  for (final block in _trim(t0).split(RegExp(r'\r?\n\s*\r?\n'))) {
+    final lines = block.split(RegExp(r'\r?\n')).where((l) => _trim(l).isNotEmpty).toList();
+    final t = lines.indexWhere((l) => l.contains('-->'));
+    if (t < 0) continue;
+    final i = lines[t].indexOf('-->');
+    final ms = [lines[t].substring(0, i), lines[t].substring(i + 3)].map((x) => _time.firstMatch(x)).toList();
+    if (ms[0] == null || ms[1] == null) continue;
+    int toMs(RegExpMatch m) =>
+        ((int.parse(m[1] ?? '0') * 60 + int.parse(m[2]!)) * 60 + int.parse(m[3]!)) * 1000 + int.parse(m[4]!.padRight(3, '0'));
+    final body = lines.sublist(t + 1).map((l) {
+      final x = l.replaceAll(_tags, '');
+      return _trim(vtt ? _decode(x) : x);
+    }).where((l) => l.isNotEmpty).toList();
+    if (body.isNotEmpty) cues.add(Cue(toMs(ms[0]!), toMs(ms[1]!), body.join(' '), body));
+  }
+  return cues;
+}
+
+const defaultPrefix = 'ⓘ ';
+const _lineWidth = 42, _linesPerPage = 2;
+int _cps(String s) => s.runes.length;
+
+String fmt(int ms) {
+  if (ms < 0) ms = 0;
+  String p(int n, int w) => n.toString().padLeft(w, '0');
+  return '${p(ms ~/ 3600000, 2)}:${p(ms ~/ 60000 % 60, 2)}:${p(ms ~/ 1000 % 60, 2)},${p(ms % 1000, 3)}';
+}
+
+String _clean(String t) => _trim(t.replaceAll(RegExp(r'\s+'), ' '));
+
+// Characters subtitle players read as markup are shown as lookalikes, so a note can never restyle the subtitles.
+const _plainMap = {'<': '\u2039', '>': '\u203a', '{': '(', '}': ')'};
+String _plain(String t) => t.replaceAllMapped(RegExp(r'[<>{}]'), (m) => _plainMap[m[0]]!);
+
+// A line may not start with closing punctuation, or end with opening punctuation (kinsoku shori).
+final _noStart = '、。，．・：；？！ー）」』】〕〉》〙〗｝］〟’”ゝゞヽヾぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ'.runes.toSet();
+final _noEnd = '（「『【〔〈《〘〖｛［〝‘“'.runes.toSet();
+
+/// How wide a line is: wide (Chinese and Japanese) characters count two, everything else one.
+int columns(String text) => text.runes.fold(0, (n, r) => n + (_isWideRune(r) ? 2 : 1));
+
+List<List<String>> _units(String text) {
+  final out = <List<String>>[];
+  for (final word in text.split(' ')) {
+    var piece = '', sep = ' ';
+    int? prev;
+    for (final r in word.runes) {
+      if (piece.isNotEmpty && (_isWideRune(r) || _isWideRune(prev!)) && !_noStart.contains(r) && !_noEnd.contains(prev)) {
+        out.add([sep, piece]);
+        piece = '';
+        sep = '';
+      }
+      piece += String.fromCharCode(r);
+      prev = r;
+    }
+    out.add([sep, piece]);
+  }
+  return out;
+}
+
+List<String> wrap(String text, [int width = _lineWidth]) {
+  final lines = <String>[];
+  var line = '';
+  for (final u in _units(text)) {
+    final sep = u[0], piece = u[1];
+    if (line.isEmpty) {
+      line = piece;
+    } else if (columns(line) + columns(sep) + columns(piece) <= width) {
+      line += sep + piece;
+    } else {
+      lines.add(line);
+      line = piece;
+    }
+  }
+  if (line.isNotEmpty) lines.add(line);
+  return lines;
+}
+
+List<List<String>> pages(String text) {
+  final lines = wrap(text);
+  if (lines.length <= 1) return [lines.isNotEmpty ? lines : ['']];
+  final target = 2 * ((lines.length + _linesPerPage - 1) ~/ _linesPerPage);
+  var best = lines;
+  for (var w = _lineWidth; w > 0; w--) {
+    final cand = wrap(text, w);
+    if (cand.length == target) {
+      best = cand;
+      break;
+    }
+    if (cand.length > target) break;
+  }
+  return [for (var i = 0; i < best.length; i += _linesPerPage) best.sublist(i, (i + _linesPerPage).clamp(0, best.length))];
+}
+
+List<List<dynamic>> _notePages(Json track, String prefix) {
+  final notes = (track['notes'] as List? ?? []).cast<Json>().toList()
+    ..sort((a, b) {
+      final d = (a['start_ms'] as int) - (b['start_ms'] as int);
+      return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
+    });
+  final out = <List<dynamic>>[];
+  for (final note in notes) {
+    final body = _plain(_clean(note['text'] as String));
+    final text = _trim(prefix).isNotEmpty ? _clean(prefix + body) : body;
+    final pl = pages(text);
+    final sizes = [for (final p in pl) p.fold<int>(0, (n, l) => n + _cps(l))];
+    final total = sizes.fold<int>(0, (a, b) => a + b) == 0 ? 1 : sizes.fold<int>(0, (a, b) => a + b);
+    final start = note['start_ms'] as int, duration = note['duration_ms'] as int;
+    var acc = 0;
+    for (var i = 0; i < pl.length; i++) {
+      final s = start + (duration * acc) ~/ total;
+      acc += sizes[i];
+      final e = i == pl.length - 1 ? start + duration : start + (duration * acc) ~/ total;
+      out.add([s, e, pl[i]]);
+    }
+  }
+  return out;
+}
+
+/// The track as an .srt file, exactly per the spec.
+String toSrt(Json track, {String prefix = defaultPrefix, bool top = false}) {
+  final p = _notePages(track, prefix);
+  return [
+    for (var i = 0; i < p.length; i++)
+      '${i + 1}\n${fmt(p[i][0] as int)} --> ${fmt(p[i][1] as int)}\n${top ? r'{\an8}' : ''}${(p[i][2] as List<String>).join('\n')}\n'
+  ].join('\n');
+}
+
+/// parseSrt reads WebVTT too; this is the same function.
+List<Cue> parseVtt(String text) => parseSrt(text);
+
+String _fmtVtt(int ms) => fmt(ms).replaceFirst(',', '.');
+
+/// The track as WebVTT (SPEC 8.4), for browsers, HLS and Apple players: the same cues as [toSrt].
+String toVtt(Json track, {String prefix = defaultPrefix, bool top = false}) {
+  final p = _notePages(track, prefix);
+  return [
+    'WEBVTT\n',
+    for (var i = 0; i < p.length; i++)
+      '${i + 1}\n${_fmtVtt(p[i][0] as int)} --> ${_fmtVtt(p[i][1] as int)}${top ? ' line:0' : ''}\n'
+          '${(p[i][2] as List<String>).map((l) => l.replaceAll('&', '&amp;')).join('\n')}\n'
+  ].join('\n');
+}
+
+/// One track with the copy's dialogue and the trivia together, never overlapping.
+String toCombinedSrt(Json track, List<Cue> dialogue, {String prefix = defaultPrefix, bool italic = true}) {
+  final events = [
+    for (final p in _notePages(track, prefix)) [p[0] as int, p[1] as int, 't', p[2] as List<String>],
+    for (final c in dialogue)
+      if (c.endMs > c.startMs) [c.startMs, c.endMs, 'd', c.lines.isNotEmpty ? c.lines : [c.text]],
+  ];
+  final cuts = {for (final ev in events) ...[ev[0] as int, ev[1] as int]}.toList()..sort();
+  final slices = <List<dynamic>>[];
+  for (var k = 0; k + 1 < cuts.length; k++) {
+    final a = cuts[k], b = cuts[k + 1];
+    final active = events.where((ev) => (ev[0] as int) <= a && (ev[1] as int) >= b).toList();
+    if (active.isEmpty) continue;
+    var t = [for (final ev in active) if (ev[2] == 't') ...(ev[3] as List<String>)];
+    final d = [for (final ev in active) if (ev[2] == 'd') ...(ev[3] as List<String>)];
+    if (italic) t = [for (final l in t) '<i>$l</i>'];
+    final body = [...t, ...d].join('\n');
+    if (slices.isNotEmpty && slices.last[1] == a && slices.last[2] == body) {
+      slices.last[1] = b;
+    } else {
+      slices.add([a, b, body]);
+    }
+  }
+  return [
+    for (var i = 0; i < slices.length; i++)
+      '${i + 1}\n${fmt(slices[i][0] as int)} --> ${fmt(slices[i][1] as int)}\n${slices[i][2]}\n'
+  ].join('\n');
+}
+
+// ------------------------------------------------------------ playback helper
+
+/// Feed it the playback position; it calls [onChange] when the note on screen changes (null = none).
+class NoteTimeline {
+  final Json track;
+  final void Function(Json? note) onChange;
+  Json? current;
+  NoteTimeline(this.track, this.onChange);
+
+  Json? update(int ms) {
+    final hits = notesAt(track, ms);
+    final now = hits.isEmpty ? null : hits.first;
+    if (now?['id'] != current?['id']) {
+      current = now;
+      onChange(now);
+    }
+    return now;
+  }
+}

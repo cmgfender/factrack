@@ -1,21 +1,24 @@
 {
-  "format": "factrack/0.1",
+  "format": "factrack/0.2",
   "title": "Vector",
   "ids": {
     "imdb": "tt0000001"
   },
+  "reference": {
+    "runtime_ms": 7200000
+  },
   "license": "CC-BY-SA-4.0",
-  "reference_runtime_ms": 7200000,
+  "language": "en",
   "notes": [
     {
       "id": "a",
-      "start_ms": 3723004,
-      "duration_ms": 15000,
+      "start_ms": 61000,
+      "duration_ms": 8000,
       "anchor": {
         "text": "Line",
-        "cue_start_ms": 3723004
+        "cue_start_ms": 61000
       },
-      "text": "This note is long enough that it needs more than two lines on screen, so the converter splits it into pages and shares the time between them by length.",
+      "text": "The lighthouse in this scene is a real one on the coast of Maine.",
       "sources": [
         {
           "name": "Wikipedia: Example",
