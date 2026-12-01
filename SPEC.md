@@ -390,6 +390,13 @@ ahead of playback. A Fitter that offers a **session** fits as the pieces arrive:
 
 The results after each piece are in the `session/` vectors.
 
+*Feeding HLS subtitles (informative).* Measured on a Plex server: segments are about 1 s long and carry each cue
+roughly 10 s before its time, occasionally much earlier. A segment the server hasn't produced yet comes back as an
+empty WebVTT file (just the header), so an empty segment is not silence: ask for it again until playback has passed
+it. Plex only includes an embedded subtitle in the stream when that subtitle is selected on the media part. Because
+notes wait for their dialogue (step 3), read subtitles a little ahead of playback, and follow the playhead after a
+seek.
+
 ### 6.6 Notes on behaviour *(informative)*
 
 A repeated short line ("Zihuatanejo.") is never trusted, because it is found in several places. A note whose lines
