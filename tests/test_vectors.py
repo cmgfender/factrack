@@ -210,3 +210,19 @@ def test_combined_vectors():
 @pytest.mark.parametrize("vec", VECTORS, ids=lambda p: p.stem)
 def test_vector_renders_webvtt_exactly(vec):
     assert fk.to_vtt(json.loads(vec.read_text(encoding="utf-8"))) == vec.with_suffix(".vtt").read_text(encoding="utf-8")
+
+
+@pytest.mark.parametrize("vec", sorted((VEC / "session").glob("*.json")), ids=lambda p: p.stem)
+def test_session_vectors(vec):
+    v = json.loads(vec.read_text(encoding="utf-8"))
+    s = fk.Session(v["track"], v["ts_zero"])
+    states = [{"track": s.track, "fitted": s.fitted, "stats": s.stats}]
+    for feed in v["feeds"]:
+        s.add_subtitles(feed)
+        states.append({"track": s.track, "fitted": s.fitted, "stats": s.stats})
+    assert states == v["expected"]
+
+
+def test_timestamp_map_vectors():
+    for c in json.loads((VEC / "parse-timestamp-map.json").read_text(encoding="utf-8")):
+        assert fk.parse_srt(c["text"], c["ts_zero"]) == c["expected"]

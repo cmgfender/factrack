@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:factrack/factrack.dart' as factrack;
 import 'package:http/http.dart' as http;
@@ -51,5 +52,20 @@ void main() {
     b = await factrack.fetchBundle('tt1',
         source: 'both', server: 'http://srv', client: fake({distBase: {'from': 'community'}}, []));
     expect(b!['from'], 'community');
+  });
+
+  test('fetchTrack with cues comes back fitted, and a session fits as dialogue arrives', () async {
+    final v = jsonDecode(File('../../tests/vectors/sync/01-logo-shift-split-and-reworded.json').readAsStringSync())
+        as Map<String, dynamic>;
+    final cues = factrack.parseSrt(v['dialogue_srt'] as String);
+    final fitted = await factrack.fetchTrack('tt1', cues: cues, client: fake({distBase: v['track'] as Object}, []));
+    expect(jsonEncode(fitted), jsonEncode(v['expected']['track']));
+    final seen = <String>[];
+    final s = await factrack.openSession('tt1', level: 'light', client: fake({distBase: v['track'] as Object}, seen));
+    expect(s.fitted, false);
+    s.addCues(cues);
+    expect(s.fitted, true);
+    expect((await s.change(level: 'heavy')).fitted, true);
+    expect(seen, ['$distBase/movies/tt1/official-light.en.json', '$distBase/movies/tt1/official-heavy.en.json']);
   });
 }

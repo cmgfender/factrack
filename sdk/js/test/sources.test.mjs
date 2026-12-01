@@ -52,3 +52,22 @@ test("extra repositories are merged without a server", async () => {
   assert.equal(seen.length, 3);
   assert.deepEqual(await fetchTrack("tt1", { level: "heavy", extra: ["friend/notes"], fetch: f }), compileTrack(c.expected, { level: "heavy" }));
 });
+
+test("fetchTrack with cues comes back fitted, and a session fits as dialogue arrives", async () => {
+  const { readFileSync } = await import("node:fs");
+  const { parseSrt, openSession } = await import("../factrack.js");
+  const v = JSON.parse(readFileSync(new URL("../../../tests/vectors/sync/01-logo-shift-split-and-reworded.json", import.meta.url), "utf-8"));
+  const f = fakeFetch({ [DIST]: v.track }, []);
+  const cues = parseSrt(v.dialogue_srt);
+  assert.deepEqual(await fetchTrack("tt1", { cues, fetch: f }), v.expected.track);
+  assert.deepEqual(await fetchTrack("tt1", { fetch: f }), v.track);
+  const seen = [];
+  const s = await openSession("tt1", { level: "light", fetch: fakeFetch({ [DIST]: v.track }, seen) });
+  assert.equal(s.fitted, false);
+  assert.deepEqual(s.track, v.track);
+  s.addCues(cues);
+  assert.equal(s.fitted, true);
+  assert.deepEqual(s.stats, v.expected.stats);
+  assert.equal((await s.change({ level: "heavy" })).fitted, true);
+  assert.deepEqual(seen, [`${DIST}/movies/tt1/official-light.en.json`, `${DIST}/movies/tt1/official-heavy.en.json`]);
+});

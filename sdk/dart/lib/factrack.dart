@@ -15,6 +15,7 @@
 library factrack;
 
 import 'dart:convert';
+import 'dart:math' show max;
 
 import 'package:http/http.dart' as http;
 
@@ -186,6 +187,8 @@ Future<Json?> fetchBundle(String imdb,
 }
 
 /// A ready-to-play track: one GET, nothing to compute (with [extra] repositories, built here from them all).
+/// Pass [cues] (this copy's dialogue, from [parseSrt]) to get it already fitted to this copy, from any source: the
+/// same as calling [sync] on the result. Call [sync] yourself instead when you want its stats.
 Future<Json?> fetchTrack(String imdb,
     {int? season,
     int? episode,
@@ -197,12 +200,13 @@ Future<Json?> fetchTrack(String imdb,
     String? server,
     List<String> extra = const [],
     List<Cue>? cues,
-    http.Client? client}) {
+    http.Client? client}) async {
   final path = titlePath(imdb, season: season, episode: episode);
-  return _fromSource(source, server, '$path?set=$set&level=$level&lang=$lang',
+  final track = await _fromSource(source, server, '$path?set=$set&level=$level&lang=$lang',
       () => _community(path, '$set-$level.$lang.json', base, extra, cues,
           {'set': set, 'level': level, 'lang': lang}, client),
       client);
+  return track != null && cues != null && cues.isNotEmpty ? sync(track, cues).track : track;
 }
 
 // ------------------------------------------------------------ picking notes
@@ -656,24 +660,55 @@ String _decode(String s) => s.replaceAllMapped(_entity, (m) {
 final _tags = RegExp(r'<[^>]+>|\{\\[^}]*\}');
 
 /// A copy's dialogue subtitles, tags removed.
-List<Cue> parseSrt(String text) {
+/// The MPEG-TS time (90 kHz) of the copy's start in HLS streams, Plex's included.
+const defaultTsZero = 900000;
+
+int _toMs(RegExpMatch m) =>
+    ((int.parse(m[1] ?? '0') * 60 + int.parse(m[2]!)) * 60 + int.parse(m[3]!)) * 1000 + int.parse(m[4]!.padRight(3, '0'));
+
+/// SPEC 6.1: the shift an HLS WebVTT segment's X-TIMESTAMP-MAP header gives its cue times.
+int _tsShift(String header, int zero) {
+  for (final ln in header.split(RegExp(r'\r?\n'))) {
+    final m = RegExp(r'^X-TIMESTAMP-MAP=(.*)$').firstMatch(_trim(ln));
+    if (m == null) continue;
+    int? local, mpegts;
+    for (final part in m[1]!.split(',')) {
+      final c = part.indexOf(':');
+      final k = _trim(c < 0 ? part : part.substring(0, c)), v = c < 0 ? '' : _trim(part.substring(c + 1));
+      final t = k == 'LOCAL' ? RegExp('^${_time.pattern}\$').firstMatch(v) : null;
+      if (t != null) {
+        local = _toMs(t);
+      } else if (k == 'MPEGTS' && RegExp(r'^\d+$').hasMatch(v)) {
+        mpegts = int.parse(v);
+      }
+    }
+    if (local != null && mpegts != null) return ((mpegts - zero) / 90).floor() - local;
+  }
+  return 0;
+}
+
+/// A copy's dialogue subtitles, SubRip or WebVTT, tags removed. An HLS WebVTT segment's X-TIMESTAMP-MAP header
+/// is applied, taking [tsZero] as the MPEG-TS time of the copy's start (SPEC 6.1).
+List<Cue> parseSrt(String text, {int tsZero = defaultTsZero}) {
   final cues = <Cue>[];
   var t0 = text.startsWith('﻿') ? text.substring(1) : text;
   final vtt = t0.startsWith('WEBVTT');
-  for (final block in _trim(t0).split(RegExp(r'\r?\n\s*\r?\n'))) {
+  final blocks = _trim(t0).split(RegExp(r'\r?\n\s*\r?\n'));
+  final shift = vtt ? _tsShift(blocks[0], tsZero) : 0;
+  for (final block in blocks) {
     final lines = block.split(RegExp(r'\r?\n')).where((l) => _trim(l).isNotEmpty).toList();
     final t = lines.indexWhere((l) => l.contains('-->'));
     if (t < 0) continue;
     final i = lines[t].indexOf('-->');
     final ms = [lines[t].substring(0, i), lines[t].substring(i + 3)].map((x) => _time.firstMatch(x)).toList();
     if (ms[0] == null || ms[1] == null) continue;
-    int toMs(RegExpMatch m) =>
-        ((int.parse(m[1] ?? '0') * 60 + int.parse(m[2]!)) * 60 + int.parse(m[3]!)) * 1000 + int.parse(m[4]!.padRight(3, '0'));
     final body = lines.sublist(t + 1).map((l) {
       final x = l.replaceAll(_tags, '');
       return _trim(vtt ? _decode(x) : x);
     }).where((l) => l.isNotEmpty).toList();
-    if (body.isNotEmpty) cues.add(Cue(toMs(ms[0]!), toMs(ms[1]!), body.join(' '), body));
+    if (body.isNotEmpty) {
+      cues.add(Cue(max(0, _toMs(ms[0]!) + shift), max(0, _toMs(ms[1]!) + shift), body.join(' '), body));
+    }
   }
   return cues;
 }
@@ -789,7 +824,7 @@ String toSrt(Json track, {String prefix = defaultPrefix, bool top = false}) {
 }
 
 /// parseSrt reads WebVTT too; this is the same function.
-List<Cue> parseVtt(String text) => parseSrt(text);
+List<Cue> parseVtt(String text, {int tsZero = defaultTsZero}) => parseSrt(text, tsZero: tsZero);
 
 String _fmtVtt(int ms) => fmt(ms).replaceFirst(',', '.');
 
@@ -851,4 +886,107 @@ class NoteTimeline {
     }
     return now;
   }
+}
+
+/// A track fitted to this copy as its dialogue arrives (SPEC 6.5). [openSession] fetches one for what's playing.
+///
+/// Feed the copy's dialogue whenever you have it, a whole file or one HLS WebVTT segment at a time, with
+/// [addSubtitles] or [addCues]; each call fits again on all the dialogue so far. [track] is the track to show now:
+/// the fitted notes up to the end of the dialogue received (later ones wait for theirs), or with no dialogue yet the
+/// track as fetched ([fitted] is false). [stats] is the last fit's report (SPEC 6.4).
+class Session {
+  Json? unfitted;
+  final int tsZero;
+  final Future<Json?> Function(Map<String, String>)? _refetch;
+  final List<Cue> cues = [];
+  final Set<String> _seen = {};
+  Json? track;
+  bool fitted = false;
+  Json? stats;
+
+  Session(this.unfitted, {this.tsZero = defaultTsZero, Future<Json?> Function(Map<String, String>)? refetch})
+      : _refetch = refetch {
+    _fit();
+  }
+
+  /// SubRip or WebVTT text: a whole file, or one HLS segment (its X-TIMESTAMP-MAP is applied).
+  Session addSubtitles(String text) => addCues(parseSrt(text, tsZero: tsZero));
+
+  Session addCues(List<Cue> more) {
+    for (final c in more) {
+      // HLS repeats a cue in every segment it spans
+      if (_seen.add(jsonEncode([c.startMs, c.endMs, c.text]))) cues.add(c);
+    }
+    _sortStable(cues);
+    _fit();
+    return this;
+  }
+
+  /// Another set, level or language: fetched again, then fitted on the dialogue so far.
+  Future<Session> change({String? set, String? level, String? lang}) async {
+    final refetch = _refetch;
+    if (refetch == null) throw StateError("this session wasn't opened with openSession, so it can't fetch another track");
+    unfitted = await refetch({if (set != null) 'set': set, if (level != null) 'level': level, if (lang != null) 'lang': lang});
+    _fit();
+    return this;
+  }
+
+  void _fit() {
+    final u = unfitted;
+    if (u == null || cues.isEmpty) {
+      track = u == null ? null : _clone(u);
+      fitted = false;
+      stats = null;
+      return;
+    }
+    final r = sync(u, cues);
+    final end = cues.map((c) => c.endMs).reduce(max);
+    final out = r.track;
+    out['notes'] = (out['notes'] as List).where((n) => (n as Map)['start_ms'] as int <= end).toList();
+    track = out;
+    fitted = true;
+    stats = r.stats;
+  }
+}
+
+/// Sorts by start, then end, keeping the order of cues that tie (List.sort isn't stable).
+void _sortStable(List<Cue> cues) {
+  final order = {for (var i = 0; i < cues.length; i++) cues[i]: i};
+  cues.sort((a, b) {
+    final d = a.startMs != b.startMs ? a.startMs - b.startMs : a.endMs - b.endMs;
+    return d != 0 ? d : order[a]! - order[b]!;
+  });
+}
+
+/// Fetch the track for what's playing (options as for [fetchTrack]) and return a [Session] to feed this copy's
+/// dialogue to.
+Future<Session> openSession(String imdb,
+    {int? season,
+    int? episode,
+    String set = 'official',
+    String level = 'medium',
+    String lang = 'en',
+    String base = dist,
+    String source = 'community',
+    String? server,
+    List<String> extra = const [],
+    int tsZero = defaultTsZero,
+    http.Client? client}) async {
+  final pick = {'set': set, 'level': level, 'lang': lang};
+  Future<Json?> refetch(Map<String, String> change) {
+    pick.addAll(change);
+    return fetchTrack(imdb,
+        season: season,
+        episode: episode,
+        set: pick['set']!,
+        level: pick['level']!,
+        lang: pick['lang']!,
+        base: base,
+        source: source,
+        server: server,
+        extra: extra,
+        client: client);
+  }
+
+  return Session(await refetch({}), tsZero: tsZero, refetch: refetch);
 }

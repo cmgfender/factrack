@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { compileTrack, parseSrt, sync, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt, toVtt } from "../factrack.js";
+import { compileTrack, parseSrt, sync, Session, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt, toVtt } from "../factrack.js";
 
 const VEC = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "tests", "vectors");
 const files = (sub, ext) => readdirSync(join(VEC, sub)).filter(f => f.endsWith(ext)).sort().map(f => join(VEC, sub, f));
@@ -34,6 +34,20 @@ for (const f of files("sync", ".json")) {
     assert.deepEqual(got.stats, expected.stats);
   });
 }
+
+for (const f of files("session", ".json")) {
+  test(`session ${f.split("/").pop()}`, () => {
+    const { track, ts_zero, feeds, expected } = json(f);
+    const s = new Session(track, { tsZero: ts_zero });
+    const states = [{ track: s.track, fitted: s.fitted, stats: s.stats }];
+    for (const feed of feeds) { s.addSubtitles(feed); states.push({ track: s.track, fitted: s.fitted, stats: s.stats }); }
+    assert.deepEqual(states, expected);
+  });
+}
+
+test("X-TIMESTAMP-MAP in HLS WebVTT segments", () => {
+  for (const c of json(join(VEC, "parse-timestamp-map.json"))) assert.deepEqual(parseSrt(c.text, { tsZero: c.ts_zero }), c.expected);
+});
 
 test("contribute links fill the community form exactly like the reference", () => {
   const cases = json(join(VEC, "contribute.json"));

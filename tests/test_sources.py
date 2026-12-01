@@ -1,4 +1,5 @@
 """Where notes come from: community (default, no server), server only, or both."""
+import json
 import sys
 import urllib.error
 from pathlib import Path
@@ -89,3 +90,16 @@ def test_extra_repositories_are_merged_without_a_server(monkeypatch):
                     "https://down.example/movies/tt1/bundle.json"]
     track = f.fetch_track("tt1", level="heavy", extra=["friend/notes"])
     assert track == f.compile_track(case["expected"], "official", "heavy", "en")
+
+
+def test_fetch_track_with_cues_comes_back_fitted(monkeypatch):
+    v = json.loads((Path(__file__).parent / "vectors" / "sync" / "01-logo-shift-split-and-reworded.json").read_text(encoding="utf-8"))
+    monkeypatch.setattr(f, "_get_json", lambda url: json.loads(json.dumps(v["track"])))
+    cues = f.parse_srt(v["dialogue_srt"])
+    assert f.fetch_track("tt1", cues=cues) == v["expected"]["track"]
+    assert f.fetch_track("tt1") == v["track"]
+    s = f.open_session("tt1", level="light")
+    assert not s.fitted and s.track == v["track"]
+    s.add_cues(cues)
+    assert s.fitted and s.stats == v["expected"]["stats"]
+    assert s.change(level="heavy").fitted

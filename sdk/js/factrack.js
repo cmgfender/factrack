@@ -147,11 +147,14 @@ export async function fetchBundle(imdb, { season, episode, base = DIST, source =
   return fromSource(source, server, `${path}/bundle`, () => community(path, "bundle.json", base, extra, cues, null, fetch), fetch);
 }
 
-/** A ready-to-play track: one GET, nothing to compute (with `extra` repositories, built here from them all). */
+/** A ready-to-play track: one GET, nothing to compute (with `extra` repositories, built here from them all).
+ *  Pass `cues` (this copy's dialogue, from parseSrt) to get it already fitted to this copy, from any source: the
+ *  same as calling sync on the result. Call sync yourself instead when you want its stats. */
 export async function fetchTrack(imdb, { season, episode, set = "official", level = "medium", lang = "en", base = DIST, source = "community", server, extra, cues, fetch } = {}) {
   const path = titlePath(imdb, { season, episode });
-  return fromSource(source, server, `${path}?set=${set}&level=${level}&lang=${lang}`,
+  const track = await fromSource(source, server, `${path}?set=${set}&level=${level}&lang=${lang}`,
     () => community(path, `${set}-${level}.${lang}.json`, base, extra, cues, { set, level, lang }, fetch), fetch);
+  return track !== null && cues && cues.length ? sync(track, cues).track : track;
 }
 
 // ------------------------------------------------------------ picking notes
@@ -448,13 +451,37 @@ export function mergeAll(bundles, cues) {
   return merged.notes.length ? merged : clone(bundles[0]);
 }
 
-/** A copy's dialogue subtitles as [{ start_ms, end_ms, text, lines }], tags removed. */
-/** A copy's dialogue subtitles, SubRip or WebVTT, as [{start_ms, end_ms, text, lines}], tags removed. */
-export function parseSrt(text) {
+/** The MPEG-TS time (90 kHz) of the copy's start in HLS streams, Plex's included. */
+export const TS_ZERO = 900000;
+
+/** SPEC 6.1: the shift an HLS WebVTT segment's X-TIMESTAMP-MAP header gives its cue times. */
+function tsShift(header, tsZero) {
+  for (const ln of header.split(/\r?\n/)) {
+    const m = ln.trim().match(/^X-TIMESTAMP-MAP=(.*)$/);
+    if (!m) continue;
+    let local = null, mpegts = null;
+    for (const part of m[1].split(",")) {
+      const c = part.indexOf(":");
+      const k = (c < 0 ? part : part.slice(0, c)).trim(), v = c < 0 ? "" : part.slice(c + 1).trim();
+      const t = k === "LOCAL" ? v.match(new RegExp(`^${TIME.source}$`)) : null;
+      if (t) local = ((+(t[1] || 0) * 60 + +t[2]) * 60 + +t[3]) * 1000 + +t[4].padEnd(3, "0");
+      else if (k === "MPEGTS" && /^\d+$/.test(v)) mpegts = Number(v);
+    }
+    if (local !== null && mpegts !== null) return Math.floor((mpegts - tsZero) / 90) - local;
+  }
+  return 0;
+}
+
+/** A copy's dialogue subtitles, SubRip or WebVTT, as [{start_ms, end_ms, text, lines}], tags removed.
+ *  An HLS WebVTT segment's X-TIMESTAMP-MAP header is applied, taking `tsZero` as the MPEG-TS time of the copy's
+ *  start (SPEC 6.1). */
+export function parseSrt(text, { tsZero = TS_ZERO } = {}) {
   const cues = [];
   text = text.replace(/^﻿/, "");
   const vtt = text.startsWith("WEBVTT");
-  for (const block of text.trim().split(/\r?\n\s*\r?\n/)) {
+  const blocks = text.trim().split(/\r?\n\s*\r?\n/);
+  const shift = vtt ? tsShift(blocks[0], tsZero) : 0;
+  for (const block of blocks) {
     const lines = block.split(/\r?\n/).filter(l => l.trim());
     const t = lines.findIndex(l => l.includes("-->"));
     if (t < 0) continue;
@@ -463,7 +490,7 @@ export function parseSrt(text) {
     if (!times[0] || !times[1]) continue;
     const [start, end] = times.map(m => ((+(m[1] || 0) * 60 + +m[2]) * 60 + +m[3]) * 1000 + +m[4].padEnd(3, "0"));
     const body = lines.slice(t + 1).map(l => { l = l.replace(TAGS, ""); return (vtt ? l.replace(ENTITY, entity) : l).trim(); }).filter(Boolean);
-    if (body.length) cues.push({ start_ms: start, end_ms: end, text: body.join(" "), lines: body });
+    if (body.length) cues.push({ start_ms: Math.max(0, start + shift), end_ms: Math.max(0, end + shift), text: body.join(" "), lines: body });
   }
   return cues;
 }
@@ -614,4 +641,66 @@ export class NoteTimeline {
     if ((now && now.id) !== (this.current && this.current.id)) { this.current = now; this.onChange(now); }
     return now;
   }
+}
+
+/** A track fitted to this copy as its dialogue arrives (SPEC 6.5). openSession fetches one for what's playing.
+ *  Feed the copy's dialogue whenever you have it, a whole file or one HLS WebVTT segment at a time, with
+ *  addSubtitles or addCues; each call fits again on all the dialogue so far. `track` is the track to show now: the
+ *  fitted notes up to the end of the dialogue received (later ones wait for theirs), or with no dialogue yet the
+ *  track as fetched (`fitted` is false). `stats` is the last fit's report (SPEC 6.4). */
+export class Session {
+  constructor(track, { tsZero = TS_ZERO, refetch = null } = {}) {
+    this.unfitted = track;
+    this.tsZero = tsZero;
+    this._refetch = refetch;
+    this.cues = [];
+    this._seen = new Set();
+    this._fit();
+  }
+
+  /** SubRip or WebVTT text: a whole file, or one HLS segment (its X-TIMESTAMP-MAP is applied). */
+  addSubtitles(text) { return this.addCues(parseSrt(text, { tsZero: this.tsZero })); }
+
+  addCues(cues) {
+    for (const c of cues) {  // HLS repeats a cue in every segment it spans
+      const k = JSON.stringify([c.start_ms, c.end_ms, c.text]);
+      if (!this._seen.has(k)) { this._seen.add(k); this.cues.push(c); }
+    }
+    this.cues.sort((a, b) => a.start_ms - b.start_ms || a.end_ms - b.end_ms);
+    this._fit();
+    return this;
+  }
+
+  /** Another set, level or language: fetched again, then fitted on the dialogue so far. */
+  async change({ set, level, lang } = {}) {
+    if (!this._refetch) throw new Error("this session wasn't opened with openSession, so it can't fetch another track");
+    const pick = {};
+    if (set) pick.set = set;
+    if (level) pick.level = level;
+    if (lang) pick.lang = lang;
+    this.unfitted = await this._refetch(pick);
+    this._fit();
+    return this;
+  }
+
+  _fit() {
+    if (this.unfitted === null || this.unfitted === undefined || !this.cues.length) {
+      this.track = this.unfitted == null ? null : structuredClone(this.unfitted);
+      this.fitted = false;
+      this.stats = null;
+      return;
+    }
+    const { track, stats } = sync(this.unfitted, this.cues);
+    const end = Math.max(...this.cues.map(c => c.end_ms));
+    track.notes = track.notes.filter(n => n.start_ms <= end);
+    this.track = track; this.fitted = true; this.stats = stats;
+  }
+}
+
+/** Fetch the track for what's playing (options as for fetchTrack: source, server, set, level, lang, base, extra,
+ *  fetch) and return a Session to feed this copy's dialogue to. */
+export async function openSession(imdb, { tsZero = TS_ZERO, ...options } = {}) {
+  delete options.cues;
+  const refetch = async change => { Object.assign(options, change); return fetchTrack(imdb, options); };
+  return new Session(await refetch({}), { tsZero, refetch });
 }
