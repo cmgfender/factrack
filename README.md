@@ -145,8 +145,8 @@ track = fk.compile_track(fk.fetch_bundle("tt0111161"), level="light")
 fk.notes_at(track, position_ms)
 ```
 
-Install with `npm install factrack`, `pip install factrack-client` or `dart pub add factrack` (published from
-version 0.2.0, see [releasing](docs/RELEASING.md)). All three are dependency-free (Dart uses `package:http`), single
+The packages aren't on npm, PyPI or pub.dev yet (coming as `factrack`, `factrack-client` and `factrack`; see
+[releasing](docs/RELEASING.md)). Until then, copy the single file from `sdk/` into your project. All three are dependency-free (Dart uses `package:http`), single
 files you can also copy straight into a project, and
 they're tested against the same [vectors](tests/vectors/) on every change, so they never disagree.
 
