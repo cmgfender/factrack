@@ -70,6 +70,23 @@ def test_notes_already_shared_are_skipped(repo):
     assert not again["ok"] and "already" in again["problems"][0]
 
 
+def test_reworded_notes_already_shared_are_skipped(repo):
+    """The Odyssey, 2026-12-01: two notes reworded from ones already merged slipped past an exact-text check."""
+    run(body([note("Giant performers were filmed on raised sets so they tower over the other actors.", time="1:01:00")]))
+    r = run(body([note("To make the giants tower over everyone, those performers were filmed on raised sets.",
+                       time="1:02:30"),
+                  note("Most of the crew camped on location the whole time.", time="1:01:30")]))
+    assert r["ok"] and r["count"] == 1, r
+    assert len(r["skipped"]) == 1 and "says the same as" in r["skipped"][0]
+    assert len(notes_in(repo)) == 2
+
+
+def test_different_facts_at_the_same_moment_are_kept(repo):
+    run(body([note("Filming took under three weeks, all of it outdoors.")]))
+    r = run(body([note("Most of the crew camped on location the whole time.", time="0:10:30")]))
+    assert r["ok"] and r["count"] == 1 and not r["skipped"]
+
+
 def test_not_json_is_explained(repo):
     r = run(body("not json"[:0] or [], fence=True).replace("[]", "notes go here"))
     assert not r["ok"] and "JSON" in r["problems"][0]
