@@ -31,7 +31,8 @@ and you can start small and go deeper later without changing anything you've bui
 | Language | `en` and any translation | `lang` |
 | Kinds of notes | 16 categories in groups: trivia, goofs, details, other | `categories` |
 | Spoilers | Shown, or left out for first-time viewers | `spoilers` |
-| Fit to this copy | On with the copy's dialogue, or off | `sync(track, cues)` |
+| Fit to this copy | On with the copy's dialogue, or off | `cues` on `fetchTrack`, or `sync(track, cues)` |
+| Fit while playing | Feed dialogue as it arrives, e.g. HLS WebVTT segments from Plex | `openSession`, then `addSubtitles` |
 | How they look | Your own UI, or SubRip / WebVTT subtitles with a prefix, at the top or bottom, alone or with dialogue | `toSrt`, `toVtt`, `toCombinedSrt` |
 | Dialogue to fit with | The copy's SubRip or WebVTT subtitles | `parseSrt` reads both |
 | Sharing | A prefilled "Add a trivia note" link for any note, to any repository | `contributeUrl(note, title, { repo })` |
@@ -48,11 +49,29 @@ can read from it instead, or from both:
 
 ```js
 await factrack.fetchTrack("tt0111161");                                                   // community
-await factrack.fetchTrack("tt0111161", { source: "server", server: "http://nas:8484" }); // server only
-await factrack.fetchTrack("tt0111161", { source: "both",   server: "http://nas:8484" }); // both
+await factrack.fetchTrack("tt0111161", { source: "server", server: "http://nas:8642" }); // server only
+await factrack.fetchTrack("tt0111161", { source: "both",   server: "http://nas:8642" }); // both
 ```
 
 Python (`source=`, `server=`) and Dart (`source:`, `server:`) take the same options.
+
+**With or without a server, the same code.** The source only changes where notes come from. Fitting them to the
+copy being played happens in your app, with that copy's own subtitles, the same way in every mode (no subtitles
+leave the device):
+
+```js
+// Whole subtitle file at hand: one call returns notes already lined up with this copy.
+const track = await factrack.fetchTrack("tt0111161", { cues: factrack.parseSrt(dialogueSrt) });
+
+// Subtitles arrive while playing (HLS WebVTT segments, as Plex sends them): a session re-fits on each piece.
+const session = await factrack.openSession("tt0111161", { source: "both", server: "http://nas:8642" });
+hls.on("subtitle segment", vtt => session.addSubtitles(vtt));   // X-TIMESTAMP-MAP is applied for you
+video.ontimeupdate = () => show(factrack.notesAt(session.track, video.currentTime * 1000));
+await session.change({ level: "heavy" });                        // fetched again, fitted on what's arrived
+```
+
+Python (`open_session`, `add_subtitles`) and Dart (`openSession`, `addSubtitles`) work the same. SPEC 6.5 defines
+it for any other language.
 
 **A different community.** The main repository is only the default. A fork, or a group running its own, is one
 option away: pass `base: "https://raw.githubusercontent.com/{owner}/{repo}/dist"` to the fetch functions and

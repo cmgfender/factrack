@@ -14,6 +14,8 @@ every change. Never edit a vector by hand: change the rule, regenerate, and make
 | `compile/*.json` | Reader | `bundle` | For each key `{set}-{level}.{lang}` of `expected`, picking (SPEC 4) with that set, level and language gives that track |
 | `compile-options.json` | Reader | A list of `{bundle, args: {set, level, lang, categories, spoilers?}}` | Picking with `args` gives `expected` (`spoilers` absent means true) |
 | `sync/*.json` | Fitter | `track`, `dialogue_srt` (SubRip or WebVTT text) | Parse the dialogue (SPEC 6.1), fit (6.3) and report (6.4): `expected.track` and `expected.stats` |
+| `session/*.json` | Fitter | `track`, `ts_zero`, `feeds` (SubRip or WebVTT texts, given one at a time) | A session (SPEC 6.5): `expected[0]` before any feed, then one `{track, fitted, stats}` after each |
+| `parse-timestamp-map.json` | Fitter | A list of `{text, ts_zero}` | Parsing with X-TIMESTAMP-MAP (SPEC 6.1) gives `expected`, the cues as `{start_ms, end_ms, text, lines}` |
 | `merge.json` | Merger | `merge_all`: `{bundles, srt}`; `merge_bundles`: `{own, community, srt}` | Merge several (SPEC 7) with the parsed `srt` as cues (none when null), or merge two: `expected` |
 | `render/*.json` | Renderer | A track | Rendering it (SPEC 8.1, default prefix, bottom of screen) gives the `.srt` file of the same name, and as WebVTT (8.3) the `.vtt` file |
 | `render-combined/*.json` | Renderer | `track`, `dialogue_srt` | The dialogue + trivia track (8.2): `expected_srt` with italics, `expected_srt_no_italic` without |

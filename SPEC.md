@@ -46,7 +46,7 @@ An implementation claims one or more **conformance classes**. Each class names t
 | --- | --- | --- | --- |
 | **Player** | Shows a ready-made track | 3.5, 5 | none (behaviour only) |
 | **Reader** | Reads bundles and picks a track | 3, 4, 5 | `compile/`, `compile-options.json` |
-| **Fitter** | Fits a track to a copy's dialogue | 6 | `sync/` |
+| **Fitter** | Fits a track to a copy's dialogue | 6 | `sync/`, `session/`, `parse-timestamp-map.json` |
 | **Merger** | Combines bundles from several sources | 7 | `merge.json` |
 | **Renderer** | Writes subtitle files | 8 | `render/` (`.srt` and `.vtt`), `render-combined/` |
 | **Writer** | Creates or edits notes and titles | 3, 13 | every file it writes passes `schema/` and 3.3–3.4 |
@@ -218,7 +218,7 @@ A **track** is what a Player needs and nothing more:
 | `title`, `ids`, `episode`, `reference`, `license` | as in the title | Copied from the bundle when present |
 | `language` | yes | The language every note's `text` is in |
 | `selection` | yes | `{"set", "level"}`, plus `categories` when a category filter was used and `"spoilers": false` when spoilers were left out (4) |
-| `notes` | yes | Notes sorted by `start_ms`, then `id`. Each has the note's members except `format`, `lang`, `translations` and `author`, plus `translated_from` (a language tag) when its text is a translation. A fitted track's notes also have `sync` (6.5) |
+| `notes` | yes | Notes sorted by `start_ms`, then `id`. Each has the note's members except `format`, `lang`, `translations` and `author`, plus `translated_from` (a language tag) when its text is a translation. A fitted track's notes also have `sync` (6.3) |
 
 In a track, at most one note is on screen at any moment.
 
@@ -312,6 +312,14 @@ accepted for `,`; 1 to 3 fraction digits, right-padded with zeros); skip a block
 `&nbsp;` `&lrm;` `&rlm;` and numeric `&#…;` / `&#x…;` are then decoded. Lines are trimmed; empty lines are dropped,
 and a block with no lines left is skipped. The cue's text is its lines joined by one space.
 
+**HLS segments.** A WebVTT segment of an HLS stream says where its times sit in the copy with a header line
+`X-TIMESTAMP-MAP=LOCAL:{time},MPEGTS:{n}` (the two members in either order, each `name:value`, spaces around them
+ignored). If the first block of WebVTT text has such a line, with `{time}` read as above and `{n}` a whole number,
+every cue's start and end become `t − LOCAL + floor((MPEGTS − Z) ÷ 90)`, and any time below 0 becomes 0. `Z` is the
+MPEG-TS time (90 kHz) at which the copy starts: **900000** unless the app knows otherwise, as in HLS streams from
+Plex, whose segments say `LOCAL:00:00:00.000,MPEGTS:900000` and so keep their times. SubRip text, and WebVTT without
+the line, are not shifted.
+
 ### 6.2 Matching lines
 
 **Words of a line.** Lowercase it (Unicode default full case mapping, as JavaScript's `toLowerCase()`), then replace
@@ -366,7 +374,30 @@ Constants: AGREE = 1,500, WRONG = 10,000, SPEEDS = (1, 24000/25025, 25025/24000)
 Alongside the fitted track a Fitter reports `{"notes": shown, "anchored": matched after step 3, "hidden": [ids, in
 note order], "speed": the speed rounded to 4 decimal places}`.
 
-### 6.5 Notes on behaviour *(informative)*
+### 6.5 Live dialogue
+
+A player often gets the copy's dialogue a piece at a time: a streaming server sends WebVTT segments a few minutes
+ahead of playback. A Fitter that offers a **session** fits as the pieces arrive:
+
+1. It starts from a track (3.5) and no cues. With no cues, what it shows is that track as it is, *not fitted*.
+2. Each piece is parsed (6.1, HLS segments included) and its cues added to those so far, except a cue with the same
+   start, end and text as one it already has (a cue spanning two segments is sent in both). The cues are kept sorted
+   by start, then end, in arrival order where both tie.
+3. After each piece it fits the whole track to all the cues so far (6.3) and reports as in 6.4. What it shows is the
+   fitted track without the notes whose fitted `start_ms` is after the end of the latest-ending cue so far: their
+   dialogue hasn't arrived yet, and they come back in a later fit.
+4. Changing the set, level or language fetches that track and fits it to the cues so far.
+
+The results after each piece are in the `session/` vectors.
+
+*Feeding HLS subtitles (informative).* Measured on a Plex server: segments are about 1 s long and carry each cue
+roughly 10 s before its time, occasionally much earlier. A segment the server hasn't produced yet comes back as an
+empty WebVTT file (just the header), so an empty segment is not silence: ask for it again until playback has passed
+it. Plex only includes an embedded subtitle in the stream when that subtitle is selected on the media part. Because
+notes wait for their dialogue (step 3), read subtitles a little ahead of playback, and follow the playhead after a
+seek.
+
+### 6.6 Notes on behaviour *(informative)*
 
 A repeated short line ("Zihuatanejo.") is never trusted, because it is found in several places. A note whose lines
 appear nowhere in a copy that otherwise matches belongs to a scene that copy doesn't have. Files are never changed:
@@ -488,6 +519,12 @@ or `both` (the server, which merges in repositories itself; if the server can't 
 title, the repositories). Several repositories merge as in 7, in the order the viewer chose. The first is the
 **default**: new notes are contributed there (Appendix A).
 
+Either way, the app fits what it gets to the copy being played with that copy's own dialogue (6), on the device. So
+an app works the same with or without a server: a server changes where notes come from, never how they're fitted.
+An app that would rather not fit notes itself can send the dialogue to a server's fit endpoint (10) instead, and
+gets the same result. The reference libraries do both in one call (fetch with the copy's cues), or as
+a session fed while the copy plays (6.5).
+
 ## 10. Server API
 
 A Server offers notes to apps on a local network or the internet, over HTTP. All responses are JSON
@@ -516,6 +553,7 @@ An unknown value for any of these is a 400.
 | `GET /api/v1/tracks/{path}/notes?from_ms=&to_ms=` | `{"notes": [...]}`: the track's notes on screen at any time from `from_ms` (default 0) to `to_ms` (default the end) |
 | `GET /api/v1/tracks/{path}.srt?top=` | The track as SubRip (8.1), `text/plain; charset=utf-8`; `top=true` adds `{\an8}` |
 | `GET /api/v1/tracks/{path}.vtt?top=` | The track as WebVTT (8.3), `text/vtt; charset=utf-8`; `top=true` adds `line:0` |
+| `POST /api/v1/tracks/{path}/fit?ts_zero=` | Send the caller's copy's dialogue (SubRip or WebVTT, `text/plain`, at most 5 MB): `{"track", "stats"}`, the track fitted to it (6.3, 6.4). For players that would rather not fit on the device; it gives exactly what fitting there gives |
 
 A title with no notes from the chosen source is a 404.
 

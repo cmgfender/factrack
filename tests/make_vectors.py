@@ -256,6 +256,57 @@ def japanese_case():
     return track, srt(copy)
 
 
+def vtt_segments(lines, seg_ms, header):
+    """A copy's dialogue as HLS WebVTT segments of seg_ms each; a cue spanning a boundary is in both segments.
+    header(start of segment) gives its X-TIMESTAMP-MAP line and the shift to subtract from its cue times."""
+    def t(ms):
+        return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02}.{ms % 1000:03}"
+    segs, start, end = [], 0, max(e for _, e, _ in lines)
+    while start < end:
+        head, minus = header(start)
+        out = ["WEBVTT", head, ""]
+        for s, e, text in lines:
+            if s < start + seg_ms and e > start:
+                out += [f"{t(s - minus)} --> {t(e - minus)}", text, ""]
+        segs.append("\n".join(out))
+        start += seg_ms
+    return segs
+
+
+def session_cases():
+    """SPEC 6.5: dialogue fed a piece at a time. expected[0] is before any dialogue, then one per feed."""
+    plex = lambda start: ("X-TIMESTAMP-MAP=LOCAL:00:00:00.000,MPEGTS:900000", 0)
+    # Each segment's times start again from 0 at LOCAL, and MPEGTS says where (90 kHz, from 900000).
+    local = lambda start: (f"X-TIMESTAMP-MAP=MPEGTS:{900000 + start * 90},LOCAL:00:00:00.000", start)
+    copy = copy_lines(12000)
+    cases = {
+        "01-plex-hls-segments": (ref_track(), vtt_segments(copy, 180000, plex)),
+        "02-timestamp-map-per-segment": (ref_track(), vtt_segments(copy, 180000, local)),
+        "03-whole-file-last-scene-cut": (ref_track(), [srt(copy_lines(12000)[:10])]),
+    }
+    out = {}
+    for name, (track, feeds) in cases.items():
+        session = fk.Session(track)
+        states = [{"track": session.track, "fitted": session.fitted, "stats": session.stats}]
+        for f in feeds:
+            session.add_subtitles(f)
+            states.append({"track": session.track, "fitted": session.fitted, "stats": session.stats})
+        out[name] = {"track": track, "ts_zero": fk.TS_ZERO, "feeds": feeds, "expected": states}
+    return out
+
+
+def parse_cases():
+    """SPEC 6.1: X-TIMESTAMP-MAP in an HLS WebVTT segment, with the default and another ts_zero."""
+    seg = "WEBVTT\nX-TIMESTAMP-MAP=LOCAL:00:00:10.000,MPEGTS:2700000\n\n00:00:10.500 --> 00:00:12.000\nHello.\n\n" \
+          "00:00:05.000 --> 00:00:06.000\nBefore the start.\n"
+    early = seg.replace("LOCAL:00:00:10.000", "LOCAL:00:00:30.000")  # times before the copy's start become 0
+    plain = "WEBVTT\n\n00:00:10.500 --> 00:00:12.000\nNo map, no shift.\n"
+    return [{"text": seg, "ts_zero": 900000, "expected": fk.parse_srt(seg)},
+            {"text": seg, "ts_zero": 0, "expected": fk.parse_srt(seg, 0)},
+            {"text": plain, "ts_zero": 900000, "expected": fk.parse_srt(plain)},
+            {"text": early, "ts_zero": 900000, "expected": fk.parse_srt(early)}]
+
+
 def main():
     vdir = ROOT / "tests" / "vectors"
     (vdir / "compile-categories.json").unlink(missing_ok=True)  # renamed: it holds every picking option now
@@ -284,6 +335,13 @@ def main():
         (vdir / "compile").mkdir(parents=True, exist_ok=True)
         (vdir / "compile" / f"{name}.json").write_text(
             json.dumps({"bundle": b, "expected": expected}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (vdir / "session").mkdir(exist_ok=True)
+    for name, case in session_cases().items():
+        (vdir / "session" / f"{name}.json").write_text(json.dumps(case, indent=2, ensure_ascii=False) + "\n",
+                                                        encoding="utf-8")
+        print(name, [(st["fitted"], len(st["track"]["notes"])) for st in case["expected"]])
+    (vdir / "parse-timestamp-map.json").write_text(json.dumps(parse_cases(), indent=2, ensure_ascii=False) + "\n",
+                                                   encoding="utf-8")
     track = ref_track()
     for name, lines in SYNC.items():
         dialogue = srt(lines)
