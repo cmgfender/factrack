@@ -64,7 +64,7 @@ def test_notes_already_shared_are_skipped(repo):
     run(body([note("Filming took under three weeks, all of it outdoors.")]))
     r = run(body([note("Filming took under three weeks, all of it outdoors."),
                   note("Most of the crew camped on location the whole time.", time="0:20:00")], fence=False))
-    assert r["ok"] and r["count"] == 1 and r["skipped"] == 1
+    assert r["ok"] and r["count"] == 1 and len(r["skipped"]) == 1
     assert len(notes_in(repo)) == 2
     again = run(body([note("Filming took under three weeks, all of it outdoors.")]))
     assert not again["ok"] and "already" in again["problems"][0]

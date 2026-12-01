@@ -65,5 +65,14 @@ jobs:
           else
             url="$existing"
           fi
-          printf 'Looks good. I turned this into a pull request (%s): %s\n\n---\n_Checked automatically by the Factrack bot._\n' "$what" "$url" > /tmp/comment.md
+          python - "$what" "$url" <<'PY'
+          import json, sys
+          r = json.load(open("/tmp/result.json"))
+          body = f"Looks good. I turned this into a pull request ({sys.argv[1]}): {sys.argv[2]}\n"
+          skipped = r.get("skipped") or []
+          if skipped:
+              body += f"\nLeft out {len(skipped)} already in the community repo:\n" + "\n".join(f"- {t}" for t in skipped) + "\n"
+          body += "\n---\n_Checked automatically by the Factrack bot._\n"
+          open("/tmp/comment.md", "w").write(body)
+          PY
           gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}/comments" -F body=@/tmp/comment.md

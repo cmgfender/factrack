@@ -135,7 +135,7 @@ def several(f: dict[str, str], issue: dict) -> dict:
                                           "Paste what factrack-server's Share my notes filled in, unchanged."]}
     lang = (f.get("lang") or "en").strip() or "en"
     d = _note_dir(common)
-    paths, problems, skipped = [], [], 0
+    paths, problems, skipped = [], [], []
     for i, n in enumerate(notes, 1):
         label = f"Note {i}" + (f" (“{_flat(n.get('text'))[:40]}”)" if isinstance(n, dict) and n.get("text") else "")
         if not isinstance(n, dict):
@@ -143,7 +143,7 @@ def several(f: dict[str, str], issue: dict) -> dict:
             continue
         text = _flat(n.get("text"))
         if text and _already_there(d, text):
-            skipped += 1
+            skipped.append(text)
             continue
         src = n.get("source") if isinstance(n.get("source"), dict) else {}
         t = n.get("time", "")
