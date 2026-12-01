@@ -8,12 +8,14 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
+  actions: write
 concurrency:
   group: note-issue-${{ github.event.issue.number }}
   cancel-in-progress: true
 jobs:
   make-pr:
-    if: contains(github.event.issue.labels.*.name, 'note')
+    # Only open issues: editing one that's already closed (its PR merged) mustn't make a second PR.
+    if: contains(github.event.issue.labels.*.name, 'note') && github.event.issue.state == 'open'
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -53,6 +55,9 @@ jobs:
           if [ "$n" = "1" ]; then what="note"; else what="$n notes"; fi
           git commit -qm "Add ${what} from issue #${ISSUE}"
           git push -qf origin "$branch"
+          # A pull request opened with this workflow's token doesn't start other workflows, so start the checks here;
+          # they report on the branch's commit, which is what the pull request shows.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/check.yml/dispatches" -f ref="$branch" || true
           existing=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?head=${GITHUB_REPOSITORY_OWNER}:${branch}&state=open" --jq '.[0].html_url')
           if [ -z "$existing" ]; then
             printf 'Closes #%s\n\nMade from the issue form. A maintainer checks each proof, sets `"reviewed": true` and can add the notes to the official master in `title.json`.\n' "$ISSUE" > /tmp/pr.md

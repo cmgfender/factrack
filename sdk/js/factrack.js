@@ -116,6 +116,7 @@ async function fromSource(source, server, serverPath, communityFn, fetchImpl) {
 }
 
 const AI_ORIGIN_ANSWER = "An AI, and I checked it against the proof";
+const SPOILER_ANSWER = "Yes, it gives away something later";
 const pad2 = n => String(n).padStart(2, "0");
 
 /** The fields of the community's "Add a trivia note" form, filled in from a note (see contributeUrl). */
@@ -130,6 +131,7 @@ export function contributeParams(note, title) {
     ["source", src.name || ""], ["url", src.url || ""], ["quote", src.quote || ""],
     ["category", note.category || "other"], ["lang", note.lang || title.language || "en"],
     ["origin", note.origin === "ai" ? AI_ORIGIN_ANSWER : "Me"],
+    ...(note.spoiler === true ? [["spoiler", SPOILER_ANSWER]] : []),
   ];
 }
 

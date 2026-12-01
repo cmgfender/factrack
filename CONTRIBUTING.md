@@ -7,7 +7,9 @@ A note is one fact, for one moment, with its proof. Three ways to add one, easie
 1. **The form.** [Add a trivia note](../../issues/new?template=note.yml) and press Submit. A bot checks it within a
    minute, turns it into a file and opens a pull request. If something needs fixing it says what; edit the issue and it
    checks again.
-2. **factrack-server.** On a title's page, press **Share** on any note. The same form opens, already filled in.
+2. **factrack-server.** On a title's page, press **Share** on any note and the same form opens, already filled in.
+   Or press **Share my notes** to send every note of yours the community doesn't have yet, through the
+   [Add several notes](../../issues/new?template=notes.yml) form: one submission, one pull request.
 3. **Git.** Run `python tools/new_note.py` (it asks for anything you leave out, writes
    `tracks/movies/{imdb}/notes/{id}.json` and checks it), then open a pull request with that one file.
 

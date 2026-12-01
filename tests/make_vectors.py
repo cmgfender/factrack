@@ -160,7 +160,7 @@ def contribute_cases():
     a = note("rock-hammer", 1540.664, "Andy's first approach to Red, asking for a rock hammer, took nine hours to film.",
              anchor={"text": "I wonder if you might get me a rock hammer.", "cue_start_ms": 1540664}, category="production")
     b = note("long-ai", 3725.5, "Ünïcode & symbols: 🎬 \"quotes\", 100% + plus = equals; a long note that runs well past sixty characters in all.",
-             origin="ai", anchor={"text": "Say my name.", "cue_start_ms": 3725500})
+             origin="ai", anchor={"text": "Say my name.", "cue_start_ms": 3725500}, spoiler=True)
     b.pop("lang")  # a compiled track's note: the language comes from the track
     a["start_ms"], b["start_ms"] = 1540664, 3725500
     c = {"id": "bare", "start_ms": 0, "duration_ms": 5000, "text": "x", "origin": "human", "reviewed": False}
