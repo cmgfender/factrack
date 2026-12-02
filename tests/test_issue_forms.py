@@ -115,3 +115,68 @@ def test_the_first_notes_record_the_copys_running_time(repo):
     assert run(b2)["ok"]
     t = json.loads((repo / "tracks/movies/tt0000007/title.json").read_text())
     assert t["reference"]["runtime_ms"] == 6_182_500  # the first copy's stays
+
+
+def one_form(**change):
+    f = {"imdb": "tt0000007", "title": "Test Film", "time": "10:00", "line": "We should go now.",
+         "text": "Filming took under three weeks, all of it outdoors.", "source": SRC["name"], "url": SRC["url"],
+         "quote": SRC["quote"], "category": "production", "origin": "Me", "spoiler": "No", **change}
+    return issue_to_note.one(f, {"user": {"login": "someone"}})
+
+
+def test_titles_without_an_imdb_page_can_be_contributed(repo):
+    r = one_form(imdb="tmdb-550")
+    assert r["ok"], r
+    assert json.loads((repo / "tracks/movies/tmdb-550/title.json").read_text())["ids"] == {"tmdb": 550}
+    assert one_form(imdb="tvdb-81189", episode="S02E03")["ok"]
+    assert json.loads((repo / "tracks/tv/tvdb-81189/s02e03/title.json").read_text())["ids"] == {"tvdb": 81189}
+    assert "season and episode" in one_form(imdb="tvdb-81189")["problems"][0]
+
+
+def test_contributors_get_plain_answers_never_patterns_or_crashes(repo):
+    cases = {"imdb": ("../../.github", "should look like tt0111161"),
+             "time": ("yesterday", "should look like 25:40"),
+             "category": ("'; rm -rf /", "Kind of fact must be one of"),
+             "text": ("<b>Bold</b> claim about the shoot in the desert.", "can't contain < > { }"),
+             "url": ("javascript:alert(1)", "must start with https://"),
+             "line": ("", "is missing")}
+    for field, (value, words) in cases.items():
+        r = one_form(**{field: value})
+        assert not r["ok"] and any(words in p for p in r["problems"]), (field, r["problems"])
+        assert not any("does not match" in p or "^" in p for p in r["problems"]), r["problems"]
+    deep = run("### IMDb ID\n\ntt0000007\n\n### Notes\n\n" + "[" * 100000)  # would overflow Python's JSON reader
+    assert not deep["ok"] and "isn't a list of notes" in deep["problems"][0]
+
+
+def test_share_links_the_form_and_the_bot_agree_on_every_field():
+    """A note shared from an app (contribute_params, also used by the server) must fill the issue form's own fields,
+    with values its dropdowns offer, and every field the form shows must be one the bot reads."""
+    import yaml
+    sys.path.insert(0, str(ROOT / "sdk" / "python" / "src"))
+    import factrack_client as fk
+    sys.path.insert(0, str(ROOT / "tools"))
+    import issue_to_note
+
+    form = yaml.safe_load((ROOT / ".github/ISSUE_TEMPLATE/note.yml").read_text(encoding="utf-8"))
+    fields = {b["id"]: b for b in form["body"] if b.get("id")}
+    for b in fields.values():
+        label = b["attributes"]["label"]
+        assert b["type"] == "checkboxes" or label in issue_to_note.FIELDS, f"the bot doesn't read the form's {label!r}"
+    note = {"id": "x", "start_ms": 61000, "duration_ms": 8000, "text": "A note.", "anchor": {"text": "A line."},
+            "sources": [{"name": "Wikipedia: X", "url": "https://en.wikipedia.org/w/index.php?oldid=1", "quote": "q"}],
+            "lang": "en"}
+    titles = [{"title": "T", "ids": {"imdb": "tt0000001"}},
+              {"title": "S", "ids": {"tvdb": 81189}, "episode": {"season": 1, "episode": 2}}]
+    for category in fk.CATEGORIES:
+        for origin in ("human", "ai"):
+            for spoiler in (False, True):
+                for title in titles:
+                    n = dict(note, category=category, origin=origin, spoiler=spoiler)
+                    params = dict(fk.contribute_params(n, title))
+                    for k, v in params.items():
+                        if k in ("template", "labels", "title"):
+                            continue
+                        assert k in fields, f"share links fill {k!r}, which the form doesn't have"
+                        opts = fields[k]["attributes"].get("options")
+                        if fields[k]["type"] == "dropdown":
+                            assert v in opts, f"share links set {k}={v!r}, which the form's list doesn't offer"

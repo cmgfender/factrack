@@ -165,7 +165,9 @@ def contribute_cases():
     a["start_ms"], b["start_ms"] = 1540664, 3725500
     c = {"id": "bare", "start_ms": 0, "duration_ms": 5000, "text": "x", "origin": "human", "reviewed": False}
     out = []
-    for n, t in ((a, movie), (b, show), (c, movie)):
+    tmdb_movie = {"title": "A Film Without IMDb", "ids": {"tmdb": 550}, "episode": None}
+    tvdb_show = {"title": "An Old Show", "ids": {"tvdb": 81189}, "episode": {"season": 2, "episode": 3}}
+    for n, t in ((a, movie), (b, show), (c, movie), (a, tmdb_movie), (a, tvdb_show)):
         out.append({"note": n, "title": t, "params": [list(p) for p in fk.contribute_params(n, t)],
                     "url": fk.contribute_url(n, t)})
     return out
@@ -296,7 +298,8 @@ def session_cases():
 
 
 def parse_cases():
-    """SPEC 6.1: X-TIMESTAMP-MAP in an HLS WebVTT segment, with the default and another ts_zero."""
+    """SPEC 6.1: X-TIMESTAMP-MAP in an HLS WebVTT segment, with the default and another ts_zero; and SubRip as people
+    really write it (missing blank lines, a byte order mark, Windows line ends)."""
     seg = "WEBVTT\nX-TIMESTAMP-MAP=LOCAL:00:00:10.000,MPEGTS:2700000\n\n00:00:10.500 --> 00:00:12.000\nHello.\n\n" \
           "00:00:05.000 --> 00:00:06.000\nBefore the start.\n"
     early = seg.replace("LOCAL:00:00:10.000", "LOCAL:00:00:30.000")  # times before the copy's start become 0
@@ -304,7 +307,14 @@ def parse_cases():
     return [{"text": seg, "ts_zero": 900000, "expected": fk.parse_srt(seg)},
             {"text": seg, "ts_zero": 0, "expected": fk.parse_srt(seg, 0)},
             {"text": plain, "ts_zero": 900000, "expected": fk.parse_srt(plain)},
-            {"text": early, "ts_zero": 900000, "expected": fk.parse_srt(early)}]
+            {"text": early, "ts_zero": 900000, "expected": fk.parse_srt(early)}] + [
+        {"text": t, "ts_zero": 900000, "expected": fk.parse_srt(t)} for t in (
+            # SubRip missing the blank lines between cues: each timing line starts a cue, its number goes with it
+            "1\n00:00:01,000 --> 00:00:02,000\nFirst.\n2\n00:00:03,000 --> 00:00:04,000\nSecond.\n"
+            "00:00:05,000 --> 00:00:06,000\nNo number.\n\n4\n00:00:07,000 --> 00:00:08,000\nIn 1984\n",
+            # byte order mark, Windows line ends, tags, a block with no timing line
+            "\ufeff1\r\n00:00:01,000 --> 00:00:02,000\r\n<i>Hi</i> {\\an8}there\r\n\r\njunk\r\n\r\n"
+            "2\r\n00:00:03,5 --> 00:00:04,25\r\nShort fractions\r\n")]
 
 
 def main():

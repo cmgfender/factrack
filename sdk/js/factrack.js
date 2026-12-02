@@ -65,18 +65,39 @@ const clone = o => JSON.parse(JSON.stringify(o));
 
 // ------------------------------------------------------------ where things live
 
+const KEY = /^(tt\d{1,12}|tmdb-\d{1,12})$/;
+const SHOW_KEY = /^(tt\d{1,12}|tmdb-\d{1,12}|tvdb-\d{1,12})$/;  // SPEC 2: a show may also go by its TVDB id
+const wholeNumber = v => Number.isInteger(v) && v >= 0;
+
+/** movies/tt0111161, or tv/tt0903747/s01e02. Throws for an id that isn't an IMDb id (tt…) or tmdb-{id}, or a
+ *  season without an episode (or the other way round). */
 export function titlePath(imdb, { season, episode } = {}) {
-  if (season != null && episode != null) {
+  if (typeof imdb !== "string" || !(season != null || episode != null ? SHOW_KEY : KEY).test(imdb)) {
+    throw new Error(`not a title id: ${JSON.stringify(imdb)} (expected an IMDb id like tt0111161, or tmdb-123)`);
+  }
+  if ((season == null) !== (episode == null)) throw new Error("give both season and episode for an episode, or neither for a movie");
+  if (season != null) {
+    if (!wholeNumber(season) || !wholeNumber(episode)) throw new Error("season and episode must be whole numbers, 0 or more");
     return `tv/${imdb}/s${String(season).padStart(2, "0")}e${String(episode).padStart(2, "0")}`;
   }
   return `movies/${imdb}`;
 }
 
 async function getJson(url, fetchImpl = globalThis.fetch) {
-  const r = await fetchImpl(url);
+  let r;
+  try {  // a server that never answers mustn't hang the player: give up after 20 s
+    const signal = typeof AbortSignal !== "undefined" && AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined;
+    r = await fetchImpl(url, signal ? { signal } : undefined);
+  } catch (e) {
+    throw new Error(`Factrack: couldn't reach ${url} (${(e && e.message) || e})`);
+  }
   if (r.status === 404) return null;
-  if (!r.ok) throw new Error(`Factrack: ${r.status} for ${url}`);
-  return r.json();
+  if (!r.ok) throw new Error(`Factrack: ${url} answered ${r.status}`);
+  try {
+    return await r.json();
+  } catch {
+    throw new Error(`Factrack: ${url} didn't send Factrack data (is the address right?)`);
+  }
 }
 
 /** Every title with notes, its languages and how many notes each level shows. */
@@ -120,11 +141,19 @@ const SPOILER_ANSWER = "Yes, it gives away something later";
 const pad2 = n => String(n).padStart(2, "0");
 
 /** The fields of the community's "Add a trivia note" form, filled in from a note (see contributeUrl). */
+/** SPEC 2: the IMDb id, else tmdb-{id}, else (a show) tvdb-{id}; the form's ID field takes any of them. */
+function titleKey(title) {
+  const ids = (title && typeof title.ids === "object" && title.ids) || {};
+  if (ids.imdb) return String(ids.imdb);
+  if (ids.tmdb) return `tmdb-${ids.tmdb}`;
+  return ids.tvdb && title.episode ? `tvdb-${ids.tvdb}` : "";
+}
+
 export function contributeParams(note, title) {
   const ms = note.start_ms, src = (note.sources || [])[0] || {}, ep = title.episode;
   return [
     ["template", "note.yml"], ["labels", "note"], ["title", "Note: " + Array.from(note.text).slice(0, 60).join("")],
-    ["imdb", (title.ids || {}).imdb || ""], ["film", title.title || ""],
+    ["imdb", titleKey(title)], ["film", title.title || ""],
     ["episode", ep ? `S${pad2(ep.season)}E${pad2(ep.episode)}` : ""],
     ["time", `${Math.floor(ms / 3600000)}:${pad2(Math.floor(ms / 60000) % 60)}:${pad2(Math.floor(ms / 1000) % 60)}`],
     ["line", (note.anchor || {}).text || ""], ["text", note.text],
@@ -231,9 +260,11 @@ export function languages(bundle) {
   return [...langs].sort(cmpStr);
 }
 
-/** Notes on screen at `ms` (zero or one in a compiled track). */
+/** Notes on screen at `ms` (zero or one in a compiled track). A title nobody has written notes for (null) has
+ *  none, so a player can call this on every tick without checking first. */
 export function notesAt(track, ms) {
-  return track.notes.filter(n => n.start_ms <= ms && ms < n.start_ms + n.duration_ms);
+  if (!track || !Array.isArray(track.notes) || typeof ms !== "number" || Number.isNaN(ms)) return [];
+  return track.notes.filter(n => usable(n) && n.start_ms <= ms && ms < n.start_ms + n.duration_ms);
 }
 
 // ------------------------------------------------------------ matching dialogue lines
@@ -316,9 +347,12 @@ function anchors(note) {
  * Returns { track, stats }. Notes whose scene may be missing from this copy are hidden, never shown on the
  * wrong scene. The input is not modified.
  */
+const cueOk = c => !!c && typeof c === "object" && typeof c.text === "string" && isInt(c.start_ms, 0) && isInt(c.end_ms, 0);
+
 export function sync(track, cues) {
   const out = clone(track);
   const notes = out.notes.slice().sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
+  cues = (cues || []).filter(cueOk);  // null, or cues that aren't cues, fit nothing
   const groups = candidates(cues);
   const found = new Map();
   const absent = new Set();  // notes with near lines, none of which this copy has: their scene was cut
@@ -477,14 +511,40 @@ function tsShift(header, tsZero) {
 /** A copy's dialogue subtitles, SubRip or WebVTT, as [{start_ms, end_ms, text, lines}], tags removed.
  *  An HLS WebVTT segment's X-TIMESTAMP-MAP header is applied, taking `tsZero` as the MPEG-TS time of the copy's
  *  start (SPEC 6.1). */
+const isTiming = l => {
+  const i = l.indexOf("-->");
+  return i >= 0 && TIME.test(l.slice(0, i)) && TIME.test(l.slice(i + 3));
+};
+
+/** Each block's non-empty lines; a block holding a second timing line (a file missing the blank line between two
+ *  cues) is cut there, and a cue number on the line before it goes with the new cue (SPEC 6.1). */
+function pieces(blocks) {
+  const out = [];
+  for (const block of blocks) {
+    let cur = [], seen = false;
+    for (const l of block.split(/\r?\n/)) {
+      if (!l.trim()) continue;
+      if (seen && isTiming(l)) {
+        const next = cur.length > 1 && /^\d+$/.test(cur[cur.length - 1].trim()) ? [cur.pop()] : [];
+        out.push(cur);
+        cur = next;
+      }
+      seen = seen || isTiming(l);
+      cur.push(l);
+    }
+    out.push(cur);
+  }
+  return out;
+}
+
 export function parseSrt(text, { tsZero = TS_ZERO } = {}) {
   const cues = [];
+  if (typeof text !== "string") return cues;
   text = text.replace(/^﻿/, "");
   const vtt = text.startsWith("WEBVTT");
   const blocks = text.trim().split(/\r?\n\s*\r?\n/);
   const shift = vtt ? tsShift(blocks[0], tsZero) : 0;
-  for (const block of blocks) {
-    const lines = block.split(/\r?\n/).filter(l => l.trim());
+  for (const lines of pieces(blocks)) {
     const t = lines.findIndex(l => l.includes("-->"));
     if (t < 0) continue;
     const i = lines[t].indexOf("-->");
@@ -581,7 +641,7 @@ function splitDuration(start, duration, pageList) {
 
 function notePages(track, prefix) {
   const out = [];
-  const notes = (track.notes || []).slice().sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
+  const notes = ((track && Array.isArray(track.notes) && track.notes) || []).filter(usable).sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
   for (const note of notes) {
     const body = plain(clean(note.text));
     const text = prefix.trim() ? clean(prefix + body) : body;

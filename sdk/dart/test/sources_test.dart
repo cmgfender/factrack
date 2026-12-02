@@ -37,7 +37,7 @@ void main() {
     expect(() => factrack.fetchTrack('tt1', source: 'server'), throwsArgumentError);
     expect(
         factrack.fetchBundle('tt1', source: 'server', server: 'http://srv', client: fake({'http://srv': 'down'}, [])),
-        throwsA(isA<http.ClientException>()));
+        throwsA(predicate((e) => '$e'.contains("couldn't reach http://srv"))));  // says where it couldn't reach
   });
 
   test('both falls back to the community', () async {

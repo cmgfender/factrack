@@ -24,7 +24,8 @@ A note is one fact, for one moment, with its proof. Three ways to add one, easie
 - **Short.** 200 characters at most; one or two sentences.
 - **No spoilers** for anything that hasn't happened yet at that point.
 - **The right kind.** Pick a category: trivia (behind the scenes, cast, music...), a goof (continuity error, crew in
-  shot, anachronism...) or a detail (easter egg, reference, a fact about the line just spoken). Goofs need proof too:
+  shot, anachronism...) or a detail (easter egg, reference, a fact about the line just spoken). With
+  `tools/new_note.py`, `--category trivia` (or `goofs`, `details`) asks which kind; `--help` lists them all. Goofs need proof too:
   a source that describes the mistake, not just your own eyes.
 
 Fewer solid notes beat many shaky ones.
@@ -64,9 +65,11 @@ The proof stays in the original language. Apps that ask for `es` get every note 
 
 - **Review.** `python tools/review.py tracks/movies/tt0111161` shows each unreviewed note with its proof. Open the link,
   find the sentence, answer `y` if it supports everything the note says. That sets `"reviewed": true`.
-- **Rank.** A title's `title.json` holds `official`: the note ids of the official master, best first. Light, Medium
-  and Heavy all take notes from the top of this list, spaced out (see SPEC.md, "Picking notes"), so put the most
-  surprising, scene-specific notes first. Only reviewed notes can be in the master; the checks enforce it.
+- **Rank.** `python tools/review.py tracks/movies/tt0111161 --rank` lists the reviewed notes, numbered, and asks
+  for the master: type the numbers best first (e.g. `4 1 7`). That's saved as `official` in the title's
+  `title.json`. Light, Medium and Heavy all take notes from the top of this list, spaced out (see SPEC.md, "Picking
+  notes"), so put the most surprising, scene-specific notes first. Only reviewed notes can be in the master; the
+  checks enforce it.
 - Notes not in the master still reach anyone who chooses "everything".
 
 ## The checks

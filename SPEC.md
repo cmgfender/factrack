@@ -304,7 +304,10 @@ note on the wrong scene is worse than not showing it.
 
 The copy's dialogue is a list of **cues** `(start, end, text)` in file order, read from SubRip (`.srt`) or WebVTT
 (`.vtt`) text the same way: remove a leading U+FEFF; the text is WebVTT if it then starts with `WEBVTT`. Split into
-blocks at blank lines (a line break, optional whitespace, a line break); in each block find the first line containing
+blocks at blank lines (a line break, optional whitespace, a line break), dropping empty lines. Files that leave out a
+blank line are common: a **timing line** is a line containing `-->` with a time (below) on each side, and when a
+block has a later timing line after its first, it is cut just before it, taking along the line just before that if
+it is all digits (the next cue's number) and the block would keep a line. In each block find the first line containing
 `-->` and read the first time on each side of it as `[H:]MM:SS,mmm` (hours of any length and optional; `.` also
 accepted for `,`; 1 to 3 fraction digits, right-padded with zeros); skip a block without one (a WebVTT header,
 `NOTE` or `STYLE` block). Anything after the end time (WebVTT cue settings) is ignored. Each later line has every

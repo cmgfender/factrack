@@ -3,11 +3,12 @@ export type NoteSet = "official" | "all";
 export interface Pick { set?: NoteSet; level?: Level; lang?: string; categories?: string[];
   /** false leaves out notes that give away something that happens later in the film. */
   spoilers?: boolean }
-export interface Source { name: string; url: string; quote: string; retrieved?: string }
+/** One piece of proof for a note. */
+export interface NoteSource { name: string; url: string; quote: string; retrieved?: string }
 export interface Anchor { text: string; cue_start_ms?: number; near?: { text: string; cue_start_ms: number }[] }
 export interface Note {
   id: string; start_ms: number; duration_ms: number; anchor: Anchor; text: string; category?: string;
-  sources: Source[]; origin: "ai" | "human"; reviewed: boolean; translated_from?: string; sync?: { method: string };
+  sources: NoteSource[]; origin: "ai" | "human"; reviewed: boolean; translated_from?: string; sync?: { method: string };
 }
 export interface BundleNote extends Note {
   lang: string; author?: string;
@@ -35,6 +36,7 @@ export const LEVELS: Record<Level, number>;
 export const SETS: NoteSet[];
 export const SPEEDS: number[];
 export const DEFAULT_PREFIX: string;
+/** movies/{id} or tv/{show}/s01e02. Throws for an id that isn't tt…, tmdb-… (or tvdb-… for a show). */
 export function titlePath(imdb: string, opts?: { season?: number; episode?: number }): string;
 export function fetchIndex(opts?: { base?: string; fetch?: typeof globalThis.fetch }): Promise<{ titles: any[] }>;
 export function fetchBundle(imdb: string, opts?: FetchOptions): Promise<Bundle | null>;
@@ -43,11 +45,13 @@ export function compileTrack(bundle: Bundle, pick?: Pick): Track;
 export function languages(bundle: Bundle): string[];
 export function noteText(note: BundleNote, lang: string): { text: string; origin: string; reviewed: boolean; translated_from?: string } | null;
 export function ranked(bundle: Bundle, set: NoteSet): BundleNote[];
-export function notesAt(track: Track, ms: number): Note[];
+/** The notes showing at `ms`. A missing track (no notes for this title) gives an empty list. */
+export function notesAt(track: Track | null | undefined, ms: number): Note[];
 export function normalize(text: string): string[];
 export function similar(a: string, b: string): boolean;
 export function sync(track: Track, cues: Cue[]): { track: Track; stats: { notes: number; anchored: number; hidden: string[]; speed: number } };
-export function parseSrt(text: string): Cue[];
+/** SubRip or WebVTT text (an HLS segment's X-TIMESTAMP-MAP is applied, against `tsZero`). Anything else gives []. */
+export function parseSrt(text: string, opts?: { tsZero?: number }): Cue[];
 export function fmt(ms: number): string;
 export function wrap(text: string, width?: number): string[];
 export function pages(text: string): string[][];
@@ -76,7 +80,27 @@ export function mergeAll(bundles: (Bundle | null)[], cues?: Cue[]): Bundle | nul
 /** The track as WebVTT, for browsers, HLS and Apple players. */
 export function toVtt(track: Track, opts?: { prefix?: string; top?: boolean }): string;
 /** parseSrt reads WebVTT too; this is the same function. */
-export function parseVtt(text: string): Cue[];
+export function parseVtt(text: string, opts?: { tsZero?: number }): Cue[];
 export function columns(text: string): number;
 export function isWide(ch: string): boolean;
 export function usable(note: unknown): boolean;
+
+/** The MPEG-TS time an HLS stream starts at (SPEC 6.1), used for X-TIMESTAMP-MAP. */
+export const TS_ZERO: number;
+/** A track fitted to this copy as its dialogue arrives (SPEC 6.5). */
+export class Session {
+  constructor(track: Track | null, opts?: { tsZero?: number; refetch?: ((pick: Pick) => Promise<Track | null>) | null });
+  /** What to show now: fitted notes up to the end of the dialogue so far, or the track as fetched before any. */
+  track: Track | null;
+  /** false until some dialogue has arrived. */
+  fitted: boolean;
+  stats: { notes: number; anchored: number; hidden: string[]; speed: number } | null;
+  cues: Cue[];
+  /** SubRip or WebVTT text: a whole file, or one HLS segment. */
+  addSubtitles(text: string): this;
+  addCues(cues: Cue[]): this;
+  /** Another set, level or language: fetched again, then fitted on the dialogue so far. */
+  change(pick?: { set?: NoteSet; level?: Level; lang?: string }): Promise<this>;
+}
+/** Fetch the track for what's playing (options as for fetchTrack) and return a Session to feed its dialogue to. */
+export function openSession(imdb: string, opts?: FetchOptions & Pick & { tsZero?: number }): Promise<Session>;

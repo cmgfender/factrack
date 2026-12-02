@@ -11,7 +11,7 @@ body:
         **Never copy trivia word for word from IMDb or another trivia site.** [Why](../blob/main/CONTRIBUTING.md#sources-and-why-you-cant-copy-trivia)
   - type: input
     id: imdb
-    attributes: { label: IMDb ID, description: "From the IMDb address, e.g. tt0111161. For TV, the show's ID.", placeholder: tt0111161 }
+    attributes: { label: IMDb ID, description: "From the IMDb address, e.g. tt0111161. For TV, the show's ID. No IMDb page? Use tmdb-550 (its TMDB number), or tvdb-81189 for a show.", placeholder: tt0111161 }
     validations: { required: true }
   - type: input
     id: film
