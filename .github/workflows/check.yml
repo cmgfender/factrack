@@ -10,11 +10,12 @@ jobs:
   notes:
     name: Notes are valid
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install jsonschema pytest
+      - run: pip install jsonschema pytest pyyaml
       - name: Validate every title and note
         run: python tools/validate.py
       - name: Python library matches the spec
@@ -27,6 +28,7 @@ jobs:
   javascript:
     name: JavaScript library matches the spec
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -45,6 +47,7 @@ jobs:
   dart:
     name: Dart library matches the spec
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: dart-lang/setup-dart@v1
@@ -62,6 +65,7 @@ jobs:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: [notes, javascript, dart]
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     # One publish at a time: two merges close together used to race ("cannot lock ref dist"). A newer run waiting
     # replaces an older one, and it builds from a newer main, so nothing is lost.
     concurrency:

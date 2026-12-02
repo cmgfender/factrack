@@ -57,7 +57,10 @@ def _run(args: list[str]) -> tuple[int, str | None, list[str]]:
         return 1, None, [f"Couldn't read it: {msg}"]
     lines = buf.getvalue().splitlines()
     path = next((x[len("Wrote "):] for x in lines if x.startswith("Wrote ")), None)
-    return code, path, [x.strip()[2:] for x in lines if x.strip().startswith("✗")]
+    problems = [x.strip()[2:] for x in lines if x.strip().startswith("✗")]
+    problems = ["Kind of fact must be one of the choices in the form's list." if "isn't a kind of fact" in p else p
+                for p in problems]
+    return code, path, problems
 
 
 def _common(f: dict[str, str], issue: dict) -> tuple[list[str], str | None]:

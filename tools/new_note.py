@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import validate  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
-from factrack_client import columns, CATEGORIES  # noqa: E402  (the one list, shared with every library)
+from factrack_client import columns, CATEGORIES, CATEGORY_GROUPS  # noqa: E402  (the one list, shared with every library)
 
 
 def parse_time(s: str) -> int:
@@ -48,6 +48,30 @@ def ask(value, prompt: str, default: str | None = None) -> str:
     return value
 
 
+def pick_category(name: str) -> str:
+    """A kind of fact from a kind or a group name (trivia, goofs, details), asking which kind when given a group."""
+    name = (name or "other").strip().lower()
+    group = {"goof": "goofs", "detail": "details"}.get(name, name)
+    if name in CATEGORIES:
+        return name
+    if group not in CATEGORY_GROUPS:
+        raise ValueError(f"{name!r} isn't a kind of fact. Use trivia, goofs or details (you'll be asked which kind), "
+                         "or one kind: " + ", ".join(CATEGORIES) + ".")
+    kinds = CATEGORY_GROUPS[group]
+    if len(kinds) == 1:
+        return kinds[0]
+    listing = "\n".join(f"  {i}. {k} ({CATEGORIES[k].lower()})" for i, k in enumerate(kinds, 1))
+    if not sys.stdin.isatty():
+        raise ValueError(f"Which kind of {group}? Use --category with one of:\n{listing}")
+    print(f"Which kind of {group}?\n{listing}")
+    while True:
+        ans = input("Number or name: ").strip().lower()
+        if ans in kinds:
+            return ans
+        if ans.isdigit() and 1 <= int(ans) <= len(kinds):
+            return kinds[int(ans) - 1]
+
+
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("imdb", help="IMDb id of the movie or show, e.g. tt0111161 (no IMDb id? tmdb-550, or tvdb-81189 for a show)")
@@ -59,8 +83,9 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--source", help="source name, e.g. 'Wikipedia: The Shawshank Redemption'")
     ap.add_argument("--url", help="link to the exact version you read (Wikipedia: the 'Permanent link')")
     ap.add_argument("--quote", help="the sentence on that page that proves the note, copied word for word")
-    ap.add_argument("--category", choices=list(CATEGORIES), default="other",
-                    help="kind of fact: " + ", ".join(f"{k} ({v.lower()})" for k, v in CATEGORIES.items()))
+    ap.add_argument("--category", default="other", metavar="KIND",
+                    help="kind of fact. A group (" + ", ".join(CATEGORY_GROUPS) + ") asks which kind in it, or one "
+                         "kind: " + ", ".join(f"{k} ({v.lower()})" for k, v in CATEGORIES.items()))
     ap.add_argument("--lang", default="en", help="language you wrote the note in (default en)")
     ap.add_argument("--id", help="short name for the note (default: made from the text)")
     ap.add_argument("--author", help="your GitHub username (optional)")
@@ -73,6 +98,12 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--release", help="which release that copy is, e.g. 'Blu-ray 1080p' (recorded once per title)")
     a = ap.parse_args(argv)
 
+    try:
+        a.category = pick_category(a.category)
+    except ValueError as e:
+        print(f"  ✗ {e}")
+        return 1
+
     ep = a.season is not None and a.episode is not None
     key = a.imdb.strip()
     if not re.fullmatch(r"tt\d{7,9}|tmdb-\d{1,12}" + (r"|tvdb-\d{1,12}" if ep else ""), key):
@@ -83,7 +114,8 @@ def main(argv: list[str]) -> int:
     d = Path("tracks") / ("tv" if ep else "movies") / key
     if ep:
         d = d / f"s{a.season:02}e{a.episode:02}"
-    if not (d / "title.json").exists():
+    created = not (d / "title.json").exists()
+    if created:
         title = {"format": "factrack-title/0.2", "title": ask(a.title, "Title"), "ids": ids,
                  "episode": {"season": a.season, "episode": a.episode} if ep else None,
                  "license": "CC-BY-SA-4.0", "official": []}
@@ -133,13 +165,27 @@ def main(argv: list[str]) -> int:
     # This note's own problems, plus any title-wide ones (not other notes' problems, which aren't yours to fix).
     problems = validate.check_file(path) + [p for p in validate.check_title_dir(d)
                                             if "official" not in p and not p.startswith("notes/")]
+    if problems:  # don't leave a file that fails the checks where it could be committed by mistake
+        path.unlink()
+        if created:
+            (d / "title.json").unlink(missing_ok=True)
+            for empty in (d / "notes", d, *([d.parent] if ep else [])):
+                try:
+                    empty.rmdir()
+                except OSError:
+                    pass
+        print("Not saved. Fix this and run the same command again:")
+        for p in problems:
+            print("  ✗ " + p)
+        return 1
     print(f"Wrote {path}")
-    for p in problems:
-        print("  ✗ " + p)
-    if not problems:
-        print("  ✓ Looks good. Commit this one file and open a pull request.")
-    return 1 if problems else 0
+    print("  ✓ Looks good. Commit this one file and open a pull request.")
+    return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    try:
+        sys.exit(main(sys.argv[1:]))
+    except ValueError as e:  # a required answer is missing and there's no one to ask
+        print(f"  ✗ {str(e).replace('missing: ', '')} is missing. Add it to the command (see --help).")
+        sys.exit(1)

@@ -1,53 +1,143 @@
 #!/usr/bin/env python3
-"""Review a title's notes against their proof, one at a time.
+"""Review a title's notes against their proof, and rank the best into the official master.
 
-    python tools/review.py tracks/movies/tt0111161            # notes not reviewed yet
-    python tools/review.py tracks/movies/tt0111161 --all      # every note
+    python tools/review.py tracks/movies/tt0111161            # check the notes not reviewed yet
+    python tools/review.py tracks/movies/tt0111161 --all      # check every note
+    python tools/review.py tracks/movies/tt0111161 --rank     # choose the official master, best first
 
-For each note it shows the text, the line it's attached to, the proof quote and link. Open the link, find the
-quote, and answer: y = the quote supports everything the note says (marks it reviewed), n = skip, q = stop.
+Review: for each note it shows the text, the line it's attached to, the proof quote and link. Open the link, find
+the quote, and answer: y = the quote supports everything the note says (marks it reviewed), n = skip, q = stop.
 Optionally paste a permanent link (Wikipedia: "Permanent link" in the Tools menu) to pin the proof.
+
+Rank: lists the reviewed notes, numbered, with the current master first. Type the numbers of the notes for the
+master, best first (e.g. 4 1 7). Light, Medium and Heavy all take notes from the top of this list, spaced out, so
+put the most surprising, scene-specific notes first. --order id1,id2,... sets it without asking.
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
 
 
-def main(argv: list[str]) -> int:
-    if not argv:
-        print(__doc__)
-        return 2
-    d, show_all = Path(argv[0]), "--all" in argv
+def _at(ms: int) -> str:
+    s = ms // 1000
+    return f"{s // 3600}:{s // 60 % 60:02}:{s % 60:02}"
+
+
+def _load(p: Path) -> dict | None:
+    try:
+        n = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        print(f"  ✗ {p.name} isn't readable JSON. Run python tools/validate.py to see what's wrong.")
+        return None
+    return n if isinstance(n, dict) else None
+
+
+def _title_dir(arg: str) -> Path | None:
+    d = Path(arg)
+    if d.name == "notes":
+        d = d.parent
+    if not (d / "title.json").is_file():
+        print(f"  ✗ {arg} isn't a title folder. Give the folder that holds title.json, "
+              "e.g. tracks/movies/tt0111161 or tracks/tv/tt0903747/s01e02.")
+        return None
+    return d
+
+
+def review(d: Path, show_all: bool) -> int:
     files = sorted((d / "notes").glob("*.json"))
-    todo = [p for p in files if show_all or not json.loads(p.read_text(encoding="utf-8")).get("reviewed")]
+    notes = [(p, n) for p in files if (n := _load(p)) is not None]
+    todo = [(p, n) for p, n in notes if show_all or n.get("reviewed") is not True]
     print(f"{len(todo)} of {len(files)} notes to review.\n")
     done = 0
-    for p in todo:
-        n = json.loads(p.read_text(encoding="utf-8"))
-        ms = n["start_ms"] // 1000
-        print(f"── {n['id']}  at {ms // 3600}:{ms // 60 % 60:02}:{ms % 60:02}")
-        print(f"   Note:   {n['text']}")
-        print(f"   Line:   “{n['anchor']['text']}”")
-        for s in n["sources"]:
-            print(f"   Proof:  “{s['quote']}”")
-            print(f"           {s['name']}  {s['url']}")
+    for p, n in todo:
+        print(f"── {n.get('id')}  at {_at(int(n.get('start_ms') or 0))}")
+        print(f"   Note:   {n.get('text')}")
+        print(f"   Line:   “{(n.get('anchor') or {}).get('text', '')}”")
+        for s in n.get("sources") or []:
+            print(f"   Proof:  “{s.get('quote')}”")
+            print(f"           {s.get('name')}  {s.get('url')}")
         ans = input("   Supported? [y/n/q] ").strip().lower()
         if ans == "q":
             break
         if ans != "y":
             continue
         link = input("   Permanent link (Enter to keep the one above): ").strip()
-        if link:
+        if link and n.get("sources"):
             n["sources"][0]["url"] = link
         n["reviewed"] = True
         p.write_text(json.dumps(n, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         done += 1
-    print(f"\nMarked {done} reviewed. Run python tools/validate.py {d} before committing.")
+    print(f"\nMarked {done} reviewed.")
+    if done:
+        print(f"Next: python tools/review.py {d} --rank   to put the best into the official master.")
+    print(f"Then: python tools/validate.py {d}   before committing.")
     return 0
 
 
+def rank(d: Path, order: str | None) -> int:
+    tpath = d / "title.json"
+    title = _load(tpath)
+    if title is None:
+        return 1
+    notes = {n["id"]: n for p in sorted((d / "notes").glob("*.json"))
+             if (n := _load(p)) is not None and isinstance(n.get("id"), str)}
+    reviewed = {i: n for i, n in notes.items() if n.get("reviewed") is True}
+    current = [i for i in title.get("official") or [] if i in reviewed]
+    rest = sorted((i for i in reviewed if i not in current), key=lambda i: (reviewed[i].get("start_ms") or 0, i))
+    listed = current + rest
+    if not listed:
+        print("No reviewed notes yet. Review some first: python tools/review.py " + str(d))
+        return 1
+    if order is not None:
+        chosen = [x.strip() for x in order.split(",") if x.strip()]
+        unknown = [x for x in chosen if x not in reviewed]
+        if unknown:
+            print("  ✗ Not reviewed notes of this title: " + ", ".join(unknown))
+            return 1
+    else:
+        print(f"Reviewed notes ({len(current)} in the master now, marked ★):\n")
+        for k, i in enumerate(listed, 1):
+            n = reviewed[i]
+            print(f"{k:>3}. {'★' if i in current else ' '} {_at(int(n.get('start_ms') or 0))}  {n.get('text')}")
+        print("\nType the numbers for the master, best first (e.g. 4 1 7). Enter keeps it as it is.")
+        while True:
+            ans = input("Master: ").replace(",", " ").split()
+            if not ans:
+                print("Unchanged.")
+                return 0
+            if all(a.isdigit() and 1 <= int(a) <= len(listed) for a in ans):
+                chosen = [listed[int(a) - 1] for a in ans]
+                break
+            print(f"Use numbers from 1 to {len(listed)}, separated by spaces.")
+    chosen = list(dict.fromkeys(chosen))  # each note once
+    title["official"] = chosen
+    tpath.write_text(json.dumps(title, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Saved the master: {len(chosen)} notes. Run python tools/validate.py {d} before committing.")
+    return 0
+
+
+def main(argv: list[str]) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("title_dir", help="the title's folder, e.g. tracks/movies/tt0111161")
+    ap.add_argument("--all", action="store_true", help="review every note, not just the ones not reviewed yet")
+    ap.add_argument("--rank", action="store_true", help="choose the official master instead of reviewing")
+    ap.add_argument("--order", help="with --rank: the master as note ids, best first, e.g. hammer,poster,bird")
+    a = ap.parse_args(argv)
+    d = _title_dir(a.title_dir)
+    if d is None:
+        return 1
+    if a.rank or a.order is not None:
+        return rank(d, a.order)
+    return review(d, a.all)
+
+
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    try:
+        sys.exit(main(sys.argv[1:]))
+    except (KeyboardInterrupt, EOFError):
+        print("\nStopped. Notes you already answered are saved.")
+        sys.exit(130)

@@ -17,6 +17,7 @@ jobs:
     # Only open issues: editing one that's already closed (its PR merged) mustn't make a second PR.
     if: contains(github.event.issue.labels.*.name, 'note') && github.event.issue.state == 'open'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ISSUE: ${{ github.event.issue.number }}
