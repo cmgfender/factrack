@@ -38,6 +38,7 @@ from issue_to_note import NEAR_MS, _words, same_fact  # noqa: E402
 
 CROWD_MS = 2 * 60_000
 CROWD_MAX = 6
+ROOM_MS = 5 * 60_000  # a stretch this long with no note is listed as room for more (Maximalist players fill them)
 
 # How tied a kind of fact is to the moment it shows at. Goofs and hidden details only make sense on that frame;
 # box office and awards could show anywhere.
@@ -237,7 +238,11 @@ def analyse(d: Path) -> dict:
     for level in LEVELS:
         track = compile_track(dict(bundle, official=order), set="official", level=level)
         preview[level] = [n["id"] for n in track["notes"]] if order else []
-    return {"title": str(bundle.get("title") or ""), "notes": notes, "score": sc, "fix": fix, "check": check,
+    # Room for more: the longest stretches with no note, leaving out the first and last minute (logos, credits).
+    end = int((bundle.get("reference") or {}).get("runtime_ms") or max((s for s, _ in starts), default=0))
+    marks = [60_000] + [s for s, _ in starts if 60_000 < s < end - 60_000] + [end - 60_000]
+    room = sorted(((a, b) for a, b in zip(marks, marks[1:]) if b - a >= ROOM_MS), key=lambda g: (g[0] - g[1], g[0]))
+    return {"title": str(bundle.get("title") or ""), "notes": notes, "room": room, "score": sc, "fix": fix, "check": check,
             "repeat_of": repeat_of, "crowded": crowded, "current": current, "suggested": order,
             "dropped": [i for i in current if i not in ok], "queue": queue, "preview": preview}
 
@@ -282,6 +287,9 @@ def report(d: Path, new: list[str] | None = None, markdown: bool = False, brief:
             if a["queue"]:
                 out.append(f"\n{b}Review next{b} ({len(a['queue'])} not reviewed, most promising first):")
                 out += ["- " + line(i) for i in a["queue"][:10]]
+            if a["room"]:
+                out.append(f"\n{b}Room for more{b} (no note for {ROOM_MS // 60_000}+ minutes; notes here help most):")
+                out += [f"- {_at(lo)} to {_at(hi)} ({(hi - lo) // 60_000} minutes)" for lo, hi in a["room"][:5]]
             if a["dropped"]:
                 out.append(f"\n{b}Take out of the master{b} (flagged above): " + ", ".join(a["dropped"]))
             if a["suggested"] != a["current"]:

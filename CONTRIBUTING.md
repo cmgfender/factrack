@@ -72,7 +72,8 @@ The proof stays in the original language. Apps that ask for `es` get every note 
   checks enforce it.
 - **Hints.** `python tools/score.py tracks/movies/tt0111161` gives a first pass: notes to fix first (✗ a number
   or date the proof doesn't contain), things worth a look (? names the proof doesn't mention, likely repeats,
-  crowded stretches, weak or non-permanent links), what to review next, and a suggested master that keeps your
+  crowded stretches, weak or non-permanent links), what to review next, the longest stretches with no note (where
+  new notes help most), and a suggested master that keeps your
   order and slots new notes in by score. Review and `--rank` show the same hints, and `--rank` takes the suggestion
   with `s`. The bot posts the hints on each note pull request. The score can't tell how surprising a fact is; that's
   still your call, and nothing about it is stored in the notes.

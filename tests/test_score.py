@@ -110,3 +110,11 @@ def test_every_title_in_the_repo_scores():
     r = subprocess.run([sys.executable, str(ROOT / "tools/score.py"), "--all"], capture_output=True, text=True,
                        timeout=120)
     assert r.returncode == 0, r.stderr
+
+
+def test_room_for_more_lists_the_longest_empty_stretches(tmp_path):
+    notes = [note("a", 120_000, "The hallway was a real corridor.", "the hallway was a real corridor"),
+             note("b", 600_000, "The tower took nine days to build.", "the tower took nine days to build")]
+    a = score.analyse(title_dir(tmp_path, notes, ["a", "b"]))  # runtime 2:00:00
+    assert a["room"][0] == (600_000, 7_140_000) and a["room"][1] == (120_000, 600_000)
+    assert all(hi - lo >= score.ROOM_MS for lo, hi in a["room"])
