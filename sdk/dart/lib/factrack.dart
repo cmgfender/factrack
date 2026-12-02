@@ -86,10 +86,19 @@ String titlePath(String imdb, {int? season, int? episode}) {
 Future<dynamic> _getJson(String url, http.Client? client) async {
   final c = client ?? http.Client();
   try {
-    final r = await c.get(Uri.parse(url));
+    final http.Response r;
+    try {  // a server that never answers mustn't hang the player
+      r = await c.get(Uri.parse(url)).timeout(const Duration(seconds: 20));
+    } catch (e) {
+      throw Exception("Factrack: couldn't reach $url ($e)");
+    }
     if (r.statusCode == 404) return null;
-    if (r.statusCode != 200) throw Exception('Factrack: ${r.statusCode} for $url');
-    return jsonDecode(utf8.decode(r.bodyBytes));
+    if (r.statusCode != 200) throw Exception('Factrack: $url answered ${r.statusCode}');
+    try {
+      return jsonDecode(utf8.decode(r.bodyBytes));
+    } on FormatException {
+      throw Exception("Factrack: $url didn't send Factrack data (is the address right?)");
+    }
   } finally {
     if (client == null) c.close();
   }
@@ -103,6 +112,14 @@ const _aiOriginAnswer = 'An AI, and I checked it against the proof';
 const _spoilerAnswer = 'Yes, it gives away something later';
 String _pad2(int n) => n.toString().padLeft(2, '0');
 
+/// SPEC 2: the IMDb id, else tmdb-{id}, else (a show) tvdb-{id}; the form's ID field takes any of them.
+String _titleKey(Json title) {
+  final ids = title['ids'] is Map ? title['ids'] as Map : const {};
+  if (ids['imdb'] != null && '${ids['imdb']}'.isNotEmpty) return '${ids['imdb']}';
+  if (ids['tmdb'] != null) return 'tmdb-${ids['tmdb']}';
+  return ids['tvdb'] != null && title['episode'] != null ? 'tvdb-${ids['tvdb']}' : '';
+}
+
 /// The fields of the community's "Add a trivia note" form, filled in from a note (see [contributeUrl]).
 List<MapEntry<String, String>> contributeParams(Json note, Json title) {
   final ms = note['start_ms'] as int;
@@ -114,7 +131,7 @@ List<MapEntry<String, String>> contributeParams(Json note, Json title) {
     const MapEntry('template', 'note.yml'),
     const MapEntry('labels', 'note'),
     MapEntry('title', 'Note: ${String.fromCharCodes(text.runes.take(60))}'),
-    MapEntry('imdb', ((title['ids'] as Map?)?['imdb'] ?? '') as String),
+    MapEntry('imdb', _titleKey(title)),
     MapEntry('film', (title['title'] ?? '') as String),
     MapEntry('episode', ep == null ? '' : 'S${_pad2(ep['season'] as int)}E${_pad2(ep['episode'] as int)}'),
     MapEntry('time', '${ms ~/ 3600000}:${_pad2(ms ~/ 60000 % 60)}:${_pad2(ms ~/ 1000 % 60)}'),

@@ -55,8 +55,35 @@ def schema_problems(obj: dict) -> list[str]:
     out = []
     for err in sorted(jsonschema.Draft202012Validator(schema).iter_errors(obj), key=lambda e: list(e.path)):
         where = "/".join(str(p) for p in err.path) or "(top level)"
-        out.append(f"{where}: {err.message}")
+        if err.validator == "pattern" and err.path and err.path[-1] == "url":
+            continue  # note_problems says it in words
+        out.append(f"{where}: {_plain(err)}")
     return out
+
+
+def _plain(err) -> str:
+    """A schema error in words a contributor can act on: never a regular expression or a long echo."""
+    field = str(err.path[-1]) if err.path else ""
+    v, inst = err.validator, err.instance
+    short = lambda x: (lambda r: r if len(r) <= 40 else r[:37] + "…")(repr(x))  # noqa: E731
+    if v == "maxLength":
+        return f"too long: {err.validator_value} characters at most (this has {len(inst)})"
+    if v == "minLength":
+        return "is empty" if not inst else f"too short: at least {err.validator_value} characters"
+    if v == "pattern":
+        return {"text": "a note can't contain < > { }, tabs or line breaks",
+                "lang": f"{short(inst)} isn't a language code like en or pt-BR",
+                "id": f"{short(inst)} isn't a usable id (lowercase letters, digits and dashes)",
+                "imdb": f"{short(inst)} isn't an IMDb id like tt0111161"}.get(field, f"{short(inst)} isn't in the right form")
+    if v == "required":
+        return err.message.replace("is a required property", "is missing")
+    if v == "enum":
+        return f"{short(inst)} isn't one of: {', '.join(map(str, err.validator_value))}"
+    if v == "additionalProperties":
+        return err.message.replace("Additional properties are not allowed", "not a field Factrack knows (check the spelling)")
+    if v == "type":
+        return f"{short(inst)} should be {'a ' if err.validator_value != 'array' else 'a list of '}{err.validator_value if err.validator_value != 'array' else 'items'}"
+    return err.message if len(err.message) <= 200 else err.message[:200] + "…"
 
 
 MAX_QUOTE = 400  # quotes are published with the note: keep them to what proves it

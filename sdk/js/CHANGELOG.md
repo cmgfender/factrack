@@ -8,6 +8,12 @@
   binary, a non-string) gives no cues instead of an error.
 - Fitting ignores missing or broken dialogue cues.
 - Title paths reject ids that aren't an IMDb id or tmdb-{id}, and a season without an episode.
+- Shows known only by a TVDB id work (tvdb-{id}, SPEC 2).
+- "Add a trivia note" links carry tmdb-{id} or tvdb-{id} for titles with no IMDb page, so they can be shared too.
+- Network trouble says what happened and where ("couldn't reach http://nas:8642/...", "didn't send Factrack data"),
+  and gives up after 20 seconds instead of waiting forever.
+- TypeScript: factrack.d.ts compiles under `strict` again (a duplicate `Source` type broke it; the proof type is
+  now `NoteSource`), and declares `openSession`, `Session` and `TS_ZERO`. `notesAt` accepts a missing track.
 
 ## 0.2.0
 

@@ -115,3 +115,34 @@ def test_the_first_notes_record_the_copys_running_time(repo):
     assert run(b2)["ok"]
     t = json.loads((repo / "tracks/movies/tt0000007/title.json").read_text())
     assert t["reference"]["runtime_ms"] == 6_182_500  # the first copy's stays
+
+
+def one_form(**change):
+    f = {"imdb": "tt0000007", "title": "Test Film", "time": "10:00", "line": "We should go now.",
+         "text": "Filming took under three weeks, all of it outdoors.", "source": SRC["name"], "url": SRC["url"],
+         "quote": SRC["quote"], "category": "production", "origin": "Me", "spoiler": "No", **change}
+    return issue_to_note.one(f, {"user": {"login": "someone"}})
+
+
+def test_titles_without_an_imdb_page_can_be_contributed(repo):
+    r = one_form(imdb="tmdb-550")
+    assert r["ok"], r
+    assert json.loads((repo / "tracks/movies/tmdb-550/title.json").read_text())["ids"] == {"tmdb": 550}
+    assert one_form(imdb="tvdb-81189", episode="S02E03")["ok"]
+    assert json.loads((repo / "tracks/tv/tvdb-81189/s02e03/title.json").read_text())["ids"] == {"tvdb": 81189}
+    assert "season and episode" in one_form(imdb="tvdb-81189")["problems"][0]
+
+
+def test_contributors_get_plain_answers_never_patterns_or_crashes(repo):
+    cases = {"imdb": ("../../.github", "should look like tt0111161"),
+             "time": ("yesterday", "should look like 25:40"),
+             "category": ("'; rm -rf /", "Kind of fact must be one of"),
+             "text": ("<b>Bold</b> claim about the shoot in the desert.", "can't contain < > { }"),
+             "url": ("javascript:alert(1)", "must start with https://"),
+             "line": ("", "is missing")}
+    for field, (value, words) in cases.items():
+        r = one_form(**{field: value})
+        assert not r["ok"] and any(words in p for p in r["problems"]), (field, r["problems"])
+        assert not any("does not match" in p or "^" in p for p in r["problems"]), r["problems"]
+    deep = run("### IMDb ID\n\ntt0000007\n\n### Notes\n\n" + "[" * 100000)  # would overflow Python's JSON reader
+    assert not deep["ok"] and "isn't a list of notes" in deep["problems"][0]

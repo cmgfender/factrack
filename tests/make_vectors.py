@@ -165,7 +165,9 @@ def contribute_cases():
     a["start_ms"], b["start_ms"] = 1540664, 3725500
     c = {"id": "bare", "start_ms": 0, "duration_ms": 5000, "text": "x", "origin": "human", "reviewed": False}
     out = []
-    for n, t in ((a, movie), (b, show), (c, movie)):
+    tmdb_movie = {"title": "A Film Without IMDb", "ids": {"tmdb": 550}, "episode": None}
+    tvdb_show = {"title": "An Old Show", "ids": {"tvdb": 81189}, "episode": {"season": 2, "episode": 3}}
+    for n, t in ((a, movie), (b, show), (c, movie), (a, tmdb_movie), (a, tvdb_show)):
         out.append({"note": n, "title": t, "params": [list(p) for p in fk.contribute_params(n, t)],
                     "url": fk.contribute_url(n, t)})
     return out

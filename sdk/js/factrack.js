@@ -84,10 +84,20 @@ export function titlePath(imdb, { season, episode } = {}) {
 }
 
 async function getJson(url, fetchImpl = globalThis.fetch) {
-  const r = await fetchImpl(url);
+  let r;
+  try {  // a server that never answers mustn't hang the player: give up after 20 s
+    const signal = typeof AbortSignal !== "undefined" && AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined;
+    r = await fetchImpl(url, signal ? { signal } : undefined);
+  } catch (e) {
+    throw new Error(`Factrack: couldn't reach ${url} (${(e && e.message) || e})`);
+  }
   if (r.status === 404) return null;
-  if (!r.ok) throw new Error(`Factrack: ${r.status} for ${url}`);
-  return r.json();
+  if (!r.ok) throw new Error(`Factrack: ${url} answered ${r.status}`);
+  try {
+    return await r.json();
+  } catch {
+    throw new Error(`Factrack: ${url} didn't send Factrack data (is the address right?)`);
+  }
 }
 
 /** Every title with notes, its languages and how many notes each level shows. */
@@ -131,11 +141,19 @@ const SPOILER_ANSWER = "Yes, it gives away something later";
 const pad2 = n => String(n).padStart(2, "0");
 
 /** The fields of the community's "Add a trivia note" form, filled in from a note (see contributeUrl). */
+/** SPEC 2: the IMDb id, else tmdb-{id}, else (a show) tvdb-{id}; the form's ID field takes any of them. */
+function titleKey(title) {
+  const ids = (title && typeof title.ids === "object" && title.ids) || {};
+  if (ids.imdb) return String(ids.imdb);
+  if (ids.tmdb) return `tmdb-${ids.tmdb}`;
+  return ids.tvdb && title.episode ? `tvdb-${ids.tvdb}` : "";
+}
+
 export function contributeParams(note, title) {
   const ms = note.start_ms, src = (note.sources || [])[0] || {}, ep = title.episode;
   return [
     ["template", "note.yml"], ["labels", "note"], ["title", "Note: " + Array.from(note.text).slice(0, 60).join("")],
-    ["imdb", (title.ids || {}).imdb || ""], ["film", title.title || ""],
+    ["imdb", titleKey(title)], ["film", title.title || ""],
     ["episode", ep ? `S${pad2(ep.season)}E${pad2(ep.episode)}` : ""],
     ["time", `${Math.floor(ms / 3600000)}:${pad2(Math.floor(ms / 60000) % 60)}:${pad2(Math.floor(ms / 1000) % 60)}`],
     ["line", (note.anchor || {}).text || ""], ["text", note.text],

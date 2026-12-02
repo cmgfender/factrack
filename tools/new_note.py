@@ -50,7 +50,7 @@ def ask(value, prompt: str, default: str | None = None) -> str:
 
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("imdb", help="IMDb id of the movie or show, e.g. tt0111161")
+    ap.add_argument("imdb", help="IMDb id of the movie or show, e.g. tt0111161 (no IMDb id? tmdb-550, or tvdb-81189 for a show)")
     ap.add_argument("--season", type=int)
     ap.add_argument("--episode", type=int)
     ap.add_argument("--at", help="when the note appears, e.g. 25:40 or 1:02:03.5")
@@ -74,11 +74,17 @@ def main(argv: list[str]) -> int:
     a = ap.parse_args(argv)
 
     ep = a.season is not None and a.episode is not None
-    d = Path("tracks") / ("tv" if ep else "movies") / a.imdb
+    key = a.imdb.strip()
+    if not re.fullmatch(r"tt\d{7,9}|tmdb-\d{1,12}" + (r"|tvdb-\d{1,12}" if ep else ""), key):
+        print("  ✗ The ID should look like tt0111161 (from the IMDb address), or tmdb-550 for a title with no IMDb "
+              "page" + (", or tvdb-81189 for a show." if ep else "."))
+        return 1
+    ids = {"imdb": key} if key.startswith("tt") else {key.split("-")[0]: int(key.split("-")[1])}
+    d = Path("tracks") / ("tv" if ep else "movies") / key
     if ep:
         d = d / f"s{a.season:02}e{a.episode:02}"
     if not (d / "title.json").exists():
-        title = {"format": "factrack-title/0.2", "title": ask(a.title, "Title"), "ids": {"imdb": a.imdb},
+        title = {"format": "factrack-title/0.2", "title": ask(a.title, "Title"), "ids": ids,
                  "episode": {"season": a.season, "episode": a.episode} if ep else None,
                  "license": "CC-BY-SA-4.0", "official": []}
         (d / "notes").mkdir(parents=True, exist_ok=True)

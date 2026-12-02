@@ -44,10 +44,17 @@ def _run(args: list[str]) -> tuple[int, str | None, list[str]]:
     import io
     buf = io.StringIO()
     try:
-        with contextlib.redirect_stdout(buf):
+        with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(io.StringIO()):
             code = new_note.main(args)
-    except (SystemExit, EOFError, ValueError) as e:  # a required answer was missing or unreadable
-        return 1, None, [f"Couldn't read it: {e}"]
+    except SystemExit:  # argparse refused an answer (a kind of fact it doesn't know)
+        return 1, None, ["Kind of fact must be one of the choices in the form's list."]
+    except (EOFError, ValueError) as e:  # a required answer was missing or unreadable
+        msg = str(e)
+        if msg.startswith("missing: "):
+            return 1, None, [f"{msg[len('missing: '):]} is missing."]
+        if "float" in msg:  # parse_time
+            return 1, None, ["When it appears should look like 25:40 or 1:02:03 (hours:minutes:seconds)."]
+        return 1, None, [f"Couldn't read it: {msg}"]
     lines = buf.getvalue().splitlines()
     path = next((x[len("Wrote "):] for x in lines if x.startswith("Wrote ")), None)
     return code, path, [x.strip()[2:] for x in lines if x.strip().startswith("✗")]
@@ -56,8 +63,11 @@ def _run(args: list[str]) -> tuple[int, str | None, list[str]]:
 def _common(f: dict[str, str], issue: dict) -> tuple[list[str], str | None]:
     """The answers every note in the issue shares (title, episode, author). Returns (args, problem)."""
     imdb = f.get("imdb", "").strip()
-    if not re.fullmatch(r"tt\d{7,9}", imdb):
-        return [], "The IMDb ID should look like tt0111161."
+    if not re.fullmatch(r"tt\d{7,9}|tmdb-\d{1,12}|tvdb-\d{1,12}", imdb):
+        return [], ("The IMDb ID should look like tt0111161 (from the film's IMDb address). A title with no IMDb page "
+                    "can use its TMDB number as tmdb-550, or a show its TVDB number as tvdb-81189.")
+    if imdb.startswith("tvdb-") and not re.match(r"(?i)s(\d+)\s*e(\d+)", f.get("episode", "").strip()):
+        return [], "A tvdb- ID is for TV shows: also fill in the season and episode, like S01E02."
     args = [imdb, "--author", issue["user"]["login"]]
     ep = re.match(r"(?i)s(\d+)\s*e(\d+)", f.get("episode", "").strip())
     if ep:
@@ -153,7 +163,10 @@ def _notes_json(raw: str):
     m = re.search(r"```(?:json)?\s*\n(.*?)```", raw, re.S)  # pasted with a chat's code block around it
     if m:
         raw = m.group(1)
-    data = json.loads(raw)
+    try:
+        data = json.loads(raw)
+    except RecursionError as e:
+        raise ValueError("nested too deeply") from e
     if isinstance(data, dict):
         data = data.get("notes")
     if not isinstance(data, list) or not data:
@@ -211,7 +224,12 @@ def main(event_path: str) -> int:
     event = json.loads(Path(event_path).read_text(encoding="utf-8"))
     issue = event["issue"]
     f = parse_form(issue.get("body") or "")
-    result = several(f, issue) if "notes" in f else one(f, issue)
+    try:
+        result = several(f, issue) if "notes" in f else one(f, issue)
+    except Exception as e:  # never leave the contributor without an answer
+        result = {"ok": False, "paths": [], "count": 0, "problems": [
+            f"Something in this issue couldn't be read ({type(e).__name__}). Check each answer against the form's "
+            "examples and edit the issue; a maintainer will look if it keeps happening."]}
     print(json.dumps(result, ensure_ascii=False))
     return 0 if result["ok"] else 1
 
