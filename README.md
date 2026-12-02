@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/readme/header-dark.png">
+  <img alt="Factrack: the story behind every scene" src="brand/readme/header-light.png">
+</picture>
+
 # Factrack
 
 **An open standard for timed, sourced trivia** ([spec](SPEC.md) · [conformance tests](tests/vectors/README.md) · [governance](GOVERNANCE.md))
@@ -221,3 +226,7 @@ as long as they credit Factrack and share changes alike ([`tracks/LICENSE.md`](t
 libraries and tools are MIT.
 
 Factrack is meant to outlive its developers: see [If development stops](docs/IF-DEVELOPMENT-STOPS.md).
+
+## Logo and brand
+
+Logos, app icons (Apple TV, iPhone, web), colours for light and dark mode, and type are in [`brand/`](brand/README.md).
