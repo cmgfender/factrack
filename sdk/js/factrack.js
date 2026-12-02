@@ -66,12 +66,13 @@ const clone = o => JSON.parse(JSON.stringify(o));
 // ------------------------------------------------------------ where things live
 
 const KEY = /^(tt\d{1,12}|tmdb-\d{1,12})$/;
+const SHOW_KEY = /^(tt\d{1,12}|tmdb-\d{1,12}|tvdb-\d{1,12})$/;  // SPEC 2: a show may also go by its TVDB id
 const wholeNumber = v => Number.isInteger(v) && v >= 0;
 
 /** movies/tt0111161, or tv/tt0903747/s01e02. Throws for an id that isn't an IMDb id (tt…) or tmdb-{id}, or a
  *  season without an episode (or the other way round). */
 export function titlePath(imdb, { season, episode } = {}) {
-  if (typeof imdb !== "string" || !KEY.test(imdb)) {
+  if (typeof imdb !== "string" || !(season != null || episode != null ? SHOW_KEY : KEY).test(imdb)) {
     throw new Error(`not a title id: ${JSON.stringify(imdb)} (expected an IMDb id like tt0111161, or tmdb-123)`);
   }
   if ((season == null) !== (episode == null)) throw new Error("give both season and episode for an episode, or neither for a movie");

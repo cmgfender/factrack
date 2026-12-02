@@ -23,6 +23,9 @@ test("title paths only accept real ids", () => {
     ["tt1", { season: -1, episode: 2 }], ["tt1", { season: "1", episode: 2 }]]) assert.throws(() => titlePath(id, o));
   assert.equal(titlePath("tmdb-42"), "movies/tmdb-42");
   assert.equal(titlePath("tt0903747", { season: 1, episode: 2 }), "tv/tt0903747/s01e02");
+  assert.equal(titlePath("tvdb-81189", { season: 0, episode: 1 }), "tv/tvdb-81189/s00e01");
+  assert.equal(titlePath("tt0903747", { season: 1, episode: 100 }), "tv/tt0903747/s01e100");
+  assert.throws(() => titlePath("tvdb-81189"));
 });
 
 test("odd subtitle input parses to cues or nothing", () => {

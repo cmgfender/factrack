@@ -22,6 +22,8 @@ void main() {
     expect(() => titlePath('tt1', season: -1, episode: 2), throwsArgumentError);
     expect(titlePath('tmdb-42'), 'movies/tmdb-42');
     expect(titlePath('tt0903747', season: 1, episode: 2), 'tv/tt0903747/s01e02');
+    expect(titlePath('tvdb-81189', season: 0, episode: 1), 'tv/tvdb-81189/s00e01');
+    expect(() => titlePath('tvdb-81189'), throwsArgumentError);
   });
 
   test('odd subtitle input parses to cues or nothing', () {

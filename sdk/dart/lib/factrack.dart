@@ -65,11 +65,12 @@ Json _clone(Json o) => jsonDecode(jsonEncode(o)) as Json;
 // ------------------------------------------------------------ where things live
 
 final _key = RegExp(r'^(tt\d{1,12}|tmdb-\d{1,12})$');
+final _showKey = RegExp(r'^(tt\d{1,12}|tmdb-\d{1,12}|tvdb-\d{1,12})$'); // SPEC 2: a show may also go by its TVDB id
 
 /// movies/tt0111161, or tv/tt0903747/s01e02. Throws [ArgumentError] for an id that isn't an IMDb id (tt…) or
 /// tmdb-{id}, or a season without an episode (or the other way round).
 String titlePath(String imdb, {int? season, int? episode}) {
-  if (!_key.hasMatch(imdb)) {
+  if (!(season != null || episode != null ? _showKey : _key).hasMatch(imdb)) {
     throw ArgumentError('not a title id: "$imdb" (expected an IMDb id like tt0111161, or tmdb-123)');
   }
   if ((season == null) != (episode == null)) {

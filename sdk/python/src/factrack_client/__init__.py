@@ -57,12 +57,13 @@ TITLE_FIELDS = ("title", "ids", "episode", "reference", "license")
 
 
 _KEY = re.compile(r"(tt\d{1,12}|tmdb-\d{1,12})")
+_SHOW_KEY = re.compile(r"(tt\d{1,12}|tmdb-\d{1,12}|tvdb-\d{1,12})")  # SPEC 2: a show may also go by its TVDB id
 
 
 def title_path(imdb: str, season: int | None = None, episode: int | None = None) -> str:
     """movies/tt0111161, or tv/tt0903747/s01e02. Raises ValueError for an id that isn't an IMDb id (tt…) or
-    tmdb-{id}, or a season without an episode (or the other way round)."""
-    if not isinstance(imdb, str) or not _KEY.fullmatch(imdb):
+    tmdb-{id} (a show may also be tvdb-{id}), or a season without an episode (or the other way round)."""
+    if not isinstance(imdb, str) or not (_SHOW_KEY if season is not None or episode is not None else _KEY).fullmatch(imdb):
         raise ValueError(f"not a title id: {imdb!r} (expected an IMDb id like tt0111161, or tmdb-123)")
     if (season is None) != (episode is None):
         raise ValueError("give both season and episode for an episode, or neither for a movie")

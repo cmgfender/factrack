@@ -37,6 +37,10 @@ def test_title_paths():
     assert fk.title_path("tt0111161") == "movies/tt0111161"
     assert fk.title_path("tmdb-42") == "movies/tmdb-42"
     assert fk.title_path("tt0903747", 1, 2) == "tv/tt0903747/s01e02"
+    assert fk.title_path("tvdb-81189", 0, 1) == "tv/tvdb-81189/s00e01"  # a show by its TVDB id; specials are season 0
+    assert fk.title_path("tt0903747", 1, 100) == "tv/tt0903747/s01e100"
+    with pytest.raises(ValueError):
+        fk.title_path("tvdb-81189")  # TVDB ids name shows, not movies
 
 
 @pytest.mark.parametrize("text", [None, b"1\n00:00:01,000 --> 00:00:02,000\nA\n", "", "WEBVTT\n", "\x00 -->"])
