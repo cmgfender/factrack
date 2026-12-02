@@ -64,8 +64,19 @@ Json _clone(Json o) => jsonDecode(jsonEncode(o)) as Json;
 
 // ------------------------------------------------------------ where things live
 
+final _key = RegExp(r'^(tt\d{1,12}|tmdb-\d{1,12})$');
+
+/// movies/tt0111161, or tv/tt0903747/s01e02. Throws [ArgumentError] for an id that isn't an IMDb id (tt…) or
+/// tmdb-{id}, or a season without an episode (or the other way round).
 String titlePath(String imdb, {int? season, int? episode}) {
+  if (!_key.hasMatch(imdb)) {
+    throw ArgumentError('not a title id: "$imdb" (expected an IMDb id like tt0111161, or tmdb-123)');
+  }
+  if ((season == null) != (episode == null)) {
+    throw ArgumentError('give both season and episode for an episode, or neither for a movie');
+  }
   if (season != null && episode != null) {
+    if (season < 0 || episode < 0) throw ArgumentError('season and episode must be 0 or more');
     return 'tv/$imdb/s${season.toString().padLeft(2, '0')}e${episode.toString().padLeft(2, '0')}';
   }
   return 'movies/$imdb';
@@ -346,11 +357,17 @@ List<String> languages(Json bundle) {
   return langs.toList()..sort(_cmpStr);
 }
 
-/// Notes on screen at [ms] (zero or one in a compiled track).
-List<Json> notesAt(Json track, int ms) => [
-      for (final n in (track['notes'] as List).cast<Json>())
-        if ((n['start_ms'] as int) <= ms && ms < (n['start_ms'] as int) + (n['duration_ms'] as int)) n
-    ];
+/// Notes on screen at [ms] (zero or one in a compiled track). A title nobody has written notes for (null) has
+/// none, so a player can call this on every tick without checking first.
+List<Json> notesAt(Json? track, int ms) {
+  final notes = track?['notes'];
+  if (notes is! List) return [];
+  return [
+    for (final n in notes)
+      if (usable(n) && (n['start_ms'] as int) <= ms && ms < (n['start_ms'] as int) + (n['duration_ms'] as int))
+        (n as Map).cast<String, dynamic>()
+  ];
+}
 
 // ------------------------------------------------------------ matching dialogue lines
 
@@ -689,6 +706,34 @@ int _tsShift(String header, int zero) {
   return 0;
 }
 
+bool _isTiming(String l) {
+  final i = l.indexOf('-->');
+  return i >= 0 && _time.hasMatch(l.substring(0, i)) && _time.hasMatch(l.substring(i + 3));
+}
+
+/// Each block's non-empty lines; a block holding a second timing line (a file missing the blank line between two
+/// cues) is cut there, and a cue number on the line before it goes with the new cue (SPEC 6.1).
+List<List<String>> _pieces(List<String> blocks) {
+  final out = <List<String>>[];
+  final number = RegExp(r'^\d+$');
+  for (final block in blocks) {
+    var cur = <String>[];
+    var seen = false;
+    for (final l in block.split(RegExp(r'\r?\n'))) {
+      if (_trim(l).isEmpty) continue;
+      if (seen && _isTiming(l)) {
+        final next = cur.length > 1 && number.hasMatch(_trim(cur.last)) ? [cur.removeLast()] : <String>[];
+        out.add(cur);
+        cur = next;
+      }
+      seen = seen || _isTiming(l);
+      cur.add(l);
+    }
+    out.add(cur);
+  }
+  return out;
+}
+
 /// A copy's dialogue subtitles, SubRip or WebVTT, tags removed. An HLS WebVTT segment's X-TIMESTAMP-MAP header
 /// is applied, taking [tsZero] as the MPEG-TS time of the copy's start (SPEC 6.1).
 List<Cue> parseSrt(String text, {int tsZero = defaultTsZero}) {
@@ -697,8 +742,7 @@ List<Cue> parseSrt(String text, {int tsZero = defaultTsZero}) {
   final vtt = t0.startsWith('WEBVTT');
   final blocks = _trim(t0).split(RegExp(r'\r?\n\s*\r?\n'));
   final shift = vtt ? _tsShift(blocks[0], tsZero) : 0;
-  for (final block in blocks) {
-    final lines = block.split(RegExp(r'\r?\n')).where((l) => _trim(l).isNotEmpty).toList();
+  for (final lines in _pieces(blocks)) {
     final t = lines.indexWhere((l) => l.contains('-->'));
     if (t < 0) continue;
     final i = lines[t].indexOf('-->');
@@ -792,7 +836,8 @@ List<List<String>> pages(String text) {
 }
 
 List<List<dynamic>> _notePages(Json track, String prefix) {
-  final notes = (track['notes'] as List? ?? []).cast<Json>().toList()
+  final raw = track['notes'];
+  final notes = [for (final n in raw is List ? raw : const []) if (usable(n)) (n as Map).cast<String, dynamic>()]
     ..sort((a, b) {
       final d = (a['start_ms'] as int) - (b['start_ms'] as int);
       return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
@@ -874,7 +919,7 @@ String toCombinedSrt(Json track, List<Cue> dialogue, {String prefix = defaultPre
 
 /// Feed it the playback position; it calls [onChange] when the note on screen changes (null = none).
 class NoteTimeline {
-  final Json track;
+  final Json? track;
   final void Function(Json? note) onChange;
   Json? current;
   NoteTimeline(this.track, this.onChange);

@@ -65,8 +65,18 @@ const clone = o => JSON.parse(JSON.stringify(o));
 
 // ------------------------------------------------------------ where things live
 
+const KEY = /^(tt\d{1,12}|tmdb-\d{1,12})$/;
+const wholeNumber = v => Number.isInteger(v) && v >= 0;
+
+/** movies/tt0111161, or tv/tt0903747/s01e02. Throws for an id that isn't an IMDb id (tt…) or tmdb-{id}, or a
+ *  season without an episode (or the other way round). */
 export function titlePath(imdb, { season, episode } = {}) {
-  if (season != null && episode != null) {
+  if (typeof imdb !== "string" || !KEY.test(imdb)) {
+    throw new Error(`not a title id: ${JSON.stringify(imdb)} (expected an IMDb id like tt0111161, or tmdb-123)`);
+  }
+  if ((season == null) !== (episode == null)) throw new Error("give both season and episode for an episode, or neither for a movie");
+  if (season != null) {
+    if (!wholeNumber(season) || !wholeNumber(episode)) throw new Error("season and episode must be whole numbers, 0 or more");
     return `tv/${imdb}/s${String(season).padStart(2, "0")}e${String(episode).padStart(2, "0")}`;
   }
   return `movies/${imdb}`;
@@ -231,9 +241,11 @@ export function languages(bundle) {
   return [...langs].sort(cmpStr);
 }
 
-/** Notes on screen at `ms` (zero or one in a compiled track). */
+/** Notes on screen at `ms` (zero or one in a compiled track). A title nobody has written notes for (null) has
+ *  none, so a player can call this on every tick without checking first. */
 export function notesAt(track, ms) {
-  return track.notes.filter(n => n.start_ms <= ms && ms < n.start_ms + n.duration_ms);
+  if (!track || !Array.isArray(track.notes) || typeof ms !== "number" || Number.isNaN(ms)) return [];
+  return track.notes.filter(n => usable(n) && n.start_ms <= ms && ms < n.start_ms + n.duration_ms);
 }
 
 // ------------------------------------------------------------ matching dialogue lines
@@ -316,9 +328,12 @@ function anchors(note) {
  * Returns { track, stats }. Notes whose scene may be missing from this copy are hidden, never shown on the
  * wrong scene. The input is not modified.
  */
+const cueOk = c => !!c && typeof c === "object" && typeof c.text === "string" && isInt(c.start_ms, 0) && isInt(c.end_ms, 0);
+
 export function sync(track, cues) {
   const out = clone(track);
   const notes = out.notes.slice().sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
+  cues = (cues || []).filter(cueOk);  // null, or cues that aren't cues, fit nothing
   const groups = candidates(cues);
   const found = new Map();
   const absent = new Set();  // notes with near lines, none of which this copy has: their scene was cut
@@ -477,14 +492,40 @@ function tsShift(header, tsZero) {
 /** A copy's dialogue subtitles, SubRip or WebVTT, as [{start_ms, end_ms, text, lines}], tags removed.
  *  An HLS WebVTT segment's X-TIMESTAMP-MAP header is applied, taking `tsZero` as the MPEG-TS time of the copy's
  *  start (SPEC 6.1). */
+const isTiming = l => {
+  const i = l.indexOf("-->");
+  return i >= 0 && TIME.test(l.slice(0, i)) && TIME.test(l.slice(i + 3));
+};
+
+/** Each block's non-empty lines; a block holding a second timing line (a file missing the blank line between two
+ *  cues) is cut there, and a cue number on the line before it goes with the new cue (SPEC 6.1). */
+function pieces(blocks) {
+  const out = [];
+  for (const block of blocks) {
+    let cur = [], seen = false;
+    for (const l of block.split(/\r?\n/)) {
+      if (!l.trim()) continue;
+      if (seen && isTiming(l)) {
+        const next = cur.length > 1 && /^\d+$/.test(cur[cur.length - 1].trim()) ? [cur.pop()] : [];
+        out.push(cur);
+        cur = next;
+      }
+      seen = seen || isTiming(l);
+      cur.push(l);
+    }
+    out.push(cur);
+  }
+  return out;
+}
+
 export function parseSrt(text, { tsZero = TS_ZERO } = {}) {
   const cues = [];
+  if (typeof text !== "string") return cues;
   text = text.replace(/^﻿/, "");
   const vtt = text.startsWith("WEBVTT");
   const blocks = text.trim().split(/\r?\n\s*\r?\n/);
   const shift = vtt ? tsShift(blocks[0], tsZero) : 0;
-  for (const block of blocks) {
-    const lines = block.split(/\r?\n/).filter(l => l.trim());
+  for (const lines of pieces(blocks)) {
     const t = lines.findIndex(l => l.includes("-->"));
     if (t < 0) continue;
     const i = lines[t].indexOf("-->");
@@ -581,7 +622,7 @@ function splitDuration(start, duration, pageList) {
 
 function notePages(track, prefix) {
   const out = [];
-  const notes = (track.notes || []).slice().sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
+  const notes = ((track && Array.isArray(track.notes) && track.notes) || []).filter(usable).sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
   for (const note of notes) {
     const body = plain(clean(note.text));
     const text = prefix.trim() ? clean(prefix + body) : body;
