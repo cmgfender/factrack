@@ -1,0 +1,35 @@
+/* Factrack brand tokens. Generated from tokens.json; keep both in step. */
+:root {
+  --ft-signal: #ff4a2b;
+  --ft-signal-light: #ff7a3d;
+  --ft-signal-text: #d63a1c;   /* accent text and buttons on light (white label 4.7:1) */
+  --ft-signal-bright: #ff6a4d; /* accent on dark (ink label 6.6:1) */
+  --ft-ink: #16110f;
+  --ft-white: #ffffff;
+  --ft-blush: #ffd9cc;
+  --ft-gradient: linear-gradient(135deg, var(--ft-signal-light), var(--ft-signal));
+  --ft-font-display: Manrope, Inter, system-ui, sans-serif;
+  --ft-font-text: Inter, system-ui, sans-serif;
+}
+
+/* Light and dark themes. Brand fills stay the same; surfaces and accent text switch. */
+:root, [data-theme="light"] {
+  --ft-bg: #ffffff; --ft-surface: #faf7f6; --ft-surface-2: #f3eeec; --ft-line: #e8e1de;
+  --ft-text: #16110f; --ft-muted: #6b5f5a;
+  --ft-accent: #d63a1c; --ft-accent-ink: #ffffff;
+  --ft-note-card: #ffffff; --ft-note-text: #16110f; --ft-note-label: #d63a1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ft-bg: #0d0b0a; --ft-surface: #16110f; --ft-surface-2: #211a17; --ft-line: #332824;
+    --ft-text: #f5f0ee; --ft-muted: #b8aca7;
+    --ft-accent: #ff6a4d; --ft-accent-ink: #16110f;
+    --ft-note-card: #16110f; --ft-note-text: #f5f0ee; --ft-note-label: #ff6a4d;
+  }
+}
+[data-theme="dark"] {
+  --ft-bg: #0d0b0a; --ft-surface: #16110f; --ft-surface-2: #211a17; --ft-line: #332824;
+  --ft-text: #f5f0ee; --ft-muted: #b8aca7;
+  --ft-accent: #ff6a4d; --ft-accent-ink: #16110f;
+  --ft-note-card: #16110f; --ft-note-text: #f5f0ee; --ft-note-label: #ff6a4d;
+}
