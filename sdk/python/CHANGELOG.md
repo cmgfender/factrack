@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.1
 
 - A title with no notes no longer crashes a player: showing notes, the timeline and SubRip/WebVTT output treat a
   missing track (or broken notes in one) as nothing to show.

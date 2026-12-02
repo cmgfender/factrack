@@ -3,7 +3,7 @@
 **An open standard for timed, sourced trivia** ([spec](SPEC.md) · [conformance tests](tests/vectors/README.md) · [governance](GOVERNANCE.md))
 
 Open, community-made trivia for movies and TV: short, sourced notes that pop up at the right moment while you watch,
-like AMC's Story Notes or Pop-Up Video. Every note carries its proof. Any app can show them, in as little or as much
+like a friend who knows the film leaning over at just the right moment. Every note carries its proof. Any app can show them, in as little or as much
 detail as its viewers want.
 
 ## Quick start: notes in your player in 5 minutes
@@ -35,7 +35,8 @@ Try both now:
   e.g. `python3 -m http.server`, and open `/examples/web/`). Pick a video, and notes pop up in the corner. It has a box
   for a factrack-server address and one for the video's subtitles, which lines notes up with that exact copy.
 
-Python and Dart work the same way ([below](#2-a-library-let-viewers-choose-and-fit-notes-to-their-exact-copy)).
+Python and Dart work the same way: `python examples/quickstart.py`, or `dart run example/quickstart.dart` in
+`sdk/dart` ([more below](#2-a-library-let-viewers-choose-and-fit-notes-to-their-exact-copy)).
 Everything else in this section is optional.
 
 ## Show Factrack in your app
