@@ -21,6 +21,9 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import validate  # noqa: E402
+
 
 def _at(ms: int) -> str:
     s = ms // 1000
@@ -60,6 +63,9 @@ def review(d: Path, show_all: bool) -> int:
         for s in n.get("sources") or []:
             print(f"   Proof:  “{s.get('quote')}”")
             print(f"           {s.get('name')}  {s.get('url')}")
+        if validate.only_trivia_sites(n.get("sources")):
+            print(f"   ✗ Can't be reviewed: {validate.TRIVIA_PROOF}.\n")
+            continue
         ans = input("   Supported? [y/n/q] ").strip().lower()
         if ans == "q":
             break

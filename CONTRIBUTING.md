@@ -40,6 +40,8 @@ don't allow that: their trivia text belongs to them.
 - **The proof quote is published with your note**, so apps can show it. Quote a source that allows it: Wikipedia is
   best, then interviews, articles and books, quoted briefly. Don't quote IMDb or other trivia sites. You can still use
   them to find a fact, then quote the source they cite (IMDb trivia often names one).
+  The checks refuse a note whose only proof links to IMDb or another trivia site, and such a note can't be
+  marked reviewed.
 - **Keep proof quotes short.** Quote only the sentence or two that proves the fact (400 characters at most), never
   whole paragraphs, especially from news sites and reviews.
 - **No bulk imports.** Don't add notes for a whole film from one trivia page. One person, one fact, one note.
