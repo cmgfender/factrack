@@ -9,9 +9,13 @@ Review: for each note it shows the text, the line it's attached to, the proof qu
 the quote, and answer: y = the quote supports everything the note says (marks it reviewed), n = skip, q = stop.
 Optionally paste a permanent link (Wikipedia: "Permanent link" in the Tools menu) to pin the proof.
 
-Rank: lists the reviewed notes, numbered, with the current master first. Type the numbers of the notes for the
-master, best first (e.g. 4 1 7). Light, Medium and Heavy all take notes from the top of this list, spaced out, so
-put the most surprising, scene-specific notes first. --order id1,id2,... sets it without asking.
+Each note shows what tools/score.py found: ✗ a number or date its proof doesn't contain (fix it, or answer n),
+? something worth checking. Notes come most promising first.
+
+Rank: lists the reviewed notes, numbered, with the current master first, then a suggested master (your order kept,
+new notes slotted in by score, flagged notes left out). Type the numbers of the notes for the master, best first
+(e.g. 4 1 7), or s to take the suggestion. Light, Medium and Heavy all take notes from the top of this list, spaced
+out, so put the most surprising, scene-specific notes first. --order id1,id2,... sets it without asking.
 """
 
 from __future__ import annotations
@@ -20,6 +24,9 @@ import argparse
 import json
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import score as scorer  # noqa: E402
 
 
 def _at(ms: int) -> str:
@@ -51,6 +58,13 @@ def review(d: Path, show_all: bool) -> int:
     files = sorted((d / "notes").glob("*.json"))
     notes = [(p, n) for p in files if (n := _load(p)) is not None]
     todo = [(p, n) for p, n in notes if show_all or n.get("reviewed") is not True]
+    try:
+        a = scorer.analyse(d)
+    except Exception:  # the hints are a help; review works without them
+        a = None
+    if a:
+        first = {i: k for k, i in enumerate(a["queue"])}
+        todo.sort(key=lambda pn: first.get(pn[1].get("id"), len(first)))
     print(f"{len(todo)} of {len(files)} notes to review.\n")
     done = 0
     for p, n in todo:
@@ -60,6 +74,12 @@ def review(d: Path, show_all: bool) -> int:
         for s in n.get("sources") or []:
             print(f"   Proof:  “{s.get('quote')}”")
             print(f"           {s.get('name')}  {s.get('url')}")
+        i = n.get("id")
+        if a and i in a["fix"]:
+            for f in a["fix"][i]:
+                print(f"   ✗ {f}. Fix the note or its quote first, or answer n.")
+            for f in a["check"][i]:
+                print(f"   ? {f}")
         ans = input("   Supported? [y/n/q] ").strip().lower()
         if ans == "q":
             break
@@ -103,9 +123,26 @@ def rank(d: Path, order: str | None) -> int:
         for k, i in enumerate(listed, 1):
             n = reviewed[i]
             print(f"{k:>3}. {'★' if i in current else ' '} {_at(int(n.get('start_ms') or 0))}  {n.get('text')}")
-        print("\nType the numbers for the master, best first (e.g. 4 1 7). Enter keeps it as it is.")
+        try:
+            a = scorer.analyse(d)
+        except Exception:
+            a = None
+        suggested = a["suggested"] if a else []
+        if a and suggested != current:
+            print("\nSuggested (your order kept, new notes slotted in by score, flagged notes left out):")
+            print("   " + " ".join(str(listed.index(i) + 1) for i in suggested if i in listed))
+            for i in a["dropped"]:
+                print(f"   leaves out {i}: " + "; ".join(a["fix"][i] + a["check"][i]))
+            counts = ", ".join(f"{lv.capitalize()} {len(ids)}" for lv, ids in a["preview"].items())
+            print(f"   viewers would see {counts} notes")
+        print("\nType the numbers for the master, best first (e.g. 4 1 7)" +
+              (", or s to take the suggestion" if a and suggested != current else "") + ". Enter keeps it as it is.")
         while True:
-            ans = input("Master: ").replace(",", " ").split()
+            raw = input("Master: ").strip()
+            if raw.lower() == "s" and a and suggested != current:
+                chosen = list(suggested)
+                break
+            ans = raw.replace(",", " ").split()
             if not ans:
                 print("Unchanged.")
                 return 0

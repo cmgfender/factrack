@@ -18,6 +18,8 @@ jobs:
       - run: pip install jsonschema pytest pyyaml
       - name: Validate every title and note
         run: python tools/validate.py
+      - name: Ranking hints (notes whose proof doesn't hold a number they state; never fails the check)
+        run: python tools/score.py --all --markdown | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Python library matches the spec
         run: pytest -q tests
       - name: Python package builds
