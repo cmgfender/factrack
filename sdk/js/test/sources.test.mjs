@@ -71,3 +71,18 @@ test("fetchTrack with cues comes back fitted, and a session fits as dialogue arr
   assert.equal((await s.change({ level: "heavy" })).fitted, true);
   assert.deepEqual(seen, [`${DIST}/movies/tt1/official-light.en.json`, `${DIST}/movies/tt1/official-heavy.en.json`]);
 });
+
+test("files too big to be real are refused, read no further than 16 MB (SPEC 12)", async () => {
+  const { MAX_FILE_BYTES, MAX_NOTES } = await import("../factrack.js");
+  let pulled = 0;
+  const endless = () => new Response(new ReadableStream({
+    pull(c) { pulled += 1 << 20; c.enqueue(new Uint8Array(1 << 20)); },
+  }));
+  await assert.rejects(fetchBundle("tt1", { fetch: async () => endless() }), /16 MB/);
+  assert.ok(pulled <= MAX_FILE_BYTES + (2 << 20), `read ${pulled} bytes`);
+  const many = JSON.stringify({ notes: Array(MAX_NOTES + 1).fill({}) });
+  await assert.rejects(fetchBundle("tt1", { fetch: async () => new Response(many) }), /10000 notes/);
+  const said = new Response("{}", { headers: { "content-length": String(MAX_FILE_BYTES + 1) } });
+  await assert.rejects(fetchBundle("tt1", { fetch: async () => said }), /16 MB/);
+  assert.deepEqual(await fetchBundle("tt1", { fetch: async () => new Response('{"notes":[]}') }), { notes: [] });
+});

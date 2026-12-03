@@ -14,8 +14,10 @@
 /// ```
 library factrack;
 
+import 'dart:async' show TimeoutException;
 import 'dart:convert';
 import 'dart:math' show max;
+import 'dart:typed_data' show BytesBuilder;
 
 import 'package:http/http.dart' as http;
 
@@ -83,22 +85,50 @@ String titlePath(String imdb, {int? season, int? episode}) {
   return 'movies/$imdb';
 }
 
+/// SPEC 12: files over 16 MB, and bundles of more than 10,000 notes, are refused.
+const maxFileBytes = 16 * 1024 * 1024, maxNotes = 10000;
+
 Future<dynamic> _getJson(String url, http.Client? client) async {
   final c = client ?? http.Client();
   try {
-    final http.Response r;
+    final http.StreamedResponse r;
     try {  // a server that never answers mustn't hang the player
-      r = await c.get(Uri.parse(url)).timeout(const Duration(seconds: 20));
+      r = await c.send(http.Request('GET', Uri.parse(url))).timeout(const Duration(seconds: 20));
     } catch (e) {
       throw Exception("Factrack: couldn't reach $url ($e)");
     }
-    if (r.statusCode == 404) return null;
-    if (r.statusCode != 200) throw Exception('Factrack: $url answered ${r.statusCode}');
+    if (r.statusCode == 404) {
+      r.stream.listen(null).cancel();
+      return null;
+    }
+    if (r.statusCode != 200) {
+      r.stream.listen(null).cancel();
+      throw Exception('Factrack: $url answered ${r.statusCode}');
+    }
+    final tooBig = Exception('Factrack: $url is larger than 16 MB, so it was refused');
+    if ((r.contentLength ?? 0) > maxFileBytes) {
+      r.stream.listen(null).cancel();
+      throw tooBig;
+    }
+    final bytes = BytesBuilder(copy: false);
+    try {  // read at most 16 MB: a hostile repository can't fill the memory
+      await for (final chunk in r.stream.timeout(const Duration(seconds: 20))) {
+        bytes.add(chunk);
+        if (bytes.length > maxFileBytes) throw tooBig;
+      }
+    } on TimeoutException catch (e) {
+      throw Exception("Factrack: couldn't reach $url ($e)");
+    }
+    final Object? data;
     try {
-      return jsonDecode(utf8.decode(r.bodyBytes));
+      data = jsonDecode(utf8.decode(bytes.takeBytes()));
     } on FormatException {
       throw Exception("Factrack: $url didn't send Factrack data (is the address right?)");
     }
+    if (data is Map && data['notes'] is List && (data['notes'] as List).length > maxNotes) {
+      throw Exception('Factrack: $url has more than $maxNotes notes, so it was refused');
+    }
+    return data;
   } finally {
     if (client == null) c.close();
   }

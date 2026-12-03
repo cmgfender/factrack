@@ -83,6 +83,9 @@ export function titlePath(imdb, { season, episode } = {}) {
   return `movies/${imdb}`;
 }
 
+/** SPEC 12: files over 16 MB, and bundles of more than 10,000 notes, are refused. */
+export const MAX_FILE_BYTES = 16 * 1024 * 1024, MAX_NOTES = 10000;
+
 async function getJson(url, fetchImpl = globalThis.fetch) {
   let r;
   try {  // a server that never answers mustn't hang the player: give up after 20 s
@@ -93,11 +96,36 @@ async function getJson(url, fetchImpl = globalThis.fetch) {
   }
   if (r.status === 404) return null;
   if (!r.ok) throw new Error(`Factrack: ${url} answered ${r.status}`);
+  const tooBig = () => new Error(`Factrack: ${url} is larger than 16 MB, so it was refused`);
+  if (Number(r.headers?.get?.("content-length")) > MAX_FILE_BYTES) throw tooBig();
+  let text;
+  if (r.body && typeof r.body.getReader === "function") {  // read at most 16 MB: a hostile repository can't fill the memory
+    const reader = r.body.getReader(), parts = [];
+    let size = 0;
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.byteLength;
+      if (size > MAX_FILE_BYTES) { reader.cancel().catch(() => {}); throw tooBig(); }
+      parts.push(value);
+    }
+    const all = new Uint8Array(size);
+    let at = 0;
+    for (const p of parts) { all.set(p, at); at += p.byteLength; }
+    text = new TextDecoder().decode(all);
+  } else if (typeof r.text === "function") {
+    text = await r.text();
+    if (text.length > MAX_FILE_BYTES) throw tooBig();
+  }
+  let data;
   try {
-    return await r.json();
+    data = text === undefined ? await r.json() : JSON.parse(text);  // a fetch stand-in may offer only json()
   } catch {
     throw new Error(`Factrack: ${url} didn't send Factrack data (is the address right?)`);
   }
+  if (data && Array.isArray(data.notes) && data.notes.length > MAX_NOTES)
+    throw new Error(`Factrack: ${url} has more than ${MAX_NOTES} notes, so it was refused`);
+  return data;
 }
 
 /** Every title with notes, its languages and how many notes each level shows. */
