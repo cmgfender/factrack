@@ -133,6 +133,54 @@ def drift_case():
     return track, srt(lines)
 
 
+def wrong_scene_cases():
+    """A note found on the wrong scene must not be shown there (SPEC 6.3). Modelled on a real miss: The Office,
+    "Christmas Party", on a second subtitle release. Its neighbours drift ~2 s apart, as releases do."""
+    party = [(100, "Let's get this party started, people."), (200, "Secret Santa is a time-honored tradition."),
+             (300, "I wanted the teapot more than anything."), (476, "Whoa. Video iPod."),
+             (520, "Who has the iPod right now?"), (600, "Merry Christmas, everybody, and drive safe.")]
+    drift = {100: 600, 200: 1800, 300: -1015, 520: 1206, 600: 2000}
+
+    def case(m_anchor, copy_extra, last_wrong=False):
+        notes = []
+        for k, (t, text) in enumerate(party):
+            a = {"text": text, "cue_start_ms": t * 1000}
+            if t == 476:
+                a = m_anchor
+            notes.append(note(f"o{k}", t, f"Party note {k}", anchor=a))
+        track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=700_000), "all", "heavy")
+        lines = [(t * 1000 + drift[t], t * 1000 + drift[t] + 3000, text) for t, text in party if t in drift]
+        lines += [(476_000 + 1000, 476_000 + 3500, "A video iPod.")]  # the note's own line, worded differently
+        lines += copy_extra
+        return track, srt(sorted(lines))
+
+    # 10: the note's line is worded differently in this copy, so the fitter falls back to its near lines. A
+    # one-word one ("No!") would match the only "No." for 15 minutes around, 210 s early: near lines that short
+    # are never tried, and every line the note has is missing here, so its scene counts as cut.
+    short_near = case({"text": "Whoa. Video iPod.", "cue_start_ms": 476000,
+                       "near": [{"text": "Ryan.", "cue_start_ms": 469000}, {"text": "No!", "cue_start_ms": 470000},
+                                {"text": "Ho ho, wow, geez.", "cue_start_ms": 478000}]},
+                      [(260_465, 261_500, "No.")])
+    # 11: a longer line found once, 210 s early. Its neighbours differ by 2.2 s, more than AGREE but nothing next to
+    # 210 s: the match is still wrong.
+    drifting = case({"text": "Okay, who brought the eggnog?", "cue_start_ms": 476000},
+                    [(266_000, 268_000, "Okay, who brought the eggnog?")])
+    # 12: the last note, with neighbours on one side only. Its own line is worded differently here, and its near
+    # line is found once, 200 s early. A near line found at either end is checked against the two matches next to
+    # it; every other match agrees, so the note borrows their shift and is shown on its own scene.
+    ending = [(40, "The ferry's late again."), (80, "Bring the lamp oil up."), (120, "Who left the door open?"),
+              (160, "We should have left yesterday.")]
+    notes = [note(f"e{k}", t, f"Ending note {k}", anchor={"text": text, "cue_start_ms": t * 1000})
+             for k, (t, text) in enumerate(ending)]
+    notes[-1]["anchor"]["near"] = [{"text": "Pack the boat before dark.", "cue_start_ms": 157_000}]
+    end_track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=200_000), "all", "heavy")
+    end_lines = [((t + 30) * 1000, (t + 30) * 1000 + 3000, text) for t, text in ending[:3]]
+    end_lines += [(5_000, 7_000, "Pack the boat before dark."),  # said once, at the very start
+                  (187_000, 189_500, "Get the boat packed."), (190_000, 192_500, "We ought to have gone yesterday.")]
+    return {"10-short-near-line": short_near, "11-wrong-line-drifting-neighbours": drifting,
+            "12-wrong-line-at-the-end": (end_track, srt(sorted(end_lines)))}
+
+
 def option_cases():
     notes = [note("p", 60, category="production", spoiler=True), note("c", 400, category="continuity"),
              note("m", 900, category="music"), note("e", 1400, category="easter-egg"), note("u", 2000),
@@ -375,7 +423,8 @@ def main():
             indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(name, stats, [(n["id"], n["start_ms"], n["sync"]["method"]) for n in fitted["notes"]])
     for name, (track, dialogue) in {"05-repeated-line": repeat_case(), "06-uneven-drift": drift_case(),
-                                    "08-japanese": japanese_case(), "09-webvtt-dialogue": webvtt_case()}.items():
+                                    "08-japanese": japanese_case(), "09-webvtt-dialogue": webvtt_case(),
+                                    **wrong_scene_cases()}.items():
         fitted, stats = fk.sync(track, fk.parse_srt(dialogue))
         (vdir / "sync" / f"{name}.json").write_text(json.dumps(
             {"track": track, "dialogue_srt": dialogue, "expected": {"track": fitted, "stats": stats}},

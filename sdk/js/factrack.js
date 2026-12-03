@@ -355,6 +355,8 @@ export function similar(a, b) {
 // ------------------------------------------------------------ fitting to a copy
 
 const AGREE_MS = 1500, WINDOW_MS = 15 * 60000, JOIN_GAP_MS = 1500, WRONG_LINE_MS = 10000;
+const WRONG_RATIO = 4;     // a match this many times further from both neighbours than they are from each other is wrong
+const NEAR_MIN_WORDS = 2;  // a one-word near line ("No!") is said all through a film: never tried
 export const SPEEDS = [1.0, 24000 / 25025, 25025 / 24000];
 
 function candidates(cues) {
@@ -381,7 +383,9 @@ function match(text, expected, groups) {
 function anchors(note) {
   const a = note.anchor || {};
   const out = [[a.text || "", a.cue_start_ms ?? note.start_ms]];
-  for (const x of a.near || []) if (x.cue_start_ms != null) out.push([x.text || "", x.cue_start_ms]);
+  for (const x of a.near || []) {
+    if (x.cue_start_ms != null && normalize(x.text || "").length >= NEAR_MIN_WORDS) out.push([x.text || "", x.cue_start_ms]);
+  }
   return out.filter(([t]) => t);
 }
 
@@ -399,12 +403,19 @@ export function sync(track, cues) {
   const groups = candidates(cues);
   const found = new Map();
   const absent = new Set();  // notes with near lines, none of which this copy has: their scene was cut
+  const byNear = new Set();  // notes matched by one of their near lines rather than their anchor
   notes.forEach((n, i) => {
     const lines = anchors(n);
+    const hasAnchor = !!(n.anchor && n.anchor.text);
     let none = 0;
-    for (const [text, refMs] of lines) {
+    for (let j = 0; j < lines.length; j++) {
+      const [text, refMs] = lines[j];
       const at = match(text, refMs, groups);
-      if (at && at.length) { found.set(i, [refMs, at[0]]); break; }
+      if (at && at.length) {
+        found.set(i, [refMs, at[0]]);
+        if (j > 0 || !hasAnchor) byNear.add(i);
+        break;
+      }
       if (at) none++;
     }
     if (lines.length > 1 && none === lines.length) absent.add(i);
@@ -428,12 +439,23 @@ export function sync(track, cues) {
     speed = SPEEDS.find(sp => Math.abs(ratio - sp) <= 0.01) ?? 1.0;
   }
   const all = new Map(idx.map(i => [i, found.get(i)[1] - Math.trunc(found.get(i)[0] * speed)]));
-  // A match that disagrees with both neighbours, while they agree with each other, found the wrong copy of a
-  // repeated line: drop it, and the note borrows its neighbours' shift instead.
+  // A match far from both neighbours, while they (nearly) agree with each other, found the wrong copy of a line:
+  // drop it, and the note borrows its neighbours' shift instead. Releases drift, so the neighbours may be a couple
+  // of seconds apart: the match is wrong when it is further from both than WRONG_LINE_MS and than WRONG_RATIO
+  // times their gap. The first and last matches are checked against the two next to them when a near line found
+  // them; an anchor found there is kept (the copy may add or cut a scene right after it).
+  const triples = [];
+  for (let k = 1; k + 1 < idx.length; k++) triples.push([idx[k - 1], idx[k], idx[k + 1]]);
+  if (idx.length >= 3) {
+    const n = idx.length;
+    if (byNear.has(idx[0])) triples.push([idx[1], idx[0], idx[2]]);
+    if (byNear.has(idx[n - 1])) triples.push([idx[n - 3], idx[n - 1], idx[n - 2]]);
+  }
   const wrong = new Set();
-  for (let k = 1; k + 1 < idx.length; k++) {
-    const p = all.get(idx[k - 1]), o = all.get(idx[k]), q = all.get(idx[k + 1]);
-    if (Math.abs(p - q) <= AGREE_MS && Math.abs(o - p) > WRONG_LINE_MS && Math.abs(o - q) > WRONG_LINE_MS) wrong.add(idx[k]);
+  for (const [pi, oi, qi] of triples) {
+    const p = all.get(pi), o = all.get(oi), q = all.get(qi);
+    const gap = Math.max(WRONG_LINE_MS, WRONG_RATIO * Math.abs(p - q));
+    if (Math.abs(o - p) > gap && Math.abs(o - q) > gap) wrong.add(oi);
   }
   const offsets = new Map([...all].filter(([i]) => !wrong.has(i)));
   const vals = [...offsets.values()];

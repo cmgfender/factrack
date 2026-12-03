@@ -49,6 +49,11 @@ def test_sync_vectors_say_what_they_claim():
     assert {n["id"]: n["start_ms"] for n in rep["notes"]}["r2"] == 180000  # the second "Zihuatanejo.", not the first
     assert get("06-uneven-drift")["anchored"] == 12 and get("06-uneven-drift")["hidden"] == []
     assert get("07-last-scene-cut")["hidden"] == ["n11"]
+    # A note's line found on the wrong scene is never shown there (The Office, "Christmas Party").
+    assert get("10-short-near-line")["hidden"] == ["o3"]
+    assert get("11-wrong-line-drifting-neighbours")["hidden"] == ["o3"]
+    end = json.loads((VEC / "sync" / "12-wrong-line-at-the-end.json").read_text(encoding="utf-8"))["expected"]["track"]
+    assert {n["id"]: (n["start_ms"], n["sync"]["method"]) for n in end["notes"]}["e3"] == (190000, "neighbour")
 
 
 @pytest.mark.parametrize("vec", VECTORS, ids=lambda p: p.stem)
