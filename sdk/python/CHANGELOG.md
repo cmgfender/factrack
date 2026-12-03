@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Fitting (`sync`) no longer shows a note on the wrong scene when its own line is worded differently in a copy and
+  a nearby line found it somewhere else (SPEC 6.3). One-word near lines ("No!") are never tried; a match far from two
+  neighbours is wrong even when they drift a couple of seconds apart (the limit is the larger of 10 s and 4 times
+  their gap); and the first and last notes found by a near line are checked against the two matches next to them.
+  Found on The Office, "Christmas Party", where a note jumped 210 s early.
 - Fitting (`sync`) reads each dialogue line once instead of once per note that looks at it, about 20 times faster.
   A 5 MB subtitle file of one line repeated took about 30 s to fit, which let one request tie up a server's /fit.
 - AI-written notes no person has checked are marked (SPEC 5): `unchecked`, `UNCHECKED_LABEL` and `UNCHECKED_WARNING` for apps, and SubRip/WebVTT output adds
