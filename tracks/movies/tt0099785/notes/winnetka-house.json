@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "winnetka-house",
+  "start_ms": 868493,
+  "duration_ms": 7300,
+  "anchor": {
+    "text": "Hi, I'm Mitch Murphy. I live across the street.",
+    "cue_start_ms": 868493,
+    "near": [
+      {
+        "text": "Peter!",
+        "cue_start_ms": 846271
+      },
+      {
+        "text": "We slept in!",
+        "cue_start_ms": 849774
+      },
+      {
+        "text": "You guys going out of town?",
+        "cue_start_ms": 871629
+      },
+      {
+        "text": "We're going to Florida.",
+        "cue_start_ms": 873665
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The McCallister home is a real house, at 671 Lincoln Avenue in Winnetka, Illinois, and it became a tourist stop.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Home Alone",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389377013",
+      "quote": "The house exterior scenes were filmed on location at a three-story single-family house located at 671 Lincoln Avenue in the North Shore village of Winnetka, Illinois",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
