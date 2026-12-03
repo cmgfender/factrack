@@ -496,6 +496,8 @@ bool similar(String a, String b) {
 // ------------------------------------------------------------ fitting to a copy
 
 const _agreeMs = 1500, _windowMs = 15 * 60000, _joinGapMs = 1500, _wrongLineMs = 10000;
+const _wrongRatio = 4; // a match this many times further from both neighbours than they are from each other is wrong
+const _nearMinWords = 2; // a one-word near line ("No!") is said all through a film: never tried
 const speeds = [1.0, 24000 / 25025, 25025 / 24000];
 
 class Cue {
@@ -532,7 +534,10 @@ List<MapEntry<String, int>> _anchors(Json note) {
   final a = (note['anchor'] as Map?) ?? {};
   final out = [MapEntry((a['text'] ?? '') as String, (a['cue_start_ms'] ?? note['start_ms']) as int)];
   for (final x in (a['near'] as List? ?? []).cast<Map>()) {
-    if (x['cue_start_ms'] != null) out.add(MapEntry((x['text'] ?? '') as String, x['cue_start_ms'] as int));
+    final text = (x['text'] ?? '') as String;
+    if (x['cue_start_ms'] != null && normalize(text).length >= _nearMinWords) {
+      out.add(MapEntry(text, x['cue_start_ms'] as int));
+    }
   }
   return out.where((e) => e.key.isNotEmpty).toList();
 }
@@ -554,13 +559,17 @@ SyncResult sync(Json track, List<Cue> cues) {
   final groups = [singles, pairs];
   final found = <int, List<int>>{};
   final absent = <int>{}; // notes with near lines, none of which this copy has: their scene was cut
+  final byNear = <int>{}; // notes matched by one of their near lines rather than their anchor
   for (var i = 0; i < notes.length; i++) {
     final lines = _anchors(notes[i]);
+    final hasAnchor = (((notes[i]['anchor'] as Map?) ?? {})['text'] ?? '') != '';
     var none = 0;
-    for (final a in lines) {
+    for (var j = 0; j < lines.length; j++) {
+      final a = lines[j];
       final at = _match(a.key, a.value, groups);
       if (at != null && at != _ambiguous) {
         found[i] = [a.value, at];
+        if (j > 0 || !hasAnchor) byNear.add(i);
         break;
       }
       if (at == null) none++;
@@ -592,12 +601,21 @@ SyncResult sync(Json track, List<Cue> cues) {
     speed = speeds.firstWhere((sp) => (ratio - sp).abs() <= 0.01, orElse: () => 1.0);
   }
   final all = {for (final i in idx) i: found[i]![1] - (found[i]![0] * speed).truncate()};
-  // A match that disagrees with both neighbours, while they agree with each other, found the wrong copy of a
-  // repeated line: drop it, and the note borrows its neighbours' shift instead.
+  // A match far from both neighbours, while they (nearly) agree with each other, found the wrong copy of a line:
+  // drop it, and the note borrows its neighbours' shift instead. Releases drift, so the neighbours may be a couple
+  // of seconds apart: the match is wrong when it is further from both than _wrongLineMs and than _wrongRatio
+  // times their gap. The first and last matches are checked against the two next to them when a near line found
+  // them; an anchor found there is kept (the copy may add or cut a scene right after it).
+  final triples = [
+    for (var k = 1; k + 1 < idx.length; k++) [idx[k - 1], idx[k], idx[k + 1]],
+    if (idx.length >= 3 && byNear.contains(idx.first)) [idx[1], idx[0], idx[2]],
+    if (idx.length >= 3 && byNear.contains(idx.last)) [idx[idx.length - 3], idx.last, idx[idx.length - 2]],
+  ];
   final wrong = <int>{};
-  for (var k = 1; k + 1 < idx.length; k++) {
-    final p = all[idx[k - 1]]!, o = all[idx[k]]!, q = all[idx[k + 1]]!;
-    if ((p - q).abs() <= _agreeMs && (o - p).abs() > _wrongLineMs && (o - q).abs() > _wrongLineMs) wrong.add(idx[k]);
+  for (final t in triples) {
+    final p = all[t[0]]!, o = all[t[1]]!, q = all[t[2]]!;
+    final gap = [_wrongLineMs, _wrongRatio * (p - q).abs()].reduce((a, b) => a > b ? a : b);
+    if ((o - p).abs() > gap && (o - q).abs() > gap) wrong.add(t[1]);
   }
   final offsets = {for (final i in idx) if (!wrong.contains(i)) i: all[i]!};
   final kept0 = offsets.keys.toList();

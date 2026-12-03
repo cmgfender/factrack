@@ -368,21 +368,25 @@ different starts), or **none**.
 
 ### 6.3 Steps
 
-Constants: AGREE = 1,500, WRONG = 10,000, SPEEDS = (1, 24000/25025, 25025/24000).
+Constants: AGREE = 1,500, WRONG = 10,000, RATIO = 4, SPEEDS = (1, 24000/25025, 25025/24000).
 
 1. **Match.** Sort the notes by `start_ms`, then `id`. For each note, try its lines in order: the anchor
    (`anchor.text` at `anchor.cue_start_ms`, or at `start_ms` if that is absent), then each `near` line that has both
-   members. Lines with empty text are skipped. The first line found **one** gives the note its match: the pair (that
-   line's reference time, the copy time found). A note that tried two or more lines and found **none** for every one
-   is **absent**.
+   members and at least 2 words (6.2). Lines with empty text are skipped. The first line found **one** gives the note
+   its match: the pair (that line's reference time, the copy time found). The match is **by a near line** when that
+   line is not the anchor (or the anchor's text is empty). A note that tried two or more lines and found **none** for
+   every one is **absent**.
 2. **Speed.** If any note matched, for each speed S compute each matched note's offset `copy − floor(ref × S)`, in
    note order; count *jumps* (consecutive offsets differing by more than AGREE) and the *spread* (largest offset
    minus smallest). Use the speed with the fewest jumps, then the smallest spread, then the earliest in SPEEDS. If
    none matched: with cues and a `reference.runtime_ms` R, let ratio = (end of the last cue) ÷ R and use the first
    speed within 0.01 of it, else 1; otherwise 1.
 3. **Wrong lines.** With offsets computed at that speed, for every three consecutive matched notes P, M, Q (in note
-   order): if `|P − Q| ≤ AGREE` and M differs from both P and Q by more than WRONG, M's match is wrong. Decide every
-   triple first, then remove all wrong matches; those notes are now unmatched (and not absent).
+   order): with `limit = max(WRONG, RATIO × |P − Q|)`, if M differs from both P and Q by more than `limit`, M's match
+   is wrong. When there are at least three matched notes, the first matched note, if matched by a near line, is
+   also checked as M with P and Q the second and third, and the last, if matched by a near line, as M with P and Q
+   the third-last and second-last. Decide every check first, then remove all wrong matches; those notes are now
+   unmatched (and not absent).
 4. **Shift.** A matched note's shift is its offset. If no note is matched, every note's shift is 0 (method
    `scaled`). Otherwise, an absent note is **hidden**; for any other unmatched note take the nearest matched note
    before it and after it: if both exist and their offsets differ by at most AGREE, the shift is `floor((before +
@@ -422,7 +426,11 @@ seek.
 
 ### 6.6 Notes on behaviour *(informative)*
 
-A repeated short line ("Zihuatanejo.") is never trusted, because it is found in several places. A note whose lines
+A repeated short line ("Zihuatanejo.") is never trusted, because it is found in several places. A one-word near line
+("No!") is never tried: it is said all through a film, and finding it once nearby proves nothing. Releases drift
+by a second or two between neighbouring lines, so neighbours don't have to agree exactly for step 3 to catch a
+wrong match: a match minutes away from two neighbours a couple of seconds apart is still wrong. A note's own anchor
+line, found at either end of the matches, is trusted, because a copy may add or cut a scene right after it. A note whose lines
 appear nowhere in a copy that otherwise matches belongs to a scene that copy doesn't have. Files are never changed:
 only what is shown moves.
 

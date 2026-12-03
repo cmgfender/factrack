@@ -180,3 +180,107 @@ def test_share_links_the_form_and_the_bot_agree_on_every_field():
                         opts = fields[k]["attributes"].get("options")
                         if fields[k]["type"] == "dropdown":
                             assert v in opts, f"share links set {k}={v!r}, which the form's list doesn't offer"
+
+
+# ---- Many contributors at once ----
+
+def _one_body(text, title="Test Film", at="10:00", runtime=None):
+    return ("### IMDb ID\n\ntt0000007\n\n### Title\n\n" + title + "\n\n### When it appears\n\n" + at + "\n\n"
+            "### Subtitle line at that moment\n\nWe should go now.\n\n### The note\n\n" + text + "\n\n"
+            f"### Source name\n\n{SRC['name']}\n\n### Link to the exact version you read\n\n{SRC['url']}\n\n"
+            f"### The sentence that proves it\n\n{SRC['quote']}\n\n### Kind of fact\n\nproduction\n\n"
+            "### Language you wrote it in\n\n_No response_\n\n### Who wrote the words\n\nMe\n\n### Spoiler\n\nNo\n"
+            + (f"\n### Running time of your copy\n\n{runtime}\n" if runtime else ""))
+
+
+def test_the_one_note_form_refuses_a_note_that_is_already_in(repo):
+    first = "Filming took under three weeks, all of it outdoors."
+    a = _one_body(first)
+    assert issue_to_note.one(issue_to_note.parse_form(a), {"user": {"login": "a"}, "body": a})["ok"]
+    for again in (first, "The whole shoot was outdoors and took under three weeks of filming."):
+        b = _one_body(again)
+        r = issue_to_note.one(issue_to_note.parse_form(b), {"user": {"login": "b"}, "body": b})
+        assert not r["ok"] and r["already"] and first in r["problems"][0], r
+    assert notes_in(repo) == [first]  # no "-2" copy
+    c = _one_body("The desert scenes used a single hand-held camera.", at="40:00")
+    assert issue_to_note.one(issue_to_note.parse_form(c), {"user": {"login": "c"}, "body": c})["ok"]
+
+
+def test_two_people_starting_the_same_title_dont_block_each_other(repo):
+    """Each pull request is made from main as it was. Two people sending the first notes for one title both start
+    its title.json (here with a different spelling and running time), so the second can't merge, and its reworded
+    copy of the first one's note was never compared. When the first lands, the second is found and made again."""
+    import subprocess
+
+    def git(*a, check=True):
+        return subprocess.run(["git", *a], cwd=repo, capture_output=True, text=True, check=check)
+    git("init", "-q", "-b", "main")
+    git("config", "user.name", "t"), git("config", "user.email", "t@example.com")
+    (repo / "README.md").write_text("x")
+    git("add", "-A"), git("commit", "-qm", "start")
+
+    def pr(number, login, form):
+        git("checkout", "-q", "main")
+        git("checkout", "-q", "-B", f"note/issue-{number}")
+        r = (issue_to_note.several if "notes" in issue_to_note.parse_form(form) else issue_to_note.one)(
+            issue_to_note.parse_form(form), {"user": {"login": login}, "body": form, "number": number})
+        if r["ok"]:
+            git("add", "tracks"), git("commit", "-qm", f"Add notes from issue #{number}")
+        git("checkout", "-q", "main")
+        return r
+
+    stale = lambda: issue_to_note.stale("main", "refs/heads/note/issue-")  # noqa: E731
+    alice = _one_body("Filming took under three weeks, all of it outdoors.", runtime="1:38:55")
+    bob = body([note("The whole shoot was outdoors and took under three weeks of filming."),
+                note("The crew camped in the desert for the whole shoot.", "0:40:00")], film="Test film")
+    carol = _one_body("The crew slept on site in the Mojave.", at="1:10:00").replace("tt0000007", "tt0000008")
+    assert pr(101, "alice", alice)["ok"] and pr(102, "bob", bob)["count"] == 2 and pr(103, "carol", carol)["ok"]
+    assert stale() == []  # nothing has landed yet
+
+    git("merge", "-q", "--no-ff", "note/issue-101", "-m", "Merge #101")
+    assert git("merge", "--no-commit", "--no-ff", "note/issue-102", check=False).returncode != 0  # the problem
+    git("merge", "--abort")
+    assert stale() == [102]  # bob's title changed under him; carol's (another film) didn't
+
+    r = pr(102, "bob", bob)  # what the workflow does for each: make it again from main
+    assert r["ok"] and r["count"] == 1 and "under three weeks" in r["skipped"][0], r
+    assert stale() == []
+    git("merge", "-q", "--no-ff", "note/issue-102", "-m", "Merge #102")
+    title = json.loads((repo / "tracks/movies/tt0000007/title.json").read_text())
+    assert title["title"] == "Test Film" and title["reference"]["runtime_ms"] == 5_935_000  # the first one's, kept
+    assert len(notes_in(repo)) == 2
+
+    # A branch a maintainer has worked on is theirs: never made again over their commits.
+    dave = _one_body("A second unit filmed the dunes at dawn.", at="1:20:00")
+    assert pr(104, "dave", dave)["ok"]
+    git("checkout", "-q", "note/issue-104")
+    (repo / "tracks/movies/tt0000007/title.json").write_text(json.dumps(dict(title, official=[]), indent=2) + "\n\n")
+    git("commit", "-qam", "maintainer edit"), git("checkout", "-q", "main")
+    erin = _one_body("The dunes were filmed at dawn for the long shadows.", at="1:30:00")
+    assert pr(105, "erin", erin)["ok"]
+    git("merge", "-q", "--no-ff", "note/issue-105", "-m", "Merge #105")
+    assert stale() == []
+
+
+def test_one_person_cant_flood_the_queue():
+    lim = issue_to_note.OPEN_LIMIT
+    mine = list(range(1, 4 * lim))
+    new = lambda n, who="NONE": {"number": n, "author_association": who}  # noqa: E731
+    assert issue_to_note.over_limit(new(5), mine) is None and issue_to_note.over_limit(new(lim), mine) is None
+    msg = issue_to_note.over_limit(new(lim + 1), mine)
+    assert msg and "Nothing is lost" in msg and "<" not in msg
+    assert issue_to_note.over_limit(new(lim + 1), [1, 2, lim + 1]) is None  # earlier ones merged: it goes ahead
+    assert issue_to_note.over_limit(new(3 * lim, "OWNER"), mine) is None
+    assert issue_to_note.over_limit(new(3 * lim, "COLLABORATOR"), mine) is None
+
+
+def test_someone_over_the_limit_is_told_and_nothing_is_written(repo, monkeypatch, capsys):
+    b = _one_body("Filming took under three weeks, all of it outdoors.")
+    (repo / "event.json").write_text(json.dumps({"issue": {"number": 50, "user": {"login": "x"}, "body": b,
+                                                           "author_association": "NONE"}}))
+    monkeypatch.setenv("FACTRACK_OPEN_ISSUES", " ".join(map(str, range(1, 51))))
+    assert issue_to_note.main(str(repo / "event.json")) == 1
+    r = json.loads(capsys.readouterr().out)
+    assert r["waiting"] and not r["ok"] and not (repo / "tracks").exists()
+    monkeypatch.setenv("FACTRACK_OPEN_ISSUES", "48 49 50")
+    assert issue_to_note.main(str(repo / "event.json")) == 0
