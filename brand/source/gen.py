@@ -83,47 +83,67 @@ w('logo/factrack-lockup-light.svg', lockup(INK))
 w('logo/factrack-lockup-dark.svg', lockup(WHITE))
 w('web/favicon.svg', mark_tile(rx=24, grad=False))
 
-# --- tvOS layers (400x240 design grid; rendered at 1x/2x/App Store) ---
-def tv_back(W=500, H=300):
-    ticks = ''.join(f'<rect x="{40+i*52}" y="250" width="8" height="{18 if i%3==0 else 10}" rx="3" fill="#fff" opacity=".16"/>' for i in range(9))
-    return (f'<defs><linearGradient id="tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{SIGNAL2}"/><stop offset="1" stop-color="{SIGNAL}"/></linearGradient>'
-            f'<radialGradient id="tl" cx=".3" cy=".15" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>'
-            f'<rect width="500" height="300" fill="url(#tb)"/><rect width="500" height="300" fill="url(#tl)"/>{ticks}')
-TV_MID = ('<line x1="80" y1="205" x2="420" y2="205" stroke="#fff" stroke-opacity=".45" stroke-width="14" stroke-linecap="round"/>'
-          '<line x1="80" y1="205" x2="275" y2="205" stroke="#fff" stroke-width="14" stroke-linecap="round"/><circle cx="275" cy="205" r="17" fill="#fff"/>')
-TV_FRONT = (tag(195, 78, 160, 88, '#fff', notch=16) +
-            f'<rect x="221" y="103" width="98" height="12" rx="6" fill="{SIGNAL}"/><rect x="221" y="127" width="62" height="12" rx="6" fill="{SIGNAL}" opacity=".5"/>')
-def tv_layer(content):  # viewBox crops the 500x300 drawing to the 5:3 icon frame
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 30 400 240">{content}</svg>\n'
-w('tvos/layers/back.svg', tv_layer(tv_back()))
+# --- tvOS layers: "Ember" (chosen 2026-12-03). A glowing orange note in a dark room,
+# with the playhead dot below it. 400x240 design grid; rendered at 1x/2x/App Store.
+TW, TH = 400, 240
+def grain(seed, n, col, op, W=TW, H=TH):
+    s = seed; out = ''
+    for _ in range(n):
+        s = s*16807 % 2147483647; x = s % W; s = s*16807 % 2147483647; y = s % H
+        out += f'<circle cx="{x}" cy="{y}" r=".7" fill="{col}" opacity="{op}"/>'
+    return out
+TV_BACK = ('<defs><radialGradient id="eb" cx=".5" cy=".38" r=".75"><stop offset="0" stop-color="#4a1a0e"/>'
+           '<stop offset=".55" stop-color="#1a0d09"/><stop offset="1" stop-color="#0b0706"/></radialGradient></defs>'
+           f'<rect width="{TW}" height="{TH}" fill="url(#eb)"/>{grain(7, 260, "#ffb08a", .12)}')
+TV_MID = ('<defs><radialGradient id="eg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff5a2e" stop-opacity=".55"/>'
+          '<stop offset="1" stop-color="#ff5a2e" stop-opacity="0"/></radialGradient></defs>'
+          '<ellipse cx="200" cy="118" rx="150" ry="95" fill="url(#eg)"/><ellipse cx="200" cy="186" rx="70" ry="9" fill="#000" opacity=".45"/>')
+EMBER_NOTE = 'M155.6 62H244.4Q272 62 272 89.6V126.4Q272 154 244.4 154H213.248L200.0 168.72L186.752 154H155.6Q128 154 128 126.4V89.6Q128 62 155.6 62Z'
+def ember_note(fill='url(#et)', rim=True, line='#fff', dot='#fff'):
+    d = ('<defs><linearGradient id="et" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a5a"/><stop offset=".5" stop-color="#ff5a30"/>'
+         '<stop offset="1" stop-color="#e2381a"/></linearGradient><linearGradient id="eh" x1="0" y1="0" x2="0" y2="1">'
+         '<stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>')
+    t = f'<path d="{EMBER_NOTE}" fill="{fill}"/>'
+    if rim: t += f'<path d="{EMBER_NOTE}" fill="none" stroke="url(#eh)" stroke-width="2.5"/>'
+    return (d + t + f'<rect x="152" y="88" width="78" height="11" rx="5.5" fill="{line}"/>'
+            f'<rect x="152" y="110" width="50" height="11" rx="5.5" fill="{line}" opacity=".6"/><circle cx="200" cy="182" r="7" fill="{dot}"/>')
+TV_FRONT = ember_note()
+def tv_layer(content):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {TW} {TH}">{content}</svg>\n'
+w('tvos/layers/back.svg', tv_layer(TV_BACK))
 w('tvos/layers/middle.svg', tv_layer(TV_MID))
 w('tvos/layers/front.svg', tv_layer(TV_FRONT))
-w('tvos/layers/flat.svg', tv_layer(tv_back() + TV_MID + TV_FRONT))
+w('tvos/layers/flat.svg', tv_layer(TV_BACK + TV_MID + TV_FRONT))
 
 # --- top shelf (1920x720 and wide 2320x720) ---
-def top_shelf(W):
+def top_shelf(W):  # dark, to match the Ember icon
     H = 720; s = 120 / (WYMAX - WYMIN)
-    line_y = 410; x0, x1 = 120, W - 120; ph = x0 + (x1 - x0) * .58
-    tags = ''
-    for frac, sc, op in [(.16, .55, .55), (.36, .7, .7), (.58, 1.0, 1), (.8, .62, .6)]:
+    line_y = 430; x0, x1 = 120, W - 120; ph = x0 + (x1 - x0) * .58
+    tags = glow = ''
+    for frac, sc, op in [(.16, .55, .35), (.36, .7, .5), (.58, 1.0, 1), (.8, .62, .3)]:
         cx = x0 + (x1 - x0) * frac; tw, th = 300 * sc, 160 * sc
-        ty_ = line_y-60*sc-th-40*sc
-        tags += f'<g opacity="{op}">{tag(cx-tw/2, ty_, tw, th, "#fff", notch=26*sc)}</g>'
+        ty_ = line_y - 60*sc - th - 40*sc
+        tags += f'<g opacity="{op}">{tag(cx-tw/2, ty_, tw, th, "url(#ng)" if sc == 1.0 else "#ff6a4d", notch=26*sc)}</g>'
         if sc == 1.0:
-            tags += f'<rect x="{cx-tw/2+48}" y="{ty_+44}" width="184" height="22" rx="11" fill="{SIGNAL}"/><rect x="{cx-tw/2+48}" y="{ty_+88}" width="116" height="22" rx="11" fill="{SIGNAL}" opacity=".5"/>'
-        tags += f'<rect x="{cx-3}" y="{line_y-14}" width="6" height="28" rx="3" fill="#fff" opacity="{op*.8:.2f}"/>'
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">'
-            f'<defs><linearGradient id="ts" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{SIGNAL2}"/><stop offset="1" stop-color="{SIGNAL}"/></linearGradient></defs>'
-            f'<rect width="{W}" height="{H}" fill="url(#ts)"/>{tags}'
-            f'<line x1="{x0}" y1="{line_y}" x2="{x1}" y2="{line_y}" stroke="#fff" stroke-opacity=".4" stroke-width="16" stroke-linecap="round"/>'
-            f'<line x1="{x0}" y1="{line_y}" x2="{ph:.0f}" y2="{line_y}" stroke="#fff" stroke-width="16" stroke-linecap="round"/>'
-            f'<circle cx="{ph:.0f}" cy="{line_y}" r="22" fill="#fff"/>'
-            f'<path fill="#fff" transform="translate({x0},{line_y+80+WYMAX*s:.1f}) scale({s:.5f})" d="{WP}"/></svg>\n')
+            tags += f'<rect x="{cx-tw/2+48}" y="{ty_+44}" width="184" height="22" rx="11" fill="#fff"/><rect x="{cx-tw/2+48}" y="{ty_+88}" width="116" height="22" rx="11" fill="#fff" opacity=".55"/>'
+            glow = f'<ellipse cx="{cx}" cy="{ty_+th/2}" rx="560" ry="330" fill="url(#gl)"/>'
+        tags += f'<rect x="{cx-3}" y="{line_y-14}" width="6" height="28" rx="3" fill="#fff" opacity="{op*.6:.2f}"/>'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}"><defs>'
+            '<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c120e"/><stop offset="1" stop-color="#0b0706"/></linearGradient>'
+            '<radialGradient id="gl"><stop offset="0" stop-color="#ff4a2b" stop-opacity=".42"/><stop offset=".5" stop-color="#ff4a2b" stop-opacity=".12"/><stop offset="1" stop-color="#ff4a2b" stop-opacity="0"/></radialGradient>'
+            f'<linearGradient id="ng" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{SIGNAL2}"/><stop offset="1" stop-color="{SIGNAL}"/></linearGradient></defs>'
+            f'<rect width="{W}" height="{H}" fill="url(#bg)"/>{glow}{tags}'
+            f'<line x1="{x0}" y1="{line_y}" x2="{x1}" y2="{line_y}" stroke="#fff" stroke-opacity=".16" stroke-width="14" stroke-linecap="round"/>'
+            f'<line x1="{x0}" y1="{line_y}" x2="{ph:.0f}" y2="{line_y}" stroke="#ff6a4d" stroke-width="14" stroke-linecap="round"/>'
+            f'<circle cx="{ph:.0f}" cy="{line_y}" r="22" fill="#fff" stroke="#ff6a4d" stroke-width="6"/>'
+            f'<path fill="#f5f0ee" transform="translate({x0},{line_y+80+WYMAX*s:.1f}) scale({s:.5f})" d="{WP}"/></svg>\n')
 w('tvos/top-shelf.svg', top_shelf(1920))
 w('tvos/top-shelf-wide.svg', top_shelf(2320))
 
 # --- iOS / generic app icon (square, full bleed, OS applies the mask) ---
-w('icons/app-icon.svg', mark_tile(rx=0, lines=True))
+# The iOS icon is the Ember tvOS icon cropped square around the note (same art in light and dark).
+IOS_VB = '85 10 230 230'
+w('icons/app-icon.svg', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{IOS_VB}">{TV_BACK}{TV_MID}{TV_FRONT}</svg>\n')
 
 # --- README headers + social preview ---
 def header(W, H, ink, bg, sub, tagline=True):
@@ -140,10 +160,9 @@ print('ok', WW, WYMIN, WYMAX)
 
 # --- iOS dark and tinted app icons (iOS 18+ appearances) ---
 DARKBG = '<defs><linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a201c"/><stop offset="1" stop-color="#120e0c"/></linearGradient></defs>'
-w('icons/app-icon-dark.svg', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">{DARKBG}<rect width="100" height="100" fill="url(#d)"/>'
-  + glyph('#ff6a4d', track_opacity=.4, lines='#16110f') + '</svg>\n')
-w('icons/app-icon-tinted.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#000"/>'
-  + glyph('#ffffff', track_opacity=.45, lines='#000000') + '</svg>\n')
+w('icons/app-icon-dark.svg', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{IOS_VB}">{TV_BACK}{TV_MID}{TV_FRONT}</svg>\n')
+w('icons/app-icon-tinted.svg', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{IOS_VB}"><rect x="0" y="0" width="{TW}" height="{TH}" fill="#000"/>'
+  + ember_note(fill='#fff', rim=False, line='#000', dot='#fff') + '</svg>\n')
 w('logo/factrack-mark-dark.svg', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Factrack">{DARKBG}'
   f'<rect width="100" height="100" rx="22" fill="url(#d)"/>{glyph("#ff6a4d", track_opacity=.4)}</svg>\n')
 # favicon that follows the browser theme

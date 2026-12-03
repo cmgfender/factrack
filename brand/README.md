@@ -34,6 +34,10 @@ don't make your app's own icon from the Factrack mark, so people can tell the of
 
 ## App icons
 
+The app icon is **Ember**: the orange note glowing in a dark room, with the playhead dot below it. It has no letters, and its three tvOS layers (dark room, glow and shadow, note) give it depth when it's focused.
+
+![Ember app icon](tvos/preview/app-icon.png)
+
 | Platform | Files |
 | --- | --- |
 | Apple TV (layered, parallax) | [`tvos/Assets.xcassets`](tvos/Assets.xcassets): drop the `App Icon & Top Shelf Image.brandassets` folder into the app's asset catalog. It has the 400x240 icon (1x, 2x), the 1280x768 App Store icon (Back, Middle, Front layers), and both Top Shelf images. |
@@ -41,7 +45,7 @@ don't make your app's own icon from the Factrack mark, so people can tell the of
 | Web | [`web/`](web): `favicon.svg` (follows the browser's light or dark theme), `favicon.ico`, PNGs at 16 to 512, and `apple-touch-icon.png`. |
 | GitHub | [`social/social-preview.png`](social/social-preview.png) (repo Settings > Social preview) and the README headers in [`readme/`](readme). |
 
-tvOS has no dark app icon: the system shows the same icon in both modes. The Top Shelf images are dark-safe as they are.
+tvOS has no dark app icon: the system shows the same icon in both modes. Ember is dark by design, so it sits well in both, and the Top Shelf images match it. On iOS the light and dark icons are the same art; the tinted one is the white note on black.
 
 ## Colour
 
