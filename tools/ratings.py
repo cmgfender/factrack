@@ -47,6 +47,11 @@ class GitHub:
 
     def __init__(self, repo: str, token: str, api: str = "https://api.github.com"):
         self.repo, self.token, self.api = repo, token, api
+        self.left: int | None = None  # requests GitHub will still answer this hour, once it has said
+
+    def spent(self, keep: int) -> bool:
+        """Is the hour's allowance down to the last `keep` requests? (A workflow's token gets 1,000 an hour.)"""
+        return self.left is not None and self.left < keep
 
     def request(self, method: str, path: str, body: dict | None = None):
         req = urllib.request.Request(
@@ -56,6 +61,8 @@ class GitHub:
         for attempt in range(4):
             try:
                 with urllib.request.urlopen(req, timeout=30) as r:
+                    left = r.headers.get("X-RateLimit-Remaining") or ""
+                    self.left = int(left) if left.isdigit() else self.left
                     raw = r.read()
                     return json.loads(raw) if raw else None
             except urllib.error.HTTPError as e:
@@ -86,6 +93,22 @@ def titles(root: Path = ROOT) -> list[tuple[str, dict, list[dict]]]:
         out.append((t.parent.relative_to(root / "tracks").as_posix(), title, sorted(
             notes, key=lambda n: (n.get("start_ms") if isinstance(n.get("start_ms"), int) else 0, n["id"]))))
     return out
+
+
+STEP = 300
+
+
+def in_turn(items: list, turn: int) -> list:
+    """The same list, starting further along each run. Every title costs at least one request to look at, and a
+    workflow's token gets 1,000 an hour: past a few hundred titles one run can't visit them all, so each run takes
+    up where an earlier one would have stopped and all of them are visited over a few runs."""
+    k = (turn * STEP) % len(items) if items else 0
+    return items[k:] + items[:k]
+
+
+def _turn() -> int:
+    n = os.environ.get("GITHUB_RUN_NUMBER", "")
+    return int(n) if n.isdigit() else 0
 
 
 def _at(ms) -> str:
@@ -152,8 +175,10 @@ def note_comments(gh: GitHub, number: int) -> dict[str, dict]:
     return out
 
 
-def sync(gh: GitHub, root: Path = ROOT, pause: float = 1.0) -> dict:
-    """Make the issues and comments match the notes. Returns what changed, for the log."""
+def sync(gh: GitHub, root: Path = ROOT, pause: float = 1.0, turn: int | None = None, keep: int = 500) -> dict:
+    """Make the issues and comments match the notes. Returns what changed, for the log. Stops while `keep` requests
+    are left this hour (the counts are read next, and need them); titles not reached wait for the next run, new
+    titles going first."""
     done = {"issues": 0, "added": 0, "updated": 0, "removed": 0}
     try:
         gh.request("POST", f"/repos/{gh.repo}/labels",
@@ -162,7 +187,12 @@ def sync(gh: GitHub, root: Path = ROOT, pause: float = 1.0) -> dict:
         if e.code != 422:  # 422: the label is there already
             raise
     issues = find_issues(gh)
-    for path, title, notes in titles(root):
+    every = in_turn(titles(root), _turn() if turn is None else turn)
+    every = [t for t in every if t[0] not in issues] + [t for t in every if t[0] in issues]
+    for at, (path, title, notes) in enumerate(every):
+        if gh.spent(keep):
+            done["waiting"] = len(every) - at
+            break
         issue = issues.get(path)
         if issue is None:
             if not notes:
@@ -191,14 +221,17 @@ def sync(gh: GitHub, root: Path = ROOT, pause: float = 1.0) -> dict:
     return done
 
 
-def counts(gh: GitHub, root: Path = ROOT) -> dict[str, dict]:
-    """{path: ratings.json contents} for every title with a ratings issue."""
+def counts(gh: GitHub, root: Path = ROOT, turn: int | None = None, keep: int = 50) -> dict[str, dict]:
+    """{path: ratings.json contents} for every title with a ratings issue: as many as this hour's requests allow,
+    starting where the turn says. The files of titles not reached are left as they were."""
     issues = find_issues(gh)
     out = {}
-    for path, _, notes in titles(root):
+    for path, _, notes in in_turn(titles(root), _turn() if turn is None else turn):
         issue = issues.get(path)
         if issue is None:
             continue
+        if gh.spent(keep):
+            break
         ids = {n["id"] for n in notes}
         have = note_comments(gh, issue["number"])
         out[path] = {"issue": issue.get("html_url"), "notes": {
@@ -208,9 +241,9 @@ def counts(gh: GitHub, root: Path = ROOT) -> dict[str, dict]:
     return out
 
 
-def read(gh: GitHub, out_dir: Path, root: Path = ROOT) -> int:
+def read(gh: GitHub, out_dir: Path, root: Path = ROOT, turn: int | None = None, keep: int = 50) -> int:
     n = 0
-    for path, data in counts(gh, root).items():
+    for path, data in counts(gh, root, turn, keep).items():
         p = out_dir / path / "ratings.json"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -228,9 +261,13 @@ def main(argv: list[str]) -> int:
         return 1
     gh = GitHub(repo, token)
     if argv[0] == "sync":
-        print("Ratings issues:", json.dumps(sync(gh)))
+        done = sync(gh)
+        print("Ratings issues:", json.dumps(done))
+        if done.get("waiting"):
+            print(f"{done['waiting']} titles wait for the next run: GitHub allows 1,000 requests an hour.")
     else:
-        print(f"Wrote ratings for {read(gh, Path(argv[1]))} titles.")
+        print(f"Wrote ratings for {read(gh, Path(argv[1]))} titles" + (
+            "; the rest keep the counts they had (GitHub allows 1,000 requests an hour)." if gh.spent(50) else "."))
     return 0
 
 

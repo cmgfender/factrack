@@ -117,3 +117,52 @@ def test_votes_show_in_the_score_and_suggest_moves_but_never_reorder(tmp_path):
     assert score.load_votes(d, str(tmp_path / "nowhere")) == {}
     text = score.report(d, votes=votes)
     assert "move b (👍6 👎0) above a (👍0 👎1)" in text
+
+
+def test_more_titles_than_one_hours_requests_are_visited_over_several_runs(tmp_path):
+    """A workflow's token gets 1,000 requests an hour and each title costs at least one. Past a few hundred titles
+    the whole run used to fail on the limit, so nobody's votes were published. Now each run does what the hour
+    allows and the next takes up further along; counts already published are left alone."""
+    n = 40
+    for i in range(n):
+        d = tmp_path / f"tracks/movies/tt{i:07}"
+        (d / "notes").mkdir(parents=True)
+        (d / "title.json").write_text(json.dumps({"format": "factrack-title/0.2", "title": f"Film {i}",
+                                                  "ids": {"imdb": f"tt{i:07}"}, "official": ["a"]}))
+        (d / "notes/a.json").write_text(json.dumps(note("a", 60_000, "The hallway was a real corridor.",
+                                                        "the hallway was a real corridor")))
+
+    class Metered(FakeGitHub):
+        def request(self, method, path, body=None):
+            if self.left is not None:
+                assert self.left > 0, "asked GitHub for more than the hour allows"
+                self.left -= 1
+            return super().request(method, path, body)
+
+    gh = Metered()
+    ratings.sync(gh, tmp_path, pause=0)  # no limit known: everything, as before
+    assert len(gh.issues) == n
+    out = tmp_path / "dist"
+    (out / "movies/tt0000039").mkdir(parents=True)
+    (out / "movies/tt0000039/ratings.json").write_text('{"kept": true}')
+
+    seen = set()
+    old_step, ratings.STEP = ratings.STEP, 10
+    try:
+        for turn in range(4):
+            gh.left = 16  # this hour: 1 to list the issues, then 15 titles before the last one is kept back
+            got = ratings.counts(gh, tmp_path, turn=turn, keep=1)
+            assert 0 < len(got) < n
+            seen |= set(got)
+            if turn == 0:
+                gh.left = 16
+                assert ratings.read(gh, out, tmp_path, turn=0, keep=1) == len(got)
+                assert json.loads((out / "movies/tt0000039/ratings.json").read_text()) == {"kept": True}
+        assert len(seen) == n  # every title's votes are read within a few runs
+
+        gh.left = 30
+        done = ratings.sync(gh, tmp_path, pause=0, turn=0, keep=10)
+        assert done["waiting"] > 0 and gh.left >= 9  # stopped with requests left for reading the counts
+    finally:
+        ratings.STEP = old_step
+    assert ratings.in_turn([], 3) == [] and ratings.in_turn([1, 2, 3], 0) == [1, 2, 3]

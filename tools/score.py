@@ -355,7 +355,8 @@ def report(d: Path, new: list[str] | None = None, markdown: bool = False, brief:
 
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("title_dir", nargs="?", help="the title's folder, e.g. tracks/movies/tt0111161")
+    ap.add_argument("title_dir", nargs="*", help="the title's folder, e.g. tracks/movies/tt0111161 (with --all: "
+                                                 "only these titles, in the same brief form)")
     ap.add_argument("--new", help="note ids to report on, comma-separated (the bot's pull request comment)")
     ap.add_argument("--all", action="store_true", help="what must be fixed, for every title under tracks/")
     ap.add_argument("--markdown", action="store_true", help="GitHub-flavoured output")
@@ -365,8 +366,12 @@ def main(argv: list[str]) -> int:
                          "URL holding the dist files")
     a = ap.parse_args(argv)
     root = Path(__file__).resolve().parent.parent
-    dirs = ([p.parent for p in sorted((root / "tracks").rglob("title.json"))] if a.all else
-            [Path(a.title_dir)] if a.title_dir else [])
+    dirs = ([Path(d) for d in a.title_dir] if a.title_dir else
+            [p.parent for p in sorted((root / "tracks").rglob("title.json"))] if a.all else [])
+    if a.all and a.title_dir:  # a pull request's titles: one that was deleted has nothing to score
+        dirs = [d for d in dirs if (d / "title.json").is_file()]
+        if not dirs:
+            return 0
     if not dirs:
         ap.print_usage()
         return 1

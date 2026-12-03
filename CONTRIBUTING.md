@@ -7,6 +7,9 @@ A note is one fact, for one moment, with its proof. Three ways to add one, easie
 1. **The form.** [Add a trivia note](../../issues/new?template=note.yml) and press Submit. A bot checks it within a
    minute, turns it into a file and opens a pull request. If something needs fixing it says what; edit the issue and it
    checks again.
+   If someone else's notes for the same title are merged first, the bot makes your pull request again on top of
+   them and leaves out any note that now says the same thing; you don't have to do anything. One person can have 40
+   of these waiting at a time.
 2. **factrack-server.** On a title's page, press **Share** on any note and the same form opens, already filled in.
    Or press **Share my notes** to send every note of yours the community doesn't have yet, through the
    [Add several notes](../../issues/new?template=notes.yml) form: one submission, one pull request.
@@ -83,6 +86,11 @@ The proof stays in the original language. Apps that ask for `es` get every note 
   the bot. Anyone can react 👍 or 👎. `python tools/score.py <title> --votes` and `--rank` show the counts and
   suggest moves ("move X above Y") once a note has a few votes. Votes are opinions about which true notes are best:
   they never replace the proof check, and your order still decides.
+- **Don't edit a bot pull request's branch unless you mean to keep it.** A `note/issue-N` branch with only the
+  bot's commit is made again from the issue whenever its title changes on main. Once you add a commit of your own,
+  the bot leaves the branch to you.
+- With more titles than GitHub allows requests for in an hour (about 450), the votes are refreshed a few hundred
+  titles per run, in turn; the counts already published stay until a title's turn comes.
 - Notes not in the master still reach anyone who chooses "everything".
 
 ## The checks

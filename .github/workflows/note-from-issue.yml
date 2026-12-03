@@ -1,51 +1,125 @@
 # Turns an "Add a trivia note" or "Add several notes" issue into a pull request, so contributors never need git.
 # Repo setting needed once: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
 name: Note from issue
+#
+# With many contributors, two things go wrong if a pull request is only ever made once:
+# - two people send the first notes for the same title, each starting its title.json, so the second can't merge;
+# - a note that says what a just-merged note says was only compared with main as it was then.
+# So when notes land on main, the "refresh" job finds the open bot pull requests for the titles that changed and
+# starts this workflow again for each issue (workflow_dispatch), which makes its pull request afresh from main.
 on:
   issues:
     types: [opened, edited]
+  push:
+    branches: [main]
+    paths: ["tracks/**"]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Issue number to make the pull request from again"
+        required: true
 permissions:
   contents: write
   pull-requests: write
   issues: write
   actions: write
 concurrency:
-  group: note-issue-${{ github.event.issue.number }}
-  cancel-in-progress: true
+  group: note-issue-${{ github.event.issue.number || inputs.issue || 'refresh' }}
+  cancel-in-progress: ${{ github.event_name != 'push' }}
 jobs:
+  refresh:
+    name: Make open pull requests again for titles that just changed
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install jsonschema
+      - name: Start this workflow again for each issue that needs it
+        run: |
+          git fetch -q origin '+refs/heads/note/*:refs/remotes/origin/note/*' || true
+          n=0
+          for issue in $(python tools/issue_to_note.py --stale); do
+            n=$((n + 1))
+            if [ "$n" -gt 40 ]; then echo "More than 40: the rest are picked up by the next merge."; break; fi
+            echo "Making the pull request for issue #${issue} again"
+            gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/note-from-issue.yml/dispatches" \
+              -f ref=main -f "inputs[issue]=${issue}" || true
+          done
+
   make-pr:
     # Only open issues: editing one that's already closed (its PR merged) mustn't make a second PR.
-    if: contains(github.event.issue.labels.*.name, 'note') && github.event.issue.state == 'open'
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'issues' && contains(github.event.issue.labels.*.name, 'note') && github.event.issue.state == 'open')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      ISSUE: ${{ github.event.issue.number }}
+      ISSUE: ${{ github.event.issue.number || inputs.issue }}
+      AGAIN: ${{ github.event_name == 'workflow_dispatch' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install jsonschema
+      - name: Get the issue as it is now
+        id: issue
+        run: |
+          case "$ISSUE" in ''|*[!0-9]*) echo "Not an issue number."; exit 1;; esac
+          gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}" > /tmp/issue.json
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          i = json.load(open("/tmp/issue.json"))
+          json.dump({"issue": i}, open("/tmp/event.json", "w"))
+          labels = [l.get("name") for l in i.get("labels") or [] if isinstance(l, dict)]
+          print("go=" + str(i.get("state") == "open" and "note" in labels and "pull_request" not in i).lower())
+          PY
+          # How many note issues this person has waiting (tools/issue_to_note.py over_limit). The login is only
+          # ever passed as data.
+          login=$(python -c 'import json;print(json.load(open("/tmp/issue.json"))["user"]["login"])')
+          gh api -X GET "repos/${GITHUB_REPOSITORY}/issues" -f creator="$login" -f labels=note -f state=open \
+            -f direction=asc -f per_page=100 --jq '[.[] | select(.pull_request | not) | .number] | join(" ")' > /tmp/open.txt || true
       - name: Read the form (as data only)
         id: note
+        if: steps.issue.outputs.go == 'true'
         run: |
           set +e
-          python tools/issue_to_note.py "$GITHUB_EVENT_PATH" < /dev/null > /tmp/result.json
+          FACTRACK_OPEN_ISSUES="$(cat /tmp/open.txt 2>/dev/null)" \
+            python tools/issue_to_note.py /tmp/event.json < /dev/null > /tmp/result.json
           echo "ok=$(python -c 'import json;print(str(json.load(open("/tmp/result.json"))["ok"]).lower())')" >> "$GITHUB_OUTPUT"
       - name: Tell the contributor what to fix
-        if: steps.note.outputs.ok != 'true'
+        if: steps.issue.outputs.go == 'true' && steps.note.outputs.ok != 'true'
         run: |
           python - <<'PY'
-          import json
+          import json, os
           r = json.load(open("/tmp/result.json"))
-          body = "Thanks! A couple of things to fix before this can become a note (edit the issue and I'll check again):\n\n"
-          body += "\n".join(f"- {p}" for p in r.get("problems", []))
+          problems = "\n".join(f"- {p}" for p in r.get("problems", []))
+          if r.get("waiting"):
+              body = "Thanks! " + r["problems"][0]
+          elif os.environ.get("AGAIN") == "true":
+              body = ("Other notes for this title were merged after you sent this, so I checked yours against them "
+                      "and closed the pull request I had made:\n\n" + problems
+                      + "\n\nIf something here is still new, edit the issue and I'll make a pull request again.")
+          else:
+              body = ("Thanks! A couple of things to fix before this can become a note (edit the issue and I'll "
+                      "check again):\n\n" + problems)
           body += "\n\n---\n_Checked automatically by the Factrack bot._"
           open("/tmp/comment.md", "w").write(body)
           PY
           gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}/comments" -F body=@/tmp/comment.md
+          if [ "$AGAIN" = "true" ]; then
+            # Its pull request holds notes that no longer pass (the same facts are in now): don't leave it mergeable.
+            pr=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?head=${GITHUB_REPOSITORY_OWNER}:note/issue-${ISSUE}&state=open" --jq '.[0].number')
+            if [ -n "$pr" ]; then gh api -X PATCH "repos/${GITHUB_REPOSITORY}/pulls/${pr}" -f state=closed --jq .state || true; fi
+          fi
       - name: Open or update the pull request
-        if: steps.note.outputs.ok == 'true'
+        if: steps.issue.outputs.go == 'true' && steps.note.outputs.ok == 'true'
         run: |
           branch="note/issue-${ISSUE}"
           git config user.name "factrack-bot"
@@ -67,9 +141,13 @@ jobs:
             url="$existing"
           fi
           python - "$what" "$url" <<'PY'
-          import json, sys
+          import json, os, sys
           r = json.load(open("/tmp/result.json"))
-          body = f"Looks good. I turned this into a pull request ({sys.argv[1]}): {sys.argv[2]}\n"
+          if os.environ.get("AGAIN") == "true":
+              body = ("Other notes for this title were merged, so I made your pull request again on top of them "
+                      f"({sys.argv[1]}): {sys.argv[2]}\n")
+          else:
+              body = f"Looks good. I turned this into a pull request ({sys.argv[1]}): {sys.argv[2]}\n"
           skipped = r.get("skipped") or []
           if skipped:
               body += f"\nLeft out {len(skipped)} already in the community repo:\n" + "\n".join(f"- {t}" for t in skipped) + "\n"
@@ -93,6 +171,6 @@ jobs:
                       + "\n\n---\n_Scored automatically by the Factrack bot (tools/score.py)._\n")
               open("/tmp/score.md", "w").write(body)
           PY
-          if [ -s /tmp/score.md ]; then
+          if [ -s /tmp/score.md ] && [ "$AGAIN" != "true" ]; then  # once per pull request, not per rebuild
             gh api "repos/${GITHUB_REPOSITORY}/issues/${url##*/}/comments" -F body=@/tmp/score.md || true
           fi
