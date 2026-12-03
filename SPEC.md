@@ -202,8 +202,22 @@ A goof needs proof like any other note: a source that describes the mistake.
 The note's `text` **MUST** be a rewrite, never a copy. To test: reduce both the text and the quote (Unicode NFKD;
 remove combining marks; lowercase; turn every character that isn't a letter or number into a space; collapse
 spaces). If the reduced text is at least 40 columns wide and its longest common substring with the reduced quote is
-at least 60% of its length, it is a copy. Text from sources that don't allow reuse (IMDb trivia, for example) **MAY** be quoted
-as proof only. A Writer **MUST NOT** set `reviewed` for a note whose proof it hasn't shown to a person.
+at least 60% of its length, it is a copy. A Writer **MUST NOT** set `reviewed` for a note whose proof it hasn't shown to a person.
+
+**Which sources count.** A proof is a page anyone can open that states the fact itself: an encyclopedia (Wikipedia
+first), an interview, a news story, a magazine or trade-press feature, a review, a book, or the studio's or a
+filmmaker's own page. These don't count:
+
+- **Trivia sites** (IMDb and the like, whose text can't be republished and whose trivia is often unchecked). A note
+  whose only proof links to one is refused by the community's checks and can't be reviewed. A Writer **SHOULD** use
+  them only to find a fact, then quote the source they cite.
+- Wikipedia mirrors, social media posts, video sites, forum threads and reader comments, or anything else that only
+  repeats a claim without standing behind it.
+
+**AI writers and the web.** When a Writer's AI reads web pages beyond Wikipedia, the Writer **MUST** fetch each page
+itself and keep a note only when its `quote` is found word for word in the text it fetched (after collapsing
+whitespace), so the proof is always a page that was really read. The `url` is that page's address after redirects and
+`retrieved` the day it was read. Where a page offers a permanent or archived link, a Writer **SHOULD** use it.
 
 ### 3.5 Bundle and Track
 
