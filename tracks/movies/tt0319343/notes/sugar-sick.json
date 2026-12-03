@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sugar-sick",
+  "start_ms": 2654160,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Is there sugar in syrup?",
+    "cue_start_ms": 2654160,
+    "near": [
+      {
+        "text": "Yes.",
+        "cue_start_ms": 2650039
+      },
+      {
+        "text": "You like sugar, huh?",
+        "cue_start_ms": 2652340
+      },
+      {
+        "text": "Yes.",
+        "cue_start_ms": 2655945
+      },
+      {
+        "text": "Then yes.",
+        "cue_start_ms": 2657111
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Will Ferrell said eating all of Buddy's sugary food actually made him feel sick.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Elf (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388595749",
+      "quote": "Ferrell said in interviews that he suffered ill effects after eating the sugary foods that Buddy consumes in the film.",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
