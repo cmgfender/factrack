@@ -77,6 +77,10 @@ The proof stays in the original language. Apps that ask for `es` get every note 
   order and slots new notes in by score. Review and `--rank` show the same hints, and `--rank` takes the suggestion
   with `s`. The bot posts the hints on each note pull request. The score can't tell how surprising a fact is; that's
   still your call, and nothing about it is stored in the notes.
+- **Votes.** Every title has a "Rate the notes" issue (label `ratings`) with one comment per note, kept up to date by
+  the bot. Anyone can react 👍 or 👎. `python tools/score.py <title> --votes` and `--rank` show the counts and
+  suggest moves ("move X above Y") once a note has a few votes. Votes are opinions about which true notes are best:
+  they never replace the proof check, and your order still decides.
 - Notes not in the master still reach anyone who chooses "everything".
 
 ## The checks

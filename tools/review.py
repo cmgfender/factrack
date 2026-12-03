@@ -124,7 +124,7 @@ def rank(d: Path, order: str | None) -> int:
             n = reviewed[i]
             print(f"{k:>3}. {'★' if i in current else ' '} {_at(int(n.get('start_ms') or 0))}  {n.get('text')}")
         try:
-            a = scorer.analyse(d)
+            a = scorer.analyse(d, scorer.load_votes(d, "community"))  # with the community's 👍/👎, when online
         except Exception:
             a = None
         suggested = a["suggested"] if a else []
@@ -135,6 +135,10 @@ def rank(d: Path, order: str | None) -> int:
                 print(f"   leaves out {i}: " + "; ".join(a["fix"][i] + a["check"][i]))
             counts = ", ".join(f"{lv.capitalize()} {len(ids)}" for lv, ids in a["preview"].items())
             print(f"   viewers would see {counts} notes")
+        for i, above in (a or {}).get("move_up", []):
+            v, w = a["votes"][i], a["votes"].get(above) or {"up": 0, "down": 0}
+            print(f"   The community suggests moving {i} (👍{v['up']} 👎{v['down']}) above {above} "
+                  f"(👍{w['up']} 👎{w['down']})")
         print("\nType the numbers for the master, best first (e.g. 4 1 7)" +
               (", or s to take the suggestion" if a and suggested != current else "") + ". Enter keeps it as it is.")
         while True:

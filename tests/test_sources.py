@@ -103,3 +103,18 @@ def test_fetch_track_with_cues_comes_back_fitted(monkeypatch):
     s.add_cues(cues)
     assert s.fitted and s.stats == v["expected"]["stats"]
     assert s.change(level="heavy").fitted
+
+
+def test_ratings_give_a_rate_link_per_note_and_never_break_anything(monkeypatch):
+    url = "https://github.com/cmgfender/factrack/issues/9#issuecomment-1"
+    seen = []
+    routes(monkeypatch, {f.DIST: {"issue": "x", "notes": {"a": {"url": url, "up": 3, "down": 1}}}}, seen)
+    r = f.fetch_ratings("tt1")
+    assert seen == [f"{f.DIST}/movies/tt1/ratings.json"]
+    assert f.rate_url("a", r) == url and f.rate_url("b", r) is None
+    assert f.rate_url("a", {"notes": {"a": {"url": "javascript:alert(1)"}}}) is None
+    routes(monkeypatch, {}, [])
+    assert f.fetch_ratings("tt1") == {"notes": {}}
+    routes(monkeypatch, {f.DIST: "down"}, [])
+    assert f.fetch_ratings("tt1") == {"notes": {}}
+    assert f.rate_url("a", None) is None

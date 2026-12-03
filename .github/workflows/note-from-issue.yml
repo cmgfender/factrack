@@ -86,7 +86,7 @@ jobs:
           if paths:
               d = paths[0].parent.parent
               ids = ",".join(p.stem for p in paths)
-              out = subprocess.run([sys.executable, "tools/score.py", str(d), "--new", ids, "--markdown"],
+              out = subprocess.run([sys.executable, "tools/score.py", str(d), "--new", ids, "--markdown", "--votes"],
                                    capture_output=True, text=True, timeout=120).stdout
               body = ("First-pass ranking hints (a maintainer still checks every proof and picks the order):\n\n"
                       + out + "\n✗ must be fixed before the note can go in the official master. ? is worth a look."

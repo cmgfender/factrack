@@ -74,6 +74,7 @@ and you can start small and go deeper later without changing anything you've bui
 | How they look | Your own UI, or SubRip / WebVTT subtitles with a prefix, at the top or bottom, alone or with dialogue | `toSrt`, `toVtt`, `toCombinedSrt` |
 | Dialogue to fit with | The copy's SubRip or WebVTT subtitles | `parseSrt` reads both |
 | Sharing | A prefilled "Add a trivia note" link for any note, to any repository | `contributeUrl(note, title, { repo })` |
+| Rating | A "Rate this note" link (👍 or 👎 on GitHub) and the counts so far | `fetchRatings(imdb)`, `rateUrl(id, ratings)` |
 
 **Where the notes come from is one option, too.** Out of the box, apps read the community repository directly: no
 server, no account, nothing to set up. Apps whose viewers run [factrack-server](https://github.com/cmgfender/factrack-server)

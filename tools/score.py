@@ -38,6 +38,8 @@ from issue_to_note import NEAR_MS, _words, same_fact  # noqa: E402
 
 CROWD_MS = 2 * 60_000
 CROWD_MAX = 6
+VOTES_MIN = 3  # votes a note needs before the community's view is shown as a suggestion
+DIST = "https://raw.githubusercontent.com/cmgfender/factrack/dist"
 ROOM_MS = 5 * 60_000  # a stretch this long with no note is listed as room for more (Maximalist players fill them)
 
 # How tied a kind of fact is to the moment it shows at. Goofs and hidden details only make sense on that frame;
@@ -175,14 +177,44 @@ def _at(ms: int) -> str:
     return f"{s // 3600}:{s // 60 % 60:02}:{s % 60:02}"
 
 
+def load_votes(d: Path, where: str | None) -> dict[str, dict]:
+    """{note id: {"up", "down", "url"}} from the title's ratings.json (tools/ratings.py): a folder holding the dist
+    files, a URL to them, or "community" for the community's. Missing or unreadable: no votes, never an error."""
+    if not where:
+        return {}
+    root = Path(__file__).resolve().parent.parent / "tracks"
+    try:
+        path = d.resolve().relative_to(root.resolve()).as_posix()
+    except ValueError:
+        path = f"{d.parent.name}/{d.name}"
+    base = DIST if where == "community" else where.rstrip("/")
+    try:
+        if base.startswith(("https://", "http://")):
+            import urllib.request
+            with urllib.request.urlopen(f"{base}/{path}/ratings.json", timeout=10) as r:
+                data = json.loads(r.read())
+        else:
+            data = json.loads((Path(base) / path / "ratings.json").read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    notes = data.get("notes") if isinstance(data, dict) else None
+    return {i: {"up": int(v.get("up") or 0), "down": int(v.get("down") or 0), "url": v.get("url")}
+            for i, v in (notes or {}).items() if isinstance(v, dict)}
+
+
+def _net(v: dict | None) -> int:
+    return (v or {}).get("up", 0) - (v or {}).get("down", 0)
+
+
 def _lines(note: dict) -> str:
     anchor = note.get("anchor") if isinstance(note.get("anchor"), dict) else {}
     return " ".join([str(anchor.get("text") or "")] +
                     [str(x.get("text") or "") for x in anchor.get("near") or [] if isinstance(x, dict)])
 
 
-def analyse(d: Path) -> dict:
-    """Everything the report shows, as data (tests and the bot use this)."""
+def analyse(d: Path, votes: dict[str, dict] | None = None) -> dict:
+    """Everything the report shows, as data (tests and the bot use this). `votes`: see load_votes."""
+    votes = votes or {}
     bundle = load_bundle(d)
     notes: dict[str, dict] = {}
     for n in bundle["notes"]:
@@ -190,7 +222,11 @@ def analyse(d: Path) -> dict:
             notes.setdefault(n["id"], n)
     # Text a viewer already sees: the title and every dialogue line the notes are tied to (character names).
     known = str(bundle.get("title") or "") + " " + " ".join(_lines(n) for n in notes.values())
-    sc = {i: score(n, known) for i, n in notes.items()}
+    # The community's votes move a score by up to 15 either way, once a note has VOTES_MIN of them.
+    sc = {i: max(0, min(100, score(n, known) + (max(-15, min(15, 5 * _net(votes.get(i))))
+                                                if sum((votes.get(i) or {}).get(k, 0) for k in ("up", "down"))
+                                                >= VOTES_MIN else 0)))
+          for i, n in notes.items()}
     fix, check = {}, {}
     for i, n in notes.items():
         fix[i], check[i] = flags(n, known)
@@ -242,21 +278,30 @@ def analyse(d: Path) -> dict:
     end = int((bundle.get("reference") or {}).get("runtime_ms") or max((s for s, _ in starts), default=0))
     marks = [60_000] + [s for s, _ in starts if 60_000 < s < end - 60_000] + [end - 60_000]
     room = sorted(((a, b) for a, b in zip(marks, marks[1:]) if b - a >= ROOM_MS), key=lambda g: (g[0] - g[1], g[0]))
-    return {"title": str(bundle.get("title") or ""), "notes": notes, "room": room, "score": sc, "fix": fix, "check": check,
+    # The community's view of the order: a note with clearly more net 👍 than the note just above it (and enough
+    # votes to mean something) is suggested for a move up. Only a suggestion: the maintainer's order stands.
+    def total(i):
+        return sum((votes.get(i) or {}).get(k, 0) for k in ("up", "down"))
+    move_up = [(i, above) for above, i in zip(order, order[1:])
+               if total(i) >= VOTES_MIN and _net(votes.get(i)) >= _net(votes.get(above)) + VOTES_MIN]
+    return {"title": str(bundle.get("title") or ""), "notes": notes, "room": room, "votes": votes, "move_up": move_up, "score": sc, "fix": fix, "check": check,
             "repeat_of": repeat_of, "crowded": crowded, "current": current, "suggested": order,
             "dropped": [i for i in current if i not in ok], "queue": queue, "preview": preview}
 
 
-def report(d: Path, new: list[str] | None = None, markdown: bool = False, brief: bool = False) -> str:
+def report(d: Path, new: list[str] | None = None, markdown: bool = False, brief: bool = False,
+           votes: dict[str, dict] | None = None) -> str:
     """The maintainer's report, or with `new` the bot's comment on a pull request adding those notes."""
-    a = analyse(d)
+    a = analyse(d, votes)
     notes, sc, fix, check = a["notes"], a["score"], a["fix"], a["check"]
     b = "**" if markdown else ""
     out = [f"{b}{a['title']}{b}: {len(notes)} notes, {len(a['current'])} in the master."]
 
     def line(i: str) -> str:
         n = notes[i]
-        return f"{_at(int(n.get('start_ms') or 0))}  score {sc[i]:>3}  {i}: {str(n.get('text') or '')[:80]}"
+        v = a["votes"].get(i)
+        tally = f"  👍{v['up']} 👎{v['down']}" if v and (v["up"] or v["down"]) else ""
+        return f"{_at(int(n.get('start_ms') or 0))}  score {sc[i]:>3}{tally}  {i}: {str(n.get('text') or '')[:80]}"
 
     def marks(i: str, pad: str) -> str:
         return "".join(f"\n{pad}✗ {f}" for f in fix[i]) + "".join(f"\n{pad}? {f}" for f in check[i])
@@ -290,6 +335,12 @@ def report(d: Path, new: list[str] | None = None, markdown: bool = False, brief:
             if a["room"]:
                 out.append(f"\n{b}Room for more{b} (no note for {ROOM_MS // 60_000}+ minutes; notes here help most):")
                 out += [f"- {_at(lo)} to {_at(hi)} ({(hi - lo) // 60_000} minutes)" for lo, hi in a["room"][:5]]
+            if a["move_up"]:
+                out.append(f"\n{b}The community suggests{b} (votes; your order still decides):")
+                def t(i):
+                    v = a["votes"].get(i) or {"up": 0, "down": 0}
+                    return f"👍{v['up']} 👎{v['down']}"
+                out += [f"- move {i} ({t(i)}) above {above} ({t(above)})" for i, above in a["move_up"]]
             if a["dropped"]:
                 out.append(f"\n{b}Take out of the master{b} (flagged above): " + ", ".join(a["dropped"]))
             if a["suggested"] != a["current"]:
@@ -309,6 +360,9 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--all", action="store_true", help="what must be fixed, for every title under tracks/")
     ap.add_argument("--markdown", action="store_true", help="GitHub-flavoured output")
     ap.add_argument("--json", action="store_true", help="the analysis as JSON")
+    ap.add_argument("--votes", nargs="?", const="community", metavar="WHERE",
+                    help="show the community's 👍/👎 (tools/ratings.py): the community's by default, or a folder or "
+                         "URL holding the dist files")
     a = ap.parse_args(argv)
     root = Path(__file__).resolve().parent.parent
     dirs = ([p.parent for p in sorted((root / "tracks").rglob("title.json"))] if a.all else
@@ -322,13 +376,14 @@ def main(argv: list[str]) -> int:
         if not (d / "title.json").is_file():
             print(f"  ✗ {d} isn't a title folder (no title.json).")
             return 1
+        votes = load_votes(d, a.votes)
         if a.json:
-            r = analyse(d)
+            r = analyse(d, votes)
             r.pop("notes")
             print(json.dumps(r, ensure_ascii=False, indent=2))
             continue
         new = [x.strip() for x in a.new.split(",") if x.strip()] if a.new else None
-        print(report(d, new, a.markdown, brief=a.all))
+        print(report(d, new, a.markdown, brief=a.all, votes=votes))
         print()
     return 0
 

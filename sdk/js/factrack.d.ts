@@ -68,6 +68,9 @@ export const COMMUNITY_REPO: string;
 export function contributeParams(note: any, title: any): [string, string][];
 /** A link to the community's note form, already filled in with this note. Show as a button or a QR code. */
 export function contributeUrl(note: any, title: any, opts?: { repo?: string }): string;
+export interface Ratings { issue?: string; notes: Record<string, { url: string; up: number; down: number }>; }
+export function fetchRatings(imdb: string, opts?: { season?: number; episode?: number; base?: string; fetch?: typeof globalThis.fetch }): Promise<Ratings>;
+export function rateUrl(noteId: string, ratings: Ratings | null | undefined): string | null;
 
 export const CATEGORY_GROUPS: Record<"trivia" | "goofs" | "details" | "other", string[]>;
 /** Every category and the name to show people. */

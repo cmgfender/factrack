@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- `fetch_ratings` and `rate_url`: the community's 👍/👎 for a title's notes and a "Rate this note" link for each
+  (SPEC Appendix C). A missing ratings file gives no ratings, never an error.
+
 ## 0.2.1
 
 - A title with no notes no longer crashes a player: showing notes, the timeline and SubRip/WebVTT output treat a

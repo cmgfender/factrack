@@ -75,11 +75,16 @@ jobs:
       cancel-in-progress: false
     permissions:
       contents: write
+      issues: read  # the community's 👍/👎 counts (tools/ratings.py read)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: python tools/build.py /tmp/dist
+      - name: Add the community's ratings (a hint for apps; never stops a publish)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/ratings.py read /tmp/dist || echo "Ratings left out this time."
       - name: Push to dist
         run: |
           cd /tmp/dist
