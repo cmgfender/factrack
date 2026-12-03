@@ -73,3 +73,34 @@ def test_maintainers_can_rank_reviewed_notes_into_the_master(tmp_path):
     assert json.loads((d / "title.json").read_text())["official"] == ["bell", "light"]
     r = run("validate.py", str(d), cwd=tmp_path)
     assert r.returncode == 0, r.stdout
+
+
+IMDB = ["--source", "IMDb: Example trivia", "--url", "https://www.imdb.com/title/tt0000001/trivia/",
+        "--quote", "the lighthouse scene was filmed over three weeks on the coast of Maine in the spring"]
+
+
+def test_a_trivia_site_alone_is_not_proof(tmp_path):
+    """The Last Samurai, 2026-12-02: shared AI notes cited only IMDb trivia. The tools refuse that now."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import validate
+    assert validate.only_trivia_sites([{"url": "https://m.imdb.com/title/tt1/trivia"}])
+    assert not validate.only_trivia_sites([{"url": "https://www.imdb.com/x"}, {"url": "https://en.wikipedia.org/wiki/X"}])
+    assert not validate.trivia_site("https://en.wikipedia.org/wiki/IMDb") and not validate.trivia_site("https://notimdb.com")
+
+    r = run("new_note.py", "tt0000001", "--title", "Example", "--at", "10:00", "--line", "Look at the light.",
+            "--text", "The lighthouse scenes took three weeks to film on location in Maine.", "--category", "location",
+            *IMDB, cwd=tmp_path)
+    assert r.returncode == 1 and "trivia site" in r.stdout and "Not saved" in r.stdout
+    assert not (tmp_path / "tracks").exists() or not list((tmp_path / "tracks").rglob("*.json"))
+
+    # One already in the repo stays as it is, but can't be marked reviewed, by hand or with review.py.
+    assert new_note(tmp_path, "--category", "location").returncode == 0
+    (p,) = (tmp_path / "tracks/movies/tt0000001/notes").glob("*.json")
+    n = json.loads(p.read_text())
+    n["sources"][0]["url"] = "https://www.imdb.com/title/tt0000001/trivia/"
+    p.write_text(json.dumps(n))
+    assert not any("trivia site" in x for x in validate.check_file(p))
+    r = run("review.py", "tracks/movies/tt0000001", cwd=tmp_path, stdin="y\n\n")
+    assert "Can't be reviewed" in r.stdout and json.loads(p.read_text())["reviewed"] is False
+    p.write_text(json.dumps(dict(n, reviewed=True)))
+    assert any("can't be reviewed" in x for x in validate.check_file(p))

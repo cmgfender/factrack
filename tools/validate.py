@@ -87,6 +87,29 @@ def _plain(err) -> str:
 
 
 MAX_QUOTE = 400  # quotes are published with the note: keep them to what proves it
+# Trivia sites aren't accepted as proof (CONTRIBUTING): their trivia is often unchecked, and the text isn't ours to copy.
+TRIVIA_SITES = ("imdb.com", "imdb.to", "moviemistakes.com", "trivia.com", "mentalfloss.com", "tvtropes.org",
+                "funtrivia.com", "factinate.com", "ranker.com", "cbr.com", "screenrant.com", "looper.com")
+
+
+def trivia_site(url) -> bool:
+    """True for a link to a trivia site (TRIVIA_SITES), or to one of its subdomains."""
+    from urllib.parse import urlsplit
+    try:
+        host = (urlsplit(str(url or "").strip()).hostname or "").lower().rstrip(".")
+    except ValueError:
+        return False
+    return any(host == d or host.endswith("." + d) for d in TRIVIA_SITES)
+
+
+def only_trivia_sites(sources) -> bool:
+    """True when a note has sources and every one links to a trivia site, so nothing accepted proves it."""
+    links = [s.get("url") for s in sources or [] if isinstance(s, dict)]
+    return bool(links) and all(trivia_site(u) for u in links)
+
+
+TRIVIA_PROOF = ("its only proof is IMDb or another trivia site, which isn't accepted. Find the fact in Wikipedia, an "
+                "interview, a news story or a book, and use that as the source")
 
 
 def note_problems(n: dict, runtime: int | None = None) -> list[str]:
@@ -112,6 +135,8 @@ def note_problems(n: dict, runtime: int | None = None) -> list[str]:
             out.append(f"note {nid}: a source link must start with https:// or http://")
         if copied_from(texts[0][1], str(s.get("quote", ""))):
             out.append(f"note {nid}: reword it; it copies the source sentence. Write the fact in your own words (never copy IMDb or other trivia text)")
+    if n.get("reviewed") is True and only_trivia_sites(n.get("sources")):
+        out.append(f"note {nid} can't be reviewed: {TRIVIA_PROOF}")
     if (n.get("translations") or {}).get(n.get("lang", "en")):
         out.append(f"note {nid}: a translation can't be in the note's own language")
     if runtime and isinstance(n.get("start_ms"), int) and n["start_ms"] > runtime:
