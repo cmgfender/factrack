@@ -72,6 +72,17 @@ def pick_category(name: str) -> str:
             return kinds[int(ans) - 1]
 
 
+def _tidy(d: Path, created: bool, ep) -> None:
+    """Undo the title folder this run made, so a refused note leaves nothing behind."""
+    if created:
+        (d / "title.json").unlink(missing_ok=True)
+        for empty in (d / "notes", d, *([d.parent] if ep else [])):
+            try:
+                empty.rmdir()
+            except OSError:
+                pass
+
+
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("imdb", help="IMDb id of the movie or show, e.g. tt0111161 (no IMDb id? tmdb-550, or tvdb-81189 for a show)")
@@ -151,6 +162,11 @@ def main(argv: list[str]) -> int:
         note["author"] = a.author
     if a.spoiler:
         note["spoiler"] = True
+    if validate.only_trivia_sites(note["sources"]):
+        print("Not saved. Fix this and run the same command again:")
+        print(f"  ✗ The note: {validate.TRIVIA_PROOF}.")
+        _tidy(d, created, ep)
+        return 1
     path = d / "notes" / f"{nid}.json"
     if path.exists() and a.id:
         print(f"  ✗ A note called {nid} already exists for this title. Pick another --id.")
@@ -167,13 +183,7 @@ def main(argv: list[str]) -> int:
                                             if "official" not in p and not p.startswith("notes/")]
     if problems:  # don't leave a file that fails the checks where it could be committed by mistake
         path.unlink()
-        if created:
-            (d / "title.json").unlink(missing_ok=True)
-            for empty in (d / "notes", d, *([d.parent] if ep else [])):
-                try:
-                    empty.rmdir()
-                except OSError:
-                    pass
+        _tidy(d, created, ep)
         print("Not saved. Fix this and run the same command again:")
         for p in problems:
             print("  ✗ " + p)

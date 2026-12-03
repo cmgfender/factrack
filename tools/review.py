@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import score as scorer  # noqa: E402
+import validate  # noqa: E402
 
 
 def _at(ms: int) -> str:
@@ -80,6 +81,9 @@ def review(d: Path, show_all: bool) -> int:
                 print(f"   ✗ {f}. Fix the note or its quote first, or answer n.")
             for f in a["check"][i]:
                 print(f"   ? {f}")
+        if validate.only_trivia_sites(n.get("sources")):
+            print(f"   ✗ Can't be reviewed: {validate.TRIVIA_PROOF}.\n")
+            continue
         ans = input("   Supported? [y/n/q] ").strip().lower()
         if ans == "q":
             break

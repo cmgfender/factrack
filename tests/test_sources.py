@@ -118,3 +118,35 @@ def test_ratings_give_a_rate_link_per_note_and_never_break_anything(monkeypatch)
     routes(monkeypatch, {f.DIST: "down"}, [])
     assert f.fetch_ratings("tt1") == {"notes": {}}
     assert f.rate_url("a", None) is None
+
+
+def test_files_too_big_to_be_real_are_refused(monkeypatch):
+    """SPEC 12: a file over 16 MB, or a bundle of more than 10,000 notes, is refused, read no further than that."""
+    import io
+
+    class Answer(io.BytesIO):
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    reads = []
+
+    def answer(body):
+        def urlopen(req, timeout=None):
+            a = Answer(body)
+            real = a.read
+            a.read = lambda n=-1: reads.append(n) or real(n)
+            return a
+        monkeypatch.setattr(f.urllib.request, "urlopen", urlopen)
+
+    answer(b" " * (f.MAX_FILE_BYTES + 10))
+    with pytest.raises(OSError, match="16 MB"):
+        f._get_json("https://example.org/bundle.json")
+    assert reads == [f.MAX_FILE_BYTES + 1]
+    answer(json.dumps({"notes": [{}] * (f.MAX_NOTES + 1)}).encode())
+    with pytest.raises(OSError, match="10,000 notes"):
+        f._get_json("https://example.org/bundle.json")
+    answer(json.dumps({"notes": [{}] * 3}).encode())
+    assert len(f._get_json("https://example.org/bundle.json")["notes"]) == 3
