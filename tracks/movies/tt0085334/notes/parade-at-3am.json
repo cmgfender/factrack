@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "parade-at-3am",
+  "start_ms": 3905246,
+  "duration_ms": 8000,
+  "anchor": {
+    "text": "Mom, this is just the same old dumb parade as last year.",
+    "cue_start_ms": 3905246,
+    "near": [
+      {
+        "text": "The store's going to close soon and Santa will be gone.",
+        "cue_start_ms": 3888928
+      },
+      {
+        "text": "Ralphie, Santa's not going anyplace. Just be still!",
+        "cue_start_ms": 3891564
+      },
+      {
+        "text": "- Ralphie, will you please calm down. - Mom...",
+        "cue_start_ms": 3907781
+      },
+      {
+        "text": "- Hush! - Shut up, Ralphie!",
+        "cue_start_ms": 3911386
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The parade was shot at 3 a.m. because by day, Cleveland's newer Erieview Tower and Federal Building would show in the shot.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: A Christmas Story",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388981699",
+      "quote": "The parade was filmed late at night (3 a.m.) because during the daytime the newer Erieview Tower and Federal Building were visible from the Public Square",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
