@@ -225,7 +225,20 @@ def render_cases():
                  ("w2", 30000, 8000, "这座灯塔真实存在，位于缅因州海岸，至今仍在使用。"),
                  ("w3", 50000, 8000, "「ショーシャンクの空に」は、Blu-ray版で約142分です。"))
     wide["language"] = "ja"
-    return {"06-untrusted-markup": markup, "07-wide-scripts": wide}, {"01-overlaps": (combined, dialogue)}
+    # SPEC 8.1 step 2: AI-written notes no person has checked say so; reviewed or human-written notes don't.
+    ai = track(("a1", 10000, 7000, "The lighthouse scenes took three weeks to film on the coast of Maine."),
+               ("a2", 30000, 6000, "Checked by a person, so no label."),
+               ("a3", 50000, 6000, "Written by a person, not reviewed yet: no label either."),
+               ("a4", 70000, 6000, "No origin at all counts as AI."))
+    ai["notes"][0].update(origin="ai", reviewed=False)
+    ai["notes"][1].update(origin="ai", reviewed=True)
+    ai["notes"][2].update(origin="human", reviewed=False)
+    ai["notes"][3].pop("origin", None)
+    ai["notes"][3]["reviewed"] = "true"  # only the JSON value true counts as reviewed
+    combined_ai = track(("u1", 9000, 8000, "Written by AI and not checked yet."))
+    combined_ai["notes"][0].update(origin="ai", reviewed=False)
+    return ({"06-untrusted-markup": markup, "07-wide-scripts": wide, "08-unchecked-ai-untrusted": ai},
+            {"01-overlaps": (combined, dialogue), "02-unchecked-ai": (combined_ai, dialogue)})
 
 
 JA_LINES = [(10, "ようこそ、ガル・ロックへ。"), (60, "前の灯台守は急いで出て行った。"), (120, "フェリーが来る前に灯りをつけろ。"),

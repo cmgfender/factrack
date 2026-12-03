@@ -36,6 +36,12 @@ export const LEVELS: Record<Level, number>;
 export const SETS: NoteSet[];
 export const SPEEDS: number[];
 export const DEFAULT_PREFIX: string;
+/** SPEC 5: the label an AI-written note no person has checked carries wherever it's shown. */
+export const UNCHECKED_LABEL: string;
+/** SPEC 5: the warning shown near such a note's proof. */
+export const UNCHECKED_WARNING: string;
+/** SPEC 5: written by AI (origin "ai", or absent) and not reviewed. */
+export function unchecked(note: Partial<Note>): boolean;
 /** movies/{id} or tv/{show}/s01e02. Throws for an id that isn't tt…, tmdb-… (or tvdb-… for a show). */
 export function titlePath(imdb: string, opts?: { season?: number; episode?: number }): string;
 export function fetchIndex(opts?: { base?: string; fetch?: typeof globalThis.fetch }): Promise<{ titles: any[] }>;
@@ -55,8 +61,8 @@ export function parseSrt(text: string, opts?: { tsZero?: number }): Cue[];
 export function fmt(ms: number): string;
 export function wrap(text: string, width?: number): string[];
 export function pages(text: string): string[][];
-export function toSrt(track: Track, opts?: { prefix?: string; top?: boolean }): string;
-export function toCombinedSrt(track: Track, dialogue: Cue[], opts?: { prefix?: string; italic?: boolean }): string;
+export function toSrt(track: Track, opts?: { prefix?: string; top?: boolean; uncheckedLabel?: string }): string;
+export function toCombinedSrt(track: Track, dialogue: Cue[], opts?: { prefix?: string; italic?: boolean; uncheckedLabel?: string }): string;
 export class NoteTimeline {
   constructor(track: Track, onChange: (note: Note | null) => void);
   current: Note | null;
@@ -81,7 +87,7 @@ export function repoBase(repo: string): string;
 export function mergeBundles(own: Bundle | null, community: Bundle | null, cues?: Cue[]): Bundle | null;
 export function mergeAll(bundles: (Bundle | null)[], cues?: Cue[]): Bundle | null;
 /** The track as WebVTT, for browsers, HLS and Apple players. */
-export function toVtt(track: Track, opts?: { prefix?: string; top?: boolean }): string;
+export function toVtt(track: Track, opts?: { prefix?: string; top?: boolean; uncheckedLabel?: string }): string;
 /** parseSrt reads WebVTT too; this is the same function. */
 export function parseVtt(text: string, opts?: { tsZero?: number }): Cue[];
 export function columns(text: string): number;

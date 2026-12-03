@@ -829,6 +829,17 @@ List<Cue> parseSrt(String text, {int tsZero = defaultTsZero}) {
 }
 
 const defaultPrefix = 'ⓘ ';
+
+/// SPEC 5: an AI-written note no person has checked carries this label wherever it's shown, and the warning near
+/// its proof. Apps may translate both for the viewer's language. Reviewed notes and notes people wrote never do.
+const uncheckedLabel = 'AI, not checked';
+const uncheckedWarning = 'Written by AI and not yet checked by a person, so it may not be accurate. Check its proof.';
+
+/// SPEC 5: written by AI (origin "ai", or absent) and not reviewed (anything but the JSON value true).
+bool unchecked(Map note) {
+  final origin = note['origin'] is String ? note['origin'] as String : 'ai';
+  return origin != 'human' && note['reviewed'] != true;
+}
 const _lineWidth = 42, _linesPerPage = 2;
 int _cps(String s) => s.runes.length;
 
@@ -904,7 +915,7 @@ List<List<String>> pages(String text) {
   return [for (var i = 0; i < best.length; i += _linesPerPage) best.sublist(i, (i + _linesPerPage).clamp(0, best.length))];
 }
 
-List<List<dynamic>> _notePages(Json track, String prefix) {
+List<List<dynamic>> _notePages(Json track, String prefix, [String label = uncheckedLabel]) {
   final raw = track['notes'];
   final notes = [for (final n in raw is List ? raw : const []) if (usable(n)) (n as Map).cast<String, dynamic>()]
     ..sort((a, b) {
@@ -914,7 +925,8 @@ List<List<dynamic>> _notePages(Json track, String prefix) {
   final out = <List<dynamic>>[];
   for (final note in notes) {
     final body = _plain(_clean(note['text'] as String));
-    final text = _trim(prefix).isNotEmpty ? _clean(prefix + body) : body;
+    var text = _trim(prefix).isNotEmpty ? _clean(prefix + body) : body;
+    if (unchecked(note) && _trim(label).isNotEmpty) text = _clean('$text (${_plain(_clean(label))})'); // SPEC 8.1 step 2
     final pl = pages(text);
     final sizes = [for (final p in pl) p.fold<int>(0, (n, l) => n + _cps(l))];
     final total = sizes.fold<int>(0, (a, b) => a + b) == 0 ? 1 : sizes.fold<int>(0, (a, b) => a + b);
@@ -931,8 +943,8 @@ List<List<dynamic>> _notePages(Json track, String prefix) {
 }
 
 /// The track as an .srt file, exactly per the spec.
-String toSrt(Json track, {String prefix = defaultPrefix, bool top = false}) {
-  final p = _notePages(track, prefix);
+String toSrt(Json track, {String prefix = defaultPrefix, bool top = false, String label = uncheckedLabel}) {
+  final p = _notePages(track, prefix, label);
   return [
     for (var i = 0; i < p.length; i++)
       '${i + 1}\n${fmt(p[i][0] as int)} --> ${fmt(p[i][1] as int)}\n${top ? r'{\an8}' : ''}${(p[i][2] as List<String>).join('\n')}\n'
@@ -945,8 +957,8 @@ List<Cue> parseVtt(String text, {int tsZero = defaultTsZero}) => parseSrt(text, 
 String _fmtVtt(int ms) => fmt(ms).replaceFirst(',', '.');
 
 /// The track as WebVTT (SPEC 8.4), for browsers, HLS and Apple players: the same cues as [toSrt].
-String toVtt(Json track, {String prefix = defaultPrefix, bool top = false}) {
-  final p = _notePages(track, prefix);
+String toVtt(Json track, {String prefix = defaultPrefix, bool top = false, String label = uncheckedLabel}) {
+  final p = _notePages(track, prefix, label);
   return [
     'WEBVTT\n',
     for (var i = 0; i < p.length; i++)
@@ -956,9 +968,9 @@ String toVtt(Json track, {String prefix = defaultPrefix, bool top = false}) {
 }
 
 /// One track with the copy's dialogue and the trivia together, never overlapping.
-String toCombinedSrt(Json track, List<Cue> dialogue, {String prefix = defaultPrefix, bool italic = true}) {
+String toCombinedSrt(Json track, List<Cue> dialogue, {String prefix = defaultPrefix, bool italic = true, String label = uncheckedLabel}) {
   final events = [
-    for (final p in _notePages(track, prefix)) [p[0] as int, p[1] as int, 't', p[2] as List<String>],
+    for (final p in _notePages(track, prefix, label)) [p[0] as int, p[1] as int, 't', p[2] as List<String>],
     for (final c in dialogue)
       if (c.endMs > c.startMs) [c.startMs, c.endMs, 'd', c.lines.isNotEmpty ? c.lines : [c.text]],
   ];

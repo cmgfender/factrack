@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- AI-written notes no person has checked are marked (SPEC 5): `unchecked`, `UNCHECKED_LABEL` and `UNCHECKED_WARNING` for apps, and SubRip/WebVTT output adds
+  `(AI, not checked)` to those notes only. Pass your own label to translate it.
 - `fetchRatings` and `rateUrl`: the community's 👍/👎 for a title's notes and a "Rate this note" link for each
   (SPEC Appendix C). A missing ratings file gives no ratings, never an error.
 - Files over 16 MB, and bundles of more than 10,000 notes, are refused (SPEC 12), and nothing past 16 MB is

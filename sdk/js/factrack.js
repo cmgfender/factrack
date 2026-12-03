@@ -601,6 +601,16 @@ export function parseSrt(text, { tsZero = TS_ZERO } = {}) {
 }
 
 export const DEFAULT_PREFIX = "ⓘ ";
+// SPEC 5: an AI-written note no person has checked carries this label wherever it's shown, and the warning near its
+// proof. Apps may translate both for the viewer's language. Reviewed notes and notes people wrote never carry them.
+export const UNCHECKED_LABEL = "AI, not checked";
+export const UNCHECKED_WARNING = "Written by AI and not yet checked by a person, so it may not be accurate. Check its proof.";
+
+/** SPEC 5: written by AI (origin "ai", or absent) and not reviewed (anything but the JSON value true). */
+export function unchecked(note) {
+  const origin = note && typeof note.origin === "string" ? note.origin : "ai";
+  return origin !== "human" && !(note && note.reviewed === true);
+}
 const LINE_WIDTH = 42, LINES_PER_PAGE = 2;
 const cps = s => [...s].length; // count code points, like Python
 
@@ -682,12 +692,13 @@ function splitDuration(start, duration, pageList) {
   return spans;
 }
 
-function notePages(track, prefix) {
+function notePages(track, prefix, label = UNCHECKED_LABEL) {
   const out = [];
   const notes = ((track && Array.isArray(track.notes) && track.notes) || []).filter(usable).sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
   for (const note of notes) {
     const body = plain(clean(note.text));
-    const text = prefix.trim() ? clean(prefix + body) : body;
+    let text = prefix.trim() ? clean(prefix + body) : body;
+    if (unchecked(note) && label.trim()) text = clean(text + " (" + plain(clean(label)) + ")"); // SPEC 8.1 step 2
     const pl = pages(text);
     splitDuration(note.start_ms, note.duration_ms, pl).forEach(([s, e], i) => out.push([s, e, pl[i]]));
   }
@@ -695,8 +706,8 @@ function notePages(track, prefix) {
 }
 
 /** The track as an .srt file, exactly per the spec. */
-export function toSrt(track, { prefix = DEFAULT_PREFIX, top = false } = {}) {
-  return notePages(track, prefix)
+export function toSrt(track, { prefix = DEFAULT_PREFIX, top = false, uncheckedLabel = UNCHECKED_LABEL } = {}) {
+  return notePages(track, prefix, uncheckedLabel)
     .map(([s, e, page], i) => `${i + 1}\n${fmt(s)} --> ${fmt(e)}\n${top ? "{\\an8}" : ""}${page.join("\n")}\n`)
     .join("\n");
 }
@@ -705,15 +716,15 @@ export const parseVtt = parseSrt;
 const fmtVtt = ms => fmt(ms).replace(",", ".");
 
 /** The track as a WebVTT file (SPEC 8.4): the same cues as toSrt. */
-export function toVtt(track, { prefix = DEFAULT_PREFIX, top = false } = {}) {
-  return ["WEBVTT\n"].concat(notePages(track, prefix)
+export function toVtt(track, { prefix = DEFAULT_PREFIX, top = false, uncheckedLabel = UNCHECKED_LABEL } = {}) {
+  return ["WEBVTT\n"].concat(notePages(track, prefix, uncheckedLabel)
     .map(([s, e, page], i) => `${i + 1}\n${fmtVtt(s)} --> ${fmtVtt(e)}${top ? " line:0" : ""}\n${page.map(l => l.replace(/&/g, "&amp;")).join("\n")}\n`))
     .join("\n");
 }
 
 /** One track with the copy's dialogue (from parseSrt) and the trivia together, never overlapping. */
-export function toCombinedSrt(track, dialogue, { prefix = DEFAULT_PREFIX, italic = true } = {}) {
-  const events = notePages(track, prefix).map(([s, e, lines]) => [s, e, "t", lines]);
+export function toCombinedSrt(track, dialogue, { prefix = DEFAULT_PREFIX, italic = true, uncheckedLabel = UNCHECKED_LABEL } = {}) {
+  const events = notePages(track, prefix, uncheckedLabel).map(([s, e, lines]) => [s, e, "t", lines]);
   for (const c of dialogue) if (c.end_ms > c.start_ms) events.push([c.start_ms, c.end_ms, "d", c.lines && c.lines.length ? c.lines : [c.text]]);
   const cuts = [...new Set(events.flatMap(([s, e]) => [s, e]))].sort((a, b) => a - b);
   const slices = [];
