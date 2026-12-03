@@ -54,3 +54,17 @@ def test_fitting_ignores_missing_or_broken_dialogue():
     for cues in (None, [], [None, {}, {"start_ms": "x", "text": "Hello"}]):
         fitted, stats = fk.sync(t, cues)
         assert stats["anchored"] == 0 and fitted["notes"][0]["start_ms"] == 1000
+
+
+def test_fitting_a_huge_or_repetitive_subtitle_file_stays_quick():
+    """A server fits whatever dialogue a player sends (SPEC 10 /fit), so a 5 MB file of one line repeated must not
+    tie it up: each dialogue line is read once, however many notes look at it."""
+    import time
+    notes = [dict(NOTE, id=f"n{i}", start_ms=i * 60_000, anchor={"text": "Get to the boat now", "cue_start_ms": i * 60_000})
+             for i in range(30)]
+    cues = [{"start_ms": i * 150, "end_ms": i * 150 + 100, "text": "Get to the boat now"} for i in range(40_000)]
+    started = time.monotonic()
+    fitted, stats = fk.sync({"notes": notes}, cues)
+    assert time.monotonic() - started < 10  # was about 30 s
+    assert stats["anchored"] == 0  # a line said everywhere pins no moment
+    assert fk.normalize("Ça va, Zoë?") == ["ca", "va", "zoe"] and fk.normalize("你好") == ["你", "好"]
