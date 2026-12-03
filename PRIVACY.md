@@ -25,6 +25,14 @@ tracking.
 - **The Factrack Community notes repository on GitHub,** to download notes. Like any website, GitHub sees the
   request's network address. GitHub's privacy statement applies:
   https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+- **The AI service you pick, only if you turn on Local mode.** Local mode writes notes on your Apple TV using your
+  own Claude (Anthropic), Gemini (Google) or OpenAI account and API key. To write notes, the app sends that service the
+  title, public Wikipedia and web text about it, and the subtitles of the file you chose. That service's own privacy
+  policy applies. Nothing is sent to an AI service unless you add a key and ask for notes. We never see your key or
+  what is sent.
+- **Your iCloud, only if you use Local mode.** Your API key is kept in your iCloud Keychain, and the notes you make
+  are kept in your own private iCloud database so they show on your other Apple TVs. Only you can read them; we
+  cannot.
 - **Apple,** for your Factrack subscription and free trial. Apple handles the payment; we never see your payment details or
   Apple Account.
 
