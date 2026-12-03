@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Files over 16 MB, and bundles of more than 10,000 notes, are refused (SPEC 12), and nothing past 16 MB is
+  read, so a broken or hostile repository can't fill a player's memory.
+
 ## 0.2.1
 
 - A title with no notes no longer crashes a player: showing notes, the timeline and SubRip/WebVTT output treat a
