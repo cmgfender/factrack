@@ -298,6 +298,12 @@ A Player:
 - **MUST** show a note while `start_ms ≤ position < start_ms + duration_ms`, where position is the playback position
   in milliseconds, and show at most one note at a time.
 - **MUST** show `text` as plain text. It **MUST NOT** interpret any part of it as markup, a link or a command.
+- **MUST** mark every **unchecked AI note**, and only those: a note whose `origin` is `ai` (absent counts as `ai`) and
+  whose `reviewed` isn't the JSON value `true` (for a translation, its own `origin` and `reviewed`). While the note is
+  on screen, it shows the label `AI, not checked` with it, and wherever the note's proof or details are shown, the
+  warning `Written by AI and not yet checked by a person, so it may not be accurate. Check its proof.` A Player
+  **MAY** translate both into the viewer's language and style the label (a badge, an icon with this text for screen
+  readers), but **MUST NOT** leave them out, and **MUST NOT** put them on a reviewed note or a note a person wrote.
 - **SHOULD** make each note's proof reachable (for example a button, or a QR code on a TV) and **SHOULD** show the
   credit in 13.
 - **SHOULD** let the viewer choose the level, leave out spoilers, and turn notes off.
@@ -465,7 +471,9 @@ A Renderer writes a track as SubRip text:
 1. Sort notes by `start_ms`, then `id`.
 2. Collapse and trim the note's `text`. Replace `<` by `‹` (U+2039), `>` by `›` (U+203A), `{` by `(` and `}` by `)`,
    so a note can never restyle or move the subtitles. If the prefix (default `ⓘ `, U+24D8 U+0020) isn't empty after
-   trimming, the text is prefix + text, collapsed and trimmed again.
+   trimming, the text is prefix + text, collapsed and trimmed again. For an unchecked AI note (5), append a space and
+   the label in parentheses, `(AI, not checked)`, with the same replacements, then collapse and trim again. A
+   Renderer **MAY** use the label translated into the track's language, and **MUST NOT** leave it out.
 3. **Wrap** greedily at 42 columns. Split the text at spaces into words. Within a word, a line may also break before
    or after a wide character, except before a character of the first set below or after one of the second (kinsoku
    shori). Add each piece to the current line (with its space, if it began a word) when the line's columns stay
@@ -577,13 +585,16 @@ An unknown value for any of these is a 400.
 | `GET /api/v1/tracks/{path}/notes?from_ms=&to_ms=` | `{"notes": [...]}`: the track's notes on screen at any time from `from_ms` (default 0) to `to_ms` (default the end) |
 | `GET /api/v1/tracks/{path}.srt?top=` | The track as SubRip (8.1), `text/plain; charset=utf-8`; `top=true` adds `{\an8}` |
 | `GET /api/v1/tracks/{path}.vtt?top=` | The track as WebVTT (8.3), `text/vtt; charset=utf-8`; `top=true` adds `line:0` |
+| `POST /api/v1/tracks/{path}/more` | Optional (**Find more**). For a title that already has notes: the Server's AI looks for facts that none of the title's notes covers (from any source it knows, community or its own), anywhere in the title, and adds them without moving, replacing or re-ranking any note. A new note **MUST** have its own proof per 3.4, **MUST NOT** repeat a fact a note already states, **SHOULD** start away from the moments existing notes are shown, and is never `reviewed`. Answers at once with `{"state", "message", "progress", "started", "reason"}`; `state` is one of `idle`, `queued`, `working`, `done`, `failed`, `unavailable` |
+| `GET /api/v1/tracks/{path}/more` | How Find more for that title is going, in the same shape. Poll it every few seconds; new notes appear in the track as they're saved |
 | `POST /api/v1/tracks/{path}/fit?ts_zero=` | Send the caller's copy's dialogue (SubRip or WebVTT, `text/plain`, at most 5 MB): `{"track", "stats"}`, the track fitted to it (6.3, 6.4). For players that would rather not fit on the device; it gives exactly what fitting there gives |
 
 A title with no notes from the chosen source is a 404.
 
 **Discovery.** A Server **MUST** answer `GET /.well-known/factrack` with `{"factrack": "0.2", "name", "api":
 "/api/v1", "classes", "sources", "formats", "repositories": [{"name", "url"}]}`, so an app given only an address can
-tell it is a Factrack server and what it offers. A Server on a local network **MAY** also advertise itself with
+tell it is a Factrack server and what it offers. A Server that offers Find more adds `"more": true`; an app
+**SHOULD** offer a Find more button only then, and only for a title that has notes. A Server on a local network **MAY** also advertise itself with
 DNS-SD as service type `_factrack._tcp`, with a TXT record `path=/.well-known/factrack`. Servers tied to a media library **MAY** add endpoints keyed by
 that library's own ids (factrack-server's `GET /api/v1/plex/{ratingKey}/notes` returns notes already fitted to that
 file, each with a `contribute_url`); such endpoints are outside this standard.
