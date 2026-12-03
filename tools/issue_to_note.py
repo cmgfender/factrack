@@ -151,6 +151,11 @@ def one(f: dict[str, str], issue: dict) -> dict:
     common, bad = _common(f, issue)
     if bad:
         return {"ok": False, "problems": [bad]}
+    text = _flat(f.get("text"))
+    twin = _already_there(_note_dir(common), text, _at_ms(f.get("time"))) if text else None
+    if twin:  # the several-notes form leaves these out; here it is the only note, so say so
+        return {"ok": False, "paths": [], "count": 0, "already": True, "problems": [
+            "This note is already in the community repo" + (":" if twin == text else ", in other words:") + f" “{twin}”"]}
     args = common + ["--at", f.get("time", ""), "--line", f.get("line", ""), "--text", _flat(f.get("text")),
                      "--source", f.get("source", ""), "--url", f.get("url", ""), "--quote", _flat(f.get("quote")),
                      "--category", f.get("category") or "other", "--lang", (f.get("lang") or "en").strip(),
@@ -223,10 +228,74 @@ def several(f: dict[str, str], issue: dict) -> dict:
             "skipped": skipped, "problems": problems}
 
 
+OPEN_LIMIT = 40  # factrack-server shares a title as several issues of 8 notes, so this is about ten titles
+TRUSTED = {"OWNER", "MEMBER", "COLLABORATOR"}
+
+
+def over_limit(issue: dict, open_numbers: list[int]) -> str | None:
+    """One person can have OPEN_LIMIT note issues waiting at a time. Without a
+    limit, one account (or a script) could start a check run and a pull request for every issue it opens. The
+    oldest ones go ahead, so nothing is lost: the rest are picked up by editing them once earlier ones are in.
+    Returns what to tell the contributor, or None to go ahead."""
+    if issue.get("author_association") in TRUSTED:
+        return None
+    ahead = sorted(n for n in set(open_numbers) if isinstance(n, int) and n < issue["number"])
+    if len(ahead) < OPEN_LIMIT:
+        return None
+    return (f"You have {len(ahead)} other note issues still waiting for a maintainer, and {OPEN_LIMIT} is the most "
+            "that are worked on at once per person (each can hold several notes). Nothing is lost: when "
+            "some of those are merged, edit this issue (any small change) and it becomes a pull request.")
+
+
+def _git(*args: str) -> str:
+    import subprocess
+    return subprocess.run(["git", *args], capture_output=True, text=True, check=True).stdout
+
+
+def _title_dir(path: str) -> str | None:
+    parts = path.split("/")
+    if parts[0] != "tracks":
+        return None
+    if "notes" in parts:
+        return "/".join(parts[:parts.index("notes")])
+    return "/".join(parts[:-1]) if parts[-1] == "title.json" else None
+
+
+def stale(main_ref: str = "origin/main", refs: str = "refs/remotes/origin/note/issue-") -> list[int]:
+    """The issues whose pull request was made before main last changed their title. Two people sending the first
+    notes for the same title each start its title.json, so the second pull request can't merge; and a note that
+    says what a just-merged one says was only compared with main as it was then. Making those pull requests again
+    from the issue fixes both. A branch a maintainer has added commits to is left alone."""
+    out = []
+    for ref in _git("for-each-ref", "--format=%(refname)", refs + "*").split():
+        number = ref[len(refs):]
+        if not number.isdigit():
+            continue
+        try:
+            base = _git("merge-base", main_ref, ref).strip()
+            if base == _git("rev-parse", main_ref).strip() or int(_git("rev-list", "--count", f"{base}..{ref}")) != 1:
+                continue
+            dirs = sorted({d for d in map(_title_dir, _git("diff", "--name-only", base, ref, "--", "tracks").split("\n")) if d})
+            if dirs and _git("diff", "--name-only", base, main_ref, "--", *dirs).strip():
+                out.append(int(number))
+        except Exception:  # an unrelated or broken branch: not ours to rebuild
+            continue
+    return sorted(out)
+
+
 def main(event_path: str) -> int:
+    if event_path == "--stale":
+        print(" ".join(map(str, stale())))
+        return 0
     event = json.loads(Path(event_path).read_text(encoding="utf-8"))
     issue = event["issue"]
     f = parse_form(issue.get("body") or "")
+    import os
+    waiting = [int(n) for n in os.environ.get("FACTRACK_OPEN_ISSUES", "").split() if n.isdigit()]
+    wait = over_limit(issue, waiting) if isinstance(issue.get("number"), int) else None
+    if wait:
+        print(json.dumps({"ok": False, "paths": [], "count": 0, "waiting": True, "problems": [wait]}, ensure_ascii=False))
+        return 1
     try:
         result = several(f, issue) if "notes" in f else one(f, issue)
     except Exception as e:  # never leave the contributor without an answer

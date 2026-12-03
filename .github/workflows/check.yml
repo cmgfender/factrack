@@ -7,8 +7,41 @@ on:
 permissions:
   contents: read
 jobs:
+  # Most pull requests only add notes. Those don't need the libraries built and tested again, or the quick starts
+  # run against the live files: with many contributors that was three machines of work per note. Anything that
+  # touches a file outside tracks/ (or can't be compared) gets every check, as does every push to main.
+  scope:
+    name: What changed
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      notes_only: ${{ steps.s.outputs.notes_only }}
+      titles: ${{ steps.s.outputs.titles }}
+    steps:
+      - id: s
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          BASE: ${{ github.event.pull_request.base.sha || 'main' }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          notes_only=false; titles=""
+          if [ "$EVENT" != "push" ]; then
+            files=$(gh api "repos/${GITHUB_REPOSITORY}/compare/${BASE}...${HEAD_SHA}" --jq '.files[].filename' || echo "?")
+            n=$(printf '%s\n' "$files" | grep -c . || true)
+            # 300 is the most the comparison lists: at that many, assume there is more
+            if [ "$n" -gt 0 ] && [ "$n" -lt 300 ] && ! printf '%s\n' "$files" | grep -qv '^tracks/[A-Za-z0-9/_.-]*$'; then
+              notes_only=true
+              titles=$(printf '%s\n' "$files" | sed -E 's#/notes/[^/]+$##; s#/title\.json$##' | sort -u | tr '\n' ' ')
+            fi
+          fi
+          echo "notes_only=${notes_only}" >> "$GITHUB_OUTPUT"
+          echo "titles=${titles}" >> "$GITHUB_OUTPUT"
+          echo "Notes only: ${notes_only}. Titles: ${titles:-all}"
+
   notes:
     name: Notes are valid
+    needs: scope
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -19,16 +52,31 @@ jobs:
       - name: Validate every title and note
         run: python tools/validate.py
       - name: Ranking hints (notes whose proof doesn't hold a number they state; never fails the check)
-        run: python tools/score.py --all --markdown | tee -a "$GITHUB_STEP_SUMMARY"
+        env:
+          TITLES: ${{ needs.scope.outputs.titles }}
+        # A pull request that only adds notes is scored for its own titles. The summary GitHub shows is limited to
+        # 1 MB, and going over fails the step: with thousands of titles the full report is cut to fit.
+        run: |
+          # shellcheck disable=SC2086  (the titles are paths made of letters, digits, / _ . - only: see scope)
+          python tools/score.py --all --markdown $TITLES > /tmp/score.md || true
+          head -c 600000 /tmp/score.md >> "$GITHUB_STEP_SUMMARY"
+          if [ "$(wc -c < /tmp/score.md)" -gt 600000 ]; then
+            printf '\n\n_Cut to fit. Run `python tools/score.py --all` for the rest._\n' >> "$GITHUB_STEP_SUMMARY"
+          fi
+          head -c 200000 /tmp/score.md
       - name: Python library matches the spec
         run: pytest -q tests
       - name: Python package builds
+        if: needs.scope.outputs.notes_only != 'true'
         run: pip install build && python -m build sdk/python --outdir /tmp/pydist
       - name: Python quick start runs against the live community files
+        if: needs.scope.outputs.notes_only != 'true'
         run: python examples/quickstart.py
 
   javascript:
     name: JavaScript library matches the spec
+    needs: scope
+    if: needs.scope.outputs.notes_only != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -48,6 +96,8 @@ jobs:
 
   dart:
     name: Dart library matches the spec
+    needs: scope
+    if: needs.scope.outputs.notes_only != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -80,17 +130,38 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      # The dist branch is still one commit holding everything, replaced on each publish. Fetching what is there
+      # first means only the files that changed are uploaded (not every title again on every merge), the ratings
+      # already published stay when GitHub won't give the counts this time, and a merge that changes no published
+      # file publishes nothing.
+      - name: Start from what is published now
+        run: |
+          git init -q -b dist /tmp/dist
+          cd /tmp/dist
+          git fetch -q --depth=1 "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" dist \
+            || echo "No dist branch yet."
       - run: python tools/build.py /tmp/dist
       - name: Add the community's ratings (a hint for apps; never stops a publish)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python tools/ratings.py read /tmp/dist || echo "Ratings left out this time."
+        run: |
+          cd /tmp/dist
+          if git rev-parse -q --verify FETCH_HEAD > /dev/null; then
+            git checkout -q FETCH_HEAD -- ':(glob)**/ratings.json' 2> /dev/null || true
+            find . -name ratings.json -not -path './.git/*' | while read -r f; do
+              [ -f "$(dirname "$f")/bundle.json" ] || rm -f "$f"  # the title is gone
+            done
+          fi
+          cd "$GITHUB_WORKSPACE"
+          python tools/ratings.py read /tmp/dist || echo "Kept the ratings published before."
       - name: Push to dist
         run: |
           cd /tmp/dist
-          git init -q -b dist
           git config user.name "factrack-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
+          if git rev-parse -q --verify FETCH_HEAD > /dev/null && [ "$(git write-tree)" = "$(git rev-parse 'FETCH_HEAD^{tree}')" ]; then
+            echo "Nothing published changed."; exit 0
+          fi
           git commit -qm "Build from ${GITHUB_SHA}"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" dist
