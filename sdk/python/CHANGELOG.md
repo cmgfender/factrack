@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Fitting (`sync`) reads each dialogue line once instead of once per note that looks at it, about 20 times faster.
+  A 5 MB subtitle file of one line repeated took about 30 s to fit, which let one request tie up a server's /fit.
 - AI-written notes no person has checked are marked (SPEC 5): `unchecked`, `UNCHECKED_LABEL` and `UNCHECKED_WARNING` for apps, and SubRip/WebVTT output adds
   `(AI, not checked)` to those notes only. Pass your own label to translate it.
 - `fetch_ratings` and `rate_url`: the community's 👍/👎 for a title's notes and a "Rate this note" link for each
