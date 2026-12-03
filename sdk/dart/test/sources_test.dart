@@ -68,4 +68,18 @@ void main() {
     expect((await s.change(level: 'heavy')).fitted, true);
     expect(seen, ['$distBase/movies/tt1/official-light.en.json', '$distBase/movies/tt1/official-heavy.en.json']);
   });
+
+  test('ratings: a rate link per note, and nothing breaks without them', () async {
+    const url = 'https://github.com/cmgfender/factrack/issues/9#issuecomment-1';
+    final seen = <String>[];
+    final r = await factrack.fetchRatings('tt1',
+        client: fake({distBase: {'issue': 'x', 'notes': {'a': {'url': url, 'up': 3, 'down': 1}}}}, seen));
+    expect(seen, ['$distBase/movies/tt1/ratings.json']);
+    expect(factrack.rateUrl('a', r), url);
+    expect(factrack.rateUrl('b', r), isNull);
+    expect(factrack.rateUrl('a', {'notes': {'a': {'url': 'javascript:alert(1)'}}}), isNull);
+    expect(await factrack.fetchRatings('tt1', client: fake({}, [])), {'notes': {}});
+    expect(await factrack.fetchRatings('tt1', client: fake({distBase: 'down'}, [])), {'notes': {}});
+    expect(factrack.rateUrl('a', null), isNull);
+  });
 }

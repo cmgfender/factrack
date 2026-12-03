@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `fetchRatings` and `rateUrl`: the community's 👍/👎 for a title's notes and a "Rate this note" link for each
+  (SPEC Appendix C). A missing ratings file gives no ratings, never an error.
 - Files over 16 MB, and bundles of more than 10,000 notes, are refused (SPEC 12), and nothing past 16 MB is
   read, so a broken or hostile repository can't fill a player's memory.
 

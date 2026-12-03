@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""Community ratings: viewers say which notes are good, with 👍 and 👎, and maintainers rank with that in view.
+
+    python tools/ratings.py sync               # make sure every title has its "Rate the notes" issue, one comment per note
+    python tools/ratings.py read OUT_DIR       # write OUT_DIR/{path}/ratings.json for every title (the dist branch)
+
+Both need GH_TOKEN (sync: issues write; read: issues read) and GITHUB_REPOSITORY (owner/name).
+
+How it works, with no accounts or servers of our own:
+
+- Each title has one issue labelled `ratings`, found by a marker in its body. It has one comment per note (the note,
+  its moment, its proof, and a link to report it if it's wrong), found by a marker too. The bot keeps them in step
+  with the notes on main: new notes get a comment, changed text is updated, removed notes say so.
+- Anyone with a GitHub account reacts 👍 or 👎 on a note's comment. GitHub keeps one of each per person, so
+  nothing else is needed to stop double votes. Reactions don't notify anyone, so voting never floods a maintainer.
+- `read` turns the reaction counts into `{path}/ratings.json` next to each title's files on the dist branch:
+  `{"issue": url, "notes": {id: {"url": comment url, "up": n, "down": n}}}`. Apps link a note's "Rate this
+  note" button (or QR code) to its `url`. tools/score.py shows the counts and suggests moves.
+
+Votes are opinions about which true notes are best. They never decide what's true: a wrong note is reported with
+the "Report a wrong note" form, and only a maintainer's review puts a note in the official master.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LABEL = "ratings"
+BOT = "github-actions[bot]"  # who writes the comments in CI; FACTRACK_RATINGS_AUTHOR overrides it for a hand run
+ISSUE_MARK = "<!-- factrack-ratings: {path} -->"
+NOTE_MARK = "<!-- factrack-note: {id} -->"
+_ISSUE_RE = re.compile(r"<!-- factrack-ratings: (\S+) -->")
+_NOTE_RE = re.compile(r"<!-- factrack-note: ([a-z0-9-]+) -->")
+
+
+class GitHub:
+    """The few REST calls this needs. `request` is swapped out in tests."""
+
+    def __init__(self, repo: str, token: str, api: str = "https://api.github.com"):
+        self.repo, self.token, self.api = repo, token, api
+
+    def request(self, method: str, path: str, body: dict | None = None):
+        req = urllib.request.Request(
+            self.api + path, method=method, data=json.dumps(body).encode() if body is not None else None,
+            headers={"Authorization": f"Bearer {self.token}", "Accept": "application/vnd.github+json",
+                     "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "factrack-ratings"})
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    raw = r.read()
+                    return json.loads(raw) if raw else None
+            except urllib.error.HTTPError as e:
+                if e.code in (403, 429, 502, 503) and attempt < 3:  # secondary rate limit or a hiccup: wait, retry
+                    time.sleep(int(e.headers.get("Retry-After") or 20 * (attempt + 1)))
+                    continue
+                raise
+
+    def pages(self, path: str):
+        sep = "&" if "?" in path else "?"
+        for page in range(1, 100):
+            got = self.request("GET", f"{path}{sep}per_page=100&page={page}") or []
+            yield from got
+            if len(got) < 100:
+                return
+
+
+def titles(root: Path = ROOT) -> list[tuple[str, dict, list[dict]]]:
+    """(path like movies/tt0111161, title.json, notes in time order) for every title folder."""
+    out = []
+    for t in sorted((root / "tracks").rglob("title.json")):
+        try:
+            title = json.loads(t.read_text(encoding="utf-8"))
+            notes = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((t.parent / "notes").glob("*.json"))]
+        except (OSError, ValueError):
+            continue
+        notes = [n for n in notes if isinstance(n, dict) and isinstance(n.get("id"), str)]
+        out.append((t.parent.relative_to(root / "tracks").as_posix(), title, sorted(
+            notes, key=lambda n: (n.get("start_ms") if isinstance(n.get("start_ms"), int) else 0, n["id"]))))
+    return out
+
+
+def _at(ms) -> str:
+    s = (ms if isinstance(ms, int) else 0) // 1000
+    return f"{s // 3600}:{s // 60 % 60:02}:{s % 60:02}"
+
+
+def _name(title: dict) -> str:
+    ep = title.get("episode") if isinstance(title.get("episode"), dict) else None
+    name = str(title.get("title") or "?")
+    return f"{name} S{ep.get('season', 0):02}E{ep.get('episode', 0):02}" if ep else name
+
+
+def _plain(text) -> str:
+    """Note text is plain (SPEC 3.2 has no <, >, {, }); keep Markdown from reading anything into it."""
+    return re.sub(r"([\\`*_\[\]#|~!])", r"\\\1", str(text or ""))
+
+
+def issue_body(path: str, title: dict) -> str:
+    return (f"{ISSUE_MARK.format(path=path)}\n"
+            f"**Rate the notes for {_plain(_name(title))}.** Each comment below is one note. React 👍 if it's a "
+            "great one, 👎 if it isn't worth showing. Maintainers see the counts when they rank the notes, so the best "
+            "ones show first at Light and Medium.\n\n"
+            "Please don't reply here: the bot keeps these comments in step with the notes. If a note is wrong (not "
+            "true, the wrong moment, a spoiler), use its **Report it** link instead; votes don't fix facts.\n\n"
+            "---\n_Kept up to date by the Factrack bot (tools/ratings.py)._")
+
+
+def note_body(note: dict, title: dict, repo: str) -> str:
+    key = str((title.get("ids") or {}).get("imdb") or "")
+    src = (note.get("sources") or [{}])[0] if isinstance((note.get("sources") or [{}])[0], dict) else {}
+    report = f"https://github.com/{repo}/issues/new?" + urllib.parse.urlencode(
+        [("template", "wrong-note.yml"), ("title", "Wrong note: " + str(note.get("text") or "")[:50]),
+         ("imdb", key), ("note", note["id"])])
+    status = "checked" if note.get("reviewed") is True else "not checked yet"
+    proof = f" · [proof]({src['url']})" if str(src.get("url") or "").startswith(("https://", "http://")) else ""
+    return (f"{NOTE_MARK.format(id=note['id'])}\n"
+            f"**{_at(note.get('start_ms'))}** · {note.get('category') or 'other'} · {status}{proof}\n\n"
+            f"> {_plain(note.get('text'))}\n\n"
+            f"React 👍 or 👎 · [Report it]({report}) if it's wrong")
+
+
+GONE = "This note was removed. Its votes no longer count."
+
+
+def find_issues(gh: GitHub) -> dict[str, dict]:
+    out = {}
+    for i in gh.pages(f"/repos/{gh.repo}/issues?labels={LABEL}&state=all"):
+        m = _ISSUE_RE.search(i.get("body") or "")
+        if m and "pull_request" not in i and (i.get("user") or {}).get("login") == os.environ.get("FACTRACK_RATINGS_AUTHOR", BOT):
+            out.setdefault(m.group(1), i)
+    return out
+
+
+def note_comments(gh: GitHub, number: int) -> dict[str, dict]:
+    """The bot's comment for each note id. Only the bot's own comments count, so someone pasting a marker into a
+    reply of their own can't take over a note's votes."""
+    bot = os.environ.get("FACTRACK_RATINGS_AUTHOR", BOT)
+    out = {}
+    for c in gh.pages(f"/repos/{gh.repo}/issues/{number}/comments"):
+        m = _NOTE_RE.search(c.get("body") or "")
+        if m and (c.get("user") or {}).get("login") == bot:
+            out.setdefault(m.group(1), c)
+    return out
+
+
+def sync(gh: GitHub, root: Path = ROOT, pause: float = 1.0) -> dict:
+    """Make the issues and comments match the notes. Returns what changed, for the log."""
+    done = {"issues": 0, "added": 0, "updated": 0, "removed": 0}
+    try:
+        gh.request("POST", f"/repos/{gh.repo}/labels",
+                   {"name": LABEL, "color": "f2a33a", "description": "Vote on a title's notes with 👍 and 👎"})
+    except urllib.error.HTTPError as e:
+        if e.code != 422:  # 422: the label is there already
+            raise
+    issues = find_issues(gh)
+    for path, title, notes in titles(root):
+        issue = issues.get(path)
+        if issue is None:
+            if not notes:
+                continue
+            issue = gh.request("POST", f"/repos/{gh.repo}/issues", {
+                "title": f"Rate the notes: {_name(title)}", "body": issue_body(path, title), "labels": [LABEL]})
+            done["issues"] += 1
+            time.sleep(pause)
+        have = note_comments(gh, issue["number"])
+        ids = {n["id"] for n in notes}
+        for n in notes:
+            body = note_body(n, title, gh.repo)
+            c = have.get(n["id"])
+            if c is None:
+                gh.request("POST", f"/repos/{gh.repo}/issues/{issue['number']}/comments", {"body": body})
+                done["added"] += 1
+                time.sleep(pause)  # GitHub limits how fast content is created
+            elif c.get("body") != body:
+                gh.request("PATCH", f"/repos/{gh.repo}/issues/comments/{c['id']}", {"body": body})
+                done["updated"] += 1
+        for i, c in have.items():
+            if i not in ids and GONE not in (c.get("body") or ""):
+                gh.request("PATCH", f"/repos/{gh.repo}/issues/comments/{c['id']}",
+                           {"body": NOTE_MARK.format(id=i) + "\n" + GONE})
+                done["removed"] += 1
+    return done
+
+
+def counts(gh: GitHub, root: Path = ROOT) -> dict[str, dict]:
+    """{path: ratings.json contents} for every title with a ratings issue."""
+    issues = find_issues(gh)
+    out = {}
+    for path, _, notes in titles(root):
+        issue = issues.get(path)
+        if issue is None:
+            continue
+        ids = {n["id"] for n in notes}
+        have = note_comments(gh, issue["number"])
+        out[path] = {"issue": issue.get("html_url"), "notes": {
+            i: {"url": c.get("html_url"), "up": int((c.get("reactions") or {}).get("+1") or 0),
+                "down": int((c.get("reactions") or {}).get("-1") or 0)}
+            for i, c in sorted(have.items()) if i in ids}}
+    return out
+
+
+def read(gh: GitHub, out_dir: Path, root: Path = ROOT) -> int:
+    n = 0
+    for path, data in counts(gh, root).items():
+        p = out_dir / path / "ratings.json"
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        n += 1
+    return n
+
+
+def main(argv: list[str]) -> int:
+    if not argv or argv[0] not in ("sync", "read") or (argv[0] == "read" and len(argv) != 2):
+        print(__doc__)
+        return 1
+    repo, token = os.environ.get("GITHUB_REPOSITORY", ""), os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
+    if not re.fullmatch(r"[\w.-]+/[\w.-]+", repo) or not token:
+        print("  ✗ Set GITHUB_REPOSITORY (owner/name) and GH_TOKEN.")
+        return 1
+    gh = GitHub(repo, token)
+    if argv[0] == "sync":
+        print("Ratings issues:", json.dumps(sync(gh)))
+    else:
+        print(f"Wrote ratings for {read(gh, Path(argv[1]))} titles.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

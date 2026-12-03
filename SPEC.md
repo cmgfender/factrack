@@ -642,7 +642,8 @@ Things this version deliberately leaves to implementations, and may cover later:
 - **Notes about a show or a franchise as a whole**, rather than one moment of one title.
 - **Images, audio, or links inside notes.** Notes are one line of plain text, on purpose.
 - **Accounts, ratings and voting.** The official master is ranked by a repository's maintainers; how they decide is
-  their own process.
+  their own process. A repository may publish what its viewers think of each note alongside its files (Appendix C),
+  but nothing in a note, bundle or track depends on it.
 
 ## Appendix A. Contribute links
 
@@ -680,3 +681,12 @@ from the first submission that gives them and never changed by later ones.
 ([`sdk/dart`](sdk/dart)) implement every class except Server and Repository, and pass every vector on every change.
 [factrack-server](https://github.com/cmgfender/factrack-server) implements Server. `tools/validate.py` checks Writer
 and Repository rules; `tools/build.py` builds a repository's published files.
+
+## Appendix C. Ratings
+
+*(informative)* A repository may publish `{path}/ratings.json` next to a title's files:
+`{"issue": url, "notes": {id: {"url": url, "up": n, "down": n}}}`. `url` is where a viewer rates that note, and an
+app can show it as a "Rate this note" button or QR code beside the contribute link. The community repository keeps
+one GitHub issue per title with a comment per note, and counts 👍 and 👎 reactions (`tools/ratings.py`). Votes are
+a hint for the maintainers who rank the master. They never make a note true, and a Reader never needs the file:
+`fetch_ratings` / `fetchRatings` give `{"notes": {}}` when it's missing.

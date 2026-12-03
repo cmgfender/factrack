@@ -23,7 +23,7 @@ import urllib.parse
 import urllib.request
 
 __all__ = [
-    "DIST", "LEVELS", "SETS", "CATEGORIES", "CATEGORY_GROUPS", "expand_categories", "SOURCES", "COMMUNITY_REPO", "title_path", "contribute_url", "fetch_index", "fetch_bundle", "fetch_track", "compile_track",
+    "DIST", "LEVELS", "SETS", "CATEGORIES", "CATEGORY_GROUPS", "expand_categories", "SOURCES", "COMMUNITY_REPO", "title_path", "contribute_url", "fetch_index", "fetch_ratings", "rate_url", "fetch_bundle", "fetch_track", "compile_track",
     "languages", "note_text", "sync", "merge_bundles", "merge_all", "repo_base", "usable", "columns", "is_wide", "notes_at", "to_srt", "to_vtt", "to_combined_srt", "parse_srt", "parse_vtt", "normalize",
     "similar", "Session", "open_session", "TS_ZERO",
 ]
@@ -103,6 +103,24 @@ def _get_json(url: str, timeout: float = 20):
 def fetch_index(base: str = DIST) -> dict:
     """Every title with notes, its languages and how many notes each level shows."""
     return _get_json(f"{base}/index.json") or {"titles": []}
+
+
+def fetch_ratings(imdb: str, season: int | None = None, episode: int | None = None, base: str = DIST) -> dict:
+    """The community's 👍/👎 for a title's notes: {"issue": url, "notes": {id: {"url", "up", "down"}}}. Not part of
+    the format, only a hint: {"notes": {}} when a repository has none, and never an error for a missing file."""
+    try:
+        got = _get_json(f"{base}/{title_path(imdb, season, episode)}/ratings.json")
+    except (OSError, ValueError):
+        got = None
+    return got if isinstance(got, dict) and isinstance(got.get("notes"), dict) else {"notes": {}}
+
+
+def rate_url(note_id: str, ratings: dict) -> str | None:
+    """Where a viewer rates this note (👍 or 👎 on GitHub): show it as a "Rate this note" button or a QR code
+    next to the contribute link. None when the note can't be rated yet."""
+    v = ((ratings or {}).get("notes") or {}).get(note_id)
+    url = v.get("url") if isinstance(v, dict) else None
+    return url if isinstance(url, str) and url.startswith("https://github.com/") else None
 
 
 def repo_base(repo: str) -> str:

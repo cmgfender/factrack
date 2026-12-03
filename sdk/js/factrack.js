@@ -133,6 +133,21 @@ export async function fetchIndex({ base = DIST, fetch } = {}) {
   return (await getJson(`${base}/index.json`, fetch)) || { titles: [] };
 }
 
+/** The community's 👍/👎 for a title's notes: { issue, notes: { id: { url, up, down } } }. Not part of the format,
+ *  only a hint: { notes: {} } when a repository has none, and never an error for a missing file. */
+export async function fetchRatings(imdb, { season, episode, base = DIST, fetch } = {}) {
+  let got = null;
+  try { got = await getJson(`${base}/${titlePath(imdb, { season, episode })}/ratings.json`, fetch); } catch { got = null; }
+  return got && typeof got === "object" && got.notes && typeof got.notes === "object" ? got : { notes: {} };
+}
+
+/** Where a viewer rates this note (👍 or 👎 on GitHub): a "Rate this note" button or QR code next to the
+ *  contribute link. null when the note can't be rated yet. */
+export function rateUrl(noteId, ratings) {
+  const v = ((ratings || {}).notes || {})[noteId];
+  return v && typeof v.url === "string" && v.url.startsWith("https://github.com/") ? v.url : null;
+}
+
 /** Where a note repository's files are read from: "owner/name" (on GitHub) or a files URL as is. */
 export function repoBase(repo) {
   return /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repo) ? `https://raw.githubusercontent.com/${repo}/dist` : repo.replace(/\/+$/, "");

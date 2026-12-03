@@ -72,6 +72,20 @@ test("fetchTrack with cues comes back fitted, and a session fits as dialogue arr
   assert.deepEqual(seen, [`${DIST}/movies/tt1/official-light.en.json`, `${DIST}/movies/tt1/official-heavy.en.json`]);
 });
 
+test("ratings: a rate link per note, and nothing breaks without them", async () => {
+  const { fetchRatings, rateUrl } = await import("../factrack.js");
+  const url = "https://github.com/cmgfender/factrack/issues/9#issuecomment-1";
+  const seen = [];
+  const r = await fetchRatings("tt1", { fetch: fakeFetch({ [DIST]: { issue: "x", notes: { a: { url, up: 3, down: 1 } } } }, seen) });
+  assert.deepEqual(seen, [`${DIST}/movies/tt1/ratings.json`]);
+  assert.equal(rateUrl("a", r), url);
+  assert.equal(rateUrl("b", r), null);
+  assert.equal(rateUrl("a", { notes: { a: { url: "javascript:alert(1)" } } }), null);
+  assert.deepEqual(await fetchRatings("tt1", { fetch: fakeFetch({}, []) }), { notes: {} });
+  assert.deepEqual(await fetchRatings("tt1", { fetch: fakeFetch({ [DIST]: "down" }, []) }), { notes: {} });
+  assert.equal(rateUrl("a", null), null);
+});
+
 test("files too big to be real are refused, read no further than 16 MB (SPEC 12)", async () => {
   const { MAX_FILE_BYTES, MAX_NOTES } = await import("../factrack.js");
   let pulled = 0;

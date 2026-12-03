@@ -1,0 +1,41 @@
+# Community ratings (tools/ratings.py): keeps one "Rate the notes" issue per title with a comment per note, and
+# publishes the 👍/👎 counts as {path}/ratings.json on the dist branch. Reactions don't start workflows, so the
+# counts are refreshed every night and whenever notes change on main.
+name: Ratings
+on:
+  push:
+    branches: [main]
+    paths: ["tracks/**"]
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: publish-dist  # shares the dist branch with "Check and publish": one writer at a time
+  cancel-in-progress: false
+jobs:
+  ratings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Keep the issues and comments in step with the notes
+        run: python tools/ratings.py sync
+      - name: Publish the counts to the dist branch
+        run: |
+          git fetch -q origin dist || { echo "No dist branch yet: the next publish adds the counts."; exit 0; }
+          git worktree add -q /tmp/dist FETCH_HEAD
+          python tools/ratings.py read /tmp/dist
+          cd /tmp/dist
+          git add -A
+          if git diff --cached --quiet; then echo "No change in the counts."; exit 0; fi
+          git config user.name "factrack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Ratings from ${GITHUB_SHA}"
+          git push -q origin HEAD:dist

@@ -138,6 +138,27 @@ Future<dynamic> _getJson(String url, http.Client? client) async {
 Future<Json> fetchIndex({String base = dist, http.Client? client}) async =>
     (await _getJson('$base/index.json', client) as Json?) ?? {'titles': []};
 
+/// The community's 👍/👎 for a title's notes: {"issue": url, "notes": {id: {"url", "up", "down"}}}. Not part of
+/// the format, only a hint: {"notes": {}} when a repository has none, and never an error for a missing file.
+Future<Json> fetchRatings(String imdb,
+    {int? season, int? episode, String base = dist, http.Client? client}) async {
+  final path = titlePath(imdb, season: season, episode: episode);
+  try {
+    final got = await _getJson('$base/$path/ratings.json', client);
+    if (got is Map && got['notes'] is Map) return Map<String, dynamic>.from(got);
+  } catch (_) {}
+  return {'notes': <String, dynamic>{}};
+}
+
+/// Where a viewer rates this note (👍 or 👎 on GitHub): a "Rate this note" button or QR code next to the
+/// contribute link. null when the note can't be rated yet.
+String? rateUrl(String noteId, Json? ratings) {
+  final notes = ratings?['notes'];
+  final v = notes is Map ? notes[noteId] : null;
+  final url = v is Map ? v['url'] : null;
+  return url is String && url.startsWith('https://github.com/') ? url : null;
+}
+
 const _aiOriginAnswer = 'An AI, and I checked it against the proof';
 const _spoilerAnswer = 'Yes, it gives away something later';
 String _pad2(int n) => n.toString().padLeft(2, '0');

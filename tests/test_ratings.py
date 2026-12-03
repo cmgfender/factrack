@@ -1,0 +1,119 @@
+"""tools/ratings.py: one "Rate the notes" issue per title, a bot comment per note, counts published for apps."""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import ratings  # noqa: E402
+import score  # noqa: E402
+from test_score import note, title_dir  # noqa: E402
+
+BOT = {"login": "github-actions[bot]", "type": "Bot"}
+
+
+class FakeGitHub(ratings.GitHub):
+    """Issues and comments in memory, answering the REST calls ratings.py makes."""
+
+    def __init__(self):
+        super().__init__("o/r", "t")
+        self.issues, self.comments, self.calls, self.n = [], {}, [], 100
+
+    def request(self, method, path, body=None):
+        self.calls.append((method, path.split("?")[0]))
+        base = "/repos/o/r"
+        if method == "POST" and path == f"{base}/labels":
+            return {}
+        if method == "GET" and path.startswith(f"{base}/issues?"):
+            return self.issues if "page=1" in path else []
+        if method == "POST" and path == f"{base}/issues":
+            self.n += 1
+            i = dict(body, number=self.n, html_url=f"https://github.com/o/r/issues/{self.n}", user=BOT)
+            self.issues.append(i)
+            self.comments[self.n] = []
+            return i
+        if path.startswith(f"{base}/issues/") and path.split("?")[0].endswith("/comments"):
+            num = int(path.split("/")[5])
+            if method == "GET":
+                return self.comments[num] if "page=1" in path else []
+            self.n += 1
+            c = {"id": self.n, "body": body["body"], "user": BOT, "reactions": {"+1": 0, "-1": 0},
+                 "html_url": f"https://github.com/o/r/issues/{num}#issuecomment-{self.n}"}
+            self.comments[num].append(c)
+            return c
+        if method == "PATCH" and "/issues/comments/" in path:
+            cid = int(path.rsplit("/", 1)[1])
+            for cs in self.comments.values():
+                for c in cs:
+                    if c["id"] == cid:
+                        c["body"] = body["body"]
+                        return c
+        raise AssertionError((method, path))
+
+
+def repo(tmp_path, notes):
+    title_dir(tmp_path, notes, [n["id"] for n in notes])
+    return tmp_path
+
+
+def test_sync_makes_one_issue_per_title_and_one_comment_per_note(tmp_path):
+    root = repo(tmp_path, [note("a", 60_000, "The hallway was a real corridor.", "the hallway was a real corridor"),
+                           note("b", 600_000, "The tower took nine days to build.", "the tower took nine days")])
+    gh = FakeGitHub()
+    assert ratings.sync(gh, root, pause=0) == {"issues": 1, "added": 2, "updated": 0, "removed": 0}
+    (issue,) = gh.issues
+    assert issue["labels"] == ["ratings"] and "movies/tt0000001" in issue["body"]
+    bodies = [c["body"] for c in gh.comments[issue["number"]]]
+    assert "> The hallway was a real corridor." in bodies[0] and "0:01:00" in bodies[0]
+    assert "template=wrong-note.yml" in bodies[0] and "note=a" in bodies[0]
+    # Nothing changed: nothing written. A changed note is updated; a removed one says so.
+    assert ratings.sync(gh, root, pause=0) == {"issues": 0, "added": 0, "updated": 0, "removed": 0}
+    p = root / "tracks/movies/tt0000001/notes/a.json"
+    n = json.loads(p.read_text())
+    p.write_text(json.dumps(dict(n, text="The hallway was a real prison corridor.")))
+    (root / "tracks/movies/tt0000001/notes/b.json").unlink()
+    assert ratings.sync(gh, root, pause=0) == {"issues": 0, "added": 0, "updated": 1, "removed": 1}
+    assert ratings.GONE in gh.comments[issue["number"]][1]["body"]
+
+
+def test_counts_come_only_from_the_bots_comments(tmp_path):
+    root = repo(tmp_path, [note("a", 60_000, "The hallway was a real corridor.", "the hallway was a real corridor")])
+    gh = FakeGitHub()
+    ratings.sync(gh, root, pause=0)
+    num = gh.issues[0]["number"]
+    gh.comments[num][0]["reactions"] = {"+1": 5, "-1": 1}
+    # someone pastes the bot's marker into a reply of their own, hoping to take over the note's votes
+    gh.comments[num].insert(0, {"id": 1, "body": "<!-- factrack-note: a -->", "user": {"login": "someone"},
+                                "reactions": {"+1": 99, "-1": 0}, "html_url": "https://github.com/o/r/x"})
+    out = tmp_path / "dist"
+    assert ratings.read(gh, out, root) == 1
+    data = json.loads((out / "movies/tt0000001/ratings.json").read_text())
+    assert data["notes"]["a"]["up"] == 5 and data["notes"]["a"]["down"] == 1
+    assert data["notes"]["a"]["url"].startswith("https://github.com/o/r/issues/")
+    assert data["issue"] == gh.issues[0]["html_url"]
+
+
+def test_note_text_cant_turn_into_markdown(tmp_path):
+    n = note("a", 0, "Look at *this* [link](https://evil.example) `code`", "q" * 30)
+    body = ratings.note_body(n, {"ids": {"imdb": "tt1"}}, "o/r")
+    assert "[link](" not in body and "\\*this\\*" in body
+
+
+def test_votes_show_in_the_score_and_suggest_moves_but_never_reorder(tmp_path):
+    notes = [note("a", 60_000, "The hallway was a real corridor.", "the hallway was a real corridor"),
+             note("b", 1_200_000, "The tower took nine days to build.", "the tower took nine days to build")]
+    d = title_dir(tmp_path, notes, ["a", "b"])
+    plain = score.analyse(d)
+    votes = {"b": {"up": 6, "down": 0, "url": "u"}, "a": {"up": 0, "down": 1, "url": "u"}}
+    a = score.analyse(d, votes)
+    assert a["suggested"] == ["a", "b"]  # the maintainer's order stands
+    assert a["move_up"] == [("b", "a")]
+    assert a["score"]["b"] == min(100, plain["score"]["b"] + 15)
+    assert score.analyse(d, {"b": {"up": 2, "down": 0}})["move_up"] == []  # too few votes to mean anything
+    dist = tmp_path / "dist" / "movies" / "tt0000001"
+    dist.mkdir(parents=True)
+    (dist / "ratings.json").write_text(json.dumps({"notes": votes}))
+    assert score.load_votes(d, str(tmp_path / "dist"))["b"]["up"] == 6
+    assert score.load_votes(d, str(tmp_path / "nowhere")) == {}
+    text = score.report(d, votes=votes)
+    assert "move b (👍6 👎0) above a (👍0 👎1)" in text
