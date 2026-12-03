@@ -25,7 +25,7 @@ tracking.
 - **The Factrack Community notes repository on GitHub,** to download notes. Like any website, GitHub sees the
   request's network address. GitHub's privacy statement applies:
   https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
-- **Apple,** if you subscribe to Factrack Community. Apple handles the payment; we never see your payment details or
+- **Apple,** for your Factrack subscription and free trial. Apple handles the payment; we never see your payment details or
   Apple Account.
 
 ## Notes you share
