@@ -21,12 +21,13 @@ body:
     attributes: { label: Season and episode (TV only), placeholder: "S01E02" }
   - type: input
     id: time
-    attributes: { label: When it appears, description: "Time in your copy, e.g. 25:40 or 1:02:03", placeholder: "25:40" }
-    validations: { required: true }
+    attributes: { label: When it appears, description: "Time in your copy, e.g. 25:40 or 1:02:03. Don't know? Leave this and the next box empty, say where it happens below, and someone will give it a time later. It isn't shown in any app until then.", placeholder: "25:40" }
   - type: input
     id: line
-    attributes: { label: Subtitle line at that moment, description: "Copy it from the subtitles, so other copies of the film can find the same moment." }
-    validations: { required: true }
+    attributes: { label: Subtitle line at that moment, description: "Copy it from the subtitles, so other copies of the film can find the same moment. Leave empty if you don't have subtitles." }
+  - type: input
+    id: scene
+    attributes: { label: Where it happens, description: "Only if you left the time or the line empty: the moment in a few words, e.g. when Andy asks Red for a rock hammer.", placeholder: "when Andy asks Red for a rock hammer" }
   - type: textarea
     id: text
     attributes: { label: The note, description: "Your own words, one or two short sentences, 200 characters at most. Never copied from IMDb or any trivia site. No spoilers for later scenes." }

@@ -6,7 +6,8 @@ For every title folder under tracks/ it writes, at the same relative path under 
     bundle.json                        the title, its official master and every note (for apps that offer choices)
     {set}-{level}.{lang}.json          ready to play (for apps that just want the master)
 
-and one dist/index.json listing every title. CI runs this on every push to main and publishes the result
+and one dist/index.json listing every title. Facts waiting for a time (facts/) are never in either; the index
+only counts them. A title with no notes yet isn't published. CI runs this on every push to main and publishes the result
 to the `dist` branch.
 """
 
@@ -34,6 +35,8 @@ def build(src: Path, out: Path) -> dict:
         d = title_json.parent
         rel = d.relative_to(src).as_posix()
         bundle = load_bundle(d)
+        if not bundle["notes"]:  # only facts waiting for a time (SPEC 3.7): nothing an app can show yet
+            continue
         write(out / rel / "bundle.json", bundle)
         counts = {}
         for lang in languages(bundle):
@@ -46,6 +49,9 @@ def build(src: Path, out: Path) -> dict:
                                 "episode": bundle.get("episode"), "languages": languages(bundle),
                                 "notes": len(bundle["notes"]), "official": len(bundle["official"]),
                                 "counts": counts})
+        facts = len(list((d / "facts").glob("*.json")))
+        if facts:
+            index["titles"][-1]["facts"] = facts
     write(out / "index.json", index)
     return index
 

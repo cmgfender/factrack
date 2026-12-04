@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn an "Add a trivia note" or "Add several notes" issue into note files. Used by .github/workflows/note-from-issue.yml.
+"""Turn an "Add a trivia note", "Add several notes" or "Give a fact its time" issue into note files. Used by .github/workflows/note-from-issue.yml.
 
     python tools/issue_to_note.py $GITHUB_EVENT_PATH   # writes the files, prints a JSON summary
 
@@ -15,13 +15,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import new_note  # noqa: E402
+import place  # noqa: E402
 
 FIELDS = {"IMDb ID": "imdb", "Title": "title", "Season and episode (TV only)": "episode", "When it appears": "time",
           "Subtitle line at that moment": "line", "The note": "text", "Source name": "source",
           "Link to the exact version you read": "url", "The sentence that proves it": "quote",
           "Kind of fact": "category", "Language you wrote it in": "lang", "Who wrote the words": "origin",
           "Spoiler": "spoiler", "Notes": "notes", "Running time of your copy": "runtime",
-          "Which release": "release"}
+          "Which release": "release", "Where it happens": "scene", "Fact": "fact"}
 
 
 def parse_form(body: str) -> dict[str, str]:
@@ -134,7 +135,7 @@ def _at_ms(t) -> int | None:
 def _already_there(d: Path, text: str, at_ms: int | None = None) -> str | None:
     """The text of a note already in the repo that says the same thing (shared before, reworded, or twice in one
     issue), or None."""
-    for p in sorted((d / "notes").glob("*.json")):
+    for p in sorted((d / "notes").glob("*.json")) + sorted((d / "facts").glob("*.json")):  # facts wait for a time
         try:
             n = json.loads(p.read_text(encoding="utf-8"))
         except (OSError, ValueError):
@@ -162,8 +163,47 @@ def one(f: dict[str, str], issue: dict) -> dict:
                      "--origin", "ai" if (f.get("origin") or "").lower().startswith("an ai") else "human"]
     if (f.get("spoiler") or "").lower().startswith("yes"):
         args.append("--spoiler")
+    if _flat(f.get("scene")):
+        args += ["--scene", _flat(f.get("scene"))[:200]]
     code, path, problems = _run(args)
-    return {"ok": code == 0, "paths": [path] if path else [], "count": 1 if code == 0 else 0, "problems": problems}
+    return {"ok": code == 0, "paths": [path] if path else [], "count": 1 if code == 0 else 0, "problems": problems,
+            "what": _what([path] if path else [])}
+
+
+def _what(paths: list[str]) -> str:
+    """How the pull request and the bot's reply name what it adds: "note", "3 notes", "2 notes and 1 fact without a
+    time"."""
+    facts = sum("/facts/" in str(p) for p in paths)
+    notes = len(paths) - facts
+    parts = ([("note" if not facts else "1 note") if notes == 1 else f"{notes} notes"] if notes else []) + (
+        [("fact without a time" if facts == 1 and not notes else f"{facts} fact{'s' if facts > 1 else ''} without a time")]
+        if facts else [])
+    return " and ".join(parts) or "note"
+
+
+def place_one(f: dict[str, str], issue: dict) -> dict:
+    """The "Give a fact its time" form: move facts/{id}.json to notes/ at the time and line given."""
+    common, bad = _common(f, issue)
+    if bad:
+        return {"ok": False, "problems": [bad]}
+    d = _note_dir(common)
+    fid = _flat(f.get("fact")).lower()
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,47}", fid):
+        return {"ok": False, "problems": ["Fact should be the fact's id, like old-man-gibberish-cursing (shown on the "
+                                          "title's list of facts waiting for a time)."]}
+    at = _at_ms(f.get("time"))
+    if at is None:
+        return {"ok": False, "problems": ["When it appears should look like 25:40 or 1:02:03 (hours:minutes:seconds)."]}
+    if not (d / "facts" / f"{fid}.json").exists():
+        done = (d / "notes" / f"{fid}.json").exists()
+        return {"ok": False, "already": done, "problems": [
+            f"{fid} already has its time: it's a note now." if done else
+            f"There's no fact called {fid} waiting for a time for this title. Check the id and the IMDb ID."]}
+    rt = (f.get("runtime") or "").strip()
+    runtime = new_note.parse_time(rt) if re.fullmatch(r"\d{1,2}:\d{2}:\d{2}(\.\d{1,3})?", rt) else None
+    path, problems = place.place(d, fid, at, _flat(f.get("line")), runtime_ms=runtime)
+    return {"ok": path is not None, "paths": [str(path)] if path else [], "count": 1 if path else 0,
+            "problems": problems, "what": "time for a fact", "placed": True}
 
 
 def _notes_json(raw: str):
@@ -215,6 +255,8 @@ def several(f: dict[str, str], issue: dict) -> dict:
                          "--origin", "ai" if n.get("origin") == "ai" else "human"]
         if n.get("spoiler") is True:
             args.append("--spoiler")
+        if _flat(n.get("scene")):
+            args += ["--scene", _flat(n.get("scene"))[:200]]
         code, path, probs = _run(args)
         if path:
             paths.append(path)
@@ -225,7 +267,7 @@ def several(f: dict[str, str], issue: dict) -> dict:
     elif not paths:
         problems = ["Every note in this issue is already in the community repo. Nothing to add."]
     return {"ok": not problems, "paths": [] if problems else paths, "count": 0 if problems else len(paths),
-            "skipped": skipped, "problems": problems}
+            "skipped": skipped, "problems": problems, "what": _what([] if problems else paths)}
 
 
 OPEN_LIMIT = 40  # factrack-server shares a title as several issues of 8 notes, so this is about ten titles
@@ -256,8 +298,9 @@ def _title_dir(path: str) -> str | None:
     parts = path.split("/")
     if parts[0] != "tracks":
         return None
-    if "notes" in parts:
-        return "/".join(parts[:parts.index("notes")])
+    for folder in ("notes", "facts"):
+        if folder in parts:
+            return "/".join(parts[:parts.index(folder)])
     return "/".join(parts[:-1]) if parts[-1] == "title.json" else None
 
 
@@ -297,7 +340,7 @@ def main(event_path: str) -> int:
         print(json.dumps({"ok": False, "paths": [], "count": 0, "waiting": True, "problems": [wait]}, ensure_ascii=False))
         return 1
     try:
-        result = several(f, issue) if "notes" in f else one(f, issue)
+        result = place_one(f, issue) if "fact" in f else several(f, issue) if "notes" in f else one(f, issue)
     except Exception as e:  # never leave the contributor without an answer
         result = {"ok": False, "paths": [], "count": 0, "problems": [
             f"Something in this issue couldn't be read ({type(e).__name__}). Check each answer against the form's "

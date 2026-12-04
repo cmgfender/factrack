@@ -83,7 +83,7 @@ vectors, so that every app keeps giving the same result.
 
 ## 3. Files
 
-Five kinds of file, each with a JSON Schema in [`schema/`](schema/):
+Six kinds of file, each with a JSON Schema in [`schema/`](schema/):
 
 | Kind | `format` | Schema | What it is |
 | --- | --- | --- | --- |
@@ -92,6 +92,7 @@ Five kinds of file, each with a JSON Schema in [`schema/`](schema/):
 | Bundle | `factrack-bundle/0.2` | `factrack-bundle-0.2` | A title and all its notes, in one file |
 | Track | `factrack/0.2` | `factrack-0.2` | The notes picked for one set, level and language, ready to play |
 | Index | `factrack-index/0.2` | `factrack-index-0.2` | Every title a repository publishes |
+| Fact | `factrack-fact/0.2` | `factrack-fact-0.2` | A note without a time yet: one fact with proof, waiting to be placed (3.7). Never shown |
 
 Writers **MUST** produce files that validate against their schema and follow the rules below that a schema can't
 express. Readers follow 11.1, which is more forgiving.
@@ -242,7 +243,44 @@ In a track, at most one note is on screen at any moment.
 `languages` (sorted), `notes` (how many in the bundle), `official` (how many in the master) and `counts` (how many
 notes each ready-made track holds, keyed `{set}-{level}.{lang}`). An index **SHOULD** also have `repository`: `name`
 (shown to viewers as where the notes come from), and optionally `contribute` (the GitHub `owner/name` that takes new
-notes, Appendix A), `homepage`, `license` and `languages`.
+notes, Appendix A), `homepage`, `license` and `languages`. An entry **MAY** have `facts`: how many facts are waiting
+for a time for that title (3.7), so a site or app can ask viewers to help place them.
+
+### 3.7 Fact
+
+A **fact** is a note sent without a time: someone has a well-sourced fact about a title but doesn't know the moment,
+or has no subtitles to copy the line from. It waits in the repository until someone **places** it, and only then
+becomes a note.
+
+```json
+{
+  "format": "factrack-fact/0.2",
+  "id": "old-man-gibberish-cursing",
+  "lang": "en",
+  "text": "The Old Man's swearing is gibberish so the film could keep its family-friendly rating.",
+  "category": "production",
+  "sources": [{ "name": "…", "url": "…", "quote": "…" }],
+  "origin": "human",
+  "reviewed": false,
+  "where": { "scene": "the Old Man fights the furnace", "line": "son of a bitch", "about_ms": 660000 }
+}
+```
+
+A fact has every member a note has (3.2) except `start_ms`, `duration_ms` and `anchor`, and follows the same rules
+for its text and proof (3.4). It **MAY** have `where`, hints for whoever places it, all optional: `scene` (the moment
+in plain words, 1 to 200 characters, the same characters as `text`), `line` (a line spoken then, as the writer
+remembers it) and `about_ms` (roughly when, in the writer's copy). `reviewed` means the proof was checked; it says
+nothing about a time.
+
+- A fact is **never shown**. Facts are not part of a bundle or a track, and a Reader that somehow meets one ignores
+  it (it has no `start_ms`, so it isn't a usable note, 4).
+- A fact's `id` **MUST NOT** be the id of a note of the same title, and a title's `official` master **MUST NOT** name
+  a fact.
+- **Placing** a fact turns it into a note with the same `id` and members, minus `format` and `where`, plus `format:
+  "factrack-note/0.2"`, `start_ms`, `duration_ms` and `anchor` in the title's reference copy (3.1). When the time was
+  found on another copy, it is converted the way 6 fits notes, using the title's notes already placed. If the title
+  has no notes yet and no `reference.runtime_ms`, the copy used for placing becomes the reference. The fact itself
+  is then removed: one id is either a fact or a note, never both.
 
 ## 4. Picking notes
 
@@ -532,11 +570,13 @@ A repository keeps one folder per movie or episode, whatever the release, cut or
 ```
 tracks/movies/{key}/title.json                               key: the IMDb id, else tmdb-{id} (2)
 tracks/movies/{key}/notes/{note id}.json
+tracks/movies/{key}/facts/{fact id}.json                     facts waiting for a time (3.7), optional
 tracks/tv/{show key}/s{season}e{episode}/title.json          season and episode: at least 2 digits, zero-padded
 tracks/tv/{show key}/s{season}e{episode}/notes/{note id}.json
+tracks/tv/{show key}/s{season}e{episode}/facts/{fact id}.json
 ```
 
-The part after `tracks/` is the title's **path**. A note's file name is its `id` plus `.json`.
+The part after `tracks/` is the title's **path**. A note's or a fact's file name is its `id` plus `.json`.
 
 ### 9.2 Published files
 
@@ -548,7 +588,8 @@ A repository publishes, under one base URL, files built from its `tracks/` folde
 {base}/{path}/{set}-{level}.{lang}.json    a track for every set, level and language of each title
 ```
 
-Every published track **MUST** be exactly what 4 gives for its bundle. Publishers **SHOULD** serve them as
+Facts (3.7) are never in a bundle or a track; the index only counts them. A title with no notes is left out of
+the published files until it has one. Every published track **MUST** be exactly what 4 gives for its bundle. Publishers **SHOULD** serve them as
 `application/json` with permissive CORS (`Access-Control-Allow-Origin: *`). The community repository's base is
 `https://raw.githubusercontent.com/cmgfender/factrack/dist`; any other base is equally valid.
 
