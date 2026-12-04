@@ -34,6 +34,11 @@ folder as a **fact waiting for a time**. No app shows it until someone places it
 
 `python tools/place.py tracks/movies/tt0111161` lists the facts waiting for a time.
 
+**The bot tries first.** Each night it fetches subtitles for a few titles with waiting facts (one download per title)
+and places every fact whose writer gave a line said at that moment, as they remember it, when that line is said
+exactly once. It opens a pull request per title for a maintainer to check, listing the best lines it found for the
+rest. So if you remember anything said in the scene, put it in **Subtitle line**, even if it isn't word for word.
+
 ### What makes a good note
 
 - **Proof.** A link to the exact version of the page you read (on Wikipedia: Tools › Permanent link) and the sentence

@@ -24,7 +24,7 @@ body:
     attributes: { label: When it appears, description: "Time in your copy, e.g. 25:40 or 1:02:03. Don't know? Leave this and the next box empty, say where it happens below, and someone will give it a time later. It isn't shown in any app until then.", placeholder: "25:40" }
   - type: input
     id: line
-    attributes: { label: Subtitle line at that moment, description: "Copy it from the subtitles, so other copies of the film can find the same moment. Leave empty if you don't have subtitles." }
+    attributes: { label: Subtitle line at that moment, description: "Copy it from the subtitles, so other copies of the film can find the same moment. No subtitles? A line said then, as you remember it, lets the bot find the moment for you." }
   - type: input
     id: scene
     attributes: { label: Where it happens, description: "Only if you left the time or the line empty: the moment in a few words, e.g. when Andy asks Red for a rock hammer.", placeholder: "when Andy asks Red for a rock hammer" }
