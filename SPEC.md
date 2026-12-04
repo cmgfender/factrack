@@ -30,7 +30,7 @@ Two promises shape every rule here:
 13. [Licensing and credit](#13-licensing-and-credit)
 14. [Out of scope](#14-out-of-scope-informative)
 
-Appendices: [A. Contribute links](#appendix-a-contribute-links) · [B. Reference implementations](#appendix-b-reference-implementations)
+Appendices: [A. Contribute links](#appendix-a-contribute-links) · [B. Reference implementations](#appendix-b-reference-implementations) · [C. Ratings](#appendix-c-ratings) · [D. Finding the title of a video file](#appendix-d-finding-the-title-of-a-video-file)
 
 ## 1. Conformance
 
@@ -51,6 +51,7 @@ An implementation claims one or more **conformance classes**. Each class names t
 | **Renderer** | Writes subtitle files | 8 | `render/` (`.srt` and `.vtt`), `render-combined/` |
 | **Writer** | Creates or edits notes and titles | 3, 13 | every file it writes passes `schema/` and 3.3–3.4 |
 | **Repository** | Publishes notes for others to read | 9 | its `index.json` and files pass `schema/` |
+| **Matcher** | Finds the title a video file is | Appendix D | `identify.json`, `hash.json` |
 | **Server** | Offers notes over HTTP | 10, plus Reader and Merger | as Reader and Merger |
 
 The prose of this document and the test vectors are both normative. If they disagree, that is a defect in this
@@ -117,7 +118,7 @@ express. Readers follow 11.1, which is more forgiving.
 | `title` | yes | string | The movie's title, or for an episode the show's title |
 | `ids` | yes | object | At least one of `imdb` (string), `tmdb` (integer), `tvdb` (integer). For an episode these identify the show |
 | `episode` | no | object or null | `{"season": n, "episode": n}`, integers ≥ 0, for an episode; absent or null for a movie |
-| `reference` | no | object | The copy the notes' times were made on: `runtime_ms` (integer, the end of its last subtitle or its running time), `edition`, `release` (free text) |
+| `reference` | no | object | The copy the notes' times were made on: `runtime_ms` (integer, the end of its last subtitle or its running time), `edition`, `release` (free text), and optionally `hash` and `size`, that file's hash and size in bytes (Appendix D) |
 | `license` | yes | string | An [SPDX](https://spdx.org/licenses/) identifier. Community repositories use `CC-BY-SA-4.0` (13) |
 | `official` | yes | array of strings | The **official master**: note ids, best first, each at most once. May be empty |
 
@@ -636,17 +637,29 @@ An unknown value for any of these is a 400.
 | `GET /api/v1/tracks/{path}.vtt?top=` | The track as WebVTT (8.3), `text/vtt; charset=utf-8`; `top=true` adds `line:0` |
 | `POST /api/v1/tracks/{path}/more` | Optional (**Find more**). For a title that already has notes: the Server's AI looks for facts that none of the title's notes covers (from any source it knows, community or its own), anywhere in the title, and adds them without moving, replacing or re-ranking any note. A new note **MUST** have its own proof per 3.4, **MUST NOT** repeat a fact a note already states, **SHOULD** start away from the moments existing notes are shown, and is never `reviewed`. Answers at once with `{"state", "message", "progress", "started", "reason"}`; `state` is one of `idle`, `queued`, `working`, `done`, `failed`, `unavailable` |
 | `GET /api/v1/tracks/{path}/more` | How Find more for that title is going, in the same shape. Poll it every few seconds; new notes appear in the track as they're saved |
+| `GET /api/v1/match?name=&hash=&size=` | Optional. For an app that has only a file: `name` is its path or file name, `hash` and `size` as in Appendix D (either or both of `name` and `hash`). `{"key", "title", "year", "kind", "by", "same_copy"}`: `key` is the title path or null, `by` is `tag`, `nfo`, `hash`, `name` or `viewer` (the server's owner picked it), and `same_copy` is true when the hash and size are those of the copy the server's notes were made on, so the notes need no fitting. Nothing found is a 404 |
 | `POST /api/v1/tracks/{path}/fit?ts_zero=` | Send the caller's copy's dialogue (SubRip or WebVTT, `text/plain`, at most 5 MB): `{"track", "stats"}`, the track fitted to it (6.3, 6.4). For players that would rather not fit on the device; it gives exactly what fitting there gives |
 
 A title with no notes from the chosen source is a 404.
 
+**Media libraries.** A Server that reads a viewer's media (a Plex, Jellyfin or Emby server, or folders of files)
+**SHOULD** also offer its notes by that library's own ids, already fitted to that file, so an app playing from the
+library needs no fitting and no title path. These take the common query parameters:
+
+| Endpoint | Returns |
+| --- | --- |
+| `GET /api/v1/media` | `{"libraries": [{"id", "kind", "name"}]}`: `kind` is `plex`, `jellyfin`, `emby` or `files` |
+| `GET /api/v1/media/{library}/{item}/notes` | `{"key", "title", "notes", "selection"}`: `library` is a library's `id`, `item` that library's own id for a movie or episode (Plex's ratingKey, Jellyfin's and Emby's item id, or for files the id the Server gave the file). Each note carries `contribute_url` (Appendix A). An item the Server can't match to a title is a 404 that says why |
+| `GET /api/v1/media/{library}/{item}/stream` | Optional, `files` only: the video itself, with HTTP range requests, so a player can play a file that lives only on the Server |
+
 **Discovery.** A Server **MUST** answer `GET /.well-known/factrack` with `{"factrack": "0.2", "name", "api":
 "/api/v1", "classes", "sources", "formats", "repositories": [{"name", "url"}]}`, so an app given only an address can
-tell it is a Factrack server and what it offers. A Server that offers Find more adds `"more": true`; an app
+tell it is a Factrack server and what it offers. A Server with media libraries adds `"libraries": [{"id", "kind",
+"name"}]`, and one that offers `/match` adds `"match": true`. A Server that offers Find more adds `"more": true`; an app
 **SHOULD** offer a Find more button only then, and only for a title that has notes. A Server on a local network **MAY** also advertise itself with
-DNS-SD as service type `_factrack._tcp`, with a TXT record `path=/.well-known/factrack`. Servers tied to a media library **MAY** add endpoints keyed by
-that library's own ids (factrack-server's `GET /api/v1/plex/{ratingKey}/notes` returns notes already fitted to that
-file, each with a `contribute_url`); such endpoints are outside this standard.
+DNS-SD as service type `_factrack._tcp`, with a TXT record `path=/.well-known/factrack`. Older factrack-server versions offered
+`GET /api/v1/plex/{ratingKey}/notes`; it is the same as `/api/v1/media/{library}/{ratingKey}/notes` for the Plex
+library and is kept for existing apps.
 
 ## 11. Versions and compatibility
 
@@ -764,3 +777,53 @@ app can show it as a "Rate this note" button or QR code beside the contribute li
 one GitHub issue per title with a comment per note, and counts 👍 and 👎 reactions (`tools/ratings.py`). Votes are
 a hint for the maintainers who rank the master. They never make a note true, and a Reader never needs the file:
 `fetch_ratings` / `fetchRatings` give `{"notes": {}}` when it's missing.
+
+## Appendix D. Finding the title of a video file
+
+Notes belong to a title (2), not to a file. Media servers such as Plex, Jellyfin and Emby already know each file's
+title ids and pass them on. For a plain file, a Matcher finds the title this way, stopping at the first step that
+gives an id:
+
+1. **Tags in the name.** In the file name, then its folder (for an episode: its folder, then the folder above): the
+   tags media servers and their tools already use, `{imdb-tt0111161}`, `[imdbid-tt0111161]`, `{tmdb-278}`,
+   `[tmdbid-278]`, `{tvdb-81189}`, `[tvdbid-81189]` (either bracket, `-` or `=`, any letter case), or a bare IMDb id
+   such as `tt0111161` with no letter or digit either side. For an episode, file-name tags are not read: they would
+   name the episode, not the show.
+2. **An `.nfo` file** beside the video (for an episode's show, `tvshow.nfo` in the show's folder), as Kodi, Jellyfin,
+   Emby, Radarr and Sonarr write them: `<uniqueid type="imdb|tmdb|tvdb">`, `<imdbid>`, `<tmdbid>`, `<tvdbid>`, a
+   bare IMDb id, or a `themoviedb.org/movie/{id}` or `/tv/{id}` link. An episode's own `.nfo`
+   (`<episodedetails>`) gives `<season>` and `<episode>` when the name doesn't.
+3. **The file's hash** looked up in a catalogue that keeps them, such as OpenSubtitles.
+4. **The name**: a search by title and year in a catalogue of films and shows.
+5. **The viewer** picks the title. A Server **MUST** let its owner correct any match, and keep the correction.
+
+Steps 1 and 2 give the same answer everywhere and are tested by `identify.json`; steps 3 to 5 depend on a service or
+a person and are not. An id is used only when it has the right shape (2): `tt` and 7 to 9 digits, or a positive TMDB
+or TVDB number of at most 12 digits. Among several tags, the first of each kind counts.
+
+**Episodes.** A file is an episode when its name holds `S01E02` (also `s1e2`, `S01.E02`, `S01 E02`, `S01_E02`, `S01-E02`)
+or `1x02`, with no letter or digit just before, or its folder is a season folder (`Season 1`, `Series 1`, `Staffel 1`,
+`Saison 1`, `Temporada 1`, `S1` or `Specials`), or its `.nfo` says so. A file holding several episodes
+(`S04E01E02`) is matched to the first. An episode with no season or episode number (a date-based show) has no key:
+an app says it couldn't tell which episode it is, as for any title it can't match.
+
+**Title and year for a search.** In a name with no spaces, `.` and `_` count as spaces; otherwise only `_` does. Tags
+are removed first. The year is the last four-digit number from 1880 to 2099 that has no digit either side, isn't
+followed by `x` and a digit, and has some text before it; the title is the text before it. With no year, the title is
+the text before the first release word (`1080p`, `BluRay`, `WEBRip`, `x265`, `REMUX` and the others in
+`identify.json`'s reference). Spaces are collapsed and spaces, brackets, `-`, `.` and `,` are trimmed from both ends.
+A movie whose file name gives no year or no title uses its folder's name instead. An episode uses the text before
+`S01E02`, else the show's folder.
+
+The result is `{"kind", "key", "ids", "title", "year", "season", "episode", "by"}`, with `by` the step that gave the
+key: `tag`, `nfo`, or `name` when there is none yet.
+
+**Hash.** The file's hash is the OpenSubtitles hash: its size in bytes plus every 8-byte little-endian word of its
+first 64 KiB and of its last 64 KiB (the whole file, twice, when it is smaller; a short last word is padded with zero
+bytes), modulo 2^64, written as 16 lowercase hexadecimal digits. Two files with the same hash and size are taken to
+be the same copy, so a title's `reference.hash` lets an app playing that exact file skip fitting (6).
+
+**Video files.** Apps and Servers that scan folders read files with these extensions, in any letter case: `3gp`,
+`avi`, `divx`, `flv`, `iso`, `m2ts`, `m4v`, `mkv`, `mov`, `mp4`, `mpeg`, `mpg`, `mts`, `ogm`, `ogv`, `ts`, `vob`,
+`webm`, `wmv`. Files and folders whose names start with `.`, and folders named `extras`, `featurettes`, `behind the
+scenes`, `deleted scenes`, `trailers` or `samples`, are not titles.
