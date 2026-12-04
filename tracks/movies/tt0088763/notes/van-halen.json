@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "van-halen",
+  "start_ms": 3760966,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "My name is Darth Vader.",
+    "cue_start_ms": 3760966,
+    "near": [
+      {
+        "text": "Who are you?",
+        "cue_start_ms": 3750831
+      },
+      {
+        "text": "Silence, Earthling.",
+        "cue_start_ms": 3757462
+      },
+      {
+        "text": "I am an extraterrestrial from the planet Vulcan.",
+        "cue_start_ms": 3768473
+      },
+      {
+        "text": "Marty! Marty!",
+        "cue_start_ms": 3778358
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The guitar noise was played by Eddie Van Halen. His band refused, so he did it alone.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Back to the Future",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388645042",
+      "quote": "Musician Eddie Van Halen performed the guitar riff Marty (dressed as \"Darth Vader\") uses to wake George. The filmmakers wanted to use Van Halen's music, but the band refused to take part, so Eddie took part on his own.",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

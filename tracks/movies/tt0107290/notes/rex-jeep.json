@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "rex-jeep",
+  "start_ms": 4656480,
+  "duration_ms": 6200,
+  "anchor": {
+    "text": "Must go faster.",
+    "cue_start_ms": 4656480,
+    "near": [
+      {
+        "text": "Come on. We've got to get out of here. Now!",
+        "cue_start_ms": 4640120
+      },
+      {
+        "text": "Let's go.",
+        "cue_start_ms": 4644440
+      },
+      {
+        "text": "Here it comes! Stand on it! Fifth gear!",
+        "cue_start_ms": 4660280
+      },
+      {
+        "text": "- Get off the stick! Bloody move! - Look out!",
+        "cue_start_ms": 4669080
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Experts disagreed on whether it could run. An animator chose to \"throw physics out the window\".",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Jurassic Park",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389434725",
+      "quote": "animator Steve Williams decided to \"throw physics out the window and create a T. rex that moved at sixty miles per hour",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "name": "Wikipedia: Jurassic Park",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389434725",
+      "quote": "While the consulting paleontologists did not agree on the dinosaur's movement, particularly its running capabilities",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
