@@ -1180,3 +1180,181 @@ Future<Session> openSession(String imdb,
 
   return Session(await refetch({}), tsZero: tsZero, refetch: refetch);
 }
+
+// ---------- Identifying a video file (SPEC Appendix D) ----------
+
+const videoExtensions = ['3gp', 'avi', 'divx', 'flv', 'iso', 'm2ts', 'm4v', 'mkv', 'mov', 'mp4', 'mpeg', 'mpg', 'mts',
+  'ogm', 'ogv', 'ts', 'vob', 'webm', 'wmv'];
+final _tag = RegExp(r'[\[{](imdb|tmdb|tvdb)(?:id)?[-=](tt\d{7,9}|\d{1,12})[\]}]', caseSensitive: false);
+final _bareImdb = RegExp(r'(?<![a-z0-9])(tt\d{7,9})(?![a-z0-9])', caseSensitive: false);
+final _sxxexx = RegExp(r'(?<![a-z0-9])s(\d{1,3})[ ._-]?e(\d{1,4})', caseSensitive: false);
+final _nxnn = RegExp(r'(?<![a-z0-9])(\d{1,2})x(\d{2,3})(?![a-z0-9])', caseSensitive: false);
+final _seasonDir =
+    RegExp(r'^(?:(?:season|series|staffel|saison|temporada)[ ._-]*\d{1,4}|specials|s\d{1,3})$', caseSensitive: false);
+final _year = RegExp(r'(?<![0-9])(18[89][0-9]|19[0-9][0-9]|20[0-9][0-9])(?![0-9]|x[0-9])', caseSensitive: false);
+final _release = RegExp(
+    r'(?<![a-z0-9])(2160p|1080p|1080i|720p|576p|480p|4k|uhd|bluray|blu-ray|bdrip|brrip|bdremux|web-dl|webdl|webrip|'
+    r'hdtv|dvdrip|dvd|remux|x264|x265|h264|h265|h\.264|h\.265|hevc|avc|hdr|hdr10|dv|proper|repack|extended|unrated|'
+    r'imax)(?![a-z0-9])',
+    caseSensitive: false);
+final _ext = RegExp(r'\.[a-z0-9]{2,5}$', caseSensitive: false);
+final _nfoUnique = RegExp(r'''<uniqueid\b[^>]*\btype\s*=\s*["'](imdb|tmdb|tvdb)["'][^>]*>\s*([^<\s]+)\s*</uniqueid>''',
+    caseSensitive: false);
+final _nfoId = RegExp(r'<(imdb|tmdb|tvdb)id>\s*([^<\s]+)\s*<', caseSensitive: false);
+final _nfoTmdbUrl = RegExp(r'themoviedb\.org/(?:movie|tv)/(\d{1,12})', caseSensitive: false);
+final _nfoSeason = RegExp(r'<season>\s*(\d{1,4})\s*</season>', caseSensitive: false);
+final _nfoEpisode = RegExp(r'<episode>\s*(\d{1,4})\s*</episode>', caseSensitive: false);
+final _episodeNfo = RegExp(r'<episodedetails\b', caseSensitive: false);
+final _idOk = {'imdb': RegExp(r'^tt\d{7,9}$'), 'tmdb': RegExp(r'^[1-9]\d{0,11}$'), 'tvdb': RegExp(r'^[1-9]\d{0,11}$')};
+
+void _addId(Map<String, dynamic> ids, String kind, String value) {
+  kind = kind.toLowerCase();
+  value = value.trim();
+  if (kind == 'imdb') value = value.toLowerCase();
+  if (!ids.containsKey(kind) && _idOk[kind]!.hasMatch(value)) ids[kind] = kind == 'imdb' ? value : int.parse(value);
+}
+
+Map<String, dynamic> _tagIds(String text) {
+  final ids = <String, dynamic>{};
+  for (final m in _tag.allMatches(text)) {
+    _addId(ids, m.group(1)!, m.group(2)!);
+  }
+  if (!ids.containsKey('imdb')) {
+    final m = _bareImdb.firstMatch(text);
+    if (m != null) _addId(ids, 'imdb', m.group(1)!);
+  }
+  return ids;
+}
+
+Map<String, dynamic> _nfoIds(String? nfo) {
+  final ids = <String, dynamic>{};
+  if (nfo == null || nfo.isEmpty) return ids;
+  for (final m in _nfoUnique.allMatches(nfo)) {
+    _addId(ids, m.group(1)!, m.group(2)!);
+  }
+  for (final m in _nfoId.allMatches(nfo)) {
+    _addId(ids, m.group(1)!, m.group(2)!);
+  }
+  if (!ids.containsKey('imdb')) {
+    final m = _bareImdb.firstMatch(nfo);
+    if (m != null) _addId(ids, 'imdb', m.group(1)!);
+  }
+  if (!ids.containsKey('tmdb')) {
+    final m = _nfoTmdbUrl.firstMatch(nfo);
+    if (m != null) _addId(ids, 'tmdb', m.group(1)!);
+  }
+  return ids;
+}
+
+String _cleanName(String s) {
+  s = s.replaceAll(_tag, ' ');
+  return s.contains(' ') ? s.replaceAll('_', ' ') : s.replaceAll(RegExp(r'[._]'), ' ');
+}
+
+String _tidy(String s) => s
+    .replaceAll(RegExp(r'[ \t]+'), ' ')
+    .trim()
+    .replaceAll(RegExp(r'^[\s\-\[\](){}.,]+'), '')
+    .replaceAll(RegExp(r'[\s\-\[\](){}.,]+$'), '');
+
+(String, int?) _titleYear(String name) {
+  final s = _cleanName(name);
+  final years = _year.allMatches(s).where((m) => _tidy(s.substring(0, m.start)).isNotEmpty).toList();
+  if (years.isNotEmpty) {
+    final m = years.last;
+    return (_tidy(s.substring(0, m.start)), int.parse(m.group(1)!));
+  }
+  final r = _release.firstMatch(s);
+  return (_tidy(r != null ? s.substring(0, r.start) : s), null);
+}
+
+/// What a video file is, from its path (SPEC Appendix D): {kind, key, ids, title, year, season, episode, by}.
+/// [nfo] is the .nfo beside the video, [showNfo] the show folder's tvshow.nfo. `key` is null when only a search by
+/// title and year, or the viewer, can tell.
+Map<String, dynamic> identify(String path, {String? nfo, String? showNfo}) {
+  final parts = path.split(RegExp(r'[\\/]')).where((p) => p.isNotEmpty).toList();
+  final stem = (parts.isEmpty ? '' : parts.last).replaceAll(_ext, '');
+  final folders = parts.isEmpty ? <String>[] : parts.sublist(0, parts.length - 1).reversed.toList();
+  final m = _sxxexx.firstMatch(stem) ?? _nxnn.firstMatch(stem);
+  int? season, episode;
+  final epNfo = nfo != null && _episodeNfo.hasMatch(nfo);
+  if (m != null) {
+    season = int.parse(m.group(1)!);
+    episode = int.parse(m.group(2)!);
+  } else if (epNfo) {
+    final s = _nfoSeason.firstMatch(nfo), e = _nfoEpisode.firstMatch(nfo);
+    season = s == null ? null : int.parse(s.group(1)!);
+    episode = e == null ? null : int.parse(e.group(1)!);
+  }
+  final inSeason = folders.isNotEmpty && _seasonDir.hasMatch(_tidy(folders[0]));
+  final kind = m != null || inSeason || epNfo ? 'episode' : 'movie';
+  var ids = <String, dynamic>{};
+  var by = 'name';
+  String title;
+  int? year;
+  String? key;
+  if (kind == 'movie') {
+    for (final text in [stem, ...folders.take(1)]) {
+      ids = _tagIds(text);
+      if (ids.isNotEmpty) break;
+    }
+    if (ids.isNotEmpty) {
+      by = 'tag';
+    } else {
+      ids = _nfoIds(nfo);
+      by = ids.isNotEmpty ? 'nfo' : 'name';
+    }
+    (title, year) = _titleYear(stem);
+    if ((year == null || title.isEmpty) && folders.isNotEmpty) {
+      final (ft, fy) = _titleYear(folders[0]);
+      if (ft.isNotEmpty && (fy != null || title.isEmpty)) (title, year) = (ft, fy);
+    }
+    key = ids['imdb'] != null ? 'movies/${ids['imdb']}' : ids['tmdb'] != null ? 'movies/tmdb-${ids['tmdb']}' : null;
+  } else {
+    final showDir = inSeason && folders.length > 1 ? folders[1] : folders.isNotEmpty && !inSeason ? folders[0] : '';
+    for (final text in folders.take(2)) {
+      ids = _tagIds(text);
+      if (ids.isNotEmpty) break;
+    }
+    if (ids.isNotEmpty) {
+      by = 'tag';
+    } else {
+      ids = _nfoIds(showNfo);
+      by = ids.isNotEmpty ? 'nfo' : 'name';
+    }
+    final before = m != null ? _tidy(_cleanName(stem.substring(0, m.start))) : '';
+    (title, year) = before.isNotEmpty ? _titleYear(before) : ('', null);
+    if (title.isEmpty && showDir.isNotEmpty) (title, year) = _titleYear(showDir);
+    final show = ids['imdb'] as String? ??
+        (ids['tmdb'] != null ? 'tmdb-${ids['tmdb']}' : null) ??
+        (ids['tvdb'] != null ? 'tvdb-${ids['tvdb']}' : null);
+    key = show != null && season != null && episode != null
+        ? 'tv/$show/s${season.toString().padLeft(2, '0')}e${episode.toString().padLeft(2, '0')}'
+        : null;
+    if (key == null && by != 'name' && show == null) by = 'name';
+  }
+  return {
+    'kind': kind, 'key': key, 'ids': ids, 'title': title, 'year': year, 'season': season, 'episode': episode, 'by': by,
+  };
+}
+
+const hashChunk = 65536;
+
+/// The OpenSubtitles hash (SPEC Appendix D) from the file's size and its first and last 64 KiB. Works the same
+/// on the web, where ints are doubles: the sum is kept as two 32-bit halves.
+String hashParts(int size, List<int> head, List<int> tail) {
+  var lo = size % 0x100000000, hi = (size ~/ 0x100000000) % 0x100000000;
+  for (final chunk in [head, tail]) {
+    for (var i = 0; i < chunk.length; i += 8) {
+      var wlo = 0, whi = 0;
+      for (var b = 0; b < 4; b++) {
+        wlo += (i + b < chunk.length ? chunk[i + b] : 0) << (8 * b);
+        whi += (i + 4 + b < chunk.length ? chunk[i + 4 + b] : 0) << (8 * b);
+      }
+      final sum = lo + wlo;
+      lo = sum % 0x100000000;
+      hi = (hi + whi + (sum >= 0x100000000 ? 1 : 0)) % 0x100000000;
+    }
+  }
+  return hi.toRadixString(16).padLeft(8, '0') + lo.toRadixString(16).padLeft(8, '0');
+}
