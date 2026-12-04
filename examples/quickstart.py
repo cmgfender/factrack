@@ -11,6 +11,8 @@ if track is None:
     sys.exit("Nobody has written notes for this title yet")
 
 # 2. Whenever your player's position changes, ask which note to show.
-for minutes in (2.2, 10, 40):
-    notes = factrack.notes_at(track, int(minutes * 60000))
-    print(f"At {minutes} min: {notes[0]['text'] if notes else '(nothing on screen)'}")
+#    Here: two seconds into each of the first three notes, and a minute after the first, between notes.
+moments = [n["start_ms"] + 2000 for n in track["notes"][:3]]
+for ms in sorted(moments + [moments[0] + 60000]):
+    notes = factrack.notes_at(track, ms)
+    print(f"At {ms // 60000}:{ms // 1000 % 60:02}: {notes[0]['text'] if notes else '(nothing on screen)'}")
