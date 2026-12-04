@@ -87,9 +87,12 @@ def _plain(err) -> str:
 
 
 MAX_QUOTE = 400  # quotes are published with the note: keep them to what proves it
-# Trivia sites aren't accepted as proof (CONTRIBUTING): their trivia is often unchecked, and the text isn't ours to copy.
+# Trivia sites aren't accepted as proof (CONTRIBUTING): their trivia is often unchecked, and the text isn't ours to copy
+# (TV Tropes is CC BY-NC-SA, which can't be mixed into CC BY-SA notes). Copies of Wikipedia aren't either: link the
+# Wikipedia article itself, at a permanent link.
 TRIVIA_SITES = ("imdb.com", "imdb.to", "moviemistakes.com", "trivia.com", "mentalfloss.com", "tvtropes.org",
-                "funtrivia.com", "factinate.com", "ranker.com", "cbr.com", "screenrant.com", "looper.com")
+                "funtrivia.com", "factinate.com", "ranker.com", "cbr.com", "screenrant.com", "looper.com",
+                "kiddle.co", "wikiwand.com", "dbpedia.org", "alchetron.com", "wikizero.com", "everybodywiki.com")
 
 
 def trivia_site(url) -> bool:
@@ -110,6 +113,9 @@ def only_trivia_sites(sources) -> bool:
 
 TRIVIA_PROOF = ("its only proof is IMDb or another trivia site, which isn't accepted. Find the fact in Wikipedia, an "
                 "interview, a news story or a book, and use that as the source")
+TRIVIA_SOURCE = ("cites IMDb, another trivia site or a copy of Wikipedia, which isn't accepted as a source, even next to "
+                 "others: its proof quote would republish their text. Remove that source, and if nothing else proves the "
+                 "note, find the fact in Wikipedia, an interview, a news story or a book")
 
 
 def note_problems(n: dict, runtime: int | None = None) -> list[str]:
@@ -135,8 +141,9 @@ def note_problems(n: dict, runtime: int | None = None) -> list[str]:
             out.append(f"note {nid}: a source link must start with https:// or http://")
         if copied_from(texts[0][1], str(s.get("quote", ""))):
             out.append(f"note {nid}: reword it; it copies the source sentence. Write the fact in your own words (never copy IMDb or other trivia text)")
-    if n.get("reviewed") is True and only_trivia_sites(n.get("sources")):
-        out.append(f"note {nid} can't be reviewed: {TRIVIA_PROOF}")
+    bad = [s.get("url") for s in n.get("sources") or [] if isinstance(s, dict) and trivia_site(s.get("url"))]
+    if bad:
+        out.append(f"note {nid} {TRIVIA_SOURCE} ({', '.join(map(str, bad))})")
     if (n.get("translations") or {}).get(n.get("lang", "en")):
         out.append(f"note {nid}: a translation can't be in the note's own language")
     if runtime and isinstance(n.get("start_ms"), int) and n["start_ms"] > runtime:

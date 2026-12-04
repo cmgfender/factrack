@@ -655,8 +655,9 @@ files are static, and the reference libraries need only their language's standar
 
 Notes in community repositories are licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 Anyone may use them, including in commercial apps, as long as they credit "Factrack contributors" and share changed
-or added notes under the same license. An app that shows community notes **SHOULD** credit Factrack where it lists
-its sources or settings. A repository **MAY** use another license for its own notes and **MUST** say which in each
+or added notes under the same license. That credit is a condition of the license, not a courtesy: it names "Factrack
+contributors", links to the repository the notes came from and links to the license. An app that shows community
+notes **SHOULD** give it where it lists its sources or settings. A repository **MAY** use another license for its own notes and **MUST** say which in each
 title's `license`.
 
 This document, the schemas, the vectors and the reference libraries are MIT licensed

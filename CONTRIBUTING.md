@@ -43,8 +43,8 @@ don't allow that: their trivia text belongs to them.
 - **The proof quote is published with your note**, so apps can show it. Quote a source that allows it: Wikipedia is
   best, then interviews, articles and books, quoted briefly. Don't quote IMDb or other trivia sites. You can still use
   them to find a fact, then quote the source they cite (IMDb trivia often names one).
-  The checks refuse a note whose only proof links to IMDb or another trivia site, and such a note can't be
-  marked reviewed.
+  The checks refuse a note that cites IMDb, TV Tropes or another trivia site as a source, even next to a good one,
+  and any copy of Wikipedia (Kiddle, Wikiwand and the like): link Wikipedia itself.
 - **Keep proof quotes short.** Quote only the sentence or two that proves the fact (400 characters at most), never
   whole paragraphs, especially from news sites and reviews.
 - **No bulk imports.** Don't add notes for a whole film from one trivia page. One person, one fact, one note.
@@ -53,6 +53,17 @@ don't allow that: their trivia text belongs to them.
 
 The checks reject a note whose wording matches its own proof quote too closely (60% or more, word for word), but they
 can't see every page on the web. Reviewers will reject notes that read like copied trivia.
+
+### Your licence and sign-off
+
+By sending a note (the forms, factrack-server's Share button or a pull request) you confirm that you wrote it, or
+checked an AI draft against its proof, and that you license it under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every note here (`tracks/LICENSE.md`). The forms
+ask you to tick this. Code, the spec and the libraries are MIT.
+
+Commits in a pull request need a sign-off line (`git commit -s`), which certifies the
+[Developer Certificate of Origin](https://developercertificate.org/): that you have the right to submit the work under
+this repository's licences.
 
 ## Translate a note
 
