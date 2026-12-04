@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "human-hair",
+  "start_ms": 2147940,
+  "duration_ms": 6500,
+  "anchor": {
+    "text": "Are you Princess Fiona?",
+    "cue_start_ms": 2147940,
+    "near": [
+      {
+        "text": "Oh! Oh!",
+        "cue_start_ms": 2144430
+      },
+      {
+        "text": "I am, awaiting a knight so bold as to rescue me.",
+        "cue_start_ms": 2149650
+      },
+      {
+        "text": "Oh, that's nice. Now let's go!",
+        "cue_start_ms": 2155070
+      },
+      {
+        "text": "But wait, Sir Knight.",
+        "cue_start_ms": 2157150
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Realistic human hair needed its own rendering system, separate from the one built for Donkey's fur.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Shrek",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389530352",
+      "quote": "Making human hair realistic was different from Donkey's fur, requiring a separate rendering system and much attention from the lighting and visual effects teams.",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

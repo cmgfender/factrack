@@ -15,6 +15,7 @@
   "license": "CC-BY-SA-4.0",
   "official": [
     "behind-prep-and-landing",
+    "ratings-households",
     "oshannon-einhorn",
     "miracle-on-34th",
     "holy-innocents",
@@ -25,5 +26,26 @@
     "heartfelt-over-funny",
     "jay-heart",
     "willard-underused"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-04",
+      "runtime_ms": 1281925,
+      "notes": {
+        "behind-prep-and-landing": 321989,
+        "canning-cam-mitch": 674282,
+        "fireworks-best-moment": 495370,
+        "fred-willard-frank": 9077,
+        "heartfelt-over-funny": 893134,
+        "holy-innocents": 156858,
+        "jay-heart": 835443,
+        "lily-and-santa-cast": 267135,
+        "miracle-on-34th": 110512,
+        "oshannon-einhorn": 66368,
+        "ratings-households": 1081722,
+        "willard-underused": 37739
+      },
+      "quiet": []
+    }
+  }
 }
