@@ -237,10 +237,11 @@ def contribute_params(note: dict, title: dict) -> list[tuple[str, str]]:
     """The fields of the community's "Add a trivia note" form, filled in from a note (see contribute_url)."""
     ms = note["start_ms"]
     src = _dict((_list(note.get("sources")) or [{}])[0])
-    ep = title.get("episode") or None
+    ep = _dict(title.get("episode"))
+    ep = ep if _int(ep.get("season"), 0) and _int(ep.get("episode"), 0) else None  # a damaged title: no episode
     return [
         ("template", "note.yml"), ("labels", "note"), ("title", "Note: " + note["text"][:60]),
-        ("imdb", _title_key(title)), ("film", title.get("title", "")),
+        ("imdb", _title_key(title)), ("film", _str(title.get("title"), "")),
         ("episode", f"S{ep['season']:02}E{ep['episode']:02}" if ep else ""),
         ("time", f"{ms // 3_600_000}:{ms // 60_000 % 60:02}:{ms // 1000 % 60:02}"),
         ("line", _dict(note.get("anchor")).get("text") or ""), ("text", note["text"]),

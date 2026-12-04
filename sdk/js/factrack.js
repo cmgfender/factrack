@@ -214,10 +214,12 @@ function titleKey(title) {
 }
 
 export function contributeParams(note, title) {
-  const ms = note.start_ms, src = obj((Array.isArray(note.sources) ? note.sources : [])[0]), ep = title.episode;
+  const ms = note.start_ms, src = obj((Array.isArray(note.sources) ? note.sources : [])[0]);
+  const whole = v => Number.isInteger(v) && v >= 0;
+  const ep = whole(obj(title.episode).season) && whole(obj(title.episode).episode) ? title.episode : null; // a damaged title: no episode
   return [
     ["template", "note.yml"], ["labels", "note"], ["title", "Note: " + Array.from(note.text).slice(0, 60).join("")],
-    ["imdb", titleKey(title)], ["film", title.title || ""],
+    ["imdb", titleKey(title)], ["film", str(title.title, "")],
     ["episode", ep ? `S${pad2(ep.season)}E${pad2(ep.episode)}` : ""],
     ["time", `${Math.floor(ms / 3600000)}:${pad2(Math.floor(ms / 60000) % 60)}:${pad2(Math.floor(ms / 1000) % 60)}`],
     ["line", obj(note.anchor).text || ""], ["text", note.text],

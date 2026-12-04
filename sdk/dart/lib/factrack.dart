@@ -194,7 +194,9 @@ List<MapEntry<String, String>> contributeParams(Json note, Json title) {
   final ms = note['start_ms'] as int;
   final sources = note['sources'] is List ? note['sources'] as List : const [];
   final src = sources.isEmpty ? const {} : _obj(sources.first);
-  final ep = title['episode'] is Map ? title['episode'] as Map : null;
+  final e = _obj(title['episode']);
+  bool whole(Object? v) => v is int && v >= 0;
+  final ep = whole(e['season']) && whole(e['episode']) ? e : null; // a damaged title: no episode
   final text = note['text'] as String;
   return [
     const MapEntry('template', 'note.yml'),
