@@ -113,3 +113,21 @@ export class Session {
 }
 /** Fetch the track for what's playing (options as for fetchTrack) and return a Session to feed its dialogue to. */
 export function openSession(imdb: string, opts?: FetchOptions & Pick & { tsZero?: number }): Promise<Session>;
+
+/** What identify() found (SPEC Appendix D). key is null when only a search by title and year, or the viewer, can tell. */
+export interface Identified {
+  kind: "movie" | "episode";
+  key: string | null;
+  ids: { imdb?: string; tmdb?: number; tvdb?: number };
+  title: string;
+  year: number | null;
+  season: number | null;
+  episode: number | null;
+  by: "tag" | "nfo" | "name";
+}
+export const VIDEO_EXTENSIONS: string[];
+/** What a video file is, from its path; nfo is the .nfo beside it, showNfo the show folder's tvshow.nfo. */
+export function identify(path: string, opts?: { nfo?: string | null; showNfo?: string | null }): Identified;
+export const HASH_CHUNK: number;
+/** The OpenSubtitles hash: the file's size and its first and last 64 KiB. */
+export function hashParts(size: number, head: Uint8Array, tail: Uint8Array): string;
