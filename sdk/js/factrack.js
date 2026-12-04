@@ -154,15 +154,22 @@ export function repoBase(repo) {
 }
 
 async function community(path, file, base, extra, cues, pick, fetchImpl) {
-  if (!extra || !extra.length) return getJson(`${base}/${path}/${file}`, fetchImpl);
+  if ((!extra || !extra.length) && !(pick && narrows(pick))) return getJson(`${base}/${path}/${file}`, fetchImpl);
   const bundles = [];
-  for (const b of [base, ...extra]) {
+  for (const b of [base, ...(extra || [])]) {
     try { bundles.push(await getJson(`${repoBase(b)}/${path}/bundle.json`, fetchImpl)); }
     catch (e) { if (b === base) throw e; }  // an extra repository that's down is skipped
   }
   const merged = mergeAll(bundles, cues);
   return merged === null || !pick ? merged : compileTrack(merged, pick);
 }
+
+/** Does a pick ask for only some categories, or no spoilers? The ready-made files have every kind of note. */
+const narrows = pick => (Array.isArray(pick.categories) && pick.categories.length > 0) || pick.spoilers === false;
+
+/** The server's ?categories= and ?spoilers= (SPEC 10), left out when they don't narrow anything. */
+const pickQuery = (categories, spoilers) =>
+  (categories.length ? `&categories=${categories.join(",")}` : "") + (spoilers ? "" : "&spoilers=false");
 
 async function fromSource(source, server, serverPath, communityFn, fetchImpl) {
   if (!SOURCES.includes(source)) throw new Error(`source must be one of ${SOURCES}`);
@@ -222,12 +229,18 @@ export async function fetchBundle(imdb, { season, episode, base = DIST, source =
 }
 
 /** A ready-to-play track: one GET, nothing to compute (with `extra` repositories, built here from them all).
+ *  `categories` (e.g. ["goofs"]) and `spoilers: false` pick as compileTrack does; from the community that reads the
+ *  title's bundle and picks here, because the ready-made files hold every kind of note.
  *  Pass `cues` (this copy's dialogue, from parseSrt) to get it already fitted to this copy, from any source: the
  *  same as calling sync on the result. Call sync yourself instead when you want its stats. */
-export async function fetchTrack(imdb, { season, episode, set = "official", level = "medium", lang = "en", base = DIST, source = "community", server, extra, cues, fetch } = {}) {
+export async function fetchTrack(imdb, { season, episode, set = "official", level = "medium", lang = "en", categories = [], spoilers = true, base = DIST, source = "community", server, extra, cues, fetch } = {}) {
   const path = titlePath(imdb, { season, episode });
-  const track = await fromSource(source, server, `${path}?set=${set}&level=${level}&lang=${lang}`,
-    () => community(path, `${set}-${level}.${lang}.json`, base, extra, cues, { set, level, lang }, fetch), fetch);
+  categories = [...(categories || [])];
+  expandCategories(categories);  // an unknown name is an error here, whatever the source (SPEC 3.3)
+  const pick = { set, level, lang };
+  if (categories.length || spoilers === false) Object.assign(pick, { categories, spoilers: spoilers !== false });
+  const track = await fromSource(source, server, `${path}?set=${set}&level=${level}&lang=${lang}${pickQuery(categories, spoilers !== false)}`,
+    () => community(path, `${set}-${level}.${lang}.json`, base, extra, cues, pick, fetch), fetch);
   return track !== null && cues && cues.length ? sync(track, cues).track : track;
 }
 
@@ -809,13 +822,16 @@ export class Session {
     return this;
   }
 
-  /** Another set, level or language: fetched again, then fitted on the dialogue so far. */
-  async change({ set, level, lang } = {}) {
+  /** Another set, level, language, categories ([] for every kind) or spoilers choice: fetched again, then fitted
+   *  on the dialogue so far. Anything left out stays as it was. */
+  async change({ set, level, lang, categories, spoilers } = {}) {
     if (!this._refetch) throw new Error("this session wasn't opened with openSession, so it can't fetch another track");
     const pick = {};
     if (set) pick.set = set;
     if (level) pick.level = level;
     if (lang) pick.lang = lang;
+    if (categories != null) pick.categories = categories;
+    if (spoilers != null) pick.spoilers = spoilers;
     this.unfitted = await this._refetch(pick);
     this._fit();
     return this;
@@ -835,8 +851,8 @@ export class Session {
   }
 }
 
-/** Fetch the track for what's playing (options as for fetchTrack: source, server, set, level, lang, base, extra,
- *  fetch) and return a Session to feed this copy's dialogue to. */
+/** Fetch the track for what's playing (options as for fetchTrack: source, server, set, level, lang, categories,
+ *  spoilers, base, extra, fetch) and return a Session to feed this copy's dialogue to. */
 export async function openSession(imdb, { tsZero = TS_ZERO, ...options } = {}) {
   delete options.cues;
   const refetch = async change => { Object.assign(options, change); return fetchTrack(imdb, options); };

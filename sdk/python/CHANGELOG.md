@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- `fetch_track`, `open_session` and `Session.change` take `categories` and `spoilers`, as `compile_track` and the Swift
+  library do. From the community they read the title's bundle and pick on the device (the ready-made files hold
+  every kind of note); from a server they pass `?categories=` and `?spoilers=false`.
 - Fitting (`sync`) no longer shows a note on the wrong scene when its own line is worded differently in a copy and
   a nearby line found it somewhere else (SPEC 6.3). One-word near lines ("No!") are never tried; a match far from two
   neighbours is wrong even when they drift a couple of seconds apart (the limit is the larger of 10 s and 4 times

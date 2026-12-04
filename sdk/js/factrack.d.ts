@@ -109,7 +109,7 @@ export class Session {
   addSubtitles(text: string): this;
   addCues(cues: Cue[]): this;
   /** Another set, level or language: fetched again, then fitted on the dialogue so far. */
-  change(pick?: { set?: NoteSet; level?: Level; lang?: string }): Promise<this>;
+  change(pick?: Pick): Promise<this>;
 }
 /** Fetch the track for what's playing (options as for fetchTrack) and return a Session to feed its dialogue to. */
 export function openSession(imdb: string, opts?: FetchOptions & Pick & { tsZero?: number }): Promise<Session>;
