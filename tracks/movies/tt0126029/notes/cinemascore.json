@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "cinemascore",
+  "start_ms": 4423840,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Hey, that's what friends are for, right?",
+    "cue_start_ms": 4423840,
+    "near": [
+      {
+        "text": "[Sighs] I'm sorry.",
+        "cue_start_ms": 4410490
+      },
+      {
+        "text": "I guess I am just a big, stupid, ugly ogre.",
+        "cue_start_ms": 4414200
+      },
+      {
+        "text": "Can you forgive me?",
+        "cue_start_ms": 4419670
+      },
+      {
+        "text": "Right. Friends?",
+        "cue_start_ms": 4425840
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Rotten Tomatoes scores it 89% positive, and audiences polled by CinemaScore gave it an A.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Shrek",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389530352",
+      "quote": "89% of 214 professional reviews of the film on the review aggregator website Rotten Tomatoes are positive",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "Wikipedia: Shrek",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389530352",
+      "quote": "Audiences polled by CinemaScore gave the film an average grade of \"A\" on an A+ to F scale.",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
