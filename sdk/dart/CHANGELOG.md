@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `fetchQuality(imdb)` reads a title's quality tiers (SPEC 3.8) from `{path}/quality.json`, `{}` when there are none.
+  `tiers` and `tierNames`. Repositories grade titles; apps only read the result.
 - `identify(path, nfo:, showNfo:)` finds the title a plain video file is from its name, its folders and any `.nfo`
   files (SPEC Appendix D). `hashParts` gives the OpenSubtitles hash, the same on the web. Checked against
   `identify.json` and `hash.json`.

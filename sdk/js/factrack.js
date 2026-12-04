@@ -141,6 +141,18 @@ export async function fetchRatings(imdb, { season, episode, base = DIST, fetch }
   return got && typeof got === "object" && got.notes && typeof got.notes === "object" ? got : { notes: {} };
 }
 
+/** Quality tiers (SPEC 3.8), best last. Repositories grade titles; apps only read the result. */
+export const TIERS = ["bronze", "silver", "gold", "platinum"];
+export const TIER_NAMES = { bronze: "Bronze", silver: "Silver", gold: "Gold", platinum: "Platinum" };
+
+/** A title's {path}/quality.json: { [lang]: { tier, next } }, where `next` lists what the next tier needs.
+ *  {} when the repository doesn't grade titles. The tier alone is also in the index entry's `quality`. */
+export async function fetchQuality(imdb, { season, episode, base = DIST, fetch } = {}) {
+  let got = null;
+  try { got = await getJson(`${base}/${titlePath(imdb, { season, episode })}/quality.json`, fetch); } catch { got = null; }
+  return got && typeof got === "object" && !Array.isArray(got) ? got : {};
+}
+
 /** Where a viewer rates this note (👍 or 👎 on GitHub): a "Rate this note" button or QR code next to the
  *  contribute link. null when the note can't be rated yet. */
 export function rateUrl(noteId, ratings) {

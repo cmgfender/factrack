@@ -82,6 +82,16 @@ void main() {
     expect(await factrack.fetchRatings('tt1', client: fake({distBase: 'down'}, [])), {'notes': {}});
     expect(factrack.rateUrl('a', null), isNull);
   });
+  test('quality: the repository\'s tiers, and {} without them (SPEC 3.8)', () async {
+    final seen = <String>[];
+    final q = {'en': {'tier': 'silver', 'next': [{'need': 'master'}]}};
+    expect(await factrack.fetchQuality('tt1', season: 1, episode: 2, client: fake({distBase: q}, seen)), q);
+    expect(seen, ['$distBase/tv/tt1/s01e02/quality.json']);
+    expect(await factrack.fetchQuality('tt1', client: fake({}, [])), <String, dynamic>{});
+    expect(await factrack.fetchQuality('tt1', client: fake({distBase: 'down'}, [])), <String, dynamic>{});
+    expect(factrack.tiers, ['bronze', 'silver', 'gold', 'platinum']);
+    expect(factrack.tierNames['platinum'], 'Platinum');
+  });
   test('categories and spoilers work from any source', () async {
     Map<String, Object> note(String id, int start, String category, [Map<String, Object> extra = const {}]) => {
           'id': id, 'start_ms': start, 'duration_ms': 5000, 'text': 'Note $id.',

@@ -150,6 +150,22 @@ Future<Json> fetchRatings(String imdb,
   return {'notes': <String, dynamic>{}};
 }
 
+/// Quality tiers (SPEC 3.8), best last. Repositories grade titles; apps only read the result.
+const tiers = ['bronze', 'silver', 'gold', 'platinum'];
+const tierNames = {'bronze': 'Bronze', 'silver': 'Silver', 'gold': 'Gold', 'platinum': 'Platinum'};
+
+/// A title's {path}/quality.json: {lang: {tier, next}}, where `next` lists what the next tier needs. {} when the
+/// repository doesn't grade titles. The tier alone is also in the index entry's `quality`.
+Future<Json> fetchQuality(String imdb,
+    {int? season, int? episode, String base = dist, http.Client? client}) async {
+  final path = titlePath(imdb, season: season, episode: episode);
+  try {
+    final got = await _getJson('$base/$path/quality.json', client);
+    if (got is Map) return Map<String, dynamic>.from(got);
+  } catch (_) {}
+  return <String, dynamic>{};
+}
+
 /// Where a viewer rates this note (👍 or 👎 on GitHub): a "Rate this note" button or QR code next to the
 /// contribute link. null when the note can't be rated yet.
 String? rateUrl(String noteId, Json? ratings) {

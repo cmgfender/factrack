@@ -52,6 +52,7 @@ An implementation claims one or more **conformance classes**. Each class names t
 | **Writer** | Creates or edits notes and titles | 3, 13 | every file it writes passes `schema/` and 3.3–3.4 |
 | **Repository** | Publishes notes for others to read | 9 | its `index.json` and files pass `schema/` |
 | **Matcher** | Finds the title a video file is | Appendix D | `identify.json`, `hash.json` |
+| **Grader** | Works out a title's quality tier | 3.8 | `quality.json` |
 | **Server** | Offers notes over HTTP | 10, plus Reader and Merger | as Reader and Merger |
 
 The prose of this document and the test vectors are both normative. If they disagree, that is a defect in this
@@ -121,6 +122,7 @@ express. Readers follow 11.1, which is more forgiving.
 | `reference` | no | object | The copy the notes' times were made on: `runtime_ms` (integer, the end of its last subtitle or its running time), `edition`, `release` (free text), and optionally `hash` and `size`, that file's hash and size in bytes (Appendix D) |
 | `license` | yes | string | An [SPDX](https://spdx.org/licenses/) identifier. Community repositories use `CC-BY-SA-4.0` (13) |
 | `official` | yes | array of strings | The **official master**: note ids, best first, each at most once. May be empty |
+| `checks` | no | object | The timing check and reviewers' sign-offs a quality tier rests on (3.8) |
 
 ### 3.2 Note
 
@@ -245,7 +247,9 @@ In a track, at most one note is on screen at any moment.
 notes each ready-made track holds, keyed `{set}-{level}.{lang}`). An index **SHOULD** also have `repository`: `name`
 (shown to viewers as where the notes come from), and optionally `contribute` (the GitHub `owner/name` that takes new
 notes, Appendix A), `homepage`, `license` and `languages`. An entry **MAY** have `facts`: how many facts are waiting
-for a time for that title (3.7), so a site or app can ask viewers to help place them.
+for a time for that title (3.7), so a site or app can ask viewers to help place them. A repository that grades its
+titles (3.8) gives each entry `quality`: language → tier (`bronze`, `silver`, `gold` or `platinum`), leaving out
+languages with none.
 
 ### 3.7 Fact
 
@@ -282,6 +286,77 @@ nothing about a time.
   found on another copy, it is converted the way 6 fits notes, using the title's notes already placed. If the title
   has no notes yet and no `reference.runtime_ms`, the copy used for placing becomes the reference. The fact itself
   is then removed: one id is either a fact or a note, never both.
+
+### 3.8 Quality
+
+A repository grades each title it publishes, in each language, as **Bronze**, **Silver**, **Gold** or **Platinum**,
+so a viewer can tell at a glance how far people have checked and filled out its notes. A **Grader** works the tier
+out from the title's bundle (including its `checks`) and its votes (Appendix C), with the rule below, and publishes it
+(3.6, 9.2). The tier is never stored in a note or a title. Apps read it, and never grade a repository that publishes
+its own tiers.
+
+| Tier | Means |
+| --- | --- |
+| Bronze | Every note has proof, but people haven't checked enough of them yet |
+| Silver | People have checked facts across the whole title |
+| Gold | A ranked master of checked facts with strong proof, spread through the title |
+| Platinum | Gold, plus every note checked, dense even with spoilers hidden, timing confirmed against real subtitles, a reviewer's sign-off, enough facts overall, and the people who rated it liked it |
+
+**Inputs.** The title's **notes in language L** are its usable notes (4) that have text in L and at least one proof
+with a `url` and a `quote`; if there are none, the title has no tier in L. A note is **checked in L** when its
+`reviewed` is `true` and, if its text in L is a translation, that translation's `reviewed` is `true` too. The
+**span** is `reference.runtime_ms` when it's a positive integer, else the latest end (`start_ms + duration_ms`) of
+its notes in L. The **master** is the ids of `official` that name a usable note, first occurrence only, kept when
+checked in L.
+
+**Checks.** A title **MAY** have `checks`, the work a tier rests on:
+
+- `timing`: a check of the notes' times against a real subtitle file of the reference copy. `checked` (date),
+  `runtime_ms` (the end of the file's last subtitle, on the reference's clock), `notes` (note id → the `start_ms` it
+  confirmed), `quiet` (stretches with no dialogue, `[from_ms, to_ms]`), and optionally `subtitles` (which file:
+  `source`, `file_id`, `release`). The timing check **holds** when every checked note in L has its own `start_ms`
+  in `notes`. Only while it holds do its `quiet` stretches count, below.
+- `signoff`: language → `{"by", "checked", "notes"}`, a reviewer who watched the title through with its master on
+  and found every master note worth showing at its moment. `notes` is the **master fingerprint** at that moment: the
+  first 16 hex digits of the SHA-256 of the compact JSON (no spaces, UTF-8) of `[[id, start_ms, duration_ms, text in
+  L], ...]` for the master in order. Any change to a master note gives another fingerprint, and undoes the sign-off.
+
+**Measures.** A **stretch** of `w` is one of `n = max(1, round(span / w))` equal parts of `[0, span)`; a stretch at
+least half covered by quiet stretches is left out. **Coverage** of a set of times is the share of the stretches left
+that hold at least one of the times (1 when none are left). The **longest gap** of a set of times is the largest
+distance between neighbours in `0`, the times within `[0, span]` in order, and `span`, less the quiet time inside
+it. A note's proof is **strong** unless a source links a copy of another site (a host listed in
+`factrack_client.WEAK_HOSTS`, or below one), a Wikipedia source isn't a permanent `oldid=` link, or the note states
+a number that no quote contains (numbers as digits, with `,` removed and number words `two` to `twenty`, tens,
+`hundred` and `thousand` counted; a number of 3 or more digits is contained when a quote's number starts with it).
+Two notes **say the same fact** when, counting only words of 4 or more letters not in the library's common-word list
+(a final `s` dropped from words of 5 or more), they share at least half the shorter note's words and it has at
+least 4.
+
+**Rule.** The tier is the highest whose conditions all hold:
+
+| Tier | Conditions in language L |
+| --- | --- |
+| Bronze | The title has notes in L |
+| Silver | Checked notes cover at least 80% of the stretches of 10 minutes |
+| Gold | Silver; the span is a reference runtime; the master isn't empty, covers 80% of the stretches of 5 minutes and has no gap longer than 15 minutes; every master note has strong proof; no two master notes say the same fact |
+| Platinum | Gold; every note in L is checked; the checked notes that aren't spoilers cover 80% of the stretches of 3 minutes, with no gap longer than 8 minutes; at least one checked note per 2.5 minutes of the span less its quiet time, and at least 5; the timing check holds and its `runtime_ms` is within 2% of the span; the sign-off for L matches the master fingerprint; no note in L has at least 3 down votes and more down than up; at least 10 people rated the title and at least 80% of them liked it (Appendix C) |
+
+`factrack_client.quality(bundle, lang, ratings)` is the reference. Its result, `{"tier", "next"}`, also lists what
+stands between the tier and the next, each as `{"need": code, ...}`, so apps can say what's missing: `notes`,
+`coverage`, `runtime`, `master`, `master-coverage`, `gap`, `proof`, `repeats`, `check`, `facts`, `timing`,
+`timing-runtime`, `signoff`, `voted-down`, `people`, `liked`. A Grader **MUST** reproduce `tests/vectors/quality.json`.
+
+*(informative)* Why it is built this way: coverage instead of a count, so piling notes into one scene never helps;
+only checked notes count, so adding notes never lowers a tier; spoilers count except for Platinum, because players
+hide them by default; silent stretches excuse a gap only when real subtitles showed them; votes can only move a title
+between Gold and Platinum, and count people rather than clicks. The tests in `tests/test_quality.py` hold these
+properties on random titles. What no rule can judge, whether a fact is worth showing, is the reviewer's sign-off.
+
+**Showing it.** A Player **SHOULD** show a title's tier where a viewer browses or chooses notes, as a small mark with
+the tier's name available to screen readers, and **SHOULD** let the viewer open what it means and what the title
+still needs (`next`). A tier belongs to one repository's notes: a Player **MUST NOT** show it for notes from
+anywhere else, such as a server's own notes or a merge of several sources, except beside that repository's name.
 
 ## 4. Picking notes
 
@@ -587,6 +662,7 @@ A repository publishes, under one base URL, files built from its `tracks/` folde
 {base}/index.json                          the index
 {base}/{path}/bundle.json                  each title's bundle
 {base}/{path}/{set}-{level}.{lang}.json    a track for every set, level and language of each title
+{base}/{path}/quality.json                 optional: language → {"tier", "next"} (3.8)
 ```
 
 Facts (3.7) are never in a bundle or a track; the index only counts them. A title with no notes is left out of
@@ -629,7 +705,7 @@ An unknown value for any of these is a 400.
 
 | Endpoint | Returns |
 | --- | --- |
-| `GET /api/v1/tracks` | `{"tracks": [{"id", "title", "ids", "languages", "notes", "official"}], "sets", "levels", "sources", "categories", "category_groups", "default": {"source", "set", "level", "lang", "categories"}}` |
+| `GET /api/v1/tracks` | `{"tracks": [{"id", "title", "ids", "languages", "notes", "official", "quality"?}], "sets", "levels", "sources", "categories", "category_groups", "default": {"source", "set", "level", "lang", "categories"}}` |
 | `GET /api/v1/tracks/{path}` | The track (3.5) picked per 4 |
 | `GET /api/v1/tracks/{path}/bundle` | The bundle, merged per `source` (7) |
 | `GET /api/v1/tracks/{path}/notes?from_ms=&to_ms=` | `{"notes": [...]}`: the track's notes on screen at any time from `from_ms` (default 0) to `to_ms` (default the end) |
@@ -637,6 +713,7 @@ An unknown value for any of these is a 400.
 | `GET /api/v1/tracks/{path}.vtt?top=` | The track as WebVTT (8.3), `text/vtt; charset=utf-8`; `top=true` adds `line:0` |
 | `POST /api/v1/tracks/{path}/more` | Optional (**Find more**). For a title that already has notes: the Server's AI looks for facts that none of the title's notes covers (from any source it knows, community or its own), anywhere in the title, and adds them without moving, replacing or re-ranking any note. A new note **MUST** have its own proof per 3.4, **MUST NOT** repeat a fact a note already states, **SHOULD** start away from the moments existing notes are shown, and is never `reviewed`. Answers at once with `{"state", "message", "progress", "started", "reason"}`; `state` is one of `idle`, `queued`, `working`, `done`, `failed`, `unavailable` |
 | `GET /api/v1/tracks/{path}/more` | How Find more for that title is going, in the same shape. Poll it every few seconds; new notes appear in the track as they're saved |
+| `GET /api/v1/tracks/{path}/quality` | Optional. The title's quality tiers (3.8) from each repository the Server reads: `{"repositories": [{"name", "url", "quality": {lang: {"tier", "next"}}}]}`, the default first. A repository's published tiers are passed on as they are; for one that publishes none, the Server grades its bundle itself. The Server's own notes never have a tier |
 | `GET /api/v1/match?name=&hash=&size=` | Optional. For an app that has only a file: `name` is its path or file name, `hash` and `size` as in Appendix D (either or both of `name` and `hash`). `{"key", "title", "year", "kind", "by", "same_copy"}`: `key` is the title path or null, `by` is `tag`, `nfo`, `hash`, `name` or `viewer` (the server's owner picked it), and `same_copy` is true when the hash and size are those of the copy the server's notes were made on, so the notes need no fitting. Nothing found is a 404 |
 | `POST /api/v1/tracks/{path}/fit?ts_zero=` | Send the caller's copy's dialogue (SubRip or WebVTT, `text/plain`, at most 5 MB): `{"track", "stats"}`, the track fitted to it (6.3, 6.4). For players that would rather not fit on the device; it gives exactly what fitting there gives |
 
@@ -655,7 +732,8 @@ library needs no fitting and no title path. These take the common query paramete
 **Discovery.** A Server **MUST** answer `GET /.well-known/factrack` with `{"factrack": "0.2", "name", "api":
 "/api/v1", "classes", "sources", "formats", "repositories": [{"name", "url"}]}`, so an app given only an address can
 tell it is a Factrack server and what it offers. A Server with media libraries adds `"libraries": [{"id", "kind",
-"name"}]`, and one that offers `/match` adds `"match": true`. A Server that offers Find more adds `"more": true`; an app
+"name"}]`, and one that offers `/match` adds `"match": true`. A Server that offers the quality endpoint adds `"quality": true`, and then gives each entry of `/api/v1/tracks` the
+default repository's tiers as `quality` (language → tier) when it has them. A Server that offers Find more adds `"more": true`; an app
 **SHOULD** offer a Find more button only then, and only for a title that has notes. A Server on a local network **MAY** also advertise itself with
 DNS-SD as service type `_factrack._tcp`, with a TXT record `path=/.well-known/factrack`. Older factrack-server versions offered
 `GET /api/v1/plex/{ratingKey}/notes`; it is the same as `/api/v1/media/{library}/{ratingKey}/notes` for the Plex
@@ -768,7 +846,8 @@ from the first submission that gives them and never changed by later ones.
 *(informative)* Python ([`sdk/python`](sdk/python), the reference), JavaScript ([`sdk/js`](sdk/js)) and Dart
 ([`sdk/dart`](sdk/dart)) implement every class except Server and Repository, and pass every vector on every change.
 [factrack-server](https://github.com/cmgfender/factrack-server) implements Server. `tools/validate.py` checks Writer
-and Repository rules; `tools/build.py` builds a repository's published files.
+and Repository rules; `tools/build.py` builds a repository's published files, and `tools/quality.py` grades them
+(Grader: the Python library's `quality`; the JavaScript and Dart libraries read tiers with `fetchQuality`).
 
 ## Appendix C. Ratings
 
@@ -778,6 +857,12 @@ app can show it as a "Rate this note" button or QR code beside the contribute li
 one GitHub issue per title with a comment per note, and counts 👍 and 👎 reactions (`tools/ratings.py`). Votes are
 a hint for the maintainers who rank the master. They never make a note true, and a Reader never needs the file:
 `fetch_ratings` / `fetchRatings` give `{"notes": {}}` when it's missing.
+
+For quality tiers (3.8) the file may also have `people`: `{"up": n, "down": n}`, how many people's votes on the
+title's notes come out for it and against it. Each person counts once however many notes they vote on, a person
+whose votes even out counts as neither, and only accounts at least 30 days old count, so a few new accounts can't
+move a title. When a note is reworded its votes start again, so a 👎 for a mistake never sticks to the fixed note.
+The community repository counts people only for titles where it can change the tier.
 
 ## Appendix D. Finding the title of a video file
 

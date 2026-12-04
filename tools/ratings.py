@@ -33,6 +33,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
+
 ROOT = Path(__file__).resolve().parent.parent
 LABEL = "ratings"
 BOT = "github-actions[bot]"  # who writes the comments in CI; FACTRACK_RATINGS_AUTHOR overrides it for a hand run
@@ -154,6 +156,9 @@ def note_body(note: dict, title: dict, repo: str) -> str:
 
 
 GONE = "This note was removed. Its votes no longer count."
+CHANGED = "This note was reworded, so its votes were reset: vote on the new wording below."
+_QUOTED = re.compile(r"\n> (.*)\n")
+AGED_DAYS = 30  # only accounts at least this old count toward a title's people (SPEC 3.8)
 
 
 def find_issues(gh: GitHub) -> dict[str, dict]:
@@ -213,8 +218,18 @@ def sync(gh: GitHub, root: Path = ROOT, pause: float = 1.0, turn: int | None = N
                 done["added"] += 1
                 time.sleep(pause)  # GitHub limits how fast content is created
             elif c.get("body") != body:
-                gh.request("PATCH", f"/repos/{gh.repo}/issues/comments/{c['id']}", {"body": body})
-                done["updated"] += 1
+                old, new = _QUOTED.search(c.get("body") or ""), _QUOTED.search(body)
+                if old and new and old.group(1) != new.group(1):
+                    # Reworded: votes were for the old words. Retire that comment (it loses its marker) and start
+                    # the new wording at zero, so an old 👎 never sticks to a fixed note.
+                    gh.request("PATCH", f"/repos/{gh.repo}/issues/comments/{c['id']}",
+                               {"body": CHANGED + "\n\n~~" + old.group(1) + "~~"})
+                    gh.request("POST", f"/repos/{gh.repo}/issues/{issue['number']}/comments", {"body": body})
+                    done["reset"] = done.get("reset", 0) + 1
+                    time.sleep(pause)
+                else:  # only its time, kind or checked state changed: the votes still stand
+                    gh.request("PATCH", f"/repos/{gh.repo}/issues/comments/{c['id']}", {"body": body})
+                    done["updated"] += 1
         for i, c in have.items():
             if i not in ids and GONE not in (c.get("body") or ""):
                 gh.request("PATCH", f"/repos/{gh.repo}/issues/comments/{c['id']}",
@@ -228,7 +243,8 @@ def counts(gh: GitHub, root: Path = ROOT, turn: int | None = None, keep: int = 5
     starting where the turn says. The files of titles not reached are left as they were."""
     issues = find_issues(gh)
     out = {}
-    for path, _, notes in in_turn(titles(root), _turn() if turn is None else turn):
+    aged: dict[str, bool] = {}
+    for path, title, notes in in_turn(titles(root), _turn() if turn is None else turn):
         issue = issues.get(path)
         if issue is None:
             continue
@@ -240,6 +256,49 @@ def counts(gh: GitHub, root: Path = ROOT, turn: int | None = None, keep: int = 5
             i: {"url": c.get("html_url"), "up": int((c.get("reactions") or {}).get("+1") or 0),
                 "down": int((c.get("reactions") or {}).get("-1") or 0)}
             for i, c in sorted(have.items()) if i in ids}}
+        if _needs_people(title, notes, out[path]):
+            out[path]["people"] = people(gh, [c for i, c in have.items() if i in ids], aged)
+    return out
+
+
+def _needs_people(title: dict, notes: list[dict], data: dict) -> bool:
+    """Counting people costs a request per note and per voter, so it's done only where it can matter: a title that
+    meets every Platinum condition in some language except how many people rated it and liked it."""
+    import factrack_client as fk
+    bundle = dict(title, notes=notes)
+    for lang in fk.languages(bundle):
+        q = fk.quality(bundle, lang, data)
+        if q["tier"] == "gold" and {x["need"] for x in q["next"]} <= {"people", "liked"}:
+            return True
+    return False
+
+
+def people(gh: GitHub, comments: list[dict], aged: dict[str, bool], now: float | None = None) -> dict:
+    """{"up": n, "down": n}: people (GitHub accounts at least AGED_DAYS old) whose votes on this title come out
+    for it or against it. One person counts once however many notes they vote on; even votes count as neither."""
+    from datetime import datetime
+    now = time.time() if now is None else now
+    net: dict[str, int] = {}
+    for c in comments:
+        if not ((c.get("reactions") or {}).get("+1") or (c.get("reactions") or {}).get("-1")):
+            continue
+        for r in gh.pages(f"/repos/{gh.repo}/issues/comments/{c['id']}/reactions"):
+            who = (r.get("user") or {}).get("login")
+            if who and r.get("content") in ("+1", "-1"):
+                net[who] = net.get(who, 0) + (1 if r["content"] == "+1" else -1)
+    out = {"up": 0, "down": 0}
+    for who, v in sorted(net.items()):
+        if v == 0:
+            continue
+        if who not in aged:
+            u = gh.request("GET", f"/users/{urllib.parse.quote(who)}") or {}
+            try:
+                made = datetime.fromisoformat(str(u.get("created_at")).replace("Z", "+00:00")).timestamp()
+            except ValueError:
+                made = now
+            aged[who] = now - made >= AGED_DAYS * 86400 and u.get("type") == "User"
+        if aged[who]:
+            out["up" if v > 0 else "down"] += 1
     return out
 
 
