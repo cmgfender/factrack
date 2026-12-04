@@ -231,3 +231,21 @@ def test_session_vectors(vec):
 def test_timestamp_map_vectors():
     for c in json.loads((VEC / "parse-timestamp-map.json").read_text(encoding="utf-8")):
         assert fk.parse_srt(c["text"], c["ts_zero"]) == c["expected"]
+
+
+def _pattern(n: int) -> bytes:
+    return bytes((i * 31 + 7) & 255 for i in range(n))
+
+
+def test_identify_vectors():
+    for case in json.loads((VEC / "identify.json").read_text(encoding="utf-8")):
+        assert fk.identify(case["path"], case.get("nfo"), case.get("show_nfo")) == case["expected"], case["path"]
+
+
+def test_hash_vectors(tmp_path):
+    for case in json.loads((VEC / "hash.json").read_text(encoding="utf-8")):
+        data, n = _pattern(case["size"]), min(fk.HASH_CHUNK, case["size"])
+        assert fk.hash_parts(case["size"], data[:n], data[case["size"] - n:]) == case["expected"]
+        f = tmp_path / "v.bin"
+        f.write_bytes(data)
+        assert fk.file_hash(f) == (case["expected"], case["size"])

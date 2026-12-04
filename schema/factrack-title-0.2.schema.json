@@ -71,6 +71,16 @@
         "release": {
           "type": "string",
           "description": "Which release the times were made on, e.g. 'Blu-ray 1080p'"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$",
+          "description": "OpenSubtitles hash of that copy's file (SPEC Appendix D)"
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "That file's size in bytes"
         }
       },
       "additionalProperties": false

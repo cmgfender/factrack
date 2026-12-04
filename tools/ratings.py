@@ -90,6 +90,8 @@ def titles(root: Path = ROOT) -> list[tuple[str, dict, list[dict]]]:
         except (OSError, ValueError):
             continue
         notes = [n for n in notes if isinstance(n, dict) and isinstance(n.get("id"), str)]
+        if not notes:  # only facts waiting for a time: nothing to rate until one is placed
+            continue
         out.append((t.parent.relative_to(root / "tracks").as_posix(), title, sorted(
             notes, key=lambda n: (n.get("start_ms") if isinstance(n.get("start_ms"), int) else 0, n["id"]))))
     return out

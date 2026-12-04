@@ -1,0 +1,89 @@
+# Each night, gives facts waiting for a time (SPEC 3.7) their moment, from subtitles fetched from OpenSubtitles
+# (tools/auto_place.py), and opens one pull request per title for a maintainer to check. Only facts whose writer
+# remembered a line are placed; the pull request lists the best lines found for the rest.
+#
+# Needs repository secrets: OPENSUBTITLES_API_KEY, and OPENSUBTITLES_USERNAME / OPENSUBTITLES_PASSWORD for more
+# downloads a day. Without the key it does nothing. One subtitle download per title; at most MAX titles a night.
+# A title is tried once per set of remembered lines (the state is kept in the Actions cache), and never while its
+# pull request is open, so a closed pull request isn't made again every night.
+name: Place facts
+on:
+  schedule:
+    - cron: "41 6 * * *"
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Titles to try this run (each costs one OpenSubtitles download)"
+        default: "5"
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: place-facts
+  cancel-in-progress: false
+jobs:
+  place:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      MAX: ${{ inputs.max || '5' }}
+      OPENSUBTITLES_API_KEY: ${{ secrets.OPENSUBTITLES_API_KEY }}
+      OPENSUBTITLES_USERNAME: ${{ secrets.OPENSUBTITLES_USERNAME }}
+      OPENSUBTITLES_PASSWORD: ${{ secrets.OPENSUBTITLES_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install jsonschema
+      - uses: actions/cache/restore@v4
+        with:
+          path: .place-state.json
+          key: place-state-${{ github.run_id }}
+          restore-keys: place-state-
+      - name: Place what can be placed
+        run: |
+          case "$MAX" in ''|*[!0-9]*) echo "max must be a number"; exit 1;; esac
+          # Titles whose pull request is still open: leave them to the maintainer.
+          skip=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?state=open&per_page=100" \
+            --jq '[.[] | .head.ref | select(startswith("place/")) | ltrimstr("place/")] | join(" ")' || true)
+          python tools/auto_place.py --max "$MAX" --state .place-state.json --skip "$skip" > /tmp/places.json
+          cat /tmp/places.json
+      - name: Open a pull request for each title
+        run: |
+          git config user.name "factrack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python - <<'PY'
+          import json, os, re, subprocess
+          repo = os.environ["GITHUB_REPOSITORY"]
+          def sh(*a, **kw):
+              return subprocess.run(a, check=True, capture_output=True, text=True, **kw).stdout
+          for r in json.load(open("/tmp/places.json")):
+              if not r.get("placed"):
+                  continue
+              path = r["title"].removeprefix("tracks/")
+              if not re.fullmatch(r"[A-Za-z0-9/_.-]+", path):
+                  continue
+              branch = f"place/{path}"
+              n = len(r["placed"])
+              msg = f"Place {n} fact{'s' if n > 1 else ''} for {r['name']}"
+              sh("git", "checkout", "-q", "-B", branch)
+              sh("git", "add", "-A", r["title"])
+              sh("git", "commit", "-qm", msg)
+              sh("git", "push", "-qf", "origin", branch)
+              sh("git", "checkout", "-q", "main")
+              # A pull request opened with this workflow's token doesn't start other workflows: start the checks.
+              subprocess.run(["gh", "api", "-X", "POST", f"repos/{repo}/actions/workflows/check.yml/dispatches",
+                              "-f", f"ref={branch}"])
+              open("/tmp/pr.md", "w").write(r["markdown"] + "\n---\n_Placed automatically by the Factrack bot "
+                                            "(tools/auto_place.py). The subtitles used are not in this repository._\n")
+              subprocess.run(["gh", "api", f"repos/{repo}/pulls", "-f", f"title={msg}", "-f", f"head={branch}",
+                              "-f", "base=main", "-F", "body=@/tmp/pr.md"])
+          PY
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .place-state.json
+          key: place-state-${{ github.run_id }}

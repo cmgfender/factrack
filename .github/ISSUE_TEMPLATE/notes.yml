@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         If factrack-server sent you here, everything is filled in: check it and press **Submit**. A bot checks every note, then opens one pull request with all of them, or tells you here which ones need fixing (nothing is added until they all pass).
-        Each note needs a time and the subtitle line spoken then, your own words, and a source with the sentence that proves it.
+        Each note needs your own words and a source with the sentence that proves it, and if you know it, the time and the subtitle line spoken then. A note without them waits as a fact for someone to give it a time; no app shows it until then.
         **Never copy trivia word for word from IMDb or another trivia site, and don't cite one as the proof:** notes whose only proof is a trivia site are refused. [Why](../blob/main/CONTRIBUTING.md#sources-and-why-you-cant-copy-trivia)
   - type: input
     id: imdb
@@ -32,7 +32,7 @@ body:
     id: notes
     attributes:
       label: Notes
-      description: 'A JSON list. Each note: {"time": "0:25:40", "line": "subtitle line", "text": "your words", "category": "production", "spoiler": false, "origin": "human" or "ai", "source": {"name": "...", "url": "...", "quote": "..."}}'
+      description: 'A JSON list. Each note: {"time": "0:25:40", "line": "subtitle line", "text": "your words", "category": "production", "spoiler": false, "origin": "human" or "ai", "source": {"name": "...", "url": "...", "quote": "..."}}. No time? Leave out time and line and add "scene": "where it happens".'
       render: json
     validations: { required: true }
   - type: checkboxes

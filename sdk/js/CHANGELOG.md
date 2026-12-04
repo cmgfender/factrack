@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- `identify(path, { nfo, showNfo })` finds the title a plain video file is from its name, its folders and any
+  `.nfo` files (SPEC Appendix D). `hashParts` gives the OpenSubtitles hash. Checked against `identify.json` and
+  `hash.json`.
 - `fetchTrack`, `openSession` and `Session.change` take `categories` and `spoilers`, as `compileTrack` and the Swift
   library do. From the community they read the title's bundle and pick on the device (the ready-made files hold
   every kind of note); from a server they pass `?categories=` and `?spoilers=false`.

@@ -121,4 +121,20 @@ void main() {
       expect(toCombinedSrt(v['track'] as Map<String, dynamic>, cues, italic: false), v['expected_srt_no_italic']);
     });
   }
+
+  test('identify finds a title from a file path exactly like the reference', () {
+    for (final c in load(File('${vec.path}/identify.json')) as List) {
+      final got = identify(c['path'] as String, nfo: c['nfo'] as String?, showNfo: c['show_nfo'] as String?);
+      expect(canon(got), canon(c['expected']), reason: c['path'] as String);
+    }
+  });
+
+  test('the OpenSubtitles hash matches the reference', () {
+    for (final c in load(File('${vec.path}/hash.json')) as List) {
+      final size = c['size'] as int;
+      final data = List<int>.generate(size, (i) => (i * 31 + 7) & 255);
+      final n = size < hashChunk ? size : hashChunk;
+      expect(hashParts(size, data.sublist(0, n), data.sublist(size - n)), c['expected']);
+    }
+  });
 }
