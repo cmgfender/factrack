@@ -313,7 +313,8 @@ checked in L.
 
 - `timing`: a check of the notes' times against a real subtitle file of the reference copy. `checked` (date),
   `runtime_ms` (the end of the file's last subtitle, on the reference's clock), `notes` (note id → the `start_ms` it
-  confirmed), `quiet` (stretches with no dialogue, `[from_ms, to_ms]`), and optionally `subtitles` (which file:
+  confirmed), `quiet` (stretches with no dialogue, `[from_ms, to_ms]`, integers ≥ 0 with `from_ms < to_ms`; any
+  other entry is ignored), and optionally `subtitles` (which file:
   `source`, `file_id`, `release`). The timing check **holds** when every checked note in L has its own `start_ms`
   in `notes`. Only while it holds do its `quiet` stretches count, below.
 - `signoff`: language → `{"by", "checked", "notes"}`, a reviewer who watched the title through with its master on
@@ -321,8 +322,10 @@ checked in L.
   first 16 hex digits of the SHA-256 of the compact JSON (no spaces, UTF-8) of `[[id, start_ms, duration_ms, text in
   L], ...]` for the master in order. Any change to a master note gives another fingerprint, and undoes the sign-off.
 
-**Measures.** A **stretch** of `w` is one of `n = max(1, round(span / w))` equal parts of `[0, span)`; a stretch at
-least half covered by quiet stretches is left out. **Coverage** of a set of times is the share of the stretches left
+**Measures.** `round(x)` is `floor(x + 0.5)`: the nearest whole number, halves going up. Quiet stretches are first
+cut to `[0, span]` and joined where they overlap or touch, so no moment counts as quiet twice. A **stretch** of `w`
+is one of `n = max(1, round(span / w))` equal parts of `[0, span)`; a stretch at least half covered by quiet
+stretches is left out. **Coverage** of a set of times is the share of the stretches left
 that hold at least one of the times (1 when none are left). The **longest gap** of a set of times is the largest
 distance between neighbours in `0`, the times within `[0, span]` in order, and `span`, less the quiet time inside
 it. A note's proof is **strong** unless a source links a copy of another site (a host listed in
@@ -340,7 +343,7 @@ least 4.
 | Bronze | The title has notes in L |
 | Silver | Checked notes cover at least 80% of the stretches of 10 minutes |
 | Gold | Silver; the span is a reference runtime; the master isn't empty, covers 80% of the stretches of 5 minutes and has no gap longer than 15 minutes; every master note has strong proof; no two master notes say the same fact |
-| Platinum | Gold; every note in L is checked; the checked notes that aren't spoilers cover 80% of the stretches of 3 minutes, with no gap longer than 8 minutes; at least one checked note per 2.5 minutes of the span less its quiet time, and at least 5; the timing check holds and its `runtime_ms` is within 2% of the span; the sign-off for L matches the master fingerprint; no note in L has at least 3 down votes and more down than up; at least 10 people rated the title and at least 80% of them liked it (Appendix C) |
+| Platinum | Gold; every note in L is checked; the checked notes that aren't spoilers cover 80% of the stretches of 3 minutes, with no gap longer than 8 minutes; at least `max(5, round(talk / 150000))` checked notes, `talk` being the span less its quiet time (one per 2.5 minutes, and at least 5); the timing check holds and its `runtime_ms` is within 2% of the span; the sign-off for L matches the master fingerprint; no note in L has at least 3 down votes and more down than up; at least 10 people rated the title and at least 80% of them liked it (Appendix C) |
 
 `factrack_client.quality(bundle, lang, ratings)` is the reference. Its result, `{"tier", "next"}`, also lists what
 stands between the tier and the next, each as `{"need": code, ...}`, so apps can say what's missing: `notes`,
@@ -366,7 +369,7 @@ A Reader turns a bundle into a track for one **set**, one **level**, one **langu
 **Usable notes.** A Reader uses only notes that are objects with a non-empty string `id`, integer `start_ms` ≥ 0,
 integer `duration_ms` ≥ 1 and a non-empty string `text`; it ignores the rest (11.1). If several usable notes share an
 id, the first is used. In `official`, ids that aren't strings, name no usable note, or repeat an earlier entry are
-ignored. A non-object `translations`, or a non-string `lang` or `origin`, counts as absent.
+ignored. A non-object `translations`, or a non-string `lang`, `origin` or `category`, counts as absent.
 
 **Notes in a language.** A note has text in language L if its `lang` is L (absent or empty `lang` counts as `en`),
 using its own `text`, `origin` and `reviewed`; otherwise if `translations[L]` is an object with a non-empty `text`,
@@ -486,7 +489,9 @@ Constants: AGREE = 1,500, WRONG = 10,000, RATIO = 4, SPEEDS = (1, 24000/25025, 2
 
 1. **Match.** Sort the notes by `start_ms`, then `id`. For each note, try its lines in order: the anchor
    (`anchor.text` at `anchor.cue_start_ms`, or at `start_ms` if that is absent), then each `near` line that has both
-   members and at least 2 words (6.2). Lines with empty text are skipped. The first line found **one** gives the note
+   members and at least 2 words (6.2). Lines with empty text are skipped. Read tolerantly (11.1): a line counts only
+   when its text is a string and its time an integer ≥ 0 (an anchor with a string text and no such time is looked
+   for at `start_ms`), and notes that aren't usable (4) are left out of the fit. The first line found **one** gives the note
    its match: the pair (that line's reference time, the copy time found). The match is **by a near line** when that
    line is not the anchor (or the anchor's text is empty). A note that tried two or more lines and found **none** for
    every one is **absent**.
@@ -558,7 +563,8 @@ every app sees the same result.
 1. If either is missing, the result is a copy of the other (or nothing).
 2. *Extra* notes are `other`'s usable notes (4) whose ids no usable note of `own` has, in `other`'s order, each id
    once.
-3. If there are extra notes and the two bundles' `reference.runtime_ms` differ: without cues, there are no extra
+3. If there are extra notes and the two bundles' `reference.runtime_ms` differ (a bundle with no `reference`, no
+   `runtime_ms` or a null one has no runtime, and two with none don't differ): without cues, there are no extra
    notes. With cues, fit `other` restricted to the extra notes (6.3), drop each fitted note's `sync`, and move every
    one of its anchor and near integer `cue_start_ms` values by the amount its `start_ms` moved (never below 0).
    Hidden notes are dropped.
@@ -754,6 +760,9 @@ So that a file written today can be read by an app written years from now, and t
   filter never matches it, so it is shown only when no filter is used);
 - **MUST** skip a note or a translation it can't use (missing or mistyped required members) instead of refusing the
   whole title, as `compile/03-tolerant-reading` shows;
+- **MUST** read a number written with a zero fraction (`1000.0`) as the whole number (`1000`): JSON has one kind of
+  number, and a note timed `1000.0` must not be shown by some apps and skipped by others. A Writer **MUST NOT**
+  write whole numbers that way;
 - **MUST NOT** refuse a file because it fails a Writer-only rule (length limits, proof rules, the `reviewed`
   master rule).
 

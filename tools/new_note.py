@@ -33,6 +33,8 @@ from factrack_client import columns, CATEGORIES, CATEGORY_GROUPS  # noqa: E402  
 
 def parse_time(s: str) -> int:
     parts = [float(p) for p in s.replace(",", ".").split(":")]
+    if len(parts) > 3 or not all(0 <= p < 1e7 for p in parts):  # also refuses nan and inf
+        raise ValueError(f"not a time: {s!r} (use 25:40 or 1:02:03)")
     secs = 0.0
     for p in parts:
         secs = secs * 60 + p

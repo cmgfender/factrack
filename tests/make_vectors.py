@@ -178,7 +178,35 @@ def wrong_scene_cases():
     end_lines += [(5_000, 7_000, "Pack the boat before dark."),  # said once, at the very start
                   (187_000, 189_500, "Get the boat packed."), (190_000, 192_500, "We ought to have gone yesterday.")]
     return {"10-short-near-line": short_near, "11-wrong-line-drifting-neighbours": drifting,
-            "12-wrong-line-at-the-end": (end_track, srt(sorted(end_lines)))}
+            "12-wrong-line-at-the-end": (end_track, srt(sorted(end_lines))),
+            "13-untrusted-lines-and-dotted-i": untrusted_lines_case()}
+
+
+def untrusted_lines_case():
+    """Lines a Writer must never produce, and a letter libraries lowercase differently (SPEC 6.2, 6.3, 11.1).
+    - t1: "İ" (U+0130) lowercases to i + U+0307, and the mark isn't a letter, so "İstanbul" is the words "i" and
+      "stanbul". This copy writes plain "istanbul", which is not the same line: t1 isn't found by it, and borrows
+      its neighbours' shift. A library that lowercases İ to a plain i would wrongly anchor it.
+    - t2: its anchor isn't an object, so it has no line to look for.
+    - t3: a near line whose time isn't a whole number, one whose text isn't a string and one that isn't an object
+      are not lines; its real near line still finds it.
+    - bad: not a usable note (4), so it is left out of the fit instead of stopping it."""
+    lines = [(50, "The ferry leaves at dawn tomorrow."), (150, "İstanbul İzmir İstasyon."),
+             (250, "Nobody told me about the bridge."), (350, "Keep the lantern lit tonight."),
+             (450, "We are almost at the harbour.")]
+    notes = [note(f"t{k}", t, f"Untrusted note {k}", anchor={"text": text, "cue_start_ms": t * 1000})
+             for k, (t, text) in enumerate(lines)]
+    notes[2]["anchor"] = "Nobody told me about the bridge."
+    notes[3]["anchor"] = {"text": "A line this copy words differently.", "cue_start_ms": 350_000,
+                          "near": [{"text": "Keep the lantern lit tonight.", "cue_start_ms": "352000"},
+                                   {"text": 7, "cue_start_ms": 352_000}, "Keep the lantern lit tonight.",
+                                   {"text": "Keep the lantern lit tonight.", "cue_start_ms": 352_000}]}
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=500_000), "all", "heavy")
+    track["notes"].insert(2, {"id": "bad", "start_ms": "250000", "duration_ms": 8000, "text": "Not usable."})
+    copy = [((t + 4) * 1000, (t + 4) * 1000 + 3000, text) for t, text in lines if t != 350]
+    copy[1] = (154_000, 157_000, "istanbul izmir istasyon.")
+    copy.append((356_000, 359_000, "Keep the lantern lit tonight."))
+    return track, srt(sorted(copy))
 
 
 def option_cases():
@@ -198,6 +226,11 @@ def option_cases():
             args = {"set": "official", "level": "heavy", "lang": "en", "categories": cats, "spoilers": spoilers}
             out.append({"bundle": b, "args": args,
                         "expected": fk.compile_track(b, "official", "heavy", "en", cats, spoilers=spoilers)})
+    # Untrusted: a category that isn't a string counts as absent (SPEC 4), so it is "other" like u and z.
+    odd = bundle(notes + [note("n", 3800, category=3), note("l", 4400, category=["music"])], ["c", "p", "m", "e", "u"])
+    for cats in (["other"], ["music"]):
+        args = {"set": "all", "level": "heavy", "lang": "en", "categories": cats}
+        out.append({"bundle": odd, "args": args, "expected": fk.compile_track(odd, "all", "heavy", "en", cats)})
     return out
 
 
@@ -249,6 +282,13 @@ def merge_cases():
          "bundles": [default, bundle(["junk", {"id": "x"}, at("c", 8), at("c", 9, text="A second c: ignored."),
                                       at("e", 10)], ["e", 3, "e", "c", "nope"], runtime=ref)], "srt": None},
     ]
+    # No runtime at all, and a null one, are the same thing (SPEC 7 step 3): these two don't differ, so the second
+    # adds its note without any dialogue to fit it with.
+    bare, null = bundle([at("a", 1)], ["a"]), bundle([at("c", 8)], ["c"])
+    bare.pop("reference")
+    null["reference"] = {"runtime_ms": None}
+    cases.append({"name": "no runtime and a null runtime are the same: they don't differ",
+                  "bundles": [bare, null], "srt": None})
     for c in cases:
         c["expected"] = fk.merge_all(c["bundles"], fk.parse_srt(c["srt"]) if c["srt"] else None)
     own = bundle([at("mine", 7, 12000)], ["mine"], runtime=cues[-1]["end_ms"])

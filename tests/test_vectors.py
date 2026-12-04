@@ -174,7 +174,10 @@ def test_category_vectors():
     spoil = {(tuple(c["args"]["categories"]), c["args"]["spoilers"]): [n["id"] for n in c["expected"]["notes"]]
              for c in cases if "spoilers" in c["args"]}
     assert "p" in spoil[((), True)] and "p" not in spoil[((), False)] and spoil[(("trivia",), False)] == ["m"]
-    cases = [c for c in cases if "spoilers" not in c["args"]]
+    odd = [c for c in cases if any(n.get("id") == "n" for n in c["bundle"]["notes"])]  # the untrusted-category cases
+    got = {tuple(c["args"]["categories"]): [n["id"] for n in c["expected"]["notes"]] for c in odd}
+    assert got == {("other",): ["u", "z", "n", "l"], ("music",): ["m"]}  # a non-string category counts as "other"
+    cases = [c for c in cases if "spoilers" not in c["args"] and c not in odd]
     ids = {(tuple(c["args"]["categories"]), c["args"]["set"]): [n["id"] for n in c["expected"]["notes"]] for c in cases}
     assert ids[(("goofs",), "all")] == ["c", "g"] and ids[(("goofs",), "official")] == ["c"]
     assert ids[(("other",), "official")] == ["u"]  # a note without a category counts as other
