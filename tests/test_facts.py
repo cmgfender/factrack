@@ -250,3 +250,83 @@ def test_every_form_field_is_read_by_the_bot():
         for b in f["body"]:
             if b.get("id") and b["type"] != "checkboxes":
                 assert b["attributes"]["label"] in issue_to_note.FIELDS, (name, b["attributes"]["label"])
+
+
+# ---------------------------------------------------------------- the nightly placing bot
+
+import auto_place  # noqa: E402
+
+
+class FakeOpenSubtitles:
+    """Answers like api.opensubtitles.com: login, search, download (a link), then the file."""
+
+    def __init__(self, files, quota=10):
+        self.files, self.quota, self.calls = files, quota, []
+
+    def __call__(self, req, timeout=0):
+        import io
+        import urllib.error
+        url, self.calls = req.full_url, self.calls + [req.full_url]
+        if url.endswith("/login"):
+            body = {"token": "t"}
+        elif "/subtitles?" in url:
+            body = {"data": [{"attributes": {"release": rel, "download_count": n, "hearing_impaired": hi,
+                                             "files": [{"file_id": fid}]}} for fid, (rel, n, hi, _) in self.files.items()]}
+        elif url.endswith("/download"):
+            if self.quota <= 0:
+                raise urllib.error.HTTPError(url, 406, "limit", {}, None)
+            self.quota -= 1
+            body = {"link": f"https://dl.example/{json.loads(req.data)['file_id']}"}
+        else:
+            return io.BytesIO(self.files[int(url.rsplit("/", 1)[1])][3].encode())
+        return io.BytesIO(json.dumps(body).encode())
+
+
+def test_the_bot_places_only_facts_whose_line_it_finds_once(repo):
+    new_fact(repo, "--id", "steps", "--line", "climb the lighthouse steps with me")
+    new_fact(repo, "--id", "scene-only", "--scene", "the lighthouse", text="The keeper's cottage was a real building in Maine.")
+    cues = place.parse_srt(srt(LINES))
+    r = auto_place.place_title(repo / T, cues, "Blu-ray")
+    assert [p["id"] for p in r["placed"]] == ["steps"] and r["placed"][0]["at"] == 240_000
+    assert [f["id"] for f in r["left"]] == ["scene-only"] and r["left"][0]["options"]
+    assert "scene-only" in auto_place.markdown(r) and (repo / T / "facts/scene-only.json").exists()
+    assert json.loads((repo / T / "title.json").read_text())["reference"]["release"] == "Blu-ray"
+    assert validate.check_title_dir(repo / T) == []
+
+
+def test_a_short_line_said_twice_is_not_placed(repo):
+    new_fact(repo, "--id", "lamp", "--line", "look at the light")
+    cues = place.parse_srt(srt(LINES + [(700_000, 702_000, "Look at the light up there.")]))
+    r = auto_place.place_title(repo / T, cues)
+    assert not r["placed"] and [o["at"] for o in r["left"][0]["options"]] == [180_000, 700_000]
+    lamp = json.loads((repo / T / "facts/lamp.json").read_text())
+    lamp["where"]["about_ms"] = 690_000  # "around 11:30", as the note form keeps a time given without its line
+    (repo / T / "facts/lamp.json").write_text(json.dumps(lamp))
+    r = auto_place.place_title(repo / T, cues)  # the time they gave tells the two apart
+    assert [(p["id"], p["at"]) for p in r["placed"]] == [("lamp", 700_000)]
+
+
+def test_the_bot_picks_a_clean_subtitle_and_stops_at_the_quota(repo, monkeypatch):
+    new_fact(repo, "--id", "steps", "--line", "climb the lighthouse steps with me")
+    fake = FakeOpenSubtitles({1: ("HI release", 900, True, srt(LINES)), 2: ("Blu-ray", 500, False, srt(LINES))}, quota=1)
+    api = auto_place.OpenSubtitles("key", "u", "p", opener=fake)
+    api.login()
+    title = json.loads((repo / T / "title.json").read_text())
+    fid, rel = auto_place.best_file(api.search(title, "en"), None)
+    assert (fid, rel) == (2, "Blu-ray")  # not the hearing-impaired one, even though it's more downloaded
+    assert "imdb_id=1" in fake.calls[1]
+    assert "Climb the lighthouse steps" in api.download(fid)
+    with pytest.raises(auto_place.Quota):
+        api.download(fid)
+
+
+def test_a_title_is_tried_once_per_set_of_remembered_lines(repo):
+    new_fact(repo, "--id", "scene-only", "--scene", "the lighthouse")
+    assert auto_place.waiting(repo, set()) == []  # nothing the bot could place: no download spent on it
+    new_fact(repo, "--id", "steps", "--line", "climb the lighthouse steps with me", text="Fact about the steps of the old lighthouse.")
+    (d,) = auto_place.waiting(repo, set())
+    fp = auto_place.fingerprint(d)
+    assert auto_place.waiting(repo, set(), {"movies/tt0000001": fp}) == []
+    assert auto_place.waiting(repo, {"movies/tt0000001"}) == []
+    new_fact(repo, "--id", "foghorn", "--line", "I hear the foghorn", text="The foghorn sound was recorded at Portland Head.")
+    assert auto_place.waiting(repo, set(), {"movies/tt0000001": fp}) == [d]  # a new line: worth one more try
