@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- `quality(bundle, lang, ratings)` works out a title's quality tier (Bronze, Silver, Gold, Platinum) and what its next
+  tier needs (SPEC 3.8), checked against `quality.json`. Also `fetch_quality`, `TIERS`, `TIER_NAMES`, `proof_issues`,
+  `same_fact` and `master_fingerprint`.
 - `identify(path, nfo, show_nfo)` finds the title a plain video file is from its name, its folders and any `.nfo`
   files (SPEC Appendix D), and gives the title and year to search for when it can't. `file_hash` and `hash_parts`
   give the OpenSubtitles hash, for exact-copy matching. Checked against `identify.json` and `hash.json`.

@@ -119,6 +119,9 @@ TRIVIA_SOURCE = ("cites IMDb, another trivia site or a copy of Wikipedia, which 
                  "note, find the fact in Wikipedia, an interview, a news story or a book")
 
 
+MAX_START_MS = 24 * 3600 * 1000  # nothing in the community repo runs longer than a day: a typo, not a time
+
+
 def note_problems(n: dict, runtime: int | None = None) -> list[str]:
     """Rules a schema can't express, for one note."""
     out, nid = [], n.get("id")
@@ -147,6 +150,8 @@ def note_problems(n: dict, runtime: int | None = None) -> list[str]:
         out.append(f"note {nid} {TRIVIA_SOURCE} ({', '.join(map(str, bad))})")
     if (n.get("translations") or {}).get(n.get("lang", "en")):
         out.append(f"note {nid}: a translation can't be in the note's own language")
+    if isinstance(n.get("start_ms"), int) and n["start_ms"] > MAX_START_MS:
+        out.append(f"note {nid} starts more than 24 hours in: check its time")
     if runtime and isinstance(n.get("start_ms"), int) and n["start_ms"] > runtime:
         out.append(f"note {nid} starts after the end of the film")
     return out

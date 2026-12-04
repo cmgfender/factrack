@@ -178,7 +178,35 @@ def wrong_scene_cases():
     end_lines += [(5_000, 7_000, "Pack the boat before dark."),  # said once, at the very start
                   (187_000, 189_500, "Get the boat packed."), (190_000, 192_500, "We ought to have gone yesterday.")]
     return {"10-short-near-line": short_near, "11-wrong-line-drifting-neighbours": drifting,
-            "12-wrong-line-at-the-end": (end_track, srt(sorted(end_lines)))}
+            "12-wrong-line-at-the-end": (end_track, srt(sorted(end_lines))),
+            "13-untrusted-lines-and-dotted-i": untrusted_lines_case()}
+
+
+def untrusted_lines_case():
+    """Lines a Writer must never produce, and a letter libraries lowercase differently (SPEC 6.2, 6.3, 11.1).
+    - t1: "İ" (U+0130) lowercases to i + U+0307, and the mark isn't a letter, so "İstanbul" is the words "i" and
+      "stanbul". This copy writes plain "istanbul", which is not the same line: t1 isn't found by it, and borrows
+      its neighbours' shift. A library that lowercases İ to a plain i would wrongly anchor it.
+    - t2: its anchor isn't an object, so it has no line to look for.
+    - t3: a near line whose time isn't a whole number, one whose text isn't a string and one that isn't an object
+      are not lines; its real near line still finds it.
+    - bad: not a usable note (4), so it is left out of the fit instead of stopping it."""
+    lines = [(50, "The ferry leaves at dawn tomorrow."), (150, "İstanbul İzmir İstasyon."),
+             (250, "Nobody told me about the bridge."), (350, "Keep the lantern lit tonight."),
+             (450, "We are almost at the harbour.")]
+    notes = [note(f"t{k}", t, f"Untrusted note {k}", anchor={"text": text, "cue_start_ms": t * 1000})
+             for k, (t, text) in enumerate(lines)]
+    notes[2]["anchor"] = "Nobody told me about the bridge."
+    notes[3]["anchor"] = {"text": "A line this copy words differently.", "cue_start_ms": 350_000,
+                          "near": [{"text": "Keep the lantern lit tonight.", "cue_start_ms": "352000"},
+                                   {"text": 7, "cue_start_ms": 352_000}, "Keep the lantern lit tonight.",
+                                   {"text": "Keep the lantern lit tonight.", "cue_start_ms": 352_000}]}
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=500_000), "all", "heavy")
+    track["notes"].insert(2, {"id": "bad", "start_ms": "250000", "duration_ms": 8000, "text": "Not usable."})
+    copy = [((t + 4) * 1000, (t + 4) * 1000 + 3000, text) for t, text in lines if t != 350]
+    copy[1] = (154_000, 157_000, "istanbul izmir istasyon.")
+    copy.append((356_000, 359_000, "Keep the lantern lit tonight."))
+    return track, srt(sorted(copy))
 
 
 def option_cases():
@@ -198,6 +226,11 @@ def option_cases():
             args = {"set": "official", "level": "heavy", "lang": "en", "categories": cats, "spoilers": spoilers}
             out.append({"bundle": b, "args": args,
                         "expected": fk.compile_track(b, "official", "heavy", "en", cats, spoilers=spoilers)})
+    # Untrusted: a category that isn't a string counts as absent (SPEC 4), so it is "other" like u and z.
+    odd = bundle(notes + [note("n", 3800, category=3), note("l", 4400, category=["music"])], ["c", "p", "m", "e", "u"])
+    for cats in (["other"], ["music"]):
+        args = {"set": "all", "level": "heavy", "lang": "en", "categories": cats}
+        out.append({"bundle": odd, "args": args, "expected": fk.compile_track(odd, "all", "heavy", "en", cats)})
     return out
 
 
@@ -249,6 +282,13 @@ def merge_cases():
          "bundles": [default, bundle(["junk", {"id": "x"}, at("c", 8), at("c", 9, text="A second c: ignored."),
                                       at("e", 10)], ["e", 3, "e", "c", "nope"], runtime=ref)], "srt": None},
     ]
+    # No runtime at all, and a null one, are the same thing (SPEC 7 step 3): these two don't differ, so the second
+    # adds its note without any dialogue to fit it with.
+    bare, null = bundle([at("a", 1)], ["a"]), bundle([at("c", 8)], ["c"])
+    bare.pop("reference")
+    null["reference"] = {"runtime_ms": None}
+    cases.append({"name": "no runtime and a null runtime are the same: they don't differ",
+                  "bundles": [bare, null], "srt": None})
     for c in cases:
         c["expected"] = fk.merge_all(c["bundles"], fk.parse_srt(c["srt"]) if c["srt"] else None)
     own = bundle([at("mine", 7, 12000)], ["mine"], runtime=cues[-1]["end_ms"])
@@ -445,6 +485,104 @@ def hash_cases():
     return out
 
 
+# ---- Quality tiers (SPEC 3.8): the adversarial suite the rule was designed against. -------------------------
+_QW = ("harbor violin glacier lantern meadow falcon copper willow thunder orchid canyon ember marble saddle pepper "
+       "quartz ribbon tundra velvet walnut zephyr anchor bramble cobalt dahlia fennel garnet hollow indigo juniper").split()
+M = 60_000
+
+
+def _qtext(i):
+    # distinct notes share no telling words, so none reads as a repeat of another
+    return " ".join(f"{_QW[(i * 7 + k * 3) % len(_QW)]}{i}" for k in range(5)).capitalize() + "."
+
+
+def _qnote(i, t, rev=True, sp=False, url="https://en.wikipedia.org/w/index.php?oldid=1", text=None, **extra):
+    text = text or _qtext(i)
+    n = {"id": f"n{i}", "start_ms": int(t), "duration_ms": 8000, "anchor": {"text": "x", "cue_start_ms": int(t)},
+         "lang": "en", "text": text, "sources": [{"name": "W", "url": url, "quote": text + " says the source"}],
+         "origin": "ai", "reviewed": rev}
+    if sp:
+        n["spoiler"] = True
+    n.update(extra)
+    return n
+
+
+def _every(step_min, n, rt_min=120, start=0.5, **kw):
+    return [_qnote(i, (start + i * step_min) * M, **kw) for i in range(n) if start + i * step_min < rt_min]
+
+
+def _qtitle(notes, rt=120 * M, master=True, kit=False, quiet=None):
+    b = {"format": "factrack-bundle/0.2", "title": "Example", "ids": {"imdb": "tt0000001"},
+         "license": "CC-BY-SA-4.0", "notes": notes,
+         "official": [n["id"] for n in notes if n["reviewed"] is True and not n.get("spoiler")] if master else []}
+    if rt:
+        b["reference"] = {"runtime_ms": int(rt)}
+    if kit:
+        b["checks"] = {"timing": {"checked": "2026-12-04", "runtime_ms": int(rt), "quiet": quiet or [],
+                                  "notes": {n["id"]: n["start_ms"] for n in notes}},
+                       "signoff": {"en": {"by": "reviewer", "checked": "2026-12-04",
+                                          "notes": fk.master_fingerprint(b, "en")}}}
+    return b
+
+
+LIKED = {"people": {"up": 18, "down": 2}, "notes": {}}
+
+
+def quality_cases():
+    cases = []
+
+    def case(name, b, ratings=LIKED, lang="en"):
+        cases.append({"name": name, "bundle": b, "lang": lang, "ratings": ratings,
+                      "expected": fk.quality(b, lang, ratings)})
+
+    def moved(b):
+        b["notes"][0]["start_ms"] += 1000
+        return b
+
+    def master_cut(b, k):
+        b["official"] = b["official"][:k]
+        return b
+
+    case("empty track", _qtitle([]))
+    case("one AI note", _qtitle([_qnote(0, M, rev=False)]))
+    case("40 AI notes, none checked", _qtitle(_every(3, 40, rev=False), master=False))
+    case("checked fact every 8 min, no master", _qtitle(_every(8, 15), master=False))
+    case("every 4 min with master, plain Wikipedia links", _qtitle(_every(4, 30, url="https://en.wikipedia.org/wiki/T")))
+    case("every 4 min with master, permanent links", _qtitle(_every(4, 30)))
+    case("same plus 10 unchecked AI notes", _qtitle(_every(4, 30) + [_qnote(100 + i, (i * 12 + 2) * M, rev=False) for i in range(10)]))
+    case("every 2 min, no timing check", _qtitle(_every(2, 60)))
+    case("every 2 min, timing check and sign-off", _qtitle(_every(2, 60), kit=True))
+    case("40 facts in the first 10 min, then one per 14 min", _qtitle([_qnote(i, i * 15000) for i in range(40)] + [_qnote(100 + i, (10 + 14 * i) * M) for i in range(8)]))
+    case("the same fact 30 times in the master", _qtitle([_qnote(i, (i * 4 + 1) * M, text="Bruce Willis did his own stunts on the tower roof") for i in range(30)]))
+    case("no running time", _qtitle(_every(2, 60), rt=None))
+    case("last 30 min all spoilers, kept out of the master", _qtitle([_qnote(i, (0.5 + i * 2) * M, sp=i * 2 >= 90) for i in range(60)], kit=True))
+    case("25-min silent opening, no timing check", _qtitle([n for n in _every(2, 60) if n["start_ms"] > 25 * M]))
+    case("25-min silent opening, found by the timing check", _qtitle([n for n in _every(2, 60) if n["start_ms"] > 25 * M], kit=True, quiet=[[0, 25 * M]]))
+    case("silent opening, but a note moved since the check", moved(_qtitle([n for n in _every(2, 60) if n["start_ms"] > 25 * M], kit=True, quiet=[[0, 25 * M]])))
+    case("a note voted down 5 to 1", _qtitle(_every(2, 60), kit=True), dict(LIKED, notes={"n3": {"up": 1, "down": 5}}))
+    case("2 down votes only", _qtitle(_every(2, 60), kit=True), dict(LIKED, notes={"n3": {"up": 0, "down": 2}}))
+    case("down votes on a removed note", _qtitle(_every(2, 60), kit=True), dict(LIKED, notes={"gone": {"up": 0, "down": 9}}))
+    case("master changed after the sign-off", master_cut(_qtitle(_every(2, 60), kit=True), 59))
+    case("nobody has rated it", _qtitle(_every(2, 60), kit=True), None)
+    case("9 people rated it", _qtitle(_every(2, 60), kit=True), {"people": {"up": 9, "down": 0}})
+    case("70% liked it", _qtitle(_every(2, 60), kit=True), {"people": {"up": 14, "down": 6}})
+    case("one fact per 3 min: too few overall", _qtitle(_every(3, 40), kit=True))
+    case("22-min episode, fact every 2.5 min", _qtitle(_every(2.5, 9, rt_min=22), rt=22 * M))
+    case("20.5-min episode, last fact at 18.5 min", _qtitle(_every(2, 10, rt_min=20.5), rt=20.5 * M))
+    case("5-min short, 3 facts, all else perfect", _qtitle(_every(1.5, 3, rt_min=5), rt=5 * M, kit=True))
+    case("3-hour film, fact every 4 min", _qtitle(_every(4, 45, rt_min=180), rt=180 * M))
+    case("master covers only the first hour", master_cut(_qtitle(_every(2, 60)), 30))
+    case("fan-wiki proof", _qtitle(_every(4, 30, url="https://x.fandom.com/wiki/T")))
+    case("a year the proof doesn't give", _qtitle([dict(n, text=n["text"] + " In 1987.") for n in _every(4, 30)]))
+    case("reviewed is the string true", _qtitle([dict(n, reviewed="true") for n in _every(4, 30)], master=False))
+    case("Spanish: checked words, unchecked fact", _qtitle([_qnote(i, (i * 4 + 1) * M, rev=False, translations={"es": {"text": f"hecho {i}", "origin": "human", "reviewed": True}}) for i in range(30)], master=False), lang="es")
+    case("Spanish: fact and words checked", _qtitle([_qnote(i, (i * 4 + 1) * M, translations={"es": {"text": f"hecho numero {i}", "origin": "human", "reviewed": True}}) for i in range(30)]), lang="es")
+    case("Spanish asked, English only", _qtitle(_every(4, 30)), lang="es")
+    case("a note with no proof", _qtitle([dict(_qnote(0, M), sources=[])]))
+    case("filler that people checked (the rule can't judge interest)", _qtitle([_qnote(i, (0.5 + i * 2) * M, text=f"This is scene number {i}.") for i in range(60)], kit=True))
+    return cases
+
+
 def main():
     vdir = ROOT / "tests" / "vectors"
     (vdir / "compile-categories.json").unlink(missing_ok=True)  # renamed: it holds every picking option now
@@ -464,6 +602,8 @@ def main():
             {"track": t, "dialogue_srt": dialogue, "expected_srt": fk.to_combined_srt(t, fk.parse_srt(dialogue)),
              "expected_srt_no_italic": fk.to_combined_srt(t, fk.parse_srt(dialogue), italic=False)},
             indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (vdir / "quality.json").write_text(json.dumps(quality_cases(), ensure_ascii=False, separators=(",", ":")) + "\n",
+                                       encoding="utf-8")
     (vdir / "merge.json").write_text(json.dumps(merge_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "identify.json").write_text(json.dumps(identify_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "hash.json").write_text(json.dumps(hash_cases(), indent=2) + "\n", encoding="utf-8")

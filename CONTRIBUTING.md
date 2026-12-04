@@ -130,6 +130,29 @@ The proof stays in the original language. Apps that ask for `es` get every note 
   fact can be reviewed (its proof checked) but can't go in the master until it's placed. When reviewing a placing
   pull request, check the moment fits the fact.
 
+## Quality tiers: Bronze, Silver, Gold, Platinum
+
+Every title gets a tier in each language (SPEC 3.8), shown in apps as a small medal. It's worked out from the notes,
+never stored in them, so it moves as soon as the work is done. `python tools/quality.py --report tracks/movies/tt0111161`
+says where a title stands and exactly what its next tier needs; each pull request's checks show the tiers it moves.
+
+- **Bronze → Silver:** check notes spread through the title (a checked fact in most 10-minute stretches).
+- **Silver → Gold:** rank a master that has a fact in most 5-minute stretches with no gap over 15 minutes, permanent
+  Wikipedia links, every number in its quotes, and no fact twice.
+- **Gold → Platinum:** check every note; a checked fact every 2.5 minutes or so, spoilers aside; the nightly timing
+  check against real subtitles (`tools/check_timing.py`, opens a pull request); a reviewer's sign-off; and at least 10
+  people rating the title, 80% of them liking it.
+
+Adding notes never lowers a tier. Only checked notes count, and votes can only move a title between Gold and
+Platinum.
+
+**Reviewers.** Tiers rest on people checking notes, so a pull request that marks a note checked, changes what a
+checked note says, changes a master, or adds a timing check or sign-off must be opened or approved by a reviewer
+listed in `.github/factrack-reviewers.json` (the "Reviewer gate" check, `tools/gate.py`). Adding unchecked notes or
+facts never needs one. To sign off a master, watch the title through on Heavy, then
+`python tools/signoff.py tracks/movies/tt0111161 --by YOUR_LOGIN`: sign off only when every master note is worth
+showing at its moment. Changing a master note later undoes the sign-off until someone signs again.
+
 ## The checks
 
 Every pull request runs `python tools/validate.py`, which explains in plain English exactly what to fix, plus the

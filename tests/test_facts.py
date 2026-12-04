@@ -330,3 +330,46 @@ def test_a_title_is_tried_once_per_set_of_remembered_lines(repo):
     assert auto_place.waiting(repo, {"movies/tt0000001"}) == []
     new_fact(repo, "--id", "foghorn", "--line", "I hear the foghorn", text="The foghorn sound was recorded at Portland Head.")
     assert auto_place.waiting(repo, set(), {"movies/tt0000001": fp}) == [d]  # a new line: worth one more try
+
+
+def _one(**over):
+    answers = dict(imdb="tt0000001", title="Example", time="25:40", line="I wonder.", text=TEXT,
+                   source="Wikipedia: Example", url="https://en.wikipedia.org/w/index.php?oldid=1234567890",
+                   quote="the lighthouse scene was filmed over three weeks on the coast of Maine in the spring",
+                   category="location", origin="Me", spoiler="No")
+    answers.update(over)
+    b = form(**answers)
+    return issue_to_note.one(issue_to_note.parse_form(b), issue(b))
+
+
+def test_an_answer_that_starts_with_a_dash_is_still_an_answer(tmp_path, monkeypatch):
+    """A subtitle line like "-Why?" or a title like "-30-" was read as an option and refused with a message
+    about the kind of fact."""
+    monkeypatch.chdir(tmp_path)
+    r = _one(line="-Why?", title="-30-")
+    assert r["ok"], r
+    note = json.loads(Path(r["paths"][0]).read_text(encoding="utf-8"))
+    assert note["anchor"]["text"] == "-Why?"
+    assert json.loads((tmp_path / "tracks/movies/tt0000001/title.json").read_text())["title"] == "-30-"
+
+
+@pytest.mark.parametrize("time", ["inf", "nan", "-5", "99:99:99:99", "1e9"])
+def test_a_time_that_is_not_a_time_gets_a_plain_answer(tmp_path, monkeypatch, time):
+    monkeypatch.chdir(tmp_path)
+    r = _one(time=time)
+    assert not r["ok"] and "When it appears should look like" in r["problems"][0], r
+    assert not list(tmp_path.rglob("notes/*.json"))
+
+
+@pytest.mark.parametrize("episode", ["Season 1 episode 2", "1x02", "S99999E1"])
+def test_an_episode_that_cannot_be_read_is_not_filed_as_a_movie(tmp_path, monkeypatch, episode):
+    monkeypatch.chdir(tmp_path)
+    r = _one(episode=episode)
+    assert not r["ok"] and "S01E02" in r["problems"][0], r
+    assert not (tmp_path / "tracks").exists()
+
+
+def test_a_note_a_day_into_the_film_is_refused():
+    import validate
+    n = {"id": "x", "start_ms": 25 * 3600 * 1000, "duration_ms": 6000, "text": "A fact."}
+    assert any("24 hours" in p for p in validate.note_problems(n))

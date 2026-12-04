@@ -1,0 +1,46 @@
+# Quality tiers rest on people checking notes (SPEC 3.8), so a pull request that vouches for a note, changes a
+# master, or adds a timing check or sign-off needs a reviewer's approval (.github/factrack-reviewers.json).
+# Adding unchecked notes or facts never does. Make "Reviewer approved what it vouches for" a required check in the
+# branch protection for main, so it can't be merged around.
+name: Reviewer gate
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  pull_request_review:
+    types: [submitted, dismissed]
+permissions:
+  contents: read
+  pull-requests: read
+concurrency:
+  group: gate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  gate:
+    name: Reviewer approved what it vouches for
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          # The latest review of each person, approvals only, and only for the commit being checked: pushing new
+          # commits after an approval needs a new one.
+          approvers=$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR}/reviews?per_page=100" \
+            --jq "[.[] | select(.state != \"COMMENTED\")] | group_by(.user.login) | map(last)
+                  | map(select(.state == \"APPROVED\" and .commit_id == \"${HEAD_SHA}\") | .user.login) | join(\" \")")
+          # The reviewers list is read from the base branch, so a pull request can't add its own author to it.
+          git show "${BASE}:.github/factrack-reviewers.json" > .github/factrack-reviewers.json 2> /dev/null \
+            || echo '{"reviewers": []}' > .github/factrack-reviewers.json
+          # shellcheck disable=SC2086  (logins are letters, digits and -)
+          python tools/gate.py "$BASE" "$AUTHOR" $approvers

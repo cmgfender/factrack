@@ -1,6 +1,6 @@
 # Community ratings (tools/ratings.py): keeps one "Rate the notes" issue per title with a comment per note, and
 # publishes the 👍/👎 counts as {path}/ratings.json on the dist branch. Reactions don't start workflows, so the
-# counts are refreshed every night and whenever notes change on main.
+# counts are refreshed every night and whenever notes change on main. The quality tiers are graded again after.
 name: Ratings
 on:
   push:
@@ -32,6 +32,8 @@ jobs:
           git fetch -q origin dist || { echo "No dist branch yet: the next publish adds the counts."; exit 0; }
           git worktree add -q /tmp/dist FETCH_HEAD
           python tools/ratings.py read /tmp/dist
+          # Votes are part of Platinum (SPEC 3.8): grade again with the new counts.
+          python tools/quality.py /tmp/dist
           cd /tmp/dist
           git add -A
           if git diff --cached --quiet; then echo "No change in the counts."; exit 0; fi
