@@ -705,7 +705,7 @@ An unknown value for any of these is a 400.
 
 | Endpoint | Returns |
 | --- | --- |
-| `GET /api/v1/tracks` | `{"tracks": [{"id", "title", "ids", "languages", "notes", "official"}], "sets", "levels", "sources", "categories", "category_groups", "default": {"source", "set", "level", "lang", "categories"}}` |
+| `GET /api/v1/tracks` | `{"tracks": [{"id", "title", "ids", "languages", "notes", "official", "quality"?}], "sets", "levels", "sources", "categories", "category_groups", "default": {"source", "set", "level", "lang", "categories"}}` |
 | `GET /api/v1/tracks/{path}` | The track (3.5) picked per 4 |
 | `GET /api/v1/tracks/{path}/bundle` | The bundle, merged per `source` (7) |
 | `GET /api/v1/tracks/{path}/notes?from_ms=&to_ms=` | `{"notes": [...]}`: the track's notes on screen at any time from `from_ms` (default 0) to `to_ms` (default the end) |
@@ -713,6 +713,7 @@ An unknown value for any of these is a 400.
 | `GET /api/v1/tracks/{path}.vtt?top=` | The track as WebVTT (8.3), `text/vtt; charset=utf-8`; `top=true` adds `line:0` |
 | `POST /api/v1/tracks/{path}/more` | Optional (**Find more**). For a title that already has notes: the Server's AI looks for facts that none of the title's notes covers (from any source it knows, community or its own), anywhere in the title, and adds them without moving, replacing or re-ranking any note. A new note **MUST** have its own proof per 3.4, **MUST NOT** repeat a fact a note already states, **SHOULD** start away from the moments existing notes are shown, and is never `reviewed`. Answers at once with `{"state", "message", "progress", "started", "reason"}`; `state` is one of `idle`, `queued`, `working`, `done`, `failed`, `unavailable` |
 | `GET /api/v1/tracks/{path}/more` | How Find more for that title is going, in the same shape. Poll it every few seconds; new notes appear in the track as they're saved |
+| `GET /api/v1/tracks/{path}/quality` | Optional. The title's quality tiers (3.8) from each repository the Server reads: `{"repositories": [{"name", "url", "quality": {lang: {"tier", "next"}}}]}`, the default first. A repository's published tiers are passed on as they are; for one that publishes none, the Server grades its bundle itself. The Server's own notes never have a tier |
 | `GET /api/v1/match?name=&hash=&size=` | Optional. For an app that has only a file: `name` is its path or file name, `hash` and `size` as in Appendix D (either or both of `name` and `hash`). `{"key", "title", "year", "kind", "by", "same_copy"}`: `key` is the title path or null, `by` is `tag`, `nfo`, `hash`, `name` or `viewer` (the server's owner picked it), and `same_copy` is true when the hash and size are those of the copy the server's notes were made on, so the notes need no fitting. Nothing found is a 404 |
 | `POST /api/v1/tracks/{path}/fit?ts_zero=` | Send the caller's copy's dialogue (SubRip or WebVTT, `text/plain`, at most 5 MB): `{"track", "stats"}`, the track fitted to it (6.3, 6.4). For players that would rather not fit on the device; it gives exactly what fitting there gives |
 
@@ -731,7 +732,8 @@ library needs no fitting and no title path. These take the common query paramete
 **Discovery.** A Server **MUST** answer `GET /.well-known/factrack` with `{"factrack": "0.2", "name", "api":
 "/api/v1", "classes", "sources", "formats", "repositories": [{"name", "url"}]}`, so an app given only an address can
 tell it is a Factrack server and what it offers. A Server with media libraries adds `"libraries": [{"id", "kind",
-"name"}]`, and one that offers `/match` adds `"match": true`. A Server that offers Find more adds `"more": true`; an app
+"name"}]`, and one that offers `/match` adds `"match": true`. A Server that offers the quality endpoint adds `"quality": true`, and then gives each entry of `/api/v1/tracks` the
+default repository's tiers as `quality` (language → tier) when it has them. A Server that offers Find more adds `"more": true`; an app
 **SHOULD** offer a Find more button only then, and only for a title that has notes. A Server on a local network **MAY** also advertise itself with
 DNS-SD as service type `_factrack._tcp`, with a TXT record `path=/.well-known/factrack`. Older factrack-server versions offered
 `GET /api/v1/plex/{ratingKey}/notes`; it is the same as `/api/v1/media/{library}/{ratingKey}/notes` for the Plex
