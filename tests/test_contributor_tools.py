@@ -93,14 +93,15 @@ def test_a_trivia_site_alone_is_not_proof(tmp_path):
     assert r.returncode == 1 and "trivia site" in r.stdout and "Not saved" in r.stdout
     assert not (tmp_path / "tracks").exists() or not list((tmp_path / "tracks").rglob("*.json"))
 
-    # One already in the repo stays as it is, but can't be marked reviewed, by hand or with review.py.
+    # A note in the repo citing one is refused too, even next to an accepted source (2026-12-04): its proof quote
+    # would republish the trivia site's text. Copies of Wikipedia count as well.
     assert new_note(tmp_path, "--category", "location").returncode == 0
     (p,) = (tmp_path / "tracks/movies/tt0000001/notes").glob("*.json")
     n = json.loads(p.read_text())
-    n["sources"][0]["url"] = "https://www.imdb.com/title/tt0000001/trivia/"
-    p.write_text(json.dumps(n))
+    good = dict(n["sources"][0])
+    for url in ("https://www.imdb.com/title/tt0000001/trivia/", "https://tvtropes.org/pmwiki/pmwiki.php/Trivia/X",
+                "https://kids.kiddle.co/X"):
+        p.write_text(json.dumps(dict(n, sources=[good, dict(good, url=url)])))
+        assert any("trivia site" in x for x in validate.check_file(p)), url
+    p.write_text(json.dumps(dict(n, sources=[good])))
     assert not any("trivia site" in x for x in validate.check_file(p))
-    r = run("review.py", "tracks/movies/tt0000001", cwd=tmp_path, stdin="y\n\n")
-    assert "Can't be reviewed" in r.stdout and json.loads(p.read_text())["reviewed"] is False
-    p.write_text(json.dumps(dict(n, reviewed=True)))
-    assert any("can't be reviewed" in x for x in validate.check_file(p))

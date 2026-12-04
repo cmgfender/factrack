@@ -229,6 +229,9 @@ Notes are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): anyon
 as long as they credit Factrack and share changes alike ([`tracks/LICENSE.md`](tracks/LICENSE.md)). The spec, schemas,
 libraries and tools are MIT.
 
+Factrack is an independent project. It isn't affiliated with or endorsed by Plex, Jellyfin, Emby, IMDb, Apple or any
+studio or TV channel; their names are used only to say what Factrack works with.
+
 Factrack is meant to outlive its developers: see [If development stops](docs/IF-DEVELOPMENT-STOPS.md).
 
 ## Logo and brand

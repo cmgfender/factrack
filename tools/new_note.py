@@ -184,9 +184,9 @@ def main(argv: list[str]) -> int:
         note["author"] = a.author
     if a.spoiler:
         note["spoiler"] = True
-    if validate.only_trivia_sites(note["sources"]):
+    if any(validate.trivia_site(x.get("url")) for x in note["sources"] if isinstance(x, dict)):
         print("Not saved. Fix this and run the same command again:")
-        print(f"  ✗ The note: {validate.TRIVIA_PROOF}.")
+        print(f"  ✗ The note {validate.TRIVIA_SOURCE}.")
         _tidy(d, created, ep)
         return 1
     folder = d / ("notes" if timed else "facts")
