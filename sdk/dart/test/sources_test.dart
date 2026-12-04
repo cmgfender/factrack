@@ -82,4 +82,37 @@ void main() {
     expect(await factrack.fetchRatings('tt1', client: fake({distBase: 'down'}, [])), {'notes': {}});
     expect(factrack.rateUrl('a', null), isNull);
   });
+  test('categories and spoilers work from any source', () async {
+    Map<String, Object> note(String id, int start, String category, [Map<String, Object> extra = const {}]) => {
+          'id': id, 'start_ms': start, 'duration_ms': 5000, 'text': 'Note $id.',
+          'anchor': {'text': id, 'cue_start_ms': start}, 'lang': 'en', 'origin': 'human', 'reviewed': true,
+          'category': category, ...extra
+        };
+    final bundle = {
+      'format': 'factrack-bundle/0.2', 'title': 'T', 'ids': {'imdb': 'tt1'}, 'license': 'CC-BY-SA-4.0',
+      'official': ['a', 'b', 'c'],
+      'notes': [note('a', 0, 'continuity'), note('b', 400000, 'cast', {'spoiler': true}), note('c', 800000, 'music')]
+    };
+    ids(Map<String, dynamic>? t) => [for (final n in t!['notes'] as List) (n as Map)['id']];
+    final seen = <String>[];
+    final community = fake({'$distBase/movies/tt1/bundle.json': bundle, distBase: {'notes': []}}, seen);
+    final t = await factrack.fetchTrack('tt1', categories: ['goofs'], client: community);
+    expect(ids(t), ['a']);
+    expect((t!['selection'] as Map)['categories'], factrack.expandCategories(['goofs']));
+    expect(seen, ['$distBase/movies/tt1/bundle.json']); // the ready-made files hold every kind: pick here
+    expect(ids(await factrack.fetchTrack('tt1', spoilers: false, client: community)), ['a', 'c']);
+    expect(() => factrack.fetchTrack('tt1', categories: ['nope'], client: community), throwsArgumentError);
+    final srv = <String>[];
+    await factrack.fetchTrack('tt1',
+        source: 'both', server: 'http://srv', categories: ['goofs', 'music'], spoilers: false,
+        client: fake({'http://srv': {'from': 'server'}}, srv));
+    expect(srv, ['http://srv/api/v1/tracks/movies/tt1?set=official&level=medium&lang=en&categories=goofs,music&spoilers=false&source=both']);
+    seen.clear();
+    final s = await factrack.openSession('tt1', spoilers: false, client: community);
+    expect(ids(s.track), ['a', 'c']);
+    expect(ids((await s.change(level: 'heavy')).track), ['a', 'c']);
+    expect(ids((await s.change(categories: ['trivia'])).track), ['c']); // b is a spoiler
+    await s.change(categories: [], spoilers: true); // every kind again: back to the ready-made file
+    expect(seen.last, '$distBase/movies/tt1/official-heavy.en.json');
+  });
 }

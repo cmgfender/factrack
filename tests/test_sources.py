@@ -150,3 +150,34 @@ def test_files_too_big_to_be_real_are_refused(monkeypatch):
         f._get_json("https://example.org/bundle.json")
     answer(json.dumps({"notes": [{}] * 3}).encode())
     assert len(f._get_json("https://example.org/bundle.json")["notes"]) == 3
+
+
+def test_kinds_of_notes_and_spoilers_from_any_source(monkeypatch):
+    """fetch_track and open_session take categories and spoilers like compile_track (and the Swift library)."""
+    bundle = {"format": "factrack-bundle/0.2", "title": "T", "ids": {"imdb": "tt1"}, "license": "CC-BY-SA-4.0",
+              "official": ["a", "b", "c"],
+              "notes": [dict(_note("a", 0, "x"), category="continuity"),
+                        dict(_note("b", 400_000, "y"), category="cast", spoiler=True),
+                        dict(_note("c", 800_000, "z"), category="music")]}
+    seen = []
+    routes(monkeypatch, {f"{f.DIST}/movies/tt1/bundle.json": bundle}, seen)
+    t = f.fetch_track("tt1", categories=["goofs"])
+    assert [n["id"] for n in t["notes"]] == ["a"] and t["selection"]["categories"] == f.expand_categories(["goofs"])
+    assert seen == [f"{f.DIST}/movies/tt1/bundle.json"]  # the ready-made files hold every kind: pick here
+    assert [n["id"] for n in f.fetch_track("tt1", spoilers=False)["notes"]] == ["a", "c"]
+    with pytest.raises(ValueError):
+        f.fetch_track("tt1", categories=["nope"])
+    seen.clear()
+    routes(monkeypatch, {"http://srv": {"from": "server"}}, seen)
+    f.fetch_track("tt1", source="both", server="http://srv", categories=["goofs", "music"], spoilers=False)
+    assert seen == ["http://srv/api/v1/tracks/movies/tt1?set=official&level=medium&lang=en"
+                    "&categories=goofs,music&spoilers=false&source=both"]
+    # A session keeps the choice when the level changes, and can drop it again.
+    seen = []
+    routes(monkeypatch, {f"{f.DIST}/movies/tt1/bundle.json": bundle, f.DIST: {"notes": []}}, seen)
+    s = f.open_session("tt1", spoilers=False)
+    assert [n["id"] for n in s.track["notes"]] == ["a", "c"]
+    assert [n["id"] for n in s.change(level="heavy").track["notes"]] == ["a", "c"]
+    assert [n["id"] for n in s.change(categories=["trivia"]).track["notes"]] == ["c"]  # b is trivia too, but a spoiler
+    s.change(categories=[], spoilers=True)  # every kind again: back to the ready-made file
+    assert seen[-1] == f"{f.DIST}/movies/tt1/official-heavy.en.json"

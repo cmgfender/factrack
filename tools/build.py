@@ -51,6 +51,8 @@ def build(src: Path, out: Path) -> dict:
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 2 or (len(sys.argv) == 2 and sys.argv[1].startswith("-")):
+        sys.exit(__doc__)  # e.g. --help: say how to use it, rather than build into a folder called "--help"
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "dist")
-    idx = build(Path("tracks"), out)
+    idx = build(Path(__file__).resolve().parent.parent / "tracks", out)  # this repository's notes, from any folder
     print(f"Built {len(idx['titles'])} titles into {out}/")

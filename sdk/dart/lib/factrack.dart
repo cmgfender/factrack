@@ -218,7 +218,7 @@ String repoBase(String repo) => RegExp(r'^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$').has
 
 Future<Json?> _community(String path, String file, String base, List<String> extra, List<Cue>? cues,
     Map<String, String>? pick, http.Client? client) async {
-  if (extra.isEmpty) return await _getJson('$base/$path/$file', client) as Json?;
+  if (extra.isEmpty && !(pick != null && _narrows(pick))) return await _getJson('$base/$path/$file', client) as Json?;
   final bundles = <Json?>[];
   for (final b in [base, ...extra]) {
     try {
@@ -229,8 +229,25 @@ Future<Json?> _community(String path, String file, String base, List<String> ext
   }
   final merged = mergeAll(bundles, cues);
   if (merged == null || pick == null) return merged;
-  return compileTrack(merged, set: pick['set']!, level: pick['level']!, lang: pick['lang']!);
+  return compileTrack(merged,
+      set: pick['set']!,
+      level: pick['level']!,
+      lang: pick['lang']!,
+      categories: _pickCategories(pick),
+      spoilers: pick['spoilers'] != 'false');
 }
+
+// A pick travels as strings: categories comma-separated ('' for every kind), spoilers 'true' or 'false'.
+List<String> _pickCategories(Map<String, String> pick) =>
+    (pick['categories'] ?? '').split(',').where((c) => c.isNotEmpty).toList();
+
+/// Does a pick ask for only some categories, or no spoilers? The ready-made files have every kind of note.
+bool _narrows(Map<String, String> pick) => _pickCategories(pick).isNotEmpty || pick['spoilers'] == 'false';
+
+/// The server's ?categories= and ?spoilers= (SPEC 10), left out when they don't narrow anything.
+String _pickQuery(Map<String, String> pick) =>
+    (_pickCategories(pick).isEmpty ? '' : '&categories=${_pickCategories(pick).join(',')}') +
+    (pick['spoilers'] == 'false' ? '&spoilers=false' : '');
 
 Future<Json?> _fromSource(
     String source, String? server, String serverPath, Future<Json?> Function() community, http.Client? client) async {
@@ -269,6 +286,8 @@ Future<Json?> fetchBundle(String imdb,
 }
 
 /// A ready-to-play track: one GET, nothing to compute (with [extra] repositories, built here from them all).
+/// [categories] (e.g. ['goofs']) and `spoilers: false` pick as [compileTrack] does; from the community that reads
+/// the title's bundle and picks here, because the ready-made files hold every kind of note.
 /// Pass [cues] (this copy's dialogue, from [parseSrt]) to get it already fitted to this copy, from any source: the
 /// same as calling [sync] on the result. Call [sync] yourself instead when you want its stats.
 Future<Json?> fetchTrack(String imdb,
@@ -277,6 +296,8 @@ Future<Json?> fetchTrack(String imdb,
     String set = 'official',
     String level = 'medium',
     String lang = 'en',
+    List<String>? categories,
+    bool spoilers = true,
     String base = dist,
     String source = 'community',
     String? server,
@@ -284,10 +305,16 @@ Future<Json?> fetchTrack(String imdb,
     List<Cue>? cues,
     http.Client? client}) async {
   final path = titlePath(imdb, season: season, episode: episode);
-  final track = await _fromSource(source, server, '$path?set=$set&level=$level&lang=$lang',
-      () => _community(path, '$set-$level.$lang.json', base, extra, cues,
-          {'set': set, 'level': level, 'lang': lang}, client),
-      client);
+  expandCategories(categories ?? const []); // an unknown name is an error here, whatever the source (SPEC 3.3)
+  final pick = {
+    'set': set,
+    'level': level,
+    'lang': lang,
+    'categories': (categories ?? const []).join(','),
+    'spoilers': '$spoilers'
+  };
+  final track = await _fromSource(source, server, '$path?set=$set&level=$level&lang=$lang${_pickQuery(pick)}',
+      () => _community(path, '$set-$level.$lang.json', base, extra, cues, pick, client), client);
   return track != null && cues != null && cues.isNotEmpty ? sync(track, cues).track : track;
 }
 
@@ -1068,11 +1095,18 @@ class Session {
     return this;
   }
 
-  /// Another set, level or language: fetched again, then fitted on the dialogue so far.
-  Future<Session> change({String? set, String? level, String? lang}) async {
+  /// Another set, level, language, categories (`[]` for every kind) or spoilers choice: fetched again, then fitted
+  /// on the dialogue so far. Anything left out stays as it was.
+  Future<Session> change({String? set, String? level, String? lang, List<String>? categories, bool? spoilers}) async {
     final refetch = _refetch;
     if (refetch == null) throw StateError("this session wasn't opened with openSession, so it can't fetch another track");
-    unfitted = await refetch({if (set != null) 'set': set, if (level != null) 'level': level, if (lang != null) 'lang': lang});
+    unfitted = await refetch({
+      if (set != null) 'set': set,
+      if (level != null) 'level': level,
+      if (lang != null) 'lang': lang,
+      if (categories != null) 'categories': categories.join(','),
+      if (spoilers != null) 'spoilers': '$spoilers'
+    });
     _fit();
     return this;
   }
@@ -1112,13 +1146,21 @@ Future<Session> openSession(String imdb,
     String set = 'official',
     String level = 'medium',
     String lang = 'en',
+    List<String>? categories,
+    bool spoilers = true,
     String base = dist,
     String source = 'community',
     String? server,
     List<String> extra = const [],
     int tsZero = defaultTsZero,
     http.Client? client}) async {
-  final pick = {'set': set, 'level': level, 'lang': lang};
+  final pick = {
+    'set': set,
+    'level': level,
+    'lang': lang,
+    'categories': (categories ?? const []).join(','),
+    'spoilers': '$spoilers'
+  };
   Future<Json?> refetch(Map<String, String> change) {
     pick.addAll(change);
     return fetchTrack(imdb,
@@ -1127,6 +1169,8 @@ Future<Session> openSession(String imdb,
         set: pick['set']!,
         level: pick['level']!,
         lang: pick['lang']!,
+        categories: _pickCategories(pick),
+        spoilers: pick['spoilers'] != 'false',
         base: base,
         source: source,
         server: server,

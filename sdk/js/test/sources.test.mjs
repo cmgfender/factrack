@@ -100,3 +100,31 @@ test("files too big to be real are refused, read no further than 16 MB (SPEC 12)
   await assert.rejects(fetchBundle("tt1", { fetch: async () => said }), /16 MB/);
   assert.deepEqual(await fetchBundle("tt1", { fetch: async () => new Response('{"notes":[]}') }), { notes: [] });
 });
+
+test("categories and spoilers work from any source, as the types promise", async () => {
+  const { openSession, expandCategories } = await import("../factrack.js");
+  const note = (id, start, category, extra = {}) => ({ id, start_ms: start, duration_ms: 5000, text: `Note ${id}.`,
+    anchor: { text: id, cue_start_ms: start }, lang: "en", origin: "human", reviewed: true, category, ...extra });
+  const bundle = { format: "factrack-bundle/0.2", title: "T", ids: { imdb: "tt1" }, license: "CC-BY-SA-4.0",
+    official: ["a", "b", "c"], notes: [note("a", 0, "continuity"), note("b", 400000, "cast", { spoiler: true }), note("c", 800000, "music")] };
+  let seen = [];
+  const community = fakeFetch({ [`${DIST}/movies/tt1/bundle.json`]: bundle, [DIST]: { notes: [] } }, seen);
+  let t = await fetchTrack("tt1", { categories: ["goofs"], fetch: community });
+  assert.deepEqual(t.notes.map(n => n.id), ["a"]);
+  assert.deepEqual(t.selection.categories, expandCategories(["goofs"]));
+  assert.deepEqual(seen, [`${DIST}/movies/tt1/bundle.json`]);  // the ready-made files hold every kind: pick here
+  t = await fetchTrack("tt1", { spoilers: false, fetch: community });
+  assert.deepEqual(t.notes.map(n => n.id), ["a", "c"]);
+  await assert.rejects(fetchTrack("tt1", { categories: ["nope"], fetch: community }));
+  const srv = [];
+  await fetchTrack("tt1", { source: "both", server: "http://srv", categories: ["goofs", "music"], spoilers: false,
+    fetch: fakeFetch({ "http://srv": { from: "server" } }, srv) });
+  assert.deepEqual(srv, ["http://srv/api/v1/tracks/movies/tt1?set=official&level=medium&lang=en&categories=goofs,music&spoilers=false&source=both"]);
+  seen.length = 0;
+  const s = await openSession("tt1", { spoilers: false, fetch: community });
+  assert.deepEqual(s.track.notes.map(n => n.id), ["a", "c"]);
+  assert.deepEqual((await s.change({ level: "heavy" })).track.notes.map(n => n.id), ["a", "c"]);
+  assert.deepEqual((await s.change({ categories: ["trivia"] })).track.notes.map(n => n.id), ["c"]);  // b is a spoiler
+  await s.change({ categories: [], spoilers: true });  // every kind again: back to the ready-made file
+  assert.equal(seen.at(-1), `${DIST}/movies/tt1/official-heavy.en.json`);
+});
