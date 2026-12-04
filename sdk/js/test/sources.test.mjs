@@ -86,6 +86,18 @@ test("ratings: a rate link per note, and nothing breaks without them", async () 
   assert.equal(rateUrl("a", null), null);
 });
 
+test("quality: the repository's tiers, and {} without them (SPEC 3.8)", async () => {
+  const { fetchQuality, TIERS, TIER_NAMES } = await import("../factrack.js");
+  const seen = [];
+  const q = { en: { tier: "silver", next: [{ need: "master" }] } };
+  assert.deepEqual(await fetchQuality("tt1", { season: 1, episode: 2, fetch: fakeFetch({ [DIST]: q }, seen) }), q);
+  assert.deepEqual(seen, [`${DIST}/tv/tt1/s01e02/quality.json`]);
+  assert.deepEqual(await fetchQuality("tt1", { fetch: fakeFetch({}, []) }), {});
+  assert.deepEqual(await fetchQuality("tt1", { fetch: fakeFetch({ [DIST]: "down" }, []) }), {});
+  assert.deepEqual(TIERS, ["bronze", "silver", "gold", "platinum"]);
+  assert.equal(TIER_NAMES.platinum, "Platinum");
+});
+
 test("files too big to be real are refused, read no further than 16 MB (SPEC 12)", async () => {
   const { MAX_FILE_BYTES, MAX_NOTES } = await import("../factrack.js");
   let pulled = 0;

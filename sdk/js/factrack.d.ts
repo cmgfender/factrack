@@ -76,6 +76,13 @@ export function contributeParams(note: any, title: any): [string, string][];
 export function contributeUrl(note: any, title: any, opts?: { repo?: string }): string;
 export interface Ratings { issue?: string; notes: Record<string, { url: string; up: number; down: number }>; }
 export function fetchRatings(imdb: string, opts?: { season?: number; episode?: number; base?: string; fetch?: typeof globalThis.fetch }): Promise<Ratings>;
+export type Tier = "bronze" | "silver" | "gold" | "platinum";
+export const TIERS: Tier[];
+export const TIER_NAMES: Record<Tier, string>;
+/** What the next tier needs (SPEC 3.8): `need` is a code such as "coverage", "gap", "master", "proof", "timing". */
+export interface QualityNeed { need: string; [detail: string]: unknown }
+export interface Quality { tier: Tier | null; next: QualityNeed[] }
+export function fetchQuality(imdb: string, opts?: { season?: number; episode?: number; base?: string; fetch?: typeof globalThis.fetch }): Promise<Record<string, Quality>>;
 export function rateUrl(noteId: string, ratings: Ratings | null | undefined): string | null;
 
 export const CATEGORY_GROUPS: Record<"trivia" | "goofs" | "details" | "other", string[]>;

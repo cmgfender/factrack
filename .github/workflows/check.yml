@@ -64,6 +64,17 @@ jobs:
             printf '\n\n_Cut to fit. Run `python tools/score.py --all` for the rest._\n' >> "$GITHUB_STEP_SUMMARY"
           fi
           head -c 200000 /tmp/score.md
+      - name: Quality tiers this change moves (never fails the check)
+        if: github.event_name == 'pull_request'
+        env:
+          TITLES: ${{ needs.scope.outputs.titles }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch -q --depth=1 origin "$BASE" || true
+          # shellcheck disable=SC2086  (the titles are paths made of letters, digits, / _ . - only: see scope)
+          python tools/quality.py --diff "$BASE" $TITLES > /tmp/quality.md || true
+          head -c 300000 /tmp/quality.md >> "$GITHUB_STEP_SUMMARY"
+          cat /tmp/quality.md
       - name: Python library matches the spec
         run: pytest -q tests
       - name: Python package builds
@@ -154,6 +165,8 @@ jobs:
           fi
           cd "$GITHUB_WORKSPACE"
           python tools/ratings.py read /tmp/dist || echo "Kept the ratings published before."
+      - name: Grade every title (quality tiers, SPEC 3.8)
+        run: python tools/quality.py /tmp/dist
       - name: Push to dist
         run: |
           cd /tmp/dist

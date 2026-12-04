@@ -97,6 +97,105 @@
       },
       "uniqueItems": true,
       "description": "The official master: note ids, best first"
+    },
+    "checks": {
+      "type": "object",
+      "description": "Checks a quality tier rests on (SPEC 3.8)",
+      "additionalProperties": false,
+      "properties": {
+        "timing": {
+          "type": "object",
+          "required": [
+            "checked",
+            "runtime_ms",
+            "notes"
+          ],
+          "additionalProperties": false,
+          "description": "Note times confirmed against a real subtitle file of the reference copy",
+          "properties": {
+            "checked": {
+              "type": "string",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            },
+            "subtitles": {
+              "type": "object",
+              "description": "Which file: e.g. {source: opensubtitles, file_id, release}",
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "file_id": {
+                  "type": "integer"
+                },
+                "release": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "runtime_ms": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "End of that file's last subtitle"
+            },
+            "notes": {
+              "type": "object",
+              "description": "Note id -> the start_ms the check confirmed",
+              "propertyNames": {
+                "pattern": "^[a-z0-9][a-z0-9-]{0,47}$"
+              },
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "quiet": {
+              "type": "array",
+              "description": "Stretches with no dialogue, [from_ms, to_ms]",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          }
+        },
+        "signoff": {
+          "type": "object",
+          "description": "Language -> a reviewer watched the master through",
+          "propertyNames": {
+            "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "by",
+              "checked",
+              "notes"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "by": {
+                "type": "string",
+                "minLength": 1
+              },
+              "checked": {
+                "type": "string",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "notes": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{16}$",
+                "description": "master_fingerprint at sign-off"
+              }
+            }
+          }
+        }
+      }
     }
   },
   "additionalProperties": false

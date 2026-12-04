@@ -1,0 +1,68 @@
+# Each night, confirms note times against real subtitles for the titles closest to Platinum (SPEC 3.8,
+# tools/check_timing.py), and opens one pull request per title for a reviewer to merge. Uses the same OpenSubtitles
+# secrets as "Place facts" (OPENSUBTITLES_API_KEY, and USERNAME / PASSWORD for more downloads a day); without the key
+# it does nothing. One download per title, at most MAX titles a night.
+name: Check timing
+on:
+  schedule:
+    - cron: "11 7 * * *"
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Titles to check this run (each costs one OpenSubtitles download)"
+        default: "5"
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: check-timing
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      MAX: ${{ inputs.max || '5' }}
+      OPENSUBTITLES_API_KEY: ${{ secrets.OPENSUBTITLES_API_KEY }}
+      OPENSUBTITLES_USERNAME: ${{ secrets.OPENSUBTITLES_USERNAME }}
+      OPENSUBTITLES_PASSWORD: ${{ secrets.OPENSUBTITLES_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Check the titles nearest Platinum
+        run: |
+          case "$MAX" in ''|*[!0-9]*) echo "max must be a number"; exit 1;; esac
+          skip=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?state=open&per_page=100" \
+            --jq '[.[] | .head.ref | select(startswith("timing/")) | ltrimstr("timing/")] | join(" ")' || true)
+          python tools/check_timing.py --max "$MAX" --skip "$skip" > /tmp/timing.json
+          cat /tmp/timing.json
+      - name: Open a pull request for each title
+        run: |
+          git config user.name "factrack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python - <<'PY'
+          import json, os, re, subprocess
+          repo = os.environ["GITHUB_REPOSITORY"]
+          def sh(*a):
+              return subprocess.run(a, check=True, capture_output=True, text=True).stdout
+          for r in json.load(open("/tmp/timing.json")):
+              path = r["title"].removeprefix("tracks/")
+              if not re.fullmatch(r"[A-Za-z0-9/_.-]+", path):
+                  continue
+              branch = f"timing/{path}"
+              msg = f"Timing check for {r['name']}"
+              sh("git", "checkout", "-q", "-B", branch)
+              sh("git", "add", r["title"] + "/title.json")
+              sh("git", "commit", "-qm", msg)
+              sh("git", "push", "-qf", "origin", branch)
+              sh("git", "checkout", "-q", "main")
+              subprocess.run(["gh", "api", "-X", "POST", f"repos/{repo}/actions/workflows/check.yml/dispatches",
+                              "-f", f"ref={branch}"])
+              open("/tmp/pr.md", "w").write(r["markdown"] + "\n---\n_Checked automatically by the Factrack bot "
+                                            "(tools/check_timing.py). The subtitles used are not in this repository._\n")
+              subprocess.run(["gh", "api", f"repos/{repo}/pulls", "-f", f"title={msg}", "-f", f"head={branch}",
+                              "-f", "base=main", "-F", "body=@/tmp/pr.md"])
+          PY
