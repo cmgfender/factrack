@@ -62,6 +62,8 @@ export const usable = n => !!n && typeof n === "object" && !Array.isArray(n) && 
 const translationsOf = n => (n.translations && typeof n.translations === "object" && !Array.isArray(n.translations)) ? n.translations : {};
 const str = (v, d) => (typeof v === "string" && v ? v : d);
 const clone = o => JSON.parse(JSON.stringify(o));
+/** An object as it is; anything else (a string, a list, null) reads as empty, never an error (SPEC 11.1). */
+const obj = v => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
 
 // ------------------------------------------------------------ where things live
 
@@ -212,15 +214,15 @@ function titleKey(title) {
 }
 
 export function contributeParams(note, title) {
-  const ms = note.start_ms, src = (note.sources || [])[0] || {}, ep = title.episode;
+  const ms = note.start_ms, src = obj((Array.isArray(note.sources) ? note.sources : [])[0]), ep = title.episode;
   return [
     ["template", "note.yml"], ["labels", "note"], ["title", "Note: " + Array.from(note.text).slice(0, 60).join("")],
     ["imdb", titleKey(title)], ["film", title.title || ""],
     ["episode", ep ? `S${pad2(ep.season)}E${pad2(ep.episode)}` : ""],
     ["time", `${Math.floor(ms / 3600000)}:${pad2(Math.floor(ms / 60000) % 60)}:${pad2(Math.floor(ms / 1000) % 60)}`],
-    ["line", (note.anchor || {}).text || ""], ["text", note.text],
+    ["line", obj(note.anchor).text || ""], ["text", note.text],
     ["source", src.name || ""], ["url", src.url || ""], ["quote", src.quote || ""],
-    ["category", note.category || "other"], ["lang", note.lang || title.language || "en"],
+    ["category", str(note.category, "other")], ["lang", str(note.lang, "") || str(title.language, "en")],
     ["origin", note.origin === "ai" ? AI_ORIGIN_ANSWER : "Me"],
     ...(note.spoiler === true ? [["spoiler", SPOILER_ANSWER]] : []),
   ];
@@ -297,7 +299,7 @@ export function compileTrack(bundle, { set = "official", level = "medium", lang 
   const gap = LEVELS[level];
   const chosen = [];
   for (const note of ranked(bundle, set)) {
-    if (wanted && !wanted.includes(note.category || "other")) continue;
+    if (wanted && !wanted.includes(str(note.category, "other"))) continue;
     if (!spoilers && note.spoiler === true) continue;  // it gives away something that happens later
     const words = noteText(note, lang);
     if (!words) continue;
@@ -406,10 +408,13 @@ function match(text, expected, groups) {
 }
 
 function anchors(note) {
-  const a = note.anchor || {};
-  const out = [[a.text || "", a.cue_start_ms ?? note.start_ms]];
-  for (const x of a.near || []) {
-    if (x.cue_start_ms != null && normalize(x.text || "").length >= NEAR_MIN_WORDS) out.push([x.text || "", x.cue_start_ms]);
+  // Read tolerantly (SPEC 11.1): an anchor that isn't an object, a line whose text isn't a string or whose time
+  // isn't a whole number from 0 up, is simply not a line to look for.
+  const a = obj(note.anchor);
+  const out = [[typeof a.text === "string" ? a.text : "", isInt(a.cue_start_ms, 0) ? a.cue_start_ms : note.start_ms]];
+  for (const x of Array.isArray(a.near) ? a.near : []) {
+    if (x && typeof x === "object" && typeof x.text === "string" && isInt(x.cue_start_ms, 0)
+      && normalize(x.text).length >= NEAR_MIN_WORDS) out.push([x.text, x.cue_start_ms]);
   }
   return out.filter(([t]) => t);
 }
@@ -423,15 +428,15 @@ const cueOk = c => !!c && typeof c === "object" && typeof c.text === "string" &&
 
 export function sync(track, cues) {
   const out = clone(track);
-  const notes = out.notes.slice().sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
-  cues = (cues || []).filter(cueOk);  // null, or cues that aren't cues, fit nothing
+  const notes = (Array.isArray(out.notes) ? out.notes : []).filter(usable).sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
+  cues = (Array.isArray(cues) ? cues : []).filter(cueOk);  // null, or cues that aren't cues, fit nothing
   const groups = candidates(cues);
   const found = new Map();
   const absent = new Set();  // notes with near lines, none of which this copy has: their scene was cut
   const byNear = new Set();  // notes matched by one of their near lines rather than their anchor
   notes.forEach((n, i) => {
     const lines = anchors(n);
-    const hasAnchor = !!(n.anchor && n.anchor.text);
+    const hasAnchor = typeof obj(n.anchor).text === "string" && obj(n.anchor).text !== "";
     let none = 0;
     for (let j = 0; j < lines.length; j++) {
       const [text, refMs] = lines[j];
@@ -459,7 +464,8 @@ export function sync(track, cues) {
       }
     });
   } else {
-    const ref = (track.reference || {}).runtime_ms || track.reference_runtime_ms;
+    let ref = obj(track.reference).runtime_ms || track.reference_runtime_ms;
+    if (typeof ref !== "number") ref = null;  // a runtime that isn't a number says nothing about the speed
     const ratio = ref && cues.length ? cues[cues.length - 1].end_ms / ref : 1.0;
     speed = SPEEDS.find(sp => Math.abs(ratio - sp) <= 0.01) ?? 1.0;
   }
@@ -505,7 +511,7 @@ export function sync(track, cues) {
     kept.push(n);
   });
   out.notes = kept;
-  if (cues.length) out.reference = Object.assign({}, out.reference || {}, { runtime_ms: cues[cues.length - 1].end_ms });
+  if (cues.length) out.reference = Object.assign({}, obj(out.reference), { runtime_ms: cues[cues.length - 1].end_ms });
   const stats = { notes: kept.length, anchored: offsets.size, hidden, speed: Math.round(speed * 10000) / 10000 };
   return { track: out, stats };
 }
@@ -522,7 +528,7 @@ const entity = (m, name, dec, hex) => {
 };
 const TAGS = /<[^>]+>|\{\\[^}]*\}/g;
 
-const runtimeOf = b => (b.reference || {}).runtime_ms;
+const runtimeOf = b => obj(obj(b).reference).runtime_ms ?? null;  // absent and null are the same: no runtime
 
 /** Source "both": your own bundle (a factrack-server's) plus the community notes it doesn't have. Your notes and
  *  ranking win. Community notes timed on a different copy are fitted to yours with your copy's dialogue (`cues`);
@@ -565,14 +571,15 @@ export function mergeBundles(own, community, cues) {
 export function mergeAll(bundles, cues) {
   bundles = bundles.filter(b => b);
   if (!bundles.length) return null;
-  if (bundles.every(b => runtimeOf(b) === runtimeOf(bundles[0])) || !cues || !cues.length) {
+  cues = (Array.isArray(cues) ? cues : []).filter(cueOk);
+  if (bundles.every(b => runtimeOf(b) === runtimeOf(bundles[0])) || !cues.length) {
     let merged = clone(bundles[0]);
     for (const b of bundles.slice(1)) merged = mergeBundles(merged, b, cues);
     return merged;
   }
   let merged = {};
   for (const [k, v] of Object.entries(bundles[0])) if (!["notes", "official", "rejected"].includes(k)) merged[k] = clone(v);
-  Object.assign(merged, { notes: [], official: [], reference: { ...(bundles[0].reference || {}), runtime_ms: cues[cues.length - 1].end_ms } });
+  Object.assign(merged, { notes: [], official: [], reference: { ...obj(bundles[0].reference), runtime_ms: cues[cues.length - 1].end_ms } });
   for (const b of bundles) merged = mergeBundles(merged, b, cues);
   return merged.notes.length ? merged : clone(bundles[0]);
 }

@@ -39,29 +39,52 @@ def parse_form(body: str) -> dict[str, str]:
     return out
 
 
+_FLAGS = {"--spoiler", "--no-time"}
+
+
+def _joined(args: list) -> list[str]:
+    """["--line", "-Why?"] as ["--line=-Why?"]: an answer that starts with a dash (a subtitle line, a title like
+    "-30-") must reach new_note as an answer, never as an option."""
+    out, i = [], 0
+    while i < len(args):
+        a = args[i]
+        if isinstance(a, str) and a.startswith("--") and a not in _FLAGS and i + 1 < len(args):
+            out.append(f"{a}={args[i + 1]}")
+            i += 2
+        else:
+            out.append(str(a))
+            i += 1
+    return out
+
+
 def _run(args: list[str]) -> tuple[int, str | None, list[str]]:
     """Run new_note with these answers; returns (exit code, file written, problems)."""
     import contextlib
     import io
     buf = io.StringIO()
+    args = _joined(args)
     try:
         with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(io.StringIO()):
             code = new_note.main(args)
     except SystemExit:  # argparse refused an answer (a kind of fact it doesn't know)
         return 1, None, ["Kind of fact must be one of the choices in the form's list."]
-    except (EOFError, ValueError) as e:  # a required answer was missing or unreadable
+    except (EOFError, ValueError, OverflowError) as e:  # a required answer was missing or unreadable
         msg = str(e)
         if msg.startswith("missing: "):
             return 1, None, [f"{msg[len('missing: '):]} is missing."]
-        if "float" in msg:  # parse_time
+        if "float" in msg or "time" in msg:  # parse_time
             return 1, None, ["When it appears should look like 25:40 or 1:02:03 (hours:minutes:seconds)."]
         return 1, None, [f"Couldn't read it: {msg}"]
     lines = buf.getvalue().splitlines()
     path = next((x[len("Wrote "):] for x in lines if x.startswith("Wrote ")), None)
     problems = [x.strip()[2:] for x in lines if x.strip().startswith("✗")]
-    problems = ["Kind of fact must be one of the choices in the form's list." if "isn't a kind of fact" in p else p
+    problems = ["Kind of fact must be one of the choices in the form's list."
+                if "isn't a kind of fact" in p or p.startswith("Which kind of") else p
                 for p in problems]
     return code, path, problems
+
+
+_EPISODE = re.compile(r"(?i)s(\d{1,4})\s*e(\d{1,4})(?!\d)")  # S01E02; nothing has a five-digit season
 
 
 def _common(f: dict[str, str], issue: dict) -> tuple[list[str], str | None]:
@@ -70,10 +93,12 @@ def _common(f: dict[str, str], issue: dict) -> tuple[list[str], str | None]:
     if not re.fullmatch(r"tt\d{7,9}|tmdb-\d{1,12}|tvdb-\d{1,12}", imdb):
         return [], ("The IMDb ID should look like tt0111161 (from the film's IMDb address). A title with no IMDb page "
                     "can use its TMDB number as tmdb-550, or a show its TVDB number as tvdb-81189.")
-    if imdb.startswith("tvdb-") and not re.match(r"(?i)s(\d+)\s*e(\d+)", f.get("episode", "").strip()):
+    if imdb.startswith("tvdb-") and not _EPISODE.match(f.get("episode", "").strip()):
         return [], "A tvdb- ID is for TV shows: also fill in the season and episode, like S01E02."
     args = [imdb, "--author", issue["user"]["login"]]
-    ep = re.match(r"(?i)s(\d+)\s*e(\d+)", f.get("episode", "").strip())
+    ep = _EPISODE.match(f.get("episode", "").strip())
+    if f.get("episode", "").strip() and not ep:  # "Season 1 episode 2" must not be filed as a movie
+        return [], "Season and episode should look like S01E02. Leave it empty for a movie."
     if ep:
         args += ["--season", ep.group(1), "--episode", ep.group(2)]
     if f.get("title"):
@@ -128,7 +153,7 @@ def same_fact(a: str, b: str, near: bool = False) -> bool:
 def _at_ms(t) -> int | None:
     try:
         return new_note.parse_time(str(t)) if t not in (None, "") else None
-    except (ValueError, TypeError):
+    except (ValueError, TypeError, OverflowError):
         return None
 
 

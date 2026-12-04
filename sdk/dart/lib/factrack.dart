@@ -121,7 +121,9 @@ Future<dynamic> _getJson(String url, http.Client? client) async {
     }
     final Object? data;
     try {
-      data = jsonDecode(utf8.decode(bytes.takeBytes()));
+      // SPEC 11.1: 1000.0 in a file is the whole number 1000, as it is to a JavaScript or Swift reader.
+      data = jsonDecode(utf8.decode(bytes.takeBytes()),
+          reviver: (_, v) => v is double && v.isFinite && v == v.truncateToDouble() && v.abs() < 9007199254740992 ? v.toInt() : v);
     } on FormatException {
       throw Exception("Factrack: $url didn't send Factrack data (is the address right?)");
     }
@@ -190,25 +192,25 @@ String _titleKey(Json title) {
 /// The fields of the community's "Add a trivia note" form, filled in from a note (see [contributeUrl]).
 List<MapEntry<String, String>> contributeParams(Json note, Json title) {
   final ms = note['start_ms'] as int;
-  final sources = (note['sources'] as List?) ?? const [];
-  final src = sources.isEmpty ? const {} : sources.first as Map;
-  final ep = title['episode'] as Map?;
+  final sources = note['sources'] is List ? note['sources'] as List : const [];
+  final src = sources.isEmpty ? const {} : _obj(sources.first);
+  final ep = title['episode'] is Map ? title['episode'] as Map : null;
   final text = note['text'] as String;
   return [
     const MapEntry('template', 'note.yml'),
     const MapEntry('labels', 'note'),
     MapEntry('title', 'Note: ${String.fromCharCodes(text.runes.take(60))}'),
     MapEntry('imdb', _titleKey(title)),
-    MapEntry('film', (title['title'] ?? '') as String),
+    MapEntry('film', _strOr(title['title'], '')),
     MapEntry('episode', ep == null ? '' : 'S${_pad2(ep['season'] as int)}E${_pad2(ep['episode'] as int)}'),
     MapEntry('time', '${ms ~/ 3600000}:${_pad2(ms ~/ 60000 % 60)}:${_pad2(ms ~/ 1000 % 60)}'),
-    MapEntry('line', ((note['anchor'] as Map?)?['text'] ?? '') as String),
+    MapEntry('line', _strOr(_obj(note['anchor'])['text'], '')),
     MapEntry('text', text),
-    MapEntry('source', (src['name'] ?? '') as String),
-    MapEntry('url', (src['url'] ?? '') as String),
-    MapEntry('quote', (src['quote'] ?? '') as String),
-    MapEntry('category', (note['category'] ?? 'other') as String),
-    MapEntry('lang', (note['lang'] ?? title['language'] ?? 'en') as String),
+    MapEntry('source', _strOr(src['name'], '')),
+    MapEntry('url', _strOr(src['url'], '')),
+    MapEntry('quote', _strOr(src['quote'], '')),
+    MapEntry('category', _strOr(note['category'], 'other')),
+    MapEntry('lang', _strOr(note['lang'], _strOr(title['language'], 'en'))),
     MapEntry('origin', note['origin'] == 'ai' ? _aiOriginAnswer : 'Me'),
     if (note['spoiler'] == true) const MapEntry('spoiler', _spoilerAnswer),
   ];
@@ -505,7 +507,8 @@ bool isWide(String ch) => _isWideRune(ch.runes.first);
 
 List<String> normalize(String text) {
   final sb = StringBuffer();
-  for (final r in text.toLowerCase().runes) {
+  // Dart lowercases İ (U+0130) to a plain i; the full mapping every other library uses is i + U+0307 (SPEC 6.2).
+  for (final r in text.replaceAll('\u0130', 'i\u0307').toLowerCase().runes) {
     final f = _fold[r] ?? r;
     final c = String.fromCharCode(f);
     sb.write(_alnum.hasMatch(c) ? (_isWideRune(f) ? ' $c ' : c) : ' ');
@@ -574,12 +577,18 @@ int? _match(String text, int expected, List<List<MapEntry<int, String>>> groups)
 }
 
 List<MapEntry<String, int>> _anchors(Json note) {
-  final a = (note['anchor'] as Map?) ?? {};
-  final out = [MapEntry((a['text'] ?? '') as String, (a['cue_start_ms'] ?? note['start_ms']) as int)];
-  for (final x in (a['near'] as List? ?? []).cast<Map>()) {
-    final text = (x['text'] ?? '') as String;
-    if (x['cue_start_ms'] != null && normalize(text).length >= _nearMinWords) {
-      out.add(MapEntry(text, x['cue_start_ms'] as int));
+  // Read tolerantly (SPEC 11.1): an anchor that isn't an object, a line whose text isn't a string or whose time
+  // isn't a whole number from 0 up, is simply not a line to look for.
+  final a = _obj(note['anchor']);
+  bool time(dynamic v) => v is int && v >= 0;
+  final out = [
+    MapEntry(a['text'] is String ? a['text'] as String : '',
+        time(a['cue_start_ms']) ? a['cue_start_ms'] as int : note['start_ms'] as int)
+  ];
+  for (final x in a['near'] is List ? a['near'] as List : const []) {
+    if (x is Map && x['text'] is String && time(x['cue_start_ms']) &&
+        normalize(x['text'] as String).length >= _nearMinWords) {
+      out.add(MapEntry(x['text'] as String, x['cue_start_ms'] as int));
     }
   }
   return out.where((e) => e.key.isNotEmpty).toList();
@@ -589,8 +598,10 @@ List<MapEntry<String, int>> _anchors(Json note) {
 /// Notes whose scene may be missing from this copy are hidden, never shown on the wrong scene.
 SyncResult sync(Json track, List<Cue> cues) {
   final out = _clone(track);
-  final notes = (out['notes'] as List).cast<Json>().toList()
-    ..sort((a, b) {
+  final notes = [
+    for (final n in out['notes'] is List ? out['notes'] as List : const [])
+      if (usable(n)) (n as Map).cast<String, dynamic>()
+  ]..sort((a, b) {
       final d = (a['start_ms'] as int) - (b['start_ms'] as int);
       return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
     });
@@ -605,7 +616,8 @@ SyncResult sync(Json track, List<Cue> cues) {
   final byNear = <int>{}; // notes matched by one of their near lines rather than their anchor
   for (var i = 0; i < notes.length; i++) {
     final lines = _anchors(notes[i]);
-    final hasAnchor = (((notes[i]['anchor'] as Map?) ?? {})['text'] ?? '') != '';
+    final anchorText = _obj(notes[i]['anchor'])['text'];
+    final hasAnchor = anchorText is String && anchorText.isNotEmpty;
     var none = 0;
     for (var j = 0; j < lines.length; j++) {
       final a = lines[j];
@@ -639,7 +651,8 @@ SyncResult sync(Json track, List<Cue> cues) {
       }
     }
   } else {
-    final ref = ((track['reference'] as Map?)?['runtime_ms'] ?? track['reference_runtime_ms']) as int?;
+    final r = _obj(track['reference'])['runtime_ms'] ?? track['reference_runtime_ms'];
+    final ref = r is num ? r : null; // a runtime that isn't a number says nothing about the speed
     final ratio = (ref != null && ref != 0 && cues.isNotEmpty) ? cues.last.endMs / ref : 1.0;
     speed = speeds.firstWhere((sp) => (ratio - sp).abs() <= 0.01, orElse: () => 1.0);
   }
@@ -703,7 +716,7 @@ SyncResult sync(Json track, List<Cue> cues) {
   }
   out['notes'] = kept;
   if (cues.isNotEmpty) {
-    out['reference'] = {...((out['reference'] as Map?) ?? {}), 'runtime_ms': cues.last.endMs};
+    out['reference'] = {..._obj(out['reference']), 'runtime_ms': cues.last.endMs};
   }
   return SyncResult(out, {
     'notes': kept.length,
@@ -715,7 +728,11 @@ SyncResult sync(Json track, List<Cue> cues) {
 
 // ------------------------------------------------------------ several sources
 
-dynamic _runtimeOf(Json b) => (b['reference'] as Map?)?['runtime_ms'];
+/// An object as it is; anything else (a string, a list, null) reads as empty, never an error (SPEC 11.1).
+Map _obj(dynamic v) => v is Map ? v : const {};
+String _strOr(dynamic v, String d) => v is String && v.isNotEmpty ? v : d;
+
+dynamic _runtimeOf(Json b) => _obj(b['reference'])['runtime_ms']; // absent and null are the same: no runtime
 
 /// Source "both": your own bundle (a factrack-server's) plus the community notes it doesn't have. Your notes and
 /// ranking win. Community notes timed on a different copy are fitted to yours with your copy's dialogue ([cues]);
@@ -785,7 +802,7 @@ Json? mergeAll(List<Json?> bundles, [List<Cue>? cues]) {
   };
   merged['notes'] = <Json>[];
   merged['official'] = <dynamic>[];
-  merged['reference'] = {...((list[0]['reference'] as Map?) ?? {}), 'runtime_ms': cues.last.endMs};
+  merged['reference'] = {..._obj(list[0]['reference']), 'runtime_ms': cues.last.endMs};
   for (final b in list) {
     merged = mergeBundles(merged, b, cues)!;
   }
