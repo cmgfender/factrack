@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "two-films",
+  "start_ms": 713133,
+  "duration_ms": 8600,
+  "anchor": {
+    "text": "Hello! What the hell are you doing here?",
+    "cue_start_ms": 713133,
+    "near": [
+      {
+        "text": "Look, it's Pikey.",
+        "cue_start_ms": 699591
+      },
+      {
+        "text": "I just popped over to borrow some old CDs.",
+        "cue_start_ms": 715800
+      },
+      {
+        "text": "The lady of the house let you in, did she?",
+        "cue_start_ms": 719008
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Colin Firth and Hugh Grant stories each began life as a whole separate film before Curtis chose to weave many stories together.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Love Actually",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389206058",
+      "quote": "Initially, Curtis started writing with two distinct and separate films in mind, each featuring expanded versions of what would eventually become storylines in Love Actually: those featuring Hugh Grant and Colin Firth.",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "Empire: Paul Feig And Richard Curtis Discuss Love Actually (2017)",
+      "url": "https://www.empireonline.com/movies/features/paul-feig-richard-curtis-discuss-love-actually/",
+      "quote": "But I decided it would be fresher to weave a lot of storylines together.",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
