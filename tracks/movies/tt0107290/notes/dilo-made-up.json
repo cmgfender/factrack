@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "dilo-made-up",
+  "start_ms": 4190120,
+  "duration_ms": 6700,
+  "anchor": {
+    "text": "Thought you were one of your big brothers. You're not so bad.",
+    "cue_start_ms": 4190120,
+    "near": [
+      {
+        "text": "Nice dinosaur.",
+        "cue_start_ms": 4187760
+      },
+      {
+        "text": "What do you want? A little food? Look at me. I just fell down a hill.",
+        "cue_start_ms": 4193480
+      },
+      {
+        "text": "I'm soaking wet. I don't have any food. I have nothing on me.",
+        "cue_start_ms": 4197320
+      },
+      {
+        "text": "Go on. Play fetch?",
+        "cue_start_ms": 4202000
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The frill and the spitting are invented. It was also shrunk so nobody would mix it up with the raptors.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Jurassic Park",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389434725",
+      "quote": "made significantly smaller to ensure audiences did not confuse it with the raptors. Its neck frill and its ability to spit venom are fictitious.",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

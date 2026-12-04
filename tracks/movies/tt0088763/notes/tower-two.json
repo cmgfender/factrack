@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "tower-two",
+  "start_ms": 5755667,
+  "duration_ms": 6200,
+  "anchor": {
+    "text": "You've got less than four minutes. Please, hurry!",
+    "cue_start_ms": 5755667,
+    "near": [
+      {
+        "text": "No, Doc!",
+        "cue_start_ms": 5753164
+      },
+      {
+        "text": "Look at the time!",
+        "cue_start_ms": 5754332
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Seen from above, Lloyd is on the real tower. From below, he's on a copy built near the ground.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Back to the Future",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388645042",
+      "quote": "When filmed from below, Lloyd was positioned on a recreation of the clock tower closer to the ground, but when filmed from above, Lloyd stood atop the tower itself.",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

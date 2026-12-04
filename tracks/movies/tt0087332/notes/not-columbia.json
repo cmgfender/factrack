@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "not-columbia",
+  "start_ms": 165265,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "I'm gonna turn over the next card. I want you to concentrate.",
+    "cue_start_ms": 165265,
+    "near": [
+      {
+        "text": "I want you to teII me what you think it is.",
+        "cue_start_ms": 170136
+      },
+      {
+        "text": "Good guess. But wrong.",
+        "cue_start_ms": 180013
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This is Columbia University, which let the film in only if it wasn't named.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Ghostbusters",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388469375",
+      "quote": "Columbia University allowed its Havemeyer Hall to stand in for the fictional Weaver Hall, on the condition the university not be identified by name.",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
