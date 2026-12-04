@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "mirror-dock",
+  "start_ms": 1296337,
+  "duration_ms": 12500,
+  "anchor": {
+    "text": "Daddy, it's a ship.",
+    "cue_start_ms": 1296337,
+    "near": [
+      {
+        "text": "...with a forward berth...",
+        "cue_start_ms": 1290206
+      },
+      {
+        "text": "...this way please! This queue!",
+        "cue_start_ms": 1291749
+      },
+      {
+        "text": "It's a big boat, huh?",
+        "cue_start_ms": 1294585
+      },
+      {
+        "text": "You're right.",
+        "cue_start_ms": 1298423
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The replica was built facing starboard, but at Southampton the real ship was docked on its port side. So this scene was shot in reverse, with signs and costumes flipped, then mirrored in post.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Titanic (1997 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+      "quote": "Cameron built his Titanic on the starboard side as a study of weather data revealed it was a prevailing north-to-south wind, which blew the funnel smoke aft. This posed a problem for shooting the ship's departure from Southampton, as it was docked on its port side.",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "Wikipedia: Titanic (1997 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+      "quote": "Implementation of written directions, as well as props and costumes, had to be reversed; for example, if someone walked to their right in the script, they had to walk left during shooting. In post-production, the film was flipped to the correct direction.",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

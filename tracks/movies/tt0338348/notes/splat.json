@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "splat",
+  "start_ms": 1108441,
+  "duration_ms": 8200,
+  "anchor": {
+    "text": "Hey, what are you doing? You're gonna get us all in trouble!",
+    "cue_start_ms": 1108441,
+    "near": [
+      {
+        "text": "HERO BOY: Uh-oh.",
+        "cue_start_ms": 1101017
+      },
+      {
+        "text": "She forgot her ticket.",
+        "cue_start_ms": 1103019
+      },
+      {
+        "text": "It hasn't been punched.",
+        "cue_start_ms": 1104687
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Snow and smoke needed a new renderer, Splat. Test frames of smoke had taken 16-20 hours each to render; Splat took 20 seconds.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Animation World Network (VFXWorld): All Aboard the CG 'Polar Express' (2004)",
+      "url": "https://www.awn.com/vfxworld/all-aboard-cg-polar-express",
+      "quote": "we decided to create a new renderer called Splat. This was our smoke and snow renderer, and it was very fast. We used old technology to create some tests of smoke to be composited in, and these passes took 16-20 hours a frame to render.",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "Animation World Network (VFXWorld): All Aboard the CG 'Polar Express' (2004)",
+      "url": "https://www.awn.com/vfxworld/all-aboard-cg-polar-express",
+      "quote": "So this new renderer would take 20 seconds, which was huge.",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

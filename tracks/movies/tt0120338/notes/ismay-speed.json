@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ismay-speed",
+  "start_ms": 3184098,
+  "duration_ms": 7500,
+  "anchor": {
+    "text": "Mr. lsmay, I would prefer not to push the engines...",
+    "cue_start_ms": 3184098,
+    "near": [
+      {
+        "text": "This maiden voyage of Titanic must...",
+        "cue_start_ms": 3179760
+      },
+      {
+        "text": "...make headlines.",
+        "cue_start_ms": 3182263
+      },
+      {
+        "text": "...until they've been properly run in.",
+        "cue_start_ms": 3188436
+      },
+      {
+        "text": "Of course I'm just a passenger.",
+        "cue_start_ms": 3192273
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The idea that Ismay pushed the captain to go faster for headlines is a popular legend, but no evidence supports it.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Titanic (1997 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+      "quote": "With the prospect of an earlier arrival in New York and favorable press attention, Ismay influences Captain Smith to go faster; although this situation appears in popular portrayals of the disaster, it is unsupported by evidence.",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

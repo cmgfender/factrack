@@ -1,0 +1,40 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "night-sky",
+  "start_ms": 10397721,
+  "duration_ms": 10200,
+  "anchor": {
+    "text": "We waited too long.",
+    "cue_start_ms": 10397721,
+    "near": [
+      {
+        "text": "Well, keep checking them!",
+        "cue_start_ms": 10402851
+      },
+      {
+        "text": "Keep looking!",
+        "cue_start_ms": 10404728
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This night sky is not the original. After Neil deGrasse Tyson criticized the wrong stars, it was redone for the re-release to match the real April 1912 sky.",
+  "category": "factual-error",
+  "spoiler": true,
+  "sources": [
+    {
+      "name": "Wikipedia: Titanic (1997 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+      "quote": "The scene was replaced with an accurate view of the night-sky star pattern, including the Milky Way, adjusted for the location in the North Atlantic Ocean in April 1912. The change was prompted by the astrophysicist Neil deGrasse Tyson, who had criticized the unrealistic star pattern.",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "Wikipedia: Titanic (1997 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+      "quote": "The only scene entirely redone for the re-release was Rose's view of the night sky at sea on the morning of April 15, 1912.",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
