@@ -75,6 +75,21 @@
             "type": "integer",
             "minimum": 0,
             "description": "Facts waiting for a time (never in the bundle or tracks)"
+          },
+          "quality": {
+            "type": "object",
+            "description": "Language -> quality tier (SPEC 3.8)",
+            "propertyNames": {
+              "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+            },
+            "additionalProperties": {
+              "enum": [
+                "bronze",
+                "silver",
+                "gold",
+                "platinum"
+              ]
+            }
           }
         }
       }

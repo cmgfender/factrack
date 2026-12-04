@@ -1,5 +1,6 @@
 """tools/ratings.py: one "Rate the notes" issue per title, a bot comment per note, counts published for apps."""
 import json
+import urllib.parse
 import sys
 from pathlib import Path
 
@@ -72,8 +73,46 @@ def test_sync_makes_one_issue_per_title_and_one_comment_per_note(tmp_path):
     n = json.loads(p.read_text())
     p.write_text(json.dumps(dict(n, text="The hallway was a real prison corridor.")))
     (root / "tracks/movies/tt0000001/notes/b.json").unlink()
-    assert ratings.sync(gh, root, pause=0) == {"issues": 0, "added": 0, "updated": 1, "removed": 1}
-    assert ratings.GONE in gh.comments[issue["number"]][1]["body"]
+    # Reworded: the old comment is retired (its votes were for other words) and the new wording starts at zero.
+    assert ratings.sync(gh, root, pause=0) == {"issues": 0, "added": 0, "updated": 0, "removed": 1, "reset": 1}
+    cs = gh.comments[issue["number"]]
+    assert ratings.CHANGED in cs[0]["body"] and "factrack-note" not in cs[0]["body"]
+    assert ratings.GONE in cs[1]["body"]
+    assert "> The hallway was a real prison corridor." in cs[2]["body"] and "factrack-note: a" in cs[2]["body"]
+    # Only checked state or time changed: the same comment is updated and its votes stand.
+    p.write_text(json.dumps(dict(json.loads(p.read_text()), reviewed=False)))
+    assert ratings.sync(gh, root, pause=0) == {"issues": 0, "added": 0, "updated": 1, "removed": 0}
+
+
+class PeopleGitHub(FakeGitHub):
+    """Adds reactions with their people, and accounts of various ages."""
+
+    def __init__(self, votes, made):
+        super().__init__()
+        self.votes, self.made = votes, made
+
+    def request(self, method, path, body=None):
+        if method == "GET" and "/reactions" in path:
+            cid = int(path.split("/")[6])
+            return [{"content": c, "user": {"login": u}} for u, c in self.votes.get(cid, [])] if "page=1" in path else []
+        if method == "GET" and path.startswith("/users/"):
+            u = urllib.parse.unquote(path.split("/")[2])
+            return {"login": u, "type": "Bot" if u.endswith("[bot]") else "User", "created_at": self.made[u]}
+        return super().request(method, path, body)
+
+
+def test_people_count_once_each_and_only_aged_accounts():
+    comments = [{"id": 1, "reactions": {"+1": 3, "-1": 1}}, {"id": 2, "reactions": {"+1": 1, "-1": 2}},
+                {"id": 3, "reactions": {"+1": 0, "-1": 0}}]
+    votes = {1: [("ann", "+1"), ("bob", "+1"), ("new", "+1"), ("cat", "-1")],
+             2: [("ann", "+1"), ("bob", "-1"), ("cat", "-1"), ("x[bot]", "-1")]}
+    made = {"ann": "2015-01-01T00:00:00Z", "bob": "2015-01-01T00:00:00Z", "cat": "2020-01-01T00:00:00Z",
+            "new": "2026-12-01T00:00:00Z", "x[bot]": "2015-01-01T00:00:00Z"}
+    gh = PeopleGitHub(votes, made)
+    now = 1796400000.0  # 2026-12-04
+    # ann +2 (for), bob +1 -1 (even: neither), cat -2 (against), new is 3 days old, x[bot] is not a person
+    assert ratings.people(gh, comments, {}, now) == {"up": 1, "down": 1}
+    assert not any("/comments/3/reactions" in p for _, p in gh.calls)  # nobody voted on it: no request
 
 
 def test_counts_come_only_from_the_bots_comments(tmp_path):

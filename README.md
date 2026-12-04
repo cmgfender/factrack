@@ -209,7 +209,8 @@ One note is one small file, so adding one never conflicts with anyone else's.
 
 Every note needs proof: a link to the exact page version and the sentence that supports it, copied word for word.
 Maintainers check the proof (`python tools/review.py tracks/movies/tt0111161` walks through it) and rank the best
-notes into the title's official master. More in [CONTRIBUTING.md](CONTRIBUTING.md).
+notes into the title's official master. Every title earns a quality tier, Bronze to Platinum (SPEC 3.8), and
+`python tools/quality.py --report` says what its next one needs. More in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## What's here
 
@@ -221,7 +222,7 @@ notes into the title's official master. More in [CONTRIBUTING.md](CONTRIBUTING.m
 | [GOVERNANCE.md](GOVERNANCE.md) | How the format changes without breaking existing apps |
 | [`tracks/`](tracks/) | The community's notes: `tracks/movies/{imdb}/title.json`, `notes/*.json`, and `facts/*.json` waiting for a time |
 | [`sdk/`](sdk/) | JavaScript, Dart and Python libraries |
-| [`tools/`](tools/) | `validate.py`, `new_note.py`, `place.py`, `review.py`, `build.py`, `to_srt.py` |
+| [`tools/`](tools/) | `validate.py`, `new_note.py`, `place.py`, `review.py`, `build.py`, `quality.py`, `signoff.py`, `check_timing.py`, `to_srt.py` |
 
 ## Licenses
 
