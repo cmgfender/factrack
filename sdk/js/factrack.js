@@ -858,3 +858,118 @@ export async function openSession(imdb, { tsZero = TS_ZERO, ...options } = {}) {
   const refetch = async change => { Object.assign(options, change); return fetchTrack(imdb, options); };
   return new Session(await refetch({}), { tsZero, refetch });
 }
+
+// ---------- Identifying a video file (SPEC Appendix D) ----------
+
+export const VIDEO_EXTENSIONS = ["3gp", "avi", "divx", "flv", "iso", "m2ts", "m4v", "mkv", "mov", "mp4", "mpeg", "mpg", "mts",
+  "ogm", "ogv", "ts", "vob", "webm", "wmv"];
+const TAG = /[\[{](imdb|tmdb|tvdb)(?:id)?[-=](tt\d{7,9}|\d{1,12})[\]}]/gi;
+const BARE_IMDB = /(?<![a-z0-9])(tt\d{7,9})(?![a-z0-9])/i;
+const SXXEXX = /(?<![a-z0-9])s(\d{1,3})[ ._-]?e(\d{1,4})/i;
+const NXNN = /(?<![a-z0-9])(\d{1,2})x(\d{2,3})(?![a-z0-9])/i;
+const SEASON_DIR = /^(?:(?:season|series|staffel|saison|temporada)[ ._-]*\d{1,4}|specials|s\d{1,3})$/i;
+const YEAR = /(?<![0-9])(18[89][0-9]|19[0-9][0-9]|20[0-9][0-9])(?![0-9]|x[0-9])/gi;
+const RELEASE = /(?<![a-z0-9])(2160p|1080p|1080i|720p|576p|480p|4k|uhd|bluray|blu-ray|bdrip|brrip|bdremux|web-dl|webdl|webrip|hdtv|dvdrip|dvd|remux|x264|x265|h264|h265|h\.264|h\.265|hevc|avc|hdr|hdr10|dv|proper|repack|extended|unrated|imax)(?![a-z0-9])/i;
+const EXT = /\.[a-z0-9]{2,5}$/i;
+const NFO_UNIQUE = /<uniqueid\b[^>]*\btype\s*=\s*["'](imdb|tmdb|tvdb)["'][^>]*>\s*([^<\s]+)\s*<\/uniqueid>/gi;
+const NFO_ID = /<(imdb|tmdb|tvdb)id>\s*([^<\s]+)\s*</gi;
+const NFO_TMDB_URL = /themoviedb\.org\/(?:movie|tv)\/(\d{1,12})/i;
+const NFO_NUM = { season: /<season>\s*(\d{1,4})\s*<\/season>/i, episode: /<episode>\s*(\d{1,4})\s*<\/episode>/i };
+const EPISODE_NFO = /<episodedetails\b/i;
+const ID_OK = { imdb: /^tt\d{7,9}$/, tmdb: /^[1-9]\d{0,11}$/, tvdb: /^[1-9]\d{0,11}$/ };
+
+function addId(ids, kind, value) {
+  kind = kind.toLowerCase(); value = value.trim();
+  if (kind === "imdb") value = value.toLowerCase();
+  if (!(kind in ids) && ID_OK[kind].test(value)) ids[kind] = kind === "imdb" ? value : Number(value);
+}
+
+function tagIds(text) {
+  const ids = {};
+  for (const m of text.matchAll(TAG)) addId(ids, m[1], m[2]);
+  if (!("imdb" in ids)) { const m = BARE_IMDB.exec(text); if (m) addId(ids, "imdb", m[1]); }
+  return ids;
+}
+
+function nfoIds(nfo) {
+  const ids = {};
+  if (!nfo) return ids;
+  for (const m of nfo.matchAll(NFO_UNIQUE)) addId(ids, m[1], m[2]);
+  for (const m of nfo.matchAll(NFO_ID)) addId(ids, m[1], m[2]);
+  if (!("imdb" in ids)) { const m = BARE_IMDB.exec(nfo); if (m) addId(ids, "imdb", m[1]); }
+  if (!("tmdb" in ids)) { const m = NFO_TMDB_URL.exec(nfo); if (m) addId(ids, "tmdb", m[1]); }
+  return ids;
+}
+
+const cleanName = s => { s = s.replace(TAG, " "); return s.includes(" ") ? s.replaceAll("_", " ") : s.replace(/[._]/g, " "); };
+const tidy = s => s.replace(/[ \t]+/g, " ").trim().replace(/^[\s\-\[\](){}.,]+/, "").replace(/[\s\-\[\](){}.,]+$/, "");
+
+function titleYear(name) {
+  const s = cleanName(name);
+  const years = [...s.matchAll(YEAR)].filter(m => tidy(s.slice(0, m.index)));
+  if (years.length) { const m = years[years.length - 1]; return [tidy(s.slice(0, m.index)), Number(m[1])]; }
+  const r = RELEASE.exec(s);
+  return [tidy(r ? s.slice(0, r.index) : s), null];
+}
+
+const hasKeys = o => Object.keys(o).length > 0;
+
+/** What a video file is, from its path (SPEC Appendix D): {kind, key, ids, title, year, season, episode, by}.
+ *  nfo: the .nfo beside the video; showNfo: tvshow.nfo in the show's folder. key is null when only a search
+ *  by title and year (or the viewer) can tell. */
+export function identify(path, { nfo = null, showNfo = null } = {}) {
+  const parts = (path || "").split(/[\\/]/).filter(Boolean);
+  const stem = (parts.length ? parts[parts.length - 1] : "").replace(EXT, "");
+  const folders = parts.slice(0, -1).reverse();
+  const m = SXXEXX.exec(stem) || NXNN.exec(stem);
+  let season = null, episode = null;
+  const epNfo = !!nfo && EPISODE_NFO.test(nfo);
+  if (m) { season = Number(m[1]); episode = Number(m[2]); }
+  else if (epNfo) {
+    const s = NFO_NUM.season.exec(nfo), e = NFO_NUM.episode.exec(nfo);
+    season = s ? Number(s[1]) : null; episode = e ? Number(e[1]) : null;
+  }
+  const inSeason = folders.length > 0 && SEASON_DIR.test(tidy(folders[0]));
+  const kind = m || inSeason || epNfo ? "episode" : "movie";
+  let ids = {}, by = "name", title, year, key;
+  if (kind === "movie") {
+    for (const text of [stem, ...folders.slice(0, 1)]) { ids = tagIds(text); if (hasKeys(ids)) break; }
+    if (hasKeys(ids)) by = "tag"; else { ids = nfoIds(nfo); by = hasKeys(ids) ? "nfo" : "name"; }
+    [title, year] = titleYear(stem);
+    if ((year === null || !title) && folders.length) {
+      const [ft, fy] = titleYear(folders[0]);
+      if (ft && (fy !== null || !title)) { title = ft; year = fy; }
+    }
+    key = ids.imdb ? `movies/${ids.imdb}` : ids.tmdb ? `movies/tmdb-${ids.tmdb}` : null;
+  } else {
+    const showDir = inSeason && folders.length > 1 ? folders[1] : folders.length && !inSeason ? folders[0] : "";
+    for (const text of folders.slice(0, 2)) { ids = tagIds(text); if (hasKeys(ids)) break; }
+    if (hasKeys(ids)) by = "tag"; else { ids = nfoIds(showNfo); by = hasKeys(ids) ? "nfo" : "name"; }
+    const before = m ? tidy(cleanName(stem.slice(0, m.index))) : "";
+    [title, year] = before ? titleYear(before) : ["", null];
+    if (!title && showDir) [title, year] = titleYear(showDir);
+    const show = ids.imdb || (ids.tmdb ? `tmdb-${ids.tmdb}` : null) || (ids.tvdb ? `tvdb-${ids.tvdb}` : null);
+    key = show && season !== null && episode !== null
+      ? `tv/${show}/s${String(season).padStart(2, "0")}e${String(episode).padStart(2, "0")}` : null;
+    if (key === null && by !== "name" && !show) by = "name";
+  }
+  return { kind, key, ids, title, year, season, episode, by };
+}
+
+export const HASH_CHUNK = 65536;
+
+/** The OpenSubtitles hash (SPEC Appendix D) from the file's size and its first and last 64 KiB (Uint8Arrays). */
+export function hashParts(size, head, tail) {
+  let lo = size >>> 0, hi = Math.floor(size / 0x100000000) >>> 0;
+  for (const chunk of [head, tail]) {
+    for (let i = 0; i < chunk.length; i += 8) {
+      let wlo = 0, whi = 0;
+      for (let b = 0; b < 4; b++) wlo += (chunk[i + b] ?? 0) * 2 ** (8 * b);
+      for (let b = 0; b < 4; b++) whi += (chunk[i + 4 + b] ?? 0) * 2 ** (8 * b);
+      const sum = lo + wlo;
+      lo = sum >>> 0;
+      hi = (hi + whi + (sum > 0xffffffff ? 1 : 0)) >>> 0;
+    }
+  }
+  return hi.toString(16).padStart(8, "0") + lo.toString(16).padStart(8, "0");
+}

@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { compileTrack, parseSrt, sync, Session, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt, toVtt } from "../factrack.js";
+import { compileTrack, parseSrt, sync, Session, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt, toVtt, identify, hashParts, HASH_CHUNK } from "../factrack.js";
 
 const VEC = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "tests", "vectors");
 const files = (sub, ext) => readdirSync(join(VEC, sub)).filter(f => f.endsWith(ext)).sort().map(f => join(VEC, sub, f));
@@ -80,3 +80,15 @@ for (const f of files("render-combined", ".json")) {
     assert.equal(toCombinedSrt(v.track, cues, { italic: false }), v.expected_srt_no_italic);
   });
 }
+
+test("identify finds a title from a file path exactly like the reference", () => {
+  for (const c of json(join(VEC, "identify.json")))
+    assert.deepEqual(identify(c.path, { nfo: c.nfo ?? null, showNfo: c.show_nfo ?? null }), c.expected, c.path);
+});
+test("the OpenSubtitles hash matches the reference", () => {
+  for (const c of json(join(VEC, "hash.json"))) {
+    const data = Uint8Array.from({ length: c.size }, (_, i) => (i * 31 + 7) & 255);
+    const n = Math.min(HASH_CHUNK, c.size);
+    assert.equal(hashParts(c.size, data.subarray(0, n), data.subarray(c.size - n)), c.expected, String(c.size));
+  }
+});

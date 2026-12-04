@@ -296,6 +296,9 @@ def report(d: Path, new: list[str] | None = None, markdown: bool = False, brief:
     notes, sc, fix, check = a["notes"], a["score"], a["fix"], a["check"]
     b = "**" if markdown else ""
     out = [f"{b}{a['title']}{b}: {len(notes)} notes, {len(a['current'])} in the master."]
+    waiting = len(list((d / "facts").glob("*.json")))
+    if waiting:  # SPEC 3.7: not scored, since a fact has no moment yet
+        out.append(f"{waiting} fact{'s' if waiting > 1 else ''} waiting for a time: python tools/place.py {d} --subs your-copy.srt")
 
     def line(i: str) -> str:
         n = notes[i]

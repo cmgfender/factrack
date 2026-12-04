@@ -138,12 +138,13 @@ def test_contributors_get_plain_answers_never_patterns_or_crashes(repo):
              "time": ("yesterday", "should look like 25:40"),
              "category": ("'; rm -rf /", "Kind of fact must be one of"),
              "text": ("<b>Bold</b> claim about the shoot in the desert.", "can't contain < > { }"),
-             "url": ("javascript:alert(1)", "must start with https://"),
-             "line": ("", "is missing")}
+             "url": ("javascript:alert(1)", "must start with https://")}
     for field, (value, words) in cases.items():
         r = one_form(**{field: value})
         assert not r["ok"] and any(words in p for p in r["problems"]), (field, r["problems"])
         assert not any("does not match" in p or "^" in p for p in r["problems"]), r["problems"]
+    no_line = one_form(line="")  # a time but no line: kept as a fact waiting for its line (SPEC 3.7), not refused
+    assert no_line["ok"] and "/facts/" in no_line["paths"][0], no_line
     deep = run("### IMDb ID\n\ntt0000007\n\n### Notes\n\n" + "[" * 100000)  # would overflow Python's JSON reader
     assert not deep["ok"] and "isn't a list of notes" in deep["problems"][0]
 

@@ -25,6 +25,7 @@ from factrack_client import columns  # noqa: E402
 SCHEMAS = Path(__file__).resolve().parent.parent / "schema"
 KINDS = {
     "factrack-note/0.2": "factrack-note-0.2",
+    "factrack-fact/0.2": "factrack-fact-0.2",
     "factrack-title/0.2": "factrack-title-0.2",
     "factrack-bundle/0.2": "factrack-bundle-0.2",
     "factrack/0.2": "factrack-0.2",
@@ -87,9 +88,12 @@ def _plain(err) -> str:
 
 
 MAX_QUOTE = 400  # quotes are published with the note: keep them to what proves it
-# Trivia sites aren't accepted as proof (CONTRIBUTING): their trivia is often unchecked, and the text isn't ours to copy.
+# Trivia sites aren't accepted as proof (CONTRIBUTING): their trivia is often unchecked, and the text isn't ours to copy
+# (TV Tropes is CC BY-NC-SA, which can't be mixed into CC BY-SA notes). Copies of Wikipedia aren't either: link the
+# Wikipedia article itself, at a permanent link.
 TRIVIA_SITES = ("imdb.com", "imdb.to", "moviemistakes.com", "trivia.com", "mentalfloss.com", "tvtropes.org",
-                "funtrivia.com", "factinate.com", "ranker.com", "cbr.com", "screenrant.com", "looper.com")
+                "funtrivia.com", "factinate.com", "ranker.com", "cbr.com", "screenrant.com", "looper.com",
+                "kiddle.co", "wikiwand.com", "dbpedia.org", "alchetron.com", "wikizero.com", "everybodywiki.com")
 
 
 def trivia_site(url) -> bool:
@@ -110,6 +114,9 @@ def only_trivia_sites(sources) -> bool:
 
 TRIVIA_PROOF = ("its only proof is IMDb or another trivia site, which isn't accepted. Find the fact in Wikipedia, an "
                 "interview, a news story or a book, and use that as the source")
+TRIVIA_SOURCE = ("cites IMDb, another trivia site or a copy of Wikipedia, which isn't accepted as a source, even next to "
+                 "others: its proof quote would republish their text. Remove that source, and if nothing else proves the "
+                 "note, find the fact in Wikipedia, an interview, a news story or a book")
 
 
 def note_problems(n: dict, runtime: int | None = None) -> list[str]:
@@ -135,8 +142,9 @@ def note_problems(n: dict, runtime: int | None = None) -> list[str]:
             out.append(f"note {nid}: a source link must start with https:// or http://")
         if copied_from(texts[0][1], str(s.get("quote", ""))):
             out.append(f"note {nid}: reword it; it copies the source sentence. Write the fact in your own words (never copy IMDb or other trivia text)")
-    if n.get("reviewed") is True and only_trivia_sites(n.get("sources")):
-        out.append(f"note {nid} can't be reviewed: {TRIVIA_PROOF}")
+    bad = [s.get("url") for s in n.get("sources") or [] if isinstance(s, dict) and trivia_site(s.get("url"))]
+    if bad:
+        out.append(f"note {nid} {TRIVIA_SOURCE} ({', '.join(map(str, bad))})")
     if (n.get("translations") or {}).get(n.get("lang", "en")):
         out.append(f"note {nid}: a translation can't be in the note's own language")
     if runtime and isinstance(n.get("start_ms"), int) and n["start_ms"] > runtime:
@@ -144,10 +152,12 @@ def note_problems(n: dict, runtime: int | None = None) -> list[str]:
     return out
 
 
-def title_problems(title: dict, notes: dict[str, dict]) -> list[str]:
+def title_problems(title: dict, notes: dict[str, dict], facts: dict[str, dict] | None = None) -> list[str]:
     out = []
     for nid in title.get("official", []):
-        if nid not in notes:
+        if nid in (facts or {}) and nid not in notes:
+            out.append(f"official list names {nid}, which has no time yet: place it first (tools/place.py)")
+        elif nid not in notes:
             out.append(f"official list names note {nid}, which doesn't exist")
         elif not notes[nid].get("reviewed"):
             out.append(f"note {nid} is in the official list but isn't reviewed")
@@ -191,13 +201,31 @@ def check_title_dir(d: Path) -> list[str]:
             problems.append(f"notes/{p.name}: not valid JSON: {e}")
             continue
         found = schema_problems(n) + note_problems(n, runtime)
+        if isinstance(n, dict) and n.get("format") == "factrack-fact/0.2":
+            found.append("this is a fact without a time: it goes in facts/, or give it a time with tools/place.py")
         if n.get("id") != p.stem:
             found.append(f"the file name must be the note id ({n.get('id')}.json)")
         problems += [f"notes/{p.name}: {x}" for x in found]
         notes[p.stem] = n
-    problems += title_problems(title, notes)
-    for other in sorted(set(d.iterdir()) - {tpath, d / "notes"}):
-        problems.append(f"unexpected file {other.name}: a title folder holds title.json and notes/ only")
+    facts = {}  # facts without a time yet (SPEC 3.7): checked like notes, never published as notes
+    for p in sorted((d / "facts").glob("*.json")):
+        try:
+            n = json.loads(p.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            problems.append(f"facts/{p.name}: not valid JSON: {e}")
+            continue
+        found = schema_problems(n) + note_problems(n)
+        if isinstance(n, dict) and n.get("format") != "factrack-fact/0.2":
+            found.append("a file in facts/ must be a fact (format factrack-fact/0.2); a note with a time goes in notes/")
+        if n.get("id") != p.stem:
+            found.append(f"the file name must be the fact id ({n.get('id')}.json)")
+        if p.stem in notes:
+            found.append(f"a note called {p.stem} already exists: a placed fact moves to notes/ and leaves facts/")
+        problems += [f"facts/{p.name}: {x}" for x in found]
+        facts[p.stem] = n
+    problems += title_problems(title, notes, facts)
+    for other in sorted(set(d.iterdir()) - {tpath, d / "notes", d / "facts"}):
+        problems.append(f"unexpected file {other.name}: a title folder holds title.json, notes/ and facts/ only")
     return problems
 
 
@@ -211,7 +239,7 @@ def check_file(path: Path) -> list[str]:
 
 def check_file_obj(obj: dict) -> list[str]:
     problems = schema_problems(obj)
-    if obj.get("format") == "factrack-note/0.2":
+    if obj.get("format") in ("factrack-note/0.2", "factrack-fact/0.2"):
         problems += note_problems(obj)
     elif obj.get("format") in ("factrack-bundle/0.2", "factrack/0.2"):
         runtime = (obj.get("reference") or {}).get("runtime_ms")

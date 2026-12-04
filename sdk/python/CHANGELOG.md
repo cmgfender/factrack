@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- `identify(path, nfo, show_nfo)` finds the title a plain video file is from its name, its folders and any `.nfo`
+  files (SPEC Appendix D), and gives the title and year to search for when it can't. `file_hash` and `hash_parts`
+  give the OpenSubtitles hash, for exact-copy matching. Checked against `identify.json` and `hash.json`.
 - `fetch_track`, `open_session` and `Session.change` take `categories` and `spoilers`, as `compile_track` and the Swift
   library do. From the community they read the title's bundle and pick on the device (the ready-made files hold
   every kind of note); from a server they pass `?categories=` and `?spoilers=false`.

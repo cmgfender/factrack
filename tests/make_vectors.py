@@ -378,6 +378,73 @@ def parse_cases():
             "2\r\n00:00:03,5 --> 00:00:04,25\r\nShort fractions\r\n")]
 
 
+TV_NFO = """<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<tvshow>
+  <title>Example Show</title>
+  <uniqueid type="tvdb" default="true">81189</uniqueid>
+  <uniqueid type="imdb">tt0903747</uniqueid>
+</tvshow>
+"""
+MOVIE_NFO = """<?xml version="1.0" encoding="UTF-8"?>
+<movie>
+  <title>Heat</title>
+  <tmdbid>949</tmdbid>
+  <uniqueid type="imdb" default="true">tt0113277</uniqueid>
+</movie>
+"""
+EPISODE_NFO = "<episodedetails><title>Pilot</title><season>1</season><episode>1</episode></episodedetails>"
+
+
+def identify_cases():
+    """SPEC Appendix D: paths as servers and players see them (Plex, Jellyfin, Emby, Kodi, Radarr/Sonarr naming)."""
+    cases = [
+        {"path": "Movies/The Shawshank Redemption (1994) {imdb-tt0111161}/The Shawshank Redemption (1994).mkv"},
+        {"path": "Movies/Heat (1995) [tmdbid-949]/Heat (1995) - 1080p.mkv"},
+        {"path": "/media/movies/Alien (1979) [imdbid-tt0078748] [tmdbid-348]/Alien.mkv"},
+        {"path": "D:\\Films\\Fargo (1996) tt0116282.mkv"},
+        {"path": "Movies/Heat (1995)/movie.mkv"},
+        {"path": "Movies/Heat (1995)/Heat.mkv", "nfo": MOVIE_NFO},
+        {"path": "Movies/Some Film/Some Film.mkv", "nfo": "https://www.themoviedb.org/movie/603-the-matrix"},
+        {"path": "Blade.Runner.2049.2017.1080p.BluRay.x264-GROUP.mkv"},
+        {"path": "2001.A.Space.Odyssey.1968.REMASTERED.mkv"},
+        {"path": "1917 (2019).mp4"},
+        {"path": "Charlotte's Web.avi"},
+        {"path": "Mr. Smith Goes to Washington (1939).mkv"},
+        {"path": "The_Thing_1982_DVDRip.avi"},
+        {"path": "Home Videos/Christmas morning.mov"},
+        {"path": "Movies/{imdb-tt0099785}/{imdb-tt0099785}.mkv"},
+        {"path": "Movies/Bad Tag [imdbid-12345]/Bad Tag.mkv"},
+        {"path": "TV/Breaking Bad (2008) [tvdbid-81189]/Season 01/Breaking Bad - S01E02 - Cat's in the Bag.mkv"},
+        {"path": "TV/It's Always Sunny in Philadelphia {imdb-tt0472954}/Season 03/S03E04.mkv"},
+        {"path": "TV/The Office (US)/Season 2/the.office.us.2x05.hdtv.avi"},
+        {"path": "TV/Example Show/Season 1/Example Show - s01e01.mkv", "show_nfo": TV_NFO},
+        {"path": "TV/Example Show/Specials/Example Show S00E03 Behind the Scenes.mkv", "show_nfo": TV_NFO},
+        {"path": "TV/Example Show/Season 1/Pilot.mkv", "nfo": EPISODE_NFO, "show_nfo": TV_NFO},
+        {"path": "TV/Doctor Who (2005) {tmdb-57243}/Season 4/Doctor.Who.2005.S04E01E02.720p.mkv"},
+        {"path": "TV/Daily Show/Season 2024/The Daily Show 2024-01-15.mkv"},
+        {"path": "Shows/Twin Peaks/s1e1.mkv"},
+        {"path": "Resolution.1920x1080.Test.mkv"},
+        {"path": ""},
+    ]
+    for c in cases:
+        c["expected"] = fk.identify(c["path"], c.get("nfo"), c.get("show_nfo"))
+    return cases
+
+
+def _pattern(n: int) -> bytes:
+    return bytes((i * 31 + 7) & 255 for i in range(n))
+
+
+def hash_cases():
+    """SPEC Appendix D: file i-th byte is (i * 31 + 7) mod 256; head and tail are its first and last 64 KiB."""
+    out = []
+    for size in (0, 1, 13, 65536, 65541, 131072, 200003):
+        data = _pattern(size)
+        n = min(fk.HASH_CHUNK, size)
+        out.append({"size": size, "expected": fk.hash_parts(size, data[:n], data[size - n:])})
+    return out
+
+
 def main():
     vdir = ROOT / "tests" / "vectors"
     (vdir / "compile-categories.json").unlink(missing_ok=True)  # renamed: it holds every picking option now
@@ -398,6 +465,8 @@ def main():
              "expected_srt_no_italic": fk.to_combined_srt(t, fk.parse_srt(dialogue), italic=False)},
             indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "merge.json").write_text(json.dumps(merge_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (vdir / "identify.json").write_text(json.dumps(identify_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (vdir / "hash.json").write_text(json.dumps(hash_cases(), indent=2) + "\n", encoding="utf-8")
     (vdir / "contribute.json").write_text(json.dumps(contribute_cases(), indent=2, ensure_ascii=False) + "\n",
                                           encoding="utf-8")
     for name, b in COMPILE.items():

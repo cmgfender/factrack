@@ -1,0 +1,31 @@
+name: Give a fact its time
+description: Some facts were sent without a time. Watching the film? Tell us when one happens, and it starts showing in apps.
+title: "Time for: "
+labels: ["note"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Facts waiting for a time are in each title's `facts/` folder (the title page on the repository lists them, and so does `python tools/place.py tracks/movies/{IMDb ID}`). Pick one, find the moment in the film, and fill this in. A bot moves it into the title's notes and opens a pull request.
+  - type: input
+    id: imdb
+    attributes: { label: IMDb ID, description: "From the IMDb address, e.g. tt0111161. For TV, the show's ID.", placeholder: tt0111161 }
+    validations: { required: true }
+  - type: input
+    id: episode
+    attributes: { label: Season and episode (TV only), placeholder: "S01E02" }
+  - type: input
+    id: fact
+    attributes: { label: Fact, description: "The fact's id: its file name in facts/ without .json.", placeholder: "old-man-gibberish-cursing" }
+    validations: { required: true }
+  - type: input
+    id: time
+    attributes: { label: When it appears, description: "Time in your copy, e.g. 25:40 or 1:02:03", placeholder: "25:40" }
+    validations: { required: true }
+  - type: input
+    id: line
+    attributes: { label: Subtitle line at that moment, description: "Copy it from the subtitles, so other copies of the film can find the same moment." }
+    validations: { required: true }
+  - type: input
+    id: runtime
+    attributes: { label: Running time of your copy, description: "H:MM:SS. Recorded if the title doesn't have one yet, so other copies can line up.", placeholder: "1:43:02" }

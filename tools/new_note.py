@@ -8,6 +8,10 @@
         --quote "the scene where Andy first approaches Red to procure a rock hammer took nine hours to film"
 
 TV: python tools/new_note.py tt0903747 --season 1 --episode 2 ...
+
+Don't know when it happens? Leave out --at and --line (or answer Enter when asked) and it is saved as a fact
+without a time, in facts/ instead of notes/. Say where it happens with --scene if you can. No app shows it until
+someone gives it a time with tools/place.py.
 The title folder (and its title.json) is created if it's the first note for that title.
 """
 
@@ -76,7 +80,7 @@ def _tidy(d: Path, created: bool, ep) -> None:
     """Undo the title folder this run made, so a refused note leaves nothing behind."""
     if created:
         (d / "title.json").unlink(missing_ok=True)
-        for empty in (d / "notes", d, *([d.parent] if ep else [])):
+        for empty in (d / "notes", d / "facts", d, *([d.parent] if ep else [])):
             try:
                 empty.rmdir()
             except OSError:
@@ -104,6 +108,8 @@ def main(argv: list[str]) -> int:
                     help="who wrote the words: human (you) or ai (an AI wrote them and you checked them)")
     ap.add_argument("--title", help="title, only needed for the first note of a new title")
     ap.add_argument("--spoiler", action="store_true", help="the note gives away something that happens later")
+    ap.add_argument("--scene", help="no time? describe the moment instead, e.g. 'when Andy asks Red for a rock hammer'")
+    ap.add_argument("--no-time", action="store_true", help="save it as a fact without a time, to be placed later")
     ap.add_argument("--runtime", help="running time of the copy your times come from, e.g. 1:43:02 (recorded "
                                       "once per title, so other copies can tell how theirs differs)")
     ap.add_argument("--release", help="which release that copy is, e.g. 'Blu-ray 1080p' (recorded once per title)")
@@ -145,44 +151,66 @@ def main(argv: list[str]) -> int:
             title["reference"] = ref
             tpath.write_text(json.dumps(title, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    start = parse_time(ask(a.at, "When does it appear (e.g. 25:40)"))
+    at, line = (a.at or "").strip(), " ".join((a.line or "").split())
+    if not a.no_time and not at and not line and sys.stdin.isatty():
+        at = input("When does it appear (e.g. 25:40)? Press Enter if you don't know: ").strip()
+    if at and not line and not a.no_time and sys.stdin.isatty():
+        line = ask("", "Subtitle line spoken right then")
+    timed = bool(at and line) and not a.no_time  # without both, it waits in facts/ for someone to place it
+    about = parse_time(at) if at else None
     text = ask(a.text, "The note, in your own words")
     nid = a.id or slug(text)
-    duration = max(6000, min(16000, -(-columns(text) * 1000 // 15)))  # wide characters count two
-    note = {
-        "format": "factrack-note/0.2", "id": nid, "start_ms": start, "duration_ms": duration,
-        "anchor": {"text": ask(a.line, "Subtitle line spoken right then"), "cue_start_ms": start},
-        "lang": a.lang, "text": text, "category": a.category,
-        "sources": [{"name": ask(a.source, "Source name"), "url": ask(a.url, "Link to the exact version"),
-                     "quote": ask(a.quote, "Sentence that proves it, copied word for word"),
-                     "retrieved": date.today().isoformat()}],
-        "origin": a.origin, "reviewed": False,
-    }
+    sources = [{"name": ask(a.source, "Source name"), "url": ask(a.url, "Link to the exact version"),
+                "quote": ask(a.quote, "Sentence that proves it, copied word for word"),
+                "retrieved": date.today().isoformat()}]
+    if timed:
+        duration = max(6000, min(16000, -(-columns(text) * 1000 // 15)))  # wide characters count two
+        note = {
+            "format": "factrack-note/0.2", "id": nid, "start_ms": about, "duration_ms": duration,
+            "anchor": {"text": line, "cue_start_ms": about},
+            "lang": a.lang, "text": text, "category": a.category, "sources": sources,
+            "origin": a.origin, "reviewed": False,
+        }
+    else:
+        scene = " ".join((a.scene or "").split())
+        if not scene and not line and about is None and sys.stdin.isatty():
+            scene = input("Where in the film does it happen, in a few words (Enter to skip): ").strip()
+        where = {k: v for k, v in (("scene", scene), ("line", line), ("about_ms", about)) if v not in ("", None)}
+        note = {"format": "factrack-fact/0.2", "id": nid, "lang": a.lang, "text": text, "category": a.category,
+                "sources": sources, "origin": a.origin, "reviewed": False}
+        if where:
+            note["where"] = where
     if a.author:
         note["author"] = a.author
     if a.spoiler:
         note["spoiler"] = True
-    if validate.only_trivia_sites(note["sources"]):
+    if any(validate.trivia_site(x.get("url")) for x in note["sources"] if isinstance(x, dict)):
         print("Not saved. Fix this and run the same command again:")
-        print(f"  ✗ The note: {validate.TRIVIA_PROOF}.")
+        print(f"  ✗ The note {validate.TRIVIA_SOURCE}.")
         _tidy(d, created, ep)
         return 1
-    path = d / "notes" / f"{nid}.json"
-    if path.exists() and a.id:
+    folder = d / ("notes" if timed else "facts")
+    taken = lambda i: (d / "notes" / f"{i}.json").exists() or (d / "facts" / f"{i}.json").exists()  # noqa: E731
+    if taken(nid) and a.id:
         print(f"  ✗ A note called {nid} already exists for this title. Pick another --id.")
         return 1
     n = 2
-    while path.exists():  # another note was made from similar words: number this one
+    while taken(nid):  # another note was made from similar words: number this one
         nid = f"{nid[:48 - len(str(n)) - 1].rstrip('-')}-{n}" if n == 2 else f"{nid.rsplit('-', 1)[0]}-{n}"
-        path = d / "notes" / f"{nid}.json"
         n += 1
     note["id"] = nid
+    path = folder / f"{nid}.json"
+    folder.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(note, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     # This note's own problems, plus any title-wide ones (not other notes' problems, which aren't yours to fix).
     problems = validate.check_file(path) + [p for p in validate.check_title_dir(d)
-                                            if "official" not in p and not p.startswith("notes/")]
+                                            if "official" not in p and not p.startswith(("notes/", "facts/"))]
     if problems:  # don't leave a file that fails the checks where it could be committed by mistake
         path.unlink()
+        try:
+            folder.rmdir()
+        except OSError:
+            pass
         _tidy(d, created, ep)
         print("Not saved. Fix this and run the same command again:")
         for p in problems:
@@ -190,6 +218,9 @@ def main(argv: list[str]) -> int:
         return 1
     print(f"Wrote {path}")
     print("  ✓ Looks good. Commit this one file and open a pull request.")
+    if not timed:
+        print("  This fact has no time yet, so no app shows it. Anyone with the film's subtitles can place it:")
+        print(f"  python tools/place.py {d} --subs your-copy.srt")
     return 0
 
 
