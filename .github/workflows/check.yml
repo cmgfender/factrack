@@ -32,7 +32,7 @@ jobs:
             # 300 is the most the comparison lists: at that many, assume there is more
             if [ "$n" -gt 0 ] && [ "$n" -lt 300 ] && ! printf '%s\n' "$files" | grep -qv '^tracks/[A-Za-z0-9/_.-]*$'; then
               notes_only=true
-              titles=$(printf '%s\n' "$files" | sed -E 's#/notes/[^/]+$##; s#/title\.json$##' | sort -u | tr '\n' ' ')
+              titles=$(printf '%s\n' "$files" | sed -E 's#/(notes|facts)/[^/]+$##; s#/title\.json$##' | sort -u | tr '\n' ' ')
             fi
           fi
           echo "notes_only=${notes_only}" >> "$GITHUB_OUTPUT"

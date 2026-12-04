@@ -126,8 +126,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -q -b "$branch"
           git add tracks
-          n=$(python -c 'import json;print(json.load(open("/tmp/result.json")).get("count",1))')
-          if [ "$n" = "1" ]; then what="note"; else what="$n notes"; fi
+          # "note", "3 notes", "fact without a time" or "time for a fact" (tools/issue_to_note.py _what)
+          what=$(python -c 'import json;print(json.load(open("/tmp/result.json")).get("what") or "note")')
+          git add -A tracks  # a fact given its time moves from facts/ to notes/
           git commit -qm "Add ${what} from issue #${ISSUE}"
           git push -qf origin "$branch"
           # A pull request opened with this workflow's token doesn't start other workflows, so start the checks here;
@@ -136,6 +137,9 @@ jobs:
           existing=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?head=${GITHUB_REPOSITORY_OWNER}:${branch}&state=open" --jq '.[0].html_url')
           if [ -z "$existing" ]; then
             printf 'Closes #%s\n\nMade from the issue form. A maintainer checks each proof, sets `"reviewed": true` and can add the notes to the official master in `title.json`.\n' "$ISSUE" > /tmp/pr.md
+            if grep -q '/facts/' /tmp/result.json; then
+              printf '\nFacts without a time go in `facts/`: no app shows them until someone gives them a time (`tools/place.py`, or the "Give a fact its time" form).\n' >> /tmp/pr.md
+            fi
             url=$(gh api "repos/${GITHUB_REPOSITORY}/pulls" -f title="Add ${what} from issue #${ISSUE}" -f head="$branch" -f base=main -F body=@/tmp/pr.md --jq .html_url)
           else
             url="$existing"
@@ -148,6 +152,9 @@ jobs:
                       f"({sys.argv[1]}): {sys.argv[2]}\n")
           else:
               body = f"Looks good. I turned this into a pull request ({sys.argv[1]}): {sys.argv[2]}\n"
+              if "/facts/" in json.dumps(r.get("paths") or []):
+                  body += ("\nWithout a time, it waits in the title's facts/ folder and no app shows it yet. Anyone "
+                           "watching the film can give it one with the \"Give a fact its time\" form.\n")
           skipped = r.get("skipped") or []
           if skipped:
               body += f"\nLeft out {len(skipped)} already in the community repo:\n" + "\n".join(f"- {t}" for t in skipped) + "\n"

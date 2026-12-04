@@ -56,7 +56,7 @@ def _title_dir(arg: str) -> Path | None:
 
 
 def review(d: Path, show_all: bool) -> int:
-    files = sorted((d / "notes").glob("*.json"))
+    files = sorted((d / "notes").glob("*.json")) + sorted((d / "facts").glob("*.json"))  # facts: proof only, no time yet
     notes = [(p, n) for p in files if (n := _load(p)) is not None]
     todo = [(p, n) for p, n in notes if show_all or n.get("reviewed") is not True]
     try:
@@ -69,9 +69,13 @@ def review(d: Path, show_all: bool) -> int:
     print(f"{len(todo)} of {len(files)} notes to review.\n")
     done = 0
     for p, n in todo:
-        print(f"── {n.get('id')}  at {_at(int(n.get('start_ms') or 0))}")
-        print(f"   Note:   {n.get('text')}")
-        print(f"   Line:   “{(n.get('anchor') or {}).get('text', '')}”")
+        if p.parent.name == "facts":
+            print(f"── {n.get('id')}  (no time yet: checking the proof now is still worth it)")
+            print(f"   Fact:   {n.get('text')}")
+        else:
+            print(f"── {n.get('id')}  at {_at(int(n.get('start_ms') or 0))}")
+            print(f"   Note:   {n.get('text')}")
+            print(f"   Line:   “{(n.get('anchor') or {}).get('text', '')}”")
         for s in n.get("sources") or []:
             print(f"   Proof:  “{s.get('quote')}”")
             print(f"           {s.get('name')}  {s.get('url')}")

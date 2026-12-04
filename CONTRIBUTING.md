@@ -16,6 +16,24 @@ A note is one fact, for one moment, with its proof. Three ways to add one, easie
 3. **Git.** Run `python tools/new_note.py` (it asks for anything you leave out, writes
    `tracks/movies/{imdb}/notes/{id}.json` and checks it), then open a pull request with that one file.
 
+### Don't know when it happens?
+
+Send it anyway. A well-sourced fact is worth having even if you don't know the exact moment, or don't have
+subtitles to copy the line from. Leave **When it appears** and **Subtitle line** empty and fill in **Where it
+happens** instead ("when Andy asks Red for a rock hammer"); with `tools/new_note.py`, leave out `--at` and `--line`
+and add `--scene`. It is checked exactly like a note (your own words, proof), and saved in the title's `facts/`
+folder as a **fact waiting for a time**. No app shows it until someone places it.
+
+**Placing a fact** (giving it a time) is a great first contribution if you have the film:
+
+- **No git:** open [Give a fact its time](../../issues/new?template=place.yml), name the fact, and give the time and
+  the subtitle line in your copy.
+- **With git and the subtitles:** `python tools/place.py tracks/movies/tt0111161 --subs your-copy.srt` suggests the
+  lines that fit each fact best; pick one. Your copy doesn't need to be the one the title's notes were timed on: the
+  times are converted using the notes already there. Then open a pull request.
+
+`python tools/place.py tracks/movies/tt0111161` lists the facts waiting for a time.
+
 ### What makes a good note
 
 - **Proof.** A link to the exact version of the page you read (on Wikipedia: Tools › Permanent link) and the sentence
@@ -68,7 +86,8 @@ The proof stays in the original language. Apps that ask for `es` get every note 
 
 ## For maintainers: review and rank
 
-- **Review.** `python tools/review.py tracks/movies/tt0111161` shows each unreviewed note with its proof. Open the link,
+- **Review.** `python tools/review.py tracks/movies/tt0111161` shows each unreviewed note, and each fact waiting for
+  a time, with its proof. Open the link,
   find the sentence, answer `y` if it supports everything the note says. That sets `"reviewed": true`.
 - **Rank.** `python tools/review.py tracks/movies/tt0111161 --rank` lists the reviewed notes, numbered, and asks
   for the master: type the numbers best first (e.g. `4 1 7`). That's saved as `official` in the title's
@@ -91,7 +110,9 @@ The proof stays in the original language. Apps that ask for `es` get every note 
   the bot leaves the branch to you.
 - With more titles than GitHub allows requests for in an hour (about 450), the votes are refreshed a few hundred
   titles per run, in turn; the counts already published stay until a title's turn comes.
-- Notes not in the master still reach anyone who chooses "everything".
+- Notes not in the master still reach anyone who chooses "everything". Facts waiting for a time reach no one: a
+  fact can be reviewed (its proof checked) but can't go in the master until it's placed. When reviewing a placing
+  pull request, check the moment fits the fact.
 
 ## The checks
 

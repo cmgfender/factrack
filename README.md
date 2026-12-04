@@ -203,6 +203,9 @@ One note is one small file, so adding one never conflicts with anyone else's.
 - **No git:** [Add a trivia note](../../issues/new?template=note.yml). Fill in the form; a bot checks it and opens the pull request for you.
 - **From factrack-server:** every note on a title's page has a **Share** button that opens that form already filled in, and **Share my notes** sends all of yours at once through the [Add several notes](../../issues/new?template=notes.yml) form.
 - **With git:** `python tools/new_note.py tt0111161 --at 25:40 --line "..." --text "..." --source "..." --url "..." --quote "..."`, then open a pull request.
+- **Don't know when it happens?** Send it anyway: leave the time and line empty and say where it happens. It waits
+  as a *fact* until someone places it ([Give a fact its time](../../issues/new?template=place.yml), or
+  `python tools/place.py tracks/movies/tt0111161 --subs your-copy.srt`). No app shows it until then.
 
 Every note needs proof: a link to the exact page version and the sentence that supports it, copied word for word.
 Maintainers check the proof (`python tools/review.py tracks/movies/tt0111161` walks through it) and rank the best
@@ -214,11 +217,11 @@ notes into the title's official master. More in [CONTRIBUTING.md](CONTRIBUTING.m
 | --- | --- |
 | [SPEC.md](SPEC.md) | The standard: files, and the exact rules for picking, fitting, merging, rendering and serving notes, with conformance classes |
 | [`tests/vectors/`](tests/vectors/) | The conformance tests: any implementation in any language must reproduce them exactly ([how](tests/vectors/README.md)) |
-| [`schema/`](schema/) | JSON Schemas for a note, a title, a bundle, a ready-to-play track and an index |
+| [`schema/`](schema/) | JSON Schemas for a note, a title, a bundle, a ready-to-play track, an index and a fact waiting for a time |
 | [GOVERNANCE.md](GOVERNANCE.md) | How the format changes without breaking existing apps |
-| [`tracks/`](tracks/) | The community's notes: `tracks/movies/{imdb}/title.json` and `notes/*.json` |
+| [`tracks/`](tracks/) | The community's notes: `tracks/movies/{imdb}/title.json`, `notes/*.json`, and `facts/*.json` waiting for a time |
 | [`sdk/`](sdk/) | JavaScript, Dart and Python libraries |
-| [`tools/`](tools/) | `validate.py`, `new_note.py`, `review.py`, `build.py`, `to_srt.py` |
+| [`tools/`](tools/) | `validate.py`, `new_note.py`, `place.py`, `review.py`, `build.py`, `to_srt.py` |
 
 ## Licenses
 
