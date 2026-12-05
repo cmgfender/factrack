@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "few-knights",
+  "start_ms": 8792240,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "We have no knights. Truly.",
+    "cue_start_ms": 8792240,
+    "near": [
+      {
+        "text": "My lord. My lord.",
+        "cue_start_ms": 8785800
+      },
+      {
+        "text": "How are we to defend Jerusalem without knights?",
+        "cue_start_ms": 8787920
+      },
+      {
+        "text": "What is your condition? I'm servant to the patriarch.",
+        "cue_start_ms": 8805400
+      },
+      {
+        "text": "He's, uh, one of my servants. Ls he?",
+        "cue_start_ms": 8809080
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "True: there were fewer than 14 knights in the whole city when the defense was organized.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Siege of Jerusalem (1187)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384264893",
+      "quote": "There were fewer than fourteen knights in the whole city, so he created sixty new knights from the ranks of the squires (knights in training) and burgesses.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

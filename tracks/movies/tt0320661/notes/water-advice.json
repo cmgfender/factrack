@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "water-advice",
+  "start_ms": 7972680,
+  "duration_ms": 8600,
+  "anchor": {
+    "text": "No. If you must have war, this army cannot move away from water.",
+    "cue_start_ms": 7972680,
+    "near": [
+      {
+        "text": "We march at once.",
+        "cue_start_ms": 7966960
+      },
+      {
+        "text": "- What say this council? - Aye!",
+        "cue_start_ms": 7968760
+      },
+      {
+        "text": "You have a chance to hold the city.",
+        "cue_start_ms": 7980080
+      },
+      {
+        "text": "But if you move out against saladin...",
+        "cue_start_ms": 7983120
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "In reality it was Raymond who urged Guy not to fight Saladin. The Templar master Gerard argued for attack, and Guy took his advice.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Battle of Hattin",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389436147",
+      "quote": "Raymond argued that Guy should not engage Saladin in battle",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Battle of Hattin",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389436147",
+      "quote": "Gerard de Ridefort however advised Guy to advance against Saladin, and Guy took his advice.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

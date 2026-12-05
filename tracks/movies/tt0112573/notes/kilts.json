@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "kilts",
+  "start_ms": 1400816,
+  "duration_ms": 9800,
+  "anchor": {
+    "text": "The English won't let us train with weapons,",
+    "cue_start_ms": 1400816,
+    "near": [
+      {
+        "text": "You win.",
+        "cue_start_ms": 1395144
+      },
+      {
+        "text": "Call it a test of soldiery, then.",
+        "cue_start_ms": 1398397
+      },
+      {
+        "text": "so we train with stones.",
+        "cue_start_ms": 1403319
+      },
+      {
+        "text": "The test of a soldier is not in his arm. It's here.",
+        "cue_start_ms": 1404820
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Those kilts are centuries early: the belted plaid only arrived in the 16th century, and in Wallace's day no Scots wore belted plaids, let alone kilts.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Braveheart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+      "quote": "beginning with the wearing of belted plaid (feileadh mór léine), which was not introduced until the 16th century, by Wallace and his men. In that period \"no Scots [...] wore belted plaids (let alone kilts of any kind).\"",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

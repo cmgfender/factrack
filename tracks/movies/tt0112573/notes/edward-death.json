@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "edward-death",
+  "start_ms": 10030020,
+  "duration_ms": 6100,
+  "anchor": {
+    "text": "After the beheading,",
+    "cue_start_ms": 10030020,
+    "near": [
+      {
+        "text": "William Wallace's body was torn to pieces.",
+        "cue_start_ms": 10032481
+      },
+      {
+        "text": "His head was set on London Bridge,",
+        "cue_start_ms": 10038612
+      },
+      {
+        "text": "his arms and legs sent to the four corners of Britain",
+        "cue_start_ms": 10043117
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "History disagrees with this ending: Edward I died almost two years after Wallace's execution.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Braveheart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+      "quote": "Furthermore, Edward died almost two years after Wallace's execution, not on the same day.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

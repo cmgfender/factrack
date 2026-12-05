@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "real-lord",
+  "start_ms": 2747880,
+  "duration_ms": 7800,
+  "anchor": {
+    "text": "I am the new one.",
+    "cue_start_ms": 2747880,
+    "near": [
+      {
+        "text": "Fight me fairly!",
+        "cue_start_ms": 2726600
+      },
+      {
+        "text": "Why? Why should he? And I am the baron of lbelin.",
+        "cue_start_ms": 2729120
+      },
+      {
+        "text": "He says the baron of lbelin is old. He knew him at Damascus.",
+        "cue_start_ms": 2741680
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real Balian was no newcomer: a crusader noble of the Kingdom of Jerusalem, he was Lord of Ibelin from 1170 to 1193.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Balian of Ibelin",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386539157",
+      "quote": "He was Lord of Ibelin from 1170 to 1193.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Balian of Ibelin",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386539157",
+      "quote": "Balian of Ibelin (French: Balian d'Ibelin; c. 1143–1193), also known as Barisan the Younger, was a crusader noble of the Kingdom of Jerusalem in the 12th century.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
