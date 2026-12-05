@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python"
 import factrack_client as fk  # noqa: E402
 
 DRIFT_MS = 1500  # lines this close to a run's shift belong to the run (releases drift a second or two)
-MIN_RUN = 4  # fewer matched lines than this at one shift is noise, not a scene
+MIN_RUN = 2  # a line found alone at its shift may be a wrong match, not a scene
 EDGE_MS = 2000  # a range reaches this far before its first line and after its last
 
 
@@ -51,19 +51,47 @@ def cut_map(ref: list[dict], other: list[dict]) -> tuple[list[list[int]], dict]:
         else:
             runs.append([line])
     runs = [r for r in runs if len(r) >= MIN_RUN]
-    ranges: list[list[int]] = []
-    for r in runs:
-        shift = int(statistics.median(x[2] for x in r))
-        a = max(0, r[0][0] - EDGE_MS, -shift)
-        b = r[-1][1] + EDGE_MS
-        if ranges and a < ranges[-1][1]:  # runs at different shifts that meet: split between their lines
-            mid = (ranges[-1][1] - EDGE_MS + r[0][0]) // 2
-            ranges[-1][1] = max(ranges[-1][0] + 1, mid)
-            a = max(a, ranges[-1][1])
-        ranges.append([a, b, shift])
+    ranges: list[list[int]] = [[r[0][0], r[-1][1], int(statistics.median(x[2] for x in r))] for r in runs]
+    # Lines of the reference the other cut doesn't say: where it lost footage, most likely.
+    missing = [(c["start_ms"], c["end_ms"]) for i, c in enumerate(ref)
+               if f"c{i}" not in at and len(fk.normalize(c["text"])) >= 2]
+    # Between two runs lie lines the other cut doesn't say, or none (a battle, music). The change of shift says how
+    # long a stretch the other cut lost there; leave out the stretch of that length that holds the most missing
+    # lines (the middle one, when none do), and keep the rest. Before the first run the other cut starts at 0 with
+    # nothing lost, and an opening with no missing lines (an overture, logos) is left out from its start.
+    if ranges and ranges[0][2] < 0:
+        ranges.insert(0, [0, 0, 0])
+        opening = True
+    else:
+        opening = False
+    for k, (prev, nxt) in enumerate(zip(ranges, ranges[1:])):
+        lo, hi = prev[1], nxt[0]
+        if hi <= lo:  # runs whose lines overlap: meet where the next one starts
+            prev[1] = hi
+            continue
+        lost = prev[2] - nxt[2] if abs(prev[2] - nxt[2]) > DRIFT_MS else 0
+        if lost <= 0:
+            cut_at = (lo + hi) // 2, (lo + hi) // 2
+        elif lost >= hi - lo:
+            cut_at = min(lo + EDGE_MS, (lo + hi) // 2), max(hi - EDGE_MS, (lo + hi) // 2)
+        else:
+            inside = [m for m in missing if lo <= m[0] and m[1] <= hi]
+            starts = {lo, hi - lost, (lo + hi - lost) // 2}
+            starts |= {min(max(lo, m[0] - 500), hi - lost) for m in inside}
+            starts |= {min(max(lo, m[1] + 500 - lost), hi - lost) for m in inside}
+            mid = lo if opening and k == 0 else (lo + hi - lost) // 2
+            x = max(starts, key=lambda x: (sum(x <= m[0] and m[1] <= x + lost for m in inside), -abs(x - mid)))
+            cut_at = x, x + lost
+        prev[1], nxt[0] = cut_at
+    if opening:
+        ranges.pop(0)
+    elif ranges:
+        ranges[0][0] = 0  # the other cut loses nothing before its first line: it starts with the reference
+    for r in ranges:
+        r[0] = max(0, r[0], -r[2])
+    ranges = [r for r in ranges if r[1] > r[0]]
     if ranges:
-        ranges[0][0] = max(0, -ranges[0][2])  # opening titles: from the start of the film
-        ranges[-1][1] = max(ranges[-1][1], ref[-1]["end_ms"] + EDGE_MS)  # and to the end
+        ranges[-1][1] = max(ranges[-1][1], ref[-1]["end_ms"] + EDGE_MS)  # to the end of the film
     kept = sum(b - a for a, b, _ in ranges)
     return ranges, {"lines": len(notes), "found": len(at), "ranges": len(ranges), "kept_ms": kept,
                     "speed": stats["speed"],
@@ -84,9 +112,9 @@ def main() -> None:
     print(json.dumps(entry))
     print(f"{rep['found']} of {rep['lines']} reference lines found; {rep['ranges']} ranges covering "
           f"{fk.fmt(rep['kept_ms'])[:8]} of the reference", file=sys.stderr)
-    if rep["ranges"] > 40:
-        print("warning: that many ranges usually means the other cut runs at another speed (PAL): use a copy at the"
-              " reference's speed", file=sys.stderr)
+    if rep["speed"] != 1.0:
+        print("warning: the other cut runs at another speed (PAL), so its map drifts: use a copy at the reference's"
+              " speed", file=sys.stderr)
     if not a.title:
         return
     p = Path(a.title) / "title.json"

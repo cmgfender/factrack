@@ -52,3 +52,19 @@ def test_validate_catches_bad_maps():
     assert any("after that cut's runtime" in p for p in got)
     assert validate.edition_problems({"reference": {}, "editions": [{"edition": "X", "runtime_ms": 1, "map": [[0, 1, 0]]}]}) \
         == ["a title with editions should name its own cut in reference.edition"]
+
+
+def test_cut_lands_on_the_missing_lines_not_the_silence_before_them():
+    # 200 s with no dialogue (a battle), then a 60 s scene the other cut doesn't have, then dialogue again.
+    ref = [c for i, c in enumerate(lines(300)) if not 100 <= i < 120]
+    other = []
+    for c in ref:
+        i = (c["start_ms"] - 2000) // 10000
+        if 120 <= i < 126:
+            continue
+        gone = 60000 if i >= 126 else 0
+        other.append(dict(c, start_ms=c["start_ms"] - gone, end_ms=c["end_ms"] - gone))
+    ranges, _ = cut_map.cut_map(ref, other)
+    assert [r[2] for r in ranges] == [0, -60000]
+    assert 119 * 10000 + 5000 <= ranges[0][1] <= 120 * 10000 + 2000  # the silence stays, at its own time
+    assert 125 * 10000 + 5000 <= ranges[1][0] <= 126 * 10000 + 2000
