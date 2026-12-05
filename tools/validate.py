@@ -20,7 +20,7 @@ from pathlib import Path
 import jsonschema
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
-from factrack_client import columns  # noqa: E402
+from factrack_client import columns, cut_key  # noqa: E402
 
 SCHEMAS = Path(__file__).resolve().parent.parent / "schema"
 KINDS = {
@@ -180,6 +180,38 @@ def expected_dir(title: dict) -> str | None:
     return f"tv/{key}/s{ep['season']:02}e{ep['episode']:02}" if ep else f"movies/{key}"
 
 
+
+def edition_problems(title: dict) -> list[str]:
+    """Rules for `editions` (SPEC 3.1) that the schema can't express."""
+    out = []
+    ref = title.get("reference") or {}
+    eds = title.get("editions")
+    if not isinstance(eds, list):
+        return out
+    if eds and not ref.get("edition"):
+        out.append("a title with editions should name its own cut in reference.edition")
+    keys = [cut_key(ref.get("edition"))]
+    for k, e in enumerate(eds):
+        if not isinstance(e, dict) or not isinstance(e.get("map"), list):
+            continue
+        name = e.get("edition")
+        if cut_key(name) in keys:
+            out.append(f"editions[{k}] ({name}): another cut has the same name")
+        keys.append(cut_key(name))
+        end = 0
+        for r in e["map"]:
+            if not (isinstance(r, list) and len(r) == 3 and all(isinstance(x, int) for x in r)):
+                break
+            a, b, s = r
+            if a < end or b <= a:
+                out.append(f"editions[{k}] ({name}): ranges must be sorted and not overlap ({r})")
+            elif a + s < 0:
+                out.append(f"editions[{k}] ({name}): range {r} would start before 0")
+            elif isinstance(e.get("runtime_ms"), int) and a + s > e["runtime_ms"]:
+                out.append(f"editions[{k}] ({name}): range {r} starts after that cut's runtime")
+            end = max(end, b)
+    return out
+
 def check_title_dir(d: Path) -> list[str]:
     """A title folder: title.json plus notes/{id}.json."""
     problems = []
@@ -199,6 +231,7 @@ def check_title_dir(d: Path) -> list[str]:
             problems.append(f"folder should be tracks/{exp} (it's tracks/{rel})")
     notes = {}
     runtime = (title.get("reference") or {}).get("runtime_ms")
+    problems += [f"title.json: {p}" for p in edition_problems(title)]
     for p in sorted((d / "notes").glob("*.json")):
         try:
             n = json.loads(p.read_text(encoding="utf-8"))

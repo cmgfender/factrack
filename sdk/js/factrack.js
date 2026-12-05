@@ -44,7 +44,7 @@ export const SETS = ["official", "all"];
 // Where notes come from. community: the shared repository. server: your own factrack-server only.
 // both: your server, which adds the community notes fitted to its copy; the community if the server has none.
 export const SOURCES = ["community", "server", "both"];
-const TITLE_FIELDS = ["title", "ids", "episode", "reference", "license"];
+const TITLE_FIELDS = ["title", "ids", "episode", "reference", "editions", "license"];
 // Strings compare by Unicode code point (SPEC 2), which isn't what < does for characters beyond U+FFFF.
 function cmpStr(a, b) {
   if (a === b) return 0;
@@ -249,7 +249,7 @@ export async function fetchBundle(imdb, { season, episode, base = DIST, source =
  *  title's bundle and picks here, because the ready-made files hold every kind of note.
  *  Pass `cues` (this copy's dialogue, from parseSrt) to get it already fitted to this copy, from any source: the
  *  same as calling sync on the result. Call sync yourself instead when you want its stats. */
-export async function fetchTrack(imdb, { season, episode, set = "official", level = "medium", lang = "en", categories = [], spoilers = true, base = DIST, source = "community", server, extra, cues, fetch } = {}) {
+export async function fetchTrack(imdb, { season, episode, set = "official", level = "medium", lang = "en", categories = [], spoilers = true, base = DIST, source = "community", server, extra, cues, edition, durationMs, fetch } = {}) {
   const path = titlePath(imdb, { season, episode });
   categories = [...(categories || [])];
   expandCategories(categories);  // an unknown name is an error here, whatever the source (SPEC 3.3)
@@ -257,7 +257,9 @@ export async function fetchTrack(imdb, { season, episode, set = "official", leve
   if (categories.length || spoilers === false) Object.assign(pick, { categories, spoilers: spoilers !== false });
   const track = await fromSource(source, server, `${path}?set=${set}&level=${level}&lang=${lang}${pickQuery(categories, spoilers !== false)}`,
     () => community(path, `${set}-${level}.${lang}.json`, base, extra, cues, pick, fetch), fetch);
-  return track !== null && cues && cues.length ? sync(track, cues).track : track;
+  if (track !== null && cues && cues.length) return sync(track, cues).track;
+  if (track !== null && (edition || durationMs)) return toCut(track, { edition, durationMs }).track;
+  return track;
 }
 
 // ------------------------------------------------------------ picking notes
@@ -383,6 +385,7 @@ export function similar(a, b) {
 
 // ------------------------------------------------------------ fitting to a copy
 
+const ANYWHERE_MIN_WORDS = 3;  // a line looked for in the whole copy needs this many words
 const AGREE_MS = 1500, WINDOW_MS = 15 * 60000, JOIN_GAP_MS = 1500, WRONG_LINE_MS = 10000;
 const WRONG_RATIO = 4;     // a match this many times further from both neighbours than they are from each other is wrong
 const NEAR_MIN_WORDS = 2;  // a one-word near line ("No!") is said all through a film: never tried
@@ -397,12 +400,15 @@ function candidates(cues) {
   return [singles, pairs];
 }
 
-// Where this copy says `text` within 15 minutes of `expected`: [start] for exactly one place, [] for none or
-// several (a repeated line like "Zihuatanejo." can't pin a moment). Single cues first, then joined pairs.
+// Where this copy says `text` within 15 minutes of `expected` (anywhere when null): [start] for exactly one place,
+// null for several (a repeated line like "Zihuatanejo." can't pin a moment), [] for none. Single cues first, then
+// joined pairs.
 function match(text, expected, groups) {
   for (const group of groups) {
     const hits = new Set();
-    for (const [start, line] of group) if (Math.abs(start - expected) <= WINDOW_MS && similar(text, line)) hits.add(start);
+    for (const [start, line] of group) {
+      if ((expected === null || Math.abs(start - expected) <= WINDOW_MS) && similar(text, line)) hits.add(start);
+    }
     if (hits.size === 1) return [...hits];  // found once: a match
     if (hits.size) return null;             // found several times: ambiguous
   }
@@ -436,21 +442,31 @@ export function sync(track, cues) {
   const found = new Map();
   const absent = new Set();  // notes with near lines, none of which this copy has: their scene was cut
   const byNear = new Set();  // notes matched by one of their near lines rather than their anchor
+  let last = 0;  // the latest match's offset (copy time minus reference time), in note order
   notes.forEach((n, i) => {
-    const lines = anchors(n);
+    const lines = anchors(n);  // the anchor line, then the lines around it
     const hasAnchor = typeof obj(n.anchor).text === "string" && obj(n.anchor).text !== "";
+    // Look where the reference has each line; if none is there, where the copy has been running so far; then
+    // anywhere in the copy, for lines of 3 words or more. A copy that has lost more than the search window (a
+    // theatrical cut of a long director's cut) still finds its lines.
     let none = 0;
-    for (let j = 0; j < lines.length; j++) {
-      const [text, refMs] = lines[j];
-      const at = match(text, refMs, groups);
-      if (at && at.length) {
-        found.set(i, [refMs, at[0]]);
-        if (j > 0 || !hasAnchor) byNear.add(i);
-        break;
+    for (const shift of last ? [0, last, null] : [0, null]) {
+      none = 0;
+      for (let j = 0; j < lines.length; j++) {
+        const [text, refMs] = lines[j];
+        if (shift === null && normalize(text).length < ANYWHERE_MIN_WORDS) { none++; continue; }
+        const at = match(text, shift === null ? null : refMs + shift, groups);
+        if (at && at.length) {
+          found.set(i, [refMs, at[0]]);
+          last = at[0] - refMs;
+          if (j > 0 || !hasAnchor) byNear.add(i);
+          break;
+        }
+        if (at) none++;
       }
-      if (at) none++;
+      if (found.has(i) || none !== lines.length) break;
     }
-    if (lines.length > 1 && none === lines.length) absent.add(i);
+    if (lines.length > 1 && !found.has(i) && none === lines.length) absent.add(i);
   });
   const idx = [...found.keys()].sort((a, b) => a - b);
   let speed = 1.0;
@@ -513,9 +529,99 @@ export function sync(track, cues) {
     kept.push(n);
   });
   out.notes = kept;
-  if (cues.length) out.reference = Object.assign({}, obj(out.reference), { runtime_ms: cues[cues.length - 1].end_ms });
+  if (cues.length) {
+    out.reference = Object.assign({}, obj(out.reference), { runtime_ms: cues[cues.length - 1].end_ms });
+    delete out.editions;  // its maps start from the reference's clock, which these times no longer are on
+  }
   const stats = { notes: kept.length, anchored: offsets.size, hidden, speed: Math.round(speed * 10000) / 10000 };
   return { track: out, stats };
+}
+
+// ------------------------------------------------------------ other cuts, without dialogue (SPEC 6.7)
+
+export const CUT_SLACK_BEFORE_MS = 900000;  // a copy runs up to 15 minutes past its last line (end credits)
+export const CUT_SLACK_AFTER_MS = 60000;    // and never ends much before it
+const CUT_FILLER = new Set(["cut", "edition", "version", "the", "s"]);
+
+/** The words that name a cut: "Director's Cut", "Directors cut" and "director" all give {"director"}. */
+export function cutKey(name) {
+  const out = new Set();
+  if (typeof name !== "string") return out;
+  for (let w of normalize(name)) {
+    if ([...w].length > 3 && w.endsWith("s")) w = w.slice(0, -1);
+    if (!CUT_FILLER.has(w)) out.add(w);
+  }
+  return out;
+}
+
+const subset = (a, b) => [...a].every(x => b.has(x));
+
+function cutMapOk(m) {
+  if (!Array.isArray(m) || !m.length) return false;
+  let end = 0;
+  for (const r of m) {
+    if (!Array.isArray(r) || r.length !== 3 || !isInt(r[0], 0) || !isInt(r[1], 0) || !isInt(r[2], -(2 ** 53))) return false;
+    const [a, b, s] = r;
+    if (a < end || b <= a || a + s < 0) return false;
+    end = b;
+  }
+  return true;
+}
+
+/** The cuts a track's notes can be moved to without dialogue: the reference first (map null), then each
+ *  well-formed entry of `editions` (SPEC 3.1), as {edition, runtime_ms, map}. */
+export function cuts(track) {
+  const ref = obj(obj(track).reference);
+  const out = [{ edition: typeof ref.edition === "string" ? ref.edition : null,
+    runtime_ms: isInt(ref.runtime_ms, 1) ? ref.runtime_ms : null, map: null }];
+  for (const e of Array.isArray(obj(track).editions) ? track.editions : []) {
+    if (e && typeof e === "object" && !Array.isArray(e) && typeof e.edition === "string" && e.edition !== ""
+      && isInt(e.runtime_ms, 1) && cutMapOk(e.map)) out.push({ edition: e.edition, runtime_ms: e.runtime_ms, map: e.map });
+  }
+  return out;
+}
+
+/** Which cut a copy is (SPEC 6.7), from its edition name (e.g. Plex's "Director's Cut") or else its running time,
+ *  or null when neither tells it apart. */
+export function pickCut(track, { edition, durationMs } = {}) {
+  const found = cuts(track);
+  const key = cutKey(edition);
+  if (key.size) {
+    const hits = found.filter(c => { const k = cutKey(c.edition); return k.size && (subset(k, key) || subset(key, k)); });
+    if (hits.length === 1) return hits[0];
+  }
+  if (isInt(durationMs, 1)) {
+    const hits = found.filter(c => c.runtime_ms !== null && durationMs - CUT_SLACK_BEFORE_MS <= c.runtime_ms
+      && c.runtime_ms <= durationMs + CUT_SLACK_AFTER_MS);
+    if (hits.length === 1) return hits[0];
+  }
+  return null;
+}
+
+/** Move a track to the cut being played when there's no dialogue to fit with (SPEC 6.7). Returns { track, stats }:
+ *  stats is SPEC 6.4's report plus `edition`, the cut's name (null when no other cut was chosen, and the track is
+ *  returned as it is). Notes in scenes that cut doesn't have are hidden. */
+export function toCut(track, { edition, durationMs } = {}) {
+  const out = clone(track);
+  const cut = pickCut(track, { edition, durationMs });
+  if (!cut || !cut.map) {
+    const n = (Array.isArray(out.notes) ? out.notes : []).filter(usable).length;
+    return { track: out, stats: { notes: n, anchored: 0, hidden: [], speed: 1, edition: cut ? cut.edition : null } };
+  }
+  const notes = (Array.isArray(out.notes) ? out.notes : []).filter(usable).sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
+  const kept = [], hidden = [];
+  for (const n of notes) {
+    const r = cut.map.find(([a, b]) => a <= n.start_ms && n.start_ms < b);
+    if (!r) { hidden.push(n.id); continue; }
+    n.start_ms += r[2];
+    n.sync = { method: "edition" };
+    kept.push(n);
+  }
+  kept.sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
+  out.notes = kept;
+  out.reference = { runtime_ms: cut.runtime_ms, edition: cut.edition };
+  delete out.editions;
+  return { track: out, stats: { notes: kept.length, anchored: 0, hidden, speed: 1, edition: cut.edition } };
 }
 
 // ------------------------------------------------------------ subtitles in and out
@@ -580,7 +686,7 @@ export function mergeAll(bundles, cues) {
     return merged;
   }
   let merged = {};
-  for (const [k, v] of Object.entries(bundles[0])) if (!["notes", "official", "rejected"].includes(k)) merged[k] = clone(v);
+  for (const [k, v] of Object.entries(bundles[0])) if (!["notes", "official", "rejected", "editions"].includes(k)) merged[k] = clone(v);
   Object.assign(merged, { notes: [], official: [], reference: { ...obj(bundles[0].reference), runtime_ms: cues[cues.length - 1].end_ms } });
   for (const b of bundles) merged = mergeBundles(merged, b, cues);
   return merged.notes.length ? merged : clone(bundles[0]);
@@ -821,8 +927,9 @@ export class NoteTimeline {
  *  fitted notes up to the end of the dialogue received (later ones wait for theirs), or with no dialogue yet the
  *  track as fetched (`fitted` is false). `stats` is the last fit's report (SPEC 6.4). */
 export class Session {
-  constructor(track, { tsZero = TS_ZERO, refetch = null } = {}) {
+  constructor(track, { tsZero = TS_ZERO, refetch = null, edition = null, durationMs = null } = {}) {
     this.unfitted = track;
+    this.edition = edition; this.durationMs = durationMs;  // the copy's cut, used until dialogue arrives
     this.tsZero = tsZero;
     this._refetch = refetch;
     this.cues = [];
@@ -860,7 +967,9 @@ export class Session {
 
   _fit() {
     if (this.unfitted === null || this.unfitted === undefined || !this.cues.length) {
-      this.track = this.unfitted == null ? null : structuredClone(this.unfitted);
+      let shown = this.unfitted == null ? null : this.unfitted;
+      if (shown !== null && (this.edition || this.durationMs)) shown = toCut(shown, { edition: this.edition, durationMs: this.durationMs }).track;
+      this.track = shown === null ? null : structuredClone(shown);
       this.fitted = false;
       this.stats = null;
       return;
@@ -873,11 +982,12 @@ export class Session {
 }
 
 /** Fetch the track for what's playing (options as for fetchTrack: source, server, set, level, lang, categories,
- *  spoilers, base, extra, fetch) and return a Session to feed this copy's dialogue to. */
-export async function openSession(imdb, { tsZero = TS_ZERO, ...options } = {}) {
+ *  spoilers, base, extra, fetch, and the copy's edition or durationMs) and return a Session to feed this copy's
+ *  dialogue to. */
+export async function openSession(imdb, { tsZero = TS_ZERO, edition = null, durationMs = null, ...options } = {}) {
   delete options.cues;
   const refetch = async change => { Object.assign(options, change); return fetchTrack(imdb, options); };
-  return new Session(await refetch({}), { tsZero, refetch });
+  return new Session(await refetch({}), { tsZero, refetch, edition, durationMs });
 }
 
 // ---------- Identifying a video file (SPEC Appendix D) ----------

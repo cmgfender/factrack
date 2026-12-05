@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { compileTrack, parseSrt, sync, Session, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt, toVtt, identify, hashParts, HASH_CHUNK } from "../factrack.js";
+import { compileTrack, parseSrt, sync, toCut, Session, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt, toVtt, identify, hashParts, HASH_CHUNK } from "../factrack.js";
 
 const VEC = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "tests", "vectors");
 const files = (sub, ext) => readdirSync(join(VEC, sub)).filter(f => f.endsWith(ext)).sort().map(f => join(VEC, sub, f));
@@ -37,8 +37,8 @@ for (const f of files("sync", ".json")) {
 
 for (const f of files("session", ".json")) {
   test(`session ${f.split("/").pop()}`, () => {
-    const { track, ts_zero, feeds, expected } = json(f);
-    const s = new Session(track, { tsZero: ts_zero });
+    const { track, ts_zero, feeds, expected, edition, duration_ms } = json(f);
+    const s = new Session(track, { tsZero: ts_zero, edition: edition ?? null, durationMs: duration_ms ?? null });
     const states = [{ track: s.track, fitted: s.fitted, stats: s.stats }];
     for (const feed of feeds) { s.addSubtitles(feed); states.push({ track: s.track, fitted: s.fitted, stats: s.stats }); }
     assert.deepEqual(states, expected);
@@ -90,5 +90,11 @@ test("the OpenSubtitles hash matches the reference", () => {
     const data = Uint8Array.from({ length: c.size }, (_, i) => (i * 31 + 7) & 255);
     const n = Math.min(HASH_CHUNK, c.size);
     assert.equal(hashParts(c.size, data.subarray(0, n), data.subarray(c.size - n)), c.expected, String(c.size));
+  }
+});
+
+test("moving to another cut without dialogue (SPEC 6.7)", () => {
+  for (const c of json(join(VEC, "cut.json"))) {
+    assert.deepEqual(toCut(c.track, { edition: c.edition, durationMs: c.duration_ms }), c.expected, c.name);
   }
 });

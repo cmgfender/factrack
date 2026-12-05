@@ -177,7 +177,12 @@ def test_category_vectors():
     odd = [c for c in cases if any(n.get("id") == "n" for n in c["bundle"]["notes"])]  # the untrusted-category cases
     got = {tuple(c["args"]["categories"]): [n["id"] for n in c["expected"]["notes"]] for c in odd}
     assert got == {("other",): ["u", "z", "n", "l"], ("music",): ["m"]}  # a non-string category counts as "other"
-    cases = [c for c in cases if "spoilers" not in c["args"] and c not in odd]
+    clash = [c for c in cases if c["bundle"]["notes"][0]["id"] == "x"]  # turning a kind off frees its moments
+    got = {(c["args"]["level"], tuple(c["args"]["categories"])): [n["id"] for n in c["expected"]["notes"]] for c in clash}
+    no_goofs = ("trivia", "details", "other")
+    assert got == {("medium", ()): ["x"], ("medium", no_goofs): ["y"], ("heavy", ()): ["x", "z"],
+                   ("heavy", no_goofs): ["y", "z"], ("heavy", ("goofs",)): ["x"]}
+    cases = [c for c in cases if "spoilers" not in c["args"] and c not in odd and c not in clash]
     ids = {(tuple(c["args"]["categories"]), c["args"]["set"]): [n["id"] for n in c["expected"]["notes"]] for c in cases}
     assert ids[(("goofs",), "all")] == ["c", "g"] and ids[(("goofs",), "official")] == ["c"]
     assert ids[(("other",), "official")] == ["u"]  # a note without a category counts as other
@@ -223,7 +228,7 @@ def test_vector_renders_webvtt_exactly(vec):
 @pytest.mark.parametrize("vec", sorted((VEC / "session").glob("*.json")), ids=lambda p: p.stem)
 def test_session_vectors(vec):
     v = json.loads(vec.read_text(encoding="utf-8"))
-    s = fk.Session(v["track"], v["ts_zero"])
+    s = fk.Session(v["track"], v["ts_zero"], None, v.get("edition"), v.get("duration_ms"))
     states = [{"track": s.track, "fitted": s.fitted, "stats": s.stats}]
     for feed in v["feeds"]:
         s.add_subtitles(feed)
@@ -252,3 +257,9 @@ def test_hash_vectors(tmp_path):
         f = tmp_path / "v.bin"
         f.write_bytes(data)
         assert fk.file_hash(f) == (case["expected"], case["size"])
+
+
+def test_cut_vectors():
+    for c in json.loads((VEC / "cut.json").read_text(encoding="utf-8")):
+        track, stats = fk.to_cut(c["track"], c["edition"], c["duration_ms"])
+        assert {"track": track, "stats": stats} == c["expected"], c["name"]

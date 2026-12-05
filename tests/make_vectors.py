@@ -59,6 +59,9 @@ COMPILE = {
         # Ids beyond the writer's pattern still sort by code point: U+FF61 before U+1F600 (UTF-16 order differs).
         note("z\U0001F600", 5000, text="Sorted second."), note("z\uFF61", 5000, text="Sorted first, so picked."),
     ], ["t1", "t2", "t1", 5, "t3"]), future_top_level=True),
+    # A title with another cut (SPEC 3.1): tracks carry `editions` so a player without dialogue can use it (6.7).
+    "04-editions": dict(bundle([note("a", 60), note("b", 400)], ["a", "b"]), editions=[
+        {"edition": "Theatrical Cut", "runtime_ms": 6000000, "map": [[0, 300000, 0], [1500000, 7200000, -1200000]]}]),
 }
 
 LINES = [(8, "Welcome to Gull Rock, Mr. Hale."), (35, "The last keeper left in a hurry."),
@@ -226,6 +229,14 @@ def option_cases():
             args = {"set": "official", "level": "heavy", "lang": "en", "categories": cats, "spoilers": spoilers}
             out.append({"bundle": b, "args": args,
                         "expected": fk.compile_track(b, "official", "heavy", "en", cats, spoilers=spoilers)})
+    # Turning a kind off frees its moments: the goof x wins its moment over the location note y (they overlap) and
+    # keeps the production note z out at Medium spacing; with goofs off, y takes its place and z follows at Heavy.
+    clash = bundle([note("x", 1000, category="continuity"), note("y", 1004, category="location"),
+                    note("z", 1100, category="production")], ["x", "y", "z"])
+    for level, cats in (("medium", []), ("medium", ["trivia", "details", "other"]), ("heavy", []),
+                        ("heavy", ["trivia", "details", "other"]), ("heavy", ["goofs"])):
+        args = {"set": "official", "level": level, "lang": "en", "categories": cats}
+        out.append({"bundle": clash, "args": args, "expected": fk.compile_track(clash, "official", level, "en", cats)})
     # Untrusted: a category that isn't a string counts as absent (SPEC 4), so it is "other" like u and z.
     odd = bundle(notes + [note("n", 3800, category=3), note("l", 4400, category=["music"])], ["c", "p", "m", "e", "u"])
     for cats in (["other"], ["music"]):
@@ -386,15 +397,18 @@ def session_cases():
         "01-plex-hls-segments": (ref_track(), vtt_segments(copy, 180000, plex)),
         "02-timestamp-map-per-segment": (ref_track(), vtt_segments(copy, 180000, local)),
         "03-whole-file-last-scene-cut": (ref_track(), [srt(copy_lines(12000)[:10])]),
+        # The copy's cut is known (SPEC 6.7): shown moved to it until dialogue arrives, then fitted as usual.
+        "04-cut-until-dialogue": (cut_track(), [srt(copy_lines(5000)[:6])], {"edition": "Theatrical Cut"}),
     }
     out = {}
-    for name, (track, feeds) in cases.items():
-        session = fk.Session(track)
+    for name, (track, feeds, *rest) in cases.items():
+        cut = rest[0] if rest else {}
+        session = fk.Session(track, fk.TS_ZERO, None, cut.get("edition"), cut.get("duration_ms"))
         states = [{"track": session.track, "fitted": session.fitted, "stats": session.stats}]
         for f in feeds:
             session.add_subtitles(f)
             states.append({"track": session.track, "fitted": session.fitted, "stats": session.stats})
-        out[name] = {"track": track, "ts_zero": fk.TS_ZERO, "feeds": feeds, "expected": states}
+        out[name] = {"track": track, "ts_zero": fk.TS_ZERO, **cut, "feeds": feeds, "expected": states}
     return out
 
 
@@ -583,6 +597,79 @@ def quality_cases():
     return cases
 
 
+def long_cut_case():
+    """A theatrical cut 25 minutes shorter than the director's cut the notes were timed on (SPEC 6.3 step 1): once
+    the copy has lost more than the 15-minute search window, lines are looked for where the copy has been running,
+    then anywhere. Notes in the cut scenes are hidden; the rest land on their own lines."""
+    def word(k):  # made-up words, so no two lines share more than a word or two
+        out = ""
+        for _ in range(3):  # k written in syllables: every word is different
+            out += "bdfgklmnprstvz"[k % 14] + "aeiou"[(k // 14) % 5]
+            k //= 70
+        return out
+    lines = [(60 * k + 20, " ".join(word(k * 4 + j) for j in range(4)).capitalize() + ".") for k in range(70)]
+    cut = range(12, 37)  # minutes 12 to 36 are not in this copy
+    notes = []
+    for k in range(2, 70, 4):
+        t, text = lines[k]
+        near = [{"text": lines[j][1], "cue_start_ms": lines[j][0] * 1000} for j in (k - 1, k + 1) if 0 <= j < 70]
+        notes.append(note(f"m{k:02}", t, f"A note at minute {k}.", anchor={"text": text, "cue_start_ms": t * 1000,
+                                                                              "near": near}))
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=70 * 60000), "all", "heavy")
+    copy = [((t - (25 * 60 if k >= 37 else 0)) * 1000, (t - (25 * 60 if k >= 37 else 0)) * 1000 + 3000, text)
+            for k, (t, text) in enumerate(lines) if k not in cut]
+    return track, srt(copy)
+
+
+def cut_track(editions=None, edition="Director's Cut"):
+    """A track timed on a 3-hour director's cut, with a theatrical cut that drops 100-200 s and 400-450 s, and an
+    extended edition 5 minutes longer."""
+    track = ref_track()
+    track["reference"] = {"runtime_ms": 10800000, "edition": edition, "release": "Example Blu-ray"}
+    track["editions"] = editions if editions is not None else [
+        {"edition": "Theatrical Cut", "runtime_ms": 8640000,
+         "map": [[0, 100000, 5000], [200000, 400000, -95000], [450000, 530000, -145000]]},
+        {"edition": "Extended Edition", "runtime_ms": 11100000, "map": [[0, 300000, 0], [300000, 530000, 37000]]}]
+    track = {k: track[k] for k in ("format", "title", "ids", "episode", "reference", "editions", "license", "language",
+                                    "selection", "notes") if k in track}
+    return track
+
+
+def cut_cases():
+    """SPEC 6.7: a track moved to another cut by the copy's edition name or running time, without dialogue."""
+    bad = [  # entries a Reader skips: each breaks a rule of 3.1
+        {"edition": "", "runtime_ms": 8640000, "map": [[0, 100000, 0]]},
+        {"edition": "Overlapping Cut", "runtime_ms": 8640000, "map": [[0, 100000, 0], [50000, 200000, 0]]},
+        {"edition": "Backwards Cut", "runtime_ms": 8640000, "map": [[100000, 50000, 0]]},
+        {"edition": "Before Zero Cut", "runtime_ms": 8640000, "map": [[0, 100000, -1]]},
+        {"edition": "Empty Cut", "runtime_ms": 8640000, "map": []},
+        {"edition": "Text Cut", "runtime_ms": "368200", "map": [[0, 100000, 0]]},
+        {"edition": "Short Range Cut", "runtime_ms": 8640000, "map": [[0, 100000]]},
+        {"edition": "Real Cut", "runtime_ms": 8640000, "map": [[0, 100000, 5000], [200000, 530000, -95000]]},
+        "not an edition"]
+    runs = [
+        ("01-by-name", cut_track(), "Theatrical Cut", None),
+        ("02-name-written-differently", cut_track(), "THEATRICAL version", None),
+        ("03-reference-by-name", cut_track(), "Directors cut", 200000000),
+        ("04-by-running-time", cut_track(), None, 8640000 + 420000),
+        ("05-running-time-of-the-reference", cut_track(), None, 10800000 + 30000),
+        ("06-ambiguous-running-time", cut_track(), None, 11160000),
+        ("07-unknown-name-then-running-time", cut_track(), "Unrated", 8640000),
+        ("08-name-matching-two-cuts", cut_track(edition="Theatrical Director's Cut"), "Theatrical", 8640000 + 1000),
+        ("09-nothing-known", cut_track(), None, None),
+        ("10-no-editions", cut_track(editions=[]), "Theatrical Cut", 8640000),
+        ("11-untrusted-editions", cut_track(editions=bad), "Cut", 8640000),
+        ("12-name-superset", cut_track(), "The Theatrical Cut (Remastered)", None),
+    ]
+    out = []
+    for name, track, edition, duration in runs:
+        moved, stats = fk.to_cut(track, edition, duration)
+        out.append({"name": name, "track": track, "edition": edition, "duration_ms": duration,
+                    "expected": {"track": moved, "stats": stats}})
+        print(name, stats)
+    return out
+
+
 def main():
     vdir = ROOT / "tests" / "vectors"
     (vdir / "compile-categories.json").unlink(missing_ok=True)  # renamed: it holds every picking option now
@@ -604,6 +691,7 @@ def main():
             indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "quality.json").write_text(json.dumps(quality_cases(), ensure_ascii=False, separators=(",", ":")) + "\n",
                                        encoding="utf-8")
+    (vdir / "cut.json").write_text(json.dumps(cut_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "merge.json").write_text(json.dumps(merge_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "identify.json").write_text(json.dumps(identify_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "hash.json").write_text(json.dumps(hash_cases(), indent=2) + "\n", encoding="utf-8")
@@ -632,6 +720,8 @@ def main():
             indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(name, stats, [(n["id"], n["start_ms"], n["sync"]["method"]) for n in fitted["notes"]])
     for name, (track, dialogue) in {"05-repeated-line": repeat_case(), "06-uneven-drift": drift_case(),
+                                    "14-editions-left-out": (cut_track(), srt(copy_lines(5000))),
+                                    "15-long-cut": long_cut_case(),
                                     "08-japanese": japanese_case(), "09-webvtt-dialogue": webvtt_case(),
                                     **wrong_scene_cases()}.items():
         fitted, stats = fk.sync(track, fk.parse_srt(dialogue))

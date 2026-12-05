@@ -58,7 +58,7 @@ List<String> expandCategories(Iterable<String> names) {
   }
   return out.toList()..sort();
 }
-const _titleFields = ['title', 'ids', 'episode', 'reference', 'license'];
+const _titleFields = ['title', 'ids', 'episode', 'reference', 'editions', 'license'];
 
 typedef Json = Map<String, dynamic>;
 
@@ -310,6 +310,8 @@ Future<Json?> fetchBundle(String imdb,
 /// the title's bundle and picks here, because the ready-made files hold every kind of note.
 /// Pass [cues] (this copy's dialogue, from [parseSrt]) to get it already fitted to this copy, from any source: the
 /// same as calling [sync] on the result. Call [sync] yourself instead when you want its stats.
+/// Without [cues], pass what you know of the copy, its [edition] name (e.g. "Theatrical Cut") or its running time
+/// [durationMs], and a title timed on another cut is moved to this one ([toCut], SPEC 6.7).
 Future<Json?> fetchTrack(String imdb,
     {int? season,
     int? episode,
@@ -323,6 +325,8 @@ Future<Json?> fetchTrack(String imdb,
     String? server,
     List<String> extra = const [],
     List<Cue>? cues,
+    String? edition,
+    int? durationMs,
     http.Client? client}) async {
   final path = titlePath(imdb, season: season, episode: episode);
   expandCategories(categories ?? const []); // an unknown name is an error here, whatever the source (SPEC 3.3)
@@ -335,7 +339,11 @@ Future<Json?> fetchTrack(String imdb,
   };
   final track = await _fromSource(source, server, '$path?set=$set&level=$level&lang=$lang${_pickQuery(pick)}',
       () => _community(path, '$set-$level.$lang.json', base, extra, cues, pick, client), client);
-  return track != null && cues != null && cues.isNotEmpty ? sync(track, cues).track : track;
+  if (track != null && cues != null && cues.isNotEmpty) return sync(track, cues).track;
+  if (track != null && ((edition ?? '').isNotEmpty || (durationMs ?? 0) != 0)) {
+    return toCut(track, edition: edition, durationMs: durationMs).track;
+  }
+  return track;
 }
 
 // ------------------------------------------------------------ picking notes
@@ -545,6 +553,7 @@ bool similar(String a, String b) {
 
 const _agreeMs = 1500, _windowMs = 15 * 60000, _joinGapMs = 1500, _wrongLineMs = 10000;
 const _wrongRatio = 4; // a match this many times further from both neighbours than they are from each other is wrong
+const _anywhereMinWords = 3; // a line looked for in the whole copy needs this many words
 const _nearMinWords = 2; // a one-word near line ("No!") is said all through a film: never tried
 const speeds = [1.0, 24000 / 25025, 25025 / 24000];
 
@@ -566,11 +575,12 @@ class SyncResult {
 const _ambiguous = -1; // the line was found several times
 
 /// The one start time where the copy says [text], [_ambiguous], or null when it isn't there at all.
-int? _match(String text, int expected, List<List<MapEntry<int, String>>> groups) {
+/// A null [expected] looks anywhere in the copy.
+int? _match(String text, int? expected, List<List<MapEntry<int, String>>> groups) {
   for (final group in groups) {
     final hits = <int>{};
     for (final c in group) {
-      if ((c.key - expected).abs() <= _windowMs && similar(text, c.value)) hits.add(c.key);
+      if ((expected == null || (c.key - expected).abs() <= _windowMs) && similar(text, c.value)) hits.add(c.key);
     }
     if (hits.length == 1) return hits.first;
     if (hits.isNotEmpty) return _ambiguous;
@@ -616,22 +626,35 @@ SyncResult sync(Json track, List<Cue> cues) {
   final found = <int, List<int>>{};
   final absent = <int>{}; // notes with near lines, none of which this copy has: their scene was cut
   final byNear = <int>{}; // notes matched by one of their near lines rather than their anchor
+  var last = 0; // the latest match's offset (copy time minus reference time), in note order
   for (var i = 0; i < notes.length; i++) {
     final lines = _anchors(notes[i]);
     final anchorText = _obj(notes[i]['anchor'])['text'];
     final hasAnchor = anchorText is String && anchorText.isNotEmpty;
+    // Look where the reference has each line; if none is there, where the copy has been running so far; then
+    // anywhere in the copy, for lines of 3 words or more. A copy that has lost more than the search window (a
+    // theatrical cut of a long director's cut) still finds its lines.
     var none = 0;
-    for (var j = 0; j < lines.length; j++) {
-      final a = lines[j];
-      final at = _match(a.key, a.value, groups);
-      if (at != null && at != _ambiguous) {
-        found[i] = [a.value, at];
-        if (j > 0 || !hasAnchor) byNear.add(i);
-        break;
+    for (final shift in last != 0 ? <int?>[0, last, null] : <int?>[0, null]) {
+      none = 0;
+      for (var j = 0; j < lines.length; j++) {
+        final a = lines[j];
+        if (shift == null && normalize(a.key).length < _anywhereMinWords) {
+          none++;
+          continue;
+        }
+        final at = _match(a.key, shift == null ? null : a.value + shift, groups);
+        if (at != null && at != _ambiguous) {
+          found[i] = [a.value, at];
+          last = at - a.value;
+          if (j > 0 || !hasAnchor) byNear.add(i);
+          break;
+        }
+        if (at == null) none++;
       }
-      if (at == null) none++;
+      if (found.containsKey(i) || none != lines.length) break;
     }
-    if (lines.length > 1 && none == lines.length) absent.add(i);
+    if (lines.length > 1 && !found.containsKey(i) && none == lines.length) absent.add(i);
   }
   final idx = found.keys.toList()..sort();
   var speed = 1.0;
@@ -719,6 +742,7 @@ SyncResult sync(Json track, List<Cue> cues) {
   out['notes'] = kept;
   if (cues.isNotEmpty) {
     out['reference'] = {..._obj(out['reference']), 'runtime_ms': cues.last.endMs};
+    out.remove('editions'); // its maps start from the reference's clock, which these times no longer are on
   }
   return SyncResult(out, {
     'notes': kept.length,
@@ -726,6 +750,119 @@ SyncResult sync(Json track, List<Cue> cues) {
     'hidden': hidden,
     'speed': (speed * 10000).round() / 10000,
   });
+}
+
+// ------------------------------------------------------------ other cuts, without dialogue (SPEC 6.7)
+
+/// A copy runs up to 15 minutes past its last line (end credits), and never ends much before it.
+const cutSlackBeforeMs = 900000, cutSlackAfterMs = 60000;
+const _cutFiller = {'cut', 'edition', 'version', 'the', 's'};
+
+/// The words that name a cut: "Director's Cut", "Directors cut" and "director" all give {"director"}.
+Set<String> cutKey(Object? name) {
+  final out = <String>{};
+  if (name is! String) return out;
+  for (var w in normalize(name)) {
+    if (w.runes.length > 3 && w.endsWith('s')) w = w.substring(0, w.length - 1);
+    if (!_cutFiller.contains(w)) out.add(w);
+  }
+  return out;
+}
+
+bool _cutMapOk(Object? m) {
+  if (m is! List || m.isEmpty) return false;
+  var end = 0;
+  for (final r in m) {
+    if (r is! List || r.length != 3 || r[0] is! int || r[1] is! int || r[2] is! int) return false;
+    final a = r[0] as int, b = r[1] as int, s = r[2] as int;
+    if (a < 0 || a < end || b <= a || a + s < 0) return false;
+    end = b;
+  }
+  return true;
+}
+
+/// A cut a track's notes can be moved to: [map] is null for the reference.
+class Cut {
+  final String? edition;
+  final int? runtimeMs;
+  final List<List<int>>? map;
+  const Cut(this.edition, this.runtimeMs, this.map);
+}
+
+/// The reference first, then each well-formed entry of `editions` (SPEC 3.1).
+List<Cut> cuts(Json track) {
+  final ref = _obj(track['reference']);
+  final rt = ref['runtime_ms'];
+  final out = [Cut(ref['edition'] is String ? ref['edition'] as String : null, rt is int && rt >= 1 ? rt : null, null)];
+  for (final e in track['editions'] is List ? track['editions'] as List : const []) {
+    if (e is Map && e['edition'] is String && (e['edition'] as String).isNotEmpty && e['runtime_ms'] is int &&
+        (e['runtime_ms'] as int) >= 1 && _cutMapOk(e['map'])) {
+      out.add(Cut(e['edition'] as String, e['runtime_ms'] as int,
+          [for (final r in e['map'] as List) [for (final x in r as List) x as int]]));
+    }
+  }
+  return out;
+}
+
+/// Which cut a copy is (SPEC 6.7), from its [edition] name (e.g. Plex's "Director's Cut") or else its running time
+/// [durationMs], or null when neither tells it apart.
+Cut? pickCut(Json track, {String? edition, int? durationMs}) {
+  final found = cuts(track);
+  final key = cutKey(edition);
+  if (key.isNotEmpty) {
+    final hits = found.where((c) {
+      final k = cutKey(c.edition);
+      return k.isNotEmpty && (key.containsAll(k) || k.containsAll(key));
+    }).toList();
+    if (hits.length == 1) return hits.first;
+  }
+  if (durationMs != null && durationMs >= 1) {
+    final hits = found
+        .where((c) =>
+            c.runtimeMs != null &&
+            durationMs - cutSlackBeforeMs <= c.runtimeMs! &&
+            c.runtimeMs! <= durationMs + cutSlackAfterMs)
+        .toList();
+    if (hits.length == 1) return hits.first;
+  }
+  return null;
+}
+
+/// Move a track to the cut being played when there's no dialogue to fit with (SPEC 6.7). The stats are SPEC 6.4's
+/// report plus `edition`, the cut's name (null when no other cut was chosen, and the track is returned as it is).
+/// Notes in scenes that cut doesn't have are hidden.
+SyncResult toCut(Json track, {String? edition, int? durationMs}) {
+  final out = _clone(track);
+  final cut = pickCut(track, edition: edition, durationMs: durationMs);
+  final all = [
+    for (final n in out['notes'] is List ? out['notes'] as List : const [])
+      if (usable(n)) (n as Map).cast<String, dynamic>()
+  ];
+  if (cut == null || cut.map == null) {
+    return SyncResult(out, {'notes': all.length, 'anchored': 0, 'hidden': <String>[], 'speed': 1.0, 'edition': cut?.edition});
+  }
+  int order(Json a, Json b) {
+    final d = (a['start_ms'] as int) - (b['start_ms'] as int);
+    return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
+  }
+  all.sort(order);
+  final kept = <Json>[], hidden = <String>[];
+  for (final n in all) {
+    final s = n['start_ms'] as int;
+    final r = cut.map!.where((r) => r[0] <= s && s < r[1]).firstOrNull;
+    if (r == null) {
+      hidden.add(n['id'] as String);
+      continue;
+    }
+    n['start_ms'] = s + r[2];
+    n['sync'] = {'method': 'edition'};
+    kept.add(n);
+  }
+  kept.sort(order);
+  out['notes'] = kept;
+  out['reference'] = {'runtime_ms': cut.runtimeMs, 'edition': cut.edition};
+  out.remove('editions');
+  return SyncResult(out, {'notes': kept.length, 'anchored': 0, 'hidden': hidden, 'speed': 1.0, 'edition': cut.edition});
 }
 
 // ------------------------------------------------------------ several sources
@@ -800,7 +937,7 @@ Json? mergeAll(List<Json?> bundles, [List<Cue>? cues]) {
   }
   var merged = <String, dynamic>{
     for (final e in list[0].entries)
-      if (!const ['notes', 'official', 'rejected'].contains(e.key)) e.key: jsonDecode(jsonEncode(e.value))
+      if (!const ['notes', 'official', 'rejected', 'editions'].contains(e.key)) e.key: jsonDecode(jsonEncode(e.value))
   };
   merged['notes'] = <Json>[];
   merged['official'] = <dynamic>[];
@@ -1112,7 +1249,15 @@ class Session {
   bool fitted = false;
   Json? stats;
 
-  Session(this.unfitted, {this.tsZero = defaultTsZero, Future<Json?> Function(Map<String, String>)? refetch})
+  /// The copy's cut, used until dialogue arrives (SPEC 6.7).
+  final String? edition;
+  final int? durationMs;
+
+  Session(this.unfitted,
+      {this.tsZero = defaultTsZero,
+      Future<Json?> Function(Map<String, String>)? refetch,
+      this.edition,
+      this.durationMs})
       : _refetch = refetch {
     _fit();
   }
@@ -1149,7 +1294,11 @@ class Session {
   void _fit() {
     final u = unfitted;
     if (u == null || cues.isEmpty) {
-      track = u == null ? null : _clone(u);
+      var shown = u;
+      if (shown != null && ((edition ?? '').isNotEmpty || (durationMs ?? 0) != 0)) {
+        shown = toCut(shown, edition: edition, durationMs: durationMs).track;
+      }
+      track = shown == null ? null : _clone(shown);
       fitted = false;
       stats = null;
       return;
@@ -1188,6 +1337,8 @@ Future<Session> openSession(String imdb,
     String? server,
     List<String> extra = const [],
     int tsZero = defaultTsZero,
+    String? edition,
+    int? durationMs,
     http.Client? client}) async {
   final pick = {
     'set': set,
@@ -1213,7 +1364,7 @@ Future<Session> openSession(String imdb,
         client: client);
   }
 
-  return Session(await refetch({}), tsZero: tsZero, refetch: refetch);
+  return Session(await refetch({}), tsZero: tsZero, refetch: refetch, edition: edition, durationMs: durationMs);
 }
 
 // ---------- Identifying a video file (SPEC Appendix D) ----------

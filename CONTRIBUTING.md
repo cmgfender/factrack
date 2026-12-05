@@ -56,6 +56,15 @@ rest. So if you remember anything said in the scene, put it in **Subtitle line**
 
 Fewer solid notes beat many shaky ones.
 
+### Films with more than one cut
+
+One folder holds every cut. Time notes on the longest cut (usually the director's or extended cut) and name it in
+`reference.edition`, so every scene can have notes; apps move them to a shorter cut with that copy's subtitles and
+hide notes for scenes it doesn't have. Notes about such scenes should say so (for example, "This scene is only in the
+Director's Cut"). For viewers without subtitles, add a map of each other cut:
+`python tools/cut_map.py longest-cut.srt other-cut.srt --edition "Theatrical Cut" --title tracks/movies/tt0320661`
+reads both cuts' dialogue and writes the cut's `editions` entry (SPEC 3.1, 6.7).
+
 ### Sources, and why you can't copy trivia
 
 Factrack is shared under CC-BY-SA, so every note's words must be free to share. Most trivia sites, including IMDb,
