@@ -223,7 +223,7 @@ def test_vector_renders_webvtt_exactly(vec):
 @pytest.mark.parametrize("vec", sorted((VEC / "session").glob("*.json")), ids=lambda p: p.stem)
 def test_session_vectors(vec):
     v = json.loads(vec.read_text(encoding="utf-8"))
-    s = fk.Session(v["track"], v["ts_zero"])
+    s = fk.Session(v["track"], v["ts_zero"], None, v.get("edition"), v.get("duration_ms"))
     states = [{"track": s.track, "fitted": s.fitted, "stats": s.stats}]
     for feed in v["feeds"]:
         s.add_subtitles(feed)
@@ -252,3 +252,9 @@ def test_hash_vectors(tmp_path):
         f = tmp_path / "v.bin"
         f.write_bytes(data)
         assert fk.file_hash(f) == (case["expected"], case["size"])
+
+
+def test_cut_vectors():
+    for c in json.loads((VEC / "cut.json").read_text(encoding="utf-8")):
+        track, stats = fk.to_cut(c["track"], c["edition"], c["duration_ms"])
+        assert {"track": track, "stats": stats} == c["expected"], c["name"]

@@ -17,8 +17,12 @@ export interface BundleNote extends Note {
 export interface Title {
   title: string; ids: { imdb?: string; tmdb?: number; tvdb?: number };
   episode?: { season: number; episode: number } | null;
-  reference?: { runtime_ms?: number; edition?: string | null; release?: string }; license?: string;
+  reference?: { runtime_ms?: number; edition?: string | null; release?: string; hash?: string; size?: number };
+  /** Other cuts the notes can be moved to without dialogue (SPEC 3.1, 6.7). */
+  editions?: Edition[]; license?: string;
 }
+/** Another cut: reference times from <= t < to are at t + shift in it; times in no range aren't in it. */
+export interface Edition { edition: string; runtime_ms: number; map: [number, number, number][] }
 export interface Bundle extends Title { format: "factrack-bundle/0.2"; official: string[]; notes: BundleNote[] }
 export interface Track extends Title { format: "factrack/0.2"; language: string; selection: { set: NoteSet; level: Level }; notes: Note[] }
 export interface Cue { start_ms: number; end_ms: number; text: string; lines: string[] }
@@ -29,7 +33,10 @@ export interface FetchOptions { season?: number; episode?: number; base?: string
   /** More note repositories ("owner/name" or a files URL), read after `base` and merged with it. */
   extra?: string[];
   /** This copy's dialogue (parseSrt), so notes from repositories timed on another copy can be fitted and added. */
-  cues?: Cue[]; fetch?: typeof globalThis.fetch }
+  cues?: Cue[];
+  /** Without cues: the copy's cut name (e.g. "Theatrical Cut") and running time, to move notes to that cut (SPEC 6.7). */
+  edition?: string | null; durationMs?: number | null;
+  fetch?: typeof globalThis.fetch }
 
 export const DIST: string;
 export const LEVELS: Record<Level, number>;
@@ -56,6 +63,16 @@ export function notesAt(track: Track | null | undefined, ms: number): Note[];
 export function normalize(text: string): string[];
 export function similar(a: string, b: string): boolean;
 export function sync(track: Track, cues: Cue[]): { track: Track; stats: { notes: number; anchored: number; hidden: string[]; speed: number } };
+export const CUT_SLACK_BEFORE_MS: number;
+export const CUT_SLACK_AFTER_MS: number;
+/** The words that name a cut: "Director's Cut" and "Directors cut" both give {"director"}. */
+export function cutKey(name: string | null | undefined): Set<string>;
+/** The reference (map null), then each well-formed entry of `editions`. */
+export function cuts(track: Track | Bundle): { edition: string | null; runtime_ms: number | null; map: [number, number, number][] | null }[];
+/** Which cut a copy is, from its name or else its running time (SPEC 6.7); null when neither tells. */
+export function pickCut(track: Track | Bundle, opts?: { edition?: string | null; durationMs?: number | null }): { edition: string | null; runtime_ms: number | null; map: [number, number, number][] | null } | null;
+/** Move a track to the copy's cut when there's no dialogue to fit with (SPEC 6.7). */
+export function toCut(track: Track, opts?: { edition?: string | null; durationMs?: number | null }): { track: Track; stats: { notes: number; anchored: number; hidden: string[]; speed: number; edition: string | null } };
 /** SubRip or WebVTT text (an HLS segment's X-TIMESTAMP-MAP is applied, against `tsZero`). Anything else gives []. */
 export function parseSrt(text: string, opts?: { tsZero?: number }): Cue[];
 export function fmt(ms: number): string;
@@ -105,7 +122,9 @@ export function usable(note: unknown): boolean;
 export const TS_ZERO: number;
 /** A track fitted to this copy as its dialogue arrives (SPEC 6.5). */
 export class Session {
-  constructor(track: Track | null, opts?: { tsZero?: number; refetch?: ((pick: Pick) => Promise<Track | null>) | null });
+  constructor(track: Track | null, opts?: { tsZero?: number; refetch?: ((pick: Pick) => Promise<Track | null>) | null;
+    /** The copy's cut, to show notes moved to it until dialogue arrives (SPEC 6.7). */
+    edition?: string | null; durationMs?: number | null });
   /** What to show now: fitted notes up to the end of the dialogue so far, or the track as fetched before any. */
   track: Track | null;
   /** false until some dialogue has arrived. */

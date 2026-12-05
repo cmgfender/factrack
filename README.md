@@ -70,6 +70,7 @@ and you can start small and go deeper later without changing anything you've bui
 | Kinds of notes | 16 categories in groups: trivia, goofs, details, other | `categories` |
 | Spoilers | Shown, or left out for first-time viewers | `spoilers` |
 | Fit to this copy | On with the copy's dialogue, or off | `cues` on `fetchTrack`, or `sync(track, cues)` |
+| Another cut, no subtitles | Move notes to the copy's cut (theatrical, director's...) by its name or length | `edition`, `durationMs` on `fetchTrack` / `openSession`, or `toCut(track, ...)` |
 | Fit while playing | Feed dialogue as it arrives, e.g. HLS WebVTT segments from Plex | `openSession`, then `addSubtitles` |
 | How they look | Your own UI, or SubRip / WebVTT subtitles with a prefix, at the top or bottom, alone or with dialogue | `toSrt`, `toVtt`, `toCombinedSrt` |
 | Dialogue to fit with | The copy's SubRip or WebVTT subtitles | `parseSrt` reads both |

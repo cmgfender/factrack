@@ -10,6 +10,7 @@ export async function readme() {
   video.ontimeupdate = () => { const note = factrack.notesAt(track, video.currentTime * 1000)[0]; popup.textContent = note ? note.text : ""; };
   await factrack.fetchTrack("tt0111161", { source: "both", server: "http://nas:8642" });
   await factrack.fetchTrack("tt0111161", { level: "light", cues: factrack.parseSrt(dialogueSrt) });
+  await factrack.fetchTrack("tt0320661", { edition: "Theatrical Cut", durationMs: 8_700_000 });
   const session = await factrack.openSession("tt0111161", { source: "both", server: "http://nas:8642" });
   session.addSubtitles(segmentVtt);
   factrack.notesAt(session.track, 0);

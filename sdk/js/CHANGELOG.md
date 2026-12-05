@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Films with more than one cut (SPEC 3.1, 6.7): a title may list other cuts in `editions`, each with a map from the
+  reference's times. Without the copy's dialogue, `toCut(track, { edition, durationMs })`, `pickCut`, `cuts` and `cutKey`; `fetchTrack`, `openSession` and `Session` take `edition` and `durationMs`: the copy's cut name (as Plex, Jellyfin and Emby keep it) or
+  running time picks the cut, and notes move to it, hiding those in scenes it doesn't have. With dialogue, fitting
+  works as before and leaves `editions` out of the fitted track. Checked against `cut.json` and the new `sync`,
+  `session` and `compile` vectors.
 - `fetchQuality(imdb)` reads a title's quality tiers (SPEC 3.8) from `{path}/quality.json`, `{}` when there are none.
   `TIERS` and `TIER_NAMES`. Repositories grade titles; apps only read the result.
 - `identify(path, { nfo, showNfo })` finds the title a plain video file is from its name, its folders and any

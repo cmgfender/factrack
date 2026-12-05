@@ -46,7 +46,7 @@ An implementation claims one or more **conformance classes**. Each class names t
 | --- | --- | --- | --- |
 | **Player** | Shows a ready-made track | 3.5, 5 | none (behaviour only) |
 | **Reader** | Reads bundles and picks a track | 3, 4, 5 | `compile/`, `compile-options.json` |
-| **Fitter** | Fits a track to a copy's dialogue | 6 | `sync/`, `session/`, `parse-timestamp-map.json` |
+| **Fitter** | Fits a track to a copy's dialogue, or moves it to another cut | 6 | `sync/`, `session/`, `parse-timestamp-map.json`, `cut.json` |
 | **Merger** | Combines bundles from several sources | 7 | `merge.json` |
 | **Renderer** | Writes subtitle files | 8 | `render/` (`.srt` and `.vtt`), `render-combined/` |
 | **Writer** | Creates or edits notes and titles | 3, 13 | every file it writes passes `schema/` and 3.3–3.4 |
@@ -120,6 +120,7 @@ express. Readers follow 11.1, which is more forgiving.
 | `ids` | yes | object | At least one of `imdb` (string), `tmdb` (integer), `tvdb` (integer). For an episode these identify the show |
 | `episode` | no | object or null | `{"season": n, "episode": n}`, integers ≥ 0, for an episode; absent or null for a movie |
 | `reference` | no | object | The copy the notes' times were made on: `runtime_ms` (integer, the end of its last subtitle or its running time), `edition`, `release` (free text), and optionally `hash` and `size`, that file's hash and size in bytes (Appendix D) |
+| `editions` | no | array | Other cuts of the title that the notes can be moved to without dialogue (below, 6.7) |
 | `license` | yes | string | An [SPDX](https://spdx.org/licenses/) identifier. Community repositories use `CC-BY-SA-4.0` (13) |
 | `official` | yes | array of strings | The **official master**: note ids, best first, each at most once. May be empty |
 | `checks` | no | object | The timing check and reviewers' sign-offs a quality tier rests on (3.8) |
@@ -172,6 +173,23 @@ express. Readers follow 11.1, which is more forgiving.
 | `reviewed` | yes | boolean | `true` only once a person has checked the note against its proof |
 | `translations` | no | object | Language tag → `{"text", "origin", "reviewed", "author"?}`, with the same text rules. The proof stays in the original language |
 | `author` | no | string | Who wrote it, e.g. a username |
+
+**Cuts.** A title has one folder whatever the cut (9.1), and its notes are timed on one copy, the reference. When a
+film has cuts of different lengths (a theatrical cut and a director's cut), the reference **SHOULD** be the longest,
+so that every scene can have notes, and `reference.edition` **SHOULD** name it. A Fitter moves the notes to any other
+copy with that copy's dialogue (6), hiding notes whose scene it lacks. For apps without dialogue, `editions` lists
+other cuts, each `{"edition", "runtime_ms", "map"}`:
+
+```json
+"editions": [{ "edition": "Theatrical Cut", "runtime_ms": 8675000,
+               "map": [[0, 1812000, 0], [1890000, 6020000, -78000], [6400000, 11050000, -458000]] }]
+```
+
+`edition` is the cut's name (non-empty), `runtime_ms` the end of its last subtitle, measured as for the reference,
+and `map` a non-empty list of ranges `[from_ms, to_ms, shift_ms]`, integers with `0 ≤ from_ms < to_ms` and
+`from_ms + shift_ms ≥ 0`, sorted, each starting at or after the end of the one before. A reference time `t` with
+`from_ms ≤ t < to_ms` is at `t + shift_ms` in that cut; a time in no range is a scene that cut doesn't have. A Writer
+**SHOULD** make the map from both cuts' dialogue (`tools/cut_map.py` does), so that it agrees with fitting.
 
 A note **MUST NOT** contain other members, have a translation in its own `lang`, or start after its title's
 `reference.runtime_ms`. A note in a title's `official` master **MUST** be `reviewed` in a community
@@ -233,7 +251,7 @@ A **track** is what a Player needs and nothing more:
 | Member | Required | Rule |
 | --- | --- | --- |
 | `format` | yes | `factrack/0.2` |
-| `title`, `ids`, `episode`, `reference`, `license` | as in the title | Copied from the bundle when present |
+| `title`, `ids`, `episode`, `reference`, `editions`, `license` | as in the title | Copied from the bundle when present |
 | `language` | yes | The language every note's `text` is in |
 | `selection` | yes | `{"set", "level"}`, plus `categories` when a category filter was used and `"spoilers": false` when spoilers were left out (4) |
 | `notes` | yes | Notes sorted by `start_ms`, then `id`. Each has the note's members except `format`, `lang`, `translations` and `author`, plus `translated_from` (a language tag) when its text is a translation. A fitted track's notes also have `sync` (6.3) |
@@ -513,7 +531,8 @@ Constants: AGREE = 1,500, WRONG = 10,000, RATIO = 4, SPEEDS = (1, 24000/25025, 2
    AGREE), the shift is that one's offset; otherwise the note is **hidden** (method `neighbour` when not hidden).
 5. **Move.** Each note that isn't hidden gets `start_ms = max(0, floor(start_ms × speed) + shift)` and
    `sync: {"method": "anchor" | "neighbour" | "scaled"}`. Durations don't change. The fitted track keeps note order,
-   leaves hidden notes out, and, if there were cues, sets `reference.runtime_ms` to the end of the last cue.
+   leaves hidden notes out, and, if there were cues, sets `reference.runtime_ms` to the end of the last cue and
+   leaves out `editions` (their maps start from the reference's clock, which the times are no longer on).
 
 ### 6.4 Report
 
@@ -525,7 +544,8 @@ note order], "speed": the speed rounded to 4 decimal places}`.
 A player often gets the copy's dialogue a piece at a time: a streaming server sends WebVTT segments a few minutes
 ahead of playback. A Fitter that offers a **session** fits as the pieces arrive:
 
-1. It starts from a track (3.5) and no cues. With no cues, what it shows is that track as it is, *not fitted*.
+1. It starts from a track (3.5) and no cues. With no cues, what it shows is that track as it is, *not fitted*; or,
+   when the app gave the copy's cut name or running time, the track moved to that cut (6.7).
 2. Each piece is parsed (6.1, HLS segments included) and its cues added to those so far, except a cue with the same
    start, end and text as one it already has (a cue spanning two segments is sent in both). The cues are kept sorted
    by start, then end, in arrival order where both tie.
@@ -553,6 +573,31 @@ line, found at either end of the matches, is trusted, because a copy may add or 
 appear nowhere in a copy that otherwise matches belongs to a scene that copy doesn't have. Files are never changed:
 only what is shown moves.
 
+### 6.7 Other cuts without dialogue
+
+An app that has no dialogue for the copy (no subtitles at all) **SHOULD** still pass what it knows about the copy: its
+cut's name **E** (Plex, Jellyfin and Emby keep one, e.g. `Director's Cut`) and its running time **D** in milliseconds.
+A Fitter then moves the track to that cut:
+
+1. **Candidates.** The reference, named `reference.edition` (a string, else no name) with runtime
+   `reference.runtime_ms` (an integer ≥ 1, else none), then each entry of `editions` that follows 3.1, in order. A
+   Reader skips an entry that doesn't (11.1).
+2. **By name.** The **key** of a name is its words (6.2), each word longer than 3 characters losing a final `s`,
+   less the words `cut`, `edition`, `version`, `the` and `s`: `Director's Cut` and `Directors cut` are both
+   `{director}`. If E's key isn't empty and exactly one candidate has a non-empty key that is a subset or a superset of
+   it, that candidate is the cut.
+3. **By running time.** Otherwise, if D is an integer ≥ 1 and exactly one candidate has a runtime R with
+   `D − 900000 ≤ R ≤ D + 60000` (a copy runs on past its last line, for its end credits, by up to 15 minutes), that
+   candidate is the cut.
+4. **Move.** If no cut was found, or it is the reference, the track is returned as it is. Otherwise each usable note
+   (4) whose `start_ms` is in a range of the cut's map gets `start_ms + shift_ms` and `sync: {"method": "edition"}`;
+   the others are **hidden**. The result keeps every member except `editions`, which it leaves out; its `reference`
+   is `{"runtime_ms": R, "edition": the cut's name}`; its notes are those kept, sorted by `start_ms`, then `id`.
+
+It reports as 6.4, with `anchored` 0, `speed` 1 and `edition`: the cut's name, or null when no cut was found
+(`notes` then counts the usable notes, and `hidden` is empty). With dialogue, a Fitter fits (6.3) and doesn't use
+`editions`: the copy's own lines are better evidence than its name or length.
+
 ## 7. Merging sources
 
 Notes can come from a viewer's own server and from one or more repositories. A Merger combines bundles so that
@@ -576,7 +621,8 @@ nothing.
 
 - If all have the same `reference.runtime_ms`, or there are no cues: start from a copy of the first and merge each
   next one into it, in order.
-- Otherwise: start from an empty bundle with every member of the first except `notes`, `official` and `rejected`,
+- Otherwise: start from an empty bundle with every member of the first except `notes`, `official`, `rejected` and
+  `editions`,
   `notes` and `official` empty, and `reference.runtime_ms` set to the end of the last cue; merge every bundle into it,
   in order. If the result has no notes, it is a copy of the first bundle.
 
@@ -647,7 +693,7 @@ Factrack Renderer wrote (codes `zxx`, `mis`) as a copy's dialogue.
 
 ### 9.1 Layout
 
-A repository keeps one folder per movie or episode, whatever the release, cut or rip:
+A repository keeps one folder per movie or episode, whatever the release, cut or rip (cuts: 3.1):
 
 ```
 tracks/movies/{key}/title.json                               key: the IMDb id, else tmdb-{id} (2)
@@ -707,7 +753,9 @@ also accept a bare IMDb id for a movie.
 | `categories` | Comma-separated categories and groups; empty means every category |
 | `spoilers` | `false` leaves out notes marked `spoiler` |
 
-An unknown value for any of these is a 400.
+An unknown value for any of these is a 400. A Server **SHOULD** also accept, on `GET /api/v1/tracks/{path}`, its
+`/notes`, `.srt` and `.vtt`, the copy's cut name `edition` and running time `duration_ms` (an integer), from apps that
+have no dialogue for it: the notes are then moved to that cut (6.7) before anything else is done with them.
 
 | Endpoint | Returns |
 | --- | --- |

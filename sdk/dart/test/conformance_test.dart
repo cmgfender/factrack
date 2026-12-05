@@ -56,7 +56,8 @@ void main() {
   for (final f in files('session', '.json')) {
     test('session ${f.uri.pathSegments.last}', () {
       final v = load(f) as Map<String, dynamic>;
-      final s = Session(v['track'] as Map<String, dynamic>, tsZero: v['ts_zero'] as int);
+      final s = Session(v['track'] as Map<String, dynamic>,
+          tsZero: v['ts_zero'] as int, edition: v['edition'] as String?, durationMs: v['duration_ms'] as int?);
       final states = [
         {'track': s.track, 'fitted': s.fitted, 'stats': s.stats}
       ];
@@ -67,6 +68,14 @@ void main() {
       expect(canon(states), canon(v['expected']));
     });
   }
+
+  test('moving to another cut without dialogue (SPEC 6.7)', () {
+    for (final c in load(File('${vec.path}/cut.json')) as List) {
+      final got = toCut(c['track'] as Map<String, dynamic>,
+          edition: c['edition'] as String?, durationMs: c['duration_ms'] as int?);
+      expect(canon({'track': got.track, 'stats': got.stats}), canon(c['expected']), reason: c['name'] as String);
+    }
+  });
 
   test('X-TIMESTAMP-MAP in HLS WebVTT segments', () {
     for (final c in load(File('${vec.path}/parse-timestamp-map.json')) as List) {
