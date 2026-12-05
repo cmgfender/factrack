@@ -1,0 +1,601 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Silence of the Lambs",
+  "ids": {
+    "imdb": "tt0102926"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6776810,
+    "release": "The.Silence.Of.The.Lambs.1991.720p.BluRay.X264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "fbi-academy",
+      "start_ms": 174883,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Crawford wants to see you in his office.",
+        "cue_start_ms": 174883,
+        "near": [
+          {
+            "text": "Thank you, sir.",
+            "cue_start_ms": 177927
+          }
+        ]
+      },
+      "text": "The FBI let the crew shoot at its real academy in Quantico, unusual cooperation for the time, and some of its staff took small roles.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Silence of the Lambs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389317483",
+          "quote": "In what was a rare act of cooperation at the time, the FBI allowed scenes to be filmed at the FBI Academy in Quantico; some FBI staff members even acted in bit parts.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "turbine-factory",
+      "start_ms": 691148,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "He's past the others. The last cell.",
+        "cue_start_ms": 691148,
+        "near": [
+          {
+            "text": "You can hang your coat up here if you like.",
+            "cue_start_ms": 685059
+          },
+          {
+            "text": "Thank you. I will.",
+            "cue_start_ms": 687603
+          },
+          {
+            "text": "You keep to the right.",
+            "cue_start_ms": 693776
+          },
+          {
+            "text": "I put out a chair for you.",
+            "cue_start_ms": 698030
+          }
+        ]
+      },
+      "text": "Lecter's dungeon was built inside a jet turbine factory in Pittsburgh: a set three or four stories tall, for just one or two camera moves.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Rolling Stone: 'Silence of the Lambs': 'It Broke All the Rules' (2021)",
+          "url": "https://www.rollingstone.com/feature/silence-of-the-lambs-movie-hannibal-lecter-227905/",
+          "quote": "It was in Pittsburgh in a jet turbine factory. It was, like, the single biggest building I had ever been in.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Rolling Stone: 'Silence of the Lambs': 'It Broke All the Rules' (2021)",
+          "url": "https://www.rollingstone.com/feature/silence-of-the-lambs-movie-hannibal-lecter-227905/",
+          "quote": "Inside it was a three- or four-story set being built that was Lecter’s prison. Even though there were only one or two shots with the camera coming down through the railings and stairs, they wanted to have a scale for those two shots.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hal-capote",
+      "start_ms": 1004420,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "you think you can dissect me with this blunt, little tool?",
+        "cue_start_ms": 1004420,
+        "near": [
+          {
+            "text": "Oh, Agent Starling,",
+            "cue_start_ms": 1003293
+          },
+          {
+            "text": "I thought that your knowledge...",
+            "cue_start_ms": 1009925
+          },
+          {
+            "text": "You're so ambitious, aren't you?",
+            "cue_start_ms": 1011552
+          }
+        ]
+      },
+      "text": "For the voice and manner, Hopkins borrowed from HAL 9000, the computer in 2001: A Space Odyssey, and from the way Truman Capote spoke.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Silence of the Lambs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389317483",
+          "quote": "Hopkins developed his portrayal of Lecter by drawing inspiration from the HAL 9000 computer as voiced by Douglas Rain in 2001: A Space Odyssey, as well as the vocal patterns of writer Truman Capote.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "saxon-head",
+      "start_ms": 1696444,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "Dr. Lecter, whose head is in that bottle?",
+        "cue_start_ms": 1696444,
+        "near": [
+          {
+            "text": "It's nothing.",
+            "cue_start_ms": 1691606
+          },
+          {
+            "text": "It's just a scratch.",
+            "cue_start_ms": 1693441
+          },
+          {
+            "text": "Why don't you ask me about Buffalo Bill?",
+            "cue_start_ms": 1698947
+          },
+          {
+            "text": "Why, do you know something about him?",
+            "cue_start_ms": 1702283
+          }
+        ]
+      },
+      "text": "That head belongs to producer Ed Saxon. The director liked to put his own people in the film.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Rolling Stone: 'Silence of the Lambs': 'It Broke All the Rules' (2021)",
+          "url": "https://www.rollingstone.com/feature/silence-of-the-lambs-movie-hannibal-lecter-227905/6/",
+          "quote": "He loves to have the movie feel like a family movie, so he puts everybody in the movie. I’m in it as one of the SWAT cops who goes into the wrong building. Ed Saxon is in it as the head in the jar.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "three-killers",
+      "start_ms": 2019851,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "Get in the truck. I want to push it all the way up.",
+        "cue_start_ms": 2019851,
+        "near": [
+          {
+            "text": "Here. Just grab this.",
+            "cue_start_ms": 2013761
+          },
+          {
+            "text": "Good. Just set it down. That's good.",
+            "cue_start_ms": 2016931
+          },
+          {
+            "text": "-I really appreciate this. Thank you. -All right.",
+            "cue_start_ms": 2023855
+          },
+          {
+            "text": "-Yeah. -Thank you.",
+            "cue_start_ms": 2025940
+          }
+        ]
+      },
+      "text": "Thomas Harris built Buffalo Bill out of three real murderers: Ted Bundy, Ed Gein and Heidnik.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Gary M. Heidnik",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389097766",
+          "quote": "Heidnik was one of three real-life murderers (the others were Ted Bundy and Ed Gein) upon whom author Thomas Harris based Jame \"Buffalo Bill\" Gumb, the villain of his 1988 novel The Silence of the Lambs.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hackman",
+      "start_ms": 2333748,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "Sheriff Perkins. Jack Crawford, FBI.",
+        "cue_start_ms": 2333748,
+        "near": [
+          {
+            "text": "Excuse me. Sheriff Perkins, these are the FBI people.",
+            "cue_start_ms": 2330244
+          },
+          {
+            "text": "Special Agent Terry, Agent Starling.",
+            "cue_start_ms": 2336667
+          },
+          {
+            "text": "We appreciate being invited to your jurisdiction.",
+            "cue_start_ms": 2339462
+          },
+          {
+            "text": "I didn't call you. That was somebody from the State Attorney's office.",
+            "cue_start_ms": 2342089
+          }
+        ]
+      },
+      "text": "Orion first developed the film with Gene Hackman, who was to direct and to play either Crawford or Lecter.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Silence of the Lambs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389317483",
+          "quote": "Prior to the release of the Silence of the Lambs novel, Orion Pictures partnered with Gene Hackman to adapt it for film. With Hackman set to direct and star as either Jack Crawford or Hannibal Lecter",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "heidnik-pit",
+      "start_ms": 2962668,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Let me out of here!",
+        "cue_start_ms": 2962668,
+        "near": [
+          {
+            "text": "Where are you?",
+            "cue_start_ms": 2959790
+          },
+          {
+            "text": "Please don't leave!",
+            "cue_start_ms": 2973804
+          },
+          {
+            "text": "Talk to me, please!",
+            "cue_start_ms": 2978308
+          },
+          {
+            "text": "Why won't you answer me? Please!",
+            "cue_start_ms": 2981019
+          }
+        ]
+      },
+      "text": "The basement pit was modeled on the crimes of Gary M. Heidnik, who held women captive in a pit he dug in his basement floor in Philadelphia.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Silence of the Lambs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389317483",
+          "quote": "The design for the basement and pit used by Buffalo Bill was inspired by the real-life kidnappings and murders performed by Gary M. Heidnik.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Gary M. Heidnik",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389097766",
+          "quote": "while holding them captive in a self-dug pit in his basement floor in Philadelphia",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "demme-defense",
+      "start_ms": 3450738,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Billy hates his own identity, you see,",
+        "cue_start_ms": 3450738,
+        "near": [
+          {
+            "text": "Our Billy wasn't born a criminal, Clarice.",
+            "cue_start_ms": 3443356
+          },
+          {
+            "text": "He was made one through years of systematic abuse.",
+            "cue_start_ms": 3446526
+          },
+          {
+            "text": "and he thinks that makes him a transsexual.",
+            "cue_start_ms": 3454409
+          },
+          {
+            "text": "But his pathology is a thousand times more savage",
+            "cue_start_ms": 3457287
+          }
+        ]
+      },
+      "text": "The portrayal of Bill drew criticism for feeding harmful stereotypes. Demme answered that Bill was not a gay character but a self-hating, tormented man.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Silence of the Lambs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389317483",
+          "quote": "Director Jonathan Demme argued that this criticism was misguided, telling The New York Times that \"I got all this unfounded abuse ... [Buffalo Bill] wasn't a gay character. He was a tormented man who hated himself",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "the-mask",
+      "start_ms": 3763676,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "Senator Martin, Dr. Hannibal Lecter.",
+        "cue_start_ms": 3763676,
+        "near": [
+          {
+            "text": "Dr. Lecter,",
+            "cue_start_ms": 3772852
+          },
+          {
+            "text": "I brought an affidavit guaranteeing your new rights.",
+            "cue_start_ms": 3774896
+          },
+          {
+            "text": "You'll want to read it before I sign.",
+            "cue_start_ms": 3778566
+          }
+        ]
+      },
+      "text": "Lecter's mask came from Ed Cubberly, a Frenchtown, New Jersey craftsman whose usual customers were NHL goalies.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Silence of the Lambs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389317483",
+          "quote": "The mask Hopkins wore became an iconic symbol of the film. It was created by Ed Cubberly, of Frenchtown, New Jersey, who had made masks for NHL goalkeepers.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lambs-enough",
+      "start_ms": 4253624,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Lambs. They were screaming.",
+        "cue_start_ms": 4253624,
+        "near": [
+          {
+            "text": "I was so scared to look inside, but I had to.",
+            "cue_start_ms": 4244490
+          },
+          {
+            "text": "And what did you see, Clarice? What did you see?",
+            "cue_start_ms": 4248744
+          },
+          {
+            "text": "They were slaughtering the spring lambs?",
+            "cue_start_ms": 4258337
+          },
+          {
+            "text": "And they were screaming.",
+            "cue_start_ms": 4261507
+          }
+        ]
+      },
+      "text": "The director worried a childhood story about lambs would feel like a letdown. The screenwriter's answer: he didn't care about the lambs, but she did.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Rolling Stone: 'Silence of the Lambs': 'It Broke All the Rules' (2021)",
+          "url": "https://www.rollingstone.com/feature/silence-of-the-lambs-movie-hannibal-lecter-227905/5/",
+          "quote": "Do you think this adds up to a story about a woman having some lambs killed that she couldn’t save when she was young? Do you think that’s going to feel disappointing? Is it really enough that she couldn’t save a lamb?” And I said, “I don’t care about the lambs, but she does, and I care about her.”",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cut-away",
+      "start_ms": 4606893,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "-Jimmy, watch it! He's got me! -Jesus, Bill!",
+        "cue_start_ms": 4606893,
+        "near": [
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 4581159
+          },
+          {
+            "text": "Jesus Christ!",
+            "cue_start_ms": 4616194
+          }
+        ]
+      },
+      "text": "Demme deliberately cut away from the worst of it; Hopkins pointed out the film never lingers on Lecter slicing off a face.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Empire: The Making Of Silence Of The Lambs: The Original Empire Feature (1991)",
+          "url": "https://www.empireonline.com/movies/features/classic-feature-silence-lambs",
+          "quote": "\"Jonathan Demme made it a point to cut away from the really horrible scenes,\" says Anthony Hopkins, whose hair is whiter and skin more tanned than his subterranean screen counterpart, Dr. Hannibal Lecter. \"He didn't focus on a scene where my character slices off somebody's face.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "siskel",
+      "start_ms": 5328448,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Fredrica went into Chicago on the bus to see about a job.",
+        "cue_start_ms": 5328448,
+        "near": [
+          {
+            "text": "I don't know nothing new to tell you.",
+            "cue_start_ms": 5322525
+          },
+          {
+            "text": "Police been back here so many times already.",
+            "cue_start_ms": 5324861
+          },
+          {
+            "text": "She left the interview okay. She never come home.",
+            "cue_start_ms": 5332744
+          },
+          {
+            "text": "Her bedroom's how she left it.",
+            "cue_start_ms": 5339083
+          }
+        ]
+      },
+      "text": "Gene Siskel panned it, one of only two multiple Academy Award winners he did. He wrote that he'd rather see Foster's character on another case.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Silence of the Lambs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389317483",
+          "quote": "However, the film is also notable for being one of two multi-Academy Award winners (the other being Unforgiven) to get a bad review from Ebert's colleague, Gene Siskel.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Silence of the Lambs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389317483",
+          "quote": "\"Foster's character, who is appealing, is dwarfed by the monsters she is after. I'd rather see her work on another case.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goodbye-horses",
+      "start_ms": 5680508,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Come and get it, pretty girl.",
+        "cue_start_ms": 5680508,
+        "near": [
+          {
+            "text": "Come on. Come and get it.",
+            "cue_start_ms": 5666577
+          },
+          {
+            "text": "Are you up there, you little shit?",
+            "cue_start_ms": 5677213
+          },
+          {
+            "text": "Precious. Please come. Come on.",
+            "cue_start_ms": 5689850
+          }
+        ]
+      },
+      "text": "The song reached Demme because Q Lazzarus, then an unsigned New York cab driver, played him her demo tape in her taxi.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Goodbye Horses",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1379754327",
+          "quote": "In the 1980s, Q Lazzarus worked as a taxi driver in New York City and was unsigned",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Goodbye Horses",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1379754327",
+          "quote": "After dropping off Baker, Q Lazzarus asked Demme if he was in the music business, then proceeded to play her demo tape, which included \"Goodbye Horses\".",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "perryopolis",
+      "start_ms": 6031442,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "-Oh, Jack Gordon. -Mr. Gordon. Good.",
+        "cue_start_ms": 6031442,
+        "near": [
+          {
+            "text": "There's no one here, Jack.",
+            "cue_start_ms": 6024685
+          },
+          {
+            "text": "Your name is?",
+            "cue_start_ms": 6030190
+          },
+          {
+            "text": "Well, Fredrica used to work for Mrs. Lippman. Did you know her?",
+            "cue_start_ms": 6034987
+          },
+          {
+            "text": "Oh, wait.",
+            "cue_start_ms": 6041452
+          }
+        ]
+      },
+      "text": "This is a real Victorian house in Perryopolis, Pennsylvania. Listed in 2015 at $300,000, it took nearly a year to sell, for $195,000.",
+      "category": "location",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Silence of the Lambs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389317483",
+          "quote": "The Victorian home in Perryopolis, Pennsylvania, used as Buffalo Bill's home in the film went up for sale in August 2015 for $300,000. The home sat on the market for nearly a year, before finally selling for $195,000.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-sequel",
+      "start_ms": 6739774,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "The world's more interesting with you in it.",
+        "cue_start_ms": 6739774,
+        "near": [
+          {
+            "text": "Don't bother with a trace. I won't be on long enough.",
+            "cue_start_ms": 6728888
+          },
+          {
+            "text": "-Where are you, Dr. Lecter? -I have no plans to call on you, Clarice.",
+            "cue_start_ms": 6735478
+          },
+          {
+            "text": "So you take care now to extend me the same courtesy.",
+            "cue_start_ms": 6742819
+          },
+          {
+            "text": "You know I can't make that promise.",
+            "cue_start_ms": 6746030
+          }
+        ]
+      },
+      "text": "Foster and Demme turned down the 2001 sequel Hannibal because of its added violence and gore. Only Hopkins came back.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Silence of the Lambs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389317483",
+          "quote": "The sequel Hannibal (2001) saw the return of only Hopkins after Foster and director Jonathan Demme declined to return because of the onscreen increase of violence and gore.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

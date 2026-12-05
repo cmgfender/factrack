@@ -1,0 +1,649 @@
+{
+  "format": "factrack/0.2",
+  "title": "Casablanca",
+  "ids": {
+    "imdb": "tt0034583"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6153731,
+    "release": "Casablanca.1942.REMASTERED.1080p.BluRay.H264.AAC-RARBG-English"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "submarine-indoors",
+      "start_ms": 208042,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "These papers expired three weeks ago. You'll have to come along.",
+        "cue_start_ms": 208042,
+        "near": [
+          {
+            "text": "I don't think I have them on me.",
+            "cue_start_ms": 197448
+          },
+          {
+            "text": "- In that case, you'll have to come along. - Wait. It's possible that I...",
+            "cue_start_ms": 199325
+          },
+          {
+            "text": "Yes. Here they are.",
+            "cue_start_ms": 202786
+          },
+          {
+            "text": "[GUN FIRES]",
+            "cue_start_ms": 215382
+          }
+        ]
+      },
+      "text": "Even these streets are sets. After a Japanese submarine was sighted off California, wartime fears kept the production almost entirely indoors.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "NPR (via WFAE): After 75 Years, Here's Looking At You, 'Casablanca' (2017)",
+          "url": "https://www.wfae.org/npr-arts-life/2017-02-24/after-75-years-heres-looking-at-you-casablanca",
+          "quote": "Because of World War II, and the sighting of a Japanese submarine off the coast of California, the movie was mostly shot indoors.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "de-gaulle-letters",
+      "start_ms": 693276,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Letters of transit signed by General de Gaulle.",
+        "cue_start_ms": 693276,
+        "near": [
+          {
+            "text": "Know what this is?",
+            "cue_start_ms": 688271
+          },
+          {
+            "text": "Something that even you have never seen.",
+            "cue_start_ms": 690232
+          },
+          {
+            "text": "Cannot be rescinded. Not even questioned.",
+            "cue_start_ms": 696613
+          },
+          {
+            "text": "One moment.",
+            "cue_start_ms": 700033
+          }
+        ]
+      },
+      "text": "A famous plot hole: de Gaulle led the Free French from exile in London, so his signature would mean nothing to Vichy. Some hear Weygand, Vichy's man, instead.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "De Gaulle was the head of the Free French government in exile in London, so a letter signed by him would have provided no benefit.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "Ugarte says the letters had been signed by (depending on the listener) either Vichy General Weygand or Free French General de Gaulle.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "koch-roosevelt",
+      "start_ms": 1200783,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "In 1935, you ran guns to Ethiopia.",
+        "cue_start_ms": 1200783,
+        "near": [
+          {
+            "text": "Laugh if you will, but I happen to be familiar with your record.",
+            "cue_start_ms": 1195195
+          },
+          {
+            "text": "Let me point out just two items:",
+            "cue_start_ms": 1198364
+          },
+          {
+            "text": "In 1936, you fought in Spain on the Loyalist side.",
+            "cue_start_ms": 1204954
+          },
+          {
+            "text": "And got well paid for it on both occasions.",
+            "cue_start_ms": 1209083
+          }
+        ]
+      },
+      "text": "Writer Howard Koch read Rick as Roosevelt: a gambler pushed off the sidelines into the fight. Even the title means 'white house'.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "Koch also considered the film a political allegory. Rick is compared to President Franklin D. Roosevelt, who gambled \"on the odds of going to war until circumstance and his own submerged nobility force him to close his casino (partisan politics) and commit himself",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "The connection is reinforced by the film's title, which means \"white house\".",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "henreid-billing",
+      "start_ms": 1562687,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Victor, I feel somehow we shouldn't stay here.",
+        "cue_start_ms": 1562687,
+        "near": [
+          {
+            "text": "Two Cointreaux, please.",
+            "cue_start_ms": 1556180
+          },
+          {
+            "text": "I saw no one of Ugarte's description.",
+            "cue_start_ms": 1560017
+          },
+          {
+            "text": "If we would walk out so soon it would only call attention to us.",
+            "cue_start_ms": 1565898
+          },
+          {
+            "text": "Perhaps Ugarte is in some other part of the café.",
+            "cue_start_ms": 1568985
+          }
+        ]
+      },
+      "text": "Paul Henreid only agreed to take the part once he was promised top billing alongside Bogart and Bergman. Bergman later called him a 'prima donna'.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "Henreid, an Austrian actor who had emigrated in 1935, was reluctant to take the role (it \"set [him] as a stiff forever\", according to Pauline Kael), until he was promised top billing along with Bogart and Bergman.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "Bergman called Henreid a \"prima donna\".",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "belle-aurore-real",
+      "start_ms": 2079828,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "I remember every detail. The Germans wore gray, you wore blue.",
+        "cue_start_ms": 2079828,
+        "near": [
+          {
+            "text": "But, of course, that was the day the Germans marched into Paris.",
+            "cue_start_ms": 2073906
+          },
+          {
+            "text": "- Not an easy day to forget. ILSA: No.",
+            "cue_start_ms": 2076909
+          },
+          {
+            "text": "Yes. I put that dress away.",
+            "cue_start_ms": 2085000
+          },
+          {
+            "text": "When the Germans march out I'll wear it again.",
+            "cue_start_ms": 2087795
+          }
+        ]
+      },
+      "text": "La Belle Aurore was real. On a 1938 trip to help family flee Vienna, playwright Burnett and his wife stopped at a nightclub of that name full of refugees.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "American Heritage: Casablanca (December 1991)",
+          "url": "https://www.americanheritage.com/casablanca",
+          "quote": "In the summer of 1938, Burnett, a teacher at Central Commercial High School in New York City, traveled to Nazi-occupied Vienna with his wife to try to help her stepfather’s family escape from Austria.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Heritage: Casablanca (December 1991)",
+          "url": "https://www.americanheritage.com/casablanca",
+          "quote": "There they dropped into a small nightclub, La Belle Aurore—a place crowded with refugees speaking all the languages of Europe",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-exterior",
+      "start_ms": 2652859,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Yes, I was having a brace put on my teeth. Where were you?",
+        "cue_start_ms": 2652859,
+        "near": [
+          {
+            "text": "It's pretty bad timing.",
+            "cue_start_ms": 2643975
+          },
+          {
+            "text": "- Where were you, say, 10 years ago? - 10 years ago?",
+            "cue_start_ms": 2645894
+          },
+          {
+            "text": "Looking for a job.",
+            "cue_start_ms": 2657405
+          },
+          {
+            "text": "Was that cannon fire?",
+            "cue_start_ms": 2665580
+          }
+        ]
+      },
+      "text": "The corner where Rick and Ilsa hear the Germans are coming is, as far as the studio knows, the last surviving exterior set from the film.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "NPR (via WFAE): After 75 Years, Here's Looking At You, 'Casablanca' (2017)",
+          "url": "https://www.wfae.org/npr-arts-life/2017-02-24/after-75-years-heres-looking-at-you-casablanca",
+          "quote": "\"As far as we know that is the last remaining exterior set from Casablanca,\" Kourounis explains. It was on this corner that Rick Blaine (that's Humphrey Bogart) and Ilsa Lund (Ingrid Bergman) learned the Germans were approaching Paris.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lois-meredith",
+      "start_ms": 2976099,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "It's about a girl who had just come to Paris from her home in Oslo.",
+        "cue_start_ms": 2976099,
+        "near": [
+          {
+            "text": "I don't know the finish yet.",
+            "cue_start_ms": 2967882
+          },
+          {
+            "text": "Go on, tell it. Maybe one'll come to you as you go along.",
+            "cue_start_ms": 2970218
+          },
+          {
+            "text": "At the house of some friends...",
+            "cue_start_ms": 2980061
+          },
+          {
+            "text": "...she met a man about whom she'd heard her whole life.",
+            "cue_start_ms": 2981938
+          }
+        ]
+      },
+      "text": "On stage the heroine was an American called Lois Meredith, and she met Laszlo only after the Paris romance had ended.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "In the play, the Ilsa character is an American named Lois Meredith; she does not meet Laszlo until after her relationship with Rick in Paris has ended.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-parrot",
+      "start_ms": 3319567,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "RICK: Hello, Ferrari. - Good morning, Rick.",
+        "cue_start_ms": 3319567,
+        "near": [
+          {
+            "text": "FERRARI: Don't be too downhearted.",
+            "cue_start_ms": 3314228
+          },
+          {
+            "text": "Perhaps you can come to terms with Renault.",
+            "cue_start_ms": 3315813
+          },
+          {
+            "text": "The bus is in. I'll take my shipment with me.",
+            "cue_start_ms": 3322153
+          },
+          {
+            "text": "I never drink in the morning.",
+            "cue_start_ms": 3326741
+          }
+        ]
+      },
+      "text": "Producer Wallis insisted on a real parrot in the Blue Parrot. Roger Ebert called him the film's 'key creative force'.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "The film critic Roger Ebert called Wallis the \"key creative force\" for his attention to the details of production (down to insisting on a real parrot in the Blue Parrot bar).",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "illogical",
+      "start_ms": 3640846,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "But I'd guess that Ugarte left those letters with Monsieur Rick.",
+        "cue_start_ms": 3640846,
+        "near": [
+          {
+            "text": "Yes, something.",
+            "cue_start_ms": 3634048
+          },
+          {
+            "text": "Those letters were not found on Ugarte when they arrested him.",
+            "cue_start_ms": 3635257
+          },
+          {
+            "text": "- You know where they are? - Not for sure.",
+            "cue_start_ms": 3638636
+          },
+          {
+            "text": "A difficult customer, that Rick. One never knows what he'll do or why.",
+            "cue_start_ms": 3645768
+          }
+        ]
+      },
+      "text": "When Koch pointed out holes in the plot, Curtiz reportedly answered: don't worry what's illogical, he'd make it go so fast nobody would notice.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Library of Congress (Now See Hear!): National Film Registry: Celebrating \"Casablanca\" (1942), with Jay Carr's essay (2022)",
+          "url": "https://blogs.loc.gov/now-see-hear/2022/03/national-film-registry-celebrating-casablanca-1942/",
+          "quote": "When Howard Koch, one of the writers, pointed out inconsistencies to him, Curtiz is reported by Koch to have answered, “Don’t worry what’s illogical. I make it go so fast nobody notices.”",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dantine-camp",
+      "start_ms": 4113985,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "I said 22.",
+        "cue_start_ms": 4113985,
+        "near": [
+          {
+            "text": "Do you wish to place another bet, sir?",
+            "cue_start_ms": 4105519
+          },
+          {
+            "text": "No. No, I guess not.",
+            "cue_start_ms": 4108647
+          },
+          {
+            "text": "Have you tried 22 tonight?",
+            "cue_start_ms": 4110524
+          },
+          {
+            "text": "Leave it there.",
+            "cue_start_ms": 4131711
+          }
+        ]
+      },
+      "text": "Jan, the young roulette player, is Helmut Dantine, who had been held in a concentration camp and left Europe after his release.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "CBC Radio q: Casablanca at 75: fascinating facts about one of the most famous films of all time (2017)",
+          "url": "https://amp.cbc.ca/radio/q/blog/casablanca-at-75-fascinating-facts-about-one-of-the-most-famous-films-of-all-time-1.4413515",
+          "quote": "Helmut Dantine, who played the Bulgarian roulette player, spent time in a concentration camp and left Europe after being freed.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "renoir-marseillaise",
+      "start_ms": 4475263,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "I'm shocked, shocked to find that gambling is going on in here.",
+        "cue_start_ms": 4475263,
+        "near": [
+          {
+            "text": "Clear the room at once.",
+            "cue_start_ms": 4468673
+          },
+          {
+            "text": "How can you close me up?",
+            "cue_start_ms": 4473720
+          },
+          {
+            "text": "- Your winnings, sir. - Thank you.",
+            "cue_start_ms": 4478892
+          },
+          {
+            "text": "Everybody out at once.",
+            "cue_start_ms": 4480977
+          }
+        ]
+      },
+      "text": "Film scholar Julian Jackson traces the anthem scene to a similar one in Jean Renoir's La Grande Illusion, made five years earlier.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "The scene of the singing of \"La Marseillaise\" in the bar is attributed by the film scholar Julian Jackson as an adaptation of a similar scene from Jean Renoir's film La Grande Illusion five years prior.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ireland-ban",
+      "start_ms": 4976722,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "How much I still love you.",
+        "cue_start_ms": 4976722,
+        "near": [
+          {
+            "text": "...if you knew what I went through.",
+            "cue_start_ms": 4969382
+          },
+          {
+            "text": "If you knew how much I loved you.",
+            "cue_start_ms": 4973052
+          },
+          {
+            "text": "And then?",
+            "cue_start_ms": 4993447
+          },
+          {
+            "text": "It wasn't long after we were married that Victor went back to Czechoslovakia.",
+            "cue_start_ms": 4996534
+          }
+        ]
+      },
+      "text": "Ireland banned the film in 1943 to protect wartime neutrality. When it was passed in 1945, cuts removed Rick and Ilsa's talk of their love affair.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "On March 19, 1943, the film was banned in Ireland for infringing on the Emergency Powers Order preserving wartime neutrality",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "It was passed with cuts on June 15, 1945, shortly after the EPO was lifted. The cuts were made to dialogue between Rick and Ilsa referring to their love affair.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "swell-twist",
+      "start_ms": 5403649,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "You can fill in your name and hers and leave anytime you please.",
+        "cue_start_ms": 5403649,
+        "near": [
+          {
+            "text": "The last man I want to see in America.",
+            "cue_start_ms": 5398018
+          },
+          {
+            "text": "You didn't come here to tell me this. You have the letters of transit.",
+            "cue_start_ms": 5400312
+          },
+          {
+            "text": "Why are you still interested in what happens to Laszlo?",
+            "cue_start_ms": 5406985
+          },
+          {
+            "text": "I'm not. But I am interested in what happens to Ilsa and me.",
+            "cue_start_ms": 5409822
+          }
+        ]
+      },
+      "text": "Before filming, writer Casey Robinson told Wallis the story was set up for a 'swell twist': Rick sending Ilsa away on the plane with Laszlo.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "as Casey Robinson wrote to Wallis before filming began, the ending of the film is",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "set up for a swell twist when Rick sends her away on the plane with Laszlo.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cardboard-plane",
+      "start_ms": 5732561,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Lisbon plane taking off in 10 minutes, east runway.",
+        "cue_start_ms": 5732561,
+        "near": [
+          {
+            "text": "At once, do you hear?",
+            "cue_start_ms": 5721925
+          },
+          {
+            "text": "MAN: Hello, radio tower?",
+            "cue_start_ms": 5730350
+          },
+          {
+            "text": "Visibility, 1 1/2 miles.",
+            "cue_start_ms": 5735939
+          },
+          {
+            "text": "Light ground fog. Depth of fog approximately 500.",
+            "cue_start_ms": 5738567
+          }
+        ]
+      },
+      "text": "The plane at the airport is a cardboard model, with little people as the crew to sell the scale. The fog hides how fake it looks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "was staged using little person extras and a proportionate cardboard plane. Fog was used to mask the model's unconvincing appearance.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "usual-suspects-car",
+      "start_ms": 6048126,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Round up the usual suspects.",
+        "cue_start_ms": 6048126,
+        "near": [
+          {
+            "text": "- Get me the radio tower. - Put it down!",
+            "cue_start_ms": 6024894
+          },
+          {
+            "text": "Major Strasser has been shot.",
+            "cue_start_ms": 6041786
+          },
+          {
+            "text": "[SPEAKING IN FRENCH]",
+            "cue_start_ms": 6058553
+          },
+          {
+            "text": "Well, Rick, you're not only a sentimentalist...",
+            "cue_start_ms": 6074486
+          }
+        ]
+      },
+      "text": "The ending clicked when the Epstein twins, driving together, hit on this order at the same moment. The line later gave The Usual Suspects (1995) its title.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "According to Julius Epstein, he and Philip were driving when they simultaneously came up with the idea for Renault to order the roundup of \"the usual suspects\"",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Casablanca (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+          "quote": "Indirectly, it provided the title for the 1995 neo-noir film The Usual Suspects.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

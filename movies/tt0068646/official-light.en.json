@@ -1,0 +1,388 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Godfather",
+  "ids": {
+    "imdb": "tt0068646"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10348380,
+    "release": "The.Godfather.1972.2160p.UHD.BluRay.x265.10bit.HDR.TrueHD.5.1-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "staten-island-house",
+      "start_ms": 453954,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "We're not taking the picture without Michael.",
+        "cue_start_ms": 453954,
+        "near": [
+          {
+            "text": "- Where's Michael? - Don't worry, he'll be here.",
+            "cue_start_ms": 449532
+          }
+        ]
+      },
+      "text": "This is a real house on Staten Island, and nearly 750 locals were hired as wedding guests.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Godfather",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389420757",
+          "quote": "The opening wedding scene was shot in a Staten Island neighborhood using almost 750 locals as extras. The house used as the Corleone household and the wedding location was at 110 Longfellow Avenue in the Todt Hill neighborhood of Staten Island.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-horse-head",
+      "start_ms": 1797921,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "There you are. $600,000 on four hoofs.",
+        "cue_start_ms": 1797921,
+        "near": [
+          {
+            "text": "- I only use his name when necessary. - Woltz: How's your drink?",
+            "cue_start_ms": 1785575
+          },
+          {
+            "text": "- Fine. - Now I'll show you something beautiful.",
+            "cue_start_ms": 1788787
+          },
+          {
+            "text": "You do appreciate beauty, don't you?",
+            "cue_start_ms": 1792291
+          },
+          {
+            "text": "I bet Russian czars never paid that for a single horse.",
+            "cue_start_ms": 1801133
+          }
+        ]
+      },
+      "text": "The horse's head seen later is real. It came from a dog-food company, from a horse due to be killed anyway.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Godfather",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389420757",
+          "quote": "One scene in the film involved an actual severed horse's head.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Godfather",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389420757",
+          "quote": "the head was obtained from a dog-food company from a horse that was to be killed regardless of the film.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "caan-neighborhood",
+      "start_ms": 2895476,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "I don't care how sick he is. Bring him to my father's house right now.",
+        "cue_start_ms": 2895476,
+        "near": [
+          {
+            "text": "- How often? - Only three, four times.",
+            "cue_start_ms": 2889261
+          },
+          {
+            "text": "- Freddy didn't want a new bodyguard. - Pick him up now.",
+            "cue_start_ms": 2891639
+          },
+          {
+            "text": "- You want anyone sent over here? - No. Go ahead.",
+            "cue_start_ms": 2900356
+          },
+          {
+            "text": "I'm going to have a couple of our people come over to the house.",
+            "cue_start_ms": 2912660
+          }
+        ]
+      },
+      "text": "Caan says Sonny needed no transformation: he grew up around these guys and copied their strut, down to two-toned shoes.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Vanity Fair: The Godfather Wars (2009)",
+          "url": "https://www.vanityfair.com/news/2009/03/godfather200903",
+          "quote": "“Obviously, I grew up in the neighborhood.” He adopted the strut and copied the way he’d seen gangsters always touching themselves, and he bought two-toned shoes that gave Sonny his lady-killer gait.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rehearsal-dinner",
+      "start_ms": 3785740,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "I'm Michael corleone. This is my father.",
+        "cue_start_ms": 3785740,
+        "near": [
+          {
+            "text": "What are you doing here? You're not supposed to be here.",
+            "cue_start_ms": 3781778
+          },
+          {
+            "text": "What happened to the guards?",
+            "cue_start_ms": 3789202
+          },
+          {
+            "text": "Your father had too many visitors. They interfered with hospital service.",
+            "cue_start_ms": 3791746
+          },
+          {
+            "text": "The police made them leave about 10 minutes ago.",
+            "cue_start_ms": 3797335
+          }
+        ]
+      },
+      "text": "Before shooting, the cast rehearsed for two weeks, including a dinner where everyone had to stay in character.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Godfather",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389420757",
+          "quote": "Before the filming began, the cast received a two-week period for rehearsal, which included a dinner where each actor and actress had to assume their character for its duration.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scene-saved-coppola",
+      "start_ms": 5047292,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "- How's the food in this restaurant? - Try the veal. It's the best in the city.",
+        "cue_start_ms": 5047292,
+        "near": [
+          {
+            "text": "McCluskey: I'll have it.",
+            "cue_start_ms": 5052881
+          }
+        ]
+      },
+      "text": "Coppola felt he could be fired any day. His job was only secure once executives saw this scene.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Vanity Fair: The Godfather Wars (2009)",
+          "url": "https://www.vanityfair.com/news/2009/03/godfather200903",
+          "quote": "Coppola was fighting battles on all sides; his job wasn’t really secure until the executives saw the masterly scene of Michael gunning down Sollozzo and McCluskey.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rota-fortunella",
+      "start_ms": 6036405,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "She would tempt the devil himself.",
+        "cue_start_ms": 6036405,
+        "near": [
+          {
+            "text": "We saw some real beauties.",
+            "cue_start_ms": 6027313
+          },
+          {
+            "text": "One of them struck our friend like a thunderbolt.",
+            "cue_start_ms": 6029440
+          },
+          {
+            "text": "Really put together.",
+            "cue_start_ms": 6046624
+          },
+          {
+            "text": "Right, calo?",
+            "cue_start_ms": 6048918
+          }
+        ]
+      },
+      "text": "Nino Rota's love theme lost its Academy nomination: he had used a similar score in the 1958 comedy Fortunella.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Godfather",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389420757",
+          "quote": "Upon further review of Rota's love theme from The Godfather, the academy found that Rota had used a similar score in Eduardo De Filippo's 1958 comedy Fortunella.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Godfather",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389420757",
+          "quote": "John Addison's score for Sleuth won this new vote, and thus replaced Rota's score on the official list of nominees.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tollbooth-runway",
+      "start_ms": 6981433,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Open the goddamn gate! Get off your ass.",
+        "cue_start_ms": 6981433,
+        "near": [
+          {
+            "text": "No, you just wait there.",
+            "cue_start_ms": 6967169
+          },
+          {
+            "text": "Go after him, go on!",
+            "cue_start_ms": 7003538
+          }
+        ]
+      },
+      "text": "The causeway tollbooths ahead were built on a runway at Mitchel Field. The scene took three days and over $100,000.",
+      "category": "location",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Godfather",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389420757",
+          "quote": "On June 22, the scene where Sonny is killed was shot on a runway at Mitchel Field in Uniondale, where three tollbooths were built",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Godfather",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389420757",
+          "quote": "The scene took three days to film and cost over $100,000.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pacino-delon",
+      "start_ms": 8082616,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "In five years the corleone family is going to be completely legitimate.",
+        "cue_start_ms": 8082616,
+        "near": [
+          {
+            "text": "Who's being naive, Kay?",
+            "cue_start_ms": 8073482
+          },
+          {
+            "text": "My father's way of doing things is over. Even he knows that.",
+            "cue_start_ms": 8076610
+          },
+          {
+            "text": "Trust me. That's all I can tell you about my business. Kay...",
+            "cue_start_ms": 8088622
+          },
+          {
+            "text": "Michael, why did you come here? Why?",
+            "cue_start_ms": 8094086
+          }
+        ]
+      },
+      "text": "Pacino couldn't picture himself as Michael at first. He imagined the character as someone more like Alain Delon.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Godfather",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389420757",
+          "quote": "However, Pacino himself couldn't envision himself in the role because he saw Michael Corleone as someone more glamorous, more self-contained — someone more like Alain Delon.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "family-extras",
+      "start_ms": 9375116,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I've decided to be godfather to Connie's baby.",
+        "cue_start_ms": 9375116,
+        "near": [
+          {
+            "text": "But I'm going to wait.",
+            "cue_start_ms": 9368317
+          },
+          {
+            "text": "After the baptism.",
+            "cue_start_ms": 9370278
+          },
+          {
+            "text": "And then I'll meet with Don barzini and tattaglia.",
+            "cue_start_ms": 9379036
+          },
+          {
+            "text": "All the heads of the five families.",
+            "cue_start_ms": 9384667
+          }
+        ]
+      },
+      "text": "Coppola's wife and two sons are extras in the baptism that follows.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Vanity Fair: The Godfather Wars (2009)",
+          "url": "https://www.vanityfair.com/news/2009/03/godfather200903",
+          "quote": "his wife and two sons were extras in the baptism scene at the end.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "novel-ending",
+      "start_ms": 10312511,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "I guess we both need a drink. Come on.",
+        "cue_start_ms": 10312511,
+        "near": [
+          {
+            "text": "Is it?",
+            "cue_start_ms": 10293742
+          }
+        ]
+      },
+      "text": "The novel ends more gently: Kay accepts Michael's choice. The film ends on her realizing how cold he is.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Godfather (novel)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384221378",
+          "quote": "The most significant deviation of the film from the novel was that the latter had a more positive ending than the film, in which Kay Corleone accepts Michael's decision to take over his father's business. The film ends with Kay's realization of Michael's callousness",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}
