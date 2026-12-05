@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "kill-ratio",
+  "start_ms": 978020,
+  "duration_ms": 11700,
+  "anchor": {
+    "text": "During Korea, the Navy kill ratio was 12-to-1.",
+    "cue_start_ms": 978020,
+    "near": [
+      {
+        "text": "We shot down 12 of their jets for every one of ours.",
+        "cue_start_ms": 981148
+      },
+      {
+        "text": "During Vietnam, that ratio fell to 3-to-1.",
+        "cue_start_ms": 984068
+      },
+      {
+        "text": "Our pilots become dependent upon missiles.",
+        "cue_start_ms": 986403
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The briefing mixes up its wars. A contemporary account of the shoot gives Korea's ratio as 17 to 1; 12 to 1 was what the Navy reached after Top Gun graduates went back to Vietnam.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+      "url": "https://theasc.com/article/flying-high-with-top-gun/",
+      "quote": "During the first years of the war, the kill ratio was three enemy planes (MIGs) shot down for every one American plane destroyed. (During Korea, the average had been 17 to 1 and in World War II, 15 to 1.)",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+      "url": "https://theasc.com/article/flying-high-with-top-gun/",
+      "quote": "When Top Gun graduates returned to the second half of the Vietnam War, the Navy’s kill ratio zoomed to 12 to 1.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

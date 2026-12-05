@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "slow-exposures",
+  "start_ms": 4381625,
+  "duration_ms": 9700,
+  "anchor": {
+    "text": "Open the pod doors, Hal.",
+    "cue_start_ms": 4381625,
+    "near": [
+      {
+        "text": "Prepare B-pod for EVA, Hal.",
+        "cue_start_ms": 4358018
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Discovery model was 55 feet long. To keep all of it sharp, frames were exposed for about 4 seconds each, so on the stage nothing seemed to move.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "American Cinematographer: Filming 2001: A Space Odyssey (Herb Lightman, 1968; republished 2018)",
+      "url": "https://theasc.com/articles/filming-2001-a-space-odyssey",
+      "quote": "We shot most of these scenes using slow exposures of 4 seconds per frame, and if you were standing on the stage you would not see anything moving.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: 2001: A Space Odyssey",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388505651",
+      "quote": "up to the 55-foot (17 m)-long model of the Discovery One spacecraft",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

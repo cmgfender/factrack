@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "alexa-mini",
+  "start_ms": 3826285,
+  "duration_ms": 9000,
+  "anchor": {
+    "text": "Stop. Twenty degrees east.",
+    "cue_start_ms": 3826285,
+    "near": [
+      {
+        "text": "Go north.",
+        "cue_start_ms": 3820487
+      },
+      {
+        "text": "Zoom in.",
+        "cue_start_ms": 3832708
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The film was shot almost entirely on one Arri Alexa XT Studio camera, but small Alexa Mini cameras were used for views from the spinners.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Blade Runner 2049",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389253332",
+      "quote": "They shot the project in 1.55:1 aspect ratio from a single Arri Alexa XT Studio camera with Zeiss Master Prime lenses, assisted with an attached crane arm or a dolly.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Blade Runner 2049",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389253332",
+      "quote": "Occasionally, Arri Alexa Mini cameras were used to represent views from the spinners, the vehicles used in the film.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
