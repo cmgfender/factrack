@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "grinspoon-blight",
+  "start_ms": 5423801,
+  "duration_ms": 8100,
+  "anchor": {
+    "text": "could look at his lungs.",
+    "cue_start_ms": 5423801,
+    "near": [
+      {
+        "text": "[COOP COUGHING]",
+        "cue_start_ms": 5414326
+      },
+      {
+        "text": "The dust.",
+        "cue_start_ms": 5417162
+      },
+      {
+        "text": "Lois, I have a friend who...",
+        "cue_start_ms": 5420957
+      },
+      {
+        "text": "- COOPER: Amelia, I'm sorry. - You were just being objective.",
+        "cue_start_ms": 5443521
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Astrobiologist David Grinspoon objected that even a voracious blight would need millions of years to drain the air's oxygen.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Interstellar (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+      "quote": "The astrobiologist David Grinspoon criticized the dire \"blight\" situation on Earth portrayed in the early scenes, pointing out that even with a voracious blight it would have taken millions of years to reduce the atmosphere's oxygen content.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

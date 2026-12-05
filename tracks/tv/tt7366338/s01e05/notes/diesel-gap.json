@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "diesel-gap",
+  "start_ms": 1153733,
+  "duration_ms": 7900,
+  "anchor": {
+    "text": "The backup generators took approximately one minute",
+    "cue_start_ms": 1153733,
+    "near": [
+      {
+        "text": "So, problem solved?",
+        "cue_start_ms": 1147066
+      },
+      {
+        "text": "Bryukhanov knew that the problem was not solved at all.",
+        "cue_start_ms": 1151107
+      },
+      {
+        "text": "to reach the speed required",
+        "cue_start_ms": 1157232
+      },
+      {
+        "text": "to power the pumps and prevent a meltdown,",
+        "cue_start_ms": 1159608
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real gap was 60 to 75 seconds: that is how long Chernobyl's three backup diesel generators needed to reach full load.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Chernobyl disaster",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+      "quote": "each of Chernobyl's reactors had three backup diesel generators to power the main pumps, but they took 60–75 seconds to reach full load capability.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

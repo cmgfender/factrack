@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "underwater-bullets",
+  "start_ms": 369286,
+  "duration_ms": 8400,
+  "anchor": {
+    "text": "Port and starboard, over...",
+    "cue_start_ms": 369286,
+    "near": [
+      {
+        "text": "Clear the murder holes!",
+        "cue_start_ms": 342676
+      },
+      {
+        "text": "Over the side!",
+        "cue_start_ms": 361236
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Even publications that praised the landing's accuracy flagged one error: bullets killing soldiers underwater, as in these shots.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Saving Private Ryan",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389370640",
+      "quote": "Several publications highlighted the accuracy of the Omaha Beach assault, down to the sound of gunfire, although some errors were noted, such as bullets killing soldiers underwater",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
