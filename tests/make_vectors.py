@@ -229,6 +229,14 @@ def option_cases():
             args = {"set": "official", "level": "heavy", "lang": "en", "categories": cats, "spoilers": spoilers}
             out.append({"bundle": b, "args": args,
                         "expected": fk.compile_track(b, "official", "heavy", "en", cats, spoilers=spoilers)})
+    # Turning a kind off frees its moments: the goof x wins its moment over the location note y (they overlap) and
+    # keeps the production note z out at Medium spacing; with goofs off, y takes its place and z follows at Heavy.
+    clash = bundle([note("x", 1000, category="continuity"), note("y", 1004, category="location"),
+                    note("z", 1100, category="production")], ["x", "y", "z"])
+    for level, cats in (("medium", []), ("medium", ["trivia", "details", "other"]), ("heavy", []),
+                        ("heavy", ["trivia", "details", "other"]), ("heavy", ["goofs"])):
+        args = {"set": "official", "level": level, "lang": "en", "categories": cats}
+        out.append({"bundle": clash, "args": args, "expected": fk.compile_track(clash, "official", level, "en", cats)})
     # Untrusted: a category that isn't a string counts as absent (SPEC 4), so it is "other" like u and z.
     odd = bundle(notes + [note("n", 3800, category=3), note("l", 4400, category=["music"])], ["c", "p", "m", "e", "u"])
     for cats in (["other"], ["music"]):
