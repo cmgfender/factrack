@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "part-talkie",
+  "start_ms": 1551132,
+  "duration_ms": 7800,
+  "anchor": {
+    "text": "\"First talking picture, The Jazz Singer. All-time smash end of first week.\"",
+    "cue_start_ms": 1551132,
+    "near": [
+      {
+        "text": "- Good morning, fellas. - Hiya, Don.",
+        "cue_start_ms": 1547212
+      },
+      {
+        "text": "Did you read Variety today?",
+        "cue_start_ms": 1549214
+      },
+      {
+        "text": "- All-time flop end of the second. - We start today.",
+        "cue_start_ms": 1555095
+      },
+      {
+        "text": "- Good luck. - Thanks.",
+        "cue_start_ms": 1558306
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Jazz Singer was really a part-talkie: Jolson's singing and speech are synchronized only in a few isolated sequences.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: The Jazz Singer",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381206337",
+      "quote": "The Jazz Singer is a 1927 American part-talkie musical drama film directed by Alan Crosland and produced by Warner Bros. Pictures. It is the first feature-length motion picture with both synchronized recorded music and lip-synchronous singing and speech (in several isolated sequences).",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
