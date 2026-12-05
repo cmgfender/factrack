@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "main-titles",
+  "start_ms": 190001,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "We need to go tomorrow.",
+    "cue_start_ms": 190001,
+    "near": [
+      {
+        "text": "- Tomorrow? - You heard me.",
+        "cue_start_ms": 192876
+      },
+      {
+        "text": "Go where?",
+        "cue_start_ms": 195959
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The opening title music changes every week. Nicholas Britell wrote each one as a variation on the first, colored by what just happened or what is coming.",
+  "category": "music",
+  "sources": [
+    {
+      "name": "StarWars.com: Nicholas Britell on Composing for Andor (2022)",
+      "url": "https://www.starwars.com/news/nicholas-britell-andor-interview",
+      "quote": "The first main title sort of sets the stage a bit, but each main title is a variation on that theme. And each time as we go, it's related sometimes to what we've just experienced, and sometimes to what we're about to experience.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Andor",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389189487",
+      "quote": "Gilroy contacted Nicholas Britell about composing for the series in 2020",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
