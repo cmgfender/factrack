@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "empire-hotel",
+  "start_ms": 5635755,
+  "duration_ms": 9700,
+  "anchor": {
+    "text": "Could I ask you a couple of questions?",
+    "cue_start_ms": 5635755,
+    "near": [
+      {
+        "text": "Well, what is it?",
+        "cue_start_ms": 5633378
+      },
+      {
+        "text": "What for? Who are you?",
+        "cue_start_ms": 5637257
+      },
+      {
+        "text": "My name is John Ferguson.",
+        "cue_start_ms": 5638675
+      },
+      {
+        "text": "Is this some kind of Gallup poll?",
+        "cue_start_ms": 5640385
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Judy's Empire Hotel is at 940 Sutter Street. It was called Hotel Vertigo from 2009, then Hotel Julian from 2024, with a restaurant named Carlotta's.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Vertigo (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+      "quote": "Originally called the York Hotel, It was known as Hotel Vertigo from 2009 until it was renovated and renamed Hotel Julian in 2024; in order to retain a nod to the film, the hotel restaurant was renamed Carlotta's.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Vertigo (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+      "quote": "\"The Empire Hotel\", where Judy lives, is located at 940 Sutter Street.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "who-heard",
+  "start_ms": 6692895,
+  "duration_ms": 8700,
+  "anchor": {
+    "text": "- And that's what you know about Rosebud? - Yeah.",
+    "cue_start_ms": 6692895,
+    "near": [
+      {
+        "text": "I heard him say it that other time too.",
+        "cue_start_ms": 6696899
+      },
+      {
+        "text": "He just said:",
+        "cue_start_ms": 6699943
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "If Kane died alone, who heard his last word? Asked that, Welles reportedly stared for a long time, then said: don't ever tell anyone.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "TCM: Trivia - Citizen Kane (1941), by Scott McGee (2004)",
+      "url": "https://www.tcm.com/articles/71646/trivia-citizen-kane-1941",
+      "quote": "When Welles was asked by friends how Kane's last words could have been heard when he died alone, Welles reportedly stared for a long time before saying, \"Don't you ever tell anyone of this.\"",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

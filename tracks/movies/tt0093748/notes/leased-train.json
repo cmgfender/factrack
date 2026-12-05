@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "leased-train",
+  "start_ms": 2240071,
+  "duration_ms": 8800,
+  "anchor": {
+    "text": "We're just going to make it.",
+    "cue_start_ms": 2240071,
+    "near": [
+      {
+        "text": "- Going home for Thanksgiving? - Yeah.",
+        "cue_start_ms": 2236567
+      },
+      {
+        "text": "Me, too.",
+        "cue_start_ms": 2238903
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The train they board was leased from a local short line, which now proudly calls its village 'The Movie Capital of Cattaraugus County'.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "WGRZ: Thanksgiving Classic: In 1987, 'Planes, Trains and Automobiles' filmed in Batavia",
+      "url": "https://wgrz.com/article/news/entertainment-news/thanksgiving-classic-in-1987-planes-trains-and-automobiles-filmed-in-batavia/71-494147879",
+      "quote": "Crews there shot scenes of Martin, Candy and passengers inside a train leased from the New York-Lake Erie rail line.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "New York & Lake Erie Railroad: About Us",
+      "url": "https://nylerailroad.com/about-us/",
+      "quote": "These two movie stints have definitely made South Dayton The Movie Capital of Cattaraugus County!",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

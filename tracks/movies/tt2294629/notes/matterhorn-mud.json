@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "matterhorn-mud",
+  "start_ms": 2619202,
+  "duration_ms": 7500,
+  "anchor": {
+    "text": "I'll replace your sled, and everything in it.",
+    "cue_start_ms": 2619202,
+    "near": [
+      {
+        "text": "Grab on!",
+        "cue_start_ms": 2604395
+      },
+      {
+        "text": "Pull, Sven. Pull!",
+        "cue_start_ms": 2605938
+      },
+      {
+        "text": "And I understand if you don't want to help me anymore.",
+        "cue_start_ms": 2624457
+      },
+      {
+        "text": "Of course I don't want to help her anymore. In fact,",
+        "cue_start_ms": 2633633
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Disney's Matterhorn simulator was built for Frozen's snow. It has since been upgraded to handle mud, foam and sand.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Walt Disney Animation Studios: Matterhorn",
+      "url": "https://disneyanimation.com/technology/matterhorn",
+      "quote": "Matterhorn is one of Disney Animation’s proprietary physically based simulators. It was originally developed for creating snow effects in Frozen (2013) .",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Walt Disney Animation Studios: Matterhorn",
+      "url": "https://disneyanimation.com/technology/matterhorn",
+      "quote": "Recently Matterhorn has been upgraded with more advanced constitutive models to be able to simulate more materials: mud, foam, sand etc.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

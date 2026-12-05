@@ -1,0 +1,40 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "bismarck-motel",
+  "start_ms": 5532698,
+  "duration_ms": 7500,
+  "anchor": {
+    "text": "Mr. Anderson, is this your burgundy '98 out here?",
+    "cue_start_ms": 5532698,
+    "near": [
+      {
+        "text": "Mr. Anderson?",
+        "cue_start_ms": 5528568
+      },
+      {
+        "text": "Could you open the door, please?",
+        "cue_start_ms": 5539079
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The motel 'outside of Bismarck' is the Hitching Post Motel in Forest Lake, north of Minneapolis. It is still open.",
+  "category": "location",
+  "spoiler": true,
+  "sources": [
+    {
+      "name": "Wikipedia: Fargo (1996 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+      "quote": "The motel \"outside of Bismarck\", where the police finally catch up with Jerry, is the Hitching Post Motel in Forest Lake, north of Minneapolis.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "CBS Minnesota (WCCO): 'Fargo' Cast Members Reflect As Iconic Minnesota Movie Turns 25 (2021)",
+      "url": "https://www.cbsnews.com/minnesota/news/fargo-cast-members-reflect-as-iconic-minnesota-movie-turns-25-how-could-you-ever-be-in-a-better-film/",
+      "quote": "The motel's still open today.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
