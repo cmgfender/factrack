@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "mig-28",
+  "start_ms": 384927,
+  "duration_ms": 8600,
+  "anchor": {
+    "text": "MIG-28s. No one's been this close before.",
+    "cue_start_ms": 384927,
+    "near": [
+      {
+        "text": "He's coming right at us.",
+        "cue_start_ms": 375960
+      },
+      {
+        "text": "Okay, buddy, what's on your mind?",
+        "cue_start_ms": 377545
+      },
+      {
+        "text": "Holy shit, there's two of them.",
+        "cue_start_ms": 382133
+      },
+      {
+        "text": "What the hell are they doing here? What's the position?",
+        "cue_start_ms": 386929
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "There is no such plane as a MiG-28; Soviet fighters got odd numbers. The 'MiGs' are Northrop F-5 Tiger IIs dressed up for the film.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "TCM: Top Gun (Frank Miller, 2003)",
+      "url": "https://www.tcm.com/articles/21800/top-gun",
+      "quote": "the planes are incorrectly identified as MiG 28's, a nonexistent classification (the Soviets used even numbers for ground craft; fighter planes had odd numbers). The planes were actually specially dressed F-5 Tiger II's.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Top Gun",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+      "quote": "The fictitious MIG-28 enemy aircraft was depicted by the Northrop F-5.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

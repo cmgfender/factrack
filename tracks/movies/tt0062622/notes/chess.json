@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "chess",
+  "start_ms": 3976637,
+  "duration_ms": 8600,
+  "anchor": {
+    "text": "Anyway, queen takes pawn.",
+    "cue_start_ms": 3976637,
+    "near": [
+      {
+        "text": "See you next Wednesday.",
+        "cue_start_ms": 3947233
+      },
+      {
+        "text": "Thank you, Hal. A bit flatter, please.",
+        "cue_start_ms": 3955116
+      },
+      {
+        "text": "Bishop takes Knight's pawn.",
+        "cue_start_ms": 3980433
+      },
+      {
+        "text": "Lovely move.",
+        "cue_start_ms": 3984395
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "HAL wins easily, but his analysis of the game contains small mistakes nobody catches, which can be read as an early hint of trouble.",
+  "category": "easter-egg",
+  "sources": [
+    {
+      "name": "Wikipedia: HAL 9000",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388632829",
+      "quote": "In the aforementioned game of chess HAL makes minor and undetected mistakes in his analysis, a possible foreshadowing of HAL's malfunctioning.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
