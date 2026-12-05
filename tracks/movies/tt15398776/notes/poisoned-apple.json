@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "poisoned-apple",
+  "start_ms": 253253,
+  "duration_ms": 8500,
+  "anchor": {
+    "text": "It's Niels Bohr.",
+    "cue_start_ms": 253253,
+    "near": [
+      {
+        "text": "Start again.",
+        "cue_start_ms": 247956
+      },
+      {
+        "text": "I need to go to the lecture, sir.",
+        "cue_start_ms": 249333
+      },
+      {
+        "text": "Damn, completely forgot.",
+        "cue_start_ms": 258050
+      },
+      {
+        "text": "All right. Let's go.",
+        "cue_start_ms": 259676
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The poisoned apple comes from Oppenheimer's own accounts and may not have happened. And there's no evidence Bohr was ever near it.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Oppenheimer (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+      "quote": "The scene where Oppenheimer poisons his tutor's apple at university is based on accounts that Oppenheimer gave of the incident, but it is unclear whether it occurred in real life.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Oppenheimer (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+      "quote": "There is no evidence that Niels Bohr nearly ate the apple or had any involvement in the incident.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

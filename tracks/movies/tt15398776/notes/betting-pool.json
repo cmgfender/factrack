@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "betting-pool",
+  "start_ms": 6479897,
+  "duration_ms": 8600,
+  "anchor": {
+    "text": "Oppie's taken a very modest three kilotons.",
+    "cue_start_ms": 6479897,
+    "near": [
+      {
+        "text": "-Teller's in with 45. -20.",
+        "cue_start_ms": 6483150
+      },
+      {
+        "text": "Twenty thousand tons of TNT,",
+        "cue_start_ms": 6485485
+      },
+      {
+        "text": "and does anyone want the side action",
+        "cue_start_ms": 6487863
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "In the real betting pool Oppenheimer picked just 0.3 kilotons. Teller guessed highest at 45; Rabi, last to arrive, took 18 and won.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Trinity (nuclear test)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388770820",
+      "quote": "Ramsey chose zero (a complete dud), Robert Oppenheimer chose 0.3 kilotons of TNT (1.3 TJ), Kistiakowsky 1.4 kilotons of TNT (5.9 TJ), and Bethe chose 8 kilotons of TNT (33 TJ). Rabi, the last to arrive, took the only remaining choice – 18 kilotons of TNT (75 TJ), which turned out to be the winner.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Trinity (nuclear test)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388770820",
+      "quote": "Teller was the most optimistic, predicting 45 kilotons of TNT (190 TJ).",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

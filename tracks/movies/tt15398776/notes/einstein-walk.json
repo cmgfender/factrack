@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "einstein-walk",
+  "start_ms": 3237404,
+  "duration_ms": 9800,
+  "anchor": {
+    "text": "Well, have you met Dr. Gödel?",
+    "cue_start_ms": 3237404,
+    "near": [
+      {
+        "text": "-Albert. -Hmm?",
+        "cue_start_ms": 3232441
+      },
+      {
+        "text": "Ah. Dr. Oppenheimer.",
+        "cue_start_ms": 3234443
+      },
+      {
+        "text": "We walk here most days.",
+        "cue_start_ms": 3238864
+      },
+      {
+        "text": "Trees are the most inspiring structures.",
+        "cue_start_ms": 3240574
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "They were friends, but the Einstein talks the film turns on never happened. Oppenheimer took his chain-reaction worry to Arthur Compton, not Einstein.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Oppenheimer (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+      "quote": "Oppenheimer and Einstein were friends, but the specific conversations which the film revolves around never happened. Oppenheimer took his concerns about an unstoppable chain reaction to physicist Arthur Compton at MIT, not Einstein.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
