@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "york-raid",
+  "start_ms": 6114317,
+  "duration_ms": 8200,
+  "anchor": {
+    "text": "What beast could do such a thing?",
+    "cue_start_ms": 6114317,
+    "near": [
+      {
+        "text": "Sire, thy own nephew.",
+        "cue_start_ms": 6110354
+      },
+      {
+        "text": "If he can sack York,",
+        "cue_start_ms": 6118446
+      },
+      {
+        "text": "he can invade lower England.",
+        "cue_start_ms": 6123159
+      },
+      {
+        "text": "We would stop him!",
+        "cue_start_ms": 6125203
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Wallace did raid northern England on a large scale, but he never got as far south as York, nor did he kill Edward I's nephew.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Braveheart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+      "quote": "Later, Wallace did carry out a large-scale raid into the north of England, but he did not get as far south as York, nor did he kill Edward I's nephew.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

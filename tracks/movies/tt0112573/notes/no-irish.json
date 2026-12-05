@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "no-irish",
+  "start_ms": 7202529,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Arrows cost money. Use up the Irish. The dead cost nothing.",
+    "cue_start_ms": 7202529,
+    "near": [
+      {
+        "text": "Not the archers.",
+        "cue_start_ms": 7197232
+      },
+      {
+        "text": "My scouts tell me their archers are miles away",
+        "cue_start_ms": 7198942
+      },
+      {
+        "text": "and no threat to us.",
+        "cue_start_ms": 7201069
+      },
+      {
+        "text": "And send in the infantry and cavalry.",
+        "cue_start_ms": 7206992
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Those Irish conscripts never existed: no Irish troops fought at Falkirk.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Braveheart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+      "quote": "The \"Irish conscripts\" at the Battle of Falkirk are unhistorical; there were no Irish troops at Falkirk",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

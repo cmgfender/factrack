@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "regent-raymond",
+  "start_ms": 6464760,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "My son will be king, and I his regent. I must rule for him.",
+    "cue_start_ms": 6464760,
+    "near": [
+      {
+        "text": "Then we will leave it.",
+        "cue_start_ms": 6452760
+      },
+      {
+        "text": "And live how? Live where?",
+        "cue_start_ms": 6456040
+      },
+      {
+        "text": "Balian, my brother's dying.",
+        "cue_start_ms": 6459440
+      },
+      {
+        "text": "And not just in Jerusalem, but Ankara, ashkelon, Beirut...",
+        "cue_start_ms": 6469800
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Historically, the boy king's regent was not his mother but Count Raymond III of Tripoli.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Baldwin V of Jerusalem",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1375916297",
+      "quote": "When Baldwin IV died, Count Raymond III of Tripoli assumed government on behalf of the child king.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "carrick",
+  "start_ms": 1209125,
+  "duration_ms": 6400,
+  "anchor": {
+    "text": "Among these was Robert, the 17th Earl of Bruce,",
+    "cue_start_ms": 1209125,
+    "near": [
+      {
+        "text": "-A most excellent idea, sire. -Is it?",
+        "cue_start_ms": 1195778
+      },
+      {
+        "text": "Now in Edinburgh were gathered the council of Scottish nobles.",
+        "cue_start_ms": 1204412
+      },
+      {
+        "text": "a leading contender for the crown of Scotland.",
+        "cue_start_ms": 1213796
+      },
+      {
+        "text": "I hear that Longshanks has granted prima nocte.",
+        "cue_start_ms": 1223139
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "There was no \"Earl of Bruce\": before he became king, Robert the Bruce's title was Earl of Carrick.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Braveheart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+      "quote": "His title before becoming king was Earl of Carrick, not Earl of Bruce.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Braveheart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+      "quote": "Robert the Bruce did change sides between the Scots loyalists and the English",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

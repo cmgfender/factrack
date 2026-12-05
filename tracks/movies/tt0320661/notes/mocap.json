@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "mocap",
+  "start_ms": 9041320,
+  "duration_ms": 9300,
+  "anchor": {
+    "text": "Get them to the walls.",
+    "cue_start_ms": 9041320,
+    "near": [
+      {
+        "text": "Bring water!",
+        "cue_start_ms": 9046120
+      },
+      {
+        "text": "Get the machines to the walls.",
+        "cue_start_ms": 9049720
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The digital siege crews came from motion capture, with real-weight replica machines: 20 operators per trebuchet, a team of 50 per siege tower.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Animation World Network: Kingdom of Heaven: MPC's Sword and Sandal Hat Trick (2005)",
+      "url": "https://www.awn.com/vfxworld/kingdom-heaven-mpcs-sword-and-sandal-hat-trick",
+      "quote": "Reproductions of the various war machines, with real ropes and actual weight, were used to obtain realistic manning movements from the performers. The data was then archived in groups corresponding to each machine: there was the trebuchet group with its 20 different pre-animated operators, the siege tower group with its team of 50",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "moray-missing",
+  "start_ms": 4909238,
+  "duration_ms": 8000,
+  "anchor": {
+    "text": "Do it and let the English see you do it.",
+    "cue_start_ms": 4909238,
+    "near": [
+      {
+        "text": "ride round behind our position and flank them.",
+        "cue_start_ms": 4904525
+      },
+      {
+        "text": "We must not divide our forces.",
+        "cue_start_ms": 4907653
+      },
+      {
+        "text": "They'll think we run away.",
+        "cue_start_ms": 4913325
+      },
+      {
+        "text": "Take out their archers. I'll meet you in the middle.",
+        "cue_start_ms": 4915619
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Missing from this battle: Andrew Moray, the joint commander of the Scots army, who was fatally wounded at Stirling Bridge.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Braveheart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+      "quote": "it has no bridge (or Andrew Moray, joint commander of the Scots army, who was fatally wounded in the battle)",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Braveheart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+      "quote": "Wallace did win an important victory at the Battle of Stirling Bridge",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

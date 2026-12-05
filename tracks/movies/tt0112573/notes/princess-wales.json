@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "princess-wales",
+  "start_ms": 6398893,
+  "duration_ms": 8200,
+  "anchor": {
+    "text": "I am the Princess of Wales.",
+    "cue_start_ms": 6398893,
+    "near": [
+      {
+        "text": "I come as the king's servant and with his authority.",
+        "cue_start_ms": 6401020
+      },
+      {
+        "text": "To do what?",
+        "cue_start_ms": 6405024
+      },
+      {
+        "text": "To discuss the king's proposals.",
+        "cue_start_ms": 6407526
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "She couldn't have been: Isabella and Edward II only married at Boulogne-sur-Mer on 25 January 1308, after he was already king.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Isabella of France",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389185422",
+      "quote": "Isabella and Edward II were finally married at Boulogne-sur-Mer on 25 January 1308.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Braveheart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+      "quote": "was not married to Edward II until he was already king",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

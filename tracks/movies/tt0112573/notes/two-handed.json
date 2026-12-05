@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "two-handed",
+  "start_ms": 8391216,
+  "duration_ms": 8000,
+  "anchor": {
+    "text": "He's given up his sword.",
+    "cue_start_ms": 8391216,
+    "near": [
+      {
+        "text": "It's William Wallace, sure.",
+        "cue_start_ms": 8388005
+      },
+      {
+        "text": "Be ready.",
+        "cue_start_ms": 8394136
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Gibson's two-handed long sword wasn't in wide use at the time; a one-handed sword and shield would have been more accurate.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Braveheart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+      "quote": "The two-handed long swords used by Gibson in the film were not in wide use in the period. A one-handed sword and shield would have been more accurate",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

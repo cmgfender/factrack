@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ransom",
+  "start_ms": 10299360,
+  "duration_ms": 9700,
+  "anchor": {
+    "text": "I will give every soul safe conduct to Christian lands. Every soul.",
+    "cue_start_ms": 10299360,
+    "near": [
+      {
+        "text": "If my army will die, so will your city.",
+        "cue_start_ms": 10283840
+      },
+      {
+        "text": "Do you offer terms? I ask none.",
+        "cue_start_ms": 10292440
+      },
+      {
+        "text": "The women, the children, the old.",
+        "cue_start_ms": 10306000
+      },
+      {
+        "text": "And all your knights and soldiers and your queen.",
+        "cue_start_ms": 10309080
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real terms weren't free: Latin Christians bought safe passage with a ransom of 10 dinars, and Balian paid 30,000 to free 7,000 who could not pay.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Siege of Jerusalem (1187)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384264893",
+      "quote": "Those Christians of Crusader origin were allowed to leave Jerusalem for other lands along with their goods through a safe passage via Akko by paying a ransom of 10 dinars.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Siege of Jerusalem (1187)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384264893",
+      "quote": "Balian paid 30,000 dinars for freeing 7,000 of those unable to pay from the treasury of the city.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

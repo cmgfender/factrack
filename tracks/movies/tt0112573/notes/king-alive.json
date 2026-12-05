@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "king-alive",
+  "start_ms": 121705,
+  "duration_ms": 7700,
+  "anchor": {
+    "text": "claimed the throne of Scotland for himself.",
+    "cue_start_ms": 121705,
+    "near": [
+      {
+        "text": "and the king of England,",
+        "cue_start_ms": 116033
+      },
+      {
+        "text": "a cruel pagan known as Edward the Longshanks,",
+        "cue_start_ms": 117826
+      },
+      {
+        "text": "Scotland's nobles fought him",
+        "cue_start_ms": 125417
+      },
+      {
+        "text": "and fought each other over the crown.",
+        "cue_start_ms": 128045
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Wrong from the first title card: in 1280 Scotland's King Alexander III was still alive, and so were both of his sons.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Reactor: Medieval Matters: The Many Sins of Braveheart, Michael Livingston (2018)",
+      "url": "https://reactormag.com/medieval-matters-the-many-sins-of-braveheart/",
+      "quote": "In 1280, Scotland’s King Alexander III was still alive, as were both of his sons, Alexander and David.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
