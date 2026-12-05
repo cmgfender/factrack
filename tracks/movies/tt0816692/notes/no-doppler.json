@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "no-doppler",
+  "start_ms": 3947694,
+  "duration_ms": 10400,
+  "anchor": {
+    "text": "A literal heart of darkness.",
+    "cue_start_ms": 3947694,
+    "near": [
+      {
+        "text": "- You don't say much, do you? - TARS talks plenty for both of us.",
+        "cue_start_ms": 3928466
+      },
+      {
+        "text": "- Romilly, are you reading these forces? - ROMILLY: It's unbelievable.",
+        "cue_start_ms": 3941521
+      },
+      {
+        "text": "If we could just see the collapsed star inside...",
+        "cue_start_ms": 3953992
+      },
+      {
+        "text": "the singularity, yeah, we'd solve gravity.",
+        "cue_start_ms": 3956870
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "A deliberate inaccuracy: a real disk would be blue and bright on one side, red and dim on the other. The filmmakers left the Doppler shift out as too confusing.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Air & Space/Smithsonian: Interstellar's Scientific Fact-Checker (2014)",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/can-wormholes-180953314/",
+      "quote": "If you do it fully right, including the Doppler shifts, due to the motion of the accretion disk towards you on one side and away from you on the other, the side where the gas is moving towards you gets shifted to the blue in color and becomes far more intense in brightness.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Air & Space/Smithsonian: Interstellar's Scientific Fact-Checker (2014)",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/can-wormholes-180953314/",
+      "quote": "So the bottom line was, leave out the Doppler shift so this accretion disk can be understandable",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
