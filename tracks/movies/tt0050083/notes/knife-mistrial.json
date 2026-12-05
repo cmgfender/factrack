@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "knife-mistrial",
+  "start_ms": 1737703,
+  "duration_ms": 9600,
+  "anchor": {
+    "text": "I bought that at a little pawnshop just two blocks from the boy's house.",
+    "cue_start_ms": 1737703,
+    "near": [
+      {
+        "text": "I went out walking for a couple of hours last night.",
+        "cue_start_ms": 1733282
+      },
+      {
+        "text": "I walked through the boy's neighborhood.",
+        "cue_start_ms": 1735618
+      },
+      {
+        "text": "It cost six dollars.",
+        "cue_start_ms": 1740800
+      },
+      {
+        "text": "It's against the law to buy or sell switchblade knives.",
+        "cue_start_ms": 1742333
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Sotomayor has said a juror doing his own research and bringing in a matching knife would not be allowed on a real jury, and could cause a mistrial.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: 12 Angry Men",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387047508",
+      "quote": "Sotomayor noted that events such as Juror 8 entering a similar knife into the proceeding; performing outside research into the case matter in the first place",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: 12 Angry Men",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387047508",
+      "quote": "would not be allowed in a real-life jury situation, and in fact would have yielded a mistrial",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
