@@ -469,6 +469,7 @@ JOIN_GAP_MS = 1500  # two back-to-back cues this close may be one line split in 
 WRONG_LINE_MS = 10_000  # a match this far off from both (agreeing) neighbours found the wrong copy of a line
 WRONG_RATIO = 4  # ... or, when the neighbours drift apart, this many times further off than they are from each other
 NEAR_MIN_WORDS = 2  # a one-word near line is never tried
+ANYWHERE_MIN_WORDS = 3  # a line looked for in the whole copy needs this many words
 
 
 def _candidates(cues: list[dict]) -> list[list[tuple[int, str]]]:
@@ -478,14 +479,16 @@ def _candidates(cues: list[dict]) -> list[list[tuple[int, str]]]:
     return [singles, pairs]
 
 
-def _match(text: str, expected: int, groups) -> tuple[str, int | None]:
-    """Where this copy says `text`, within 15 minutes of `expected`: single cues first, then joined pairs.
+def _match(text: str, expected: int | None, groups) -> tuple[str, int | None]:
+    """Where this copy says `text`, within 15 minutes of `expected` (anywhere when None): single cues first,
+    then joined pairs.
 
     Returns ("one", start) for exactly one place, ("many", None) when the line is said in several places (a
     repeated line like "Zihuatanejo." can't pin a moment), or ("none", None).
     """
     for group in groups:
-        hits = {start for start, line in group if abs(start - expected) <= WINDOW_MS and similar(text, line)}
+        hits = {start for start, line in group
+                if (expected is None or abs(start - expected) <= WINDOW_MS) and similar(text, line)}
         if len(hits) == 1:
             return "one", hits.pop()
         if hits:
@@ -528,19 +531,31 @@ def sync(track: dict, cues: list[dict]) -> tuple[dict, dict]:
     found: dict[int, tuple[int, int]] = {}  # note index -> (anchor time in the reference, time in this copy)
     absent: set[int] = set()  # notes with near lines, none of which this copy has: their scene was cut
     by_near: set[int] = set()  # notes matched by one of their near lines rather than their anchor
+    last = 0  # the latest match's offset (copy time minus reference time), in note order
     for i, n in enumerate(notes):
-        kinds = []
         a_text = _dict(n.get("anchor")).get("text")
         has_anchor = isinstance(a_text, str) and a_text != ""
-        for j, (text, ref_ms) in enumerate(_anchors(n)):  # the anchor line, then the lines around it
-            kind, at = _match(text, ref_ms, groups)
-            kinds.append(kind)
-            if kind == "one":
-                found[i] = (ref_ms, at)
-                if j > 0 or not has_anchor:
-                    by_near.add(i)
+        lines = _anchors(n)  # the anchor line, then the lines around it
+        # Look where the reference has each line; if none is there, where the copy has been running so far; then
+        # anywhere in the copy, for lines of 3 words or more. A copy that has lost more than the search window (a
+        # theatrical cut of a long director's cut) still finds its lines.
+        for shift in (0, last, None) if last else (0, None):
+            kinds = []
+            for j, (text, ref_ms) in enumerate(lines):
+                if shift is None and len(_words(text)) < ANYWHERE_MIN_WORDS:
+                    kinds.append("none")
+                    continue
+                kind, at = _match(text, None if shift is None else ref_ms + shift, groups)
+                kinds.append(kind)
+                if kind == "one":
+                    found[i] = (ref_ms, at)
+                    last = at - ref_ms
+                    if j > 0 or not has_anchor:
+                        by_near.add(i)
+                    break
+            if i in found or not all(k == "none" for k in kinds):
                 break
-        if len(kinds) > 1 and all(k == "none" for k in kinds):
+        if len(lines) > 1 and i not in found and all(k == "none" for k in kinds):
             absent.add(i)
 
     # Speed: the candidate under which neighbouring matched lines jump least often (a jump is an added or

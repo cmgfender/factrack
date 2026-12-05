@@ -385,6 +385,7 @@ export function similar(a, b) {
 
 // ------------------------------------------------------------ fitting to a copy
 
+const ANYWHERE_MIN_WORDS = 3;  // a line looked for in the whole copy needs this many words
 const AGREE_MS = 1500, WINDOW_MS = 15 * 60000, JOIN_GAP_MS = 1500, WRONG_LINE_MS = 10000;
 const WRONG_RATIO = 4;     // a match this many times further from both neighbours than they are from each other is wrong
 const NEAR_MIN_WORDS = 2;  // a one-word near line ("No!") is said all through a film: never tried
@@ -399,12 +400,15 @@ function candidates(cues) {
   return [singles, pairs];
 }
 
-// Where this copy says `text` within 15 minutes of `expected`: [start] for exactly one place, [] for none or
-// several (a repeated line like "Zihuatanejo." can't pin a moment). Single cues first, then joined pairs.
+// Where this copy says `text` within 15 minutes of `expected` (anywhere when null): [start] for exactly one place,
+// null for several (a repeated line like "Zihuatanejo." can't pin a moment), [] for none. Single cues first, then
+// joined pairs.
 function match(text, expected, groups) {
   for (const group of groups) {
     const hits = new Set();
-    for (const [start, line] of group) if (Math.abs(start - expected) <= WINDOW_MS && similar(text, line)) hits.add(start);
+    for (const [start, line] of group) {
+      if ((expected === null || Math.abs(start - expected) <= WINDOW_MS) && similar(text, line)) hits.add(start);
+    }
     if (hits.size === 1) return [...hits];  // found once: a match
     if (hits.size) return null;             // found several times: ambiguous
   }
@@ -438,21 +442,31 @@ export function sync(track, cues) {
   const found = new Map();
   const absent = new Set();  // notes with near lines, none of which this copy has: their scene was cut
   const byNear = new Set();  // notes matched by one of their near lines rather than their anchor
+  let last = 0;  // the latest match's offset (copy time minus reference time), in note order
   notes.forEach((n, i) => {
-    const lines = anchors(n);
+    const lines = anchors(n);  // the anchor line, then the lines around it
     const hasAnchor = typeof obj(n.anchor).text === "string" && obj(n.anchor).text !== "";
+    // Look where the reference has each line; if none is there, where the copy has been running so far; then
+    // anywhere in the copy, for lines of 3 words or more. A copy that has lost more than the search window (a
+    // theatrical cut of a long director's cut) still finds its lines.
     let none = 0;
-    for (let j = 0; j < lines.length; j++) {
-      const [text, refMs] = lines[j];
-      const at = match(text, refMs, groups);
-      if (at && at.length) {
-        found.set(i, [refMs, at[0]]);
-        if (j > 0 || !hasAnchor) byNear.add(i);
-        break;
+    for (const shift of last ? [0, last, null] : [0, null]) {
+      none = 0;
+      for (let j = 0; j < lines.length; j++) {
+        const [text, refMs] = lines[j];
+        if (shift === null && normalize(text).length < ANYWHERE_MIN_WORDS) { none++; continue; }
+        const at = match(text, shift === null ? null : refMs + shift, groups);
+        if (at && at.length) {
+          found.set(i, [refMs, at[0]]);
+          last = at[0] - refMs;
+          if (j > 0 || !hasAnchor) byNear.add(i);
+          break;
+        }
+        if (at) none++;
       }
-      if (at) none++;
+      if (found.has(i) || none !== lines.length) break;
     }
-    if (lines.length > 1 && none === lines.length) absent.add(i);
+    if (lines.length > 1 && !found.has(i) && none === lines.length) absent.add(i);
   });
   const idx = [...found.keys()].sort((a, b) => a - b);
   let speed = 1.0;

@@ -589,6 +589,30 @@ def quality_cases():
     return cases
 
 
+def long_cut_case():
+    """A theatrical cut 25 minutes shorter than the director's cut the notes were timed on (SPEC 6.3 step 1): once
+    the copy has lost more than the 15-minute search window, lines are looked for where the copy has been running,
+    then anywhere. Notes in the cut scenes are hidden; the rest land on their own lines."""
+    def word(k):  # made-up words, so no two lines share more than a word or two
+        out = ""
+        for _ in range(3):  # k written in syllables: every word is different
+            out += "bdfgklmnprstvz"[k % 14] + "aeiou"[(k // 14) % 5]
+            k //= 70
+        return out
+    lines = [(60 * k + 20, " ".join(word(k * 4 + j) for j in range(4)).capitalize() + ".") for k in range(70)]
+    cut = range(12, 37)  # minutes 12 to 36 are not in this copy
+    notes = []
+    for k in range(2, 70, 4):
+        t, text = lines[k]
+        near = [{"text": lines[j][1], "cue_start_ms": lines[j][0] * 1000} for j in (k - 1, k + 1) if 0 <= j < 70]
+        notes.append(note(f"m{k:02}", t, f"A note at minute {k}.", anchor={"text": text, "cue_start_ms": t * 1000,
+                                                                              "near": near}))
+    track = fk.compile_track(bundle(notes, [n["id"] for n in notes], runtime=70 * 60000), "all", "heavy")
+    copy = [((t - (25 * 60 if k >= 37 else 0)) * 1000, (t - (25 * 60 if k >= 37 else 0)) * 1000 + 3000, text)
+            for k, (t, text) in enumerate(lines) if k not in cut]
+    return track, srt(copy)
+
+
 def cut_track(editions=None, edition="Director's Cut"):
     """A track timed on a 3-hour director's cut, with a theatrical cut that drops 100-200 s and 400-450 s, and an
     extended edition 5 minutes longer."""
@@ -689,6 +713,7 @@ def main():
         print(name, stats, [(n["id"], n["start_ms"], n["sync"]["method"]) for n in fitted["notes"]])
     for name, (track, dialogue) in {"05-repeated-line": repeat_case(), "06-uneven-drift": drift_case(),
                                     "14-editions-left-out": (cut_track(), srt(copy_lines(5000))),
+                                    "15-long-cut": long_cut_case(),
                                     "08-japanese": japanese_case(), "09-webvtt-dialogue": webvtt_case(),
                                     **wrong_scene_cases()}.items():
         fitted, stats = fk.sync(track, fk.parse_srt(dialogue))

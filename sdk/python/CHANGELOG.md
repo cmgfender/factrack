@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Fitting (`sync`) finds a copy's lines even when it lost more than 15 minutes before them, as a theatrical cut of a
+  long director's cut does (SPEC 6.3 step 1): a note whose lines aren't near their reference times is looked for at
+  the offset the copy has been running at, then anywhere in the copy (lines of 3 words or more). Before, every note
+  after a long cut was hidden. Checked against the new `sync/15-long-cut` vector.
 - Films with more than one cut (SPEC 3.1, 6.7): a title may list other cuts in `editions`, each with a map from the
   reference's times. Without the copy's dialogue, `to_cut(track, edition, duration_ms)`, `pick_cut`, `cuts` and `cut_key`; `fetch_track`, `open_session` and `Session` take `edition` and `duration_ms`: the copy's cut name (as Plex, Jellyfin and Emby keep it) or
   running time picks the cut, and notes move to it, hiding those in scenes it doesn't have. With dialogue, fitting

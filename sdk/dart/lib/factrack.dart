@@ -553,6 +553,7 @@ bool similar(String a, String b) {
 
 const _agreeMs = 1500, _windowMs = 15 * 60000, _joinGapMs = 1500, _wrongLineMs = 10000;
 const _wrongRatio = 4; // a match this many times further from both neighbours than they are from each other is wrong
+const _anywhereMinWords = 3; // a line looked for in the whole copy needs this many words
 const _nearMinWords = 2; // a one-word near line ("No!") is said all through a film: never tried
 const speeds = [1.0, 24000 / 25025, 25025 / 24000];
 
@@ -574,11 +575,12 @@ class SyncResult {
 const _ambiguous = -1; // the line was found several times
 
 /// The one start time where the copy says [text], [_ambiguous], or null when it isn't there at all.
-int? _match(String text, int expected, List<List<MapEntry<int, String>>> groups) {
+/// A null [expected] looks anywhere in the copy.
+int? _match(String text, int? expected, List<List<MapEntry<int, String>>> groups) {
   for (final group in groups) {
     final hits = <int>{};
     for (final c in group) {
-      if ((c.key - expected).abs() <= _windowMs && similar(text, c.value)) hits.add(c.key);
+      if ((expected == null || (c.key - expected).abs() <= _windowMs) && similar(text, c.value)) hits.add(c.key);
     }
     if (hits.length == 1) return hits.first;
     if (hits.isNotEmpty) return _ambiguous;
@@ -624,22 +626,35 @@ SyncResult sync(Json track, List<Cue> cues) {
   final found = <int, List<int>>{};
   final absent = <int>{}; // notes with near lines, none of which this copy has: their scene was cut
   final byNear = <int>{}; // notes matched by one of their near lines rather than their anchor
+  var last = 0; // the latest match's offset (copy time minus reference time), in note order
   for (var i = 0; i < notes.length; i++) {
     final lines = _anchors(notes[i]);
     final anchorText = _obj(notes[i]['anchor'])['text'];
     final hasAnchor = anchorText is String && anchorText.isNotEmpty;
+    // Look where the reference has each line; if none is there, where the copy has been running so far; then
+    // anywhere in the copy, for lines of 3 words or more. A copy that has lost more than the search window (a
+    // theatrical cut of a long director's cut) still finds its lines.
     var none = 0;
-    for (var j = 0; j < lines.length; j++) {
-      final a = lines[j];
-      final at = _match(a.key, a.value, groups);
-      if (at != null && at != _ambiguous) {
-        found[i] = [a.value, at];
-        if (j > 0 || !hasAnchor) byNear.add(i);
-        break;
+    for (final shift in last != 0 ? <int?>[0, last, null] : <int?>[0, null]) {
+      none = 0;
+      for (var j = 0; j < lines.length; j++) {
+        final a = lines[j];
+        if (shift == null && normalize(a.key).length < _anywhereMinWords) {
+          none++;
+          continue;
+        }
+        final at = _match(a.key, shift == null ? null : a.value + shift, groups);
+        if (at != null && at != _ambiguous) {
+          found[i] = [a.value, at];
+          last = at - a.value;
+          if (j > 0 || !hasAnchor) byNear.add(i);
+          break;
+        }
+        if (at == null) none++;
       }
-      if (at == null) none++;
+      if (found.containsKey(i) || none != lines.length) break;
     }
-    if (lines.length > 1 && none == lines.length) absent.add(i);
+    if (lines.length > 1 && !found.containsKey(i) && none == lines.length) absent.add(i);
   }
   final idx = found.keys.toList()..sort();
   var speed = 1.0;

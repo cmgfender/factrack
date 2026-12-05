@@ -499,7 +499,7 @@ words and, with *shared* the size of the multiset intersection of their words, e
 (`|start − T| ≤ 900000`) for those that say the same thing. If that finds none, do the same among **joined pairs**:
 each two consecutive cues where the second starts at most 1,500 ms after the first ends, with text `first + " " +
 second` and the first's start. The result is **one** (every hit has the same start: that start), **many** (hits at
-different starts), or **none**.
+different starts), or **none**. To find a line **anywhere**, do the same without the time limit.
 
 ### 6.3 Steps
 
@@ -511,8 +511,13 @@ Constants: AGREE = 1,500, WRONG = 10,000, RATIO = 4, SPEEDS = (1, 24000/25025, 2
    when its text is a string and its time an integer ≥ 0 (an anchor with a string text and no such time is looked
    for at `start_ms`), and notes that aren't usable (4) are left out of the fit. The first line found **one** gives the note
    its match: the pair (that line's reference time, the copy time found). The match is **by a near line** when that
-   line is not the anchor (or the anchor's text is empty). A note that tried two or more lines and found **none** for
-   every one is **absent**.
+   line is not the anchor (or the anchor's text is empty). Each line is first looked for at its reference time. If
+   every line of the note found **none**, try them all again at reference time + L, where L is the latest match so
+   far's `copy − reference` (skip this pass while L is 0, including before any match), and then **anywhere**,
+   where a line of fewer than 3 words counts as **none** without being looked for. Stop at the first pass in which
+   a line was found **one** or **many**. A note that tried two or more lines and found **none** for every one in
+   every pass is **absent**. (A cut that lost more than 15 minutes, like a theatrical cut of a long director's cut,
+   is still found this way.)
 2. **Speed.** If any note matched, for each speed S compute each matched note's offset `copy − floor(ref × S)`, in
    note order; count *jumps* (consecutive offsets differing by more than AGREE) and the *spread* (largest offset
    minus smallest). Use the speed with the fewest jumps, then the smallest spread, then the earliest in SPEEDS. If
@@ -570,7 +575,10 @@ A repeated short line ("Zihuatanejo.") is never trusted, because it is found in 
 by a second or two between neighbouring lines, so neighbours don't have to agree exactly for step 3 to catch a
 wrong match: a match minutes away from two neighbours a couple of seconds apart is still wrong. A note's own anchor
 line, found at either end of the matches, is trusted, because a copy may add or cut a scene right after it. A note whose lines
-appear nowhere in a copy that otherwise matches belongs to a scene that copy doesn't have. Files are never changed:
+appear nowhere in a copy that otherwise matches belongs to a scene that copy doesn't have. A copy that lost a long
+stretch (a theatrical cut can be 40 minutes shorter than a director's cut) still finds its later lines, first at the
+offset the copy has been running at and then anywhere in it; short lines aren't looked for anywhere, because they
+recur. Files are never changed:
 only what is shown moves.
 
 ### 6.7 Other cuts without dialogue
