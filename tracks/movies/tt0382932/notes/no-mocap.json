@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "no-mocap",
+  "start_ms": 6146977,
+  "duration_ms": 9200,
+  "anchor": {
+    "text": "Come on. Bring some food over here, we're starving!",
+    "cue_start_ms": 6146977,
+    "near": [
+      {
+        "text": "Surprise me.",
+        "cue_start_ms": 6127277
+      },
+      {
+        "text": "Hey, believe me, that story gets better when I tell it, okay?",
+        "cue_start_ms": 6141477
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Stay for the credits: a \"Quality Assurance Guarantee\" says the film was animated without motion capture. Bird says including it was his idea.",
+  "category": "easter-egg",
+  "sources": [
+    {
+      "name": "Wikipedia: Ratatouille (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388123348",
+      "quote": "The film was animated with traditional techniques rather than motion capture, as stated in a \"Quality Assurance Guarantee\" at the end of the credits.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: Ratatouille (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388123348",
+      "quote": "Bird claimed that the \"guarantee\" was unrelated to Cars's Oscar loss and that it was his idea to include it",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

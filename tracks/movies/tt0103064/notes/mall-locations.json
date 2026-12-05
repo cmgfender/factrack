@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "mall-locations",
+  "start_ms": 1545838,
+  "duration_ms": 10100,
+  "anchor": {
+    "text": "He said he was going to the galleria?",
+    "cue_start_ms": 1545838,
+    "near": [
+      {
+        "text": "Car horns honk",
+        "cue_start_ms": 1532408
+      },
+      {
+        "text": "Girl You just missed him. He was here 15 minutes ago.",
+        "cue_start_ms": 1543043
+      },
+      {
+        "text": "The galleria?",
+        "cue_start_ms": 1548883
+      },
+      {
+        "text": "Cacophony of video games",
+        "cue_start_ms": 1557349
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The mall is really a pair of malls: the inside is Santa Monica Place, while the outside was shot at Northridge Fashion Center because it had less traffic.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Terminator 2: Judgment Day",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389235805",
+      "quote": "The Terminators' confrontation with John takes place inside Santa Monica Place mall, although exterior shots were captured at Northridge Fashion Center because there was less traffic.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

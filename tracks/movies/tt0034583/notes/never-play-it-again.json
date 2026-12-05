@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "never-play-it-again",
+  "start_ms": 1934350,
+  "duration_ms": 6900,
+  "anchor": {
+    "text": "Play it once, Sam. For old times' sake.",
+    "cue_start_ms": 1934350,
+    "near": [
+      {
+        "text": "You used to be a much better liar, Sam.",
+        "cue_start_ms": 1924590
+      },
+      {
+        "text": "Leave him alone, Miss Ilsa. You're bad luck to him.",
+        "cue_start_ms": 1928177
+      },
+      {
+        "text": "I don't know what you mean, Miss Ilsa.",
+        "cue_start_ms": 1937519
+      },
+      {
+        "text": "Play it, Sam.",
+        "cue_start_ms": 1940522
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Listen closely: nobody ever says 'Play it again, Sam'. Ilsa asks him to play it once, for old times' sake.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Casablanca (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389695385",
+      "quote": "A line closely associated with Casablanca—\"Play it again, Sam\"—is not spoken in the film.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

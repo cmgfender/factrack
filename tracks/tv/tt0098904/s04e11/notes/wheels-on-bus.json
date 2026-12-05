@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "wheels-on-bus",
+  "start_ms": 1049796,
+  "duration_ms": 8400,
+  "anchor": {
+    "text": "♪ The wheels of the bus Go round and round ♪",
+    "cue_start_ms": 1049796,
+    "near": [
+      {
+        "text": "Yes, yes, yes.",
+        "cue_start_ms": 1047029
+      },
+      {
+        "text": "♪ Round and round Round and round ♪",
+        "cue_start_ms": 1051996
+      },
+      {
+        "text": "♪ The wheels On the bus... ♪",
+        "cue_start_ms": 1053996
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Tiny Toons never actually used 'The Wheels on the Bus.' And Jerry Seinfeld says he'd never heard the song before recording this.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: The Contest",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384423933",
+      "quote": "The episode of Tiny Toons that Jerry was watching included the song \"The Wheels on the Bus\". However, Tiny Toons never used that song in any actual episode.",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Wikipedia: The Contest",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384423933",
+      "quote": "Seinfeld himself claimed that he had never heard of the song \"The Wheels on the Bus\" before recording the episode.",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
