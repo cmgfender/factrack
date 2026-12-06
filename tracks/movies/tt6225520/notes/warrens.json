@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "warrens",
+  "start_ms": 4215601,
+  "duration_ms": 8200,
+  "anchor": {
+    "text": "Ah, it's the old Warren's Factory. They moved from there years ago.",
+    "cue_start_ms": 4215601,
+    "near": [
+      {
+        "text": "Oi, I smell the river.",
+        "cue_start_ms": 4206393
+      },
+      {
+        "text": "It's a graveyard.",
+        "cue_start_ms": 4213934
+      },
+      {
+        "text": "I wonder they've not pulled it down yet.",
+        "cue_start_ms": 4219338
+      },
+      {
+        "text": "Yeah. Or burnt it down.",
+        "cue_start_ms": 4221341
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "A slip: the real Warren's Blacking Factory was demolished in the early 1830s, so an adult Dickens could not have revisited it.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: The Man Who Invented Christmas (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383323070",
+      "quote": "Dickens is shown visiting Warren's Blacking Factory as an adult, but this building was demolished in the early 1830s.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
