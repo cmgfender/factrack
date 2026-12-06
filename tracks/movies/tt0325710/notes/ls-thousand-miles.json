@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ls-thousand-miles",
+  "start_ms": 1405756,
+  "duration_ms": 10100,
+  "anchor": {
+    "text": "A thousand miles of rail track laid in less than two years.",
+    "cue_start_ms": 1405756,
+    "near": [
+      {
+        "text": "lt's astonishing.",
+        "cue_start_ms": 1409844
+      },
+      {
+        "text": "And Omura owns all of it?",
+        "cue_start_ms": 1411679
+      },
+      {
+        "text": "As soon as he can get rid of the Samurai, he will, yes.",
+        "cue_start_ms": 1413931
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Real Meiji rail was far shorter. Japan's first line ran just 23.8 km from Shinbashi to Yokohama; Kobe–Osaka followed in 1874 and Osaka–Kyoto only in 1877.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Nippon.com: Express Train to Industrialization: Japan's First Railway Line (2022)",
+      "url": "https://nippon.com/en/japan-topics/b06911",
+      "quote": "After the ceremony, he boarded the train, which traveled 23.8 kilometers from Shinbashi to Yokohama before returning.",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "name": "Nippon.com: Express Train to Industrialization: Japan's First Railway Line (2022)",
+      "url": "https://nippon.com/en/japan-topics/b06911",
+      "quote": "In 1874, a new line connected Kobe to Osaka, and a route between Osaka and Kyoto opened in 1877.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
