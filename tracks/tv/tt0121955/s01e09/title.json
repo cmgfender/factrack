@@ -1,0 +1,52 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "South Park: Mr. Hankey, the Christmas Poo",
+  "ids": {
+    "imdb": "tt0121955"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 9
+  },
+  "reference": {
+    "runtime_ms": 1356490,
+    "release": "South.Park.S01E10.Mr.Hankey.The.Christmas.Poo.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "first-christmas",
+    "snuffleupagus",
+    "baby-bite",
+    "philip-glass",
+    "record-rating",
+    "steamboat-willie",
+    "kenny-lives",
+    "linus-reading",
+    "charlie-brown-version",
+    "kenny-danger",
+    "news-reports",
+    "toilet-threat",
+    "mackey-counselor",
+    "not-on-my-network"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-06",
+      "runtime_ms": 1372990,
+      "notes": {
+        "baby-bite": 1154630,
+        "charlie-brown-version": 1122060,
+        "first-musical": 297910,
+        "kenny-lives": 1355160,
+        "mackey-counselor": 844020,
+        "news-reports": 401380,
+        "not-on-my-network": 672480,
+        "philip-glass": 1088490,
+        "record-rating": 1291730,
+        "snuffleupagus": 1205910,
+        "toilet-threat": 201740
+      },
+      "quiet": []
+    }
+  }
+}
