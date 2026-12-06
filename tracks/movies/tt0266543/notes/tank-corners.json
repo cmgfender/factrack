@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "tank-corners",
+  "start_ms": 1563312,
+  "duration_ms": 9000,
+  "anchor": {
+    "text": "Prep for his anterior crown, would you, please?",
+    "cue_start_ms": 1563312,
+    "near": [
+      {
+        "text": "And I'll need more cotton rolls. -All right.",
+        "cue_start_ms": 1565481
+      },
+      {
+        "text": "Hello, little fella.",
+        "cue_start_ms": 1571654
+      },
+      {
+        "text": "Beauty, isn't he?",
+        "cue_start_ms": 1574156
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Notice how rarely you see the corners of this tank. Pixar's renderer then couldn't calculate how water looks through two corners of glass.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "BFI: Pixar directors reveal Finding Dory animation secrets",
+      "url": "https://bfi.org.uk/interviews/pixar-directors-animation-secrets-finding-dory",
+      "quote": "in the dentist office, you almost never see the corners of the tank, of the glass tank. And that’s because the renderer that we use could not kind of calculate the fraction of the water in two corners of the glass.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
