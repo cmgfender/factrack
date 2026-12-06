@@ -1,0 +1,656 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Shawshank Redemption",
+  "ids": {
+    "imdb": "tt0111161",
+    "tmdb": 278
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8264797,
+    "edition": "theatrical",
+    "release": "Blu-ray"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "rights-1987",
+      "start_ms": 125542,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "Mr. Dufresne, describe...",
+        "cue_start_ms": 125542,
+        "near": [
+          {
+            "text": "...the confrontation you had with your wife the night she was murdered.",
+            "cue_start_ms": 127710
+          }
+        ]
+      },
+      "text": "Frank Darabont bought the rights to King's story in 1987, then waited five years before work on the film began.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "Darabont purchased the film rights to King's story in 1987, but development did not begin until five years later",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "freeman-glotzer",
+      "start_ms": 511844,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "There must be a con like me in every prison in America.",
+        "cue_start_ms": 511844,
+        "near": [
+          {
+            "text": "- Four! - Five!",
+            "cue_start_ms": 509717
+          },
+          {
+            "text": "I'm the guy who can get it for you.",
+            "cue_start_ms": 515473
+          }
+        ]
+      },
+      "text": "Morgan Freeman got this part because producer Liz Glotzer suggested him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "Morgan Freeman was cast at the suggestion of producer Liz Glotzer",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ohio-state-reformatory",
+      "start_ms": 851517,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Welcome to Shawshank.",
+        "cue_start_ms": 851517,
+        "near": [
+          {
+            "text": "Your ass belongs to me.",
+            "cue_start_ms": 847429
+          },
+          {
+            "text": "Unhook them.",
+            "cue_start_ms": 858607
+          }
+        ]
+      },
+      "text": "Shawshank is really the Ohio State Reformatory, a prison in Mansfield, Ohio.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "Marvin eventually chose the Ohio State Reformatory in Mansfield, Ohio",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rock-hammer-nine-hours",
+      "start_ms": 1540664,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I wonder if you might get me a rock hammer.",
+        "cue_start_ms": 1540664,
+        "near": [
+          {
+            "text": "I'm known to locate certain things from time to time.",
+            "cue_start_ms": 1537160
+          },
+          {
+            "text": "A rock hammer.",
+            "cue_start_ms": 1543959
+          }
+        ]
+      },
+      "text": "Andy's first approach to Red, asking for a rock hammer, took nine hours to film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "the scene where Andy first approaches Red to procure a rock hammer took nine hours to film",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "roof-last-supper",
+      "start_ms": 2250456,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "...the convict crew that tarred the factory roof in the spring of '49...",
+        "cue_start_ms": 2250456,
+        "near": [
+          {
+            "text": "...that on the second-to-last day of the job...",
+            "cue_start_ms": 2247578
+          },
+          {
+            "text": "...wound up sitting in a row at 10:00 in the morning...",
+            "cue_start_ms": 2255211
+          }
+        ]
+      },
+      "text": "The rooftop beer scene can be read as a take on the Last Supper.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "The scene in which Andy and several inmates tar the prison roof can be seen as a recreation of the Last Supper",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "clancy-brown-guards",
+      "start_ms": 2722802,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Guard: Where's he going? Hadley: Grab his ankles.",
+        "cue_start_ms": 2722802,
+        "near": [
+          {
+            "text": "No! No! Help me!",
+            "cue_start_ms": 2728642
+          },
+          {
+            "text": "[Bogs groaning]",
+            "cue_start_ms": 2732604
+          },
+          {
+            "text": "Red: Two things never happened again after that.",
+            "cue_start_ms": 2736066
+          }
+        ]
+      },
+      "text": "Clancy Brown declined to meet former guards. He didn't want brutal Hadley to seem inspired in any way by Ohio's real officers.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "Portraying the head guard Byron Hadley, Clancy Brown was given the opportunity to speak with former guards by the production's liaison officer but declined, believing it would not be a good thing to say that his brutal character was in any way inspired by Ohio state correctional officers.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "deakins-claustrophobia",
+      "start_ms": 3160740,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Erle Stanley gardners.",
+        "cue_start_ms": 3160740,
+        "near": [
+          {
+            "text": "And Louis I'amour.",
+            "cue_start_ms": 3156402
+          },
+          {
+            "text": "Look magazine.",
+            "cue_start_ms": 3158571
+          },
+          {
+            "text": "Every evening I load up the cart and make my rounds.",
+            "cue_start_ms": 3163326
+          },
+          {
+            "text": "I enter the names on this clipboard here.",
+            "cue_start_ms": 3166996
+          }
+        ]
+      },
+      "text": "Darabont wanted more scenic shots. Deakins kept the outside of the prison mostly unseen to add claustrophobia, so wide shots would hit harder.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "Darabont favored more scenic shots, while Deakins felt that not showing the outside of the prison added a sense of claustrophobia and it meant that when a wide scenic shot was used, it had more impact.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bissman-halfway-house",
+      "start_ms": 3746325,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "The parole board got me into this halfway house...",
+        "cue_start_ms": 3746325,
+        "near": [
+          {
+            "text": "But now they're everywhere.",
+            "cue_start_ms": 3720132
+          },
+          {
+            "text": "The world went and got itself in a big damn hurry.",
+            "cue_start_ms": 3726222
+          },
+          {
+            "text": "Called \"the brewer\"...",
+            "cue_start_ms": 3750412
+          },
+          {
+            "text": "Bagging groceries at the food-way.",
+            "cue_start_ms": 3753666
+          }
+        ]
+      },
+      "text": "Brooks's halfway house is the Bissman Building in Mansfield, Ohio.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "the Bissman Building in Mansfield served as the halfway house where Brooks stayed following his release.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "figaro-woodshop",
+      "start_ms": 4149603,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "Guard: Dufresne! Dufresne!",
+        "cue_start_ms": 4149603,
+        "near": [
+          {
+            "text": "Andy, let me out!",
+            "cue_start_ms": 4153065
+          },
+          {
+            "text": "Red: I have no idea to this day what those two Italian ladies were singing about.",
+            "cue_start_ms": 4161448
+          },
+          {
+            "text": "Truth is, I don't want to know.",
+            "cue_start_ms": 4166703
+          }
+        ]
+      },
+      "text": "The woodshop where the inmates hear The Marriage of Figaro was filmed in Upper Sandusky, Ohio. It's now known as the Shawshank Woodshop.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "Scenes shot in Upper Sandusky included the prison wood shop scene where Red and his fellow inmates hear The Marriage of Figaro (the woodshop is now called the Shawshank Woodshop)",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "harmonica-score",
+      "start_ms": 4486564,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "You going to play it?",
+        "cue_start_ms": 4486564,
+        "near": [
+          {
+            "text": "It's very pretty, Andy.",
+            "cue_start_ms": 4479557
+          },
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 4482769
+          },
+          {
+            "text": "Not right now.",
+            "cue_start_ms": 4497450
+          },
+          {
+            "text": "[Guards shouting indistinctly]",
+            "cue_start_ms": 4504749
+          }
+        ]
+      },
+      "text": "This harmonica made it into Thomas Newman's score: he reluctantly added harmonica to a piece first written for solo oboe.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "The piece was initially written for a solo oboe, until Newman reluctantly agreed to add harmonica—a reference to the harmonica Red receives from Andy to continue his message of hope.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "The film's score was composed by Thomas Newman.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "newman-hard-score",
+      "start_ms": 4932718,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "All right, who?",
+        "cue_start_ms": 4932718,
+        "near": [
+          {
+            "text": "FBI, IRS, whatever.",
+            "cue_start_ms": 4920123
+          },
+          {
+            "text": "It'i| lead to somebody.",
+            "cue_start_ms": 4923000
+          },
+          {
+            "text": "Sure it is, but not to me, and certainly not to the warden.",
+            "cue_start_ms": 4924502
+          },
+          {
+            "text": "Randall Stevens.",
+            "cue_start_ms": 4933886
+          }
+        ]
+      },
+      "text": "Thomas Newman found the film so moving without music that scoring it without distracting from scenes was difficult.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "He felt that it already elicited such strong emotions without music that he found it difficult to compose one that would elevate scenes without distracting from them.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "The film's score was composed by Thomas Newman.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sadler-1989",
+      "start_ms": 5338958,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "There's your goddamn score!",
+        "cue_start_ms": 5338958,
+        "near": [
+          {
+            "text": "Yeah, well, I'll tell you how the goddamn score comes out.",
+            "cue_start_ms": 5332493
+          },
+          {
+            "text": "Two points, right there!",
+            "cue_start_ms": 5337414
+          },
+          {
+            "text": "Goddamn cats crawling up trees, 5 times 5 is 25...",
+            "cue_start_ms": 5340751
+          },
+          {
+            "text": "Fuck this place!",
+            "cue_start_ms": 5345422
+          }
+        ]
+      },
+      "text": "William Sadler, who plays Heywood, says Darabont first pitched him this film in 1989, on the set of Tales from the Crypt.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "William Sadler, who portrays Heywood, said that Darabont had approached him in 1989 on the set of the Tales from the Crypt television series, where he was a writer, about starring in the adaptation he was intending to make.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tommy-novella",
+      "start_ms": 5925001,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "I'm sure by now you've heard.",
+        "cue_start_ms": 5925001,
+        "near": [
+          {
+            "text": "Terrible thing.",
+            "cue_start_ms": 5928672
+          },
+          {
+            "text": "A man that young...",
+            "cue_start_ms": 5931341
+          },
+          {
+            "text": "Less than a year to go, trying to escape.",
+            "cue_start_ms": 5933135
+          }
+        ]
+      },
+      "text": "In the novella, Tommy trades his evidence for a transfer to a nicer prison. Darabont's script had the warden order his murder instead.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "Tommy, who in the novella trades his evidence exonerating Andy for transfer to a nicer prison, in the screenplay is murdered on the orders of Warden Norton",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chronological-shoot",
+      "start_ms": 6273933,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "I'm an institutional man now.",
+        "cue_start_ms": 6273933,
+        "near": [
+          {
+            "text": "I don't think I could make it on the outside, Andy.",
+            "cue_start_ms": 6260920
+          },
+          {
+            "text": "I been in here most of my life.",
+            "cue_start_ms": 6270430
+          },
+          {
+            "text": "Just like Brooks was.",
+            "cue_start_ms": 6276603
+          },
+          {
+            "text": "Well, you underestimate yourself.",
+            "cue_start_ms": 6278980
+          }
+        ]
+      },
+      "text": "The prison scenes were shot in close to story order, so the actors' real friendship grew along with Andy and Red's.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "As filming took place mainly in and around the prison, scenes were often shot in near chronological order respective of the different eras depicted throughout the story. This aided the actors' performances as their real-life relationships evolved alongside those of their respective characters.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "freeman-no-research",
+      "start_ms": 6626077,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Red: I've had some long nights in the stir.",
+        "cue_start_ms": 6626077,
+        "near": [
+          {
+            "text": "Alone in the dark with nothing but your thoughts...",
+            "cue_start_ms": 6629163
+          },
+          {
+            "text": "Time can draw out like a blade.",
+            "cue_start_ms": 6632041
+          },
+          {
+            "text": "That was the longest night of my life.",
+            "cue_start_ms": 6640049
+          }
+        ]
+      },
+      "text": "Freeman didn't research prison life for Red. He said men don't change: once you're inside, you toe whatever line you have to.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "Freeman opted not to research his role, saying \"acting the part of someone who's incarcerated doesn't require any specific knowledge of incarceration ... because men don't change. Once you're in that situation, you just toe whatever line you have to toe\".",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chocolate-syrup",
+      "start_ms": 7158734,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "Andy crawled to freedom through 500 yards...",
+        "cue_start_ms": 7158734,
+        "near": [
+          {
+            "text": "Of shit-smelling foulness I can't even imagine.",
+            "cue_start_ms": 7162154
+          },
+          {
+            "text": "Or maybe I just don't want to.",
+            "cue_start_ms": 7166492
+          },
+          {
+            "text": "Five hundred yards.",
+            "cue_start_ms": 7173248
+          }
+        ]
+      },
+      "text": "The sewage Robbins crawls through was really a mixture of water, chocolate syrup and sawdust.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "Robbins crawls through a mixture of water, chocolate syrup, and sawdust.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "seven-oscar-nominations",
+      "start_ms": 7582825,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You feel you've been rehabilitated?",
+        "cue_start_ms": 7582825,
+        "near": [
+          {
+            "text": "...your files say you've served 40 years of a life sentence.",
+            "cue_start_ms": 7578779
+          },
+          {
+            "text": "Rehabilitated?",
+            "cue_start_ms": 7586829
+          }
+        ]
+      },
+      "text": "At the 67th Academy Awards, the film picked up seven nominations.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "It went on to receive multiple award nominations, including seven nominations at the 67th Academy Awards",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "top-rental-1995",
+      "start_ms": 8134501,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Zihuatanejo.",
+        "cue_start_ms": 8134501,
+        "near": [
+          {
+            "text": "You remember the name of the town, don't you?",
+            "cue_start_ms": 8129704
+          },
+          {
+            "text": "I could use a good man to help me get my project on wheels.",
+            "cue_start_ms": 8137629
+          }
+        ]
+      },
+      "text": "Video stores turned it around: it was the most-rented title of 1995.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shawshank Redemption",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387859092",
+          "quote": "it became the top video rental of 1995",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

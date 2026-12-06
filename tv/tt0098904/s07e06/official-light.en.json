@@ -1,0 +1,108 @@
+{
+  "format": "factrack/0.2",
+  "title": "Seinfeld: The Soup Nazi",
+  "ids": {
+    "imdb": "tt0098904"
+  },
+  "episode": {
+    "season": 7,
+    "episode": 6
+  },
+  "reference": {
+    "runtime_ms": 1356661,
+    "release": "Seinfeld.S07E06.The.Soup.Nazi.720p.HULU.WEBRip.AAC2.0.H.264-NTb"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "mulligatawny",
+      "start_ms": 378733,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Well, a hot bowl of mulligatawny would hit the spot.",
+        "cue_start_ms": 378733,
+        "near": [
+          {
+            "text": "I really appreciate your doing this.",
+            "cue_start_ms": 373566
+          },
+          {
+            "text": "Yeah, well, you asked for it, you got it.",
+            "cue_start_ms": 375233
+          },
+          {
+            "text": "Do you need anything?",
+            "cue_start_ms": 377000
+          },
+          {
+            "text": "Yeah, it's an Indian soup.",
+            "cue_start_ms": 382400
+          }
+        ]
+      },
+      "text": "Mulligatawny was on the real menu: the chef once counted it among at least eighty soups he made. The episode's writer says it made a cold winter day feel great.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "The New Yorker: Albert Yeganeh, the Man Behind the Soups (1989)",
+          "url": "https://www.newyorker.com/magazine/1989/01/23/albert-yeganeh-the-real-soup-nazi",
+          "quote": "at least eighty soups, among them African peanut butter, Greek moussaka, hamburger, Reuben, B.L.T., asparagus and caviar, Japanese shrimp miso, chicken chili, Irish corned beef and cabbage, Swiss chocolate, French calf’s brain, Korean beef ball, Italian shrimp and eggplant Parmesan, buffalo, ham and egg, short rib, Russian beef Stroganoff, turkey cacciatore, and Indian mulligatawny.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Television Academy: Seinfeld Writer Was Worried 'Soup Nazi' Episode Would Get Him Fired (2025)",
+          "url": "https://www.televisionacademy.com/features/online-originals/seinfeld-soup-nazi-episode-spike-feresten",
+          "quote": "On a cold winter day, his Mulligatawny just made you feel great. He really was a genius.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "argentina-finale",
+      "start_ms": 1342061,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "Moving to Argentina!",
+        "cue_start_ms": 1342061,
+        "near": [
+          {
+            "text": "he's not gonna make any more soup.",
+            "cue_start_ms": 1339161
+          },
+          {
+            "text": "He's moving out of the country.",
+            "cue_start_ms": 1340627
+          },
+          {
+            "text": "No more soup, Jerry. No more for any of us!",
+            "cue_start_ms": 1343227
+          },
+          {
+            "text": "Where you going? He's giving away what's left.",
+            "cue_start_ms": 1345394
+          }
+        ]
+      },
+      "text": "He comes back in the series finale, where his real name is revealed and he testifies against the gang. His move to Argentina echoes the escape routes of real Nazis.",
+      "category": "reference",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Soup Nazi",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388381859",
+          "quote": "The Soup Nazi has a cameo in the Seinfeld series finale, in which his true name is revealed. He is a witness in the case against Seinfeld, Elaine, George and Kramer. He tells Hoyt about how he banned Elaine from his shop, only for her to return and ruin his business, forcing him to move to Argentina (paralleling the Ratlines used by the real Nazis).",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

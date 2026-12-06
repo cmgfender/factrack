@@ -1,0 +1,321 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Last Samurai",
+  "ids": {
+    "imdb": "tt0325710"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8618036
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "omuras-look-was-designed-to-call",
+      "start_ms": 390000,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "I'd like you to meet Mr. Omura from Japan...",
+        "cue_start_ms": 390000
+      },
+      "text": "Omura's look was designed to call to mind Ōkubo Toshimichi, a leading reformer of the Meiji Restoration.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Last Samurai",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386983817",
+          "quote": "His appearance is designed to evoke the image of Ōkubo Toshimichi, a leading reformer during the Meiji Restoration.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-thousand-miles",
+      "start_ms": 1405756,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "A thousand miles of rail track laid in less than two years.",
+        "cue_start_ms": 1405756,
+        "near": [
+          {
+            "text": "lt's astonishing.",
+            "cue_start_ms": 1409844
+          },
+          {
+            "text": "And Omura owns all of it?",
+            "cue_start_ms": 1411679
+          },
+          {
+            "text": "As soon as he can get rid of the Samurai, he will, yes.",
+            "cue_start_ms": 1413931
+          }
+        ]
+      },
+      "text": "Real Meiji rail was far shorter. Japan's first line ran just 23.8 km from Shinbashi to Yokohama; Kobe–Osaka followed in 1874 and Osaka–Kyoto only in 1877.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Nippon.com: Express Train to Industrialization: Japan's First Railway Line (2022)",
+          "url": "https://nippon.com/en/japan-topics/b06911",
+          "quote": "After the ceremony, he boarded the train, which traveled 23.8 kilometers from Shinbashi to Yokohama before returning.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Nippon.com: Express Train to Industrialization: Japan's First Railway Line (2022)",
+          "url": "https://nippon.com/en/japan-topics/b06911",
+          "quote": "In 1874, a new line connected Kobe to Osaka, and a route between Osaka and Kyoto opened in 1877.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hiroyuki-sanada-ujio-has-said-he",
+      "start_ms": 2134000,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Father, I don't think...",
+        "cue_start_ms": 2134000
+      },
+      "text": "Hiroyuki Sanada (Ujio) says he became an unofficial cultural adviser, checking costumes, props and CGI, and even making sure extras wore their kimono correctly.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "SBS: The Railway Man: Hiroyuki Sanada interview",
+          "url": "https://www.sbs.com.au/whats-on/article/the-railway-man-hiroyuki-sanada-interview/o0m4y9g2n",
+          "quote": "Sanada admits he becomes an unofficial cultural adviser on his films, especially his Hollywood blockbusters like The Wolverine (alongside Hugh Jackman), The Last Samurai (alongside Tom Cruise) and the upcoming 47 Ronin (alongside Keanu Reeves).",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "SBS: The Railway Man: Hiroyuki Sanada interview",
+          "url": "https://www.sbs.com.au/whats-on/article/the-railway-man-hiroyuki-sanada-interview/o0m4y9g2n",
+          "quote": "“I read the screenplay very carefully and discuss a lot with the director, even about the costumes, props, the CGI—everything — on all the movies I've done including The Last Samurai where I was in the post-production checking everything,”",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "SBS: The Railway Man: Hiroyuki Sanada interview",
+          "url": "https://www.sbs.com.au/whats-on/article/the-railway-man-hiroyuki-sanada-interview/o0m4y9g2n",
+          "quote": "I even check the extras aren't wearing the kimono the wrong way and I love to do that.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "algrens-numbers-hold-up-custers-own",
+      "start_ms": 3106000,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Two hundred and eleven.",
+        "cue_start_ms": 3106000
+      },
+      "text": "Algren's numbers hold up. Custer led 210 men of the Seventh Cavalry to their deaths, against a camp with about 2,000 warriors.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Encyclopedia of the Great Plains: Little Bighorn, Battle of the",
+          "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.025.html",
+          "quote": "On Sunday, June 25, 1876, Lt. Col. George Armstrong Custer led 210 men of the U.S. Seventh Cavalry to their deaths at the Battle of the Little Bighorn.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Encyclopedia of the Great Plains: Little Bighorn, Battle of the",
+          "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.025.html",
+          "quote": "Instead he found a camp of 5,000 to 8,000 Indians, with about 2,000 of them warriors.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-ninja-invented",
+      "start_ms": 4324750,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Who sent those men to kill you?",
+        "cue_start_ms": 4324750,
+        "near": [
+          {
+            "text": "The perfect blossom is a rare thing.",
+            "cue_start_ms": 4315449
+          },
+          {
+            "text": "You could spend your life looking for one, and it would not be a wasted life.",
+            "cue_start_ms": 4318911
+          },
+          {
+            "text": "l'm writing a poem about a dream l had.",
+            "cue_start_ms": 4326919
+          },
+          {
+            "text": "The tiger's eyes are like my own",
+            "cue_start_ms": 4330504
+          }
+        ]
+      },
+      "text": "The ninja raid is pure drama. Zwick admitted the assassins serve the story only, as a way to bond Algren and Katsumoto, the two former enemies.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Harvard Gazette: Zwick '74 premieres 'Samurai' in Cambridge (2003)",
+          "url": "https://news.harvard.edu/gazette/story/2003/11/zwick-74-premieres-samurai-in-cambridge/",
+          "quote": "Zwick admitted that history sometimes took a backseat to drama, however. The ninja-like assassins that descend upon Algren and Katsumoto at one point serve the story exclusively, helping to forge a bond between the two former adversaries.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-street-silk",
+      "start_ms": 5404853,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What is it about your own people that you hate so much?",
+        "cue_start_ms": 5404853,
+        "near": [
+          {
+            "text": "... even without you.",
+            "cue_start_ms": 5388589
+          },
+          {
+            "text": "Especially without you.",
+            "cue_start_ms": 5394677
+          },
+          {
+            "text": "Just tell me one thing.",
+            "cue_start_ms": 5401975
+          }
+        ]
+      },
+      "text": "The Tokyo street was built on the Warners backlot's New York Street. A diffusion 'silk' nearly 500 feet long could be pulled over it in 15 to 20 minutes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Envisioning an Empire, page 2 (John Toll interview, Jan 2004)",
+          "url": "https://theasc.com/magazine/jan04/cover/page2.html",
+          "quote": "The final design was nearly 500 feet long. Al and Kent designed the silk to be pulled out and back very quickly, and with a little practice their crew was getting it out in 15 to 20 minutes.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "American Cinematographer: Envisioning an Empire, page 2 (John Toll interview, Jan 2004)",
+          "url": "https://theasc.com/magazine/jan04/cover/page2.html",
+          "quote": "In L.A., Lilly built a Tokyo street set on Warners' New York Street.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-five-week-battle",
+      "start_ms": 6904150,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Are we ready?",
+        "cue_start_ms": 6904150,
+        "near": [
+          {
+            "text": "Well they won't surrender.",
+            "cue_start_ms": 6895766
+          },
+          {
+            "text": "Get into your positions!",
+            "cue_start_ms": 6908988
+          }
+        ]
+      },
+      "text": "The final battle took five weeks to film, using every hour of daylight. A 30-by-40-foot diffusion frame hung from a crane arm helped keep the light matching.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Envisioning an Empire, page 2 (John Toll interview, Jan 2004)",
+          "url": "https://theasc.com/magazine/jan04/cover/page2.html",
+          "quote": "It took five weeks to shoot the final battle, and we shot through all of our daylight hours to make that schedule.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "American Cinematographer: Envisioning an Empire, page 2 (John Toll interview, Jan 2004)",
+          "url": "https://theasc.com/magazine/jan04/cover/page2.html",
+          "quote": "By the time we filmed the battles, the UFO had arrived, and we used it to hang an overhead 30-by-40-foot frame covered in Silent Light Grid that Mick and Dave had built.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-saigo-last-charge",
+      "start_ms": 7680177,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Kill him. All of them.",
+        "cue_start_ms": 7680177,
+        "near": [
+          {
+            "text": "This is madness. He's going to attack? - Yes.",
+            "cue_start_ms": 7652525
+          },
+          {
+            "text": "He's defeated! He must accept his shame!",
+            "cue_start_ms": 7665162
+          },
+          {
+            "text": "My horse!",
+            "cue_start_ms": 7689227
+          }
+        ]
+      },
+      "text": "Saigō's real end was similar. Sources describe him charging downhill in a plain yellow kimono, sword in hand, until a bullet struck his right thigh.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "National Geographic: Who Was Saigo Takamori, the Last Samurai?",
+          "url": "https://www.nationalgeographic.com/history/history-magazine/article/saigo-takamori-the-last-samurai",
+          "quote": "Sources describe him as dressed in an austere yellow kimono, saber in hand. He charged down the hillside with a few last fighters. He was wounded by a bullet in his right thigh, felled by the modern army he had helped create.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "japan-embraced-the-film-it-made",
+      "start_ms": 8423000,
+      "duration_ms": 12267,
+      "anchor": {
+        "text": "I have dreamed of a unified Japan...",
+        "cue_start_ms": 8423000
+      },
+      "text": "Japan embraced the film. It took more there than in the U.S., about ¥13.7 billion, making it one of the most successful box-office hits in Japan.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Last Samurai",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386983817",
+          "quote": "The film achieved higher box office receipts in Japan than in the United States.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Last Samurai",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386983817",
+          "quote": "It was one of the most successful box office hits in Japan, where it grossed ¥13.7 billion ($132 million).",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

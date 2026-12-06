@@ -1,0 +1,296 @@
+{
+  "format": "factrack/0.2",
+  "title": "Vertigo",
+  "ids": {
+    "imdb": "tt0052357"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7668410,
+    "release": "Vertigo.1958.1080p.BluRay.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "jc-bach",
+      "start_ms": 443026,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "Midge, the music. Don't you think it's sort of...",
+        "cue_start_ms": 443026,
+        "near": [
+          {
+            "text": "I'm not gonna crack up.",
+            "cue_start_ms": 435852
+          },
+          {
+            "text": "Have you had any dizzy spells this week?",
+            "cue_start_ms": 437979
+          },
+          {
+            "text": "I'm having one right now.",
+            "cue_start_ms": 440315
+          },
+          {
+            "text": "What's this doohickey?",
+            "cue_start_ms": 449449
+          }
+        ]
+      },
+      "text": "Herrmann's score is silent in Midge's scenes. Instead she plays records: here an overture by J. C. Bach, later Mozart's Symphony No. 34.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Alex Ross, The Rest Is Noise: Vertigo (on Bernard Herrmann's score)",
+          "url": "https://www.therestisnoise.com/2006/07/vertigo.html",
+          "quote": "Scottie's bright, sensible ex-fiancee, played by Barbara Bel Geddes, is twice accompanied by background gramophone music: first an overture by J. C. Bach, then Mozart's Symphony No. 34.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "argosy",
+      "start_ms": 1995410,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Pop Leibel. He owns the Argosy Book Shop.",
+        "cue_start_ms": 1995410,
+        "near": [
+          {
+            "text": "Juicy stories, like who shot who in the Embarcadero in August, 1879.",
+            "cue_start_ms": 1987653
+          },
+          {
+            "text": "Pop Leibel. Who?",
+            "cue_start_ms": 1993742
+          },
+          {
+            "text": "Why, what do you want to know?",
+            "cue_start_ms": 1999247
+          },
+          {
+            "text": "I want to know who shot who in the Embarcadero in August, 1879.",
+            "cue_start_ms": 2000415
+          }
+        ]
+      },
+      "text": "The Argosy bookshop was built on the Paramount lot, modeled on the real Argonaut Book Store, which is still near Sutter and Jones.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "Pop Leibel's bookstore, the Argosy, was not a real location, but one recreated on the Paramount lot in imitation of the real-life Argonaut Book Store, which still exists near Sutter and Jones.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "coit-tower",
+      "start_ms": 3394308,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "I remembered Coit Tower. It led me straight to you.",
+        "cue_start_ms": 3394308,
+        "near": [
+          {
+            "text": "No. No, thank you.",
+            "cue_start_ms": 3386008
+          },
+          {
+            "text": "Well, I couldn't mail it. I didn't know your address, but I had a landmark.",
+            "cue_start_ms": 3390929
+          },
+          {
+            "text": "Well, that's the first time I've been grateful for Coit Tower.",
+            "cue_start_ms": 3397186
+          },
+          {
+            "text": "I hope we will, too.",
+            "cue_start_ms": 3404610
+          }
+        ]
+      },
+      "text": "Coit Tower shows up in the background of many shots. Hitchcock once said he put it in as a phallic symbol.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "Coit Tower appears in many background shots; Hitchcock once said that he included it as a phallic symbol.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "burson-tower",
+      "start_ms": 4522685,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Look, let me go. Please let me go! Listen to me. Listen to me.",
+        "cue_start_ms": 4522685,
+        "near": [
+          {
+            "text": "Look. It's not fair. It's too late.",
+            "cue_start_ms": 4516053
+          },
+          {
+            "text": "It wasn't supposed to happen this way. It shouldn't have happened.",
+            "cue_start_ms": 4517722
+          },
+          {
+            "text": "It had to happen. We're in love. That's all that counts.",
+            "cue_start_ms": 4520099
+          },
+          {
+            "text": "You believe I love you?",
+            "cue_start_ms": 4531402
+          }
+        ]
+      },
+      "text": "For the fall from the tower, Polly Burson dropped 50 feet into a circus net bought from Ringling Bros. Only a glimpse past a window was used.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "American Cinematographer: Vertigo: Hitchcock's Acrophobic Vision",
+          "url": "https://theasc.com/articles/flashback-vertigo",
+          "quote": "For the scene in which Madeleine apparently jumps from the mission tower, Burson fell 50 feet, turning and twisting, into a big circus net purchased recently from the Ringling Bros.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brocklebank",
+      "start_ms": 5404483,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Where'd you get this car?",
+        "cue_start_ms": 5404483,
+        "near": [
+          {
+            "text": "I beg your pardon? This... This car?",
+            "cue_start_ms": 5406026
+          },
+          {
+            "text": "Why, I bought it from a man who used to live here, in this apartment building,",
+            "cue_start_ms": 5407778
+          },
+          {
+            "text": "Mr. Gavin Elster. I bought it from him when he moved away.",
+            "cue_start_ms": 5410697
+          }
+        ]
+      },
+      "text": "Gavin and Madeleine's building is 'The Brocklebank' at 1000 Mason Street on Nob Hill, across from the Fairmont, where the cast and crew stayed.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "Gavin and Madeleine's apartment building \"The Brocklebank\" at 1000 Mason Street on Nob Hill still looks essentially the same. It is across the street from the Fairmont Hotel, where Hitchcock usually stayed when he visited the city and where many of the cast and crew stayed during filming.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ransohoffs",
+      "start_ms": 6400519,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "Honest? Right over there's Ransohoffs.",
+        "cue_start_ms": 6400519,
+        "near": [
+          {
+            "text": "There we are.",
+            "cue_start_ms": 6395639
+          },
+          {
+            "text": "Now, we'll get this, and then we'll buy you those clothes.",
+            "cue_start_ms": 6397224
+          },
+          {
+            "text": "It's the best. How much is that?",
+            "cue_start_ms": 6402855
+          },
+          {
+            "text": "That'll be 50 cents. Thank you.",
+            "cue_start_ms": 6404148
+          }
+        ]
+      },
+      "text": "Ransohoff's was a real San Francisco department store, but its interior was rebuilt on the Paramount lot.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Vertigo (1958)",
+          "url": "https://catalog.afi.com/Catalog/MovieDetails/52788",
+          "quote": "The interior of the famed San Francisco department store Ransohoff's was also recreated on the Paramount lot.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sight-sound",
+      "start_ms": 7631958,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "I walked into danger and let you change me because I loved you,",
+        "cue_start_ms": 7631958,
+        "near": [
+          {
+            "text": "There was nothing that you could prove.",
+            "cue_start_ms": 7624951
+          },
+          {
+            "text": "When I saw you again, I couldn't run away. I loved you so.",
+            "cue_start_ms": 7627287
+          },
+          {
+            "text": "and I wanted you.",
+            "cue_start_ms": 7634585
+          },
+          {
+            "text": "Oh, Scottie. Oh, Scottie, please.",
+            "cue_start_ms": 7636713
+          }
+        ]
+      },
+      "text": "It first appeared on Sight and Sound's critics' list in 1982, at seventh, after Hitchcock's death. By 2012 it had climbed past Citizen Kane to first place.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "It first entered the list in 1982, after Hitchcock's death, ranking seventh. By 1992 it had advanced to fourth place, by 2002 to second, and in 2012 to first place in both the crime genre and overall, ahead of previous first-place entry Citizen Kane",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "BBC News: Vertigo is named 'greatest film of all time' (2012)",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-19078948",
+          "quote": "The British Film Institute's Sight and Sound magazine polls a selected panel once a decade and Citizen Kane has been its top pick for the last 50 years.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

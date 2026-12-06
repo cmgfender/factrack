@@ -1,0 +1,103 @@
+{
+  "format": "factrack/0.2",
+  "title": "Modern Family: Pilot",
+  "ids": {
+    "imdb": "tt1442437"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1377834,
+    "release": "Modern.Family.S01E01.720p.5.1Ch.BluRay.ReEnc-DeeJayAhmed"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "family-stories",
+      "start_ms": 4755,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Kids? [Sighs] Phil, would you get them? [Video Game Sounds]",
+        "cue_start_ms": 4755,
+        "near": [
+          {
+            "text": "[Claire] Kids, breakfast!",
+            "cue_start_ms": 2920
+          },
+          {
+            "text": "Yeah. Just a sec.",
+            "cue_start_ms": 8133
+          },
+          {
+            "text": "That is- Okay.",
+            "cue_start_ms": 13931
+          }
+        ]
+      },
+      "text": "The idea came from the office: Christopher Lloyd and Steven Levitan were swapping family stories and saw a show in them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Modern Family)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370243064",
+          "quote": "While working in the office Lloyd and Levitan were telling stories about their family and they thought that could be a show idea",
+          "retrieved": "2026-12-03"
+        },
+        {
+          "name": "Wikipedia: Pilot (Modern Family)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370243064",
+          "quote": "Written by series creators Steven Levitan and Christopher Lloyd",
+          "retrieved": "2026-12-03"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "los-angeles",
+      "start_ms": 740240,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "What is that? A poem I have written for Brenda Feldman.",
+        "cue_start_ms": 740240,
+        "near": [
+          {
+            "text": "I just need to get flipped right on my back, and we should be fine. So-",
+            "cue_start_ms": 728812
+          },
+          {
+            "text": "Brenda Feldman.",
+            "cue_start_ms": 736778
+          },
+          {
+            "text": "- Of course it is. - I put my thoughts into words and now my words into action.",
+            "cue_start_ms": 742992
+          },
+          {
+            "text": "Hey, I'll give you 50 bucks not to do this.",
+            "cue_start_ms": 747831
+          }
+        ]
+      },
+      "text": "The family's suburb is never named. The episode was filmed in Los Angeles.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Modern Family)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370243064",
+          "quote": "The episode was filmed in Los Angeles in the United States and is set in a nameless suburban neighborhood.",
+          "retrieved": "2026-12-03"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

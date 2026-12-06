@@ -1,0 +1,715 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Shining",
+  "ids": {
+    "imdb": "tt0081505"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8247829,
+    "release": "The Shining (1980) US Cut (1080p 35mm AVC)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "halloween-move-in",
+      "start_ms": 359208,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "our season here runs from May 15th to October 30th.",
+        "cue_start_ms": 359208,
+        "near": [
+          {
+            "text": "I agree with them.",
+            "cue_start_ms": 352166
+          },
+          {
+            "text": "Yeah, I was about to explain that...",
+            "cue_start_ms": 356541
+          },
+          {
+            "text": "Then we close down completely until the following May.",
+            "cue_start_ms": 363583
+          },
+          {
+            "text": "Do you mind if I ask why you do that?",
+            "cue_start_ms": 367249
+          }
+        ]
+      },
+      "text": "Do the math: a season ending October 30 means the Torrances moved in on Halloween.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Ullman tells Jack that the hotel's season runs from May 15 to October 30, meaning that the Torrances moved in on Halloween (October 31).",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "doctor-us-only",
+      "start_ms": 730166,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Now, hold your eyes still so I can see.",
+        "cue_start_ms": 730166,
+        "near": [
+          {
+            "text": "That's good. Now the other one.",
+            "cue_start_ms": 737374
+          },
+          {
+            "text": "Good boy.",
+            "cue_start_ms": 741124
+          },
+          {
+            "text": "Now, Danny...",
+            "cue_start_ms": 749790
+          }
+        ]
+      },
+      "text": "This doctor's visit, with Anne Jackson, exists only in the US cut. Kubrick removed it for Europe, along with the talk of Tony and of Jack hurting Danny.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Danny being attended by a doctor (Anne Jackson), including references to Tony and how Jack once injured Danny in a drunken rage",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "For its release in Europe, Kubrick cut about 25 minutes from the film.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wendy-novel",
+      "start_ms": 1053790,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "And... he hasn't had any alcohol in 5 months.",
+        "cue_start_ms": 1053790,
+        "near": [
+          {
+            "text": "\"Wendy, I'm never gonna touch another drop...",
+            "cue_start_ms": 1047373
+          },
+          {
+            "text": "And if I do, you can leave me\".",
+            "cue_start_ms": 1050290
+          },
+          {
+            "text": "And he didn't.",
+            "cue_start_ms": 1052415
+          }
+        ]
+      },
+      "text": "Making excuses for her husband, this Wendy is mousy and submissive. The book's Wendy is a much tougher, independent character who never collapses into hysteria.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Wendy Torrance in the film is relatively meek, submissive, passive, gentle, and mousy",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "In the novel, she never displays hysteria or collapses the way she does in the film, but remains cool and self-reliant.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ballroom-66-takes",
+      "start_ms": 1447856,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Ah! Well, this is our Gold Ballroom.",
+        "cue_start_ms": 1447856,
+        "near": [
+          {
+            "text": "Oh! Well, he sure did a beautiful job.",
+            "cue_start_ms": 1443398
+          },
+          {
+            "text": "Pink and gold are my favorite colors.",
+            "cue_start_ms": 1446106
+          },
+          {
+            "text": "Oh, I'll say!",
+            "cue_start_ms": 1452356
+          },
+          {
+            "text": "We can accommodate up to 300 people here very comfortably.",
+            "cue_start_ms": 1454648
+          }
+        ]
+      },
+      "text": "Lee Unkrich's history of the film says the shot with the most takes was not the famous bat scene but this long dolly into the Gold Ballroom: 66 takes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "The shot that has the most takes in the entire film [66] that no one talks about is the big, long dolly shot that brought Jack and Wendy and the hotel manager into the Gold Ballroom",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "In the film history book Stanley Kubrick's The Shining, Lee Unkrich disputes the 127 takes claim",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "room-217",
+      "start_ms": 2010730,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "What about Room 237?",
+        "cue_start_ms": 2010730,
+        "near": [
+          {
+            "text": "in this particular hotel over the years.",
+            "cue_start_ms": 2000813
+          },
+          {
+            "text": "And not all of them was good.",
+            "cue_start_ms": 2005063
+          },
+          {
+            "text": "Room 237?",
+            "cue_start_ms": 2016730
+          },
+          {
+            "text": "You're scared of Room 237, ain't you?",
+            "cue_start_ms": 2020230
+          }
+        ]
+      },
+      "text": "In the novel it's Room 217. Timberline Lodge, the hotel's exterior, asked Kubrick to change it so guests wouldn't fear that room, so he picked the nonexistent 237.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Timberline Lodge",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375813696",
+          "quote": "The staff and owners were concerned that guests would be reluctant to stay in Room 217 if it were featured in a horror movie; the management requested the room number be changed to the fictional Room 237, which Kubrick granted.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "maze-mirrored",
+      "start_ms": 2420788,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "I didn't think it was going to be this big. Did you?",
+        "cue_start_ms": 2420788,
+        "near": [
+          {
+            "text": "It's so pretty.",
+            "cue_start_ms": 2414413
+          },
+          {
+            "text": "Rutherford was serving a life sentence...",
+            "cue_start_ms": 2435038
+          },
+          {
+            "text": "for his conviction in a 1968 shooting.",
+            "cue_start_ms": 2436746
+          }
+        ]
+      },
+      "text": "The overhead shot of the maze doesn't match the map outside or the model: it has far more corridors, and its left and right sides mirror each other.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "In the overhead shot zooming down on Wendy and Danny in the center of the maze, the maze differs from the map outside and from the model having far more corridors, and the left and right sides are mirror images of each other.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "danny-40-days",
+      "start_ms": 2766787,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "I know you've got more.",
+        "cue_start_ms": 2766787,
+        "near": [
+          {
+            "text": "All right, you!",
+            "cue_start_ms": 2763996
+          },
+          {
+            "text": "Don't have!",
+            "cue_start_ms": 2777329
+          },
+          {
+            "text": "No fair anymore.",
+            "cue_start_ms": 2778371
+          }
+        ]
+      },
+      "text": "As a child actor, Danny Lloyd could only work 40 days in the whole year, from nine to four, so his scenes often had to be dropped mid-day.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Photographing Stanley Kubrick's The Shining (John Alcott interview, 1980; reposted 2019)",
+          "url": "https://theasc.com/articles/flashback-the-shining",
+          "quote": "For example, we had problems with shooting all of young Danny’s scenes because he was only allowed to shoot 40 days out of the whole year. His time was from nine in the morning until four in the afternoon",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "penderecki",
+      "start_ms": 3614636,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "that I killed you and Danny.",
+        "cue_start_ms": 3614636,
+        "near": [
+          {
+            "text": "I dreamed that I...",
+            "cue_start_ms": 3612969
+          },
+          {
+            "text": "I cut you up into little pieces.",
+            "cue_start_ms": 3623386
+          },
+          {
+            "text": "My God...",
+            "cue_start_ms": 3628719
+          }
+        ]
+      },
+      "text": "The music under Jack's dream is Krzysztof Penderecki's The Awakening of Jacob, a piece once tied to the horrors of the Holocaust.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Of particular note is Kubrick's use of Krzysztof Penderecki's The Awakening of Jacob to accompany Jack Torrance's dream of killing his family and Danny's vision of past carnage in the hotel, a piece of music originally associated with the horrors of the Holocaust.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "white-mans-burden",
+      "start_ms": 3932927,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "it seems I'm temporarily light.",
+        "cue_start_ms": 3932927,
+        "near": [
+          {
+            "text": "Say, Lloyd...",
+            "cue_start_ms": 3931760
+          },
+          {
+            "text": "How's my credit in this joint, anyway?",
+            "cue_start_ms": 3936219
+          },
+          {
+            "text": "Your credit's fine, Mr. Torrance.",
+            "cue_start_ms": 3938927
+          },
+          {
+            "text": "That's swell.",
+            "cue_start_ms": 3942094
+          }
+        ]
+      },
+      "text": "Jack is quoting Rudyard Kipling's poem, one of the clues writer John Capo uses to read the film as an allegory of American imperialism.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Film writer John Capo sees the film as an allegory of American imperialism. This is exemplified by many clues, such as the closing photo of Jack in the past at a Fourth of July party, or Jack's earlier reference to the Rudyard Kipling poem",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-paintings",
+      "start_ms": 4256410,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "will have the local forecast later on Newswatch.",
+        "cue_start_ms": 4256410,
+        "near": [
+          {
+            "text": "The heat and humidity are supposed to climb.",
+            "cue_start_ms": 4249577
+          },
+          {
+            "text": "Local beaches should be jammed.",
+            "cue_start_ms": 4251993
+          },
+          {
+            "text": "Our weather expert, Walter Cronice...",
+            "cue_start_ms": 4254160
+          }
+        ]
+      },
+      "text": "Look at Hallorann's bedroom: two similar paintings of nude women hang on opposite walls, another of the film's doubles.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "In Hallorann's Miami bedroom, two paintings showing similar nude black women are seen on opposite walls just before he experiences a \"shining\".",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-bathing-women",
+      "start_ms": 4635784,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You went into the room Danny said? To 237?",
+        "cue_start_ms": 4635784,
+        "near": [
+          {
+            "text": "Did you find anything?",
+            "cue_start_ms": 4624576
+          },
+          {
+            "text": "No. Nothing at all.",
+            "cue_start_ms": 4626576
+          },
+          {
+            "text": "Yes, I did.",
+            "cue_start_ms": 4639326
+          },
+          {
+            "text": "And you didn't see anything at all?",
+            "cue_start_ms": 4641243
+          }
+        ]
+      },
+      "text": "Room 237 holds two versions of the bathing woman. In the novel she appears in Room 217.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Two versions of the bathing woman inhabit Room 237.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Timberline Lodge",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375813696",
+          "quote": "The staff and owners were concerned that guests would be reluctant to stay in Room 217 if it were featured in a horror movie",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-gradys",
+      "start_ms": 5146533,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Grady, sir. Delbert Grady.",
+        "cue_start_ms": 5146533,
+        "near": [
+          {
+            "text": "Won't keep you a moment, sir.",
+            "cue_start_ms": 5138575
+          },
+          {
+            "text": "What do they call you around here, Jeevesy?",
+            "cue_start_ms": 5144575
+          },
+          {
+            "text": "Delbert Grady.",
+            "cue_start_ms": 5157408
+          }
+        ]
+      },
+      "text": "Ullman called the killer Charles Grady, but this man is Delbert. The film's assistant editor suspects Stanley didn't want the story to fit together too neatly.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Early in the film, Stuart Ullman tells Jack of a previous caretaker, Charles Grady, who, in 1970, succumbed to cabin fever, murdered his family and then killed himself. Later, Jack meets a ghostly butler named Grady. Jack says that he knows about the murders, claiming to recognize Grady from pictures, but the butler introduces himself as Delbert Grady.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "But I also think that Stanley did NOT want the whole story to fit together too neatly",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "anthony",
+      "start_ms": 5571699,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Danny's not here, Mrs. Torrance.",
+        "cue_start_ms": 5571699,
+        "near": [
+          {
+            "text": "Are you having a bad dream?",
+            "cue_start_ms": 5556699
+          },
+          {
+            "text": "Come on, hon.",
+            "cue_start_ms": 5580616
+          },
+          {
+            "text": "You just had a bad dream.",
+            "cue_start_ms": 5585449
+          }
+        ]
+      },
+      "text": "In the novel Tony is clearly a projection of Danny's own psyche, magnified by his shining.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "the novel makes it clear that his apparent imaginary friend \"Tony\" really is a projection of hidden parts of his own psyche, though heavily amplified by Danny's psychic \"shining\" abilities.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "drama-not-horror",
+      "start_ms": 5993490,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "I'm just gonna go and talk to Daddy for a few minutes...",
+        "cue_start_ms": 5993490,
+        "near": [
+          {
+            "text": "Listen to me for a minute, will you, honey?",
+            "cue_start_ms": 5987282
+          },
+          {
+            "text": "and I'll be right back.",
+            "cue_start_ms": 5997407
+          },
+          {
+            "text": "Now, I want you to just stay here...",
+            "cue_start_ms": 6000407
+          },
+          {
+            "text": "and watch your cartoons, okay?",
+            "cue_start_ms": 6003115
+          }
+        ]
+      },
+      "text": "Danny Lloyd was six when cast, chosen for his concentration. Kubrick shielded him, and he believed he was making a drama, not a horror film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Danny Lloyd",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387383736",
+          "quote": "At the age of six, he was cast as Danny Torrance in Stanley Kubrick's The Shining, a horror film adaptation of Stephen King's 1977 novel of the same name. He was selected for the role due to his ability to maintain his concentration for extended periods.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Danny Lloyd",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387383736",
+          "quote": "Kubrick was protective of Lloyd during production; he believed he was acting in a drama instead of a horror movie.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thirty-five-takes",
+      "start_ms": 6398031,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "You are concerned about him.",
+        "cue_start_ms": 6398031,
+        "near": [
+          {
+            "text": "You believe his health might be at stake.",
+            "cue_start_ms": 6390115
+          },
+          {
+            "text": "And are you concerned about me?",
+            "cue_start_ms": 6403115
+          },
+          {
+            "text": "Of course I am.",
+            "cue_start_ms": 6406198
+          }
+        ]
+      },
+      "text": "Duvall said Kubrick printed nothing until at least the 35th take, with full performance from the first rehearsal. Crying day after day, her body rebelled.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: Searching for Shelley Duvall, the Reclusive 'The Shining' Icon (2021)",
+          "url": "https://www.hollywoodreporter.com/feature/searching-for-shelley-duvall-the-reclusive-icon-on-fleeing-hollywood-and-the-scars-of-making-the-shining-4130256/",
+          "quote": "Duvall says, “[Kubrick] doesn’t print anything until at least the 35th take. Thirty-five takes, running and crying and carrying a little boy, it gets hard. And full performance from the first rehearsal. That’s difficult.”",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "carlos-unused",
+      "start_ms": 6755906,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "You've got a big surprise coming to you.",
+        "cue_start_ms": 6755906,
+        "near": [
+          {
+            "text": "I'm going to go now.",
+            "cue_start_ms": 6746614
+          },
+          {
+            "text": "You're not going anywhere.",
+            "cue_start_ms": 6761156
+          },
+          {
+            "text": "Go check out the Snowcat and the radio and you'll see what I mean.",
+            "cue_start_ms": 6765448
+          }
+        ]
+      },
+      "text": "Wendy Carlos and Rachel Elkind scored many scenes Kubrick later dropped. Carlos was so disillusioned she vowed never to work with him again.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "After having something similar happen to her on A Clockwork Orange, Carlos has said that she was so disillusioned by Kubrick's actions that she vowed never to work with him again.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Upon their arrival at Elstree Studios, Wendy Carlos and Rachel Elkind were shown the first version of the film by Kubrick",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "heres-johnny",
+      "start_ms": 7450655,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Here's Johnny!",
+        "cue_start_ms": 7450655,
+        "near": [
+          {
+            "text": "Stop it!",
+            "cue_start_ms": 7445238
+          }
+        ]
+      },
+      "text": "Nicholson improvised this, borrowing Ed McMahon's Tonight Show intro. Kubrick, long in England, didn't know the line and nearly used another take.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Jack's line, \"Heeeere's Johnny!\", is taken from Ed McMahon's introduction to The Tonight Show Starring Johnny Carson, and was improvised by Nicholson.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Kubrick, who had lived in England for some time, was unaware of the significance of the line, and nearly used a different take.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "skeletons-us-only",
+      "start_ms": 7986746,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "You can't get away!",
+        "cue_start_ms": 7986746,
+        "near": [
+          {
+            "text": "I'm right behind you!",
+            "cue_start_ms": 7992912
+          }
+        ]
+      },
+      "text": "Wendy finding the skeletons was among the scenes later trimmed from the shorter international cut. They were shot with open arcs for very hard shadows.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "American Cinematographer: Photographing Stanley Kubrick's The Shining (John Alcott interview, 1980; reposted 2019)",
+          "url": "https://theasc.com/articles/flashback-the-shining",
+          "quote": "She runs through the corridor into the lobby when she finds all the skeletons. I shot that with open arcs to get the very hard shadows which I found effective.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "and a scene where Wendy discovers a group of skeletons in the hotel lobby during the climax.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

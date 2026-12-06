@@ -1,0 +1,817 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Lord of the Rings: The Return of the King",
+  "ids": {
+    "imdb": "tt0167260"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 11841787,
+    "release": "The.Lord.of.the.Rings.The.Return.of.the.King.THEATRICAL.EDITION.2003.1080p.BrRip.x264.BOKUTOX.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "serkis-face",
+      "start_ms": 177177,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Give us that, Déagol, my love.",
+        "cue_start_ms": 177177,
+        "near": [
+          {
+            "text": "[SMÉAGOL LAUGHS]",
+            "cue_start_ms": 157448
+          },
+          {
+            "text": "...it's my birthday and I wants it.",
+            "cue_start_ms": 189022
+          }
+        ]
+      },
+      "text": "This is Andy Serkis without the digital skin. Weta had already reshaped Gollum's face to look like a wasted-away Serkis.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Rotten Tomatoes: Peter Jackson's Oral History of Weta Digital (2019)",
+          "url": "https://editorial.rottentomatoes.com/article/peter-jacksons-oral-history-of-weta-digital/2/",
+          "quote": "So we redesigned Gollum to look a little bit like Andy Serkis, a sort of Gollum-ized version of Andy Serkis.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "saruman-cut",
+      "start_ms": 674548,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "He has no power anymore.",
+        "cue_start_ms": 674548,
+        "near": [
+          {
+            "text": "And there Saruman must remain under your guard, Treebeard.",
+            "cue_start_ms": 664914
+          },
+          {
+            "text": "Well, let's just have his head and be done with it.",
+            "cue_start_ms": 669418
+          },
+          {
+            "text": "The filth of Saruman...",
+            "cue_start_ms": 677093
+          },
+          {
+            "text": "...is washing away.",
+            "cue_start_ms": 681180
+          }
+        ]
+      },
+      "text": "Saruman never appears in the theatrical cut. His exit scene was dropped, upsetting Christopher Lee and fans, who petitioned to restore it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Despite pick-ups and dubs, the scene was cut, causing controversy with fans and Saruman actor Christopher Lee, as well as a petition to restore the scene.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "palantir-moved",
+      "start_ms": 1406446,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Pippin saw in the palantír a glimpse of the enemy's plan.",
+        "cue_start_ms": 1406446,
+        "near": [
+          {
+            "text": "He told Sauron nothing of Frodo and the Ring.",
+            "cue_start_ms": 1398980
+          },
+          {
+            "text": "We've been strangely fortunate.",
+            "cue_start_ms": 1403860
+          },
+          {
+            "text": "Sauron moves to strike the city of Minas Tirith.",
+            "cue_start_ms": 1411201
+          },
+          {
+            "text": "His defeat at Helm's Deep showed our enemy one thing.",
+            "cue_start_ms": 1415789
+          }
+        ]
+      },
+      "text": "The palantír scene, like Shelob later, comes from the middle of Tolkien's The Two Towers. Jackson followed the timeline in the book's appendices.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "The film version of The Return of the King contains major scenes from the middle of Tolkien's The Two Towers, such as the attack by Shelob and the palantír subplot",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Jackson realigned events of the film to fit the timeline from the book's Appendices",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dry-creek",
+      "start_ms": 1931638,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Minas Tirith.",
+        "cue_start_ms": 1931638,
+        "near": [
+          {
+            "text": "We've just passed into the realm of Gondor.",
+            "cue_start_ms": 1917415
+          },
+          {
+            "text": "City of kings.",
+            "cue_start_ms": 1934349
+          }
+        ]
+      },
+      "text": "The full-size city streets were built at Dry Creek Quarry near Wellington, reusing the Helm's Deep set from the last film.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "The enormous soundstage was built at Dry Creek Quarry, outside Wellington, from the Helm's Deep set.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "witchking-reshoot",
+      "start_ms": 2365446,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "The Witch-king of Angmar.",
+        "cue_start_ms": 2365446,
+        "near": [
+          {
+            "text": "...the one who will lead Mordor's armies in war.",
+            "cue_start_ms": 2355269
+          },
+          {
+            "text": "The one they say no living man can kill.",
+            "cue_start_ms": 2359231
+          },
+          {
+            "text": "You've met him before.",
+            "cue_start_ms": 2368657
+          },
+          {
+            "text": "He stabbed Frodo on Weathertop.",
+            "cue_start_ms": 2371702
+          }
+        ]
+      },
+      "text": "Every Witch-king scene was reshot with a new design. Test audiences who hadn't read the books thought he was Sauron.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Rivers redesigned the Witch-king; all his scenes were re-shot, because of confusion from non-readers over whether or not Sauron was on the battlefield.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mount-sunday",
+      "start_ms": 3016596,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Assemble the army at Dunharrow.",
+        "cue_start_ms": 3016596,
+        "near": [
+          {
+            "text": "Muster the Rohirrim.",
+            "cue_start_ms": 2998704
+          },
+          {
+            "text": "[BELL RINGING]",
+            "cue_start_ms": 3005585
+          },
+          {
+            "text": "As many men as can be found. You have two days.",
+            "cue_start_ms": 3018682
+          },
+          {
+            "text": "On the third, we ride for Gondor and war.",
+            "cue_start_ms": 3023270
+          }
+        ]
+      },
+      "text": "Edoras stands on Mount Sunday, a hill scouts flew over only because a storm forced their aircraft off course.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Mount Sunday",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375990058",
+          "quote": "a storm forced the aircraft to change course, and they flew over Mount Sunday, which was picked as the setting for Edoras, the capital of Rohan.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lembas-1999",
+      "start_ms": 3856269,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "I seen him. He's always stuffing his face...",
+        "cue_start_ms": 3856269,
+        "near": [
+          {
+            "text": "What's this?",
+            "cue_start_ms": 3845216
+          },
+          {
+            "text": "...when master's not looking. - That's a filthy lie!",
+            "cue_start_ms": 3858896
+          },
+          {
+            "text": "You stinking, two-faced sneak!",
+            "cue_start_ms": 3862608
+          },
+          {
+            "text": "- Sam! SAM: Call me...",
+            "cue_start_ms": 3864986
+          }
+        ]
+      },
+      "text": "Astin's side of this scene was filmed back on 24 November 1999, when Queenstown floods disrupted the first film's shoot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Astin's coverage from Gollum's attempt to separate Frodo and Sam was filmed on 24 November 1999, when floods in Queenstown interrupted the focus on The Fellowship of the Ring.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "narsil-moved",
+      "start_ms": 4688350,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Andúril, the Flame of the West, forged from the shards of Narsil.",
+        "cue_start_ms": 4688350,
+        "near": [
+          {
+            "text": "They believe in nothing.",
+            "cue_start_ms": 4674086
+          },
+          {
+            "text": "They answer to no one.",
+            "cue_start_ms": 4675837
+          },
+          {
+            "text": "They will answer to the king of Gondor.",
+            "cue_start_ms": 4678131
+          },
+          {
+            "text": "Sauron will not have forgotten the Sword of Elendil.",
+            "cue_start_ms": 4707786
+          }
+        ]
+      },
+      "text": "The reforging of Narsil was planned for the second film; it moved to this one instead.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "The film inherited scenes originally planned to go into the second film, including the reforging of Narsil, Gollum's backstory, and Saruman's exit.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pinnacles",
+      "start_ms": 5055300,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "The very warmth of my blood seems stolen away.",
+        "cue_start_ms": 5055300,
+        "near": [
+          {
+            "text": "And so Isildur cursed them...",
+            "cue_start_ms": 5033278
+          },
+          {
+            "text": "...never to rest until they had fulfilled their pledge.",
+            "cue_start_ms": 5037157
+          },
+          {
+            "text": "[EERIE WHISPERING]",
+            "cue_start_ms": 5045749
+          }
+        ]
+      },
+      "text": "The Paths of the Dead were filmed in June across several places, including the Pūtangirua Pinnacles.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Scenes shot in June were the Paths of the Dead across various locations, including Pūtangirua Pinnacles.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stone-blocks",
+      "start_ms": 5478973,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "MAN: Shields up!",
+        "cue_start_ms": 5478973,
+        "near": [
+          {
+            "text": "Release the prisoners.",
+            "cue_start_ms": 5471883
+          },
+          {
+            "text": "[ORCS YELLING]",
+            "cue_start_ms": 5475970
+          },
+          {
+            "text": "[TEARFULLY] My sons are spent.",
+            "cue_start_ms": 5489108
+          },
+          {
+            "text": "PIPPIN: He's alive!",
+            "cue_start_ms": 5499368
+          }
+        ]
+      },
+      "text": "For the crash of the catapult stones, construction workers dropped real 2-ton blocks lifted by a crane.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "For missile trading during Minas Tirith's siege, construction workers dropped actual 2 ton stone blocks previously lifted by a construction crane.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shelob-design",
+      "start_ms": 5935554,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "It's sticky. What is it?",
+        "cue_start_ms": 5935554,
+        "near": [
+          {
+            "text": "GOLLUM: Over here.",
+            "cue_start_ms": 5924919
+          },
+          {
+            "text": "Aah! Aah!",
+            "cue_start_ms": 5933510
+          },
+          {
+            "text": "You'll see.",
+            "cue_start_ms": 5938891
+          },
+          {
+            "text": "Oh, yes.",
+            "cue_start_ms": 5941352
+          }
+        ]
+      },
+      "text": "Shelob's body is based on a tunnelweb spider. Jackson, himself afraid of spiders, loved planning this.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Shelob was designed in 1999, with the body based on a tunnelweb spider",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Jackson himself took great joy in planning the sequence, being an arachnophobe himself.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gollum-realises",
+      "start_ms": 6270889,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "I have to destroy it, Sméagol.",
+        "cue_start_ms": 6270889,
+        "near": [
+          {
+            "text": "It was the precious.",
+            "cue_start_ms": 6247115
+          },
+          {
+            "text": "The precious made us do it.",
+            "cue_start_ms": 6248992
+          },
+          {
+            "text": "[GOLLUM SOBBING]",
+            "cue_start_ms": 6258502
+          },
+          {
+            "text": "I have to destroy it for both our sakes.",
+            "cue_start_ms": 6282818
+          }
+        ]
+      },
+      "text": "One of Gollum's reactions here, realising Frodo means to destroy the Ring, was filmed later at Jackson's house.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "a reaction shot of Serkis as Gollum finally realises Frodo intends to destroy the Ring, shot in Jackson's house.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jackson-hand",
+      "start_ms": 6625201,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You will not touch him again.",
+        "cue_start_ms": 6625201,
+        "near": [
+          {
+            "text": "Come on and finish it.",
+            "cue_start_ms": 6630540
+          },
+          {
+            "text": "[YELLS, GRUNTS]",
+            "cue_start_ms": 6639132
+          }
+        ]
+      },
+      "text": "Unofficial cameo: Sam's hand stepping into view as he faces Shelob is Peter Jackson's.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Jackson also has another unofficial cameo, as Sam's hand stepping into view when he confronts Shelob.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "twizel",
+      "start_ms": 7093628,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "THÉODEN: Éomer, take your éored down the left flank.",
+        "cue_start_ms": 7093628,
+        "near": [
+          {
+            "text": "Form ranks, you maggots. Form ranks!",
+            "cue_start_ms": 7078988
+          },
+          {
+            "text": "Pikes in front. Archers behind.",
+            "cue_start_ms": 7082325
+          },
+          {
+            "text": "ÉOMER: Flank ready.",
+            "cue_start_ms": 7096923
+          },
+          {
+            "text": "THÉODEN: Gamling, follow the king's banner down the center.",
+            "cue_start_ms": 7098341
+          }
+        ]
+      },
+      "text": "The Ride of the Rohirrim was filmed at Twizel with 150 riders on real horses.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "The Ride of the Rohirrim, where Théoden leads the charge into the Orc army, was filmed in Twizel with 150 extras on horseback.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "denethor-jump",
+      "start_ms": 7428087,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Drive them to the river!",
+        "cue_start_ms": 7428087,
+        "near": [
+          {
+            "text": "Make safe the city!",
+            "cue_start_ms": 7432675
+          },
+          {
+            "text": "[OLIPHAUNTS ROARING]",
+            "cue_start_ms": 7437096
+          },
+          {
+            "text": "[FOOTSTEPS THUDDING]",
+            "cue_start_ms": 7439390
+          }
+        ]
+      },
+      "text": "In the book Denethor only burns. The film also has him leap from the Citadel, as the pyre is far from the city's edge.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Jackson has Denethor jump off the Citadel in addition to burning himself on the pyre, one of the earliest changes.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Aware of the long distance between Rath Dínen and the front of the out-thrust battlement",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dead-book",
+      "start_ms": 8212287,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Very handy in a tight spot, these lads, despite the fact they're dead.",
+        "cue_start_ms": 8212287,
+        "near": [
+          {
+            "text": "Release us.",
+            "cue_start_ms": 8205989
+          },
+          {
+            "text": "Bad idea.",
+            "cue_start_ms": 8210452
+          },
+          {
+            "text": "You gave us your word.",
+            "cue_start_ms": 8216291
+          },
+          {
+            "text": "I hold your oath fulfilled.",
+            "cue_start_ms": 8220045
+          }
+        ]
+      },
+      "text": "In the book the Dead never reach Minas Tirith. Aragorn sets them on the Corsairs and sails the captured ships upriver with living men.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384221951",
+          "quote": "Aragorn unleashes the Army of the Dead on the Corsairs of Umbar invading southern Gondor. With that threat eliminated, Aragorn uses the Corsairs' ships to transport the men of southern Gondor up the Anduin",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-45",
+      "start_ms": 8744152,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "Then we gather our full strength and march on the Black Gate.",
+        "cue_start_ms": 8744152,
+        "near": [
+          {
+            "text": "- We can give him that. - How?",
+            "cue_start_ms": 8736185
+          },
+          {
+            "text": "Draw out Sauron's armies.",
+            "cue_start_ms": 8739105
+          },
+          {
+            "text": "Empty his lands.",
+            "cue_start_ms": 8741983
+          },
+          {
+            "text": "We cannot achieve victory through strength of arms.",
+            "cue_start_ms": 8748531
+          }
+        ]
+      },
+      "text": "The editors spent three weeks on the last 45 minutes alone, working out the intercutting and what to leave out.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "they spent three weeks working on the last 45 minutes of the film, for appropriate intercutting and leaving out scenes such as the Mouth of Sauron",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "carry-you",
+      "start_ms": 9359475,
+      "duration_ms": 6300,
+      "anchor": {
+        "text": "...but I can carry you.",
+        "cue_start_ms": 9359475,
+        "near": [
+          {
+            "text": "...once and for all.",
+            "cue_start_ms": 9351216
+          },
+          {
+            "text": "I can't carry it for you...",
+            "cue_start_ms": 9356430
+          },
+          {
+            "text": "Come on!",
+            "cue_start_ms": 9362102
+          },
+          {
+            "text": "[SAURON GROWLING]",
+            "cue_start_ms": 9386377
+          }
+        ]
+      },
+      "text": "Wood, Astin and Serkis filmed on Ruapehu, spending two hours on Sam lifting Frodo onto his back.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "In particular, they spent two hours shooting Sam lifting Frodo on to his back with cross-camera coverage.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Wood, Astin and Serkis filmed at Mount Ruapehu for the Mount Doom exteriors.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gollum-fall",
+      "start_ms": 9877325,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Take my hand!",
+        "cue_start_ms": 9877325,
+        "near": [
+          {
+            "text": "Give me your hand!",
+            "cue_start_ms": 9867148
+          }
+        ]
+      },
+      "text": "In the book Gollum simply slips. An early plan had Frodo push him in, but that would look like murder, so they fight over the Ring.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Originally, an even greater deviation was planned: Frodo would heroically push Gollum over the ledge to destroy him and the Ring, but the production team realised that that would make it look as if Frodo was murdering Gollum.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Gollum's fall into the lava of Mount Doom was rewritten for the film, as the writers felt that simply having Gollum slip and fall was anticlimactic.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "coronation-reshoot",
+      "start_ms": 10441055,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "Now come the days of the king.",
+        "cue_start_ms": 10441055,
+        "near": [
+          {
+            "text": "May they be blessed.",
+            "cue_start_ms": 10449856
+          }
+        ]
+      },
+      "text": "The coronation was first rushed through in a single day in 2000. Jackson later took his time reshooting it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Lord of the Rings: The Return of the King",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389482123",
+          "quote": "Jackson took his time to re-shoot Aragorn's coronation, rushed into a single day under the supervision of second unit director Geoff Murphy on 21 December 2000.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "three-films",
+      "start_ms": 11239561,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "The last pages are for you, Sam.",
+        "cue_start_ms": 11239561,
+        "near": [
+          {
+            "text": "But not for me.",
+            "cue_start_ms": 11221793
+          },
+          {
+            "text": "You don't mean that.",
+            "cue_start_ms": 11225339
+          },
+          {
+            "text": "You can't leave.",
+            "cue_start_ms": 11229009
+          }
+        ]
+      },
+      "text": "Co-writer Philippa Boyens on complaints about the many endings: they weren't ending one film but three.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment: 'Return of the King' at 15: Why there's no such thing as 'too many endings' (2018)",
+          "url": "https://www.yahoo.com/now/return-king-15-theres-no-thing-many-endings-184511118.html",
+          "quote": "\"I know we get a lot of flak for the multiple endings,\" Boyens remarked",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Yahoo Entertainment: 'Return of the King' at 15: Why there's no such thing as 'too many endings' (2018)",
+          "url": "https://www.yahoo.com/now/return-king-15-theres-no-thing-many-endings-184511118.html",
+          "quote": "We weren't ending one film; we were ending three films.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

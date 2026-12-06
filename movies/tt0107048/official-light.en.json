@@ -1,0 +1,280 @@
+{
+  "format": "factrack/0.2",
+  "title": "Groundhog Day",
+  "ids": {
+    "imdb": "tt0107048"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5876042,
+    "release": "Groundhog.Day.1993.1080p.BluRay.x264.AAC5.1-[YTS.MX]-en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "woodstock",
+      "start_ms": 396025,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "- What's the matter? - I hate this place.",
+        "cue_start_ms": 396025,
+        "near": [
+          {
+            "text": "Rita, I can't stay here.",
+            "cue_start_ms": 391020
+          },
+          {
+            "text": "Prima donna.",
+            "cue_start_ms": 394106
+          },
+          {
+            "text": "I stayed here two years ago. I was miserable.",
+            "cue_start_ms": 398027
+          },
+          {
+            "text": "- I won't stay here. - You're not staying here.",
+            "cue_start_ms": 400905
+          }
+        ]
+      },
+      "text": "This isn't Punxsutawney. The real town was nearly 80 miles from Pittsburgh with too few rooms for the crew, so Woodstock, Illinois stood in.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Groundhog Day (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389210416",
+          "quote": "The rural town was nearly 80 miles (130 km) from Pittsburgh, the nearest large city, and did not offer sufficient accommodation for the entire cast and crew.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Groundhog Day (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389210416",
+          "quote": "By the time they arrived in Woodstock, Illinois, over 60 towns had been scouted.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "start-before-loop",
+      "start_ms": 1183479,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Didn't we do this yesterday?",
+        "cue_start_ms": 1183479,
+        "near": [
+          {
+            "text": "What the hell?",
+            "cue_start_ms": 1166712
+          },
+          {
+            "text": "I don't know what you mean.",
+            "cue_start_ms": 1185982
+          },
+          {
+            "text": "Don't mess with me, Pork Chop!",
+            "cue_start_ms": 1188359
+          },
+          {
+            "text": "- What day is this? - It's February 2nd.",
+            "cue_start_ms": 1190736
+          }
+        ]
+      },
+      "text": "Rubin's draft began mid-loop, with Phil saying it might have started 500 years ago. Whitney White suggested showing his first reaction instead.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TheWrap: 'Groundhog Day': How a 'Gypsy Curse' Almost Ruined the Movie (2018)",
+          "url": "https://www.thewrap.com/groundhog-day-25-gypsy-curse/",
+          "quote": "\"I don't know when it began. It might've been a year ago, it might've been 500 years ago,\" a voiceover for Phil's character says in the original draft.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Groundhog Day (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389210416",
+          "quote": "associate producer Whitney White suggested starting the film before the loop begins because she thought it would be more interesting for the audience to see Phil's initial reaction to his predicament",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "five-stages",
+      "start_ms": 2169924,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "I like to see a man of advancing years throw caution to the wind.",
+        "cue_start_ms": 2169924,
+        "near": [
+          {
+            "text": "It's inspiring, in a way.",
+            "cue_start_ms": 2173553
+          },
+          {
+            "text": "My years are not advancing as fast as you think.",
+            "cue_start_ms": 2176639
+          }
+        ]
+      },
+      "text": "The writers loosely mapped the hero's journey onto the five stages of grief: denial, anger, bargaining, depression, acceptance.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Groundhog Day (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389210416",
+          "quote": "The pair loosely used the Kübler-Ross model of the five stages of grief—denial, anger, bargaining, depression, and acceptance—as an outline.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "loop-length",
+      "start_ms": 3017313,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "You speak French!",
+        "cue_start_ms": 3017313,
+        "near": [
+          {
+            "text": "Clean fun.",
+            "cue_start_ms": 3029617
+          }
+        ]
+      },
+      "text": "How long is Phil stuck? Ramis said mastering skills like French takes years, so with wasted time, \"more like 30 or 40 years.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Groundhog Day (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389210416",
+          "quote": "He replied that it takes at least 10 years to become good at an activity (such as Phil learning ice sculpting and to speak French) and \"allotting for the down-time and misguided years he spent, it had to be more like 30 or 40 years.\"",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "quarry",
+      "start_ms": 3782995,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "We got him now!",
+        "cue_start_ms": 3782995,
+        "near": [
+          {
+            "text": "There's no way out except the way we came in!",
+            "cue_start_ms": 3779867
+          },
+          {
+            "text": "If you got to shoot, don't hit the groundhog.",
+            "cue_start_ms": 3810564
+          }
+        ]
+      },
+      "text": "The coming drop is Nimtz Quarry in Loves Park. Two vehicles were launched off on rails in separate takes, each made to explode.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Groundhog Day (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389210416",
+          "quote": "The scene of Phil driving a truck over a cliff was shot in Nimtz Quarry in Loves Park, Illinois, about 34 miles (55 km) from Woodstock. A rail system was used to propel two vehicles into the quarry on separate takes, to give Ramis a choice of shots; pyrotechnics were employed to make each explode.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "books",
+      "start_ms": 4640144,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "I'd like a piano lesson.",
+        "cue_start_ms": 4640144,
+        "near": [
+          {
+            "text": "I'm with a student. But if you want to come back tomorrow...",
+            "cue_start_ms": 4642313
+          },
+          {
+            "text": "I kind of want to get started. I can give you $1,000.",
+            "cue_start_ms": 4646484
+          },
+          {
+            "text": "Come on in.",
+            "cue_start_ms": 4652489
+          }
+        ]
+      },
+      "text": "In Rubin's first draft Phil marked time by reading a page a day, and figured he'd been stuck 70 to 80 years. Running out of books was his low point.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Groundhog Day (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389210416",
+          "quote": "Phil would track it by reading one page of a book per day, reaching his low point when he realizes he has run out of books.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Groundhog Day (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389210416",
+          "quote": "In Rubin's original concept draft, Phil himself estimates that he has been trapped for between 70 and 80 years, having used books to track the passage of time.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rift",
+      "start_ms": 5808854,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Is there anything I can do for you today?",
+        "cue_start_ms": 5808854,
+        "near": [
+          {
+            "text": "- You're here. - I'm here.",
+            "cue_start_ms": 5790085
+          },
+          {
+            "text": "Why weren't you like this last night? You just fell asleep.",
+            "cue_start_ms": 5796509
+          },
+          {
+            "text": "It was the end of a very long day.",
+            "cue_start_ms": 5802974
+          },
+          {
+            "text": "I'm sure I can think of something.",
+            "cue_start_ms": 5813526
+          }
+        ]
+      },
+      "text": "This was Murray and Ramis's last film together. After the shoot they didn't speak until shortly before Ramis died in 2014.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Groundhog Day (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389210416",
+          "quote": "The film marked the end of Murray and Ramis's longtime collaborative partnership, which had produced films like Caddyshack (1980) and Ghostbusters (1984). After filming ended, the pair did not speak to each other until shortly before Ramis's death in 2014.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

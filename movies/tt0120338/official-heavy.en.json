@@ -1,0 +1,1566 @@
+{
+  "format": "factrack/0.2",
+  "title": "Titanic",
+  "ids": {
+    "imdb": "tt0120338"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10984432,
+    "release": "Titanic.1997.720p.BluRay.x264-.YTS.AG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "real-wreck",
+      "start_ms": 271438,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Mir 2, we're landing right over the Grand Staircase. You guys set to launch?",
+        "cue_start_ms": 271438,
+        "near": [
+          {
+            "text": "All right, enough of that bullshit.",
+            "cue_start_ms": 250209
+          },
+          {
+            "text": "Just put her down on the roof of the officers' quarters like yesterday.",
+            "cue_start_ms": 266558
+          },
+          {
+            "text": "Yeah, Brock. Launching Dunkin now. Go, Charlie.",
+            "cue_start_ms": 276277
+          },
+          {
+            "text": "- All right, tether out. - Tether out.",
+            "cue_start_ms": 287788
+          }
+        ]
+      },
+      "text": "This is the actual wreck, not a model. Cameron's crew filmed it 12 times in 1995, risking death from the crushing pressure if the sub had any flaw.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "The crew shot at the wreck, which lies in the Atlantic Ocean, 12 times in 1995. The work was risky, as the water pressure could kill the crew if there were even the tiniest flaw in the submersible structure.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ballard-robot",
+      "start_ms": 545837,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Okay, crack her open.",
+        "cue_start_ms": 545837,
+        "near": [
+          {
+            "text": "Say it. Say it. Say it.",
+            "cue_start_ms": 529321
+          },
+          {
+            "text": "You are, Lewis.",
+            "cue_start_ms": 531657
+          },
+          {
+            "text": "- Bobby, my cigar. - Right here.",
+            "cue_start_ms": 535911
+          }
+        ]
+      },
+      "text": "The spark for the film: Cameron saw news footage of Robert Ballard's robot peering at a chandelier inside the wreck, and called it a time machine into the past.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Empire: The Making Of Titanic: The Original Empire Feature (1998)",
+          "url": "https://www.empireonline.com/movies/features/making-of-titanic-james-cameron/",
+          "quote": "It was the robot that Robert Ballard used to go inside the Titanic. And they showed a little bit of one of the chandeliers handing there and I thought ‘My God... that's incredible. They're using this space technology to go into the past like a time machine.’",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stuart-87",
+      "start_ms": 861236,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Mrs. Calvert, I'm Brock Lovett. Welcome to the Keldysh.",
+        "cue_start_ms": 861236,
+        "near": [
+          {
+            "text": "Doesn't exactly travel light, does she?",
+            "cue_start_ms": 856481
+          },
+          {
+            "text": "Hurry up, give him a hand.",
+            "cue_start_ms": 859442
+          },
+          {
+            "text": "Okay, let's get her inside there.",
+            "cue_start_ms": 867158
+          },
+          {
+            "text": "Hi, Miss Calvert.",
+            "cue_start_ms": 869494
+          }
+        ]
+      },
+      "text": "Gloria Stuart was 87, yet still had to be made up to look older. Cameron asked for retired actresses from the Golden Age, and hadn't heard of her.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "At 87, Gloria Stuart had to be made up to look older for the role of the elderly Rose. Cameron instructed Finn to \"find retired actresses from the Golden Age of the thirties and forties\". Cameron did not know who Stuart was.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pcp-soup",
+      "start_ms": 1131506,
+      "duration_ms": 12200,
+      "anchor": {
+        "text": "Thank you for that fine forensic analysis, Mr. Bodine.",
+        "cue_start_ms": 1131506,
+        "near": [
+          {
+            "text": "...going 20, 30 knots when it hits the ocean floor.",
+            "cue_start_ms": 1123623
+          },
+          {
+            "text": "Pretty cool, huh?",
+            "cue_start_ms": 1129671
+          },
+          {
+            "text": "Of course, the experience of it was...",
+            "cue_start_ms": 1136678
+          },
+          {
+            "text": "...somewhat different.",
+            "cue_start_ms": 1140849
+          }
+        ]
+      },
+      "text": "Bodine's actor Lewis Abernathy was there when someone spiked the crew's soup with PCP during the Nova Scotia shoot. More than 50 people went to hospital, and the culprit was never caught.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "an unknown person, suspected to be a crew member, put the dissociative drug PCP into the soup that Cameron and various others ate one night in Dartmouth, Nova Scotia. It sent more than 50 people to the hospital.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "The actor Lewis Abernathy said \"there were people just rolling around, completely out of it.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mirror-dock",
+      "start_ms": 1296337,
+      "duration_ms": 12500,
+      "anchor": {
+        "text": "Daddy, it's a ship.",
+        "cue_start_ms": 1296337,
+        "near": [
+          {
+            "text": "...with a forward berth...",
+            "cue_start_ms": 1290206
+          },
+          {
+            "text": "...this way please! This queue!",
+            "cue_start_ms": 1291749
+          },
+          {
+            "text": "It's a big boat, huh?",
+            "cue_start_ms": 1294585
+          },
+          {
+            "text": "You're right.",
+            "cue_start_ms": 1298423
+          }
+        ]
+      },
+      "text": "The replica was built facing starboard, but at Southampton the real ship was docked on its port side. So this scene was shot in reverse, with signs and costumes flipped, then mirrored in post.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Cameron built his Titanic on the starboard side as a study of weather data revealed it was a prevailing north-to-south wind, which blew the funnel smoke aft. This posed a problem for shooting the ship's departure from Southampton, as it was docked on its port side.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Implementation of written directions, as well as props and costumes, had to be reversed; for example, if someone walked to their right in the script, they had to walk left during shooting. In post-production, the film was flipped to the correct direction.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "swede-cameo",
+      "start_ms": 1679387,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Who says you get top bunk, huh?",
+        "cue_start_ms": 1679387,
+        "near": [
+          {
+            "text": "This is your private promenade deck, sir.",
+            "cue_start_ms": 1687353
+          },
+          {
+            "text": "Will you be requiring anything?",
+            "cue_start_ms": 1689605
+          }
+        ]
+      },
+      "text": "The Swedish immigrant Jack meets in his cabin is Anders Falk, who filmed a documentary about the sets for the Titanic Historical Society.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Anders Falk, who filmed a documentary about the film's sets for the Titanic Historical Society, makes a cameo as a Swedish immigrant whom Jack Dawson meets when he enters his cabin",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "king-of-world",
+      "start_ms": 1951158,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "I'm the king of the world!",
+        "cue_start_ms": 1951158,
+        "near": [
+          {
+            "text": "I can see the Statue of Liberty already.",
+            "cue_start_ms": 1943567
+          },
+          {
+            "text": "Very small, of course.",
+            "cue_start_ms": 1946153
+          }
+        ]
+      },
+      "text": "This line became one of cinema's most quoted. Cameron quoted it himself while accepting his directing Oscar, a moment that did not go over well.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Titanic's catchphrase \"I'm the king of the world!\" became one of the film industry's more popular quotations.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "The Hollywood Reporter: An Oral History of the Epic 'Titanic' Oscars at 25 (2023)",
+          "url": "https://www.hollywoodreporter.com/feature/titanic-oscars-oral-history-1235343150/",
+          "quote": "James Cameron’s best director Oscar acceptance speech, in which he quoted his own script (\"I'm the king of the world!\"), was not well received.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dicaprio-cast",
+      "start_ms": 2370452,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "- You'll be killed. - I'm a good swimmer.",
+        "cue_start_ms": 2370452,
+        "near": [
+          {
+            "text": "You let go, and I'm going to have to jump in there after you.",
+            "cue_start_ms": 2363445
+          },
+          {
+            "text": "Don't be absurd.",
+            "cue_start_ms": 2368617
+          },
+          {
+            "text": "The fall alone will kill you.",
+            "cue_start_ms": 2372954
+          },
+          {
+            "text": "It would hurt. I'm not saying it wouldn't.",
+            "cue_start_ms": 2375123
+          }
+        ]
+      },
+      "text": "Leonardo DiCaprio, 21, didn't want the role at first and refused to read the romantic scene. Cameron still saw a split second of brilliance in his reading.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Leonardo DiCaprio, then 21 years old, was brought to Cameron's attention by the casting director, Mali Finn. Initially, DiCaprio did not want the role and refused to read his first romantic scene.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "But for one split second, a shaft of light came down from the heavens and lit up the forest.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bernard-fox",
+      "start_ms": 2638887,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "So, it's all's well and back to our brandy, eh?",
+        "cue_start_ms": 2638887,
+        "near": [
+          {
+            "text": "Well, the boy's a hero then.",
+            "cue_start_ms": 2635216
+          },
+          {
+            "text": "Good for you, son. Well done.",
+            "cue_start_ms": 2637385
+          },
+          {
+            "text": "Look at you. You must be freezing. Let's get you inside.",
+            "cue_start_ms": 2643558
+          },
+          {
+            "text": "Perhaps a little something for the boy?",
+            "cue_start_ms": 2647562
+          }
+        ]
+      },
+      "text": "Gracie's actor Bernard Fox had been on this ship before: he played the lookout Frederick Fleet in the 1958 film A Night to Remember.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Fox portrayed Frederick Fleet in the 1958 film A Night to Remember.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Bernard Fox as Colonel Archibald Gracie IV.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-heart",
+      "start_ms": 2777859,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "- The Heart of the Ocean. - The Heart of the Ocean. Yes.",
+        "cue_start_ms": 2777859,
+        "near": [
+          {
+            "text": "It was worn by Louis XVI.",
+            "cue_start_ms": 2771853
+          },
+          {
+            "text": "And they called it Le Coeur de Ia Mer.",
+            "cue_start_ms": 2775023
+          },
+          {
+            "text": "It's overwhelming.",
+            "cue_start_ms": 2786201
+          },
+          {
+            "text": "Well, it's for royalty.",
+            "cue_start_ms": 2788328
+          }
+        ]
+      },
+      "text": "After the film's success, Asprey made a real version: a 171-carat sapphire ringed by 103 diamonds. It sold for $1.4 million, and Celine Dion wore it at the Academy Awards.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "The result was a platinum-set, 171-carat (34.2 g) heart-shaped Ceylon sapphire surrounded by 103 diamonds.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "It was sold to an unidentified Asprey client for $1.4 million (equivalent to $2.77 million in 2025), under the agreement that Dion would wear it two nights later at the 1998 Academy Awards ceremony.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ismay-speed",
+      "start_ms": 3184098,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Mr. lsmay, I would prefer not to push the engines...",
+        "cue_start_ms": 3184098,
+        "near": [
+          {
+            "text": "This maiden voyage of Titanic must...",
+            "cue_start_ms": 3179760
+          },
+          {
+            "text": "...make headlines.",
+            "cue_start_ms": 3182263
+          },
+          {
+            "text": "...until they've been properly run in.",
+            "cue_start_ms": 3188436
+          },
+          {
+            "text": "Of course I'm just a passenger.",
+            "cue_start_ms": 3192273
+          }
+        ]
+      },
+      "text": "The idea that Ismay pushed the captain to go faster for headlines is a popular legend, but no evidence supports it.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "With the prospect of an earlier arrival in New York and favorable press attention, Ismay influences Captain Smith to go faster; although this situation appears in popular portrayals of the disaster, it is unsupported by evidence.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "molly-suit",
+      "start_ms": 3387968,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "I was right. You and my son are just about the same size.",
+        "cue_start_ms": 3387968,
+        "near": [
+          {
+            "text": "What are you going to wear?",
+            "cue_start_ms": 3378542
+          },
+          {
+            "text": "I figured. Come on.",
+            "cue_start_ms": 3383297
+          },
+          {
+            "text": "Pretty close.",
+            "cue_start_ms": 3392640
+          },
+          {
+            "text": "You shine up like a new penny.",
+            "cue_start_ms": 3397978
+          }
+        ]
+      },
+      "text": "Molly Brown lending Jack a suit bought for her son is the film's invention, but the first-class snobs calling her vulgar new money fits her reputation.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Brown is looked down upon by other first-class women, including Ruth, as \"vulgar\" and \"new money\". She is friendly to Jack and lends him a suit of evening clothes (bought for her son)",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "astor",
+      "start_ms": 3639887,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "...are you of the Boston Dawsons?",
+        "cue_start_ms": 3639887,
+        "near": [
+          {
+            "text": "J.J., Madeleine, I'd like you to meet Jack Dawson.",
+            "cue_start_ms": 3633797
+          },
+          {
+            "text": "Well, Jack...",
+            "cue_start_ms": 3638135
+          },
+          {
+            "text": "No, the Chippewa Falls Dawsons, actually.",
+            "cue_start_ms": 3642556
+          },
+          {
+            "text": "Oh, yes.",
+            "cue_start_ms": 3645392
+          }
+        ]
+      },
+      "text": "John Jacob Astor IV was the richest man aboard. His wife Madeleine, met here, was 18.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Eric Braeden as John Jacob Astor IV, a first-class passenger and the richest man on the ship. Rose introduces Jack to Astor and his 18-year-old wife, Madeleine",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gracie-survived",
+      "start_ms": 3840587,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "Join me in a brandy, gentlemen?",
+        "cue_start_ms": 3840587,
+        "near": [
+          {
+            "text": "He comes home drunk as a pig celebrating and lights a fire.",
+            "cue_start_ms": 3828742
+          },
+          {
+            "text": "Next is brandy in the smoking room.",
+            "cue_start_ms": 3836250
+          },
+          {
+            "text": "Now they retreat to congratulate each other on being masters of the universe.",
+            "cue_start_ms": 3844591
+          },
+          {
+            "text": "Ladies, thank you for your company.",
+            "cue_start_ms": 3849263
+          }
+        ]
+      },
+      "text": "Colonel Gracie, the man who cheerfully proposes brandy, really was aboard. He survived on collapsible B but died later that year, after finishing a book about the night.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "History.com: The True Stories That Inspired Titanic Movie Characters",
+          "url": "https://www.history.com/articles/the-true-stories-that-inspired-titanic-movie-characters",
+          "quote": "Though Gracie survived, he suffered from hypothermia and died later that year; yet not before completing his book, The Truth About the Titanic, which detailed what happened to him that night.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "History.com: The True Stories That Inspired Titanic Movie Characters",
+          "url": "https://www.history.com/articles/the-true-stories-that-inspired-titanic-movie-characters",
+          "quote": "Lynch says that Gracie was sucked down into the water with the ship, probably when the first part broke off, and then swam to collapsible lifeboat B.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "night-to-remember",
+      "start_ms": 4193523,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Come on, lads. Give it all you got. Let's go.",
+        "cue_start_ms": 4193523,
+        "near": [
+          {
+            "text": "You okay?",
+            "cue_start_ms": 4182429
+          },
+          {
+            "text": "I haven't done that in years.",
+            "cue_start_ms": 4183847
+          },
+          {
+            "text": "Coffee, sir?",
+            "cue_start_ms": 4222302
+          }
+        ]
+      },
+      "text": "Cameron first saw the 1958 film A Night to Remember as a youth, and openly borrowed from it, including this lively steerage party.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Cameron was influenced by A Night to Remember, the 1958 British film about the Titanic which he had seen as a youth. He liberally copied some dialogue and scenes, including the lively party of the passengers in steerage",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "set-shrink",
+      "start_ms": 4609897,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "In fact, I put in these new type davits...",
+        "cue_start_ms": 4609897,
+        "near": [
+          {
+            "text": "About half, actually.",
+            "cue_start_ms": 4605018
+          },
+          {
+            "text": "Rose, you miss nothing, do you?",
+            "cue_start_ms": 4607562
+          },
+          {
+            "text": "...which can take an extra row of boats inside this one.",
+            "cue_start_ms": 4612400
+          },
+          {
+            "text": "But it was thought, by some...",
+            "cue_start_ms": 4615737
+          }
+        ]
+      },
+      "text": "The replica ship was built to full scale, but its lifeboats and funnels were shrunk by ten percent.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "The ship was built to full scale, but Lamont removed redundant sections on the superstructure and forward well deck for the ship to fit in the tank, with the remaining sections filled with digital models. The lifeboats and funnels were shrunk by ten percent.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lovett-meaning",
+      "start_ms": 4985106,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "Incredible. There's Smith and he's standing there and...",
+        "cue_start_ms": 4985106,
+        "near": [
+          {
+            "text": "We're up to dusk the night of the sinking.",
+            "cue_start_ms": 4980726
+          },
+          {
+            "text": "6 hours to go.",
+            "cue_start_ms": 4983646
+          },
+          {
+            "text": "...he's got the iceberg warning in his fucking hand...",
+            "cue_start_ms": 4988150
+          },
+          {
+            "text": "...excuse me--his hand, and he's ordering more speed.",
+            "cue_start_ms": 4990069
+          }
+        ]
+      },
+      "text": "Cameron wrote Brock Lovett to stand for everyone who never connected with the human side of the tragedy.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "The treasure hunter Brock Lovett represented those who never connected with the human element of the tragedy.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cameron-sketch",
+      "start_ms": 5349303,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "Will you put this back in the safe for me?",
+        "cue_start_ms": 5349303,
+        "near": [
+          {
+            "text": "Jack was very professional.",
+            "cue_start_ms": 5327281
+          },
+          {
+            "text": "Gentlemen, would you excuse me.",
+            "cue_start_ms": 5363650
+          },
+          {
+            "text": "None of the stewards have seen her.",
+            "cue_start_ms": 5367821
+          },
+          {
+            "text": "This is absurd. It's a ship.",
+            "cue_start_ms": 5370824
+          }
+        ]
+      },
+      "text": "The hands drawing Rose are Cameron's: he made the sketch himself. Winslet posed in a bathing suit.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Cameron sketched Jack's portrait of Rose; Winslet posed in a bathing suit.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fleet",
+      "start_ms": 5688809,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "You know, I can smell ice, you know. When it's near.",
+        "cue_start_ms": 5688809,
+        "near": [
+          {
+            "text": "Put your hands on me, Jack.",
+            "cue_start_ms": 5660781
+          },
+          {
+            "text": "It's bloody cold.",
+            "cue_start_ms": 5686807
+          },
+          {
+            "text": "Well, I can, all right?",
+            "cue_start_ms": 5695315
+          },
+          {
+            "text": "Did you ever find those binoculars for the lookouts?",
+            "cue_start_ms": 5697317
+          }
+        ]
+      },
+      "text": "Frederick Fleet, the lookout who saw the iceberg, was real, as was his partner Reginald Lee. Both survived, Fleet in Lifeboat 6.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Scott G. Anderson as Frederick Fleet, the lookout who saw the iceberg. Fleet escapes the sinking ship aboard Lifeboat 6.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Martin East as Reginald Lee, the other lookout in the crow's nest. He survives the sinking.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "murdoch-bridge",
+      "start_ms": 5907360,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "Hard a' starboard!",
+        "cue_start_ms": 5907360,
+        "near": [
+          {
+            "text": "Iceberg, right ahead!",
+            "cue_start_ms": 5901104
+          },
+          {
+            "text": "Iceberg ahead!",
+            "cue_start_ms": 5906192
+          },
+          {
+            "text": "Turn! Turn! Srnartly!",
+            "cue_start_ms": 5916286
+          },
+          {
+            "text": "Full astern!",
+            "cue_start_ms": 5923793
+          }
+        ]
+      },
+      "text": "First Officer William Murdoch really was in charge of the bridge when the ship struck the iceberg.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Ewan Stewart as First Officer William Murdoch, the officer in charge of the bridge when the Titanic struck an iceberg.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "smith-retire",
+      "start_ms": 6162448,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "What was that, Mr. Murdoch?",
+        "cue_start_ms": 6162448,
+        "near": [
+          {
+            "text": "Smell ice, can you? Bleedin' Christ!",
+            "cue_start_ms": 6146850
+          },
+          {
+            "text": "Note the time. Enter it in the log.",
+            "cue_start_ms": 6153857
+          },
+          {
+            "text": "An iceberg, sir.",
+            "cue_start_ms": 6165034
+          },
+          {
+            "text": "I put her hard to starboard, but it was too close.",
+            "cue_start_ms": 6167537
+          }
+        ]
+      },
+      "text": "Captain Edward Smith had planned this voyage as his last before retiring.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Bernard Hill as Captain Edward John Smith. Smith planned to make the Titanic his final voyage before retiring.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "math-certainty",
+      "start_ms": 6438307,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "It's a mathematical certainty.",
+        "cue_start_ms": 6438307,
+        "near": [
+          {
+            "text": "She's made of iron. I assure you, she can.",
+            "cue_start_ms": 6433052
+          },
+          {
+            "text": "And she will.",
+            "cue_start_ms": 6436472
+          },
+          {
+            "text": "How much time?",
+            "cue_start_ms": 6444814
+          },
+          {
+            "text": "An hour. Two, at most.",
+            "cue_start_ms": 6453823
+          }
+        ]
+      },
+      "text": "Andrews really did have to persuade others that the ship was doomed, Ismay most of all.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "After the collision, he tries to convince the others, particularly Ismay, that it is a \"mathematical certainty\" that the ship will sink.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "andrews-garber",
+      "start_ms": 6665034,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "I saw the iceberg. And I see it in your eyes.",
+        "cue_start_ms": 6665034,
+        "near": [
+          {
+            "text": "No need for language, Mr. Hockley.",
+            "cue_start_ms": 6643429
+          },
+          {
+            "text": "Go back and turn on the heaters in our rooms. I want a cup of tea when I return.",
+            "cue_start_ms": 6646349
+          },
+          {
+            "text": "Please tell me the truth.",
+            "cue_start_ms": 6668704
+          },
+          {
+            "text": "The ship will sink.",
+            "cue_start_ms": 6678547
+          }
+        ]
+      },
+      "text": "Victor Garber's Andrews is shown as kind, decent and modest about his achievement, much as he was remembered.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Victor Garber as Thomas Andrews, the ship's builder. Andrews is portrayed as a kind, decent man who is modest about his grand achievement.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "countess",
+      "start_ms": 6981433,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Will the lifeboats be seated according to class?",
+        "cue_start_ms": 6981433,
+        "near": [
+          {
+            "text": "Any room for a gentleman, gentlemen?",
+            "cue_start_ms": 6974426
+          },
+          {
+            "text": "Only women at this time, sir.",
+            "cue_start_ms": 6976762
+          },
+          {
+            "text": "I hope they're not too crowded.",
+            "cue_start_ms": 6985729
+          },
+          {
+            "text": "Oh, Mother, shut up!",
+            "cue_start_ms": 6989233
+          }
+        ]
+      },
+      "text": "The Countess of Rothes was real. The film shows her as kind despite her rank: in her lifeboat she helps row and looks after steerage passengers.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Rochelle Rose as Noël Leslie, Countess of Rothes. The Countess is shown to be friendly with Cal and the DeWitt Bukaters. Despite being of a higher status in society than Sir Cosmo and Lady Duff-Gordon, she is kind, and helps row the boat and even looks after the steerage passengers.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tilt-tank",
+      "start_ms": 7267594,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "That guy Lovejoy put it in my pocket.",
+        "cue_start_ms": 7267594,
+        "near": [
+          {
+            "text": "Jack! I'm sorry.",
+            "cue_start_ms": 7261922
+          },
+          {
+            "text": "I'm sorry. I'm so sorry.",
+            "cue_start_ms": 7264258
+          },
+          {
+            "text": "I know, I know, I know.",
+            "cue_start_ms": 7269012
+          },
+          {
+            "text": "Listen Rose...",
+            "cue_start_ms": 7271014
+          }
+        ]
+      },
+      "text": "Flooding interiors were filmed in an enclosed 5,000,000-gallon tank, where whole sets could be tilted into the water.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "An enclosed 5,000,000-US-gallon (19,000,000 L) tank was used for sinking interiors, in which the entire set could be tilted into the water.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "winslet-elbow",
+      "start_ms": 7554214,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Listen, just hit it really hard and really fast.",
+        "cue_start_ms": 7554214,
+        "near": [
+          {
+            "text": "Come on. Wait.",
+            "cue_start_ms": 7559261
+          },
+          {
+            "text": "Open your hands up a little more.",
+            "cue_start_ms": 7560637
+          },
+          {
+            "text": "- Like that? - Right.",
+            "cue_start_ms": 7563223
+          }
+        ]
+      },
+      "text": "Winslet chipped a bone in her elbow during filming and feared she would drown in the 17-million-gallon tank.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Winslet chipped a bone in her elbow during filming and worried that she would drown in the 17-million-gallon (64-million-litre) water tank in which the ship would sink.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lowe",
+      "start_ms": 7912572,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Mr. Lowe, man this boat.",
+        "cue_start_ms": 7912572,
+        "near": [
+          {
+            "text": "...shoot you all like dogs!",
+            "cue_start_ms": 7904564
+          },
+          {
+            "text": "Keep order, I say.",
+            "cue_start_ms": 7909569
+          },
+          {
+            "text": "Right. ls everybody all right? Nobody panic.",
+            "cue_start_ms": 7919245
+          },
+          {
+            "text": "We're too late.",
+            "cue_start_ms": 7931758
+          }
+        ]
+      },
+      "text": "Fifth Officer Harold Lowe, played by Ioan Gruffudd, was the only officer to take a lifeboat back for survivors in the water.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Ioan Gruffudd as Fifth Officer Harold Lowe, the only officer to lead a lifeboat to retrieve survivors of the sinking from the icy waters.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "californian",
+      "start_ms": 8103805,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Sir, sir, you can't go through here.",
+        "cue_start_ms": 8103805,
+        "near": [
+          {
+            "text": "Goddamn it all to hell.",
+            "cue_start_ms": 8095088
+          },
+          {
+            "text": "Ready on the left.",
+            "cue_start_ms": 8119445
+          }
+        ]
+      },
+      "text": "The flares went unanswered by the SS Californian, which was nearby with its radio off. Cameron shot a scene with it, then cut it.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "He omitted the SS Californian, the ship that was close to the Titanic the night she sank but had turned off its radio for the night, did not hear her crew's SOS calls, and did not respond to their distress flares. A scene involving the Californian was cut",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "staircase-ripped",
+      "start_ms": 8464331,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "What could possibly be funny?",
+        "cue_start_ms": 8464331,
+        "near": [
+          {
+            "text": "I hope you enjoy your time together!",
+            "cue_start_ms": 8447606
+          },
+          {
+            "text": "I put the diamond in the coat.",
+            "cue_start_ms": 8468085
+          },
+          {
+            "text": "And I put the coat on her!",
+            "cue_start_ms": 8472590
+          }
+        ]
+      },
+      "text": "When 90,000 gallons were dumped onto the Grand Staircase set, the torrent tore it from its steel-reinforced base. Nobody was hurt.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "To sink the Grand Staircase, 90,000 US gallons (340,000 L) of water were dumped into the set as it was lowered into the tank. Unexpectedly, the waterfall ripped the staircase from its steel-reinforced foundations, although no one was hurt.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "murdoch-apology",
+      "start_ms": 8818519,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "No, Tommy!",
+        "cue_start_ms": 8818519,
+        "near": [
+          {
+            "text": "Your money can't save you any more than it could save me.",
+            "cue_start_ms": 8802336
+          },
+          {
+            "text": "No, Will!",
+            "cue_start_ms": 8838580
+          },
+          {
+            "text": "Now stand back, damn you!",
+            "cue_start_ms": 8846463
+          }
+        ]
+      },
+      "text": "Murdoch's nephew objected to this scene. A Fox executive travelled to Dalbeattie, Scotland to apologise and donated 5000 pounds to the local school.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "When Murdoch's nephew Scott saw the film, he objected to his uncle's portrayal, seeing it as damaging to Murdoch's heroic reputation. A few months later, Fox vice president Scott Neeson went to Dalbeattie, Scotland, where Murdoch lived, to deliver a personal apology, and also presented a £5000 donation",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "guggenheim-brandy",
+      "start_ms": 8940390,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "We are dressed in our best and are prepared to go down as gentlemen.",
+        "cue_start_ms": 8940390,
+        "near": [
+          {
+            "text": "These are for you, Mr. Guggenheim.",
+            "cue_start_ms": 8937846
+          },
+          {
+            "text": "No, thank you.",
+            "cue_start_ms": 8939222
+          },
+          {
+            "text": "But we would like a brandy.",
+            "cue_start_ms": 8945062
+          },
+          {
+            "text": "Get the falls over here now!",
+            "cue_start_ms": 8947731
+          }
+        ]
+      },
+      "text": "Guggenheim's dressed in our best line is from his steward's account. The brandy request was Cameron's invention, with no historical record.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "History.com: The True Stories That Inspired Titanic Movie Characters",
+          "url": "https://www.history.com/articles/the-true-stories-that-inspired-titanic-movie-characters",
+          "quote": "The brandy line was something that Cameron added, and Lynch muses that because of it, “there are people who say today that he was overheard asking for a brandy.” To be clear, there is no historical record that Guggenheim requested a brandy before perishing.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hymn-version",
+      "start_ms": 9206448,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "...it has been a privilege playing with you tonight.",
+        "cue_start_ms": 9206448
+      },
+      "text": "Survivors did report hearing this hymn, but Wallace Hartley's band likely played the British tune, while the film uses the American one.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "History.com: The True Stories That Inspired Titanic Movie Characters",
+          "url": "https://www.history.com/articles/the-true-stories-that-inspired-titanic-movie-characters",
+          "quote": "We know one of the songs they played was “Nearer, My God, to Thee” because so “many people claimed to have heard it,” he says. (Hartley’s band likely played the British version of the song, while the movie features the American one.)",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "joughin",
+      "start_ms": 9332574,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "I've got you, miss.",
+        "cue_start_ms": 9332574,
+        "near": [
+          {
+            "text": "I got you. Jump.",
+            "cue_start_ms": 9328320
+          }
+        ]
+      },
+      "text": "This is chief baker Charles Joughin. He really rode the stern down, said he barely got his hair wet, and survived.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "According to the real Joughin's testimony, he rode the ship down and stepped into the water without getting his hair wet.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "History.com: The True Stories That Inspired Titanic Movie Characters",
+          "url": "https://www.history.com/articles/the-true-stories-that-inspired-titanic-movie-characters",
+          "quote": "That man, Charles Joughin, was the real-life chief baker on the Titanic.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hinge",
+      "start_ms": 9606514,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "Hold on real tight.",
+        "cue_start_ms": 9606514,
+        "near": [
+          {
+            "text": "God Almighty.",
+            "cue_start_ms": 9625533
+          },
+          {
+            "text": "Keep those breakers in! Keep them in!",
+            "cue_start_ms": 9634834
+          }
+        ]
+      },
+      "text": "The stern set was on a hinge that could swing from flat to 90 degrees in seconds. Many props were foam rubber to protect the stunt crew.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "The poop deck was built on a hinge that could rise from zero to 90 degrees in a few seconds, just as the ship's stern rose during the sinking. For the safety of the stuntmen, many props were made of foam rubber.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "door",
+      "start_ms": 9987561,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Get on top.",
+        "cue_start_ms": 9987561,
+        "near": [
+          {
+            "text": "...get on it.",
+            "cue_start_ms": 9985685
+          },
+          {
+            "text": "Stay on it. Stay on, Rose.",
+            "cue_start_ms": 10007456
+          }
+        ]
+      },
+      "text": "Could both have fit and survived? The debate ran so long that a study was done for the 25th anniversary. Verdict: possible, but unlikely.",
+      "category": "reception",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "The climax has sparked many debates about whether both Jack and Rose should have been able to fit on the floating door and survive",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "In 2023 he conducted a study for the film's 25th anniversary that aired as part of an updated National Geographic retrospective, which suggested it was possible but unlikely",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "love-story",
+      "start_ms": 10273847,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "You must promise me that you'll survive.",
+        "cue_start_ms": 10273847,
+        "near": [
+          {
+            "text": "You must...",
+            "cue_start_ms": 10266632
+          },
+          {
+            "text": "...you must do me this honor.",
+            "cue_start_ms": 10268842
+          },
+          {
+            "text": "That you won't give up...",
+            "cue_start_ms": 10279353
+          },
+          {
+            "text": "...no matter what happens.",
+            "cue_start_ms": 10282189
+          }
+        ]
+      },
+      "text": "Cameron insisted Titanic is not a disaster film but a love story with a careful layer of real history.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "\"All my films are love stories, but in Titanic I finally got the balance right. It's not a disaster film. It's a love story with a fastidious overlay of real history.\"",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "night-sky",
+      "start_ms": 10397721,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "We waited too long.",
+        "cue_start_ms": 10397721,
+        "near": [
+          {
+            "text": "Well, keep checking them!",
+            "cue_start_ms": 10402851
+          },
+          {
+            "text": "Keep looking!",
+            "cue_start_ms": 10404728
+          }
+        ]
+      },
+      "text": "This night sky is not the original. After Neil deGrasse Tyson criticized the wrong stars, it was redone for the re-release to match the real April 1912 sky.",
+      "category": "factual-error",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "The scene was replaced with an accurate view of the night-sky star pattern, including the Milky Way, adjusted for the location in the North Atlantic Ocean in April 1912. The change was prompted by the astrophysicist Neil deGrasse Tyson, who had criticized the unrealistic star pattern.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "The only scene entirely redone for the re-release was Rose's view of the night sky at sea on the morning of April 15, 1912.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "survivors-watch",
+      "start_ms": 10726007,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Wait to die.",
+        "cue_start_ms": 10726007,
+        "near": [
+          {
+            "text": "...the seven hundred people in the boats...",
+            "cue_start_ms": 10719501
+          },
+          {
+            "text": "...had nothing to do but wait.",
+            "cue_start_ms": 10722295
+          },
+          {
+            "text": "Wait to live.",
+            "cue_start_ms": 10728176
+          },
+          {
+            "text": "Wait for an absolution...",
+            "cue_start_ms": 10730846
+          }
+        ]
+      },
+      "text": "Survivor Eleanor Johnson saw the film three times and cried every time. Another survivor, seeing people freeze on screen, hoped his own father had not suffered long.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Eleanor Ileen Johnson, who had met with Cameron during filming, watched the film a total of three times, including a special screening with critics Siskel and Ebert, said she cried on each occasion",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Reacting to the scene of passengers freezing to death in the icy waters, he stated that he hoped his own father had not suffered for too long before dying.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "j-dawson",
+      "start_ms": 10910025,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "But now you know there was a man named Jack Dawson...",
+        "cue_start_ms": 10910025,
+        "near": [
+          {
+            "text": "Not even your grandfather.",
+            "cue_start_ms": 10902851
+          },
+          {
+            "text": "A woman's heart is a deep ocean of secrets.",
+            "cue_start_ms": 10905186
+          },
+          {
+            "text": "...and that he saved me...",
+            "cue_start_ms": 10914029
+          },
+          {
+            "text": "...in every way that a person can be saved.",
+            "cue_start_ms": 10916364
+          }
+        ]
+      },
+      "text": "Jack is fictional, but a grave marked J. Dawson stands among the Titanic victims in Halifax, Nova Scotia. The filmmakers only learned of it after release.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "Although Jack was a fictional character, in Fairview Cemetery in Halifax, Nova Scotia, where 121 Titanic victims are buried, there is a grave labeled \"J. Dawson\". The producers did not know of the real J. Dawson until after the film was released.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cut-ending",
+      "start_ms": 10955570,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "I was saving this for when I found the diamond.",
+        "cue_start_ms": 10955570,
+        "near": [
+          {
+            "text": "He exists now only in my memory.",
+            "cue_start_ms": 10926875
+          },
+          {
+            "text": "Keldysh, Mir 2 on our way to the surface.",
+            "cue_start_ms": 10935550
+          },
+          {
+            "text": "I'm sorry.",
+            "cue_start_ms": 10967749
+          },
+          {
+            "text": "Three years...",
+            "cue_start_ms": 10971920
+          }
+        ]
+      },
+      "text": "In the first cut, Brock and Lizzy found Rose at the stern, and she let Brock hold the diamond before throwing it. Cameron cut them so she is alone.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "In the original version, Brock and Lizzy see the elderly Rose at the stern of the boat and fear she is about to commit suicide.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Titanic (1997 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388606590",
+          "quote": "She allows Brock to hold it but tells Brock that life is priceless and throws the diamond into the ocean.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}
