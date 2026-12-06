@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "reception",
+  "start_ms": 5581960,
+  "duration_ms": 7800,
+  "anchor": {
+    "text": "If it works, you'll have a connection alert.",
+    "cue_start_ms": 5581960,
+    "near": [
+      {
+        "text": "No Internet yet, though.",
+        "cue_start_ms": 5579400
+      },
+      {
+        "text": "It could take a few seconds.",
+        "cue_start_ms": 5580840
+      },
+      {
+        "text": "No. - No, nothing.",
+        "cue_start_ms": 5584160
+      },
+      {
+        "text": "Nothing yet.",
+        "cue_start_ms": 5586080
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Reviews were mixed: 41% approval on Rotten Tomatoes. It still grossed $114.5 million worldwide on a $45 million budget.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Office Christmas Party",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383279934",
+      "quote": "On Rotten Tomatoes, the film has an approval rating of 41% based on 185 reviews and an average rating of 4.9/10.",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "name": "Wikipedia: Office Christmas Party",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383279934",
+      "quote": "It received mixed reviews from critics and was a modest success, grossing $114.5 million worldwide against a $45 million budget.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

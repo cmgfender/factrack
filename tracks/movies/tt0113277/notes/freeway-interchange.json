@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "freeway-interchange",
+  "start_ms": 613446,
+  "duration_ms": 9500,
+  "anchor": {
+    "text": "There's the call. Three minutes.",
+    "cue_start_ms": 613446,
+    "near": [
+      {
+        "text": "Two eleven! Two eleven! We're being held up!",
+        "cue_start_ms": 602018
+      },
+      {
+        "text": "Two-eleven alarm. Armored car.",
+        "cue_start_ms": 610986
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This robbery was staged under the interchange where the 10 and 110 freeways meet, a spot thousands of commuters pass over daily without noticing.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "LAist: The Loneliness Of Los Angeles In Michael Mann's 'Heat'",
+      "url": "https://laist.com/news/entertainment/heat-story",
+      "quote": "Even the armored truck heist that is Heat's inciting incident takes place underneath the interchange of the 10 and 110 freeways—a space ignored by the thousands of commuters that travel right over it every single day.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
