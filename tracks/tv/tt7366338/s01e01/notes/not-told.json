@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "not-told",
+  "start_ms": 1677354,
+  "duration_ms": 7700,
+  "anchor": {
+    "text": "I take it the safety test was a failure?",
+    "cue_start_ms": 1677354,
+    "near": [
+      {
+        "text": "(heavy door thudding)",
+        "cue_start_ms": 1670605
+      },
+      {
+        "text": "-We have the situation under control. -Fomin: Under control?",
+        "cue_start_ms": 1679438
+      },
+      {
+        "text": "-It doesn't look like it's under control. -Shut up, Fomin.",
+        "cue_start_ms": 1682771
+      },
+      {
+        "text": "I have to tell the Central Committee about this. Do you realize that?",
+        "cue_start_ms": 1686896
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "In reality plant director Bryukhanov reportedly had not even been told the test was being attempted again that night.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Viktor Bryukhanov",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387748521",
+      "quote": "He had not been informed that there was another attempt at the rundown test that night.",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "name": "Wikipedia: Viktor Bryukhanov",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387748521",
+      "quote": "the head of the chemical division called Bryukhanov to report an incident",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "off-scale",
+  "start_ms": 762104,
+  "duration_ms": 9600,
+  "anchor": {
+    "text": "What the fuck is this? It's 3.6 roentgen.",
+    "cue_start_ms": 762104,
+    "near": [
+      {
+        "text": "Are they bombing?",
+        "cue_start_ms": 757813
+      },
+      {
+        "text": "(dosimeter beeps)",
+        "cue_start_ms": 760146
+      },
+      {
+        "text": "That's as high as it goes. The good one's locked in a safe.",
+        "cue_start_ms": 765146
+      },
+      {
+        "text": "I don't have a key.",
+        "cue_start_ms": 767771
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Most working dosimeters topped out at 3.6 roentgen an hour, so crews only knew levels were somewhere above that. In places they were vastly higher.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Chernobyl disaster",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+      "quote": "Most remaining dosimeters had limits of 0.001 R/s and therefore read \"off scale\". The reactor crew could ascertain only that the radiation levels were somewhere above 0.001 R/s (3.6 R/h), while the true levels were vastly higher in some areas.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
