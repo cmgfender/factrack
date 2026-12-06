@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "day-later",
+  "start_ms": 461146,
+  "duration_ms": 7500,
+  "anchor": {
+    "text": "Man: Lyudmilla?",
+    "cue_start_ms": 461146,
+    "near": [
+      {
+        "text": "-(distant explosion) -(gasps)",
+        "cue_start_ms": 457271
+      },
+      {
+        "text": "(dogs barking outside)",
+        "cue_start_ms": 462730
+      },
+      {
+        "text": "(barking continuing)",
+        "cue_start_ms": 480438
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The show times Legasov's suicide to the second anniversary, at 1:23:45. In reality he died by suicide a day later.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Chernobyl (miniseries)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+      "quote": "The first episode depicts Legasov timing his suicide down to the second (1:23:45) to coincide with the second anniversary of the Chernobyl explosion. Legasov actually died by suicide a day later.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
