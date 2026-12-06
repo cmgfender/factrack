@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "source-music",
+  "start_ms": 3867113,
+  "duration_ms": 10100,
+  "anchor": {
+    "text": "This is Jeff again. Has Tom come in yet?",
+    "cue_start_ms": 3867113,
+    "near": [
+      {
+        "text": "Hello? Hello, Miss Doyle?",
+        "cue_start_ms": 3864319
+      },
+      {
+        "text": "Not yet, Jeff.",
+        "cue_start_ms": 3868782
+      },
+      {
+        "text": "You mean you haven't even heard from him?",
+        "cue_start_ms": 3869824
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Most music here drifts in from the apartments: versions of hits by Nat King Cole and Dean Martin, and parts of Leonard Bernstein's ballet score Fancy Free.",
+  "category": "music",
+  "sources": [
+    {
+      "name": "Wikipedia: Rear Window",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387226249",
+      "quote": "Also heard on the soundtrack are versions of songs popularized earlier in the decade by Nat King Cole (\"Mona Lisa\", 1950) and Dean Martin (\"That's Amore\", 1953), along with segments from Leonard Bernstein's score for Jerome Robbins' ballet Fancy Free (1944),",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

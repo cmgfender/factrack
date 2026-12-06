@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "glock-7",
+  "start_ms": 1281613,
+  "duration_ms": 9300,
+  "anchor": {
+    "text": "It's a porcelain gun made in Germany. It doesn't show up on your airport X-ray machines...",
+    "cue_start_ms": 1281613,
+    "near": [
+      {
+        "text": "all this was, was some punk stealin' luggage!",
+        "cue_start_ms": 1275857
+      },
+      {
+        "text": "Luggage? That punk pulled a Glock 7 on me. You know what that is?",
+        "cue_start_ms": 1278110
+      },
+      {
+        "text": "and it costs more than you make in a month.",
+        "cue_start_ms": 1285575
+      },
+      {
+        "text": "You'd be surprised what I make in a month.",
+        "cue_start_ms": 1287703
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "There is no 'Glock 7,' and no porcelain Glock. Real Glocks are mostly steel by weight and show up on X-ray; this scene helped spread the myth.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Glock",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389633434",
+      "quote": "The myth was later popularized further by a scene in Die Hard 2 (1990), in which a fictional \"Glock 7\" is described as a porcelain pistol invisible to airport security.",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "name": "Wikipedia: Glock",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389633434",
+      "quote": "In actuality, the majority of the gun's weight comes from steel components, and Polymer 2 is visible to X-ray machines.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

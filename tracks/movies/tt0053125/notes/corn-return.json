@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "corn-return",
+  "start_ms": 1422754,
+  "duration_ms": 9900,
+  "anchor": {
+    "text": "And here's the sofa where they held me down.",
+    "cue_start_ms": 1422754,
+    "near": [
+      {
+        "text": "This is the room.",
+        "cue_start_ms": 1419084
+      },
+      {
+        "text": "I'll call madam. You do that.",
+        "cue_start_ms": 1420585
+      },
+      {
+        "text": "They spilled bourbon all over it. I'll show you the stains.",
+        "cue_start_ms": 1424965
+      },
+      {
+        "text": "Well, they must've cleaned them off.",
+        "cue_start_ms": 1430929
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "A logic hole the film admits to: a real spy would never return to the house, and the gang had no reason to expect him back, yet they were clearly ready.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: North by Northwest",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387932246",
+      "quote": "If Thornhill was indeed a spy, he would have had no reason to return to the estate after his escape the previous night, nor would the criminals be expecting him to return as they obviously did.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

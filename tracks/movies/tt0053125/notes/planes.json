@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "planes",
+  "start_ms": 4503290,
+  "duration_ms": 9900,
+  "anchor": {
+    "text": "Get out of here! The other tank may blow!",
+    "cue_start_ms": 4503290,
+    "near": [
+      {
+        "text": "What happened?",
+        "cue_start_ms": 4517095
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The attacking plane is an N3N Canary, the 'Yellow Peril' Navy trainer. The one that hits the truck is a Stearman, and the pilot was crop duster Bob Coe.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: North by Northwest",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387932246",
+      "quote": "The aircraft flying in the aerial chase scene is a Naval Aircraft Factory N3N Canary, better known as the \"Yellow Peril\", a World War II Navy primary trainer sometimes converted for crop-dusting. The aircraft that hits the truck and explodes is a wartime Boeing-Stearman Model 75 trainer",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "name": "Wikipedia: North by Northwest",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387932246",
+      "quote": "The plane was piloted by Bob Coe, a crop-duster from Wasco, California.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

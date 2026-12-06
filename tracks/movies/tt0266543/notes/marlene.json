@@ -1,0 +1,38 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "marlene",
+  "start_ms": 291958,
+  "duration_ms": 9500,
+  "anchor": {
+    "text": "I promise I will never let anything happen to you,",
+    "cue_start_ms": 291958,
+    "near": [
+      {
+        "text": "There, there.",
+        "cue_start_ms": 281531
+      },
+      {
+        "text": "It's okay. Daddy's here.",
+        "cue_start_ms": 283700
+      },
+      {
+        "text": "Daddy's got you.",
+        "cue_start_ms": 287162
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Biology would have rewritten the story. When a female clownfish dies, her mate changes sex; scientists joke that Marlin would have become Marlene.",
+  "category": "factual-error",
+  "spoiler": true,
+  "sources": [
+    {
+      "name": "University of Exeter: Clownfish males become fierce females if their 'wife' is eaten (2017)",
+      "url": "https://news-archive.exeter.ac.uk/2017/july/title_594884_en.html",
+      "quote": "In reality, if a mother clownfish is eaten, its mate changes sex completely and becomes a female, even laying eggs. To ensure the survival of the clownfish group, Marlin would have become Marlene,",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
