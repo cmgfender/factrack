@@ -1,0 +1,49 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Simpsons: Simpsons Roasting on an Open Fire",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1385510,
+    "release": "Simpsons - 1x01 - Simpsons Roasting Over An Open Fire-en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "body-stocking",
+    "pony",
+    "batman-smells",
+    "no-opening",
+    "pond-only",
+    "flanders-design",
+    "laser-hint",
+    "omen-name",
+    "meta-gag",
+    "emmy-loss",
+    "enchanted-evening"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-06",
+      "runtime_ms": 1385510,
+      "notes": {
+        "batman-smells": 134300,
+        "body-stocking": 93385,
+        "emmy-loss": 1299507,
+        "enchanted-evening": 747080,
+        "flanders-design": 314481,
+        "laser-hint": 456289,
+        "meta-gag": 986986,
+        "no-opening": 8591,
+        "omen-name": 1067984,
+        "pond-only": 585085,
+        "pony": 233692
+      },
+      "quiet": []
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "clapton-sanborn",
+  "start_ms": 3110817,
+  "duration_ms": 8200,
+  "anchor": {
+    "text": "This is cute.",
+    "cue_start_ms": 3110817,
+    "near": [
+      {
+        "text": "Get out of there, Burbank.",
+        "cue_start_ms": 3089170
+      },
+      {
+        "text": "What have we got here? \"Police evidence.\"",
+        "cue_start_ms": 3116531
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Each hero gets his own instrument: Eric Clapton plays the guitar on Riggs's theme, David Sanborn the saxophone on Murtaugh's.",
+  "category": "music",
+  "sources": [
+    {
+      "name": "Wikipedia: Lethal Weapon",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389609562",
+      "quote": "The guitar part of Riggs's theme was performed by Eric Clapton.",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "name": "Wikipedia: Lethal Weapon",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389609562",
+      "quote": "The saxophone part of Murtaugh's theme was performed by David Sanborn.",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
