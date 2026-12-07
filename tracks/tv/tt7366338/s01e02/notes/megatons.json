@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "megatons",
+  "start_ms": 3080665,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "We estimate between two and four megatons.",
+    "cue_start_ms": 3080665,
+    "near": [
+      {
+        "text": "causing a significant thermal explosion.",
+        "cue_start_ms": 3075039
+      },
+      {
+        "text": "How significant?",
+        "cue_start_ms": 3078623
+      },
+      {
+        "text": "Everything within a 30-kilometer radius",
+        "cue_start_ms": 3084623
+      },
+      {
+        "text": "will be completely destroyed,",
+        "cue_start_ms": 3087997
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This estimate is physically impossible: exploding reactors don't act like thermonuclear bombs. Mazin based it on a claim by physicist Vassili Nesterenko.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Chernobyl (miniseries)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+      "quote": "This would have been physically impossible under the circumstances, as exploding reactors do not function as thermonuclear bombs.",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "name": "Wikipedia: Chernobyl (miniseries)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+      "quote": "According to series author Craig Mazin, the claim was based on one made by Belarusian nuclear physicist Vassili Nesterenko about a potential 3–5 Mt third explosion",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

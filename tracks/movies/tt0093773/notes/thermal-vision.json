@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "thermal-vision",
+  "start_ms": 2398063,
+  "duration_ms": 8900,
+  "anchor": {
+    "text": "There's something in those trees.",
+    "cue_start_ms": 2398063,
+    "near": [
+      {
+        "text": "What is it?",
+        "cue_start_ms": 2382923
+      },
+      {
+        "text": "What the hell is wrong with you?",
+        "cue_start_ms": 2391556
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Infrared film couldn't capture body-heat wavelengths, so the Predator's heat vision was shot with an Inframetrics thermal video scanner.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Predator (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390012960",
+      "quote": "For thermal vision, infrared film could not be used because it did not register in the range of body temperature wavelengths. The filmmakers used an Inframetrics thermal video scanner",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
