@@ -173,7 +173,11 @@ showing at its moment. Changing a master note later undoes the sign-off until so
 ## The checks
 
 Every pull request runs `python tools/validate.py`, which explains in plain English exactly what to fix, plus the
-library tests. Run it yourself before pushing. When a pull request merges, the ready-to-play files on the `dist`
+library tests. Run it yourself before pushing. Before publishing a new title, also check the release its notes are
+timed to against at least three others (BluRay, WEB-DL, DVD, the most-downloaded file):
+`python tools/check_reference.py tracks/tv/tt1610527/s04e07 reference.srt other1.srt other2.srt other3.srt`. It
+flags a reference that most releases disagree with by more than 0.7 s, or one timed on a TV recording, since a copy
+without subtitles plays the notes at the reference's times. When a pull request merges, the ready-to-play files on the `dist`
 branch are rebuilt automatically.
 
 ## Changing the libraries or the spec
