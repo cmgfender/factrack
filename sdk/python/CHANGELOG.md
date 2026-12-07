@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- `rank(bundle, ratings)` ranks a title's master the way a repository publishes it (SPEC 3.9): checked notes only,
+  strong proof first, then votes (`liked`, pulled toward 70% so one vote only nudges), then the maintainers' order;
+  a repeated fact is kept once, and a fact several people vote down (`voted_off`) leaves. Also `note_votes`.
+- `master_fingerprint` now lists the master's notes in time order, so votes moving notes up or down the master no
+  longer undo a reviewer's sign-off (SPEC 3.8). A note joining, leaving or changing still does.
 - Fitting (`sync`) finds a copy's lines even when it lost more than 15 minutes before them, as a theatrical cut of a
   long director's cut does (SPEC 6.3 step 1): a note whose lines aren't near their reference times is looked for at
   the offset the copy has been running at, then anywhere in the copy (lines of 3 words or more). Before, every note

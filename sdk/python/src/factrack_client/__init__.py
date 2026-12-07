@@ -27,7 +27,7 @@ import urllib.request
 __all__ = [
     "DIST", "LEVELS", "SETS", "CATEGORIES", "CATEGORY_GROUPS", "expand_categories", "SOURCES", "COMMUNITY_REPO", "title_path", "contribute_url", "fetch_index", "fetch_ratings", "rate_url", "fetch_bundle", "fetch_track", "compile_track",
     "languages", "note_text", "unchecked", "UNCHECKED_LABEL", "UNCHECKED_WARNING", "sync", "merge_bundles", "merge_all", "repo_base", "usable", "columns", "is_wide", "notes_at", "to_srt", "to_vtt", "to_combined_srt", "parse_srt", "parse_vtt", "normalize",
-    "similar", "TIERS", "TIER_NAMES", "quality", "fetch_quality", "proof_issues", "same_fact", "master_fingerprint", "Session", "open_session", "TS_ZERO", "identify", "hash_parts", "file_hash", "VIDEO_EXTENSIONS",
+    "similar", "TIERS", "TIER_NAMES", "quality", "fetch_quality", "proof_issues", "same_fact", "master_fingerprint", "rank", "note_votes", "liked", "voted_off", "Session", "open_session", "TS_ZERO", "identify", "hash_parts", "file_hash", "VIDEO_EXTENSIONS",
 ]
 
 COMMUNITY_REPO = "cmgfender/factrack"
@@ -1406,8 +1406,9 @@ def _checked_in(note: dict, lang: str) -> bool:
 
 
 def master_fingerprint(bundle: dict, lang: str) -> str:
-    """What a reviewer signed off on (SPEC 3.8): the master's notes in this language, in order. Any change to
-    one of them (its time, length, words or place in the master) gives another fingerprint."""
+    """What a reviewer signed off on (SPEC 3.8): the master's notes in this language, in time order. Any change
+    to one of them (its time, length or words), or a note joining or leaving the master, gives another
+    fingerprint; votes moving notes up or down the master don't."""
     import hashlib
     by_id = {n["id"]: n for n in _list(bundle.get("notes")) if usable(n)}
     rows = []
@@ -1416,7 +1417,86 @@ def master_fingerprint(bundle: dict, lang: str) -> str:
         t = note_text(n, lang)
         if t and _checked_in(n, lang):  # the master of 3.8: official notes checked in this language
             rows.append([i, n["start_ms"], n["duration_ms"], t["text"]])
+    rows.sort(key=lambda r: (r[1], r[0]))
     return hashlib.sha256(json.dumps(rows, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()[:16]
+
+
+# Ranking the master (SPEC 3.9). A repository may compute its master from its notes, its maintainers' order and
+# its viewers' votes, so the best-proven, best-liked facts lead however many a title has.
+RANK_PRIOR, RANK_WEIGHT = 0.7, 4  # a note nobody has voted on counts as 70% liked, worth 4 votes
+RANK_FRESH = 0.1  # extra for notes with few votes, so new facts get shown, and so get judged
+OFF_LEAST, OFF_SHARE = 3, 0.35  # voted off: at least 3 people against (or a tenth of the voters), under 35% for
+
+
+def _count(x) -> int:
+    return x if isinstance(x, int) and not isinstance(x, bool) and x > 0 else 0
+
+
+def note_votes(ratings: dict | None) -> dict[str, tuple[int, int]]:
+    """{note id: (up, down)} from a ratings.json (Appendix C): its `counted` votes when it has them, else its raw
+    counts. Anything malformed counts as no votes."""
+    r = _dict(ratings)
+    src = _dict(r.get("counted")) or _dict(r.get("notes"))
+    return {i: (_count(_dict(v).get("up")), _count(_dict(v).get("down"))) for i, v in src.items() if isinstance(i, str)}
+
+
+def liked(up: int, down: int) -> float:
+    """How liked a note is, 0 to 1: its votes pulled toward RANK_PRIOR, plus RANK_FRESH shrinking as votes come."""
+    n = up + down
+    return (up + RANK_PRIOR * RANK_WEIGHT) / (n + RANK_WEIGHT) + RANK_FRESH / (n + 1) ** 0.5
+
+
+def voted_off(up: int, down: int, voters: int = 0) -> bool:
+    """Enough people against it: at least OFF_LEAST (or a tenth of the title's voters, if more), and under
+    OFF_SHARE of the note's voters for it."""
+    return down >= max(OFF_LEAST, -(-_count(voters) // 10)) and up < OFF_SHARE * (up + down)
+
+
+def rank(bundle: dict, ratings: dict | None = None) -> dict:
+    """The master a repository publishes (SPEC 3.9). Returns {"master": [ids], "out": {id: why}}: `out` names
+    every usable note left out and why ("unchecked", "voted-off", "repeats:<id>").
+
+    Contenders are usable notes with `reviewed` true that aren't voted off. They go
+    strong proof first (proof_issues empty), then by liked(), then by place in the title's `official` (the
+    maintainers' order), then by start_ms and id. Going down that order, a note that says the same fact as one
+    already kept (same_fact) is left out."""
+    b = _dict(bundle)
+    r = _dict(ratings)
+    votes = note_votes(r)
+    voters = _count(r.get("voters"))
+    hand: dict[str, int] = {}
+    for k, i in enumerate(_list(b.get("official"))):
+        if isinstance(i, str):
+            hand.setdefault(i, k)
+    seen, contenders, out = set(), [], {}
+    for n in _list(b.get("notes")):
+        if not usable(n) or n["id"] in seen:
+            continue
+        seen.add(n["id"])
+        i = n["id"]
+        up, down = votes.get(i, (0, 0))
+        if n.get("reviewed") is not True:
+            out[i] = "unchecked"
+        elif voted_off(up, down, voters):
+            out[i] = "voted-off"
+        else:
+            contenders.append((bool(proof_issues(n)), -liked(up, down), hand.get(i, len(hand)), n["start_ms"], i, n))
+    contenders.sort(key=lambda c: c[:5])
+    master, kept, index = [], [], {}
+    for *_, i, n in contenders:
+        words = _fact_words(n["text"])
+        near = set()
+        for w in words:
+            near |= index.get(w, set())
+        twin = next((kept[k][0] for k in sorted(near) if _same_words(words, kept[k][1])), None)
+        if twin is not None:
+            out[i] = "repeats:" + twin
+            continue
+        for w in words:
+            index.setdefault(w, set()).add(len(kept))
+        kept.append((i, words))
+        master.append(i)
+    return {"master": master, "out": out}
 
 
 def _master_ids(bundle: dict) -> list[str]:

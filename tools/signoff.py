@@ -18,16 +18,25 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from factrack_compile import load_bundle  # noqa: E402
+from factrack_compile import load_bundle, published  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
 import factrack_client as fk  # noqa: E402
 
 
-def sign(d: Path, by: str, lang: str = "en", today: str | None = None) -> dict:
+def sign(d: Path, by: str, lang: str = "en", today: str | None = None, offline: bool = False) -> dict:
     tpath = d / "title.json"
     title = json.loads(tpath.read_text(encoding="utf-8"))
-    bundle = load_bundle(d)
+    # What viewers get: the master as published (SPEC 3.9), with the community's current votes.
+    parts = d.resolve().parts
+    ratings = None
+    if "tracks" in parts and not offline:
+        rel = "/".join(parts[len(parts) - parts[::-1].index("tracks"):])
+        try:
+            ratings = fk._get_json(f"{fk.DIST}/{rel}/ratings.json")
+        except (OSError, ValueError):
+            ratings = None
+    bundle = published(load_bundle(d), ratings if isinstance(ratings, dict) else None)
     if not fk._master_ids(bundle):
         raise SystemExit("  ✗ This title has no master (official) to sign off on yet.")
     checks = title.setdefault("checks", {})
@@ -44,7 +53,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--lang", default="en")
     a = ap.parse_args(argv)
     s = sign(a.title_dir, a.by, a.lang)
-    q = fk.quality(load_bundle(a.title_dir), a.lang)
+    q = fk.quality(published(load_bundle(a.title_dir)), a.lang)
     print(f"  ✓ Signed off by {s['by']} ({s['notes']}). Tier now, without votes: {fk.TIER_NAMES.get(q['tier'], 'none')}.")
     return 0
 

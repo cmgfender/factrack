@@ -3,7 +3,7 @@
 
 For every title folder under tracks/ it writes, at the same relative path under the output folder:
 
-    bundle.json                        the title, its official master and every note (for apps that offer choices)
+    bundle.json                        the title, its ranked master (SPEC 3.9) and every note (for apps that offer choices)
     {set}-{level}.{lang}.json          ready to play (for apps that just want the master)
 
 and one dist/index.json listing every title. Facts waiting for a time (facts/) are never in either; the index
@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from factrack_compile import LEVELS, SETS, compile_track, languages, load_bundle  # noqa: E402
+from factrack_compile import LEVELS, SETS, compile_track, languages, load_bundle, published, read_ratings  # noqa: E402
 
 
 def write(path: Path, obj) -> None:
@@ -37,6 +37,9 @@ def build(src: Path, out: Path) -> dict:
         bundle = load_bundle(d)
         if not bundle["notes"]:  # only facts waiting for a time (SPEC 3.7): nothing an app can show yet
             continue
+        # The published master is ranked (SPEC 3.9): proof, then the votes already in the output folder, then the
+        # maintainers' order. Run again after tools/ratings.py read to rank with the new counts.
+        bundle = published(bundle, read_ratings(out / rel / "ratings.json"))
         write(out / rel / "bundle.json", bundle)
         counts = {}
         for lang in languages(bundle):

@@ -144,7 +144,9 @@ def test_title_folder_and_build(tmp_path):
         (d / "notes" / f"{n['id']}.json").write_text(json.dumps({"format": "factrack-note/0.2"} | n))
     assert validate.check_title_dir(d) == []
     idx = build.build(tmp_path / "tracks", tmp_path / "dist")
-    assert idx["titles"][0]["counts"]["official-medium.en"] == 3
+    # published master is ranked (SPEC 3.9): the checked note f joins b, a, c, d after them
+    assert json.loads((tmp_path / "dist/movies/tt0000001/bundle.json").read_text())["official"] == ["b", "a", "c", "d", "f"]
+    assert idx["titles"][0]["counts"]["official-medium.en"] == 4
     assert (tmp_path / "dist/movies/tt0000001/official-medium.en.json").exists()
     assert (tmp_path / "dist/movies/tt0000001/all-heavy.es.json").exists()
     # a note named wrongly, and a master that names an unreviewed note

@@ -111,6 +111,12 @@ The proof stays in the original language. Apps that ask for `es` get every note 
 
 ## For maintainers: review and rank
 
+**The published master is ranked automatically** (SPEC 3.9): every checked note competes, strong proof first, then
+what viewers think (👍/👎), then your order in `official`, and a note repeating a fact already in the master drops
+out. So a title can take any number of facts and the best still lead. Your order matters most while a title has few
+votes; to take a note out for everyone, delete it or uncheck it. `python tools/quality.py --report` grades the
+ranked master, as apps see it.
+
 - **Review.** `python tools/review.py tracks/movies/tt0111161` shows each unreviewed note, and each fact waiting for
   a time, with its proof. Open the link,
   find the sentence, answer `y` if it supports everything the note says. That sets `"reviewed": true`.
@@ -129,7 +135,9 @@ The proof stays in the original language. Apps that ask for `es` get every note 
 - **Votes.** Every title has a "Rate the notes" issue (label `ratings`) with one comment per note, kept up to date by
   the bot. Anyone can react 👍 or 👎. `python tools/score.py <title> --votes` and `--rank` show the counts and
   suggest moves ("move X above Y") once a note has a few votes. Votes are opinions about which true notes are best:
-  they never replace the proof check, and your order still decides.
+  they never replace the proof check, but they do rank the published master (see above). Only accounts at least 30
+  days old count, and someone voting down most of a title's notes doesn't count there. A fact leaves the master once
+  at least 3 people (or a tenth of the title's voters) vote it down and under 35% like it.
 - **Don't edit a bot pull request's branch unless you mean to keep it.** A `note/issue-N` branch with only the
   bot's commit is made again from the issue whenever its title changes on main. Once you add a commit of your own,
   the bot leaves the branch to you.
@@ -146,7 +154,7 @@ never stored in them, so it moves as soon as the work is done. `python tools/qua
 says where a title stands and exactly what its next tier needs; each pull request's checks show the tiers it moves.
 
 - **Bronze → Silver:** check notes spread through the title (a checked fact in most 10-minute stretches).
-- **Silver → Gold:** rank a master that has a fact in most 5-minute stretches with no gap over 15 minutes, permanent
+- **Silver → Gold:** a ranked master that has a fact in most 5-minute stretches with no gap over 15 minutes, permanent
   Wikipedia links, every number in its quotes, and no fact twice.
 - **Gold → Platinum:** check every note; a checked fact every 2.5 minutes or so, spoilers aside; the nightly timing
   check against real subtitles (`tools/check_timing.py`, opens a pull request); a reviewer's sign-off; and at least 10

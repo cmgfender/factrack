@@ -122,7 +122,7 @@ express. Readers follow 11.1, which is more forgiving.
 | `reference` | no | object | The copy the notes' times were made on: `runtime_ms` (integer, the end of its last subtitle or its running time), `edition`, `release` (free text), and optionally `hash` and `size`, that file's hash and size in bytes (Appendix D) |
 | `editions` | no | array | Other cuts of the title that the notes can be moved to without dialogue (below, 6.7) |
 | `license` | yes | string | An [SPDX](https://spdx.org/licenses/) identifier. Community repositories use `CC-BY-SA-4.0` (13) |
-| `official` | yes | array of strings | The **official master**: note ids, best first, each at most once. May be empty |
+| `official` | yes | array of strings | The **official master**: note ids, best first, each at most once. May be empty. A repository that ranks its masters (3.9) keeps its maintainers' order here and publishes the ranked master in the bundle |
 | `checks` | no | object | The timing check and reviewers' sign-offs a quality tier rests on (3.8) |
 
 ### 3.2 Note
@@ -338,7 +338,9 @@ checked in L.
 - `signoff`: language → `{"by", "checked", "notes"}`, a reviewer who watched the title through with its master on
   and found every master note worth showing at its moment. `notes` is the **master fingerprint** at that moment: the
   first 16 hex digits of the SHA-256 of the compact JSON (no spaces, UTF-8) of `[[id, start_ms, duration_ms, text in
-  L], ...]` for the master in order. Any change to a master note gives another fingerprint, and undoes the sign-off.
+  L], ...]` for the master's notes sorted by `start_ms`, then `id`. Any change to a master note, or a note joining
+  or leaving the master, gives another fingerprint and undoes the sign-off; notes moving up or down the master
+  (as votes move them, 3.9) don't.
 
 **Measures.** `round(x)` is `floor(x + 0.5)`: the nearest whole number, halves going up. Quiet stretches are first
 cut to `[0, span]` and joined where they overlap or touch, so no moment counts as quiet twice. A **stretch** of `w`
@@ -378,6 +380,36 @@ properties on random titles. What no rule can judge, whether a fact is worth sho
 the tier's name available to screen readers, and **SHOULD** let the viewer open what it means and what the title
 still needs (`next`). A tier belongs to one repository's notes: a Player **MUST NOT** show it for notes from
 anywhere else, such as a server's own notes or a merge of several sources, except beside that repository's name.
+
+### 3.9 Ranking the master
+
+A title can have any number of notes; its master decides which lead. A repository **MAY** rank its masters
+itself, from proof and from what its viewers think, instead of publishing its maintainers' order as it is. It then
+publishes the ranked master as the `official` of each title's bundle (9.2), and everything built from the bundle
+(tracks, tiers) uses it. A Reader never ranks: it takes `official` as published. The community repository ranks.
+
+**Inputs.** The title's notes and `official` (the maintainers' order), and its votes: from its `ratings.json`
+(Appendix C), each note's `counted` `{"up", "down"}` if the file has `counted`, else its `notes` counts, and
+`voters`, how many people's votes were counted (0 if absent). Malformed counts count as 0.
+
+**Rule.**
+
+1. **Contenders** are the usable notes (4) whose `reviewed` is `true` and that aren't **voted off**: at least
+   `max(3, ceil(voters / 10))` down votes, and up votes under 35% of the note's votes.
+2. They go in this order: strong proof first (3.8: no weak host, Wikipedia links permanent, every number in a
+   quote); then **liked**, highest first, `(up + 2.8) / (up + down + 4) + 0.1 / sqrt(up + down + 1)`; then place
+   in `official`, notes not in it last; then `start_ms`; then `id`.
+3. Going down that order, a note that says the same fact (3.8) as one already kept is left out.
+4. The master is the notes kept, in that order.
+
+*(informative)* Why it is built this way. Only checked facts compete, and a fact needs proof before it can lead,
+so no number of votes lifts a weakly sourced note over a well proven one. Votes are pulled toward 70% liked, as if
+each note started with four votes, so one person's 👍 or 👎 nudges a note without throwing it to the top or the
+bottom; the small extra for notes with few votes lets new facts get shown, and so get judged, without beating ones
+people already love. Removing a fact for everyone takes several people (more on a busy title) and a clear
+majority; a viewer who dislikes a note can hide it for themselves at once (5). With no votes the master is the
+maintainers' order, minus unchecked notes and repeats, plus checked notes they hadn't placed yet. Maintainers keep
+the last word by editing or deleting notes. `factrack_client.rank(bundle, ratings)` is the reference.
 
 ## 4. Picking notes
 
@@ -442,6 +474,11 @@ A Player:
 - **SHOULD** make each note's proof reachable (for example a button, or a QR code on a TV) and **SHOULD** show the
   credit in 13.
 - **SHOULD** let the viewer choose the level, leave out spoilers, and turn notes off.
+- **SHOULD** let the viewer hide a note for themselves (for example when they vote it down) and then leave it out
+  of what it shows them, picking the next note in its place (4, with the hidden notes taken out of the bundle first).
+  Where a repository takes votes (Appendix C), a Player **SHOULD** let viewers rate any note of a title, including
+  while browsing its notes, not only the ones they were shown: votes only on notes already shown would keep the
+  master from ever finding the facts below it (3.9).
 - Follows the playback position whatever the playback speed, and after a seek shows whichever note's window holds
   the new position. While paused, the note on screen stays.
 - **SHOULD** expose the note's text to the platform's accessibility features (a screen reader announces it as it
@@ -920,8 +957,12 @@ and Repository rules; `tools/build.py` builds a repository's published files, an
 `{"issue": url, "notes": {id: {"url": url, "up": n, "down": n}}}`. `url` is where a viewer rates that note, and an
 app can show it as a "Rate this note" button or QR code beside the contribute link. The community repository keeps
 one GitHub issue per title with a comment per note, and counts 👍 and 👎 reactions (`tools/ratings.py`). Votes are
-a hint for the maintainers who rank the master. They never make a note true, and a Reader never needs the file:
+what ranks the master (3.9). They never make a note true, and a Reader never needs the file:
 `fetch_ratings` / `fetchRatings` give `{"notes": {}}` when it's missing.
+
+For ranking (3.9) the file may also have `counted`, `{id: {"up": n, "down": n}}`, the votes on each note from
+accounts at least 30 days old, leaving out anyone who voted down at least 4 of the title's notes and more than half
+of them, and `voters`, how many people that counts.
 
 For quality tiers (3.8) the file may also have `people`: `{"up": n, "down": n}`, how many people's votes on the
 title's notes come out for it and against it. Each person counts once however many notes they vote on, a person
