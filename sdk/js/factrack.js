@@ -1104,3 +1104,131 @@ export function hashParts(size, head, tail) {
   }
   return hi.toString(16).padStart(8, "0") + lo.toString(16).padStart(8, "0");
 }
+
+// ------------------------------------------------------------ following playback (SPEC 10.2)
+
+export const PLAYBACK_STATES = ["playing", "paused", "buffering", "stopped"];
+export const JUMP_MS = 1500;   // a report further than this from the clock is a seek: jump to it
+export const EASE_MS = 2000;   // a smaller difference is eased out over this long, so the clock never jumps or runs back
+export const STALE_MS = 30000; // playing with no report for this long: the screen is lost, and the clock stops
+
+const halfUp = x => (x >= 0 ? Math.floor(x + 0.5) : -Math.floor(-x + 0.5));
+const byStart = (a, b) => a.start_ms - b.start_ms || (String(a.id) < String(b.id) ? -1 : String(a.id) > String(b.id) ? 1 : 0);
+
+/** Follows playback on another screen from its reports (SPEC 10.2), for a second screen such as a phone.
+ * report() each now-playing answer at your own monotonic clock's time in ms; at() as often as you draw. */
+export class Follower {
+  constructor(notes = null) {
+    this.notes = (Array.isArray(notes) ? notes : []).filter(n => usable(n)).sort(byStart);
+    this.item = null;
+    this.state = "stopped";
+    this.rate = 1;
+    this._pos = 0; this._at = 0; this._err = 0; this._last = null;
+    this.seen = []; this.skipped = [];
+  }
+
+  setNotes(notes) {
+    const last = this._last;
+    this.notes = new Follower(notes).notes;
+    this.seen = []; this.skipped = [];
+    if (last !== null) this._startFeed(last);
+    return this;
+  }
+
+  _clock(at) {
+    if (this.state !== "playing") return this._pos;
+    let dt = at - this._at;
+    if (dt > STALE_MS) dt = STALE_MS;
+    const ease = dt >= 0 ? this._err * Math.max(0, 1 - dt / EASE_MS) : this._err;
+    return Math.max(0, halfUp(this._pos + dt * this.rate - ease));
+  }
+
+  _status(at) {
+    if (this.item === null) return "stopped";
+    if (this.state === "playing" && at - this._at > STALE_MS) return "lost";
+    return this.state;
+  }
+
+  _startFeed(pos) {
+    for (const n of this.notes) {
+      if (n.start_ms > pos) break;
+      (pos < n.start_ms + n.duration_ms ? this.seen : this.skipped).push(n.id);
+    }
+    this._last = pos;
+  }
+
+  _note(id) { return this.notes.find(n => n.id === id); }
+
+  _move(to, jumped) {
+    const from = this._last;
+    if (from === null) { this._startFeed(to); return; }
+    if (to < from) {
+      const keep = id => (this._note(id)?.start_ms ?? 0) <= to;
+      this.seen = this.seen.filter(keep);
+      this.skipped = this.skipped.filter(keep);
+    } else {
+      const done = new Set([...this.seen, ...this.skipped]);
+      for (const n of this.notes)
+        if (from < n.start_ms && n.start_ms <= to && !done.has(n.id))
+          (!jumped || to < n.start_ms + n.duration_ms ? this.seen : this.skipped).push(n.id);
+    }
+    const order = (a, b) => byStart(this._note(a) ?? { start_ms: 0, id: "" }, this._note(b) ?? { start_ms: 0, id: "" });
+    this.seen.sort(order);
+    this.skipped.sort(order);
+    this._last = to;
+  }
+
+  /** Returns what the clock did: start, stop, jump, state, ease or same. */
+  report(at, item, state, positionMs, rate = 1) {
+    if (!PLAYBACK_STATES.includes(state)) throw new Error(`state must be one of ${PLAYBACK_STATES.join(", ")}`);
+    const pos = Math.max(0, Math.trunc(positionMs));
+    if (item === null || item === undefined || state === "stopped") {
+      const was = this.item;
+      this.item = null; this.state = "stopped"; this._pos = pos; this._at = at; this._err = 0;
+      this._last = null; this.seen = []; this.skipped = [];
+      return was !== null ? "stop" : "same";
+    }
+    if (item !== this.item) {
+      this.item = item; this.state = state; this.rate = rate;
+      this._pos = pos; this._at = at; this._err = 0;
+      this._last = null; this.seen = []; this.skipped = [];
+      this._startFeed(pos);
+      return "start";
+    }
+    const lost = this._status(at) === "lost";
+    const before = this._clock(at);
+    this._move(before, false);
+    const diff = pos - before;
+    const changed = state !== this.state;
+    this.state = state; this.rate = rate; this._pos = pos; this._at = at;
+    if (lost || Math.abs(diff) > JUMP_MS) { this._err = 0; this._move(pos, true); return "jump"; }
+    if (changed || state !== "playing") {
+      this._err = 0;
+      this._move(pos, false);
+      return changed ? "state" : diff === 0 ? "same" : "ease";
+    }
+    this._err = diff;
+    return diff ? "ease" : "same";
+  }
+
+  /** {item, state, position_ms, current, seen, skipped} at `at`; state is also "lost". */
+  at(at) {
+    const status = this._status(at);
+    const pos = this._clock(at);
+    if (this.item !== null) this._move(pos, false);
+    const on = this.item !== null ? this.notes.filter(n => n.start_ms <= pos && pos < n.start_ms + n.duration_ms) : [];
+    return { item: this.item, state: status, position_ms: this.item !== null ? pos : 0,
+             current: on.length ? on[on.length - 1].id : null, seen: [...this.seen], skipped: [...this.skipped] };
+  }
+}
+
+/** Which now-playing session a second screen follows (SPEC 10.2): {session, ask}. */
+export function pickSession(sessions, player = null) {
+  const mine = (Array.isArray(sessions) ? sessions : []).filter(s => s && typeof s === "object" && s.mine === true);
+  if (player !== null && player !== undefined)
+    for (const s of mine) if (s.player && typeof s.player === "object" && s.player.id === player) return { session: s, ask: [] };
+  if (mine.length === 1) return { session: mine[0], ask: [] };
+  const playing = mine.filter(s => s.state === "playing");
+  if (playing.length === 1) return { session: playing[0], ask: [] };
+  return { session: null, ask: playing.length ? playing : mine };
+}

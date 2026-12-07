@@ -53,6 +53,7 @@ An implementation claims one or more **conformance classes**. Each class names t
 | **Repository** | Publishes notes for others to read | 9 | its `index.json` and files pass `schema/` |
 | **Matcher** | Finds the title a video file is | Appendix D | `identify.json`, `hash.json` |
 | **Grader** | Works out a title's quality tier | 3.8 | `quality.json` |
+| **Second screen** | Shows notes beside playback on another device | 10.2, plus Player | `follow.json` |
 | **Server** | Offers notes over HTTP | 10, plus Reader and Merger | as Reader and Merger |
 
 The prose of this document and the test vectors are both normative. If they disagree, that is a defect in this
@@ -866,10 +867,79 @@ library needs no fitting and no title path. These take the common query paramete
 tell it is a Factrack server and what it offers. A Server with media libraries adds `"libraries": [{"id", "kind",
 "name"}]`, and one that offers `/match` adds `"match": true`. A Server that offers the highlights endpoint adds `"highlights": true`. A Server that offers the quality endpoint adds `"quality": true`, and then gives each entry of `/api/v1/tracks` the
 default repository's tiers as `quality` (language → tier) when it has them. A Server that offers Find more adds `"more": true`; an app
-**SHOULD** offer a Find more button only then, and only for a title that has notes. A Server on a local network **MAY** also advertise itself with
+**SHOULD** offer a Find more button only then, and only for a title that has notes. A Server that offers now playing
+(10.1) adds `"now_playing": true`. A Server on a local network **MAY** also advertise itself with
 DNS-SD as service type `_factrack._tcp`, with a TXT record `path=/.well-known/factrack`. Older factrack-server versions offered
 `GET /api/v1/plex/{ratingKey}/notes`; it is the same as `/api/v1/media/{library}/{ratingKey}/notes` for the Plex
 library and is kept for existing apps.
+
+### 10.1 Now playing
+
+A Server that reads a media library **MAY** also tell a viewer's other devices what is playing from it, so a phone,
+tablet or web page can show the notes beside any player that streams from that library (a second screen). What
+someone is watching is private, so unlike the rest of this section these endpoints are **never** open to anyone: each
+needs a paired device's token, sent as `Authorization: Bearer {token}`, is a 401 without one, and **MUST NOT** allow
+cross-origin requests. A Server offers them only for the one media library it reads, and gives a device only the
+sessions of the media account it was paired for.
+
+| Endpoint | Returns |
+| --- | --- |
+| `POST /api/v1/pair` | Start pairing. Body `{"name"}`, the device's name as its owner would recognise it. `{"request", "code", "expires_in"}`: `code` is 4 to 8 digits that the Server also shows its owner beside the name; the owner approves or refuses it there |
+| `GET /api/v1/pair/{request}` | `{"state"}`, one of `waiting`, `approved`, `refused`, `expired`; with `approved`, also `{"token"}`, given out once. Poll it every 2 seconds. A Server lets its owner see and remove paired devices, and a removed device's token is a 401 |
+| `GET /api/v1/now-playing` | `{"sessions": [...]}`: what is playing now, newest first. Each session is `{"id", "mine", "player", "library", "item", "key", "title", "episode", "state", "position_ms", "age_ms", "rate", "fitted", "notes_url"}`, described below |
+| `GET /api/v1/now-playing/events` | The same answer as Server-Sent Events (`text/event-stream`): one `data:` line of it whenever a session starts, stops, changes state or jumps, and at least every 10 seconds |
+| `POST /api/v1/now-playing/hooks` | Body `{"url"}`, an `https` address. The Server **POSTs** to it what the event stream sends, plus the notes coming up (below), until the device deletes the hook or is removed. `{"id"}`. A Server **MAY** limit hooks to a few per device |
+| `DELETE /api/v1/now-playing/hooks/{id}` | Stops that hook |
+
+A session's members:
+
+| Member | Meaning |
+| --- | --- |
+| `id` | The media server's own id for this playback |
+| `mine` | `true` when it is the paired account's own playback. A Server sends only those; the member is there for apps that read a media server directly and see everyone's |
+| `player` | `{"id", "name", "product"}`: the playing device's stable id, its name ("Living Room"), and the app ("Infuse") |
+| `library`, `item` | As in `/api/v1/media/{library}/{item}/notes` (10): the exact movie or episode being played |
+| `key` | The title path (9.1), or null when the item isn't matched to a title |
+| `title`, `episode` | The title's name; for an episode `{"show", "season", "number"}`, else null |
+| `state` | `playing`, `paused` or `buffering` |
+| `position_ms` | The position when the Server answered: the player's last report moved on by the time since, while playing |
+| `age_ms` | How old the player's last report is. Players report every 1 to 10 seconds; more than 30 seconds while playing means the player has stopped reporting |
+| `rate` | The playback speed, `1.0` when the media server doesn't say |
+| `fitted` | `true` when `notes_url`'s notes are fitted to this copy's dialogue (6); `false` when the copy has none to fit to, so their times may be a few seconds off. An app **SHOULD** say so where it shows them |
+| `notes_url` | Where to fetch the notes for this copy, already fitted: `/api/v1/media/{library}/{item}/notes` |
+
+A hook's body is `{"sessions": [...], "upcoming": {session id: [notes]}}`: for each session that is playing, the notes
+from its position to 10 minutes on, in the shape `/notes` gives. The Server sends it at every change and at least
+every 5 minutes while something plays, so a push service can show each note at its time without reading the library.
+
+A Server learns what is playing from the media server's own session list, where every player that streams from it
+reports its position (Plex `/status/sessions` and its notification socket, Jellyfin and Emby `/Sessions` and their
+sockets). A player that plays a file without its media server knowing (a deep link that skips the server's session,
+a file read straight from a share) can't be followed this way.
+
+### 10.2 Following playback
+
+An app that follows playback on another screen, from a Server's now-playing answers (10.1) or from a media server's
+sessions read directly, keeps its own clock between reports, which come only every few seconds:
+
+1. **Which session.** Only the viewer's own (`mine`) count. Follow the one on the player the viewer picked before;
+   else the only one; else the only one playing. Otherwise ask the viewer which, by the players' names, and remember
+   the player.
+2. **Clock.** After a report the position is its `position_ms`, moved on at `rate` while playing, and held while
+   paused or buffering. A report is applied at the app's own (monotonic) time it arrived.
+3. **Jumps and easing.** A report more than 1.5 seconds from the clock is a seek: jump to it. A smaller difference
+   is eased out over 2 seconds, so the clock never jumps or runs backwards for a late report. A change between
+   playing, paused and buffering takes the report's position at once.
+4. **Lost.** Playing with no report for 30 seconds, the player is lost: stop the clock there, say so, and jump when
+   reports come back.
+5. **Notes.** Show the note whose window holds the clock (5). Notes passed while following are **seen**. Notes passed
+   by a seek forward, or before the position when following started, are **skipped**, so an app can list them
+   without popping each one up. After a seek back, notes after the new position are neither.
+6. **Freshness.** Fetch the notes when a title starts and again when the source has newer ones (9.3); a slower source
+   never holds back a faster one.
+
+`tests/vectors/follow.json` gives reports and looks with what the clock and notes must be at each (`Follower` and
+`pick_session` in the reference library); `ask` lists the sessions to offer when the choice is the viewer's.
 
 ## 11. Versions and compatibility
 
@@ -915,6 +985,8 @@ files are static, and the reference libraries need only their language's standar
 - **Privacy.** Fetching a title's files tells the host what someone is watching. Apps **SHOULD** fetch only what the
   viewer opens, send no identifiers beyond the request itself, and cache what they fetch. A Server **SHOULD NOT**
   log which titles were requested longer than it needs to. Proof links lead to third-party sites, which see the visit.
+- **What is playing** (10.1) is private: a Server gives it only to devices its owner paired, never across origins,
+  and keeps no history of it. A hook gets only what a second screen needs.
 - **Servers** that write notes with an AI spend money: they **SHOULD** let their owner decide when that happens and
   set limits.
 

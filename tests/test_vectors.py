@@ -272,3 +272,26 @@ def test_cut_vectors():
     for c in json.loads((VEC / "cut.json").read_text(encoding="utf-8")):
         track, stats = fk.to_cut(c["track"], c["edition"], c["duration_ms"])
         assert {"track": track, "stats": stats} == c["expected"], c["name"]
+
+
+def test_follow_vectors():
+    v = json.loads((VEC / "follow.json").read_text(encoding="utf-8"))
+    for case in v["follow"]:
+        f = fk.Follower(case["notes"])
+        for st in case["steps"]:
+            if "report" in st:
+                r = st["report"]
+                assert f.report(st["at"], r.get("item"), r["state"], r["position_ms"], r.get("rate", 1.0)) == st["did"], \
+                    (case["name"], st["at"])
+            else:
+                assert f.at(st["at"]) == st["expected"], (case["name"], st["at"])
+    for case in v["pick"]:
+        assert fk.pick_session(case["sessions"], case["player"]) == case["expected"]
+
+
+def test_follower_clock_never_runs_backwards_while_easing():
+    f = fk.Follower([])
+    f.report(0, "x", "playing", 100_000)
+    f.report(10_000, "x", "playing", 108_600)  # 1.4 s behind: eased, not jumped
+    seen = [f.at(t)["position_ms"] for t in range(10_000, 14_000, 50)]
+    assert seen == sorted(seen) and seen[0] == 110_000 and seen[-1] == 108_600 + 3_950

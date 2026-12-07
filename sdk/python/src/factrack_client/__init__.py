@@ -28,6 +28,7 @@ __all__ = [
     "DIST", "LEVELS", "SETS", "CATEGORIES", "CATEGORY_GROUPS", "expand_categories", "SOURCES", "COMMUNITY_REPO", "title_path", "contribute_url", "fetch_index", "fetch_ratings", "rate_url", "fetch_bundle", "fetch_track", "compile_track",
     "languages", "note_text", "unchecked", "UNCHECKED_LABEL", "UNCHECKED_WARNING", "sync", "merge_bundles", "merge_all", "repo_base", "usable", "columns", "is_wide", "notes_at", "to_srt", "to_vtt", "to_combined_srt", "parse_srt", "parse_vtt", "normalize",
     "similar", "TIERS", "TIER_NAMES", "quality", "fetch_quality", "proof_issues", "same_fact", "master_fingerprint", "rank", "note_votes", "liked", "voted_off", "Session", "open_session", "TS_ZERO", "identify", "hash_parts", "file_hash", "VIDEO_EXTENSIONS",
+    "Follower", "pick_session", "PLAYBACK_STATES", "JUMP_MS", "EASE_MS", "STALE_MS",
 ]
 
 COMMUNITY_REPO = "cmgfender/factrack"
@@ -1711,3 +1712,160 @@ def fetch_quality(imdb: str, season: int | None = None, episode: int | None = No
     except (OSError, ValueError):
         got = None
     return got if isinstance(got, dict) else {}
+
+
+# ---------------------------------------------------------------- following playback (SPEC 10.2)
+
+PLAYBACK_STATES = ("playing", "paused", "buffering", "stopped")
+JUMP_MS = 1_500    # a report further than this from the clock is a seek: jump to it
+EASE_MS = 2_000    # a smaller difference is eased out over this long, so the clock never jumps or runs backwards
+STALE_MS = 30_000  # playing with no report for this long: the screen is lost, and the clock stops
+
+
+def _half_up(x: float) -> int:
+    return int(x + 0.5) if x >= 0 else -int(-x + 0.5)
+
+
+class Follower:
+    """Follows playback on another screen from its reports (SPEC 10.2), for a second screen such as a phone.
+
+    Call report() with each now-playing answer, at your own clock's time in ms (a monotonic clock), and at() as
+    often as you draw: it gives the position now, the note on screen, the notes passed while following
+    (`seen`) and those passed without being shown, by a seek or by starting partway (`skipped`), in time order.
+    `notes` are the playing copy's notes, already fitted (SPEC 6); set_notes() swaps them when fresher ones
+    arrive."""
+
+    def __init__(self, notes: list[dict] | None = None):
+        self.notes = sorted([n for n in _list(notes) if usable(n)], key=lambda n: (n["start_ms"], str(n.get("id"))))
+        self.item = None
+        self.state = "stopped"
+        self.rate = 1.0
+        self._pos = 0       # the report's position, at _at
+        self._at = 0
+        self._err = 0       # what is still being eased out, in ms, at _at
+        self._last = None   # the position the feed has reached
+        self.seen: list[str] = []
+        self.skipped: list[str] = []
+
+    def set_notes(self, notes: list[dict] | None) -> "Follower":
+        """Fresher notes for the same copy: the feed is worked out again up to where it had reached."""
+        last = self._last
+        self.notes = Follower(notes).notes
+        self.seen, self.skipped = [], []
+        if last is not None:
+            self._start_feed(last)
+        return self
+
+    def _clock(self, at_ms: int) -> int:
+        if self.state != "playing":
+            return self._pos
+        dt = at_ms - self._at
+        if dt > STALE_MS:
+            dt = STALE_MS
+        ease = self._err * max(0.0, 1 - dt / EASE_MS) if dt >= 0 else self._err
+        return max(0, _half_up(self._pos + dt * self.rate - ease))
+
+    def _status(self, at_ms: int) -> str:
+        if self.item is None:
+            return "stopped"
+        if self.state == "playing" and at_ms - self._at > STALE_MS:
+            return "lost"
+        return self.state
+
+    def _start_feed(self, pos: int) -> None:
+        for n in self.notes:
+            if n["start_ms"] > pos:
+                break
+            (self.seen if pos < n["start_ms"] + n["duration_ms"] else self.skipped).append(n["id"])
+        self._last = pos
+
+    def _move(self, to: int, jumped: bool) -> None:
+        frm = self._last
+        if frm is None:
+            self._start_feed(to)
+            return
+        if to < frm:  # back: notes after the new position haven't happened yet
+            self.seen = [i for i in self.seen if self._start(i) <= to]
+            self.skipped = [i for i in self.skipped if self._start(i) <= to]
+        else:
+            done = set(self.seen) | set(self.skipped)
+            for n in self.notes:
+                if frm < n["start_ms"] <= to and n["id"] not in done:
+                    shown = not jumped or to < n["start_ms"] + n["duration_ms"]
+                    (self.seen if shown else self.skipped).append(n["id"])
+        self.seen.sort(key=self._order)
+        self.skipped.sort(key=self._order)
+        self._last = to
+
+    def _start(self, nid: str) -> int:
+        return next((n["start_ms"] for n in self.notes if n["id"] == nid), 0)
+
+    def _order(self, nid: str):
+        return next(((n["start_ms"], str(n["id"])) for n in self.notes if n["id"] == nid), (0, ""))
+
+    def report(self, at_ms: int, item: str | None, state: str, position_ms: int, rate: float = 1.0) -> str:
+        """One report: what is playing (`item`, any id; None when nothing is), its state, its position as of
+        `at_ms`. Returns what the clock did: `start` (a new item), `stop`, `jump` (a seek, or a gap after the
+        screen was lost), `state` (playing, paused or buffering changed), `ease` or `same`."""
+        if state not in PLAYBACK_STATES:
+            raise ValueError(f"state must be one of {', '.join(PLAYBACK_STATES)}")
+        position_ms = max(0, int(position_ms))
+        if item is None or state == "stopped":
+            was = self.item
+            self.item, self.state, self._pos, self._at, self._err = None, "stopped", position_ms, at_ms, 0
+            self._last = None
+            self.seen, self.skipped = [], []
+            return "stop" if was is not None else "same"
+        if item != self.item:
+            self.item, self.state, self.rate = item, state, rate
+            self._pos, self._at, self._err = position_ms, at_ms, 0
+            self._last = None
+            self.seen, self.skipped = [], []
+            self._start_feed(position_ms)
+            return "start"
+        lost = self._status(at_ms) == "lost"
+        before = self._clock(at_ms)
+        self._move(before, False)
+        diff = position_ms - before
+        changed = state != self.state
+        self.state, self.rate = state, rate
+        self._pos, self._at = position_ms, at_ms
+        if lost or abs(diff) > JUMP_MS:
+            self._err = 0
+            self._move(position_ms, True)
+            return "jump"
+        if changed or state != "playing":
+            self._err = 0
+            self._move(position_ms, False)
+            return "state" if changed else ("same" if diff == 0 else "ease")
+        self._err = diff
+        return "ease" if diff else "same"
+
+    def at(self, at_ms: int) -> dict:
+        """Where things stand at `at_ms`: {"item", "state", "position_ms", "current", "seen", "skipped"}. `state`
+        is also `lost` when a playing screen stopped reporting; `current` is the id of the note on screen or
+        None."""
+        status = self._status(at_ms)
+        pos = self._clock(at_ms)
+        if self.item is not None:
+            self._move(pos, False)
+        on = [n for n in self.notes if n["start_ms"] <= pos < n["start_ms"] + n["duration_ms"]] if self.item else []
+        return {"item": self.item, "state": status, "position_ms": pos if self.item else 0,
+                "current": on[-1]["id"] if on else None, "seen": list(self.seen), "skipped": list(self.skipped)}
+
+
+def pick_session(sessions: list[dict] | None, player: str | None = None) -> dict:
+    """Which now-playing session a second screen follows (SPEC 10.2). Only the viewer's own (`mine`) count. The
+    one on `player` (a player id the viewer picked before); else the only one; else the only one playing. Returns {"session": the session or None, "ask": the sessions to ask the viewer to pick from,
+    in the order given, empty unless the choice is theirs}."""
+    mine = [s for s in _list(sessions) if isinstance(s, dict) and s.get("mine") is True]
+    if player is not None:
+        for s in mine:
+            if isinstance(s.get("player"), dict) and s["player"].get("id") == player:
+                return {"session": s, "ask": []}
+    if len(mine) == 1:
+        return {"session": mine[0], "ask": []}
+    playing = [s for s in mine if s.get("state") == "playing"]
+    if len(playing) == 1:
+        return {"session": playing[0], "ask": []}
+    return {"session": None, "ask": playing or mine}

@@ -98,3 +98,18 @@ test("moving to another cut without dialogue (SPEC 6.7)", () => {
     assert.deepEqual(toCut(c.track, { edition: c.edition, durationMs: c.duration_ms }), c.expected, c.name);
   }
 });
+
+test("Follower and pickSession follow playback exactly like the reference", async () => {
+  const { Follower, pickSession } = await import("../factrack.js");
+  const v = json(join(VEC, "follow.json"));
+  for (const c of v.follow) {
+    const f = new Follower(c.notes);
+    for (const st of c.steps) {
+      if (st.report) {
+        const r = st.report;
+        assert.equal(f.report(st.at, r.item ?? null, r.state, r.position_ms, r.rate ?? 1), st.did, `${c.name} @${st.at}`);
+      } else assert.deepEqual(f.at(st.at), st.expected, `${c.name} @${st.at}`);
+    }
+  }
+  for (const c of v.pick) assert.deepEqual(pickSession(c.sessions, c.player), c.expected);
+});

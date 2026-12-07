@@ -485,6 +485,73 @@ def identify_cases():
     return cases
 
 
+def follow_cases():
+    """SPEC 10.2: a second screen following reports. Steps are a report (with what the clock did) or a look."""
+    notes = [note(f"n{i}", s) for i, s in enumerate([60, 120, 300, 302, 600, 900], 1)]
+    for n in notes:
+        n["duration_ms"] = 10_000
+    P = "plex-1/42764"
+
+    def run(name, steps, ns=notes):
+        f = fk.Follower(ns)
+        out = []
+        for st in steps:
+            if "report" in st:
+                r = st["report"]
+                did = f.report(st["at"], r.get("item"), r["state"], r["position_ms"], r.get("rate", 1.0))
+                out.append({"at": st["at"], "report": r, "did": did})
+            else:
+                out.append({"at": st["at"], "expected": f.at(st["at"])})
+        return {"name": name, "notes": ns, "steps": out}
+
+    def rep(at, pos, state="playing", item=P, **kw):
+        return {"at": at, "report": {"item": item, "state": state, "position_ms": pos, **kw}}
+
+    def look(at):
+        return {"at": at}
+
+    return [
+        run("start partway, then play on", [rep(1_000, 65_000), look(1_000), look(5_000), look(25_000)]),
+        run("small differences are eased, never jumped", [rep(0, 100_000), rep(10_000, 111_000), look(10_000),
+                                                           look(11_000), look(12_000), look(20_000),
+                                                           rep(30_000, 130_200), look(30_000), look(32_000)]),
+        run("pause stops the clock, play starts it", [rep(0, 290_000), rep(5_000, 295_000, "paused"),
+                                                      look(60_000), rep(61_000, 295_000), look(68_000),
+                                                      look(73_000)]),
+        run("seek forward skips, seek back forgets", [rep(0, 50_000), look(15_000), rep(20_000, 599_000),
+                                                     look(20_000), look(22_000), rep(30_000, 110_000), look(30_000),
+                                                     look(45_000)]),
+        run("a lost screen stops, and comes back with a jump", [rep(0, 0), look(29_000), look(31_000),
+                                                                 look(90_000), rep(100_000, 130_000),
+                                                                 look(100_000)]),
+        run("another title starts afresh, stop clears", [rep(0, 125_000), look(1_000),
+                                                         rep(2_000, 5_000, item="plex-1/99"), look(2_000),
+                                                         rep(3_000, 0, "stopped", item=None), look(3_000)]),
+        run("buffering holds, double speed runs fast", [rep(0, 55_000, rate=2.0), look(5_000),
+                                                         rep(6_000, 67_000, "buffering", rate=2.0),
+                                                         look(9_000), rep(9_500, 67_000, rate=2.0), look(10_500)]),
+        run("no notes is fine", [rep(0, 1_000), look(1_000)], ns=[]),
+    ]
+
+
+def pick_cases():
+    def s(sid, player, state="playing", mine=True):
+        return {"id": sid, "mine": mine, "state": state, "player": {"id": player, "name": player.title()}}
+
+    cases = [
+        {"sessions": [], "player": None},
+        {"sessions": [s("a", "den", mine=False)], "player": None},
+        {"sessions": [s("a", "den", mine=False), s("b", "living room")], "player": None},
+        {"sessions": [s("a", "den"), s("b", "living room")], "player": None},
+        {"sessions": [s("a", "den"), s("b", "living room")], "player": "living room"},
+        {"sessions": [s("a", "den", "paused"), s("b", "living room")], "player": None},
+        {"sessions": [s("a", "den", "paused"), s("b", "living room", "paused")], "player": "kitchen"},
+    ]
+    for c in cases:
+        c["expected"] = fk.pick_session(c["sessions"], c["player"])
+    return cases
+
+
 def _pattern(n: int) -> bytes:
     return bytes((i * 31 + 7) & 255 for i in range(n))
 
@@ -694,6 +761,8 @@ def main():
     (vdir / "cut.json").write_text(json.dumps(cut_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "merge.json").write_text(json.dumps(merge_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "identify.json").write_text(json.dumps(identify_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (vdir / "follow.json").write_text(json.dumps({"follow": follow_cases(), "pick": pick_cases()}, indent=2,
+                                                 ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "hash.json").write_text(json.dumps(hash_cases(), indent=2) + "\n", encoding="utf-8")
     (vdir / "contribute.json").write_text(json.dumps(contribute_cases(), indent=2, ensure_ascii=False) + "\n",
                                           encoding="utf-8")
