@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Second screens (SPEC 10.1, 10.2): `Follower` follows playback on another device from now-playing reports, with a
+  smooth clock and the notes seen and skipped; `pickSession` picks the viewer's own session or says to ask. Checked
+  against the new `follow.json` vectors.
 - Fitting (`sync`) finds a copy's lines even when it lost more than 15 minutes before them, as a theatrical cut of a
   long director's cut does (SPEC 6.3 step 1): a note whose lines aren't near their reference times is looked for at
   the offset the copy has been running at, then anywhere in the copy (lines of 3 words or more). Before, every note

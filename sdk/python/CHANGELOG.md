@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Second screens (SPEC 10.1, 10.2): `Follower` follows playback on another device from now-playing reports, with a
+  smooth clock (jumps past 1.5 s, eases smaller differences over 2 s, holds on pause, stops when the player is lost)
+  and the notes seen and skipped; `pick_session` picks the viewer's own session or says to ask. Checked against the
+  new `follow.json` vectors.
 - `rank(bundle, ratings)` ranks a title's master the way a repository publishes it (SPEC 3.9): checked notes only,
   strong proof first, then votes (`liked`, pulled toward 70% so one vote only nudges), then the maintainers' order;
   a repeated fact is kept once, and a fact several people vote down (`voted_off`) leaves. Also `note_votes`.

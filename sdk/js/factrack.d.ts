@@ -157,3 +157,36 @@ export function identify(path: string, opts?: { nfo?: string | null; showNfo?: s
 export const HASH_CHUNK: number;
 /** The OpenSubtitles hash: the file's size and its first and last 64 KiB. */
 export function hashParts(size: number, head: Uint8Array, tail: Uint8Array): string;
+
+/** Following playback on another screen (SPEC 10.2). */
+export type PlaybackState = "playing" | "paused" | "buffering" | "stopped";
+export const PLAYBACK_STATES: PlaybackState[];
+export const JUMP_MS: number;
+export const EASE_MS: number;
+export const STALE_MS: number;
+export interface FollowView {
+  item: string | null;
+  state: PlaybackState | "lost";
+  position_ms: number;
+  current: string | null;
+  seen: string[];
+  skipped: string[];
+}
+export class Follower {
+  constructor(notes?: Note[] | null);
+  item: string | null;
+  state: PlaybackState;
+  setNotes(notes: Note[] | null): this;
+  report(at: number, item: string | null, state: PlaybackState, positionMs: number, rate?: number):
+    "start" | "stop" | "jump" | "state" | "ease" | "same";
+  at(at: number): FollowView;
+}
+export interface NowPlayingSession {
+  id: string;
+  mine: boolean;
+  state: PlaybackState;
+  player?: { id: string; name?: string; product?: string };
+  [key: string]: unknown;
+}
+export function pickSession<S extends NowPlayingSession>(sessions: S[] | null, player?: string | null):
+  { session: S | null; ask: S[] };

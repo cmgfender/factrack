@@ -1544,3 +1544,188 @@ String hashParts(int size, List<int> head, List<int> tail) {
   }
   return hi.toRadixString(16).padLeft(8, '0') + lo.toRadixString(16).padLeft(8, '0');
 }
+
+// ---------------------------------------------------------------- following playback (SPEC 10.2)
+
+const playbackStates = ['playing', 'paused', 'buffering', 'stopped'];
+
+/// A report further than this from the clock is a seek: jump to it.
+const jumpMs = 1500;
+
+/// A smaller difference is eased out over this long, so the clock never jumps or runs backwards.
+const easeMs = 2000;
+
+/// Playing with no report for this long: the screen is lost, and the clock stops.
+const staleMs = 30000;
+
+int _halfUp(double x) => x >= 0 ? (x + 0.5).floor() : -((-x + 0.5).floor());
+
+int _byStart(Json a, Json b) {
+  final d = (a['start_ms'] as num).compareTo(b['start_ms'] as num);
+  return d != 0 ? d : '${a['id']}'.compareTo('${b['id']}');
+}
+
+/// Follows playback on another screen from its reports (SPEC 10.2), for a second screen such as a phone.
+///
+/// [report] each now-playing answer at your own monotonic clock's time in ms; [at] as often as you draw.
+class Follower {
+  List<Json> notes;
+  String? item;
+  String state = 'stopped';
+  double rate = 1;
+  int _pos = 0, _at = 0;
+  double _err = 0;
+  int? _last;
+  List<dynamic> seen = [], skipped = [];
+
+  Follower([List<dynamic>? notes]) : notes = _usableSorted(notes);
+
+  static List<Json> _usableSorted(List<dynamic>? notes) =>
+      (notes ?? const []).where(usable).map((n) => n as Json).toList()..sort(_byStart);
+
+  Follower setNotes(List<dynamic>? notes) {
+    final last = _last;
+    this.notes = _usableSorted(notes);
+    seen = [];
+    skipped = [];
+    if (last != null) _startFeed(last);
+    return this;
+  }
+
+  int _clock(int at) {
+    if (state != 'playing') return _pos;
+    var dt = at - _at;
+    if (dt > staleMs) dt = staleMs;
+    final ease = dt >= 0 ? _err * max(0.0, 1 - dt / easeMs) : _err;
+    return max(0, _halfUp(_pos + dt * rate - ease));
+  }
+
+  String _status(int at) {
+    if (item == null) return 'stopped';
+    if (state == 'playing' && at - _at > staleMs) return 'lost';
+    return state;
+  }
+
+  void _startFeed(int pos) {
+    for (final n in notes) {
+      final s = n['start_ms'] as int;
+      if (s > pos) break;
+      (pos < s + (n['duration_ms'] as int) ? seen : skipped).add(n['id']);
+    }
+    _last = pos;
+  }
+
+  Json _note(dynamic id) => notes.firstWhere((n) => n['id'] == id, orElse: () => {'start_ms': 0, 'id': ''});
+
+  void _move(int to, bool jumped) {
+    final from = _last;
+    if (from == null) {
+      _startFeed(to);
+      return;
+    }
+    if (to < from) {
+      bool keep(dynamic id) => (_note(id)['start_ms'] as int) <= to;
+      seen = seen.where(keep).toList();
+      skipped = skipped.where(keep).toList();
+    } else {
+      final done = {...seen, ...skipped};
+      for (final n in notes) {
+        final s = n['start_ms'] as int;
+        if (from < s && s <= to && !done.contains(n['id'])) {
+          (!jumped || to < s + (n['duration_ms'] as int) ? seen : skipped).add(n['id']);
+        }
+      }
+    }
+    int order(dynamic a, dynamic b) => _byStart(_note(a), _note(b));
+    seen.sort(order);
+    skipped.sort(order);
+    _last = to;
+  }
+
+  /// One report. Returns what the clock did: start, stop, jump, state, ease or same.
+  String report(int at, String? item, String state, int positionMs, [double rate = 1]) {
+    if (!playbackStates.contains(state)) {
+      throw ArgumentError('state must be one of ${playbackStates.join(', ')}');
+    }
+    final pos = max(0, positionMs);
+    if (item == null || state == 'stopped') {
+      final was = this.item;
+      this.item = null;
+      this.state = 'stopped';
+      _pos = pos;
+      _at = at;
+      _err = 0;
+      _last = null;
+      seen = [];
+      skipped = [];
+      return was != null ? 'stop' : 'same';
+    }
+    if (item != this.item) {
+      this.item = item;
+      this.state = state;
+      this.rate = rate;
+      _pos = pos;
+      _at = at;
+      _err = 0;
+      _last = null;
+      seen = [];
+      skipped = [];
+      _startFeed(pos);
+      return 'start';
+    }
+    final lost = _status(at) == 'lost';
+    final before = _clock(at);
+    _move(before, false);
+    final diff = pos - before;
+    final changed = state != this.state;
+    this.state = state;
+    this.rate = rate;
+    _pos = pos;
+    _at = at;
+    if (lost || diff.abs() > jumpMs) {
+      _err = 0;
+      _move(pos, true);
+      return 'jump';
+    }
+    if (changed || state != 'playing') {
+      _err = 0;
+      _move(pos, false);
+      return changed ? 'state' : (diff == 0 ? 'same' : 'ease');
+    }
+    _err = diff.toDouble();
+    return diff != 0 ? 'ease' : 'same';
+  }
+
+  /// {item, state, position_ms, current, seen, skipped} at [at]; state is also `lost`.
+  Json at(int at) {
+    final status = _status(at);
+    final pos = _clock(at);
+    if (item != null) _move(pos, false);
+    final on = item != null
+        ? notes.where((n) => (n['start_ms'] as int) <= pos && pos < (n['start_ms'] as int) + (n['duration_ms'] as int)).toList()
+        : <Json>[];
+    return {
+      'item': item,
+      'state': status,
+      'position_ms': item != null ? pos : 0,
+      'current': on.isNotEmpty ? on.last['id'] : null,
+      'seen': [...seen],
+      'skipped': [...skipped],
+    };
+  }
+}
+
+/// Which now-playing session a second screen follows (SPEC 10.2): {session, ask}.
+Json pickSession(List<dynamic>? sessions, [String? player]) {
+  final mine = (sessions ?? const []).whereType<Map>().where((s) => s['mine'] == true).toList();
+  if (player != null) {
+    for (final s in mine) {
+      final p = s['player'];
+      if (p is Map && p['id'] == player) return {'session': s, 'ask': []};
+    }
+  }
+  if (mine.length == 1) return {'session': mine.first, 'ask': []};
+  final playing = mine.where((s) => s['state'] == 'playing').toList();
+  if (playing.length == 1) return {'session': playing.first, 'ask': []};
+  return {'session': null, 'ask': playing.isNotEmpty ? playing : mine};
+}

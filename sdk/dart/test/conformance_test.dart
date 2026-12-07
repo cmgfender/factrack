@@ -146,4 +146,26 @@ void main() {
       expect(hashParts(size, data.sublist(0, n), data.sublist(size - n)), c['expected']);
     }
   });
+
+  test('Follower and pickSession follow playback exactly like the reference', () {
+    final v = load(File('${vec.path}/follow.json')) as Map;
+    for (final c in v['follow'] as List) {
+      final f = Follower(c['notes'] as List);
+      for (final st in c['steps'] as List) {
+        final r = st['report'];
+        if (r != null) {
+          expect(
+              f.report(st['at'] as int, r['item'] as String?, r['state'] as String, r['position_ms'] as int,
+                  ((r['rate'] ?? 1) as num).toDouble()),
+              st['did'],
+              reason: '${c['name']} @${st['at']}');
+        } else {
+          expect(f.at(st['at'] as int), st['expected'], reason: '${c['name']} @${st['at']}');
+        }
+      }
+    }
+    for (final c in v['pick'] as List) {
+      expect(pickSession(c['sessions'] as List, c['player'] as String?), c['expected']);
+    }
+  });
 }
