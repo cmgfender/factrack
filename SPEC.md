@@ -760,6 +760,7 @@ A repository publishes, under one base URL, files built from its `tracks/` folde
 {base}/{path}/bundle.json                  each title's bundle
 {base}/{path}/{set}-{level}.{lang}.json    a track for every set, level and language of each title
 {base}/{path}/quality.json                 optional: language → {"tier", "next"} (3.8)
+{base}/highlights.json                     optional: every title's kinds and top notes (9.4)
 ```
 
 Facts (3.7) are never in a bundle or a track; the index only counts them. A title with no notes is left out of
@@ -779,6 +780,36 @@ an app works the same with or without a server: a server changes where notes com
 An app that would rather not fit notes itself can send the dialogue to a server's fit endpoint (10) instead, and
 gets the same result. The reference libraries do both in one call (fetch with the copy's cues), or as
 a session fed while the copy plays (6.5).
+
+### 9.4 Highlights *(optional)*
+
+`highlights.json` lets an app help people find titles by their facts (a "behind the scenes" shelf, a featured fact)
+without downloading every bundle. It is built from the published bundles, never edited by hand:
+
+```json
+{
+  "format": "factrack-highlights/0.2",
+  "titles": {
+    "{path}": {
+      "{lang}": {
+        "kinds": { "{category}": 12, "other": 3 },
+        "top": [{ "id": "…", "text": "…", "category": "…", "start_ms": 0, "source": "…" }]
+      }
+    }
+  }
+}
+```
+
+For each title and each language its master (3.9, in ranked order) has words in, a note's own or a translation:
+
+- `kinds` counts the master's notes with words in that language by `category` (a missing category counts as `other`).
+- `top` is the first notes of the master, in rank order, that aren't marked `spoiler`: at most 3. `text` is the note's
+  words in that language, `source` the `name` of its first source (empty when it has none).
+
+A title or language with no such notes is left out. Because `top` follows the ranked master, the best rated and best
+sourced notes are the ones featured. Apps **MUST** still apply the viewer's choices (categories, spoilers, notes they
+voted down) before showing a `top` note, and **SHOULD** treat a missing file as "no highlights", not an error. A
+repository with very many titles **MAY** later split the file; apps should expect only the fields above.
 
 ## 10. Server API
 
