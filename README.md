@@ -209,8 +209,9 @@ One note is one small file, so adding one never conflicts with anyone else's.
   `python tools/place.py tracks/movies/tt0111161 --subs your-copy.srt`). No app shows it until then.
 
 Every note needs proof: a link to the exact page version and the sentence that supports it, copied word for word.
-Maintainers check the proof (`python tools/review.py tracks/movies/tt0111161` walks through it) and rank the best
-notes into the title's official master. Every title earns a quality tier, Bronze to Platinum (SPEC 3.8), and
+Maintainers check the proof (`python tools/review.py tracks/movies/tt0111161` walks through it). Checked notes
+compete for the title's official master: strong proof first, then viewers' 👍/👎, then the maintainers' order
+(SPEC 3.9), so a title can hold any number of facts and the best still lead. Every title earns a quality tier, Bronze to Platinum (SPEC 3.8), and
 `python tools/quality.py --report` says what its next one needs. More in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## What's here

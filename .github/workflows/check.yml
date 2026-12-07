@@ -165,6 +165,8 @@ jobs:
           fi
           cd "$GITHUB_WORKSPACE"
           python tools/ratings.py read /tmp/dist || echo "Kept the ratings published before."
+      - name: Rank each master with the votes (SPEC 3.9)
+        run: python tools/build.py /tmp/dist
       - name: Grade every title (quality tiers, SPEC 3.8)
         run: python tools/quality.py /tmp/dist
       - name: Push to dist

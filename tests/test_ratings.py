@@ -18,7 +18,7 @@ class FakeGitHub(ratings.GitHub):
 
     def __init__(self):
         super().__init__("o/r", "t")
-        self.issues, self.comments, self.calls, self.n = [], {}, [], 100
+        self.issues, self.comments, self.calls, self.n, self.reactions = [], {}, [], 100, {}
 
     def request(self, method, path, body=None):
         self.calls.append((method, path.split("?")[0]))
@@ -42,6 +42,14 @@ class FakeGitHub(ratings.GitHub):
                  "html_url": f"https://github.com/o/r/issues/{num}#issuecomment-{self.n}"}
             self.comments[num].append(c)
             return c
+        if method == "GET" and "/issues/comments/" in path and path.split("?")[0].endswith("/reactions"):
+            cid = int(path.split("?")[0].split("/")[-2])
+            return [{"user": {"login": u}, "content": c} for u, c in self.reactions.get(cid, [])] \
+                if "page=1" in path else []
+        if method == "GET" and path.startswith("/users/"):
+            u = urllib.parse.unquote(path.rsplit("/", 1)[1])
+            return {"login": u, "type": "Bot" if u.endswith("[bot]") else "User",
+                    "created_at": "2026-12-01T00:00:00Z" if u.startswith("new") else "2015-01-01T00:00:00Z"}
         if method == "PATCH" and "/issues/comments/" in path:
             cid = int(path.rsplit("/", 1)[1])
             for cs in self.comments.values():
@@ -205,3 +213,28 @@ def test_more_titles_than_one_hours_requests_are_visited_over_several_runs(tmp_p
     finally:
         ratings.STEP = old_step
     assert ratings.in_turn([], 3) == [] and ratings.in_turn([1, 2, 3], 0) == [1, 2, 3]
+
+
+def test_counted_votes_leave_out_new_accounts_and_grudges(tmp_path):
+    notes = [note(i, (k + 1) * 60_000, f"Fact number {k} about the hallway set.", f"fact number {k} about the hallway set")
+             for k, i in enumerate("abcdef")]
+    root = repo(tmp_path, notes)
+    gh = FakeGitHub()
+    ratings.sync(gh, root, pause=0)
+    num = gh.issues[0]["number"]
+    cid = {c["body"].split("factrack-note: ")[1].split(" ")[0]: c["id"] for c in gh.comments[num]}
+    grudge = [("troll", "-1")]
+    for i in "bcde":  # troll votes down 5 of 6 notes, all but their own favourite "a"
+        gh.reactions[cid[i]] = list(grudge)
+    gh.reactions[cid["a"]] = [("troll", "+1"), ("ann", "+1"), ("newbie", "+1")]
+    gh.reactions[cid["f"]] = [("troll", "-1"), ("ann", "-1"), ("bob", "+1"), ("bob", "-1")]
+    for c in gh.comments[num]:
+        r = gh.reactions.get(c["id"], [])
+        c["reactions"] = {"+1": sum(x == "+1" for _, x in r), "-1": sum(x == "-1" for _, x in r)}
+    out = tmp_path / "dist"
+    ratings.read(gh, out, root)
+    data = json.loads((out / "movies/tt0000001/ratings.json").read_text())
+    assert data["notes"]["a"]["up"] == 3  # the raw counts stay as GitHub shows them
+    # troll (grudge) and newbie (3 days old) don't count; bob's 👍 and 👎 on f cancel out
+    assert data["counted"] == {"a": {"up": 1, "down": 0}, "f": {"up": 0, "down": 1}}
+    assert data["voters"] == 1

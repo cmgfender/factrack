@@ -19,7 +19,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from factrack_compile import languages, load_bundle  # noqa: E402
+from factrack_compile import languages, load_bundle, published  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
 import factrack_client as fk  # noqa: E402
@@ -84,7 +84,7 @@ def explain(need: dict) -> str:
 
 def grade(d: Path, ratings: dict | None = None) -> dict:
     """{lang: {"tier", "next"}} for a title folder."""
-    bundle = load_bundle(d)
+    bundle = published(load_bundle(d), ratings)  # graded as published: the ranked master (SPEC 3.9)
     return {lang: fk.quality(bundle, lang, ratings) for lang in languages(bundle)}
 
 

@@ -15,10 +15,12 @@ How it works, with no accounts or servers of our own:
   nothing else is needed to stop double votes. Reactions don't notify anyone, so voting never floods a maintainer.
 - `read` turns the reaction counts into `{path}/ratings.json` next to each title's files on the dist branch:
   `{"issue": url, "notes": {id: {"url": comment url, "up": n, "down": n}}}`. Apps link a note's "Rate this
-  note" button (or QR code) to its `url`. tools/score.py shows the counts and suggests moves.
+  note" button (or QR code) to its `url`. tools/score.py shows the counts. For notes that have votes it also writes
+  `counted` (the votes the ranking uses: accounts at least 30 days old, minus anyone voting down most of the
+  title's notes) and `voters`; tools/build.py then ranks each title's master with them (SPEC 3.9).
 
 Votes are opinions about which true notes are best. They never decide what's true: a wrong note is reported with
-the "Report a wrong note" form, and only a maintainer's review puts a note in the official master.
+the "Report a wrong note" form, and only a maintainer's review makes a note a contender for the master.
 """
 
 from __future__ import annotations
@@ -256,9 +258,68 @@ def counts(gh: GitHub, root: Path = ROOT, turn: int | None = None, keep: int = 5
             i: {"url": c.get("html_url"), "up": int((c.get("reactions") or {}).get("+1") or 0),
                 "down": int((c.get("reactions") or {}).get("-1") or 0)}
             for i, c in sorted(have.items()) if i in ids}}
+        voted = {i: c for i, c in have.items() if i in ids and _reacted(c)}
+        if voted and not gh.spent(keep):
+            # Who voted, so the ranking (SPEC 3.9) counts each person fairly: only accounts at least AGED_DAYS
+            # old, and nobody who votes down most of a title's notes. A request per voted note, per run.
+            out[path]["counted"], out[path]["voters"] = counted(gh, voted, len(ids), aged)
         if _needs_people(title, notes, out[path]):
             out[path]["people"] = people(gh, [c for i, c in have.items() if i in ids], aged)
     return out
+
+
+def _reacted(c: dict) -> bool:
+    r = c.get("reactions") or {}
+    return bool(r.get("+1") or r.get("-1"))
+
+
+def by_person(gh: GitHub, voted: dict[str, dict]) -> dict[str, dict[str, int]]:
+    """{login: {note id: 1 for 👍, -1 for 👎}} from the reactions on each note's comment. Someone who left both on
+    one note counts as neither there."""
+    out: dict[str, dict[str, int]] = {}
+    for i, c in sorted(voted.items()):
+        for r in gh.pages(f"/repos/{gh.repo}/issues/comments/{c['id']}/reactions"):
+            who = (r.get("user") or {}).get("login")
+            if who and r.get("content") in ("+1", "-1"):
+                mine = out.setdefault(who, {})
+                mine[i] = mine.get(i, 0) + (1 if r["content"] == "+1" else -1)
+    return out
+
+
+GRUDGE_LEAST = 4  # someone who votes down at least this many of a title's notes, and more than half of them,
+                  # isn't judging notes: their votes on that title don't count
+
+
+def counted(gh: GitHub, voted: dict[str, dict], n_notes: int, aged: dict[str, bool],
+            now: float | None = None) -> tuple[dict, int]:
+    """({note id: {"up", "down"}}, voters): the votes the ranking uses (SPEC 3.9). Only aged people's votes count,
+    and not those of someone voting down most of the title's notes."""
+    out: dict[str, dict] = {}
+    voters = 0
+    for who, votes in sorted(by_person(gh, voted).items()):
+        votes = {i: v for i, v in votes.items() if v}
+        downs = sum(1 for v in votes.values() if v < 0)
+        if not votes or (downs >= GRUDGE_LEAST and downs * 2 > n_notes) or not _aged(gh, who, aged, now):
+            continue
+        voters += 1
+        for i, v in votes.items():
+            o = out.setdefault(i, {"up": 0, "down": 0})
+            o["up" if v > 0 else "down"] += 1
+    return dict(sorted(out.items())), voters
+
+
+def _aged(gh: GitHub, who: str, aged: dict[str, bool], now: float | None = None) -> bool:
+    """Is this a person's account at least AGED_DAYS old? Asked once per run per account."""
+    from datetime import datetime
+    now = time.time() if now is None else now
+    if who not in aged:
+        u = gh.request("GET", f"/users/{urllib.parse.quote(who)}") or {}
+        try:
+            made = datetime.fromisoformat(str(u.get("created_at")).replace("Z", "+00:00")).timestamp()
+        except ValueError:
+            made = now
+        aged[who] = now - made >= AGED_DAYS * 86400 and u.get("type") == "User"
+    return aged[who]
 
 
 def _needs_people(title: dict, notes: list[dict], data: dict) -> bool:
@@ -276,7 +337,6 @@ def _needs_people(title: dict, notes: list[dict], data: dict) -> bool:
 def people(gh: GitHub, comments: list[dict], aged: dict[str, bool], now: float | None = None) -> dict:
     """{"up": n, "down": n}: people (GitHub accounts at least AGED_DAYS old) whose votes on this title come out
     for it or against it. One person counts once however many notes they vote on; even votes count as neither."""
-    from datetime import datetime
     now = time.time() if now is None else now
     net: dict[str, int] = {}
     for c in comments:
@@ -290,14 +350,7 @@ def people(gh: GitHub, comments: list[dict], aged: dict[str, bool], now: float |
     for who, v in sorted(net.items()):
         if v == 0:
             continue
-        if who not in aged:
-            u = gh.request("GET", f"/users/{urllib.parse.quote(who)}") or {}
-            try:
-                made = datetime.fromisoformat(str(u.get("created_at")).replace("Z", "+00:00")).timestamp()
-            except ValueError:
-                made = now
-            aged[who] = now - made >= AGED_DAYS * 86400 and u.get("type") == "User"
-        if aged[who]:
+        if _aged(gh, who, aged, now):
             out["up" if v > 0 else "down"] += 1
     return out
 
