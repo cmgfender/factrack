@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "western-grip",
+  "start_ms": 2788414,
+  "duration_ms": 7300,
+  "anchor": {
+    "text": "I said turn around. This is a restricted zone.",
+    "cue_start_ms": 2788414,
+    "near": [
+      {
+        "text": "Do you have permission?",
+        "cue_start_ms": 2793716
+      },
+      {
+        "text": "Listen to me, I need to speak to someone urgently.",
+        "cue_start_ms": 2795373
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Moscow Times spotted small design errors, such as Soviet soldiers holding their weapons in a Western style.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Chernobyl (miniseries)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+      "quote": "a review from the Moscow Times highlights some small design errors: for instance, Soviet soldiers are inaccurately shown as holding their weapons in Western style",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

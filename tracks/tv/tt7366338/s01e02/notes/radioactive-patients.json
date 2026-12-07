@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "radioactive-patients",
+  "start_ms": 390873,
+  "duration_ms": 11900,
+  "anchor": {
+    "text": "He was a firefighter from Chernobyl.",
+    "cue_start_ms": 390873,
+    "near": [
+      {
+        "text": "Get it all off.",
+        "cue_start_ms": 383206
+      },
+      {
+        "text": "We're taking it down to the basement.",
+        "cue_start_ms": 385915
+      },
+      {
+        "text": "Can you stop pushing, please?",
+        "cue_start_ms": 392581
+      },
+      {
+        "text": "We have our orders!",
+        "cue_start_ms": 396122
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Robert Gale, a doctor who treated Chernobyl victims, says the series overstated symptoms by suggesting patients were radioactive. An engineer praised its radiation-sickness portrayal.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Chernobyl (miniseries)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+      "quote": "Robert Gale, a doctor who treated Chernobyl victims, states that the miniseries overstated the symptoms by suggesting that the patients were radioactive.",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "name": "Wikipedia: Chernobyl (miniseries)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+      "quote": "Oleksiy Breus, a Chernobyl engineer, commends the portrayal of the symptoms of radiation poisoning",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "traffic-jam",
+  "start_ms": 1480916,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "That's why they got the highway blocked off.",
+    "cue_start_ms": 1480916,
+    "near": [
+      {
+        "text": "How do you know? - What?",
+        "cue_start_ms": 1474034
+      },
+      {
+        "text": "They're saying it's mostly people in the city.",
+        "cue_start_ms": 1478288
+      },
+      {
+        "text": "It's Jimmy's place.",
+        "cue_start_ms": 1487964
+      },
+      {
+        "text": "The Adlers would take Nana into the city.",
+        "cue_start_ms": 1498850
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The traffic jam was shot overnight in High River and required closing a highway interchange.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: When You're Lost in the Darkness",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389683833",
+      "quote": "Production returned to High River in the evening of July 29 to the following morning, with the filming of a traffic jam requiring the closure of a highway interchange and rerouting of traffic.",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
