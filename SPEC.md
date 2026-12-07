@@ -859,6 +859,7 @@ library needs no fitting and no title path. These take the common query paramete
 | `GET /api/v1/media` | `{"libraries": [{"id", "kind", "name"}]}`: `kind` is `plex`, `jellyfin`, `emby` or `files` |
 | `GET /api/v1/media/{library}/{item}/notes` | `{"key", "title", "notes", "selection"}`: `library` is a library's `id`, `item` that library's own id for a movie or episode (Plex's ratingKey, Jellyfin's and Emby's item id, or for files the id the Server gave the file). Each note carries `contribute_url` (Appendix A). An item the Server can't match to a title is a 404 that says why |
 | `GET /api/v1/media/{library}/{item}/stream` | Optional, `files` only: the video itself, with HTTP range requests, so a player can play a file that lives only on the Server |
+| `GET /api/v1/media/{library}/{item}/subtitles` | Optional, `files` only: `{"subtitles": [{"id", "language", "forced", "sdh", "format", "name", "url"}]}`, the subtitle files beside the video for a player to offer the viewer. `language` is as the file name gives it (nil when it gives none), `format` is `srt`, `ass`, `ssa` or `vtt`, and `url` serves the file unchanged. A Server leaves out the subtitle tracks it wrote itself (Section 8) |
 
 **Discovery.** A Server **MUST** answer `GET /.well-known/factrack` with `{"factrack": "0.2", "name", "api":
 "/api/v1", "classes", "sources", "formats", "repositories": [{"name", "url"}]}`, so an app given only an address can
