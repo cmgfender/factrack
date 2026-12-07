@@ -760,6 +760,7 @@ A repository publishes, under one base URL, files built from its `tracks/` folde
 {base}/{path}/bundle.json                  each title's bundle
 {base}/{path}/{set}-{level}.{lang}.json    a track for every set, level and language of each title
 {base}/{path}/quality.json                 optional: language → {"tier", "next"} (3.8)
+{base}/highlights.json                     optional: every title's kinds and top notes (9.4)
 ```
 
 Facts (3.7) are never in a bundle or a track; the index only counts them. A title with no notes is left out of
@@ -779,6 +780,36 @@ an app works the same with or without a server: a server changes where notes com
 An app that would rather not fit notes itself can send the dialogue to a server's fit endpoint (10) instead, and
 gets the same result. The reference libraries do both in one call (fetch with the copy's cues), or as
 a session fed while the copy plays (6.5).
+
+### 9.4 Highlights *(optional)*
+
+`highlights.json` lets an app help people find titles by their facts (a "behind the scenes" shelf, a featured fact)
+without downloading every bundle. It is built from the published bundles, never edited by hand:
+
+```json
+{
+  "format": "factrack-highlights/0.2",
+  "titles": {
+    "{path}": {
+      "{lang}": {
+        "kinds": { "{category}": 12, "other": 3 },
+        "top": [{ "id": "…", "text": "…", "category": "…", "start_ms": 0, "source": "…" }]
+      }
+    }
+  }
+}
+```
+
+For each title and each language its master (3.9, in ranked order) has words in, a note's own or a translation:
+
+- `kinds` counts the master's notes with words in that language by `category` (a missing category counts as `other`).
+- `top` is the first notes of the master, in rank order, that aren't marked `spoiler`: at most 3. `text` is the note's
+  words in that language, `source` the `name` of its first source (empty when it has none).
+
+A title or language with no such notes is left out. Because `top` follows the ranked master, the best rated and best
+sourced notes are the ones featured. Apps **MUST** still apply the viewer's choices (categories, spoilers, notes they
+voted down) before showing a `top` note, and **SHOULD** treat a missing file as "no highlights", not an error. A
+repository with very many titles **MAY** later split the file; apps should expect only the fields above.
 
 ## 10. Server API
 
@@ -813,6 +844,7 @@ have no dialogue for it: the notes are then moved to that cut (6.7) before anyth
 | `POST /api/v1/tracks/{path}/more` | Optional (**Find more**). For a title that already has notes: the Server's AI looks for facts that none of the title's notes covers (from any source it knows, community or its own), anywhere in the title, and adds them without moving, replacing or re-ranking any note. A new note **MUST** have its own proof per 3.4, **MUST NOT** repeat a fact a note already states, **SHOULD** start away from the moments existing notes are shown, and is never `reviewed`. Answers at once with `{"state", "message", "progress", "started", "reason"}`; `state` is one of `idle`, `queued`, `working`, `done`, `failed`, `unavailable` |
 | `GET /api/v1/tracks/{path}/more` | How Find more for that title is going, in the same shape. Poll it every few seconds; new notes appear in the track as they're saved |
 | `GET /api/v1/tracks/{path}/quality` | Optional. The title's quality tiers (3.8) from each repository the Server reads: `{"repositories": [{"name", "url", "quality": {lang: {"tier", "next"}}}]}`, the default first. A repository's published tiers are passed on as they are; for one that publishes none, the Server grades its bundle itself. The Server's own notes never have a tier |
+| `GET /api/v1/highlights` | Optional. Highlights (9.4) for the Server's own notes, in the same shape as a repository's `highlights.json`: `{"format", "titles": {key: {lang: {"kinds", "top"}}}}`. Repositories' notes aren't repeated here: an app reads each repository's own file |
 | `GET /api/v1/match?name=&hash=&size=` | Optional. For an app that has only a file: `name` is its path or file name, `hash` and `size` as in Appendix D (either or both of `name` and `hash`). `{"key", "title", "year", "kind", "by", "same_copy"}`: `key` is the title path or null, `by` is `tag`, `nfo`, `hash`, `name` or `viewer` (the server's owner picked it), and `same_copy` is true when the hash and size are those of the copy the server's notes were made on, so the notes need no fitting. Nothing found is a 404 |
 | `POST /api/v1/tracks/{path}/fit?ts_zero=` | Send the caller's copy's dialogue (SubRip or WebVTT, `text/plain`, at most 5 MB): `{"track", "stats"}`, the track fitted to it (6.3, 6.4). For players that would rather not fit on the device; it gives exactly what fitting there gives |
 
@@ -831,7 +863,7 @@ library needs no fitting and no title path. These take the common query paramete
 **Discovery.** A Server **MUST** answer `GET /.well-known/factrack` with `{"factrack": "0.2", "name", "api":
 "/api/v1", "classes", "sources", "formats", "repositories": [{"name", "url"}]}`, so an app given only an address can
 tell it is a Factrack server and what it offers. A Server with media libraries adds `"libraries": [{"id", "kind",
-"name"}]`, and one that offers `/match` adds `"match": true`. A Server that offers the quality endpoint adds `"quality": true`, and then gives each entry of `/api/v1/tracks` the
+"name"}]`, and one that offers `/match` adds `"match": true`. A Server that offers the highlights endpoint adds `"highlights": true`. A Server that offers the quality endpoint adds `"quality": true`, and then gives each entry of `/api/v1/tracks` the
 default repository's tiers as `quality` (language → tier) when it has them. A Server that offers Find more adds `"more": true`; an app
 **SHOULD** offer a Find more button only then, and only for a title that has notes. A Server on a local network **MAY** also advertise itself with
 DNS-SD as service type `_factrack._tcp`, with a TXT record `path=/.well-known/factrack`. Older factrack-server versions offered

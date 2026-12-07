@@ -149,6 +149,13 @@ def test_title_folder_and_build(tmp_path):
     assert idx["titles"][0]["counts"]["official-medium.en"] == 4
     assert (tmp_path / "dist/movies/tt0000001/official-medium.en.json").exists()
     assert (tmp_path / "dist/movies/tt0000001/all-heavy.es.json").exists()
+    # highlights (SPEC 9.4): per language, the master's kinds and its first spoiler-free notes
+    hl = json.loads((tmp_path / "dist/highlights.json").read_text())
+    assert hl["format"] == "factrack-highlights/0.2"
+    en, es = hl["titles"]["movies/tt0000001"]["en"], hl["titles"]["movies/tt0000001"]["es"]
+    assert sum(en["kinds"].values()) == 5 and [t["id"] for t in en["top"]] == ["b", "a", "c"]
+    assert set(en["top"][0]) == {"id", "text", "category", "start_ms", "source"}
+    assert [t["id"] for t in es["top"]] == ["f"] and es["top"][0]["text"] == "Una nota."
     # a note named wrongly, and a master that names an unreviewed note
     shutil.copy(d / "notes" / "a.json", d / "notes" / "zz.json")
     title["official"].append("e")
