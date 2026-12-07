@@ -905,7 +905,7 @@ A session's members:
 | `position_ms` | The position when the Server answered: the player's last report moved on by the time since, while playing |
 | `age_ms` | How old the player's last report is. Players report every 1 to 10 seconds; more than 30 seconds while playing means the player has stopped reporting |
 | `rate` | The playback speed, `1.0` when the media server doesn't say |
-| `fitted` | `true` when `notes_url`'s notes are fitted to this copy's dialogue (6); `false` when the copy has none to fit to, so their times may be a few seconds off. An app **SHOULD** say so where it shows them |
+| `fitted` | `true` when `notes_url`'s notes are fitted to this copy's dialogue (6); `false` when the copy has none to fit to, so their times may be a few seconds off. An app **SHOULD** say so where it shows them. `null` while the Server is still finding out |
 | `notes_url` | Where to fetch the notes for this copy, already fitted: `/api/v1/media/{library}/{item}/notes` |
 
 A hook's body is `{"sessions": [...], "upcoming": {session id: [notes]}}`: for each session that is playing, the notes
