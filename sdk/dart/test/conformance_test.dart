@@ -168,4 +168,31 @@ void main() {
       expect(pickSession(c['sessions'] as List, c['player'] as String?), c['expected']);
     }
   });
+
+  test('listening: codes, listen files and the Listener match the reference (SPEC 6.8)', () {
+    final v = load(File('${vec.path}/listen.json')) as Map;
+    for (final c in v['codes'] as List) {
+      final w = normalize(c['text'] as String);
+      expect(w, c['words'], reason: c['text'] as String);
+      expect([for (var j = 0; j + 3 <= w.length; j++) listenCode(c['path'] as String, w.sublist(j, j + 3))],
+          c['codes'], reason: c['text'] as String);
+    }
+    for (final c in v['make'] as List) {
+      final cues = [
+        for (final q in c['cues'] as List)
+          Cue(q['start_ms'] as int, q['end_ms'] as int, q['text'] as String, [q['text'] as String])
+      ];
+      expect(makeListen(c['path'] as String, cues, c['lang'] as String), c['expected']);
+    }
+    for (final c in v['listener'] as List) {
+      final li = Listener(c['listen'], c['path'] as String);
+      for (final st in c['steps'] as List) {
+        if (st['words'] != null) {
+          expect(li.heard(st['words'] as List), st['did'], reason: c['name'] as String);
+        } else {
+          expect(li.at(st['at'] as int), st['expected'], reason: '${c['name']} @${st['at']}');
+        }
+      }
+    }
+  });
 }

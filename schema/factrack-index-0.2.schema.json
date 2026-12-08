@@ -76,6 +76,11 @@
             "minimum": 0,
             "description": "Facts waiting for a time (never in the bundle or tracks)"
           },
+          "listen": {
+            "type": "array",
+            "description": "Languages the title has a listen file in (SPEC 6.8)",
+            "items": { "type": "string", "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$" }
+          },
           "quality": {
             "type": "object",
             "description": "Language -> quality tier (SPEC 3.8)",

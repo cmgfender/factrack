@@ -5,6 +5,7 @@ For every title folder under tracks/ it writes, at the same relative path under 
 
     bundle.json                        the title, its ranked master (SPEC 3.9) and every note (for apps that offer choices)
     {set}-{level}.{lang}.json          ready to play (for apps that just want the master)
+    listen.{lang}.json                 when the title has one: codes a phone listens for (SPEC 6.8)
 
 and one dist/index.json listing every title, plus dist/highlights.json (SPEC 9.4): for each title and language, how
 many of its master's notes are of each category and its first spoiler-free ones, so an app can let people find
@@ -92,6 +93,11 @@ def build(src: Path, out: Path) -> dict:
                                 "episode": bundle.get("episode"), "languages": languages(bundle),
                                 "notes": len(bundle["notes"]), "official": len(bundle["official"]),
                                 "counts": counts})
+        listen = sorted(p.name[len("listen."):-len(".json")] for p in d.glob("listen.*.json"))
+        for lang in listen:  # SPEC 6.8: published as written; codes only, never words
+            write(out / rel / f"listen.{lang}.json", json.loads((d / f"listen.{lang}.json").read_text(encoding="utf-8")))
+        if listen:
+            index["titles"][-1]["listen"] = listen
         h = highlights(bundle)
         if h:
             found["titles"][rel] = h

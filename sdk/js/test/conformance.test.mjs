@@ -113,3 +113,23 @@ test("Follower and pickSession follow playback exactly like the reference", asyn
   }
   for (const c of v.pick) assert.deepEqual(pickSession(c.sessions, c.player), c.expected);
 });
+
+test("listening: codes, listen files and the Listener match the reference (SPEC 6.8)", async () => {
+  const { listenCode, makeListen, Listener, normalize } = await import("../factrack.js");
+  const v = json(join(VEC, "listen.json"));
+  for (const c of v.codes) {
+    const w = normalize(c.text);
+    assert.deepEqual(w, c.words, c.text);
+    const got = [];
+    for (let j = 0; j + 3 <= w.length; j++) got.push(listenCode(c.path, w.slice(j, j + 3)));
+    assert.deepEqual(got, c.codes, c.text);
+  }
+  for (const c of v.make) assert.deepEqual(makeListen(c.path, c.cues, c.lang), c.expected);
+  for (const c of v.listener) {
+    const li = new Listener(c.listen, c.path);
+    for (const st of c.steps) {
+      if (st.words) assert.equal(li.heard(st.words), st.did, c.name);
+      else assert.deepEqual(li.at(st.at), st.expected, `${c.name} @${st.at}`);
+    }
+  }
+});

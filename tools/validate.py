@@ -30,6 +30,7 @@ KINDS = {
     "factrack-bundle/0.2": "factrack-bundle-0.2",
     "factrack/0.2": "factrack-0.2",
     "factrack-index/0.2": "factrack-index-0.2",
+    "factrack-listen/0.1": "factrack-listen-0.1",
 }
 MAX_CPS = 20  # characters per second a viewer can comfortably read
 
@@ -212,6 +213,26 @@ def edition_problems(title: dict) -> list[str]:
             end = max(end, b)
     return out
 
+def listen_problems(doc, runtime=None) -> list[str]:
+    """SPEC 6.8: lines in time order, at least 5 s apart; codes in word order; no line past the reference's end."""
+    if not isinstance(doc, dict) or not isinstance(doc.get("lines"), list):
+        return []
+    out, last = [], None
+    for k, ln in enumerate(doc["lines"]):
+        if not isinstance(ln, dict) or not isinstance(ln.get("t"), int):
+            continue
+        t = ln["t"]
+        if last is not None and t - last < 5000:
+            out.append(f"lines[{k}]: starts {t - last} ms after the line before (at least 5000)")
+        if isinstance(runtime, int) and t > runtime:
+            out.append(f"lines[{k}]: starts after the reference's runtime")
+        js = [c[0] for c in ln.get("c") or [] if isinstance(c, list) and c and isinstance(c[0], int)]
+        if js != sorted(js):
+            out.append(f"lines[{k}]: codes must be in word order")
+        last = t
+    return out
+
+
 def check_title_dir(d: Path) -> list[str]:
     """A title folder: title.json plus notes/{id}.json."""
     problems = []
@@ -262,8 +283,19 @@ def check_title_dir(d: Path) -> list[str]:
         problems += [f"facts/{p.name}: {x}" for x in found]
         facts[p.stem] = n
     problems += title_problems(title, notes, facts)
-    for other in sorted(set(d.iterdir()) - {tpath, d / "notes", d / "facts"}):
-        problems.append(f"unexpected file {other.name}: a title folder holds title.json, notes/ and facts/ only")
+    listens = set(d.glob("listen.*.json"))
+    for p in sorted(listens):
+        try:
+            doc = json.loads(p.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            problems.append(f"{p.name}: not valid JSON: {e}")
+            continue
+        problems += [f"{p.name}: {x}" for x in schema_problems(doc) + listen_problems(doc, runtime)]
+        if isinstance(doc, dict) and p.name != f"listen.{doc.get('lang')}.json":
+            problems.append(f"{p.name}: the file name must be listen.{{lang}}.json (lang is {doc.get('lang')!r})")
+    for other in sorted(set(d.iterdir()) - {tpath, d / "notes", d / "facts"} - listens):
+        problems.append(f"unexpected file {other.name}: a title folder holds title.json, notes/, facts/ and "
+                        "listen.{lang}.json only")
     return problems
 
 
@@ -279,6 +311,8 @@ def check_file_obj(obj: dict) -> list[str]:
     problems = schema_problems(obj)
     if obj.get("format") in ("factrack-note/0.2", "factrack-fact/0.2"):
         problems += note_problems(obj)
+    elif obj.get("format") == "factrack-listen/0.1":
+        problems += listen_problems(obj)
     elif obj.get("format") in ("factrack-bundle/0.2", "factrack/0.2"):
         runtime = (obj.get("reference") or {}).get("runtime_ms")
         for n in obj.get("notes") or []:

@@ -29,6 +29,7 @@ __all__ = [
     "languages", "note_text", "unchecked", "UNCHECKED_LABEL", "UNCHECKED_WARNING", "sync", "merge_bundles", "merge_all", "repo_base", "usable", "columns", "is_wide", "notes_at", "to_srt", "to_vtt", "to_combined_srt", "parse_srt", "parse_vtt", "normalize",
     "similar", "TIERS", "TIER_NAMES", "quality", "fetch_quality", "proof_issues", "same_fact", "master_fingerprint", "rank", "note_votes", "liked", "voted_off", "Session", "open_session", "TS_ZERO", "identify", "hash_parts", "file_hash", "VIDEO_EXTENSIONS",
     "Follower", "pick_session", "PLAYBACK_STATES", "JUMP_MS", "EASE_MS", "STALE_MS",
+    "listen_code", "make_listen", "Listener", "fetch_listen",
 ]
 
 COMMUNITY_REPO = "cmgfender/factrack"
@@ -1869,3 +1870,165 @@ def pick_session(sessions: list[dict] | None, player: str | None = None) -> dict
     if len(playing) == 1:
         return {"session": playing[0], "ask": []}
     return {"session": None, "ask": playing or mine}
+
+
+# ---------------------------------------------------------------- listening (SPEC 6.8)
+
+LISTEN_BITS = 20           # a code keeps the top 20 bits of a run's FNV-1a hash
+LISTEN_RUN = 3             # words in a run
+LISTEN_MIN_WORDS = 5       # shorter lines are said all through a film
+LISTEN_SPACING_MS = 5_000  # at most one line every 5 s
+LISTEN_ELSEWHERE_MS = 10_000  # a code also said further away than this is dropped
+LISTEN_CONFIRM_MS = 20_000  # a second line this long after the first tells the speed
+LISTEN_PACE_MS = 300       # a word's length when the heard words don't say
+_FNV_OFFSET, _FNV_PRIME = 0x811C9DC5, 0x01000193
+
+
+def listen_code(path: str, words) -> int:
+    """SPEC 6.8: the code of a run of words in the title at `path` (e.g. "movies/tt0085334"): FNV-1a (32 bit) of
+    the UTF-8 bytes of path + "|" + the words joined by one space, keeping the top LISTEN_BITS bits."""
+    h = _FNV_OFFSET
+    for b in (path + "|" + " ".join(words)).encode("utf-8"):
+        h = ((h ^ b) * _FNV_PRIME) & 0xFFFFFFFF
+    return h >> (32 - LISTEN_BITS)
+
+
+def _runs(path: str, words) -> list[tuple[int, int]]:
+    return [(j, listen_code(path, words[j:j + LISTEN_RUN])) for j in range(len(words) - LISTEN_RUN + 1)]
+
+
+def make_listen(path: str, cues: list[dict], lang: str = DEFAULT_LANG) -> dict:
+    """SPEC 6.8: a listen file from the reference copy's dialogue (cues from parse_srt, on the reference's clock).
+    It holds codes only, never words."""
+    lines = []
+    for c in sorted((c for c in cues or [] if _cue_ok(c)), key=lambda c: (c["start_ms"], c["end_ms"])):
+        w = normalize(c["text"])
+        runs = _runs(path, w)
+        lines.append((c["start_ms"], runs if len(w) >= LISTEN_MIN_WORDS else [], {code for _, code in runs}))
+    where: dict[int, list[int]] = {}
+    for t, _, every in lines:
+        for code in every:
+            where.setdefault(code, []).append(t)
+    out, last = [], None
+    for t, runs, _ in lines:
+        if last is not None and t - last < LISTEN_SPACING_MS:
+            continue
+        kept = [[j, code] for j, code in runs if all(abs(o - t) <= LISTEN_ELSEWHERE_MS for o in where[code])]
+        if len(kept) >= 2:
+            out.append({"t": t, "c": kept})
+            last = t
+    return {"format": "factrack-listen/0.1", "lang": lang, "lines": out}
+
+
+def fetch_listen(imdb: str, season: int | None = None, episode: int | None = None, lang: str = DEFAULT_LANG,
+                 base: str = DIST) -> dict | None:
+    """The title's listen file (SPEC 6.8, 9.2), or None when the repository has none."""
+    try:
+        return _get_json(f"{base}/{title_path(imdb, season, episode)}/listen.{lang}.json")
+    except Exception:
+        return None
+
+
+class Listener:
+    """Finds where a title is from what the phone hears (SPEC 6.8). Feed heard() the words a speech recogniser
+    gives, each with the time it was said on your own monotonic clock in ms; at() tells where the title is.
+    Positions are on the reference's clock, like an unfitted track: pass them to Follower.report()."""
+
+    def __init__(self, listen: dict | None, path: str):
+        self.path = path
+        self.lines = []
+        for ln in _list(_dict(listen).get("lines")):
+            ln = _dict(ln)
+            codes = [(c[0], c[1]) for c in _list(ln.get("c")) if isinstance(c, list) and len(c) == 2
+                     and _int(c[0], 0) and _int(c[1], 0)]
+            if _int(ln.get("t"), 0) and len(codes) >= 2:
+                self.lines.append((ln["t"], codes))
+        self.lines.sort(key=lambda x: x[0])
+        self._by_code: dict[int, list[int]] = {}
+        for i, (_, codes) in enumerate(self.lines):
+            for _, code in codes:
+                self._by_code.setdefault(code, []).append(i)
+        self.state = "listening"
+        self.speed = 1.0
+        self._at = self._t = 0
+        self._pending = None
+
+    def _find(self, words: list[tuple[int, str]]):
+        """The best line in these heard words: (its start on the reference clock, when it started here) or None."""
+        w = [x for _, x in words]
+        hits: dict[int, list[tuple[int, int]]] = {}  # line -> (heard word index, the line's word index) per code
+        for k in range(len(w) - LISTEN_RUN + 1):
+            code = listen_code(self.path, w[k:k + LISTEN_RUN])
+            for i in self._by_code.get(code, ()):
+                hits.setdefault(i, []).extend((k, j) for j, c in self.lines[i][1] if c == code)
+        times = [a for a, _ in words]
+        gaps = sorted(b - a for a, b in zip(times, times[1:]) if b > a)
+        pace = min(600, max(150, gaps[len(gaps) // 2])) if gaps else LISTEN_PACE_MS
+        best = None
+        for i in sorted(hits):
+            hs = sorted(hits[i])
+            total = len(self.lines[i][1])
+            for k0, j0 in hs:  # hits that put the line's start at the same heard word (within 2) count together
+                group = [(k, j) for k, j in hs if abs((k - j) - (k0 - j0)) <= 2]
+                n = len({j for _, j in group})
+                if n >= 2 and n * 5 >= total * 2:
+                    t = self.lines[i][0]
+                    start = times[group[0][0]] - group[0][1] * pace
+                    # a line said twice: once synced, the one where the clock says; before that, the first
+                    near = -abs(t - (self._t + (start - self._at) / self.speed)) if self.state != "listening" else -t
+                    key = (n, n / total, near)
+                    if best is None or key > best[0]:
+                        best = (key, t, start)
+        return None if best is None else (best[1], best[2])
+
+    def _fits(self, at: int, t: int, at0: int, t0: int):
+        best = None
+        for s in SPEEDS:
+            d = abs(t - (t0 + (at - at0) / s))
+            if d <= AGREE_MS and (best is None or d < best[0]):
+                best = (d, s)
+        return None if best is None else best[1]
+
+    def heard(self, words) -> str:
+        """Words just recognised, in order: [(at_ms, text), ...]. Returns `none` (no line found), `sync` (first
+        line: notes can show), `same` (agrees with the clock), `sure` (a second line agreed and gave the speed),
+        `doubt` (a line that disagrees: kept until another agrees with it) or `move` (two lines agreed on a new
+        place: a seek, a skipped scene)."""
+        flat = [(int(a), x) for a, text in words for x in normalize(str(text))]
+        found = self._find(flat) if flat else None
+        if found is None:
+            return "none"
+        t, at = found
+        if self.state == "listening":
+            self.state, self._at, self._t, self.speed, self._pending = "synced", at, t, 1.0, None
+            return "sync"
+        if self.state == "synced":
+            s = self._fits(at, t, self._at, self._t)
+        else:  # sure: only the speed it found counts
+            s = self.speed if abs(t - (self._t + (at - self._at) / self.speed)) <= AGREE_MS else None
+        if s is not None:
+            self._pending = None
+            if self.state == "synced" and at - self._at >= LISTEN_CONFIRM_MS:
+                self.state, self.speed, self._at, self._t = "sure", s, at, t
+                return "sure"
+            if self.state == "sure":
+                self._at, self._t = at, t
+            return "same"
+        p = self._pending
+        if p is not None and at != p[0]:
+            s = self._fits(at, t, p[0], p[1])
+            if s is not None:
+                sure = at - p[0] >= LISTEN_CONFIRM_MS
+                self.state, self.speed = ("sure", s) if sure else ("synced", 1.0)
+                self._at, self._t, self._pending = at, t, None
+                return "move"
+        self._pending = (at, t)
+        return "doubt"
+
+    def at(self, at_ms: int) -> dict:
+        """{"state": listening | synced | sure, "position_ms": where the title is now (None while listening),
+        "speed"}."""
+        if self.state == "listening":
+            return {"state": "listening", "position_ms": None, "speed": 1.0}
+        return {"state": self.state, "position_ms": max(0, _half_up(self._t + (at_ms - self._at) / self.speed)),
+                "speed": round(self.speed, 4)}

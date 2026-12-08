@@ -1729,3 +1729,233 @@ Json pickSession(List<dynamic>? sessions, [String? player]) {
   if (playing.length == 1) return {'session': playing.first, 'ask': []};
   return {'session': null, 'ask': playing.isNotEmpty ? playing : mine};
 }
+
+// ---------------------------------------------------------------- listening (SPEC 6.8)
+
+const listenBits = 20,
+    listenRun = 3,
+    listenMinWords = 5,
+    listenSpacingMs = 5000,
+    listenElsewhereMs = 10000,
+    listenConfirmMs = 20000,
+    listenPaceMs = 300;
+
+/// SPEC 6.8: the code of a run of words in the title at [path] (e.g. "movies/tt0085334").
+int listenCode(String path, List<String> words) {
+  var h = 0x811C9DC5;
+  for (final b in utf8.encode('$path|${words.join(' ')}')) {
+    final x = h ^ b;
+    // x * 0x01000193 mod 2^32, without products past 2^53 (safe on the web too)
+    h = (x * 0x193 + ((x & 0xFF) << 24)) & 0xFFFFFFFF;
+  }
+  return h >> (32 - listenBits);
+}
+
+List<List<int>> _runs(String path, List<String> w) => [
+      for (var j = 0; j + listenRun <= w.length; j++) [j, listenCode(path, w.sublist(j, j + listenRun))]
+    ];
+
+/// SPEC 6.8: a listen file from the reference copy's dialogue (cues from [parseSrt], on the reference's clock).
+Json makeListen(String path, List<Cue> cues, [String lang = 'en']) {
+  final idx = [for (var i = 0; i < cues.length; i++) i]
+    ..sort((a, b) {
+      final d = cues[a].startMs - cues[b].startMs;
+      if (d != 0) return d;
+      final e = cues[a].endMs - cues[b].endMs;
+      return e != 0 ? e : a - b;
+    });
+  final lines = <List<dynamic>>[];
+  for (final i in idx) {
+    final w = normalize(cues[i].text);
+    final r = _runs(path, w);
+    lines.add([cues[i].startMs, w.length >= listenMinWords ? r : <List<int>>[], {for (final x in r) x[1]}]);
+  }
+  final where = <int, List<int>>{};
+  for (final l in lines) {
+    for (final code in l[2] as Set<int>) {
+      (where[code] ??= []).add(l[0] as int);
+    }
+  }
+  final out = <Json>[];
+  int? last;
+  for (final l in lines) {
+    final t = l[0] as int;
+    if (last != null && t - last < listenSpacingMs) continue;
+    final kept = [
+      for (final r in l[1] as List<List<int>>)
+        if (where[r[1]]!.every((o) => (o - t).abs() <= listenElsewhereMs)) [r[0], r[1]]
+    ];
+    if (kept.length >= 2) {
+      out.add({'t': t, 'c': kept});
+      last = t;
+    }
+  }
+  return {'format': 'factrack-listen/0.1', 'lang': lang, 'lines': out};
+}
+
+/// The title's listen file (SPEC 6.8, 9.2), or null when the repository has none.
+Future<Json?> fetchListen(String imdb,
+    {int? season, int? episode, String lang = 'en', String base = dist, http.Client? client}) async {
+  final path = titlePath(imdb, season: season, episode: episode);
+  try {
+    final got = await _getJson('$base/$path/listen.$lang.json', client);
+    if (got is Map) return Map<String, dynamic>.from(got);
+  } catch (_) {}
+  return null;
+}
+
+/// Finds where a title is from what the phone hears (SPEC 6.8). [heard] the recogniser's words as
+/// `[atMs, text]` pairs on your own monotonic clock; [at] gives the position on the reference's clock.
+class Listener {
+  final String path;
+  final List<List<dynamic>> _lines = []; // [t, [[j, code], ...]]
+  final Map<int, List<int>> _byCode = {};
+  String state = 'listening';
+  double speed = 1;
+  int _at = 0, _t = 0;
+  List<int>? _pending;
+
+  Listener(Object? listen, this.path) {
+    final ls = listen is Map && listen['lines'] is List ? listen['lines'] as List : const [];
+    for (final ln in ls) {
+      if (ln is! Map) continue;
+      final cs = ln['c'] is List ? ln['c'] as List : const [];
+      final codes = [
+        for (final c in cs)
+          if (c is List && c.length == 2 && c[0] is int && c[0] >= 0 && c[1] is int && c[1] >= 0)
+            [c[0] as int, c[1] as int]
+      ];
+      final t = ln['t'];
+      if (t is int && t >= 0 && codes.length >= 2) _lines.add([t, codes]);
+    }
+    final order = [for (var i = 0; i < _lines.length; i++) i]
+      ..sort((a, b) {
+        final d = (_lines[a][0] as int) - (_lines[b][0] as int);
+        return d != 0 ? d : a - b;
+      });
+    final sorted = [for (final i in order) _lines[i]];
+    _lines
+      ..clear()
+      ..addAll(sorted);
+    for (var i = 0; i < _lines.length; i++) {
+      for (final c in _lines[i][1] as List<List<int>>) {
+        (_byCode[c[1]] ??= []).add(i);
+      }
+    }
+  }
+
+  List<num>? _find(List<MapEntry<int, String>> words) {
+    final w = [for (final x in words) x.value];
+    final hits = <int, List<List<int>>>{};
+    for (var k = 0; k + listenRun <= w.length; k++) {
+      final code = listenCode(path, w.sublist(k, k + listenRun));
+      for (final i in _byCode[code] ?? const <int>[]) {
+        final h = hits[i] ??= [];
+        for (final c in _lines[i][1] as List<List<int>>) {
+          if (c[1] == code) h.add([k, c[0]]);
+        }
+      }
+    }
+    final times = [for (final x in words) x.key];
+    final gaps = <int>[
+      for (var i = 0; i + 1 < times.length; i++)
+        if (times[i + 1] > times[i]) times[i + 1] - times[i]
+    ]..sort();
+    final pace = gaps.isEmpty ? listenPaceMs : gaps[gaps.length ~/ 2].clamp(150, 600);
+    List<num>? best; // [n, share, near, t, start]
+    for (final i in hits.keys.toList()..sort()) {
+      final hs = hits[i]!..sort((a, b) => a[0] != b[0] ? a[0] - b[0] : a[1] - b[1]);
+      final total = (_lines[i][1] as List).length;
+      for (final h0 in hs) {
+        final group = [for (final h in hs) if (((h[0] - h[1]) - (h0[0] - h0[1])).abs() <= 2) h];
+        final n = {for (final g in group) g[1]}.length;
+        if (n >= 2 && n * 5 >= total * 2) {
+          final t = _lines[i][0] as int;
+          final start = times[group[0][0]] - group[0][1] * pace;
+          final near = state != 'listening' ? -(t - (_t + (start - _at) / speed)).abs() : -t.toDouble();
+          final share = n / total;
+          if (best == null ||
+              n > best[0] ||
+              (n == best[0] && (share > best[1] || (share == best[1] && near > best[2])))) {
+            best = [n, share, near, t, start];
+          }
+        }
+      }
+    }
+    return best == null ? null : [best[3], best[4]];
+  }
+
+  double? _fits(int at, int t, int at0, int t0) {
+    double? bestD, bestS;
+    for (final s in speeds) {
+      final d = (t - (t0 + (at - at0) / s)).abs();
+      if (d <= _agreeMs && (bestD == null || d < bestD)) {
+        bestD = d;
+        bestS = s;
+      }
+    }
+    return bestS;
+  }
+
+  /// Words just recognised, in order: `[atMs, text]` pairs. Returns none, sync, same, sure, doubt or move.
+  String heard(List<dynamic> words) {
+    final flat = <MapEntry<int, String>>[];
+    for (final p in words) {
+      final a = (p[0] as num).truncate();
+      for (final x in normalize('${p[1]}')) {
+        flat.add(MapEntry(a, x));
+      }
+    }
+    final found = flat.isEmpty ? null : _find(flat);
+    if (found == null) return 'none';
+    final t = found[0] as int, at = found[1] as int;
+    if (state == 'listening') {
+      state = 'synced';
+      _at = at;
+      _t = t;
+      speed = 1;
+      _pending = null;
+      return 'sync';
+    }
+    final s = state == 'synced'
+        ? _fits(at, t, _at, _t)
+        : ((t - (_t + (at - _at) / speed)).abs() <= _agreeMs ? speed : null);
+    if (s != null) {
+      _pending = null;
+      if (state == 'synced' && at - _at >= listenConfirmMs) {
+        state = 'sure';
+        speed = s;
+        _at = at;
+        _t = t;
+        return 'sure';
+      }
+      if (state == 'sure') {
+        _at = at;
+        _t = t;
+      }
+      return 'same';
+    }
+    final p = _pending;
+    if (p != null && at != p[0]) {
+      final s2 = _fits(at, t, p[0], p[1]);
+      if (s2 != null) {
+        final sure = at - p[0] >= listenConfirmMs;
+        state = sure ? 'sure' : 'synced';
+        speed = sure ? s2 : 1;
+        _at = at;
+        _t = t;
+        _pending = null;
+        return 'move';
+      }
+    }
+    _pending = [at, t];
+    return 'doubt';
+  }
+
+  /// `{state: listening | synced | sure, position_ms (null while listening), speed}`.
+  Json at(int atMs) {
+    if (state == 'listening') return {'state': 'listening', 'position_ms': null, 'speed': 1.0};
+    final pos = _halfUp(_t + (atMs - _at) / speed);
+    return {'state': state, 'position_ms': pos < 0 ? 0 : pos, 'speed': (speed * 10000).round() / 10000};
+  }
+}

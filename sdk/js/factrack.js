@@ -1232,3 +1232,167 @@ export function pickSession(sessions, player = null) {
   if (playing.length === 1) return { session: playing[0], ask: [] };
   return { session: null, ask: playing.length ? playing : mine };
 }
+
+// ---------------------------------------------------------------- listening (SPEC 6.8)
+
+export const LISTEN_BITS = 20, LISTEN_RUN = 3, LISTEN_MIN_WORDS = 5, LISTEN_SPACING_MS = 5000,
+  LISTEN_ELSEWHERE_MS = 10000, LISTEN_CONFIRM_MS = 20000, LISTEN_PACE_MS = 300;
+const utf8 = new TextEncoder();
+
+/** SPEC 6.8: the code of a run of words in the title at `path` (e.g. "movies/tt0085334"). */
+export function listenCode(path, words) {
+  let h = 0x811c9dc5;
+  for (const b of utf8.encode(path + "|" + words.join(" "))) h = Math.imul(h ^ b, 0x01000193) >>> 0;
+  return h >>> (32 - LISTEN_BITS);
+}
+
+const runs = (path, w) => {
+  const out = [];
+  for (let j = 0; j + LISTEN_RUN <= w.length; j++) out.push([j, listenCode(path, w.slice(j, j + LISTEN_RUN))]);
+  return out;
+};
+
+/** SPEC 6.8: a listen file from the reference copy's dialogue (cues from parseSrt, on the reference's clock). */
+export function makeListen(path, cues, lang = "en") {
+  const sorted = (Array.isArray(cues) ? cues : []).filter(cueOk)
+    .map((c, i) => [c, i]).sort((a, b) => a[0].start_ms - b[0].start_ms || a[0].end_ms - b[0].end_ms || a[1] - b[1]).map(x => x[0]);
+  const lines = sorted.map(c => {
+    const w = normalize(c.text), r = runs(path, w);
+    return [c.start_ms, w.length >= LISTEN_MIN_WORDS ? r : [], new Set(r.map(x => x[1]))];
+  });
+  const where = new Map();
+  for (const [t, , every] of lines) for (const code of every) {
+    if (!where.has(code)) where.set(code, []);
+    where.get(code).push(t);
+  }
+  const out = [];
+  let last = null;
+  for (const [t, r] of lines) {
+    if (last !== null && t - last < LISTEN_SPACING_MS) continue;
+    const kept = r.filter(([, code]) => where.get(code).every(o => Math.abs(o - t) <= LISTEN_ELSEWHERE_MS)).map(([j, c]) => [j, c]);
+    if (kept.length >= 2) { out.push({ t, c: kept }); last = t; }
+  }
+  return { format: "factrack-listen/0.1", lang, lines: out };
+}
+
+/** The title's listen file (SPEC 6.8, 9.2), or null when the repository has none. */
+export async function fetchListen(imdb, { season, episode, lang = "en", base = DIST, fetch } = {}) {
+  try {
+    const got = await getJson(`${base}/${titlePath(imdb, { season, episode })}/listen.${lang}.json`, fetch);
+    return got && typeof got === "object" && !Array.isArray(got) ? got : null;
+  } catch { return null; }
+}
+
+/** Finds where a title is from what the phone hears (SPEC 6.8). heard() the recogniser's words as [[atMs, text]],
+ * on your own monotonic clock; at() gives the position on the reference's clock (for Follower.report). */
+export class Listener {
+  constructor(listen, path) {
+    this.path = path;
+    const ls = listen && typeof listen === "object" && Array.isArray(listen.lines) ? listen.lines : [];
+    this.lines = [];
+    for (const ln of ls) {
+      if (!ln || typeof ln !== "object" || Array.isArray(ln)) continue;
+      const codes = (Array.isArray(ln.c) ? ln.c : [])
+        .filter(c => Array.isArray(c) && c.length === 2 && isInt(c[0], 0) && isInt(c[1], 0)).map(c => [c[0], c[1]]);
+      if (isInt(ln.t, 0) && codes.length >= 2) this.lines.push([ln.t, codes]);
+    }
+    this.lines = this.lines.map((x, i) => [x, i]).sort((a, b) => a[0][0] - b[0][0] || a[1] - b[1]).map(x => x[0]);
+    this.byCode = new Map();
+    this.lines.forEach(([, codes], i) => {
+      for (const [, code] of codes) {
+        if (!this.byCode.has(code)) this.byCode.set(code, []);
+        this.byCode.get(code).push(i);
+      }
+    });
+    this.state = "listening";
+    this.speed = 1;
+    this._at = 0; this._t = 0;
+    this._pending = null;
+  }
+
+  _find(words) {
+    const w = words.map(x => x[1]), hits = new Map();
+    for (let k = 0; k + LISTEN_RUN <= w.length; k++) {
+      const code = listenCode(this.path, w.slice(k, k + LISTEN_RUN));
+      for (const i of this.byCode.get(code) || []) {
+        if (!hits.has(i)) hits.set(i, []);
+        for (const [j, c] of this.lines[i][1]) if (c === code) hits.get(i).push([k, j]);
+      }
+    }
+    const times = words.map(x => x[0]);
+    const gaps = [];
+    for (let i = 0; i + 1 < times.length; i++) if (times[i + 1] > times[i]) gaps.push(times[i + 1] - times[i]);
+    gaps.sort((a, b) => a - b);
+    const pace = gaps.length ? Math.min(600, Math.max(150, gaps[Math.floor(gaps.length / 2)])) : LISTEN_PACE_MS;
+    let best = null;
+    for (const i of [...hits.keys()].sort((a, b) => a - b)) {
+      const hs = hits.get(i).sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+      const total = this.lines[i][1].length;
+      for (const [k0, j0] of hs) {
+        const group = hs.filter(([k, j]) => Math.abs((k - j) - (k0 - j0)) <= 2);
+        const n = new Set(group.map(x => x[1])).size;
+        if (n >= 2 && n * 5 >= total * 2) {
+          const t = this.lines[i][0];
+          const start = times[group[0][0]] - group[0][1] * pace;
+          const near = this.state !== "listening" ? -Math.abs(t - (this._t + (start - this._at) / this.speed)) : -t;
+          const key = [n, n / total, near];
+          if (best === null || key[0] > best.key[0] || (key[0] === best.key[0] && (key[1] > best.key[1]
+              || (key[1] === best.key[1] && key[2] > best.key[2])))) best = { key, t, start };
+        }
+      }
+    }
+    return best === null ? null : [best.t, best.start];
+  }
+
+  _fits(at, t, at0, t0) {
+    let best = null;
+    for (const s of SPEEDS) {
+      const d = Math.abs(t - (t0 + (at - at0) / s));
+      if (d <= AGREE_MS && (best === null || d < best[0])) best = [d, s];
+    }
+    return best === null ? null : best[1];
+  }
+
+  /** Words just recognised, in order: [[atMs, text], ...]. Returns "none", "sync", "same", "sure", "doubt" or "move". */
+  heard(words) {
+    const flat = [];
+    for (const [a, text] of Array.isArray(words) ? words : []) for (const x of normalize(String(text))) flat.push([Math.trunc(a), x]);
+    const found = flat.length ? this._find(flat) : null;
+    if (found === null) return "none";
+    const [t, at] = found;
+    if (this.state === "listening") {
+      this.state = "synced"; this._at = at; this._t = t; this.speed = 1; this._pending = null;
+      return "sync";
+    }
+    const s = this.state === "synced" ? this._fits(at, t, this._at, this._t)
+      : Math.abs(t - (this._t + (at - this._at) / this.speed)) <= AGREE_MS ? this.speed : null;
+    if (s !== null) {
+      this._pending = null;
+      if (this.state === "synced" && at - this._at >= LISTEN_CONFIRM_MS) {
+        this.state = "sure"; this.speed = s; this._at = at; this._t = t;
+        return "sure";
+      }
+      if (this.state === "sure") { this._at = at; this._t = t; }
+      return "same";
+    }
+    const p = this._pending;
+    if (p !== null && at !== p[0]) {
+      const s2 = this._fits(at, t, p[0], p[1]);
+      if (s2 !== null) {
+        const sure = at - p[0] >= LISTEN_CONFIRM_MS;
+        this.state = sure ? "sure" : "synced"; this.speed = sure ? s2 : 1;
+        this._at = at; this._t = t; this._pending = null;
+        return "move";
+      }
+    }
+    this._pending = [at, t];
+    return "doubt";
+  }
+
+  /** {state: "listening" | "synced" | "sure", position_ms (null while listening), speed}. */
+  at(atMs) {
+    if (this.state === "listening") return { state: "listening", position_ms: null, speed: 1.0 };
+    return { state: this.state, position_ms: Math.max(0, halfUp(this._t + (atMs - this._at) / this.speed)),
+      speed: Math.round(this.speed * 10000) / 10000 };
+  }
+}

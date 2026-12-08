@@ -552,6 +552,84 @@ def pick_cases():
     return cases
 
 
+def listen_cases():
+    """SPEC 6.8: codes, making a listen file, and a Listener fed heard words (each step: heard or a look)."""
+    P = "movies/tt0000001"
+    codes = [{"path": P, "text": t, "words": fk.normalize(t),
+              "codes": [fk.listen_code(P, fk.normalize(t)[j:j + 3]) for j in range(len(fk.normalize(t)) - 2)]}
+             for t in ["You'll shoot your eye out!", "Ça c'est très ÉTRANGE, n'est-ce pas", "Two words", "東京に行きます"]]
+    codes.append({"path": "tv/tt0000002/s01e02", "text": "Here we go again, everybody",
+                  "words": fk.normalize("Here we go again, everybody"),
+                  "codes": [fk.listen_code("tv/tt0000002/s01e02", fk.normalize("Here we go again, everybody")[j:j + 3])
+                            for j in range(3)]})
+    lines = ["Nobody ever listens to a word I say.", "I can't put my arms down!", "Where is the decoder pin?",
+             "Be sure to drink your Ovaltine every day.", "Oh fudge, only I didn't say fudge.",
+             "He looks like a deranged Easter bunny.", "Where is the decoder pin?", "Meanwhile at the hardware store",
+             "It's a major award, I won it.", "Fra-gee-lay. That must be Italian!", "Short one.",
+             "Not a single word of it is true at all.", "Not a single word of it is true at all.",
+             "And that was the last time we saw him."]
+    cues = []
+    t = 10_000
+    for k, text in enumerate(lines):
+        cues.append({"start_ms": t, "end_ms": t + 2500, "text": text})
+        t += 4_000 if k % 3 == 1 else 7_000
+    cues.append({"start_ms": 500, "end_ms": 2000, "text": "Bad cue, no end", "x": 1})
+    cues.append({"start_ms": 9000, "end_ms": 8000, "text": "Ends before it starts, still read as written"})
+    made = fk.make_listen(P, [c for c in cues if c.get("x") is None], "en")
+    make = [{"path": P, "cues": [c for c in cues if c.get("x") is None], "lang": "en", "expected": made}]
+
+    def heard_words(text, at, pace=320, drop=(), swap=None):
+        out = []
+        for i, w in enumerate(text.split()):
+            if i in drop:
+                continue
+            out.append([at + i * pace, (swap or {}).get(i, w)])
+        return out
+
+    def run(name, steps, doc=made, path=P):
+        li = fk.Listener(doc, path)
+        out = []
+        for st in steps:
+            if "words" in st:
+                out.append({"words": st["words"], "did": li.heard(st["words"])})
+            else:
+                out.append({"at": st["at"], "expected": li.at(st["at"])})
+        return {"name": name, "path": path, "listen": doc, "steps": out}
+
+    L = {ln["t"]: ln for ln in made["lines"]}
+    times = sorted(L)
+    text_at = {c["start_ms"]: c["text"] for c in cues}
+    clock = 1_000_000  # the phone's clock when the copy is at 0 (same speed)
+
+    def said(t, extra=0, **kw):
+        return {"words": heard_words(text_at[t], clock + t + extra, **kw)}
+
+    pal = 25025 / 24000
+    listener = [
+        run("nothing heard yet", [{"at": 5_000}, {"words": heard_words("just some talk in the room here", 5_000)},
+                                  {"at": 6_000}]),
+        run("one line syncs, a later one makes it sure",
+            [said(times[0]), {"at": clock + times[0] + 1_000}, said(times[1]), said(times[-1]),
+             {"at": clock + times[-1] + 2_000}]),
+        run("a misheard word still counts, too few runs don't",
+            [said(times[2], drop=(1,)), {"at": clock + times[2] + 500},
+             {"words": heard_words("where is the", clock + 90_000)}]),
+        run("a line said twice: the one where the clock says",
+            [said(times[0]), {"words": heard_words(text_at[times[-3]], clock + times[-2])},
+             {"at": clock + times[-2] + 1_000}]),
+        run("a skip back needs two lines that agree",
+            [said(times[-1]), said(times[0], extra=60_000), {"at": clock + times[0] + 61_000},
+             said(times[1], extra=60_000), {"at": clock + times[1] + 61_000}]),
+        run("PAL copy: the speed is found",
+            [{"words": heard_words(text_at[times[0]], clock + int(times[0] / pal))},
+             {"words": heard_words(text_at[times[-1]], clock + int(times[-1] / pal))},
+             {"at": clock + int(times[-1] / pal) + 10_000}]),
+        run("an empty or broken file never syncs", [{"words": heard_words(text_at[times[0]], clock)}, {"at": clock}],
+            doc={"format": "factrack-listen/0.1", "lang": "en", "lines": [{"t": "x", "c": [[0, 1]]}, "junk"]}),
+    ]
+    return {"codes": codes, "make": make, "listener": listener}
+
+
 def _pattern(n: int) -> bytes:
     return bytes((i * 31 + 7) & 255 for i in range(n))
 
@@ -763,6 +841,8 @@ def main():
     (vdir / "identify.json").write_text(json.dumps(identify_cases(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (vdir / "follow.json").write_text(json.dumps({"follow": follow_cases(), "pick": pick_cases()}, indent=2,
                                                  ensure_ascii=False) + "\n", encoding="utf-8")
+    (vdir / "listen.json").write_text(json.dumps(listen_cases(), indent=1, ensure_ascii=False) + "\n",
+                                      encoding="utf-8")
     (vdir / "hash.json").write_text(json.dumps(hash_cases(), indent=2) + "\n", encoding="utf-8")
     (vdir / "contribute.json").write_text(json.dumps(contribute_cases(), indent=2, ensure_ascii=False) + "\n",
                                           encoding="utf-8")

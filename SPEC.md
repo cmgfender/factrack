@@ -86,7 +86,7 @@ vectors, so that every app keeps giving the same result.
 
 ## 3. Files
 
-Six kinds of file, each with a JSON Schema in [`schema/`](schema/):
+Seven kinds of file, each with a JSON Schema in [`schema/`](schema/):
 
 | Kind | `format` | Schema | What it is |
 | --- | --- | --- | --- |
@@ -96,6 +96,7 @@ Six kinds of file, each with a JSON Schema in [`schema/`](schema/):
 | Track | `factrack/0.2` | `factrack-0.2` | The notes picked for one set, level and language, ready to play |
 | Index | `factrack-index/0.2` | `factrack-index-0.2` | Every title a repository publishes |
 | Fact | `factrack-fact/0.2` | `factrack-fact-0.2` | A note without a time yet: one fact with proof, waiting to be placed (3.7). Never shown |
+| Listen | `factrack-listen/0.1` | `factrack-listen-0.1` | Codes of short runs of a title's dialogue, for finding where it is by listening (6.8). Never the words |
 
 Writers **MUST** produce files that validate against their schema and follow the rules below that a schema can't
 express. Readers follow 11.1, which is more forgiving.
@@ -268,7 +269,7 @@ notes each ready-made track holds, keyed `{set}-{level}.{lang}`). An index **SHO
 notes, Appendix A), `homepage`, `license` and `languages`. An entry **MAY** have `facts`: how many facts are waiting
 for a time for that title (3.7), so a site or app can ask viewers to help place them. A repository that grades its
 titles (3.8) gives each entry `quality`: language → tier (`bronze`, `silver`, `gold` or `platinum`), leaving out
-languages with none.
+languages with none. An entry **MAY** have `listen`: the languages the title has a listen file in (6.8), sorted.
 
 ### 3.7 Fact
 
@@ -644,6 +645,54 @@ It reports as 6.4, with `anchored` 0, `speed` 1 and `edition`: the cut's name, o
 (`notes` then counts the usable notes, and `hidden` is empty). With dialogue, a Fitter fits (6.3) and doesn't use
 `editions`: the copy's own lines are better evidence than its name or length.
 
+### 6.8 Listening
+
+A phone beside a player it can't ask (a streaming app, a disc, a broadcast) can find where the title is by listening
+to the room, after the viewer has picked the title. A **listen file** gives it short codes of the title's dialogue to
+listen for. It never holds the words: each code stands for a run of three words and is shared by very many other
+runs, so the file is only useful to someone hearing the title.
+
+**Codes.** Take the words of a line (6.2). A **run** is three consecutive words; a line of fewer than three words has
+none, and run *j* starts at word *j* (from 0). A run's **code** is the FNV-1a hash (32 bit: offset basis
+`0x811C9DC5`, prime `0x01000193`, one byte at a time) of the UTF-8 bytes of the title's path (9.1), `|`, and the
+three words joined by one space, keeping the top 20 bits (`hash >> 12`). In `movies/tt0000001`, "You'll shoot your
+eye out!" has the words `you ll shoot your eye out`; its run 0 hashes `movies/tt0000001|you ll shoot`, code 29342.
+
+**File.** `{"format": "factrack-listen/0.1", "lang": "en", "lines": [{"t": 35734, "c": [[0, 1003070], [1, 200541]]}]}`:
+`lang` is the dialogue's language; each line has `t`, when the line starts on the reference's clock (3.1), and `c`, its
+kept runs as `[j, code]` in word order. Lines are in time order.
+
+**Making one.** A Writer makes it from the reference copy's dialogue in that language, or from another copy's after
+fitting it to the reference (6.3) and leaving out lines where the fit isn't sure. Sort the cues by start, then end.
+Every run of every cue is *said* at that cue's start. Going through the cues of at least 5 words in order, skip a cue
+that starts less than 5,000 ms after the last line kept; otherwise keep its runs whose code is said nowhere more than
+10,000 ms from the cue's start, and keep the line if at least 2 runs are left. The dialogue **SHOULD** come from a copy
+the Writer has (its disc, its media server), never from a subtitle site. `tools/listen_codes.py` does all this.
+
+**Listening.** An app gives a **Listener** the words a speech recogniser heard, each with the time it was said on the
+app's own steady clock. In the heard words, a line is **heard** when at least 2 of its runs, and at least 2 in 5 of
+them, have the code of a heard run, counting only runs that put the line's start at the same heard word, give or take
+two (heard word *k* matching run *j* puts it at *k* − *j*). Among the lines heard, take the one with the most such
+runs, then the larger share, then, once synced (below), the one nearest where the clock says, else the earliest. The line started at the heard time of the first such run's word,
+less *j* times the median gap between the heard words' times (held between 150 and 600 ms; 300 ms with fewer than two
+words).
+
+The Listener starts **listening** (no position). The first line heard puts it **synced** at that line (speed 1). A
+later line **agrees** at a speed S of SPEEDS (6.3) when it is within AGREE of where the clock says, counting elapsed
+time ÷ S from the last place set; the closest S wins, then the earliest. While synced, a line that agrees 20,000 ms or
+more after the place was set makes it **sure** at that speed, from that line; one sooner changes nothing. While sure,
+only a line agreeing at the current speed agrees, and moves the place to it. A line that agrees forgets any doubt.
+A line that doesn't agree is kept as **doubt**, replacing any kept before; but if it agrees with the one already
+kept (as above, from it), it becomes the place instead (**move**: sure at that speed when 20,000 ms or more apart,
+else synced at speed 1). The position at any time is the place's `t` plus elapsed time ÷ speed, rounded half up. It
+is on the reference's clock, so it goes with the track as published, not fitted to a copy (6): follow it as in 10.2.
+The `listen.json` vectors show each step.
+
+*Notes (informative).* On four films with a real recogniser's error rates, a line every 5 s locks on in about 7 to 13 s
+in a quiet room and 20 to 30 s in a busy one; anchors alone take one to two minutes. Apps **MUST** listen only while
+the viewer can see they are listening and asked for it, keep the sound on the device, and offer picking the moment by
+hand.
+
 ## 7. Merging sources
 
 Notes can come from a viewer's own server and from one or more repositories. A Merger combines bundles so that
@@ -745,9 +794,11 @@ A repository keeps one folder per movie or episode, whatever the release, cut or
 tracks/movies/{key}/title.json                               key: the IMDb id, else tmdb-{id} (2)
 tracks/movies/{key}/notes/{note id}.json
 tracks/movies/{key}/facts/{fact id}.json                     facts waiting for a time (3.7), optional
+tracks/movies/{key}/listen.{lang}.json                       codes to listen for (6.8), optional
 tracks/tv/{show key}/s{season}e{episode}/title.json          season and episode: at least 2 digits, zero-padded
 tracks/tv/{show key}/s{season}e{episode}/notes/{note id}.json
 tracks/tv/{show key}/s{season}e{episode}/facts/{fact id}.json
+tracks/tv/{show key}/s{season}e{episode}/listen.{lang}.json
 ```
 
 The part after `tracks/` is the title's **path**. A note's or a fact's file name is its `id` plus `.json`.
@@ -761,6 +812,7 @@ A repository publishes, under one base URL, files built from its `tracks/` folde
 {base}/{path}/bundle.json                  each title's bundle
 {base}/{path}/{set}-{level}.{lang}.json    a track for every set, level and language of each title
 {base}/{path}/quality.json                 optional: language → {"tier", "next"} (3.8)
+{base}/{path}/listen.{lang}.json           optional: the title's listen file, as written (6.8)
 {base}/highlights.json                     optional: every title's kinds and top notes (9.4)
 ```
 
@@ -987,6 +1039,9 @@ files are static, and the reference libraries need only their language's standar
   log which titles were requested longer than it needs to. Proof links lead to third-party sites, which see the visit.
 - **What is playing** (10.1) is private: a Server gives it only to devices its owner paired, never across origins,
   and keeps no history of it. A hook gets only what a second screen needs.
+- **Listening** (6.8) uses a microphone. An app **MUST** ask first, listen only in the foreground while it shows
+  that it is listening, turn the microphone off once it is sure (or after a few minutes without a line), recognise
+  speech on the device, and never keep or send what it heard.
 - **Servers** that write notes with an AI spend money: they **SHOULD** let their owner decide when that happens and
   set limits.
 

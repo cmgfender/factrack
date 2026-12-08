@@ -190,3 +190,28 @@ export interface NowPlayingSession {
 }
 export function pickSession<S extends NowPlayingSession>(sessions: S[] | null, player?: string | null):
   { session: S | null; ask: S[] };
+
+/** SPEC 6.8: codes a phone listens for. Never the words. */
+export interface ListenFile {
+  format: "factrack-listen/0.1";
+  lang: string;
+  lines: { t: number; c: [number, number][] }[];
+}
+export const LISTEN_BITS: number;
+export const LISTEN_RUN: number;
+export const LISTEN_MIN_WORDS: number;
+export const LISTEN_SPACING_MS: number;
+export const LISTEN_ELSEWHERE_MS: number;
+export const LISTEN_CONFIRM_MS: number;
+export const LISTEN_PACE_MS: number;
+export function listenCode(path: string, words: string[]): number;
+export function makeListen(path: string, cues: Cue[], lang?: string): ListenFile;
+export function fetchListen(imdb: string, opts?: { season?: number; episode?: number; lang?: string; base?: string; fetch?: typeof fetch }): Promise<ListenFile | null>;
+export type ListenDid = "none" | "sync" | "same" | "sure" | "doubt" | "move";
+export class Listener {
+  constructor(listen: ListenFile | null, path: string);
+  state: "listening" | "synced" | "sure";
+  speed: number;
+  heard(words: [number, string][]): ListenDid;
+  at(atMs: number): { state: "listening" | "synced" | "sure"; position_ms: number | null; speed: number };
+}

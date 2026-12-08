@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Listening (SPEC 6.8): `listenCode`, `makeListen` and `Listener` let a phone find where a title is from what it
+  hears, with codes of three-word runs of dialogue (never the words); `fetchListen` gets a title's
+  `listen.{lang}.json`. Checked against the new `listen.json` vectors.
 - Second screens (SPEC 10.1, 10.2): `Follower` follows playback on another device from now-playing reports, with a
   smooth clock and the notes seen and skipped; `pickSession` picks the viewer's own session or says to ask. Checked
   against the new `follow.json` vectors.

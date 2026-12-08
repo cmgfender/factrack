@@ -295,3 +295,53 @@ def test_follower_clock_never_runs_backwards_while_easing():
     f.report(10_000, "x", "playing", 108_600)  # 1.4 s behind: eased, not jumped
     seen = [f.at(t)["position_ms"] for t in range(10_000, 14_000, 50)]
     assert seen == sorted(seen) and seen[0] == 110_000 and seen[-1] == 108_600 + 3_950
+
+
+def test_listen_vectors():
+    v = json.loads((VEC / "listen.json").read_text(encoding="utf-8"))
+    for c in v["codes"]:
+        w = fk.normalize(c["text"])
+        assert w == c["words"]
+        assert [fk.listen_code(c["path"], w[j:j + 3]) for j in range(len(w) - 2)] == c["codes"]
+    for c in v["make"]:
+        assert fk.make_listen(c["path"], c["cues"], c["lang"]) == c["expected"]
+    for c in v["listener"]:
+        li = fk.Listener(c["listen"], c["path"])
+        for st in c["steps"]:
+            if "words" in st:
+                assert li.heard(st["words"]) == st["did"], c["name"]
+            else:
+                assert li.at(st["at"]) == st["expected"], (c["name"], st["at"])
+
+
+def test_listen_files_never_hold_words(tmp_path):
+    cues = [{"start_ms": 10_000 * i, "end_ms": 10_000 * i + 2000, "text": f"this is spoken line number {i} of many"}
+            for i in range(1, 6)]
+    doc = fk.make_listen("movies/tt0000001", cues)
+    text = json.dumps(doc)
+    assert "spoken" not in text and "line" not in text.replace('"lines"', "")
+    assert validate.check_file_obj(doc) == []
+
+
+def test_listen_file_in_a_title_is_checked_and_published(tmp_path):
+    src = tmp_path / "tracks"
+    shutil.copytree(ROOT / "tracks" / "movies" / "tt0111161", src / "movies" / "tt0111161")
+    d = src / "movies" / "tt0111161"
+    said = ["Get busy living or get busy dying.", "I guess it comes down to a simple choice.",
+            "Hope is a good thing, maybe the best of things.", "These walls are funny, first you hate them."]
+    cues = [{"start_ms": 60_000 + 7_000 * i, "end_ms": 62_000 + 7_000 * i, "text": t} for i, t in enumerate(said)]
+    doc = fk.make_listen("movies/tt0111161", cues)
+    assert len(doc["lines"]) == 4
+    (d / "listen.en.json").write_text(json.dumps(doc), encoding="utf-8")
+    assert validate.check_title_dir(d) == []
+    bad = dict(doc, lines=list(reversed(doc["lines"])))
+    (d / "listen.en.json").write_text(json.dumps(bad), encoding="utf-8")
+    assert any("after the line before" in p for p in validate.check_title_dir(d))
+    (d / "listen.en.json").write_text(json.dumps(doc), encoding="utf-8")
+    (d / "listen.es.json").write_text(json.dumps(doc), encoding="utf-8")
+    assert any("listen.{lang}.json" in p for p in validate.check_title_dir(d))
+    (d / "listen.es.json").unlink()
+    idx = build.build(src, tmp_path / "dist")
+    assert json.loads((tmp_path / "dist" / "movies" / "tt0111161" / "listen.en.json").read_text()) == doc
+    assert idx["titles"][0]["listen"] == ["en"]
+    assert validate.check_file_obj(idx) == []

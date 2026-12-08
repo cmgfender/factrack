@@ -180,6 +180,14 @@ flags a reference that most releases disagree with by more than 0.7 s, or one ti
 without subtitles plays the notes at the reference's times. When a pull request merges, the ready-to-play files on the `dist`
 branch are rebuilt automatically.
 
+## Listen codes (optional)
+
+A title can also have `listen.en.json`: codes that let a phone find where the film is by listening to the room
+(SPEC 6.8), so facts work beside Netflix, a disc or anything else. It holds codes only, never the film's words. Make
+it from the subtitles that came with **your own copy** (the disc, or your media server's copy), never from a subtitle
+site: `python tools/listen_codes.py tracks/movies/tt0085334 --subs your-copy.srt`. Your copy doesn't have to be the
+reference; the notes' lines fit it first.
+
 ## Changing the libraries or the spec
 
 The Python library in `sdk/python` is the reference. If a rule changes on purpose, update SPEC.md and the Python
