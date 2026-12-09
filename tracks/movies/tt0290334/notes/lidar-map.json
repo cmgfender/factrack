@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "lidar-map",
+  "start_ms": 4704742,
+  "duration_ms": 7100,
+  "anchor": {
+    "text": "All right, this is a topographic map of the dam.",
+    "cue_start_ms": 4704742,
+    "near": [
+      {
+        "text": "I'm a scientist, Sergeant Lyman.",
+        "cue_start_ms": 4690561
+      },
+      {
+        "text": "When I build a machine, I wanna make sure that it's working.",
+        "cue_start_ms": 4693356
+      },
+      {
+        "text": "This is the spillway.",
+        "cue_start_ms": 4707120
+      },
+      {
+        "text": "You see these density changes in the terrain?",
+        "cue_start_ms": 4709122
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The jet's hologram map was made by Frantic Films, who faked the look of a LIDAR laser scan in 3D Studio Max.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "CG Channel: Randal Shore on X2 pre-vis by Frantic Films (2003)",
+      "url": "https://www.cgchannel.com/2003/05/an-interview-with-randal-shore/",
+      "quote": "For the hologram map Frantic devised a system in 3d Studio Max to simulate LIDAR scans.",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
