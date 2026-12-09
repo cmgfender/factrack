@@ -999,6 +999,12 @@ contributors", links to the repository the notes came from and links to the lice
 notes **SHOULD** give it where it lists its sources or settings. A repository **MAY** use another license for its own notes and **MUST** say which in each
 title's `license`.
 
+The license covers only what a repository's contributors wrote. A note's dialogue lines (`anchor.text` and each
+`anchor.near[].text`) and its proof quotes (`sources[].quote`) are short quotations from other people's works: they
+stay their owners' and are **not** licensed by the repository, whatever `license` says. Apps **SHOULD** use them only
+to place notes (6) and to show proof, and **SHOULD NOT** collect or republish them on their own. A repository
+**SHOULD** say this in its license file and give rights holders a way to ask for removal.
+
 This document, the schemas, the vectors and the reference libraries are MIT licensed
 ([LICENSE-spec](LICENSE-spec)).
 

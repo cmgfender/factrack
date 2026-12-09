@@ -229,8 +229,10 @@ compete for the title's official master: strong proof first, then viewers' 👍/
 ## Licenses
 
 Notes are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): anyone can use them, including in apps,
-as long as they credit Factrack and share changes alike ([`tracks/LICENSE.md`](tracks/LICENSE.md)). The spec, schemas,
-libraries and tools are MIT.
+as long as they credit Factrack and share changes alike ([`tracks/LICENSE.md`](tracks/LICENSE.md)). The license
+covers what contributors wrote. It doesn't cover the short dialogue lines that place each note, or the quotes that
+prove it: those belong to their owners and aren't Factrack's to license. The spec, schemas, libraries and tools are
+MIT. Rights holders, see [`COPYRIGHT.md`](COPYRIGHT.md).
 
 Factrack is an independent project. It isn't affiliated with or endorsed by Plex, Jellyfin, Emby, IMDb, Apple or any
 studio or TV channel; their names are used only to say what Factrack works with.
