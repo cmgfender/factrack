@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "john-doe",
+  "start_ms": 314732,
+  "duration_ms": 9500,
+  "anchor": {
+    "text": "You take this.",
+    "cue_start_ms": 314732,
+    "near": [
+      {
+        "text": "It's safer with you than it is with me.",
+        "cue_start_ms": 315775
+      },
+      {
+        "text": "You get as far away from here as you can.",
+        "cue_start_ms": 318569
+      },
+      {
+        "text": "Do you hear me?",
+        "cue_start_ms": 321864
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "In development Poe Dameron was a placeholder called 'John Doe', imagined at times as a Jedi or a bounty hunter, possibly with a Wookiee sidekick.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Poe Dameron",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389808490",
+      "quote": "During development of The Force Awakens, the character that would become Poe Dameron was referred to as \"John Doe\" and was envisioned as a black man in his 30s or 40s.",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "name": "Wikipedia: Poe Dameron",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389808490",
+      "quote": "At various points he was imagined as a Jedi or a bounty hunter—possibly with a Wookiee sidekick",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

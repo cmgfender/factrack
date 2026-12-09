@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "rigid-body",
+  "start_ms": 355779,
+  "duration_ms": 9500,
+  "anchor": {
+    "text": "We lost the transmission, sir.",
+    "cue_start_ms": 355779,
+    "near": [
+      {
+        "text": "Uh-oh. Blast them.",
+        "cue_start_ms": 346449
+      },
+      {
+        "text": "What is going on down there?",
+        "cue_start_ms": 353843
+      },
+      {
+        "text": "Have you ever encountered a Jedi knight before, sir?",
+        "cue_start_ms": 362062
+      },
+      {
+        "text": "Well, no, but I don't... Seal off the bridge.",
+        "cue_start_ms": 365148
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "All those droid pieces clattering to the floor were too many to animate by hand, so the effects team had to build a new rigid body physics system.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+      "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+      "quote": "there were lots of shots of Jedi cutting through battle droids, so the pieces of the battle droid clatter down onto the ground and that’s hard to animate completely from scratch, and there were so many shots, that, all right, we can’t fake it through that. We need to have a rigid body dynamic system.",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

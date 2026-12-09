@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "siafu",
+  "start_ms": 5057844,
+  "duration_ms": 8000,
+  "anchor": {
+    "text": "Big damn ants! Go!",
+    "cue_start_ms": 5057844,
+    "near": [
+      {
+        "text": "Siafu. - What?",
+        "cue_start_ms": 5056426
+      },
+      {
+        "text": "Run to the river!",
+        "cue_start_ms": 5073193
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Wrong continent: siafu is a Swahili word for driver ants, which live mainly in central and east Africa, not South America.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Dorylus",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379439145",
+      "quote": "Dorylus, also known as driver ants, safari ants, or siafu, is a large genus of army ants found primarily in central and east Africa, although the range also extends to southern Africa and tropical Asia. The term siafu is a loanword from Swahili",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "tank-build",
+  "start_ms": 5072151,
+  "duration_ms": 12200,
+  "anchor": {
+    "text": "They've got a tank.",
+    "cue_start_ms": 5072151,
+    "near": [
+      {
+        "text": "I see Brody.",
+        "cue_start_ms": 5065227
+      },
+      {
+        "text": "He seems okay.",
+        "cue_start_ms": 5067646
+      },
+      {
+        "text": "Six-pound gun.",
+        "cue_start_ms": 5080242
+      },
+      {
+        "text": "What do you think you're doing there? Get down!",
+        "cue_start_ms": 5082161
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This tank is real, loosely based on the Mark VIII: steel over a 28-ton excavator frame, its tracks driven by hydraulic pumps each hooked to a Range Rover V8. It took four months to build.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Indiana Jones and the Last Crusade",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387402580",
+      "quote": "The tank was based on the Tank Mark VIII, which was 11 metres (36 ft) long and weighed 28 short tons (25 t). However, some liberties were taken with the design. Gibbs built the tank over the framework of a 28-short-ton (25 t) excavator and added 7-short-ton (6.4 t) tracks that were driven by two automatic hydraulic pumps, each connected to a Range Rover V8 engine.",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "name": "Wikipedia: Indiana Jones and the Last Crusade",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387402580",
+      "quote": "It took four months to build and was transported to Almería on a Short Belfast plane and then a low loader truck.",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
