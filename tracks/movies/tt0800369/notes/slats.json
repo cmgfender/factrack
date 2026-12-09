@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "slats",
+  "start_ms": 4700571,
+  "duration_ms": 9500,
+  "anchor": {
+    "text": "Destroy everything.",
+    "cue_start_ms": 4700571,
+    "near": [
+      {
+        "text": "Base to Team 2, we've got activity outside the town.",
+        "cue_start_ms": 4680843
+      },
+      {
+        "text": "Stay on your target.",
+        "cue_start_ms": 4683762
+      },
+      {
+        "text": "Ensure my brother does not return.",
+        "cue_start_ms": 4694231
+      },
+      {
+        "text": "Is there a Renaissance Fair in town?",
+        "cue_start_ms": 4722301
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This armor is made of a couple of hundred rigid metal slats. A custom rig nudged neighboring slats when it bent, so no gaps opened at the joints.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide: Realms, robots & rainbow bridges: crafting Thor (2011)",
+      "url": "https://www.fxguide.com/?p=23740",
+      "quote": "And he’s made up of rigid metal slats that encircle his body – a couple hundred of them.",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "name": "fxguide: Realms, robots & rainbow bridges: crafting Thor (2011)",
+      "url": "https://www.fxguide.com/?p=23740",
+      "quote": "So the rig would calculate the distance between the slats when they were bending, and then slightly move all the slats around it to average out the amount of motion",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

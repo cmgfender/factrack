@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "bathtub-water",
+  "start_ms": 1810240,
+  "duration_ms": 9300,
+  "anchor": {
+    "text": "I wonder... What is this?",
+    "cue_start_ms": 1810240,
+    "near": [
+      {
+        "text": "Scotty, what's up, man?",
+        "cue_start_ms": 1803560
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "While Ant-Man is tiny, this bathtub is digital: it was rebuilt in CG from photos, and the rushing water was a huge, fully raytraced simulation.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide: Ant-Man: Marvel's heist film (2015)",
+      "url": "https://www.fxguide.com/?p=59580",
+      "quote": "We had a CG bathtub recreated from the photography. And then we did a digital sim of the water which effectively gave us full control of rendering, lighting and compositing.",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "name": "fxguide: Ant-Man: Marvel's heist film (2015)",
+      "url": "https://www.fxguide.com/?p=59580",
+      "quote": "The water sim was massively detailed and pushed the limits of resolution we could simulate. It’s fully raytraced water refracting everything.”",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

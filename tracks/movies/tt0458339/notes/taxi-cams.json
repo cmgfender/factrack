@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "taxi-cams",
+  "start_ms": 2354180,
+  "duration_ms": 9200,
+  "anchor": {
+    "text": "What are you doing? Buddy, are you all right?",
+    "cue_start_ms": 2354180,
+    "near": [
+      {
+        "text": "Hey, this guy's been shot!",
+        "cue_start_ms": 2357016
+      },
+      {
+        "text": "I had him!",
+        "cue_start_ms": 2369896
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The flying taxi crash was caught by Canon 5D cameras hidden in small Pelican cases, painted to blend into the truck's and the taxi's bumpers.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "American Cinematographer (ASC): Captain America: An All-American Hero",
+      "url": "https://theasc.com/article/captain-america/",
+      "quote": "Taylor used a Canon EOS 5D Mark II to capture the moment of impact when the Nazi spy’s taxi is hit by a truck that sends it flying into the air.",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "name": "American Cinematographer (ASC): Captain America: An All-American Hero",
+      "url": "https://theasc.com/article/captain-america/",
+      "quote": "He hid two 5Ds with kit lenses in small Pelican cases that each had a hole cut into one side. The holes were sealed with clear Lexan polycarbonate, and the cases were painted to match the detailing on the front bumper of the truck and the back bumper of the taxi.",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "raft-water",
+  "start_ms": 4530640,
+  "duration_ms": 9300,
+  "anchor": {
+    "text": "Coming up on extraction pipe.",
+    "cue_start_ms": 4530640,
+    "near": [
+      {
+        "text": "All right, I see it.",
+        "cue_start_ms": 4532560
+      },
+      {
+        "text": "All right, come on, I gotta get up there. That's it. That's it, guys! Yes!",
+        "cue_start_ms": 4542120
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Real water at this scale looks dull, smooth because of surface tension. Luma added bubbles and particles under the surface to give it interest.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide: Ant-Man: Marvel's heist film (2015)",
+      "url": "https://www.fxguide.com/?p=59580",
+      "quote": "Because of the surface tension of water, you don’t get any detail, it looks smooth",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "name": "fxguide: Ant-Man: Marvel's heist film (2015)",
+      "url": "https://www.fxguide.com/?p=59580",
+      "quote": "So we added a lot of particles and bubbles underneath the surface that get refracted and a lot of textural information to add detail.”",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
