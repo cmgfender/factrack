@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "partman",
+  "start_ms": 5883587,
+  "duration_ms": 10100,
+  "anchor": {
+    "text": "Eric, hurry!",
+    "cue_start_ms": 5883587,
+    "near": [
+      {
+        "text": "Kill them.",
+        "cue_start_ms": 5866111
+      },
+      {
+        "text": "We're too late.",
+        "cue_start_ms": 5872158
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The shafts of light in Cerebro came from 'partman', custom particle software. Its developer assumes it disappeared when Cinesite's Hollywood office closed.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "befores & afters: It's Bamfing time! (2023)",
+      "url": "https://beforesandafters.com/2023/05/02/has-there-ever-quite-been-anything-as-cool-as-the-original-bamfing-effect-in-x2/",
+      "quote": "In addition, the shafts of light in cerebro were achieved by distributing particles on the surface of the globe, and instead of emitting particles, the partman shader emitted elongated tetrahedra that partman volume rendered.",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "name": "befores & afters: It's Bamfing time! (2023)",
+      "url": "https://beforesandafters.com/2023/05/02/has-there-ever-quite-been-anything-as-cool-as-the-original-bamfing-effect-in-x2/",
+      "quote": "Sadly, the Hollywood Cinesite office closed shortly after, and I assume the software disappeared with it.",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
