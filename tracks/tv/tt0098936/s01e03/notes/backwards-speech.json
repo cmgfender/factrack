@@ -1,0 +1,45 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "backwards-speech",
+  "start_ms": 2672419,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "But it is Laura Palmer.",
+    "cue_start_ms": 2672419,
+    "near": [
+      {
+        "text": "I will kill again.",
+        "cue_start_ms": 2538369
+      },
+      {
+        "text": "Are you Laura Palmer?",
+        "cue_start_ms": 2678467
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The actors spoke their lines phonetically reversed and acted their movements backwards. The recording was then run in reverse, with a little reverb added.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Zen, or the Skill to Catch a Killer",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387264481",
+      "quote": "This was achieved by recording the actors' line phonetically reversed, and playing this audio backwards.",
+      "retrieved": "2026-12-09"
+    },
+    {
+      "name": "Wikipedia: Zen, or the Skill to Catch a Killer",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387264481",
+      "quote": "The reversed audio was also altered with a slight reverb effect.",
+      "retrieved": "2026-12-09"
+    },
+    {
+      "name": "Wikipedia: Zen, or the Skill to Catch a Killer",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387264481",
+      "quote": "The actors were required to perform their movements backwards, as elements of the scene would be reversed entirely.",
+      "retrieved": "2026-12-09"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
