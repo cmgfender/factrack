@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "acoustics",
+  "start_ms": 6119736,
+  "duration_ms": 7700,
+  "anchor": {
+    "text": "Keep making noise till we find out where it's loudest.",
+    "cue_start_ms": 6119736,
+    "near": [
+      {
+        "text": "That's some echo.",
+        "cue_start_ms": 6117025
+      },
+      {
+        "text": "This is it.",
+        "cue_start_ms": 6148598
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Legend says the tyrant Dionysius I used the cave's acoustics to eavesdrop on prisoners' secrets. It is 23 meters high.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Ear of Dionysius",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379616191",
+      "quote": "According to legend, Dionysius used the cave as a prison for political dissidents, and by means of the perfect acoustics eavesdropped on the plans and secrets of his captives.",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "name": "Wikipedia: Ear of Dionysius",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379616191",
+      "quote": "It is 23 metres high and extends 65 metres back into the cliff.",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

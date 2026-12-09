@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "grievous-cough",
+  "start_ms": 3462408,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "You are a bold one.",
+    "cue_start_ms": 3462408,
+    "near": [
+      {
+        "text": "Hello there.",
+        "cue_start_ms": 3452899
+      },
+      {
+        "text": "General Kenobi.",
+        "cue_start_ms": 3457036
+      },
+      {
+        "text": "Kill him.",
+        "cue_start_ms": 3465044
+      },
+      {
+        "text": "Back away.",
+        "cue_start_ms": 3484297
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That hacking cough partly comes from Lucas himself, recorded while he had bronchitis.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: General Grievous",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387435127",
+      "quote": "Some of the audio effects for Grievous' cough in Revenge of the Sith were recorded by Lucas himself while he had bronchitis.",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
