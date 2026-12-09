@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "stan-bus",
+  "start_ms": 1140054,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Friday, evac anyone south of 43rd Street. Notify first responders.",
+    "cue_start_ms": 1140054,
+    "near": [
+      {
+        "text": "There's a spaceship!",
+        "cue_start_ms": 1113194
+      },
+      {
+        "text": "What's the matter with you kids? You never seen a spaceship before?",
+        "cue_start_ms": 1124830
+      },
+      {
+        "text": "Will do.",
+        "cue_start_ms": 1143641
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That unimpressed bus driver is Stan Lee, co-creator of the Avengers, driving the school bus.",
+  "category": "cast",
+  "sources": [
+    {
+      "name": "Wikipedia: Avengers: Infinity War",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389725583",
+      "quote": "Avengers co-creator Stan Lee makes a cameo appearance in the film as Parker's school bus driver",
+      "retrieved": "2026-12-08"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
