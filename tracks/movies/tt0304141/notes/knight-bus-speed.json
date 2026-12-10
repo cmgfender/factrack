@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "knight-bus-speed",
+  "start_ms": 629321,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Ernie, little old lady at 12 o'clock!",
+    "cue_start_ms": 629321,
+    "near": [
+      {
+        "text": "They don't see nothing, do they?",
+        "cue_start_ms": 623106
+      },
+      {
+        "text": "No, but if you jab them with a fork, they feel.",
+        "cue_start_ms": 625025
+      },
+      {
+        "text": "Ten, nine, eight...",
+        "cue_start_ms": 641124
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The bus looks like it's doing 100 mph, but it went about 30 while other cars crawled at 8. Even the pedestrians are stunt performers trained to walk very slowly.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Harry Potter and the Prisoner of Azkaban (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390303443",
+      "quote": "\"We drove the bus at about 30 miles per hour [48 km/h] and the other cars were going only about 8 [13]. It took weeks of planning with stunt drivers, and even the people you see on the street are stunt men and women, who were trained to walk incredibly slow just to make the bus look faster.\"",
+      "retrieved": "2026-12-09"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

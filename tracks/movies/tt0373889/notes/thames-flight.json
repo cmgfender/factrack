@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "thames-flight",
+  "start_ms": 543595,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "You haven't been. Not yet. Kingsley, you take point.",
+    "cue_start_ms": 543595,
+    "near": [
+      {
+        "text": "- What are you doing here? - Rescuing you, of course.",
+        "cue_start_ms": 534794
+      },
+      {
+        "text": "But where are we going? The letter said I've been expelled.",
+        "cue_start_ms": 540717
+      },
+      {
+        "text": "But the letter said...",
+        "cue_start_ms": 546181
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Order's flight to Grimmauld Place follows the real River Thames, past landmarks like the London Eye, Big Ben and HMS Belfast.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+      "quote": "One of the locations in England is the River Thames, used for the flight of the Order of the Phoenix to Number Twelve",
+      "retrieved": "2026-12-09"
+    },
+    {
+      "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+      "quote": "This sequence also includes such landmarks as the London Eye, Canary Wharf, Big Ben, Buckingham Palace, and HMS Belfast.",
+      "retrieved": "2026-12-09"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
