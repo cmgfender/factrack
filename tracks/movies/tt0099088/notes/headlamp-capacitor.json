@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "headlamp-capacitor",
+  "start_ms": 6561472,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Marty, it runs on steam!",
+    "cue_start_ms": 6561472,
+    "near": [
+      {
+        "text": "Doc! Doc!",
+        "cue_start_ms": 6559178
+      },
+      {
+        "text": "Meet the family. Clara, you know.",
+        "cue_start_ms": 6569605
+      },
+      {
+        "text": "- Hi, Marty! - Ma'am!",
+        "cue_start_ms": 6573192
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Look at the time train's chimney headlamp: it holds a flux capacitor like the DeLorean's.",
+  "category": "easter-egg",
+  "sources": [
+    {
+      "name": "Wikipedia: DeLorean time machine",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385369357",
+      "quote": "A similar flux capacitor is also seen in the chimney headlamp of Doc's second time machine, the Time Machine Locomotive, at the end of Back to the Future Part III.",
+      "retrieved": "2026-12-09"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
