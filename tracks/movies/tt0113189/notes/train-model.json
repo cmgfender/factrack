@@ -1,0 +1,29 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "train-model",
+  "start_ms": 5300000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- Full speed! - Shto?",
+    "cue_start_ms": 5266428,
+    "near": [
+      {
+        "text": "You first.",
+        "cue_start_ms": 5338875
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The train ploughing into the tank is a model shot, not a real crash.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: GoldenEye",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390191746",
+      "quote": "Among the model effects are most external shots of Severnaya, the scene where Janus' train crashes into the tank",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
