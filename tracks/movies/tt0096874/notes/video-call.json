@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "video-call",
+  "start_ms": 2058139,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Hey, the big m. How's it hanging, mcfly?",
+    "cue_start_ms": 2058139,
+    "near": [
+      {
+        "text": "All right. Well, I'll take that in the den. Excuse me.",
+        "cue_start_ms": 2049464
+      },
+      {
+        "text": "Hello. I'm in here, please.",
+        "cue_start_ms": 2054386
+      },
+      {
+        "text": "Hey, needles.",
+        "cue_start_ms": 2063186
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Some guesses landed: video calls, wall-mounted flat-screen TVs showing several channels, smart homes and hands-free games all show up in this house.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Back to the Future Part II",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388626945",
+      "quote": "widescreen flat-panel television sets mounted on walls with multiple channel viewing; smart home technology; video chat systems; hands-free video games",
+      "retrieved": "2026-12-09"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
