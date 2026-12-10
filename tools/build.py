@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from factrack_compile import LEVELS, SETS, compile_track, languages, load_bundle, published, read_ratings  # noqa: E402
+from factrack_compile import LEVELS, SETS, compile_track, languages, load_bundle, published, ranked, read_ratings  # noqa: E402
 
 
 def write(path: Path, obj) -> None:
@@ -40,9 +40,9 @@ def text_in(note: dict, lang: str) -> str | None:
 
 
 def highlights(bundle: dict) -> dict:
-    """SPEC 9.4 for one published bundle: language -> {"kinds", "top"} from its ranked master."""
-    by_id = {n["id"]: n for n in bundle["notes"]}
-    master = [by_id[i] for i in bundle["official"] if i in by_id]
+    """SPEC 9.4 for one published bundle: language -> {"kinds", "top"} from its ranked master, or, for a title
+    nobody has ranked yet, from all its notes in the order the official set then plays them (SPEC 5)."""
+    master = ranked(bundle, "official") or ranked(bundle, "all")
     out = {}
     for lang in languages(bundle):
         usable = [n for n in master if text_in(n, lang)]

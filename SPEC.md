@@ -801,7 +801,9 @@ without downloading every bundle. It is built from the published bundles, never 
 }
 ```
 
-For each title and each language its master (3.9, in ranked order) has words in, a note's own or a translation:
+For each title and each language its master (3.9, in ranked order) has words in, a note's own or a translation. A title
+whose master names no usable note uses all its usable notes instead, in the order the official set then shows them
+(5), so every title an app can play facts for can be found by them:
 
 - `kinds` counts the master's notes with words in that language by `category` (a missing category counts as `other`).
 - `top` is the first notes of the master, in rank order, that aren't marked `spoiler`: at most 3. `text` is the note's
