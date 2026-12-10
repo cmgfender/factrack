@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "phone-box",
+  "start_ms": 1096774,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I've never used the visitors' entrance before. Should be fun.",
+    "cue_start_ms": 1096774,
+    "near": [
+      {
+        "text": "Ingenious, these Muggles.",
+        "cue_start_ms": 1073667
+      },
+      {
+        "text": "Here we are.",
+        "cue_start_ms": 1093145
+      },
+      {
+        "text": "Right. Good. I'll just get my Muggle money.",
+        "cue_start_ms": 1101946
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The visitors' entrance is a real red phone box near Scotland Yard.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+      "quote": "A red telephone booth near Scotland Yard was used as Harry and Arthur Weasley enter the Ministry",
+      "retrieved": "2026-12-09"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
