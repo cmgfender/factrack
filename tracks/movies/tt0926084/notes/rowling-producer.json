@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "rowling-producer",
+  "start_ms": 123842,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Ron, tell your father supper's nearly ready.",
+    "cue_start_ms": 123842,
+    "near": [
+      {
+        "text": "Is this in Australia?",
+        "cue_start_ms": 133218
+      },
+      {
+        "text": "Looks wonderful, doesn't it?",
+        "cue_start_ms": 135120
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "J.K. Rowling turned down a producer credit on Goblet of Fire, but took one on the two Deathly Hallows films.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Harry Potter (film series)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390303290",
+      "quote": "J. K. Rowling, author of the series, was asked to become a producer on Goblet of Fire but declined. She subsequently accepted the role on the two-part Deathly Hallows.",
+      "retrieved": "2026-12-09"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
