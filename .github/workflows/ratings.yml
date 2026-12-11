@@ -12,11 +12,10 @@ on:
 permissions:
   contents: write
   issues: write
-concurrency:
-  group: publish-dist  # shares the dist branch with "Check and publish": one writer at a time
-  cancel-in-progress: false
 jobs:
-  ratings:
+  # The slow part (one issue per title, a comment per note) runs outside the dist lock, so a publish of new facts
+  # never waits behind it.
+  issues:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
@@ -27,6 +26,19 @@ jobs:
         with: { python-version: "3.12" }
       - name: Keep the issues and comments in step with the notes
         run: python tools/ratings.py sync
+  ratings:
+    needs: issues
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: publish-dist  # shares the dist branch with "Check and publish": one writer at a time
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
       - name: Publish the counts to the dist branch
         run: |
           git fetch -q origin dist || { echo "No dist branch yet: the next publish adds the counts."; exit 0; }

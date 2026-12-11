@@ -136,7 +136,6 @@ jobs:
       cancel-in-progress: false
     permissions:
       contents: write
-      issues: read  # the community's 👍/👎 counts (tools/ratings.py read)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -152,9 +151,10 @@ jobs:
           git fetch -q --depth=1 "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" dist \
             || echo "No dist branch yet."
       - run: python tools/build.py /tmp/dist
-      - name: Add the community's ratings (a hint for apps; never stops a publish)
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # Freshness first: new facts go out now with the ratings already published. Reading every title's 👍/👎 counts
+      # from GitHub took about 4 of this job's 6 minutes; the Ratings workflow (started by the same push) refreshes
+      # the counts right after, and ranks and grades again with them.
+      - name: Keep the community's ratings already published
         run: |
           cd /tmp/dist
           if git rev-parse -q --verify FETCH_HEAD > /dev/null; then
@@ -163,8 +163,6 @@ jobs:
               [ -f "$(dirname "$f")/bundle.json" ] || rm -f "$f"  # the title is gone
             done
           fi
-          cd "$GITHUB_WORKSPACE"
-          python tools/ratings.py read /tmp/dist || echo "Kept the ratings published before."
       - name: Rank each master with the votes (SPEC 3.9)
         run: python tools/build.py /tmp/dist
       - name: Grade every title (quality tiers, SPEC 3.8)
