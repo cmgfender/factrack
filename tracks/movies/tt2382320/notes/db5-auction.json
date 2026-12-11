@@ -1,0 +1,29 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "db5-auction",
+  "start_ms": 1288454,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Say something, James!",
+    "cue_start_ms": 1288454,
+    "near": [
+      {
+        "text": "Do something. James!",
+        "cue_start_ms": 1285451
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The DB5 used in this chase sold for £2.92 million at a 2022 charity auction.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Aston Martin DB5",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386567544",
+      "quote": "The DB5 seen in a high-speed chase at the start of the film was sold for £2.92 million at a charity auction in London in 2022.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
