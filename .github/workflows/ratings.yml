@@ -30,28 +30,44 @@ jobs:
     needs: issues
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    concurrency:
-      group: publish-dist  # shares the dist branch with "Check and publish": one writer at a time
-      cancel-in-progress: false
+    # Not in the "publish-dist" concurrency group: GitHub cancels a job waiting in a group when another one joins,
+    # so a Ratings run could cancel a waiting publish of new facts. It pushes without force instead, and starts again
+    # from the newest dist when a publish got there first.
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }  # the commit dist was built from, which may be newer than the one that started this
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Publish the counts to the dist branch
         run: |
-          git fetch -q origin dist || { echo "No dist branch yet: the next publish adds the counts."; exit 0; }
-          git worktree add -q /tmp/dist FETCH_HEAD
-          python tools/ratings.py read /tmp/dist
-          # Votes rank each master (SPEC 3.9): build the files apps play again with the new counts.
-          python tools/build.py /tmp/dist
-          # Votes are part of Platinum (SPEC 3.8): grade again with the new counts.
-          python tools/quality.py /tmp/dist
-          cd /tmp/dist
-          git add -A
-          if git diff --cached --quiet; then echo "No change in the counts."; exit 0; fi
-          git config user.name "factrack-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -qm "Ratings from ${GITHUB_SHA}"
-          git push -q origin HEAD:dist
+          git config --global user.name "factrack-bot"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3 4 5; do
+            git fetch -q origin main dist || { echo "No dist branch yet: the next publish adds the counts."; exit 0; }
+            # Build from the very commit dist was built from: building from the push that started this run (or
+            # anything older) would put back notes a newer publish changed or removed.
+            src=$(git log -1 --format=%s origin/dist | grep -oE '[0-9a-f]{40}$' || true)
+            if [ -z "$src" ] || ! git cat-file -e "$src^{commit}" 2>/dev/null; then
+              echo "Can't tell which commit dist was built from: leaving it alone."; exit 0
+            fi
+            git checkout -q --detach "$src"
+            rm -rf /tmp/dist; git worktree prune
+            git worktree add -q /tmp/dist origin/dist
+            python tools/ratings.py read /tmp/dist
+            # Votes rank each master (SPEC 3.9): build the files apps play again with the new counts.
+            python tools/build.py /tmp/dist
+            # Votes are part of Platinum (SPEC 3.8): grade again with the new counts.
+            python tools/quality.py /tmp/dist
+            cd /tmp/dist
+            git add -A
+            if git diff --cached --quiet; then echo "No change in the counts."; exit 0; fi
+            git commit -qm "Ratings from ${src}"
+            # Never forced: if a publish replaced dist meanwhile, this is refused and the counts go on top of it.
+            if git push -q origin HEAD:dist; then exit 0; fi
+            cd "$GITHUB_WORKSPACE"
+            echo "dist moved while the counts were read (attempt ${try}): again from the new dist."
+            sleep $((try * 20))
+          done
+          echo "dist kept moving: the next run publishes the counts."
