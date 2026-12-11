@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "cistern-justinian",
+  "start_ms": 2088041,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "The Emperor Constantine built it as a reservoir... 1,600 years ago.",
+    "cue_start_ms": 2088041,
+    "near": [
+      {
+        "text": "Quite a place you've got here.",
+        "cue_start_ms": 2085872
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Kerim's history is off. The Basilica Cistern was built in the 6th century under Emperor Justinian I, not Constantine.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Basilica Cistern",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1365846547",
+      "quote": "was built in the 6th century during the reign of Byzantine emperor Justinian I",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Basilica Cistern",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1365846547",
+      "quote": "The Basilica Cistern, or Cisterna Basilica",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

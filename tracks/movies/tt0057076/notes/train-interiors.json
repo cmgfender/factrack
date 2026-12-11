@@ -1,0 +1,29 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "train-interiors",
+  "start_ms": 4126101,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "We'll drink to that in London.",
+    "cue_start_ms": 4126101,
+    "near": [
+      {
+        "text": "The plane is chartered to Athens. You'll be in London tomorrow.",
+        "cue_start_ms": 4122597
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Orient Express interiors were built at Pinewood, with only some footage of the real train.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: From Russia with Love (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+      "quote": "the interior scenes of the Orient Express were filmed at Pinewood Studios with some footage of the train",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
