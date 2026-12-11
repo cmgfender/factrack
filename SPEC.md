@@ -364,7 +364,7 @@ least 4.
 | Bronze | The title has notes in L |
 | Silver | Checked notes cover at least 80% of the stretches of 10 minutes |
 | Gold | Silver; the span is a reference runtime; the master isn't empty, covers 80% of the stretches of 5 minutes and has no gap longer than 15 minutes; every master note has strong proof; no two master notes say the same fact |
-| Platinum | Gold; every note in L is checked; the checked notes that aren't spoilers cover 80% of the stretches of 3 minutes, with no gap longer than 8 minutes; at least `max(5, round(talk / 150000))` checked notes, `talk` being the span less its quiet time (one per 2.5 minutes, and at least 5); the timing check holds and its `runtime_ms` is within 2% of the span; the sign-off for L matches the master fingerprint; no note in L has at least 3 down votes and more down than up; at least 10 people rated the title and at least 80% of them liked it (Appendix C) |
+| Platinum | Gold; every note in L is checked; the checked notes that aren't spoilers cover 80% of the stretches of 3 minutes, with no gap longer than 8 minutes; at least `max(5, round(talk / 150000))` checked notes, `talk` being the span less its quiet time (one per 2.5 minutes, and at least 5); the timing check holds and its `runtime_ms` is within 2% of the span; the sign-off for L matches the master fingerprint; no master note has at least 3 down votes and more down than up, counting the votes that rank the master (3.9: `counted` when the file has it, else `notes`); at least 10 people rated the title and at least 80% of them liked it (Appendix C) |
 
 `factrack_client.quality(bundle, lang, ratings)` is the reference. Its result, `{"tier", "next"}`, also lists what
 stands between the tier and the next, each as `{"need": code, ...}`, so apps can say what's missing: `notes`,
@@ -374,7 +374,8 @@ stands between the tier and the next, each as `{"need": code, ...}`, so apps can
 *(informative)* Why it is built this way: coverage instead of a count, so piling notes into one scene never helps;
 only checked notes count, so adding notes never lowers a tier; spoilers count except for Platinum, because players
 hide them by default; silent stretches excuse a gap only when real subtitles showed them; votes can only move a title
-between Gold and Platinum, and count people rather than clicks. The tests in `tests/test_quality.py` hold these
+between Gold and Platinum, and count people rather than clicks. A note the votes took out of the master no longer holds a
+title back, so nobody has to delete a fact by hand for a title to reach Platinum. The tests in `tests/test_quality.py` hold these
 properties on random titles. What no rule can judge, whether a fact is worth showing, is the reviewer's sign-off.
 
 **Showing it.** A Player **SHOULD** show a title's tier where a viewer browses or chooses notes, as a small mark with

@@ -327,6 +327,9 @@ def _needs_people(title: dict, notes: list[dict], data: dict) -> bool:
     meets every Platinum condition in some language except how many people rated it and liked it."""
     import factrack_client as fk
     bundle = dict(title, notes=notes)
+    # Graded as published (SPEC 3.9): the master ranked with these votes, as tools/quality.py grades it. title.json's
+    # own order is often empty, and grading that never found a title one step from Platinum.
+    bundle["official"] = fk.rank(bundle, data)["master"]
     for lang in fk.languages(bundle):
         q = fk.quality(bundle, lang, data)
         if q["tier"] == "gold" and {x["need"] for x in q["next"]} <= {"people", "liked"}:

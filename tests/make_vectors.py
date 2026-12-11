@@ -643,6 +643,14 @@ def quality_cases():
     case("a note voted down 5 to 1", _qtitle(_every(2, 60), kit=True), dict(LIKED, notes={"n3": {"up": 1, "down": 5}}))
     case("2 down votes only", _qtitle(_every(2, 60), kit=True), dict(LIKED, notes={"n3": {"up": 0, "down": 2}}))
     case("down votes on a removed note", _qtitle(_every(2, 60), kit=True), dict(LIKED, notes={"gone": {"up": 0, "down": 9}}))
+    case("raw down votes the ranking doesn't count", _qtitle(_every(2, 60), kit=True),
+         dict(LIKED, notes={"n3": {"up": 0, "down": 6}}, counted={"n3": {"up": 1, "down": 1}}, voters=4))
+    case("counted down votes on a master note", _qtitle(_every(2, 60), kit=True),
+         dict(LIKED, notes={"n3": {"up": 1, "down": 2}}, counted={"n3": {"up": 1, "down": 4}}, voters=5))
+    off = _qtitle(_every(2, 60), kit=True)
+    off["official"] = [i for i in off["official"] if i != "n3"]  # voted off: published without it (3.9)
+    off["checks"]["signoff"]["en"]["notes"] = fk.master_fingerprint(off, "en")  # signed off as published
+    case("down votes on a note voted off the master", off, dict(LIKED, notes={"n3": {"up": 0, "down": 9}}))
     case("master changed after the sign-off", master_cut(_qtitle(_every(2, 60), kit=True), 59))
     case("nobody has rated it", _qtitle(_every(2, 60), kit=True), None)
     case("9 people rated it", _qtitle(_every(2, 60), kit=True), {"people": {"up": 9, "down": 0}})

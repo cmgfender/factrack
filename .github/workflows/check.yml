@@ -144,37 +144,50 @@ jobs:
       # first means only the files that changed are uploaded (not every title again on every merge), the ratings
       # already published stay when GitHub won't give the counts this time, and a merge that changes no published
       # file publishes nothing.
-      - name: Start from what is published now
-        run: |
-          git init -q -b dist /tmp/dist
-          cd /tmp/dist
-          git fetch -q --depth=1 "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" dist \
-            || echo "No dist branch yet."
-      - run: python tools/build.py /tmp/dist
+      #
       # Freshness first: new facts go out now with the ratings already published. Reading every title's 👍/👎 counts
       # from GitHub took about 4 of this job's 6 minutes; the Ratings workflow (started by the same push) refreshes
       # the counts right after, and ranks and grades again with them.
-      - name: Keep the community's ratings already published
+      #
+      # The Ratings workflow isn't in this job's concurrency group (it would cancel a waiting publish), so it can push
+      # its counts to dist while this job builds. The push below only replaces the dist it started from; if dist
+      # moved, it starts again from the new one, so counts pushed meanwhile are never wiped.
+      - name: Build and push to dist
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cd /tmp/dist
-          if git rev-parse -q --verify FETCH_HEAD > /dev/null; then
-            git checkout -q FETCH_HEAD -- ':(glob)**/ratings.json' 2> /dev/null || true
-            find . -name ratings.json -not -path './.git/*' | while read -r f; do
-              [ -f "$(dirname "$f")/bundle.json" ] || rm -f "$f"  # the title is gone
-            done
-          fi
-      - name: Rank each master with the votes (SPEC 3.9)
-        run: python tools/build.py /tmp/dist
-      - name: Grade every title (quality tiers, SPEC 3.8)
-        run: python tools/quality.py /tmp/dist
-      - name: Push to dist
-        run: |
-          cd /tmp/dist
-          git config user.name "factrack-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if git rev-parse -q --verify FETCH_HEAD > /dev/null && [ "$(git write-tree)" = "$(git rev-parse 'FETCH_HEAD^{tree}')" ]; then
-            echo "Nothing published changed."; exit 0
-          fi
-          git commit -qm "Build from ${GITHUB_SHA}"
-          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" dist
+          remote="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for try in 1 2 3 4 5; do
+            rm -rf /tmp/dist
+            git init -q -b dist /tmp/dist
+            cd /tmp/dist
+            git config user.name "factrack-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            had=""
+            if git fetch -q --depth=1 "$remote" dist; then had=$(git rev-parse FETCH_HEAD); else echo "No dist branch yet."; fi
+            cd "$GITHUB_WORKSPACE"
+            python tools/build.py /tmp/dist
+            cd /tmp/dist
+            # Keep the community's ratings already published
+            if [ -n "$had" ]; then
+              git checkout -q "$had" -- ':(glob)**/ratings.json' 2> /dev/null || true
+              find . -name ratings.json -not -path './.git/*' | while read -r f; do
+                [ -f "$(dirname "$f")/bundle.json" ] || rm -f "$f"  # the title is gone
+              done
+            fi
+            cd "$GITHUB_WORKSPACE"
+            python tools/build.py /tmp/dist    # rank each master with the votes (SPEC 3.9)
+            python tools/quality.py /tmp/dist  # grade every title (quality tiers, SPEC 3.8)
+            cd /tmp/dist
+            git add -A
+            if [ -n "$had" ] && [ "$(git write-tree)" = "$(git rev-parse "${had}^{tree}")" ]; then
+              echo "Nothing published changed."; exit 0
+            fi
+            git commit -qm "Build from ${GITHUB_SHA}"
+            if git push -q --force-with-lease="refs/heads/dist:${had}" "$remote" HEAD:refs/heads/dist; then exit 0; fi
+            cd "$GITHUB_WORKSPACE"
+            echo "dist moved while this was built (attempt ${try}): again from the new dist."
+            sleep $((try * 5))
+          done
+          echo "::error::dist kept moving: publish again (re-run this job)."
+          exit 1

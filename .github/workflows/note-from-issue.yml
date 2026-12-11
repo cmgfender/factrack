@@ -43,6 +43,11 @@ jobs:
       - name: Start this workflow again for each issue that needs it
         run: |
           git fetch -q origin '+refs/heads/note/*:refs/remotes/origin/note/*' || true
+          # Only issues whose bot pull request is still open: a merged or closed one's branch stays behind, and
+          # making it again on every merge posted the same comment on the issue each time.
+          open_prs=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?state=open&per_page=100" --paginate \
+            --jq '.[] | .head.ref | select(startswith("note/issue-")) | ltrimstr("note/issue-")') || exit 0
+          export FACTRACK_OPEN_PRS="$(echo $open_prs)"
           n=0
           for issue in $(python tools/issue_to_note.py --stale); do
             n=$((n + 1))
@@ -96,12 +101,19 @@ jobs:
       - name: Tell the contributor what to fix
         if: steps.issue.outputs.go == 'true' && steps.note.outputs.ok != 'true'
         run: |
+          pr=""
+          if [ "$AGAIN" = "true" ]; then
+            pr=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?head=${GITHUB_REPOSITORY_OWNER}:note/issue-${ISSUE}&state=open" --jq '.[0].number // empty')
+          fi
+          export OPEN_PR="$pr"
           python - <<'PY'
           import json, os
           r = json.load(open("/tmp/result.json"))
           problems = "\n".join(f"- {p}" for p in r.get("problems", []))
           if r.get("waiting"):
               body = "Thanks! " + r["problems"][0]
+          elif os.environ.get("AGAIN") == "true" and not os.environ.get("OPEN_PR"):
+              body = ""  # made again with no pull request open: the contributor was told already
           elif os.environ.get("AGAIN") == "true":
               body = ("Other notes for this title were merged after you sent this, so I checked yours against them "
                       "and closed the pull request I had made:\n\n" + problems
@@ -109,13 +121,13 @@ jobs:
           else:
               body = ("Thanks! A couple of things to fix before this can become a note (edit the issue and I'll "
                       "check again):\n\n" + problems)
-          body += "\n\n---\n_Checked automatically by the Factrack bot._"
+          if body:
+              body += "\n\n---\n_Checked automatically by the Factrack bot._"
           open("/tmp/comment.md", "w").write(body)
           PY
-          gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}/comments" -F body=@/tmp/comment.md
+          if [ -s /tmp/comment.md ]; then gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}/comments" -F body=@/tmp/comment.md; fi
           if [ "$AGAIN" = "true" ]; then
             # Its pull request holds notes that no longer pass (the same facts are in now): don't leave it mergeable.
-            pr=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?head=${GITHUB_REPOSITORY_OWNER}:note/issue-${ISSUE}&state=open" --jq '.[0].number')
             if [ -n "$pr" ]; then gh api -X PATCH "repos/${GITHUB_REPOSITORY}/pulls/${pr}" -f state=closed --jq .state || true; fi
           fi
       - name: Open or update the pull request

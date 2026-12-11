@@ -24,7 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import auto_place  # noqa: E402
-from factrack_compile import languages, load_bundle  # noqa: E402
+from factrack_compile import languages, load_bundle, published  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
 import factrack_client as fk  # noqa: E402
@@ -73,7 +73,9 @@ def waiting(root: Path, skip: set[str]) -> list[Path]:
         rel = d.relative_to(root / "tracks").as_posix()
         if rel in skip:
             continue
-        b = load_bundle(d)
+        # Graded as published (SPEC 3.9): the ranked master, not title.json's hand order, which many titles leave
+        # empty. Grading the hand order called those titles master-less, so they were never checked.
+        b = published(load_bundle(d))
         for lang in languages(b):
             q = fk.quality(b, lang)
             needs = {x["need"] for x in q["next"]}
