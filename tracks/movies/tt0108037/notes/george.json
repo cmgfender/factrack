@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "george",
+  "start_ms": 5539659,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "George? I sure did. And he knew me.",
+    "cue_start_ms": 5539659,
+    "near": [
+      {
+        "text": "You knew Babe Ruth?",
+        "cue_start_ms": 5537406
+      },
+      {
+        "text": "He was almost as great a hitter as I was.",
+        "cue_start_ms": 5544038
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Babe Ruth's real name was George Herman Ruth. He broke in as a star left-handed pitcher for the Red Sox before the Yankees made him a slugger.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Babe Ruth",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390775388",
+      "quote": "George Herman \"Babe\" Ruth (February 6, 1895 – August 16, 1948) was an American professional baseball player",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Babe Ruth",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390775388",
+      "quote": "he began his MLB career as a star left-handed pitcher for the Boston Red Sox, but achieved his greatest fame as a slugging outfielder for the New York Yankees.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
