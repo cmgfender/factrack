@@ -9,6 +9,7 @@ The issue body is untrusted text: it is only parsed as data and written into JSO
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -329,15 +330,18 @@ def _title_dir(path: str) -> str | None:
     return "/".join(parts[:-1]) if parts[-1] == "title.json" else None
 
 
-def stale(main_ref: str = "origin/main", refs: str = "refs/remotes/origin/note/issue-") -> list[int]:
+def stale(main_ref: str = "origin/main", refs: str = "refs/remotes/origin/note/issue-",
+          open_prs: set[int] | None = None) -> list[int]:
     """The issues whose pull request was made before main last changed their title. Two people sending the first
     notes for the same title each start its title.json, so the second pull request can't merge; and a note that
     says what a just-merged one says was only compared with main as it was then. Making those pull requests again
-    from the issue fixes both. A branch a maintainer has added commits to is left alone."""
+    from the issue fixes both. A branch a maintainer has added commits to is left alone, and so is one whose pull
+    request is no longer open (`open_prs`: the issue numbers whose pull request is): its branch stays behind after a
+    merge or close, and making it again on every merge told the contributor the same thing each time."""
     out = []
     for ref in _git("for-each-ref", "--format=%(refname)", refs + "*").split():
         number = ref[len(refs):]
-        if not number.isdigit():
+        if not number.isdigit() or (open_prs is not None and int(number) not in open_prs):
             continue
         try:
             base = _git("merge-base", main_ref, ref).strip()
@@ -353,12 +357,13 @@ def stale(main_ref: str = "origin/main", refs: str = "refs/remotes/origin/note/i
 
 def main(event_path: str) -> int:
     if event_path == "--stale":
-        print(" ".join(map(str, stale())))
+        # FACTRACK_OPEN_PRS: issue numbers whose bot pull request is open (the workflow asks GitHub). Unset: all.
+        got = os.environ.get("FACTRACK_OPEN_PRS")
+        print(" ".join(map(str, stale(open_prs=None if got is None else {int(x) for x in got.split() if x.isdigit()}))))
         return 0
     event = json.loads(Path(event_path).read_text(encoding="utf-8"))
     issue = event["issue"]
     f = parse_form(issue.get("body") or "")
-    import os
     waiting = [int(n) for n in os.environ.get("FACTRACK_OPEN_ISSUES", "").split() if n.isdigit()]
     wait = over_limit(issue, waiting) if isinstance(issue.get("number"), int) else None
     if wait:

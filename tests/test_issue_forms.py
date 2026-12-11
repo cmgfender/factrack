@@ -242,6 +242,10 @@ def test_two_people_starting_the_same_title_dont_block_each_other(repo):
     assert git("merge", "--no-commit", "--no-ff", "note/issue-102", check=False).returncode != 0  # the problem
     git("merge", "--abort")
     assert stale() == [102]  # bob's title changed under him; carol's (another film) didn't
+    # Only issues whose pull request is still open: a closed or merged one's branch stays, and making it again on
+    # every merge posted the same comment each time (issue #78 got 50).
+    assert issue_to_note.stale("main", "refs/heads/note/issue-", open_prs={101, 103}) == []
+    assert issue_to_note.stale("main", "refs/heads/note/issue-", open_prs={102}) == [102]
 
     r = pr(102, "bob", bob)  # what the workflow does for each: make it again from main
     assert r["ok"] and r["count"] == 1 and "under three weeks" in r["skipped"][0], r

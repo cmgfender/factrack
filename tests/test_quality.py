@@ -100,3 +100,26 @@ def test_repository_files(tmp_path):
             assert e.get("quality", {}).get(lang) == res["tier"]
         for need in (x for res in q.values() for x in res["next"]):
             assert qtool.explain(need) and qtool.explain(need) != need["need"]
+
+
+def test_bots_grade_the_published_master(tmp_path, monkeypatch):
+    """Check timing and the Ratings people count grade a title as published (SPEC 3.9), not by title.json's hand
+    order: a title whose maintainers never wrote an order still has a ranked master, and can reach Platinum."""
+    import check_timing
+    import ratings
+    b = mv._qtitle(mv._every(2, 60), kit=False, master=False)  # no hand order at all
+    d = tmp_path / "tracks" / "movies" / "tt0000001"
+    (d / "notes").mkdir(parents=True)
+    title = {k: v for k, v in b.items() if k not in ("notes", "format")}
+    (d / "title.json").write_text(json.dumps(title), encoding="utf-8")
+    for n in b["notes"]:
+        (d / "notes" / f"{n['id']}.json").write_text(json.dumps(dict(n, format="factrack-note/0.2")), encoding="utf-8")
+    assert check_timing.waiting(tmp_path, set()) == [d]
+    # Everything but the people: the bot counts them for this title.
+    published = dict(b, official=fk.rank(b)["master"])
+    published["checks"] = {"timing": {"checked": "2026-12-04", "runtime_ms": 120 * mv.M, "quiet": [],
+                                      "notes": {n["id"]: n["start_ms"] for n in b["notes"]}},
+                           "signoff": {"en": {"by": "r", "checked": "2026-12-04",
+                                              "notes": fk.master_fingerprint(published, "en")}}}
+    t = {k: v for k, v in published.items() if k not in ("notes", "format", "official")}
+    assert ratings._needs_people(t, b["notes"], {"notes": {}})

@@ -44,13 +44,19 @@ jobs:
         run: |
           git config --global user.name "factrack-bot"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for try in 1 2 3 4 5; do
+          waited=0; try=1
+          while [ "$try" -le 5 ]; do
             git fetch -q origin main dist || { echo "No dist branch yet: the next publish adds the counts."; exit 0; }
             # Build from the very commit dist was built from: building from the push that started this run (or
             # anything older) would put back notes a newer publish changed or removed.
             src=$(git log -1 --format=%s origin/dist | grep -oE '[0-9a-f]{40}$' || true)
             if [ -z "$src" ] || ! git cat-file -e "$src^{commit}" 2>/dev/null; then
               echo "Can't tell which commit dist was built from: leaving it alone."; exit 0
+            fi
+            # Started by new notes: wait (up to 15 minutes) for their publish, so they get their "Rate this note"
+            # links now, not at the next run. A push that changes no published file never moves dist: go on then.
+            if [ "$GITHUB_EVENT_NAME" = "push" ] && [ "$waited" -lt 30 ] && ! git merge-base --is-ancestor "$GITHUB_SHA" "$src"; then
+              waited=$((waited + 1)); echo "Waiting for the publish of ${GITHUB_SHA}..."; sleep 30; continue
             fi
             git checkout -q --detach "$src"
             rm -rf /tmp/dist; git worktree prune
@@ -68,6 +74,6 @@ jobs:
             if git push -q origin HEAD:dist; then exit 0; fi
             cd "$GITHUB_WORKSPACE"
             echo "dist moved while the counts were read (attempt ${try}): again from the new dist."
-            sleep $((try * 20))
+            sleep $((try * 20)); try=$((try + 1))
           done
           echo "dist kept moving: the next run publishes the counts."
