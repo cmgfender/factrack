@@ -1,0 +1,45 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "medfield-closed",
+  "start_ms": 5788824,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "No, thanks. I quit.",
+    "cue_start_ms": 5788824,
+    "near": [
+      {
+        "text": "Cigarette?",
+        "cue_start_ms": 5785613
+      },
+      {
+        "text": "- So you're taking the ferry? - Yes, absolutely.",
+        "cue_start_ms": 5791702
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Medfield State Hospital closed in April 2003. Its grounds have since been restored and opened to the public.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Shutter Island (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+      "quote": "The old Medfield State Hospital in Medfield, Massachusetts, was another key location.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Medfield State Hospital",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1373381712",
+      "quote": "the property was closed in April 2003",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Medfield State Hospital",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1373381712",
+      "quote": "The grounds have been restored and opened to the public",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
