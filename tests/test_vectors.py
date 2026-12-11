@@ -156,6 +156,12 @@ def test_title_folder_and_build(tmp_path):
     assert sum(en["kinds"].values()) == 5 and [t["id"] for t in en["top"]] == ["b", "a", "c"]
     assert set(en["top"][0]) == {"id", "text", "category", "start_ms", "source"}
     assert [t["id"] for t in es["top"]] == ["f"] and es["top"][0]["text"] == "Una nota."
+    # a title nobody has ranked yet still has highlights: from all its notes, as the official set plays them (SPEC 5)
+    plain = dict(json.loads((tmp_path / "dist/movies/tt0000001/bundle.json").read_text()), official=[])
+    unranked = build.highlights(plain)["en"]
+    assert sum(unranked["kinds"].values()) == len([n for n in plain["notes"] if build.text_in(n, "en")])
+    assert [t["id"] for t in unranked["top"]] == [n["id"] for n in fk.ranked(plain, "all")
+                                                  if not n.get("spoiler") and build.text_in(n, "en")][:3]
     # a note named wrongly, and a master that names an unreviewed note
     shutil.copy(d / "notes" / "a.json", d / "notes" / "zz.json")
     title["official"].append("e")
