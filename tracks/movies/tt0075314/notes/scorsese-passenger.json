@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "scorsese-passenger",
+  "start_ms": 2487026,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "The light? The window in the second floor.",
+    "cue_start_ms": 2487026,
+    "near": [
+      {
+        "text": "Cabbie, you see that light up there? The window?",
+        "cue_start_ms": 2481563
+      },
+      {
+        "text": "The one that's closest to the edge of the building.",
+        "cue_start_ms": 2492740
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The unhinged passenger plotting to kill his unfaithful wife is played by Martin Scorsese.",
+  "category": "easter-egg",
+  "sources": [
+    {
+      "name": "Wikipedia: Taxi Driver",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390189581",
+      "quote": "and later as an unhinged passenger in Travis' taxi who intends to murder his unfaithful wife",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
