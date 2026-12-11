@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "goldfish",
+  "start_ms": 4685385,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "You cleaning the fish bowl?",
+    "cue_start_ms": 4685385,
+    "near": [
+      {
+        "text": "Good.",
+        "cue_start_ms": 4683425
+      },
+      {
+        "text": "I just... I had a minute and...",
+        "cue_start_ms": 4688263
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The broker in trouble over his fish bowl is Thomas Middleditch. Danny Porush denied animals in the office, but admitted eating an employee's goldfish.",
+  "category": "cast",
+  "sources": [
+    {
+      "name": "Wikipedia: Thomas Middleditch",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388984399",
+      "quote": "Middleditch made a cameo in The Wolf of Wall Street as a broker fired for cleaning his fish bowl.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+      "quote": "Danny Porush denied that there were any animals in the office, although he admitted to eating an employee's goldfish.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

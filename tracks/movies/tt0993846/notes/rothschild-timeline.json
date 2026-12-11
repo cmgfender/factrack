@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "rothschild-timeline",
+  "start_ms": 941061,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Within a month, L.F. Rothschild,",
+    "cue_start_ms": 941061,
+    "near": [
+      {
+        "text": "My first shitty day as a broker.",
+        "cue_start_ms": 938517
+      },
+      {
+        "text": "an institution since 1899, closed its doors.",
+        "cue_start_ms": 943522
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The film speeds this up. L.F. Rothschild was bought in February 1988 and its holding company filed for bankruptcy in July 1989.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: L.F. Rothschild",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390735731",
+      "quote": "was acquired by Kansas-based Franklin Savings Association in February 1988",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: L.F. Rothschild",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390735731",
+      "quote": "L. F. Rothschild Holdings Inc. filed for Chapter 11 bankruptcy protection in July 1989",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
