@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "not-bells",
+  "start_ms": 6725427,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Lose something, brah?",
+    "cue_start_ms": 6725427,
+    "near": [
+      {
+        "text": "Special Agent Utah.",
+        "cue_start_ms": 6729597
+      },
+      {
+        "text": "I've been to every city in Mexico.",
+        "cue_start_ms": 6734811
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This isn't Bells Beach, which is a straight stretch. It's Indian Beach in Oregon's Ecola State Park, where much of The Goonies was filmed.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Bells Beach, Victoria",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386376191",
+      "quote": "Bells Beach is a straight stretch and the beach in the film is a cove with spruce trees atop a hill. The actual location of the film was Indian Beach in Ecola State Park located in Cannon Beach, Oregon in the United States.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Ecola State Park",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377889263",
+      "quote": "Much of the 1985 film The Goonies was filmed within the park",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
