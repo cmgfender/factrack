@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "riviera-tangiers",
+  "start_ms": 8329997,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- Where'd you go? - To the Riviera.",
+    "cue_start_ms": 8329997,
+    "near": [
+      {
+        "text": "- So who'd you go to lunch with? - Jennifer.",
+        "cue_start_ms": 8327157
+      },
+      {
+        "text": "What'd you have?",
+        "cue_start_ms": 8334297
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "A nod to the real set: the Tangiers casino scenes were shot at night inside the Riviera. The closed Landmark next door was lit up for one night to play the entrance.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Casino (1995 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390944175",
+      "quote": "Filming happened at night in the Riviera casino in Las Vegas, with the nearby defunct Landmark Hotel as the entrance",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Landmark (hotel and casino)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384603236",
+      "quote": "the exterior entrance of the Landmark was lit up for one night so it could be used for outdoor shots as the fictional Tangiers casino",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
