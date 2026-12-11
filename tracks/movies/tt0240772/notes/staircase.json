@@ -1,0 +1,29 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "staircase",
+  "start_ms": 2674578,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "This is the best part of my day.",
+    "cue_start_ms": 2674578,
+    "near": [
+      {
+        "text": "Here she is.",
+        "cue_start_ms": 2671617
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The staircase Tess comes down no longer exists. The Bellagio removed it to build its Spa Tower.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Bellagio (resort)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387294219",
+      "quote": "A staircase descended by character Tess Ocean (Julia Roberts) would later be removed to make way for the Spa Tower.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

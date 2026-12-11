@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "z-machine",
+  "start_ms": 3601255,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Where's Linus? Where's Linus?!",
+    "cue_start_ms": 3601255,
+    "near": [
+      {
+        "text": "I'm gonna need a score of car batteries ...",
+        "cue_start_ms": 3598252
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real Z machine sits in Albuquerque, New Mexico. It is used for fusion research and to gather data for modelling nuclear weapons.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Z Pulsed Power Facility",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381198661",
+      "quote": "operated by Sandia National Laboratories in Albuquerque, New Mexico",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Z Pulsed Power Facility",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381198661",
+      "quote": "it gathers data to aid in computer modeling of nuclear weapons",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

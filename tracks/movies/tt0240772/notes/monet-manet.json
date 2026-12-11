@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "monet-manet",
+  "start_ms": 3000071,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I always confuse Monet and Manet. Which one married his mistress?",
+    "cue_start_ms": 3000071,
+    "near": [
+      {
+        "text": "- Monet. - And Manet had syphilis.",
+        "cue_start_ms": 3005409
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Danny has his painters right. Monet married Alice Hoschedé in 1892 after her husband died, and Manet's last illness was a side effect of syphilis.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Claude Monet",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389748308",
+      "quote": "Alice Hoschedé—who he would marry in 1892, following her husband's death the preceding year",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Édouard Manet",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389401229",
+      "quote": "in reality he was suffering from locomotor ataxia, a known side-effect of syphilis",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
