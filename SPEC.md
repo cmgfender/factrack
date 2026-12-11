@@ -882,11 +882,13 @@ tablet or web page can show the notes beside any player that streams from that l
 someone is watching is private, so unlike the rest of this section these endpoints are **never** open to anyone: each
 needs a paired device's token, sent as `Authorization: Bearer {token}`, is a 401 without one, and **MUST NOT** allow
 cross-origin requests. A Server offers them only for the one media library it reads, and gives a device only the
-sessions of the media account it was paired for.
+sessions of the media account it was paired for. Its owner **MAY** choose, per device, whose playback that is: their
+own (the default), one person's (a household member's or a friend's profile on the same media server), or everyone's.
 
 | Endpoint | Returns |
 | --- | --- |
 | `POST /api/v1/pair` | Start pairing. Body `{"name"}`, the device's name as its owner would recognise it. `{"request", "code", "expires_in"}`: `code` is 4 to 8 digits that the Server also shows its owner beside the name; the owner approves or refuses it there |
+| `POST /api/v1/pair/invite` | Optional. Body `{"invite", "name"}`: pair with a one-time code the Server showed its owner (as a QR code of `factrack://pair?server={address}&invite={code}`, for a phone to scan), already approved by being shown. `{"state": "approved", "token"}`, or 404 when the code is wrong, used or older than 10 minutes. A code pairs one device, once |
 | `GET /api/v1/pair/{request}` | `{"state"}`, one of `waiting`, `approved`, `refused`, `expired`; with `approved`, also `{"token"}`, given out once. Poll it every 2 seconds. A Server lets its owner see and remove paired devices, and a removed device's token is a 401 |
 | `GET /api/v1/now-playing` | `{"sessions": [...]}`: what is playing now, newest first. Each session is `{"id", "mine", "player", "library", "item", "key", "title", "episode", "state", "position_ms", "age_ms", "rate", "fitted", "notes_url"}`, described below |
 | `GET /api/v1/now-playing/events` | The same answer as Server-Sent Events (`text/event-stream`): one `data:` line of it whenever a session starts, stops, changes state or jumps, and at least every 10 seconds |
@@ -898,7 +900,7 @@ A session's members:
 | Member | Meaning |
 | --- | --- |
 | `id` | The media server's own id for this playback |
-| `mine` | `true` when it is the paired account's own playback. A Server sends only those; the member is there for apps that read a media server directly and see everyone's |
+| `mine` | `true` when it is the playback this device follows (above). A Server sends only those; the member is there for apps that read a media server directly and see everyone's |
 | `player` | `{"id", "name", "product"}`: the playing device's stable id, its name ("Living Room"), and the app ("Infuse") |
 | `library`, `item` | As in `/api/v1/media/{library}/{item}/notes` (10): the exact movie or episode being played |
 | `key` | The title path (9.1), or null when the item isn't matched to a title |
