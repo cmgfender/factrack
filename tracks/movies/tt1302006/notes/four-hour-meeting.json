@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "four-hour-meeting",
+  "start_ms": 873122,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "What, you want to know if I did it or not?",
+    "cue_start_ms": 873122,
+    "near": [
+      {
+        "text": "Right.",
+        "cue_start_ms": 866991
+      },
+      {
+        "text": "Well...",
+        "cue_start_ms": 874624
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Author Charles Brandt met De Niro, Scorsese and writer Steven Zaillian about the script. The meeting was planned for an hour and ran four.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: The Irishman",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389363532",
+      "quote": "Brandt said that \"the material was new to them\"",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: The Irishman",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389363532",
+      "quote": "a meeting a month later between the two of them, Scorsese and screenwriter Steven Zaillian. The meeting was supposed to last an hour but ended up lasting four hours.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
