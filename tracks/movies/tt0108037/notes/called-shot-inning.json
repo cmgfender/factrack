@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "called-shot-inning",
+  "start_ms": 64773,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "The story goes that in the bottom of the ninth inning with two outs,",
+    "cue_start_ms": 64773,
+    "near": [
+      {
+        "text": "and it happened in the 1932 World Series.",
+        "cue_start_ms": 60935
+      },
+      {
+        "text": "a full count, and the tying run on base,",
+        "cue_start_ms": 68401
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real called shot didn't come at the end of the game. Ruth hit it in the fifth inning of Game 3 at Wrigley Field, with the score tied 4–4.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Babe Ruth's called shot",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386909867",
+      "quote": "Babe Ruth's called shot was a home run hit by Babe Ruth of the New York Yankees against the Chicago Cubs in the fifth inning of Game 3 of the 1932 World Series, held on October 1, 1932, at Wrigley Field in Chicago.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Babe Ruth's called shot",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386909867",
+      "quote": "With the score tied 4–4 in the fifth inning, he took strike one from pitcher Charlie Root.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
