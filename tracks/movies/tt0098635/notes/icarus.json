@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "icarus",
+  "start_ms": 4015595,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- Yeah, I was just finishing a book. - Could you come over?",
+    "cue_start_ms": 4015595,
+    "near": [
+      {
+        "text": "- Hello. - Are you alone?",
+        "cue_start_ms": 4013343
+      },
+      {
+        "text": "- What's the matter? - He's getting married.",
+        "cue_start_ms": 4019474
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The book Harry is reading when Sally calls is Robert Ludlum's 1988 thriller The Icarus Agenda.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: The Icarus Agenda",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384247304",
+      "quote": "The Icarus Agenda is a 1988 thriller novel by bestselling author Robert Ludlum.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: The Icarus Agenda",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384247304",
+      "quote": "Harry Burns is reading this book in the film When Harry Met Sally... when Sally Albright calls him on the phone about her ex-boyfriend getting married.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
