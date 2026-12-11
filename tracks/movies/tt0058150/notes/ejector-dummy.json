@@ -1,0 +1,29 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ejector-dummy",
+  "start_ms": 2890000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Good evening, 007.",
+    "cue_start_ms": 3026941,
+    "near": [
+      {
+        "text": "My name is James Bond.",
+        "cue_start_ms": 3030402
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "For the ejector seat gag, compressed air launched a seat with a dummy sitting on it.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Goldfinger (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+      "quote": "the ejector seat used a seat thrown by compressed air, with a dummy sitting atop it.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

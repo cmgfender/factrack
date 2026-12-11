@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "stoke-park",
+  "start_ms": 1532448,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "This is Mr. Goldfinger.",
+    "cue_start_ms": 1532448,
+    "near": [
+      {
+        "text": "- Mr. Bond? - Yes?",
+        "cue_start_ms": 1530446
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The golf match was filmed at Stoke Park in Buckinghamshire. Bond came back to the club in Tomorrow Never Dies.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Sean Connery",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390442947",
+      "quote": "at Stoke Park Golf Club in Buckinghamshire",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Stoke Park, Buckinghamshire",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388508291",
+      "quote": "Two James Bond films, Goldfinger (1964) and Tomorrow Never Dies (1997) have been filmed at the club.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
