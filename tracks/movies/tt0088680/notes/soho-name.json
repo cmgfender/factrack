@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "soho-name",
+  "start_ms": 300216,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- Which way you headed? - Downtown, SoHo.",
+    "cue_start_ms": 300216,
+    "near": [
+      {
+        "text": "No. I'm gonna head over to my friend's house.",
+        "cue_start_ms": 296253
+      },
+      {
+        "text": "Oh, nice. Nice. A loft?",
+        "cue_start_ms": 303135
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "SoHo is short for South of Houston Street. Artists started moving into its empty factory lofts in the 1960s, drawn by the high ceilings and big windows.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: SoHo, Manhattan",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387486067",
+      "quote": "SoHo, short for \"South of Houston Street\", is a neighborhood in Lower Manhattan",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: SoHo, Manhattan",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387486067",
+      "quote": "It would not be until the 1960s, when artists began to be interested in the tall ceilings and many windows of the empty manufacturing lofts",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
