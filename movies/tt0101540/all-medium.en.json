@@ -1,0 +1,536 @@
+{
+  "format": "factrack/0.2",
+  "title": "Cape Fear",
+  "ids": {
+    "imdb": "tt0101540"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7690000,
+    "release": "Cape.Fear.1991.1080p.BluRay.x264-[YTS.AM]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "spielberg-swap",
+      "start_ms": 15000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My reminiscence.",
+        "cue_start_ms": 161245,
+        "near": [
+          {
+            "text": "I always thought that for such a lovely river,",
+            "cue_start_ms": 163539
+          }
+        ]
+      },
+      "text": "This was Spielberg's project first. He decided it was too violent and traded it to Scorsese for Schindler's List, a film Scorsese had been attached to direct.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Cape Fear (1991 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387874435",
+          "quote": "Originally developed by Steven Spielberg, he eventually decided that it was too violent and traded it to Martin Scorsese in exchange for Schindler's List, which Scorsese had decided not to make.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Schindler's List",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389657658",
+          "quote": "Spielberg also offered the film to Sydney Pollack and Martin Scorsese, who was attached to direct Schindler's List in 1988.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ford-nolte",
+      "start_ms": 337838,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, I got the judge to postpone",
+        "cue_start_ms": 337838,
+        "near": [
+          {
+            "text": "So, how'd you do in there?",
+            "cue_start_ms": 336378
+          },
+          {
+            "text": "the alimony hearing for another 21 days.",
+            "cue_start_ms": 339548
+          }
+        ]
+      },
+      "text": "Scorsese first pictured Harrison Ford as Sam, but Ford only wanted to play Cady. Nick Nolte, keen on Sam, talked Scorsese into casting him instead.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Cape Fear (1991 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387874435",
+          "quote": "he originally envisioned Harrison Ford in the role of Sam Bowden. However, Ford was interested only in playing Max Cady. Nolte, who, by contrast, was more interested in playing Bowden, convinced Scorsese to cast him instead.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eight-years",
+      "start_ms": 648815,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fourteen years since I held a set of keys.",
+        "cue_start_ms": 648815,
+        "near": [
+          {
+            "text": "Atlanta, '77. You got it. July.",
+            "cue_start_ms": 645437
+          },
+          {
+            "text": "Well, you look good, healthy.",
+            "cue_start_ms": 654612
+          }
+        ]
+      },
+      "text": "In the first film, Cady came after Bowden over a conviction eight years earlier; this one has had far longer to stew.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Cape Fear (1962 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389949125",
+          "quote": "who is bent on revenge for Bowden's role in his conviction eight years prior",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Cape Fear (1962 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389949125",
+          "quote": "It stars Gregory Peck as Sam Bowden, an attorney and family man who is stalked by a violent psychopath and ex-con named Max Cady (played by Robert Mitchum)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hitchcock",
+      "start_ms": 1263137,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Afternoon, Counselor.",
+        "cue_start_ms": 1263137,
+        "near": [
+          {
+            "text": "Oh, but don't go outside.",
+            "cue_start_ms": 1255338
+          },
+          {
+            "text": "What do you want, Mr. Cady?",
+            "cue_start_ms": 1268851
+          }
+        ]
+      },
+      "text": "Hitchcock is all over this film: odd camera angles, lighting and editing tricks, just as the 1962 original borrowed his style and his composer.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Cape Fear (1991 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387874435",
+          "quote": "The work of Alfred Hitchcock was a significant influence on the style of Cape Fear. As with the 1962 film, in which director J. Lee Thompson specifically acknowledged Hitchcock's influence, and employed Bernard Herrmann to write the score, Scorsese also adopted Hitchcock's style, using unusual camera angles, lighting and editing techniques.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mitchum-role",
+      "start_ms": 1609066,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I've got an English Setter myself,",
+        "cue_start_ms": 1609066,
+        "near": [
+          {
+            "text": "I didn't let him out! Stop!",
+            "cue_start_ms": 1605688
+          },
+          {
+            "text": "so I don't cotton to dog killers.",
+            "cue_start_ms": 1610943
+          }
+        ]
+      },
+      "text": "The lieutenant is Robert Mitchum, the original Max Cady, now on the side of the law.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Robert Mitchum",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387232255",
+          "quote": "In 1962, Mitchum costarred with Gregory Peck in Cape Fear",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Robert Mitchum",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387232255",
+          "quote": "Though he portrayed the antagonist in the original, he played the protagonist police detective in Martin Scorsese's remake of Cape Fear",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "four-films",
+      "start_ms": 2264596,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You stood me up at the club the other day.",
+        "cue_start_ms": 2264596,
+        "near": [
+          {
+            "text": "Oh, Lori, don't.",
+            "cue_start_ms": 2258882
+          },
+          {
+            "text": "And then you didn't call.",
+            "cue_start_ms": 2268516
+          }
+        ]
+      },
+      "text": "Lori's scenes were the start of a run: this was one of four Scorsese films for the actress, whose very first movie role was in his New York Stories segment.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Illeana Douglas",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388471332",
+          "quote": "Douglas appeared in Scorsese's Cape Fear (1991) – one of four Scorsese films in which she has appeared.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Illeana Douglas",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388471332",
+          "quote": "she got her first movie role: a small part in Scorsese's segment of New York Stories",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-oscars",
+      "start_ms": 2684557,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, I just don't know what I hate more,",
+        "cue_start_ms": 2684557,
+        "near": [
+          {
+            "text": "Okay. Bye. All right, bye.",
+            "cue_start_ms": 2678426
+          },
+          {
+            "text": "that insipid tone or your stupid, sophomoric infidelities.",
+            "cue_start_ms": 2688144
+          }
+        ]
+      },
+      "text": "Leigh's actress has two Oscars, for Tootsie and Blue Sky. Her film debut was the 1976 King Kong remake.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Jessica Lange",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390122194",
+          "quote": "Lange made her professional film debut in the remake King Kong (1976), which earned her the Golden Globe Award for New Star of the Year. Lange went on to receive two Academy Awards, her first for Best Supporting Actress as a soap opera star in the comedy Tootsie (1982) and her second for Best Actress playing a bipolar housewife in the drama Blue Sky (1994).",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "upside-down",
+      "start_ms": 3336709,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hello, Danielle?",
+        "cue_start_ms": 3336709,
+        "near": [
+          {
+            "text": "Is this Miss Danielle Bowden?",
+            "cue_start_ms": 3338419
+          }
+        ]
+      },
+      "text": "Rotating the camera as Cady hangs upside down was Freddie Francis's idea, done with a Panatate remote head. Scorsese, he said, \"fell madly in love with the thing\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Freddie Francis",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390604076",
+          "quote": "There was one scene with Bob De Niro where he's talking on the phone, hanging upside-down from a bar strung across a doorway. I suggested that we start the shot upside down, tight on his face, and then rotate the camera as we tracked backwards so the room would become upside-down. We did that shot with a Panatate remote head, and Marty just fell madly in love with the thing.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "unforgettable",
+      "start_ms": 3639553,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm going to give this to you.",
+        "cue_start_ms": 3639553,
+        "near": [
+          {
+            "text": "Thanks. Here.",
+            "cue_start_ms": 3636466
+          }
+        ]
+      },
+      "text": "Entertainment Weekly and Complex both later put this theater scene among the most unforgettable moments in movie history.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Juliette Lewis",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385351530",
+          "quote": "Retrospectively, the sequence in which her character is seduced by Cady was named one of the most unforgettable scenes in film history by Entertainment Weekly and Complex.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "anointed",
+      "start_ms": 4013343,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You know, I think I might have found a companion,",
+        "cue_start_ms": 4013343,
+        "near": [
+          {
+            "text": "I know.",
+            "cue_start_ms": 4009589
+          }
+        ]
+      },
+      "text": "Lewis later said working with Scorsese felt like \"being anointed\", and that it gave her confidence as a performer.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Juliette Lewis",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385351530",
+          "quote": "I liken that period of time to being anointed, or getting my creative wings ... [the experience] changed me [and] gave me a confidence",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "peck",
+      "start_ms": 4708704,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How can I help you, Sam?",
+        "cue_start_ms": 4708704,
+        "near": [
+          {
+            "text": "We froze our butts together in Korea.",
+            "cue_start_ms": 4706369
+          },
+          {
+            "text": "Well, it's a simple petition for a restraining order,",
+            "cue_start_ms": 4710122
+          }
+        ]
+      },
+      "text": "Cady's new lawyer is Gregory Peck, Sam Bowden in the original, in his final theatrical film role. Peck won his Oscar as a lawyer too: Atticus Finch in To Kill a Mockingbird.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Cape Fear (1991 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387874435",
+          "quote": "Gregory Peck (in his final theatrical film role)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Gregory Peck",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389881656",
+          "quote": "In the remake, Peck played Max Cady's lawyer.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Gregory Peck",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389881656",
+          "quote": "He won the Academy Award for Best Actor for his performance as Atticus Finch in To Kill a Mockingbird (1962)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "job",
+      "start_ms": 5350637,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Book of Job.",
+        "cue_start_ms": 5350637,
+        "near": [
+          {
+            "text": "Which is which one?",
+            "cue_start_ms": 5348510
+          },
+          {
+            "text": "Job was a good man. He believed in God",
+            "cue_start_ms": 5355434
+          }
+        ]
+      },
+      "text": "In the prologue of Job, God asks Satan about Job's piety, and Satan claims Job would curse God if everything he had were taken away.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Book of Job",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387726692",
+          "quote": "The scene then shifts to Heaven, where God asks Satan (Biblical Hebrew: הַשָּׂטָן, romanized: ha-sāṭān, lit. 'the adversary') for his opinion of Job's piety. Satan accuses Job of being pious only because he believes God is responsible for his happiness; if God were to take away everything that Job has, then he would surely curse God.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "deep-focus",
+      "start_ms": 5690226,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Can't sleep, huh, Miss Graciela?",
+        "cue_start_ms": 5690226,
+        "near": [
+          {
+            "text": "Yeah. It's hot.",
+            "cue_start_ms": 5692354
+          }
+        ]
+      },
+      "text": "Freddie Francis leaned on deep focus to keep you anxiously scanning the frame for Cady.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Freddie Francis",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390604076",
+          "quote": "Francis again sought to utilize deep focus in order to keep the audience anxiously searching the frame for the psychopathic Max Cady played by Robert De Niro.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "snake-handling",
+      "start_ms": 6380958,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Granddaddy used to handle snakes in church.",
+        "cue_start_ms": 6380958,
+        "near": [
+          {
+            "text": "You see?",
+            "cue_start_ms": 6378289
+          },
+          {
+            "text": "Granny drank strychnine.",
+            "cue_start_ms": 6383836
+          }
+        ]
+      },
+      "text": "Cady's family tree is a real tradition: some churches handle venomous snakes and drink poison during worship to show the strength of their faith.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Snake handling in Christianity",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388193492",
+          "quote": "Churches that practice snake handling and drinking poison as a demonstration of the strength of their faith during worship services",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Snake handling in Christianity",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388193492",
+          "quote": "If believers truly had the Holy Spirit within them, Hensley argued, they should be able to handle rattlesnakes and any number of other venomous serpents. They should also be able to drink poison and suffer no harm whatsoever.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ninth-circle",
+      "start_ms": 6860771,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm Virgil, Counselor, and I'm guiding you through the gates of Hell.",
+        "cue_start_ms": 6860771,
+        "near": [
+          {
+            "text": "We are now in the 9th circle, the circle of traitors.",
+            "cue_start_ms": 6864358
+          }
+        ]
+      },
+      "text": "Cady casts himself as Virgil, Dante's guide in the Inferno. The Ninth Circle is the frozen lake of Cocytus, where traitors are punished.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Inferno (Dante)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389014700",
+          "quote": "The Inferno describes the journey of a fictionalised version of Dante himself through Hell, guided by the ancient Roman poet Virgil.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Inferno (Dante)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389014700",
+          "quote": "Dante finds himself within a large frozen lake: Cocytus, the Ninth Circle of Hell. Trapped in the ice, each according to his guilt, are punished sinners guilty of treachery",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wrestling",
+      "start_ms": 7240000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You already sacrificed me, Counselor.",
+        "cue_start_ms": 7179381,
+        "near": [
+          {
+            "text": "I'm going to kill you!",
+            "cue_start_ms": 7177546
+          }
+        ]
+      },
+      "text": "Cady inspired wrestling characters: Dan Spivey's Waylon Mercy in 1995, and later Bray Wyatt's original Wyatt Family persona.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: Cape Fear (1991 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387874435",
+          "quote": "The film was the inspiration for professional wrestler Dan Spivey's character Waylon Mercy in the World Wrestling Federation (now WWE) in 1995, and subsequently, for professional wrestler Bray Wyatt's original The Wyatt Family character in WWE in 2014.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

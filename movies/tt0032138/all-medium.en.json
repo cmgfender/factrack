@@ -1,0 +1,665 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Wizard of Oz",
+  "ids": {
+    "imdb": "tt0032138"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6075401,
+    "release": "The.Wizard.Of.OZ.1939.1080p.BluRay.x265-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "sepia-kansas",
+      "start_ms": 126167,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "She isn't coming yet, Toto.",
+        "cue_start_ms": 126167,
+        "near": [
+          {
+            "text": "Did she hurt you?",
+            "cue_start_ms": 128169
+          },
+          {
+            "text": "She tried to, didn't she?",
+            "cue_start_ms": 129838
+          }
+        ]
+      },
+      "text": "The Kansas scenes were shot in black and white and then given a sepia tint. Every Oz scene was filmed in three-strip Technicolor under huge, hot lights.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "All the Oz sequences were filmed in three-strip Technicolor, requiring the use of large, hot lights, while the opening and closing credits, and the Kansas sequences, were filmed in black and white and colored in a sepia-tone process.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sondergaard",
+      "start_ms": 542416,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Hand over that dog or I'll bring a suit that'll take your farm!",
+        "cue_start_ms": 542416,
+        "near": [
+          {
+            "text": "Toto didn't know he was doing anything wrong.",
+            "cue_start_ms": 535076
+          },
+          {
+            "text": "I'm the one that ought to be punished. Send me to bed without supper.",
+            "cue_start_ms": 537703
+          },
+          {
+            "text": "The law protects folks against dogs that bite!",
+            "cue_start_ms": 545586
+          },
+          {
+            "text": "How about if she keeps him tied up? He's gentle.",
+            "cue_start_ms": 547964
+          }
+        ]
+      },
+      "text": "Gale Sondergaard was cast as the Witch first but quit when the role changed from glamorous to ugly hag. Margaret Hamilton replaced her two days before filming began.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "Gale Sondergaard was originally cast as the Wicked Witch of the West, but withdrew from the role when the witch's persona shifted from sly and glamorous",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "She was replaced on October 10, 1938, just two days before filming started, by MGM contract player Margaret Hamilton.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tornado-sock",
+      "start_ms": 923088,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "It's a twister! lt's a twister!",
+        "cue_start_ms": 923088,
+        "near": [
+          {
+            "text": "UNCLE HENRY: Get them horses loose!",
+            "cue_start_ms": 914788
+          },
+          {
+            "text": "Where's Hickory? Hickory?",
+            "cue_start_ms": 916457
+          },
+          {
+            "text": "Doggone it!",
+            "cue_start_ms": 919752
+          },
+          {
+            "text": "UNCLE HENRY: Everybody in the storm cellar!",
+            "cue_start_ms": 951533
+          }
+        ]
+      },
+      "text": "The twister is a 35-foot muslin windsock hung from a moving gantry, fed with Fuller's earth. A first version in rubber refused to twist.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Behind the Curtain: The Wizard of Oz (1998)",
+          "url": "https://theasc.com/articles/behind-the-curtain-wizard-of-oz",
+          "quote": "The first test was a failure because the rubber funnel refused to twist like a tornado. A subsequent version made of muslin whipped around satisfactorily, but it quickly tore loose at the bottom.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "He hung the 35 ft (11 m) of muslin from a steel gantry and connected the bottom to a rod. By moving the gantry and rod, he was able to create the illusion of a tornado moving across the stage. Fuller's earth was sprayed",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "df24-camera",
+      "start_ms": 1264596,
+      "duration_ms": 12100,
+      "anchor": {
+        "text": "We must be over the rainbow!",
+        "cue_start_ms": 1264596,
+        "near": [
+          {
+            "text": "...l have a feeling we're not in Kansas anymore.",
+            "cue_start_ms": 1251416
+          }
+        ]
+      },
+      "text": "Oz was shot on Technicolor beam-splitter cameras that recorded red, green and blue on separate strips. Only 29 were built for the US, and Technicolor rented them out with its own crews.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: Without This Camera, the Emerald City Would Have Been the Color of Mud (2016)",
+          "url": "https://www.smithsonianmag.com/smithsonian-institution/without-camera-emerald-city-would-have-been-color-mud-180961463/",
+          "quote": "Lintelman says that the Technicolor Company only built 29 of these cameras for use in the United States, so if more than one color film was shooting at the same time, casts and crews sometimes had to wait their turn for equipment.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Smithsonian Magazine: Without This Camera, the Emerald City Would Have Been the Color of Mud (2016)",
+          "url": "https://www.smithsonianmag.com/smithsonian-institution/without-camera-emerald-city-would-have-been-color-mud-180961463/",
+          "quote": "The inner workings of the camera that exposed three separate strips of field in red, green and blue (combined in processing for full color)",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "raabe-coroner",
+      "start_ms": 1602350,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Then this is a Day of lndependence...",
+        "cue_start_ms": 1602350,
+        "near": [
+          {
+            "text": "And she's not only merely dead",
+            "cue_start_ms": 1593508
+          },
+          {
+            "text": "She's really most sincerely dead",
+            "cue_start_ms": 1596553
+          },
+          {
+            "text": "...for all the Munchkins and their descendants.",
+            "cue_start_ms": 1604561
+          },
+          {
+            "text": "If any!",
+            "cue_start_ms": 1607439
+          }
+        ]
+      },
+      "text": "The coroner, Meinhardt Raabe, had his lines dubbed by sped-up voices of other performers. He later spent decades as Oscar Mayer's 'Little Oscar'.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Meinhardt Raabe",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386864751",
+          "quote": "These lines, like most of those delivered by the Munchkins, were dubbed over with the speeded-up voices of other performers. In addition to his role in the film, Raabe worked for many decades as a spokesman for Oscar Mayer, where he was known as \"Little Oscar, World's Smallest Chef\".",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Meinhardt Raabe",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386864751",
+          "quote": "Meinhardt Frank Raabe (; September 2, 1915 – April 9, 2010) was an American actor.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thorpe-start",
+      "start_ms": 2045126,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Now which way do we go?",
+        "cue_start_ms": 2045126,
+        "near": [
+          {
+            "text": "SCARECROW: Pardon me! That way is a very nice way.",
+            "cue_start_ms": 2046627
+          },
+          {
+            "text": "Who said that?",
+            "cue_start_ms": 2052508
+          },
+          {
+            "text": "[TOTO BARKING]",
+            "cue_start_ms": 2053968
+          }
+        ]
+      },
+      "text": "Filming began on October 13, 1938 with this scene, under Richard Thorpe. He lasted only 11 shooting days before Mervyn LeRoy replaced him.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "Production of The Wizard of Oz began on October 13, 1938, under the direction of MGM contract director Richard Thorpe, who began with the scene of Dorothy meeting the Scarecrow in Oz. He would ultimately only serve as Oz's director for 11 shooting days before being re-assigned by a dissatisfied Mervyn LeRoy.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "black-shoes",
+      "start_ms": 2406695,
+      "duration_ms": 11300,
+      "anchor": {
+        "text": "Oh, no! lt's just that she doesn't like little green worms.",
+        "cue_start_ms": 2406695,
+        "near": [
+          {
+            "text": "Come along, Dorothy.",
+            "cue_start_ms": 2400231
+          },
+          {
+            "text": "You don't want any of those apples. Hmm.",
+            "cue_start_ms": 2401941
+          },
+          {
+            "text": "Are you hinting my apples aren't what they ought to be?",
+            "cue_start_ms": 2404402
+          },
+          {
+            "text": "Oh, you!",
+            "cue_start_ms": 2410616
+          }
+        ]
+      },
+      "text": "During the apple fight, Garland can be seen briefly in black shoes instead of the slippers. She reportedly wore the uncomfortable slippers only when her feet were on camera.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: Ruby slippers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388491325",
+          "quote": "In the film sequence where trees pelt the Scarecrow with their apples, Garland can be briefly glimpsed wearing black shoes instead of the slippers. She reportedly found the slippers so uncomfortable that she wore them only when her feet were on camera.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lion-skin",
+      "start_ms": 2967047,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Put 'em up! Put 'em up!",
+        "cue_start_ms": 2967047,
+        "near": [
+          {
+            "text": "[LION ROARlNG]",
+            "cue_start_ms": 2942522
+          },
+          {
+            "text": "Which one of you first?",
+            "cue_start_ms": 2970509
+          },
+          {
+            "text": "I'll fight you both together, if you want.",
+            "cue_start_ms": 2972344
+          },
+          {
+            "text": "I'll fight you with one paw tied behind my back!",
+            "cue_start_ms": 2974888
+          }
+        ]
+      },
+      "text": "The Lion costume was made from real lion skin and fur. Between takes Lahr was blasted with blow dryers to cool him down.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "The Cowardly Lion's costume was made from real lion skin and fur.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Library of Congress: The Wizard of Oz: An American Fairy Tale, \"To See the Wizard\" (exhibition)",
+          "url": "https://loc.gov/exhibits/oz/ozsect2.html",
+          "quote": "After takes, Lahr would remove the costume, and both he and the costume were blasted with air from blow dryers to cool him down",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "emerald-matte",
+      "start_ms": 3279609,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "There's Emerald City!",
+        "cue_start_ms": 3279609,
+        "near": [
+          {
+            "text": "Oh, we're almost there! At last! At last!",
+            "cue_start_ms": 3281361
+          },
+          {
+            "text": "It's beautiful, isn't it? Just like I knew it would be.",
+            "cue_start_ms": 3285198
+          },
+          {
+            "text": "He really must be a wonderful wizard to live in a city like that.",
+            "cue_start_ms": 3289411
+          }
+        ]
+      },
+      "text": "The distant Emerald City is a matte painting from Warren Newcombe's unit. Its towers strongly resemble Ming's Diamond City in Alex Raymond's 1934 Flash Gordon strips.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Behind the Curtain: The Wizard of Oz (1998)",
+          "url": "https://theasc.com/articles/behind-the-curtain-wizard-of-oz",
+          "quote": "Some of the best remembered ‘beauty shots’ in Oz are Newcombe composites, such as scenes in which the towering buildings of the Emerald City loom in the distance as Dorothy and her friends follow the yellow brick road. These structures strongly resemble Alex Raymond’s 1934 drawings of Ming’s Diamond City in the newspaper cartoon Flash Gordon.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Behind the Curtain: The Wizard of Oz (1998)",
+          "url": "https://theasc.com/articles/behind-the-curtain-wizard-of-oz",
+          "quote": "Warren Newcombe headed the matte painting section",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "danko-skywriting",
+      "start_ms": 3753082,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "LlON: \"Surrender, Dorothy.\"",
+        "cue_start_ms": 3753082,
+        "near": [
+          {
+            "text": "Who's her? Who's her?",
+            "cue_start_ms": 3748369
+          },
+          {
+            "text": "It's the witch! She's followed us here!",
+            "cue_start_ms": 3750121
+          },
+          {
+            "text": "Dorothy? Who's Dorothy?",
+            "cue_start_ms": 3756836
+          },
+          {
+            "text": "-The Wizard will explain it! -To the Wizard!",
+            "cue_start_ms": 3758671
+          }
+        ]
+      },
+      "text": "Hamilton's stunt double Betty Danko flew the skywriting broom. The smoking pipe exploded, sending her to hospital and leaving permanent scars.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Behind the Curtain: The Wizard of Oz (1998)",
+          "url": "https://theasc.com/articles/behind-the-curtain-wizard-of-oz",
+          "quote": "Later, Hamilton’s stunt double, Betty Danko, was badly injured while riding (on wires) the witch’s smoke-spitting broomstick. The prop exploded, sending her to the hospital for 11 days and leaving her with permanent scars.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "TCM: The Wizard of Oz (1939), AFI Top 100 (2025)",
+          "url": "https://www.tcm.com/articles/afi-top-100/022059/the-wizard-of-oz-1939",
+          "quote": "Her stunt double, Betty Danko, was also burned while filming the “Surrender Dorothy” message-writing stunt",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "juvenile-oscar",
+      "start_ms": 4072735,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "Auntie Em was so good to me...",
+        "cue_start_ms": 4072735,
+        "near": [
+          {
+            "text": "Don't cry. We're gonna get you to the Wizard.",
+            "cue_start_ms": 4066896
+          },
+          {
+            "text": "SCARECROW: We certainly are.",
+            "cue_start_ms": 4069732
+          },
+          {
+            "text": "...and l never appreciated it.",
+            "cue_start_ms": 4074779
+          },
+          {
+            "text": "Running away and hurting her feelings.",
+            "cue_start_ms": 4077198
+          }
+        ]
+      },
+      "text": "At 16, Garland won her only Academy Award for this role: a special Oscar for the best juvenile performance.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Library of Congress: The Wizard of Oz: An American Fairy Tale, \"To See the Wizard\" (exhibition)",
+          "url": "https://loc.gov/exhibits/oz/ozsect2.html",
+          "quote": "At sixteen, Judy Garland won her only Academy Award, a special Oscar for the best performance by a juvenile, for her role in The Wizard of Oz.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jitterbug-cut",
+      "start_ms": 4480809,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "I've sent a little insect on ahead to take the fight out of them.",
+        "cue_start_ms": 4480809,
+        "near": [
+          {
+            "text": "Do what you like with the others, but I want her alive and unharmed.",
+            "cue_start_ms": 4474678
+          },
+          {
+            "text": "They'll give you no trouble. I promise you that.",
+            "cue_start_ms": 4478140
+          },
+          {
+            "text": "Take special care of those slippers. I want those most of all.",
+            "cue_start_ms": 4485606
+          },
+          {
+            "text": "Now, fly! Fly!",
+            "cue_start_ms": 4489651
+          }
+        ]
+      },
+      "text": "That 'insect' points to a cut number, 'The Jitterbug,' planned for the trip to the castle. Its film is lost; only silent home-movie footage of rehearsals survives.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "The film footage of the song has been lost, although silent 8mm color home-film footage of the rehearsals has survived.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "A reference to \"The Jitterbug\" remains in the film: The Witch tells her flying monkeys that they should have no trouble apprehending Dorothy",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "castle-painting",
+      "start_ms": 4827072,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "SCARECROW: That's the castle of the Wicked Witch.",
+        "cue_start_ms": 4827072,
+        "near": [
+          {
+            "text": "I hope your tail holds out.",
+            "cue_start_ms": 4809930
+          },
+          {
+            "text": "What's that? What's that?",
+            "cue_start_ms": 4824903
+          },
+          {
+            "text": "-Dorothy's in that awful place? -l hate to think of her in there.",
+            "cue_start_ms": 4829366
+          },
+          {
+            "text": "-We've got to get her out. -Don't cry now.",
+            "cue_start_ms": 4833203
+          }
+        ]
+      },
+      "text": "The wide shot of the Witch's castle is a complete painting, 40 inches wide, with no live action in it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Behind the Curtain: The Wizard of Oz (1998)",
+          "url": "https://theasc.com/articles/behind-the-curtain-wizard-of-oz",
+          "quote": "A few scenes, such as the establishing shot of the witch’s castle, are complete paintings, 40 inches wide and without live action.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hail-cut",
+      "start_ms": 5244364,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "-May we have it? -Please. And take it with you.",
+        "cue_start_ms": 5244364,
+        "near": [
+          {
+            "text": "The broom.",
+            "cue_start_ms": 5242862
+          },
+          {
+            "text": "Oh, thank you so much!",
+            "cue_start_ms": 5246991
+          },
+          {
+            "text": "Now we can go tell the Wizard the Wicked Witch is dead!",
+            "cue_start_ms": 5249619
+          }
+        ]
+      },
+      "text": "The guard's cheer opened a cut number: a 'Hail! Hail! The witch is dead!' celebration through the Emerald City. The film is lost, but the full audio survives.",
+      "category": "music",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "This started with the Witch's guard saying \"Hail to Dorothy! The Wicked Witch is dead!\" and dissolved to a huge celebration by the citizens of the Emerald City",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "Today, the film of this scene is also lost, and only a few stills survive, along with a few seconds of footage used on several reissue trailers. The entire audio track was preserved",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oscars",
+      "start_ms": 5642428,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "This is positively the finest exhibition ever to be shown...",
+        "cue_start_ms": 5642428,
+        "near": [
+          {
+            "text": "...you and l will return to the land of E Pluribus Unum.",
+            "cue_start_ms": 5623409
+          },
+          {
+            "text": "WlZARD: My friends. l mean, my friends!",
+            "cue_start_ms": 5633794
+          },
+          {
+            "text": "...be that as it may.",
+            "cue_start_ms": 5647058
+          },
+          {
+            "text": "I, your Wizard per ardua ad alta...",
+            "cue_start_ms": 5649185
+          }
+        ]
+      },
+      "text": "The film got five Academy Award nominations, including Best Picture. It won Best Original Song for 'Over the Rainbow' and Best Original Score for Herbert Stothart.",
+      "category": "reception",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "It was a critical success and was nominated for five Academy Awards, including Best Picture, winning Best Original Song for \"Over the Rainbow\" and Best Original Score for Stothart",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dream-device",
+      "start_ms": 5980891,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Dorothy, dear. lt's Aunt Em, darling.",
+        "cue_start_ms": 5980891,
+        "near": [
+          {
+            "text": "Oh, Auntie Em, it's you!",
+            "cue_start_ms": 5984561
+          },
+          {
+            "text": "-Yes, darling. PROFESSOR: Hello there! Anybody home?",
+            "cue_start_ms": 5986814
+          },
+          {
+            "text": "I dropped by because I heard the little girl got caught in the big--",
+            "cue_start_ms": 5989984
+          }
+        ]
+      },
+      "text": "In the book Oz is real. Noel Langley seems to have thought 1939 audiences too sophisticated for straight fantasy, so the film became a long dream.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Wizard of Oz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389304731",
+          "quote": "Langley seems to have thought that a 1939 audience was too sophisticated to accept Oz as a straight-ahead fantasy; therefore, it was reconceived as a lengthy, elaborate dream sequence.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

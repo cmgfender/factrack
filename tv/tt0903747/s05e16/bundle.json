@@ -1,0 +1,648 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Breaking Bad: Felina",
+  "ids": {
+    "imdb": "tt0903747"
+  },
+  "episode": {
+    "season": 5,
+    "episode": 16
+  },
+  "reference": {
+    "runtime_ms": 3270253,
+    "release": "Breaking.Bad.S05E16.720p.HDTV.x264-IMMERSE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "chekhov-ricin",
+    "m60-problem",
+    "alaska-hope",
+    "searchers",
+    "cordasco",
+    "lottery-tickets",
+    "other-endings",
+    "bowen-no-script",
+    "title-anagram",
+    "baby-blue",
+    "el-paso-sung",
+    "laser-hitmen",
+    "operator-cried",
+    "pillar-reveal",
+    "cut-student-scene"
+  ],
+  "notes": [
+    {
+      "id": "alaska-hope",
+      "start_ms": 1090993,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "You said he moved to Alaska.",
+        "cue_start_ms": 1090993,
+        "near": [
+          {
+            "text": "I mean, um, you know.",
+            "cue_start_ms": 1084020
+          },
+          {
+            "text": "That's what I heard.",
+            "cue_start_ms": 1092745
+          },
+          {
+            "text": "Right on, Jesse.",
+            "cue_start_ms": 1094830
+          },
+          {
+            "text": "Passing the torch.",
+            "cue_start_ms": 1095981
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Gilligan likes to think Jesse gets away and really does move to Alaska, to a peaceful life close to nature.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "The Week: Breaking Bad: 7 secrets about the series finale (2013)",
+          "url": "https://theweek.com/articles/459440/breaking-bad-7-secrets-about-series-finale",
+          "quote": "All these terrible things he's witnessed are going to scar him as well, but the romantic in me wants to believe that he gets away with it and moves to Alaska and has a peaceful life communing with nature.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "The Week: Breaking Bad: 7 secrets about the series finale (2013)",
+          "url": "https://theweek.com/articles/459440/breaking-bad-7-secrets-about-series-finale",
+          "quote": "Breaking Bad leaves Jesse's future as an open-ended question, but both Vince Gilligan and star Aaron Paul think he has a brighter future on the horizon.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "baby-blue",
+      "start_ms": 3032295,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "goodbye, Lydia.",
+        "cue_start_ms": 3032295,
+        "near": [
+          {
+            "text": "that you're always putting in your tea.",
+            "cue_start_ms": 3020283
+          },
+          {
+            "text": "Oh, my God.",
+            "cue_start_ms": 3023319
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The song coming up over the final scene, Badfinger's \"Baby Blue\", was Gilligan's pick: a nod to Walt's blue meth and the kingpin life he admits he enjoyed.",
+      "category": "music",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Felina (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383688709",
+          "quote": "Badfinger's \"Baby Blue\" is played during the final scene. According to series creator Vince Gilligan, this is a reference to the high-quality blue meth Walt had produced over the previous seasons and his life as a drug kingpin which the main character, at last, recognizes he had enjoyed.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bowen-no-script",
+      "start_ms": 2425222,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "Hello to you too, Jack.",
+        "cue_start_ms": 2425222,
+        "near": [
+          {
+            "text": "Christ, that is one fine head of hair.",
+            "cue_start_ms": 2419600
+          },
+          {
+            "text": "I mean, otherwise you look like shit, but--",
+            "cue_start_ms": 2423387
+          },
+          {
+            "text": "Can we talk business?",
+            "cue_start_ms": 2427775
+          },
+          {
+            "text": "I don't think so, no.",
+            "cue_start_ms": 2430027
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Michael Bowen, who plays Jack, chose to receive only his own scenes, so he didn't know how the story ends.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "The Week: Breaking Bad: 7 secrets about the series finale (2013)",
+          "url": "https://theweek.com/articles/459440/breaking-bad-7-secrets-about-series-finale",
+          "quote": "\"I don't know anything about it. That was a choice on my part,\" said Michael Bowen, who played the villainous Neo-Nazi Uncle Jack, in an interview with Yahoo! News.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "The Week: Breaking Bad: 7 secrets about the series finale (2013)",
+          "url": "https://theweek.com/articles/459440/breaking-bad-7-secrets-about-series-finale",
+          "quote": "I just choose to get my scenes, unless a phone call or something directly affected me.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chekhov-ricin",
+      "start_ms": 3009105,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Kind of under the weather?",
+        "cue_start_ms": 3009105,
+        "near": [
+          {
+            "text": "It's Walt.",
+            "cue_start_ms": 3004768
+          },
+          {
+            "text": "How are you feeling?",
+            "cue_start_ms": 3007103
+          },
+          {
+            "text": "Like you've got the flu?",
+            "cue_start_ms": 3012325
+          },
+          {
+            "text": "That would be the ricin I gave you.",
+            "cue_start_ms": 3015195
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Leaving the ricin unused was never an option: the writers follow Chekhov's rule that a gun shown in Act 1 must go off by Act 3.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Salon: Vince Gilligan explains inspiration behind \"Breaking Bad\" ending (2013)",
+          "url": "https://salon.com/2013/09/30/vince_gilligan_explains_inspiration_behind_breaking_bad_ending",
+          "quote": "The writers and I all subscribe to the dramatic philosophy of playwright Chekhov, who said that if you establish a gun in Act 1, you better have it get fired at somebody by Act 3.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cordasco",
+      "start_ms": 565239,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Hello, Gretchen.",
+        "cue_start_ms": 565239,
+        "near": [
+          {
+            "text": "We could have a little spa action, right?",
+            "cue_start_ms": 549590
+          },
+          {
+            "text": "And then we could do some sort of wine, and then--",
+            "cue_start_ms": 553394
+          },
+          {
+            "text": "I really like your new house.",
+            "cue_start_ms": 571245
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Gilligan asked Kevin Cordasco, a young fan with cancer, what he wanted more of. His answer, Gretchen and Elliott, shaped these last episodes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Week: Breaking Bad: 7 secrets about the series finale (2013)",
+          "url": "https://theweek.com/articles/459440/breaking-bad-7-secrets-about-series-finale",
+          "quote": "Gilligan revealed that he'd asked Cordasco what he'd like to see more of in the series — and Cordasco replied that he'd like more information on Walt's former business partners, Gretchen and Elliott Schwartz.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "The Week: Breaking Bad: 7 secrets about the series finale (2013)",
+          "url": "https://theweek.com/articles/459440/breaking-bad-7-secrets-about-series-finale",
+          "quote": "Breaking Bad's midseason premiere was dedicated to Kevin Cordasco, a Calabasas teenager and Breaking Bad superfan who died after a seven-year battle with a rare type of brain cancer.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cut-student-scene",
+      "start_ms": 391982,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This should make one hell of a story.",
+        "cue_start_ms": 391982,
+        "near": [
+          {
+            "text": "No, no, it's-- it's their call.",
+            "cue_start_ms": 384725
+          },
+          {
+            "text": "I know how busy Mr. and Mrs. Schwartz are.",
+            "cue_start_ms": 386677
+          },
+          {
+            "text": "I'm just saying",
+            "cue_start_ms": 412736
+          },
+          {
+            "text": "it's apples and oranges.",
+            "cue_start_ms": 414171
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "A cut scene had Walt, on his way to Gretchen and Elliott, spotted by a former student he has to pay off. Asked what kind of teacher he was: \"a good one.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Week: Breaking Bad: 7 secrets about the series finale (2013)",
+          "url": "https://theweek.com/articles/459440/breaking-bad-7-secrets-about-series-finale",
+          "quote": "Before leaving to confront Gretchen and Elliott, Walt would have been stopped by a former student and be forced to pay him off in order to ensure his silence. Before leaving, Walt would have asked what kind of teacher he was, and been told that he was \"a good one.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "el-paso-sung",
+      "start_ms": 1512765,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "You'd be doing him a favor.",
+        "cue_start_ms": 1512765,
+        "near": [
+          {
+            "text": "Todd, please.",
+            "cue_start_ms": 1500136
+          },
+          {
+            "text": "Don't make me walk you through this.",
+            "cue_start_ms": 1501887
+          },
+          {
+            "text": "Jesus. Did you look at him?",
+            "cue_start_ms": 1507977
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Walt sings \"El Paso\" to himself while building this rig. The ballad of a fugitive drawn back to the place he fled mirrors his final-season arc.",
+      "category": "music",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Felina (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383688709",
+          "quote": "Additionally, Walt sings the song to himself while building his machine gun turret.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Felina (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383688709",
+          "quote": "The story of \"El Paso\" closely mirrors Walter White's character arc in the final season of Breaking Bad.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "laser-hitmen",
+      "start_ms": 1033219,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "Whole thing felt kinda shady, you know, like,",
+        "cue_start_ms": 1033219,
+        "near": [
+          {
+            "text": "know how to feel about all this.",
+            "cue_start_ms": 1029548
+          },
+          {
+            "text": "For real, yo.",
+            "cue_start_ms": 1031717
+          },
+          {
+            "text": "morality-wise?",
+            "cue_start_ms": 1035888
+          },
+          {
+            "text": "How do you feel now?",
+            "cue_start_ms": 1040592
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Walt's \"hitmen\" are Badger and Skinny Pete: their red dots come from laser pointers posing as rifle sights.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Felina (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383688709",
+          "quote": "He claims he hired hitmen, while Badger and Skinny Pete scare them with laser pointers that spoof rifle sights.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lottery-tickets",
+      "start_ms": 1941571,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Those numbers are GPS coordinates.",
+        "cue_start_ms": 1941571,
+        "near": [
+          {
+            "text": "on my birthday,",
+            "cue_start_ms": 1934814
+          },
+          {
+            "text": "and that I gave you that ticket.",
+            "cue_start_ms": 1938034
+          },
+          {
+            "text": "For what?",
+            "cue_start_ms": 1945658
+          },
+          {
+            "text": "A burial site.",
+            "cue_start_ms": 1950329
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Propmaster Mark Hansen prepped about a hundred of these tickets, in every state of wrinkled and dirty, all dusted with Albuquerque's red clay.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "DGA Quarterly: Shot to Remember: Walter White Comes Clean (2019)",
+          "url": "https://www.dga.org/craft/dgaq/issues/1903-summer-2019/shot-to-remember-breaking-bad",
+          "quote": "We have the best propmaster in the business, Mark Hansen. He had about a hundred of these tickets prepped in all possible variations of wrinkled and dirty, all of them dusted with the proper Albuquerque red iron oxide clay.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "m60-problem",
+      "start_ms": 2290438,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "To the clubhouse.",
+        "cue_start_ms": 2290438,
+        "near": [
+          {
+            "text": "No replacement for displacement.",
+            "cue_start_ms": 2275372
+          },
+          {
+            "text": "Where to?",
+            "cue_start_ms": 2288886
+          },
+          {
+            "text": "Just go ahead, just park it",
+            "cue_start_ms": 2308239
+          },
+          {
+            "text": "right in front over here.",
+            "cue_start_ms": 2309606
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The M60 in this car caused the writers trouble: it appeared in the season's first episode with no plan for it, and Gilligan almost dropped it.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Breaking Bad season 5",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384376106",
+          "quote": "Gilligan stated that the introduction of the M60 machine gun in the season's first episode created several problems down the line in writing.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Breaking Bad season 5",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384376106",
+          "quote": "Gilligan was of a mind to simply drop the machine gun but realized this would not work.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "operator-cried",
+      "start_ms": 2086599,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "may I see her?",
+        "cue_start_ms": 2086599,
+        "near": [
+          {
+            "text": "Flynn will be home soon.",
+            "cue_start_ms": 2077790
+          },
+          {
+            "text": "Before I go...",
+            "cue_start_ms": 2082094
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Camera operator Andy Voegeli, a new father, cried so hard during the next shot that he couldn't see through the eyepiece. The take was still usable.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "DGA Quarterly: Shot to Remember: Walter White Comes Clean (2019)",
+          "url": "https://www.dga.org/craft/dgaq/issues/1903-summer-2019/shot-to-remember-breaking-bad",
+          "quote": "Andy Voegeli, our \"A\" camera operator, had just become a father himself. He started crying so hard in the middle of it that he couldn't see through the eyepiece. We were all afraid the camera was shaking and that we'd have to redo it. Luckily, we didn't.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "other-endings",
+      "start_ms": 2949763,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Then do it yourself.",
+        "cue_start_ms": 2949763,
+        "near": [
+          {
+            "text": "I want this.",
+            "cue_start_ms": 2925054
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The writers also discussed endings where Jesse kills Walt, where Walt basically gets away with it, and where only Walt survives.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Salon: Vince Gilligan explains inspiration behind \"Breaking Bad\" ending (2013)",
+          "url": "https://salon.com/2013/09/30/vince_gilligan_explains_inspiration_behind_breaking_bad_ending",
+          "quote": "There was a version we kicked around where Walt is the only one who survives, and he's standing among the wreckage and his whole family is destroyed. That would be a very powerful ending but very much a kick-in-the-teeth kind of ending for the viewers. We talked about a version where Jesse kills Walt.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Salon: Vince Gilligan explains inspiration behind \"Breaking Bad\" ending (2013)",
+          "url": "https://salon.com/2013/09/30/vince_gilligan_explains_inspiration_behind_breaking_bad_ending",
+          "quote": "We talked about a version where Walt more or less gets away with it.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pillar-reveal",
+      "start_ms": 1808738,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "You look terrible.",
+        "cue_start_ms": 1808738,
+        "near": [
+          {
+            "text": "Didn't have to.",
+            "cue_start_ms": 1794841
+          },
+          {
+            "text": "But I feel good.",
+            "cue_start_ms": 1814777
+          },
+          {
+            "text": "So talk.",
+            "cue_start_ms": 1817914
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This reveal was found while scouting: the director called for his location manager, who answered from behind a column. The apartment was rebuilt on a stage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "DGA Quarterly: Shot to Remember: Walter White Comes Clean (2019)",
+          "url": "https://www.dga.org/craft/dgaq/issues/1903-summer-2019/shot-to-remember-breaking-bad",
+          "quote": "I was pondering it, and I called for my location manager, \"Has anyone seen Christian?\" And I heard a voice say, \"Right over here, boss.\" I walked a few steps forward and he was revealed to be standing behind this column.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "DGA Quarterly: Shot to Remember: Walter White Comes Clean (2019)",
+          "url": "https://www.dga.org/craft/dgaq/issues/1903-summer-2019/shot-to-remember-breaking-bad",
+          "quote": "Our production designer, Mark Freeborn, recreated the exact apartment onstage",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "searchers",
+      "start_ms": 2627024,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "This is my partner.",
+        "cue_start_ms": 2627024,
+        "near": [
+          {
+            "text": "Take a look at him.",
+            "cue_start_ms": 2622436
+          },
+          {
+            "text": "Have a gander.",
+            "cue_start_ms": 2624471
+          },
+          {
+            "text": "Right, partner? Right, buddy?",
+            "cue_start_ms": 2629059
+          },
+          {
+            "text": "Hardworking, good partner. 50-50 partner.",
+            "cue_start_ms": 2633730
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "What follows borrows from The Searchers, where John Wayne seems to ride at the captive he vowed to kill, then sweeps her up instead.",
+      "category": "reference",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Salon: Vince Gilligan explains inspiration behind \"Breaking Bad\" ending (2013)",
+          "url": "https://salon.com/2013/09/30/vince_gilligan_explains_inspiration_behind_breaking_bad_ending",
+          "quote": "And then at the end of the movie, on impulse, you think he's riding toward her to shoot her, and instead he sweeps her up off her feet and he carries her away and he says, 'Let's go home.'",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Salon: Vince Gilligan explains inspiration behind \"Breaking Bad\" ending (2013)",
+          "url": "https://salon.com/2013/09/30/vince_gilligan_explains_inspiration_behind_breaking_bad_ending",
+          "quote": "The wonderful western The Searchers has John Wayne looking for Natalie Wood for the entire three-hour length of the movie.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "title-anagram",
+      "start_ms": 316857,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Yes, hello, this is David Linn",
+        "cue_start_ms": 316857,
+        "near": [
+          {
+            "text": "from The New York Times.",
+            "cue_start_ms": 318826
+          },
+          {
+            "text": "May I speak with Susan, please?",
+            "cue_start_ms": 320444
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "\"Felina\" is an anagram of \"finale\". It also nods to Feleena from \"El Paso\" by Marty Robbins, respelled so the anagram works.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Felina (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383688709",
+          "quote": "The episode title, \"Felina\", is an anagram of the word \"finale.\" It is also inspired by the character Feleena from the song \"El Paso\" by Marty Robbins, which is featured throughout the episode.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Felina (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383688709",
+          "quote": "The writers changed the subject's name from Feleena to Felina so that, when used as the title, it could serve as an anagram of finale.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

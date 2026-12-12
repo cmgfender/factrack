@@ -1,0 +1,2728 @@
+{
+  "format": "factrack/0.2",
+  "title": "Star Wars: Episode I - The Phantom Menace",
+  "ids": {
+    "imdb": "tt0120915"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7779565,
+    "release": "1080p.BrRip.x264.BOKUTOX.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "guinness-voice",
+      "start_ms": 185138,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "I have a bad feeling about this.",
+        "cue_start_ms": 185138,
+        "near": [
+          {
+            "text": "Make yourselves comfortable.",
+            "cue_start_ms": 176875
+          },
+          {
+            "text": "My master will be with you shortly.",
+            "cue_start_ms": 178527
+          },
+          {
+            "text": "I don't sense anything. - It's not about the mission, Master.",
+            "cue_start_ms": 187466
+          },
+          {
+            "text": "It's something... elsewhere, elusive.",
+            "cue_start_ms": 190412
+          }
+        ]
+      },
+      "text": "To pass as a young Alec Guinness, McGregor worked with a vocal coach to bring his voice closer to Guinness's, and studied his old performances.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "McGregor had a vocal coach to help his voice sound closer to Guinness's. He also studied several of Guinness's performances, from his early work and the original Star Wars films.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "qigong",
+      "start_ms": 205329,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Be mindful of the living Force, young Padawan.",
+        "cue_start_ms": 205329,
+        "near": [
+          {
+            "text": "But Master Yoda said I should be mindful of the future.",
+            "cue_start_ms": 200257
+          },
+          {
+            "text": "But not at the expense of the moment.",
+            "cue_start_ms": 203193
+          },
+          {
+            "text": "Yes, Master.",
+            "cue_start_ms": 208400
+          },
+          {
+            "text": "How do you think this trade viceroy will deal with the chancellor's demands?",
+            "cue_start_ms": 212863
+          }
+        ]
+      },
+      "text": "Qui-Gon's name comes from qigong, the Chinese practice of meditation and cultivating the flow of vital energy, or qi.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "The name \"Qui-Gon\" adapts the term qigong, which refers to a Chinese discipline involving meditation and cultivation of the flow of the vital energy called \"qi\" for healing, health, and combat.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-digital-gas",
+      "start_ms": 326548,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "They must be dead by now.",
+        "cue_start_ms": 326548,
+        "near": [
+          {
+            "text": "Shields up!",
+            "cue_start_ms": 311471
+          },
+          {
+            "text": "Destroy what's left of them.",
+            "cue_start_ms": 329222
+          },
+          {
+            "text": "Oh! Excuse me.",
+            "cue_start_ms": 340027
+          },
+          {
+            "text": "Check it out, Corporal. We'll cover you. - Roger, roger.",
+            "cue_start_ms": 342384
+          }
+        ]
+      },
+      "text": "In a film packed with about 1,950 effects shots, this toxic gas scene is the only sequence with no digital alteration at all.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "About 1,950 of the shots in The Phantom Menace have visual effects. The scene in which toxic gas is released on the Jedi is the only sequence with no digital alteration.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rigid-body",
+      "start_ms": 355779,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "We lost the transmission, sir.",
+        "cue_start_ms": 355779,
+        "near": [
+          {
+            "text": "Uh-oh. Blast them.",
+            "cue_start_ms": 346449
+          },
+          {
+            "text": "What is going on down there?",
+            "cue_start_ms": 353843
+          },
+          {
+            "text": "Have you ever encountered a Jedi knight before, sir?",
+            "cue_start_ms": 362062
+          },
+          {
+            "text": "Well, no, but I don't... Seal off the bridge.",
+            "cue_start_ms": 365148
+          }
+        ]
+      },
+      "text": "All those droid pieces clattering to the floor were too many to animate by hand, so the effects team had to build a new rigid body physics system.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "there were lots of shots of Jedi cutting through battle droids, so the pieces of the battle droid clatter down onto the ground and that’s hard to animate completely from scratch, and there were so many shots, that, all right, we can’t fake it through that. We need to have a rigid body dynamic system.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "droid-sculpture",
+      "start_ms": 453401,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Battle droids. - It's an invasion army.",
+        "cue_start_ms": 453401,
+        "near": [
+          {
+            "text": "They're no match for droidekas.",
+            "cue_start_ms": 437357
+          },
+          {
+            "text": "Sir! They've gone up the ventilation shaft.",
+            "cue_start_ms": 440383
+          },
+          {
+            "text": "This is an odd play for the Trade Federation.",
+            "cue_start_ms": 458129
+          },
+          {
+            "text": "We've got to warn the Naboo and contact Chancellor Valorum.",
+            "cue_start_ms": 461012
+          }
+        ]
+      },
+      "text": "Lucas asked for a robotic stormtrooper. The breakthrough came from a photo book of African sculpture, which gave the battle droids their long heads.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I found this one photo book on African sculptures and that inspired me to lean toward them, because those sculptures have this wonderful way of stylizing the human form. It was very elegant and almost looked mechanical. I loved the proportions, and that’s where the elongated head came from.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I took what I heard from George too literally when he described that he wanted a robotic stormtrooper.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "white-face",
+      "start_ms": 479133,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "It's Queen Amidala herself.",
+        "cue_start_ms": 479133,
+        "near": [
+          {
+            "text": "The negotiations were short.",
+            "cue_start_ms": 472574
+          },
+          {
+            "text": "Sir, a transmission from the planet.",
+            "cue_start_ms": 476257
+          },
+          {
+            "text": "At last we are getting results.",
+            "cue_start_ms": 481132
+          },
+          {
+            "text": "Again you come before us, Your Highness.",
+            "cue_start_ms": 484811
+          }
+        ]
+      },
+      "text": "Iain McCaig built the queen's look from things seen across cultures: her white face paint echoes Japanese geishas, married women in Mongolia and Queen Elizabeth I.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: Phantom at 25 | Iain McCaig Talks Darth Maul, Queen Amidala, and Working with George Lucas (2024)",
+          "url": "https://www.starwars.com/news/iain-mccaig-the-phantom-menace",
+          "quote": "Queen Amidala's white face paint, for example, could be found in Japanese Geishas, the traditional appearance of married women in Mongolia, as well as England’s Queen Elizabeth I.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: Phantom at 25 | Iain McCaig Talks Darth Maul, Queen Amidala, and Working with George Lucas (2024)",
+          "url": "https://www.starwars.com/news/iain-mccaig-the-phantom-menace",
+          "quote": "McCaig tried to ensure that each design pulled inspiration from elements in three different locations around the world, or three different time periods, or a combination of both.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "throne-gown",
+      "start_ms": 561968,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "A communications disruption can mean only one thing: invasion.",
+        "cue_start_ms": 561968,
+        "near": [
+          {
+            "text": "What's happening?",
+            "cue_start_ms": 557691
+          },
+          {
+            "text": "Check the transmission generator.",
+            "cue_start_ms": 559990
+          },
+          {
+            "text": "The Federation would not dare go that far.",
+            "cue_start_ms": 566616
+          },
+          {
+            "text": "The senate would revoke their trade franchise, and they'd be finished.",
+            "cue_start_ms": 568965
+          }
+        ]
+      },
+      "text": "The red throne room gown is red silk in 20 to 30 panels and took about two months to make. Lighting it up took a great big battery, kept out of sight.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "Originally, I was making the dress in velvet. I changed from that and used a red silk. I think it was between 20 and 30 panels, and it took about two months to make.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "Now there would be lots of different ways to light it, but then there were less. So it had a great big battery, but you can’t see that",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cassiobury",
+      "start_ms": 660376,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Oh, no! - Get away! Get out of here!",
+        "cue_start_ms": 660376,
+        "near": [
+          {
+            "text": "If they're down here, sir, we'll find them.",
+            "cue_start_ms": 639652
+          },
+          {
+            "text": "Use caution. These Jedi are not to be underestimated.",
+            "cue_start_ms": 642255
+          },
+          {
+            "text": "Get down!",
+            "cue_start_ms": 663554
+          },
+          {
+            "text": "Ay-yee-yee! Wha!",
+            "cue_start_ms": 666538
+          }
+        ]
+      },
+      "text": "These Naboo forest scenes weren't shot on some alien world but in Cassiobury Park in Watford, Hertfordshire.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "The forest scenes on Naboo were filmed at Cassiobury Park in Watford, Hertfordshire.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "best-jump",
+      "start_ms": 698321,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Oh, no! - Stay down!",
+        "cue_start_ms": 698321,
+        "near": [
+          {
+            "text": "That won't be necessary. - Oh, but it 'tis.",
+            "cue_start_ms": 693012
+          },
+          {
+            "text": "'Tis demanded by the gods, it 'tis.",
+            "cue_start_ms": 695248
+          },
+          {
+            "text": "You saved my again.",
+            "cue_start_ms": 708664
+          },
+          {
+            "text": "What's this? - A local.",
+            "cue_start_ms": 710616
+          }
+        ]
+      },
+      "text": "This leap was Ahmed Best's idea. Told to duck, he pitched jumping straight up and diving down instead. Liam Neeson laughed and walked him over to Lucas, who said yes.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "StarWars.com: Phantom at 25 | Ahmed Best on the Creation and Legacy of Jar Jar Binks (2024)",
+          "url": "https://www.starwars.com/news/ahmed-best-the-phantom-menace",
+          "quote": "“I said, ‘Instead of ducking, why don’t I jump straight up and dive onto the ground?’ He started laughing and said, ‘That’s a good idea. Come on.’” Neeson walked him over to Lucas, and encouraged Best to pitch the idea. Lucas agreed, and Best’s movement appeared in the final film.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "orange-jarjar",
+      "start_ms": 719050,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Ex-squeeze-me, but de mostest safest place would be Gunga City.",
+        "cue_start_ms": 719050,
+        "near": [
+          {
+            "text": "Let's get out of here before more droids show up. - More?",
+            "cue_start_ms": 712556
+          },
+          {
+            "text": "\"More\" did you spake?",
+            "cue_start_ms": 716332
+          },
+          {
+            "text": "Is where I grew up. 'Tis a hidden city.",
+            "cue_start_ms": 723890
+          },
+          {
+            "text": "A city? - Uh-huh.",
+            "cue_start_ms": 728603
+          }
+        ]
+      },
+      "text": "Jar Jar was first designed with green skin. The team switched him to orange after realizing most real water creatures aren't green.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "Jar Jar Binks was originally designed with green skin. The design team later realized that most aquatic creatures on our own planet don’t sport green hues, so they changed his skin tone to orange instead.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blessed-nass",
+      "start_ms": 893733,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Tkk-tkk-tkk-tkk-tkk-tkk-tkk! Yousa cannot bees hair.",
+        "cue_start_ms": 893733,
+        "near": [
+          {
+            "text": "Yousa in big dudu dis time.",
+            "cue_start_ms": 876753
+          },
+          {
+            "text": "Ay, ay.",
+            "cue_start_ms": 882273
+          },
+          {
+            "text": "Dis army of Mackineeks up dare is new weesong.",
+            "cue_start_ms": 898170
+          },
+          {
+            "text": "A droid army is about to attack the Naboo. We must warn them.",
+            "cue_start_ms": 902881
+          }
+        ]
+      },
+      "text": "Brian Blessed first auditioned for the Naboo governor, Sio Bibble, and was judged too loud. That bigger than life energy got him Boss Nass instead.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Brian Blessed originally auditioned for the role of Sio Bibble, the Governor of Naboo, for which he was considered \"too loud.\" Casting director Robin Gurland approached him to play Nass because it was a \"bigger than life\" character",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "food-chains",
+      "start_ms": 1110412,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "There's always a bigger fish. - Mesa tink we goen back now.",
+        "cue_start_ms": 1110412,
+        "near": [
+          {
+            "text": "Wuh-oh!",
+            "cue_start_ms": 1094164
+          },
+          {
+            "text": "Big gooberfish! Huge-o teeth!",
+            "cue_start_ms": 1097201
+          },
+          {
+            "text": "The invasion is on schedule, my lord.",
+            "cue_start_ms": 1125901
+          },
+          {
+            "text": "I have the senate bogged down in procedures.",
+            "cue_start_ms": 1128904
+          }
+        ]
+      },
+      "text": "Creature designer Terryl Whitlatch sometimes worked out whole food chains for the film's creatures, even though only a small slice of them reached the screen.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Terryl Whitlatch, who had a background on zoology and anatomy, was in charge of creature design. Many of the aliens are hybrids, combining features of real animals. At times, entire food chains were developed, even though only a small percentage of them would appear in the film.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "salt-falls",
+      "start_ms": 1269299,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Viceroy, we have captured the queen.",
+        "cue_start_ms": 1269299,
+        "near": [
+          {
+            "text": "Ah, victory.",
+            "cue_start_ms": 1271331
+          },
+          {
+            "text": "Mmm, dis'n loverly.",
+            "cue_start_ms": 1286898
+          },
+          {
+            "text": "How will you explain this invasion to the senate?",
+            "cue_start_ms": 1295667
+          }
+        ]
+      },
+      "text": "Those Naboo waterfalls are salt. Real footage of salt pouring over an edge was digitized and used to create the texture of rushing water.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "The waterfalls of Naboo were created with salt. Real-life footage of salt flowing off an edge was filmed, imported into a computer, and then used to digitally create the texture of rushing water.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "theed-miniatures",
+      "start_ms": 1298295,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "The queen and I will sign a treaty that will legitimize our occupation here.",
+        "cue_start_ms": 1298295,
+        "near": [
+          {
+            "text": "Mmm, dis'n loverly.",
+            "cue_start_ms": 1286898
+          },
+          {
+            "text": "How will you explain this invasion to the senate?",
+            "cue_start_ms": 1295667
+          },
+          {
+            "text": "I have assurances it will be ratified by the senate.",
+            "cue_start_ms": 1302820
+          },
+          {
+            "text": "I will not cooperate. - Now, now, Your Highness.",
+            "cue_start_ms": 1305996
+          }
+        ]
+      },
+      "text": "For all the digital work, much of Theed is miniatures. The models were shot outdoors in sunlight on a tabletop, and buildings were turned and moved for new angles.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: Phantom at 25 | John Knoll Breaks Down 3 Iconic Visual Effects from Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/john-knoll-star-wars-the-phantom-menace",
+          "quote": "I got the model shop started building a pretty big selection of miniatures that were probably 48th scale or so, maybe a little bit bigger than that, of a whole bunch of buildings in Theed city, with the idea being that we would set them up on an outdoor tabletop and shoot them in sunlight",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: Phantom at 25 | John Knoll Breaks Down 3 Iconic Visual Effects from Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/john-knoll-star-wars-the-phantom-menace",
+          "quote": "you could take a bunch of the buildings here and you could turn 'em 90 degrees, rearrange 'em, and get what looked like a unique view, any direction you looked.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "portman-voice",
+      "start_ms": 1413410,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Thank you, Ambassador, but my place is with my people.",
+        "cue_start_ms": 1413410,
+        "near": [
+          {
+            "text": "There are too many of them. - That won't be a problem.",
+            "cue_start_ms": 1406731
+          },
+          {
+            "text": "Your Highness, under the circumstances, I suggest you come to Coruscant with us.",
+            "cue_start_ms": 1409520
+          },
+          {
+            "text": "They will kill you if you stay. - They wouldn't dare.",
+            "cue_start_ms": 1416395
+          },
+          {
+            "text": "They need her to sign a treaty to make this invasion of theirs legal. They can't afford to kill her.",
+            "cue_start_ms": 1419164
+          }
+        ]
+      },
+      "text": "Natalie Portman got a surprise when she saw the finished film: her queen's voice had been digitally altered and brought down in register.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "“I was surprised when I saw the film,” Portman told Empire magazine, “because they digitally altered my voice and brought it down in register.”",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "burtt-droids",
+      "start_ms": 1477697,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "Uh, wait. You're under arrest.",
+        "cue_start_ms": 1477697,
+        "near": [
+          {
+            "text": "I'm taking these people to Coruscant.",
+            "cue_start_ms": 1469521
+          },
+          {
+            "text": "Where are you taking them? - To Coruscant.",
+            "cue_start_ms": 1471623
+          },
+          {
+            "text": "Coruscant? Uh, that doesn't compute.",
+            "cue_start_ms": 1474960
+          },
+          {
+            "text": "Come on. Move!",
+            "cue_start_ms": 1485328
+          }
+        ]
+      },
+      "text": "That goofy 'You're under arrest' is sound designer Ben Burtt. He also voiced the very first droid 'Roger, roger.'",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: Phantom at 25 | Skywalker Sound's Matthew Wood Explains Why The Phantom Menace Was His Favorite Movie to Work On (2024)",
+          "url": "https://www.starwars.com/news/matthew-wood-the-phantom-menace",
+          "quote": "“One of the goofier droid voices is the one that says, ‘You’re under arrest.’ That’s Ben,” says Wood, who confirms that the first instance of a droid saying “Roger, roger” was also Burtt.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nine-artoos",
+      "start_ms": 1588288,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "That little droid did it. He bypassed the main power drive.",
+        "cue_start_ms": 1588288,
+        "near": [
+          {
+            "text": "The shields are gone.",
+            "cue_start_ms": 1574806
+          },
+          {
+            "text": "The power's back!",
+            "cue_start_ms": 1584310
+          },
+          {
+            "text": "Deflector shields up at maximum.",
+            "cue_start_ms": 1591892
+          },
+          {
+            "text": "There's not enough power to get us to Coruscant. The hyperdrive is leaking.",
+            "cue_start_ms": 1604073
+          }
+        ]
+      },
+      "text": "Nine R2-D2s were built. One held Kenny Baker, seven ILM ones ran on wheelchair motors, and a British pneumatic one, able to drive over sand, worked in Tunisia.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Nine R2-D2 models were created; one was for actor Kenny Baker to be dropped into, seven were built by ILM and featured two wheelchair motors",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "the British studio produced a pneumatic R2-D2 that could shift from two to three legs and was mostly used in Tunisia because its motor drive system allowed it to drive over sand.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "maul-nightmare",
+      "start_ms": 1661677,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "This is my apprentice, Darth Maul.",
+        "cue_start_ms": 1661677,
+        "near": [
+          {
+            "text": "It's out of our range.",
+            "cue_start_ms": 1656132
+          },
+          {
+            "text": "Not for a Sith.",
+            "cue_start_ms": 1658434
+          },
+          {
+            "text": "He will find your lost ship.",
+            "cue_start_ms": 1666543
+          },
+          {
+            "text": "This is getting out of hand.",
+            "cue_start_ms": 1674218
+          }
+        ]
+      },
+      "text": "The script called Maul a vision from your worst nightmare. McCaig drew his own for Lucas, who shrieked, slapped the folder shut and asked for his second worst nightmare.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: Phantom at 25 | Iain McCaig Talks Darth Maul, Queen Amidala, and Working with George Lucas (2024)",
+          "url": "https://www.starwars.com/news/iain-mccaig-the-phantom-menace",
+          "quote": "So I drew that face for George, put it in a folder and slid it across to him at the next meeting. He took one look, shrieked, and slapped it closed again. ‘Give me your second worst nightmare,’ he said.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: Phantom at 25 | Iain McCaig Talks Darth Maul, Queen Amidala, and Working with George Lucas (2024)",
+          "url": "https://www.starwars.com/news/iain-mccaig-the-phantom-menace",
+          "quote": "describing Darth Maul as “a vision from your worst nightmare.”",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mos-espa",
+      "start_ms": 1860913,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Moisture farms, for the most part.",
+        "cue_start_ms": 1860913,
+        "near": [
+          {
+            "text": "This is not a good idea.",
+            "cue_start_ms": 1844077
+          },
+          {
+            "text": "Stay close to me.",
+            "cue_start_ms": 1845378
+          },
+          {
+            "text": "Some indigenous tribes and scavengers.",
+            "cue_start_ms": 1864976
+          },
+          {
+            "text": "The few space ports like this one are havens for those that don't wish to be found.",
+            "cue_start_ms": 1868921
+          }
+        ]
+      },
+      "text": "Mos Espa was built outside the town of Tozeur in Tunisia. Old Tunisian hotels inspired it, and a marketplace was added to set it apart from Mos Eisley.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "The Tunisian desert was again used for the Tatooine scenes; Mos Espa was built outside the city of Tozeur.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Mos Espa—which was also inspired by old Tunisian hotels and buildings and had touches such as a marketplace to differentiate it from A New Hope's Mos Eisley",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "your-queen",
+      "start_ms": 1998507,
+      "duration_ms": 11300,
+      "anchor": {
+        "text": "I don't fully understand. This is a strange place to me.",
+        "cue_start_ms": 1998507,
+        "near": [
+          {
+            "text": "You're a slave?",
+            "cue_start_ms": 1991851
+          },
+          {
+            "text": "I'm a person, and my name is Anakin. - I'm sorry.",
+            "cue_start_ms": 1993819
+          },
+          {
+            "text": "Hmm. Hmm.",
+            "cue_start_ms": 2001627
+          },
+          {
+            "text": "Where... Wheres yousa goin?",
+            "cue_start_ms": 2004557
+          }
+        ]
+      },
+      "text": "McCaig kept drawing Natalie Portman, whom he'd seen in The Professional, as the queen. Asked if he knew her, he said: No, sir, but she's your queen. She was cast soon after.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "Every time I would start with Natalie Portman, because I had seen her in The Professional. I counted the years from that to this and realized she was exactly the right age for the queen",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "George came up to me at one point and said, “Do you know this girl?” And I said, “No, sir, but she’s your queen.” And lo and behold, she was cast shortly after!",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "watto-tusk",
+      "start_ms": 2022111,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "A T-14 hyperdrive generator. Thee in luck.",
+        "cue_start_ms": 2022111,
+        "near": [
+          {
+            "text": "I got ya. - Hey!",
+            "cue_start_ms": 2013800
+          },
+          {
+            "text": "What? - Hit the nose.",
+            "cue_start_ms": 2015378
+          },
+          {
+            "text": "I'm the only one hereabouts who has one.",
+            "cue_start_ms": 2025781
+          },
+          {
+            "text": "But thee might as well buy a new ship. It would be cheaper, I think, huh?",
+            "cue_start_ms": 2028040
+          }
+        ]
+      },
+      "text": "Watto was designed with two big tusks, but they would have blocked his lips from forming m and b sounds. One was broken off, giving him his lopsided smile.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "The Toydarian was originally designed with two large tusks on either side of his trunk-like nose, but they would have prevented his lips from fully shaping words with an m or a b. One tusk was broken off and his lopsided smile was born.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sebulba-design",
+      "start_ms": 2187520,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Careful, Sebulba.",
+        "cue_start_ms": 2187520,
+        "near": [
+          {
+            "text": "Who, mesa?",
+            "cue_start_ms": 2181119
+          },
+          {
+            "text": "Ouch! Ouch!",
+            "cue_start_ms": 2185715
+          },
+          {
+            "text": "He's a big-time outlander.",
+            "cue_start_ms": 2189366
+          },
+          {
+            "text": "I'd hate to see you diced before we race again.",
+            "cue_start_ms": 2191410
+          }
+        ]
+      },
+      "text": "Lucas pitched Sebulba as a mix of spider, orangutan and sloth. He also got a camel's face, and his outfit borrows from medieval armor.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Lucas described Sebulba's design as \"a spider crossed with an orangutan crossed with a sloth\", with a camel-like face, and clothing inspired by medieval armor.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-sandstorm",
+      "start_ms": 2239156,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "This storm will slow them down.",
+        "cue_start_ms": 2239156,
+        "near": [
+          {
+            "text": "But... But...",
+            "cue_start_ms": 2227441
+          },
+          {
+            "text": "But mesa doen notin!",
+            "cue_start_ms": 2228710
+          },
+          {
+            "text": "Looks pretty bad.",
+            "cue_start_ms": 2241770
+          },
+          {
+            "text": "Panaka. - Receiving a message from home.",
+            "cue_start_ms": 2244975
+          }
+        ]
+      },
+      "text": "Life imitated art: a real sandstorm hit Tozeur after the third day of filming and wrecked most of the Mos Espa set. The Tunisian army helped rebuild it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "On the night following the third day of shooting in Tozeur, an unexpected sandstorm destroyed many of the sets and props.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "After a monstrous storm destroyed almost everything on the Mos Espa set, the Tunisian army helped rebuild it.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bunraku-3po",
+      "start_ms": 2335798,
+      "duration_ms": 11400,
+      "anchor": {
+        "text": "Oh. Oh. Uh... Where is everybody?",
+        "cue_start_ms": 2335798,
+        "near": [
+          {
+            "text": "You really like him?",
+            "cue_start_ms": 2329539
+          },
+          {
+            "text": "He's a protocol droid to help Mom. Watch.",
+            "cue_start_ms": 2331359
+          },
+          {
+            "text": "Whoops. Yeah.",
+            "cue_start_ms": 2340169
+          },
+          {
+            "text": "Oh, hello.",
+            "cue_start_ms": 2344346
+          }
+        ]
+      },
+      "text": "This bare C-3PO is a real puppet strapped to the front of Industrial Light & Magic's Michael Lynch, Japanese bunraku style. Lynch was erased from the film in post-production.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Industrial Light & Magic's Michael Lynch, dressed in a color closely matching the background—in a manner similar to the Japanese puppet theater Bunraku—manipulated a skeletal C-3PO figure attached to his front while Daniels read his lines off-camera. The puppeteer was erased from the film during post-production.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-scene",
+      "start_ms": 2437060,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "At last we will reveal ourselves to the Jedi.",
+        "cue_start_ms": 2437060,
+        "near": [
+          {
+            "text": "Move against the Jedi first.",
+            "cue_start_ms": 2430294
+          },
+          {
+            "text": "You will then have no difficulty in taking the queen to Naboo to sign the treaty.",
+            "cue_start_ms": 2432406
+          },
+          {
+            "text": "At last we will have revenge.",
+            "cue_start_ms": 2439581
+          },
+          {
+            "text": "You have been well-trained, my young apprentice.",
+            "cue_start_ms": 2442118
+          }
+        ]
+      },
+      "text": "This balcony talk between Darth Sidious and Darth Maul on Coruscant was the very first scene filmed for the movie, in 1997.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "The very first scene of The Phantom Menace that was filmed featured Darth Sidious and Darth Maul. Their balcony chat on Coruscant marked the beginning of production in 1997.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jarjar-tongue",
+      "start_ms": 2494621,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Don't do that again.",
+        "cue_start_ms": 2494621,
+        "near": [
+          {
+            "text": "They have Podracing on Malastare. Very fast, very dangerous.",
+            "cue_start_ms": 2483164
+          },
+          {
+            "text": "I'm the only human who can do it.",
+            "cue_start_ms": 2488382
+          },
+          {
+            "text": "You must have Jedi reflexes if you race pods.",
+            "cue_start_ms": 2490336
+          },
+          {
+            "text": "What makes you think that?",
+            "cue_start_ms": 2506996
+          }
+        ]
+      },
+      "text": "Jar Jar's tongue flick came from Lucas thinking of him as a salamander that eats flies. He wanted a funny beat like the ones he gave Threepio and the Ewoks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "Jar Jar flicking his tongue came into being because he’s a salamander. He does eat flies with his tongue. So the idea of putting that in the scene just seemed like a humorous moment. It’s similar to moments we had for Threepio and the Ewoks",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "birdcage-maserati",
+      "start_ms": 2580709,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "I built a racer. It's the fastest ever.",
+        "cue_start_ms": 2580709,
+        "near": [
+          {
+            "text": "Gambling. Everything here revolves around betting on those awful races.",
+            "cue_start_ms": 2571997
+          },
+          {
+            "text": "Podracing. Greed can be a powerful ally.",
+            "cue_start_ms": 2576475
+          },
+          {
+            "text": "There's a big race tomorrow on Boonta Eve.",
+            "cue_start_ms": 2583844
+          },
+          {
+            "text": "You could enter my pod. - Anakin!",
+            "cue_start_ms": 2586353
+          }
+        ]
+      },
+      "text": "Anakin's plain cockpit got more personality from a real race car: the designers were asked to reference the 1963 Birdcage Maserati.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "George decided he wanted it to have a little bit more personality. He asked us to reference the Birdcage Maserati, the 1963 Birdcage.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-father",
+      "start_ms": 2842268,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "There was no father.",
+        "cue_start_ms": 2842268,
+        "near": [
+          {
+            "text": "The Force is unusually strong with him. That much is clear.",
+            "cue_start_ms": 2833330
+          },
+          {
+            "text": "Who was his father?",
+            "cue_start_ms": 2837905
+          },
+          {
+            "text": "I carried him, I gave birth, I raised him.",
+            "cue_start_ms": 2845473
+          },
+          {
+            "text": "I can't explain what happened.",
+            "cue_start_ms": 2849860
+          }
+        ]
+      },
+      "text": "The film borrows a Christian narrative here: Anakin is the prophesied Chosen One, conceived through a virgin birth.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "The Star Wars film cycle features a similar Christian narrative involving Anakin Skywalker; he is the \"Chosen One\"—the individual prophesied to bring balance to the Force—who was conceived of a virgin birth.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "airport-engines",
+      "start_ms": 2986214,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "It's working! It's working!",
+        "cue_start_ms": 2986214,
+        "near": [
+          {
+            "text": "You're quite right. He's very odd indeed.",
+            "cue_start_ms": 2962197
+          },
+          {
+            "text": "Oh. Th... Thank you.",
+            "cue_start_ms": 2966407
+          },
+          {
+            "text": "Stay still, Ani. Let me clean this cut.",
+            "cue_start_ms": 3000113
+          },
+          {
+            "text": "There's so many. Do they all have a system of planets?",
+            "cue_start_ms": 3003191
+          }
+        ]
+      },
+      "text": "Chiang's pod designs didn't click until he visited a maintenance bay at San Francisco International Airport and saw giant jet engines stripped of their cowlings.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I finally decided to do research and went to the maintenance bay at the San Francisco [International] Airport. Seeing these giant engines stripped of their cowling, hanging in these spaces, I was just awestruck.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "digital-blood",
+      "start_ms": 3026610,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "What are you doing? - Checking your blood for infections.",
+        "cue_start_ms": 3026610,
+        "near": [
+          {
+            "text": "There we are. Good as new.",
+            "cue_start_ms": 3020736
+          },
+          {
+            "text": "Ani, I'm not gonna tell you again.",
+            "cue_start_ms": 3023265
+          },
+          {
+            "text": "Go on. You have a big day tomorrow.",
+            "cue_start_ms": 3030086
+          },
+          {
+            "text": "Sleep well, Ani.",
+            "cue_start_ms": 3033871
+          }
+        ]
+      },
+      "text": "Shot mainly on 35mm film, the movie still slipped in a couple of digitally shot scenes, including this one of Qui-Gon taking Anakin's blood.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "A couple of digitally shot scenes made it into the movie, one of them being of Qui-Gon taking a blood sample of Anakin Skywalker.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "The Phantom Menace was the final Star Wars film to be shot mainly on 35mm film until The Force Awakens (2015).",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "secombe-ripper",
+      "start_ms": 3145767,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Not if your ship belongs to me, I think, huh?",
+        "cue_start_ms": 3145767,
+        "near": [
+          {
+            "text": "Patience, my blue friend. You'll have your winnings before the suns set.",
+            "cue_start_ms": 3139643
+          },
+          {
+            "text": "And we'll be far away from here.",
+            "cue_start_ms": 3143776
+          },
+          {
+            "text": "I warn you, no funny business.",
+            "cue_start_ms": 3150095
+          },
+          {
+            "text": "You don't think Anakin can win? - Don't get me wrong, no.",
+            "cue_start_ms": 3153689
+          }
+        ]
+      },
+      "text": "Watto's voice, Andy Secombe, says the accent he used is Italian, and cites Michael Ripper's work in Hammer horror films as his inspiration.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Watto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389661356",
+          "quote": "Andy Secombe himself, who provided the voice of Watto, when asked about the similarities between the character and Fagin, stated that Watto is not Jewish, and the accent he used for voicing the character is Italian. He also cited Michael Ripper's performance in Hammer films as inspiration.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fode-beed",
+      "start_ms": 3329945,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "I see Ben Quadinaros from the Tund System.",
+        "cue_start_ms": 3329945,
+        "near": [
+          {
+            "text": "And a big turnout here from all corners of the outer rim territories.",
+            "cue_start_ms": 3318644
+          },
+          {
+            "text": "I see the contestants are making their way out onto the starting grid.",
+            "cue_start_ms": 3324346
+          },
+          {
+            "text": "Two-time winner Boles Roor.",
+            "cue_start_ms": 3338534
+          },
+          {
+            "text": "Running champion...",
+            "cue_start_ms": 3341315
+          }
+        ]
+      },
+      "text": "The double-headed announcer was first filmed with Greg Proops and Scott Capurro in makeup and blue suits. The effects crew disliked it and made Fode and Beed fully digital.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Greg Proops and Scott Capurro were filmed wearing makeup and blue bodysuits so their heads could be joined in a computer-generated body. The visual effects crew did not like the original results and crafted Fode and Beed as an entirely computer generated alien.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bib-fortuna",
+      "start_ms": 3487210,
+      "duration_ms": 12300,
+      "anchor": {
+        "text": "Jabba the Hutt.",
+        "cue_start_ms": 3487210,
+        "near": [
+          {
+            "text": "I will.",
+            "cue_start_ms": 3474701
+          },
+          {
+            "text": "May the Force be with you.",
+            "cue_start_ms": 3476375
+          },
+          {
+            "text": "Welcome, race fans.",
+            "cue_start_ms": 3499193
+          },
+          {
+            "text": "Begin the race!",
+            "cue_start_ms": 3504685
+          }
+        ]
+      },
+      "text": "Jabba is voiced by sound designer Ben Burtt, and the Bib Fortuna beside him is Skywalker Sound's Matthew Wood, who got the part because he resembled the actor already fitted for the makeup.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Matthew Wood appears as the Twi'lek Bib Fortuna alongside a CGI Jabba the Hutt, who is voiced by Ben Burtt.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: Phantom at 25 | Skywalker Sound's Matthew Wood Explains Why The Phantom Menace Was His Favorite Movie to Work On (2024)",
+          "url": "https://www.starwars.com/news/matthew-wood-the-phantom-menace",
+          "quote": "I was skinny and had similar facial features as the person who’d been fitted for the makeup.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "laundry-bucket",
+      "start_ms": 3537355,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Start your engines.",
+        "cue_start_ms": 3537355,
+        "near": [
+          {
+            "text": "The queen trusts my judgement, young handmaiden.",
+            "cue_start_ms": 3529349
+          },
+          {
+            "text": "You should too.",
+            "cue_start_ms": 3532317
+          },
+          {
+            "text": "You assume too much.",
+            "cue_start_ms": 3534710
+          }
+        ]
+      },
+      "text": "Ben Burtt's early test cut of the podrace ran about 25 minutes. For the racers, he filmed his son Benny in a laundry bucket with a leaf blower in his hair.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I needed shots of the racers in the pods, so I started by shooting my son Benny just sitting in a big laundry bucket, and blowing a [leaf] blower on his hair",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I came up with maybe a 25-minute long race [Laughs] and it had just about every possible interesting crash and thing I could imagine in it.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "parking-lot-rocks",
+      "start_ms": 3639563,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "He will be hard-pressed to catch up with the leaders.",
+        "cue_start_ms": 3639563,
+        "near": [
+          {
+            "text": "Well, it looks like Quadinaros is having engine trouble also.",
+            "cue_start_ms": 3623463
+          },
+          {
+            "text": "Come on, Ani!",
+            "cue_start_ms": 3629035
+          },
+          {
+            "text": "And there goes Skywalker! - Go, Ani, go!",
+            "cue_start_ms": 3636684
+          }
+        ]
+      },
+      "text": "To fake terrain at 500 miles per hour, ILM photographed rock models in its parking lot from many angles and laid the photos onto digital terrain.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: Phantom at 25 | John Knoll Breaks Down 3 Iconic Visual Effects from Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/john-knoll-star-wars-the-phantom-menace",
+          "quote": "Huston and Knoll moved the models into the ILM parking lot, took photos of them from multiple angles, then superimposed those onto the digital version. It worked.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: Phantom at 25 | John Knoll Breaks Down 3 Iconic Visual Effects from Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/john-knoll-star-wars-the-phantom-menace",
+          "quote": "Knoll saw the podracers as moving at 500 miles per hour",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spring-frames",
+      "start_ms": 3781677,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "It looks like Skywalker is moving up in the field.",
+        "cue_start_ms": 3781677,
+        "near": [
+          {
+            "text": "Where is Master Anakin?",
+            "cue_start_ms": 3771360
+          },
+          {
+            "text": "Yay! Yippee!",
+            "cue_start_ms": 3784767
+          },
+          {
+            "text": "He has to complete two more circuits?",
+            "cue_start_ms": 3793628
+          },
+          {
+            "text": "Oh, dear.",
+            "cue_start_ms": 3796004
+          }
+        ]
+      },
+      "text": "The pods weren't animated directly. The effects team hung them on springs from an animated frame so they'd bob and bounce on their own.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "So that’s how the animation system worked, we weren’t actually animating the pods directly. We’re animating this frame that was holding them up.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I said I want to try setting something up like this in 3D where we make up a frame and we suspend the pods from springs that attach to the frame.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "747-engines",
+      "start_ms": 3971093,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Skywalker's been forced onto the service ramp!",
+        "cue_start_ms": 3971093,
+        "near": [
+          {
+            "text": "Go, Ani!",
+            "cue_start_ms": 3943163
+          },
+          {
+            "text": "Whoa-oa!",
+            "cue_start_ms": 3978300
+          },
+          {
+            "text": "It's Skywalker! - Sebulba!",
+            "cue_start_ms": 3995426
+          }
+        ]
+      },
+      "text": "For podracer research, the effects crew scavenged four Boeing 747 engines from a jet junkyard outside Phoenix. Life-size replicas were sent to Tunisia.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "To research for the podrace vehicles, the visual effects crew visited a jet aircraft junkyard outside Phoenix, Arizona and scavenged four Boeing 747 engines. Life-sized replicas of the engines were built and sent to Tunisia to provide reference in the film.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "niners-crowd",
+      "start_ms": 4179322,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "The crowds are going nuts!",
+        "cue_start_ms": 4179322,
+        "near": [
+          {
+            "text": "Ya eeka buta! Whoo-hoo-hoo!",
+            "cue_start_ms": 4173182
+          },
+          {
+            "text": "I can't believe it.",
+            "cue_start_ms": 4177564
+          },
+          {
+            "text": "Ooh! Ooh!!",
+            "cue_start_ms": 4181079
+          },
+          {
+            "text": "Ooh! Ooh! Ooh! Ooh!!",
+            "cue_start_ms": 4185282
+          }
+        ]
+      },
+      "text": "Some of the podrace crowd's cheers and jeers come from a San Francisco 49ers game, recorded by Ben Burtt himself.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "Some of the cheers and jeers emanating from the audience at the podrace are from a San Francisco 49ers game. Sound designer Ben Burtt recorded crowd reactions at the football game himself.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "medical-props",
+      "start_ms": 4312011,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Mom, we sold the pod!",
+        "cue_start_ms": 4312011,
+        "near": [
+          {
+            "text": "Come on. Hup!",
+            "cue_start_ms": 4298687
+          },
+          {
+            "text": "Hey. These are yours.",
+            "cue_start_ms": 4305399
+          },
+          {
+            "text": "Look at all the money we have! - My goodness!",
+            "cue_start_ms": 4313607
+          },
+          {
+            "text": "But that's so wonderful, Ani. - And he has been freed.",
+            "cue_start_ms": 4315828
+          }
+        ]
+      },
+      "text": "The Skywalker home is dressed with old medical equipment that the prop team picked through and haggled for at a medical supplier's warehouse.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "The team at the Leavesden Prop Department, determined to keep costs down, picked through a medical supplier warehouse crammed with old equipment and haggled down the price of every piece. The pieces were then combined in creative ways to craft the items decorating the Skywalker home.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "age-nine",
+      "start_ms": 4512954,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "I can't do it, Mom. I just can't do it.",
+        "cue_start_ms": 4512954,
+        "near": [
+          {
+            "text": "Sell me?",
+            "cue_start_ms": 4484007
+          },
+          {
+            "text": "Oh, my.",
+            "cue_start_ms": 4487567
+          },
+          {
+            "text": "Will I ever see you again?",
+            "cue_start_ms": 4519671
+          },
+          {
+            "text": "What does your heart tell you?",
+            "cue_start_ms": 4523155
+          }
+        ]
+      },
+      "text": "Anakin was first written as 12. Lucas made him nine, feeling a younger boy better fit the story of a son affected by leaving his mother.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Anakin was first written as a twelve-year-old, but Lucas reduced his age to nine because he felt that the lower age would better fit the plot point of Anakin being affected by his mother's separation from him.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cockfight",
+      "start_ms": 4605701,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Qui-Gon, sir, wait! I'm tired! - Anakin! Drop!",
+        "cue_start_ms": 4605701,
+        "near": [
+          {
+            "text": "Go! Tell them to take off!",
+            "cue_start_ms": 4611227
+          },
+          {
+            "text": "Qui-Gon's in trouble.",
+            "cue_start_ms": 4627816
+          },
+          {
+            "text": "Take off.",
+            "cue_start_ms": 4630561
+          }
+        ]
+      },
+      "text": "Lucas wanted this ambush like a cockfight, fast and dangerous. When the storyboards went up, Lucas ripped ten drawings off the wall and reordered a few.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: Phantom at 25 | Iain McCaig Talks Darth Maul, Queen Amidala, and Working with George Lucas (2024)",
+          "url": "https://www.starwars.com/news/iain-mccaig-the-phantom-menace",
+          "quote": "As he recalls, George Lucas wanted it to be “like a cockfight, very fast and dangerous.”",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: Phantom at 25 | Iain McCaig Talks Darth Maul, Queen Amidala, and Working with George Lucas (2024)",
+          "url": "https://www.starwars.com/news/iain-mccaig-the-phantom-menace",
+          "quote": "He went to the board, ripped ten drawings off the wall, re-ordered three or four of them, and suddenly it was a zillion times faster.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ray-park",
+      "start_ms": 4660784,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "I'm not sure, but it was well-trained in the Jedi arts.",
+        "cue_start_ms": 4660784,
+        "near": [
+          {
+            "text": "I think so.",
+            "cue_start_ms": 4657802
+          },
+          {
+            "text": "What was it?",
+            "cue_start_ms": 4659150
+          },
+          {
+            "text": "My guess is it was after the queen.",
+            "cue_start_ms": 4665523
+          },
+          {
+            "text": "What are we gonna do about it?",
+            "cue_start_ms": 4668008
+          }
+        ]
+      },
+      "text": "Ray Park started on the stunt crew. A test tape Nick Gillard shot of him won him Maul, but his voice was judged too squeaky, so Peter Serafinowicz dubbed it.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Stunt coordinator Nick Gillard filmed Park to demonstrate his conception of the lightsaber battles. Lucas and McCallum were so impressed with the test tape that they gave Park the role of Maul. His voice was considered \"too squeaky\"",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "was dubbed over in post-production by Peter Serafinowicz",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "valorum-clinton",
+      "start_ms": 4888247,
+      "duration_ms": 6300,
+      "anchor": {
+        "text": "May I present Supreme Chancellor Valorum.",
+        "cue_start_ms": 4888247,
+        "near": [
+          {
+            "text": "With the communications breakdown, we've been very concerned.",
+            "cue_start_ms": 4882356
+          },
+          {
+            "text": "I'm anxious to hear your report on the situation.",
+            "cue_start_ms": 4885574
+          },
+          {
+            "text": "Welcome, Your Highness. It's an honour to finally meet you in person.",
+            "cue_start_ms": 4890917
+          },
+          {
+            "text": "Thank you, Supreme Chancellor.",
+            "cue_start_ms": 4895100
+          }
+        ]
+      },
+      "text": "Lucas described Chancellor Valorum as a good man but a beleaguered one, a bit like Bill Clinton.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Terence Stamp as Finis Valorum, the Supreme Chancellor of the Galactic Republic who commissions Obi-Wan and Qui-Gon to negotiate with the Trade Federation viceroy. Lucas described the character as a \"good man but he's beleaguered—a bit like [Bill] Clinton\".",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nixon",
+      "start_ms": 4971446,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "There is no civility, only politics.",
+        "cue_start_ms": 4971446,
+        "near": [
+          {
+            "text": "Pitty hot.",
+            "cue_start_ms": 4941589
+          },
+          {
+            "text": "The Republic is not what it once was.",
+            "cue_start_ms": 4975682
+          },
+          {
+            "text": "The senate is full of greedy, squabbling delegates.",
+            "cue_start_ms": 4979896
+          },
+          {
+            "text": "There is no interest in the common good.",
+            "cue_start_ms": 4985527
+          }
+        ]
+      },
+      "text": "Lucas traces this rise to Richard Nixon: how does a democracy die? With an outside threat, the people vote to give their power to a tyrant.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "The inspiration for Star Wars, one of the very first ideas, was when Richard Nixon tried to change the Constitution so that he could run for a third term.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "There’s an outside threat, and that threat allows the tyrant to take over. And the populace gives up the democratic powers and this guy is suddenly running the show.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cg-yoda",
+      "start_ms": 5078821,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Ah, hard to see, the dark side is.",
+        "cue_start_ms": 5078821,
+        "near": [
+          {
+            "text": "Impossible. The Sith have been extinct for a millennium.",
+            "cue_start_ms": 5070141
+          },
+          {
+            "text": "I do not believe the Sith could have returned without us knowing.",
+            "cue_start_ms": 5074197
+          },
+          {
+            "text": "We will use all our resources to unravel this mystery.",
+            "cue_start_ms": 5082213
+          },
+          {
+            "text": "We will discover the identity of your attacker.",
+            "cue_start_ms": 5085036
+          }
+        ]
+      },
+      "text": "This Yoda was originally mostly a puppet, with Frank Oz working the mouth. Starting with the 2011 Blu-ray, a CG Yoda replaced the puppet entirely.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Beginning with the 2011 Blu-ray release of The Phantom Menace, which was also used for the 3D reissue, a CG Yoda replaced the puppet entirely.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Oz controlled the puppet's mouth, and other parts were controlled by puppeteers using remote controls.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "plo-koon",
+      "start_ms": 5112242,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "A boy.",
+        "cue_start_ms": 5112242,
+        "near": [
+          {
+            "text": "A vergence, you say?",
+            "cue_start_ms": 5107817
+          },
+          {
+            "text": "Located around a person?",
+            "cue_start_ms": 5109899
+          },
+          {
+            "text": "His cells have the highest concentration of midi-chlorians I have seen in a life-form.",
+            "cue_start_ms": 5113745
+          },
+          {
+            "text": "It is possible he was conceived by the midi-chlorians.",
+            "cue_start_ms": 5118168
+          }
+        ]
+      },
+      "text": "Council member Plo Koon is named after creature chief Nick Dudman's baby son, nicknamed Plonkoon. Lucas crossed out the n.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "Plo Koon was named after the son of creature effects supervisor Nick Dudman. “I decided to call one of the Jedi Plonkoon, because we called my son that during his first year of life,” he said. “I wrote down Plonkoon, George crossed out the n and Plo Koon was born!”",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "three-wookiees",
+      "start_ms": 5215482,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "The chair recognizes the senator from the sovereign system of Naboo.",
+        "cue_start_ms": 5215482,
+        "near": [
+          {
+            "text": "We are sure her heart goes with you.",
+            "cue_start_ms": 5197068
+          },
+          {
+            "text": "Thank you, Your Highness.",
+            "cue_start_ms": 5200166
+          },
+          {
+            "text": "Supreme Chancellor, delegates of the senate,",
+            "cue_start_ms": 5226549
+          },
+          {
+            "text": "a tragedy has occurred",
+            "cue_start_ms": 5230992
+          }
+        ]
+      },
+      "text": "The three Wookiees in the Senate are one actor in the same archive Chewbacca suit, filmed three times with small changes to the hair.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "The three Wookiees in the Galactic Senate all wore the same Chewbacca costume from the Lucasfilm archive. The actor in the old suit was filmed three different times with slight adjustments made to the hair.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hopi-hair",
+      "start_ms": 5503788,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Senator Palpatine has been nominated to succeed Valorum",
+        "cue_start_ms": 5503788,
+        "near": [
+          {
+            "text": "Dat's why you no liken us, mesa tinks.",
+            "cue_start_ms": 5494231
+          },
+          {
+            "text": "as supreme chancellor.",
+            "cue_start_ms": 5506953
+          },
+          {
+            "text": "A surprise, to be sure, but a welcome one.",
+            "cue_start_ms": 5508402
+          },
+          {
+            "text": "Your Majesty, if I am elected, I promise to put an end to corruption.",
+            "cue_start_ms": 5512563
+          }
+        ]
+      },
+      "text": "McCaig's link to the old films was Leia's cinnamon-roll buns: as her mother, Padme could wear even crazier hair. Leia's style, he learned, traces back to the Hopi.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "the only through line I had from the previous films for Padmé was that her mom had that wacky cinnamon-roll hairstyle, which ended up not being so wacky, now that I know it’s from the Hopi Indians",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I thought, “Okay, well, if this is her mom, maybe her mom’s hair was even crazier.” Right? And that just made a mark on Princess Leia.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tfi-friday",
+      "start_ms": 5592234,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "The Force is strong with him.",
+        "cue_start_ms": 5592234,
+        "near": [
+          {
+            "text": "It is clear to me now that the Republic no longer functions.",
+            "cue_start_ms": 5574256
+          },
+          {
+            "text": "I pray you will bring sanity and compassion back to the senate.",
+            "cue_start_ms": 5578108
+          },
+          {
+            "text": "He is to be trained, then?",
+            "cue_start_ms": 5594717
+          },
+          {
+            "text": "No, he will not be trained.",
+            "cue_start_ms": 5598421
+          }
+        ]
+      },
+      "text": "Samuel L. Jackson landed Mace Windu partly by saying on the British talk show TFI Friday that he wanted to be in the new Star Wars.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "Samuel L. Jackson got the role of Mace Windu in part through an appearance on the British talk show TFI Friday to promote a different movie.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "whills",
+      "start_ms": 5748046,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Midi-chlorians are a microscopic life-form",
+        "cue_start_ms": 5748046,
+        "near": [
+          {
+            "text": "I heard Yoda talking about midi-chlorians.",
+            "cue_start_ms": 5739787
+          },
+          {
+            "text": "I've been wondering... What are midi-chlorians?",
+            "cue_start_ms": 5743367
+          },
+          {
+            "text": "that resides within all living cells.",
+            "cue_start_ms": 5750448
+          },
+          {
+            "text": "They live inside me? - Inside your cells, yes.",
+            "cue_start_ms": 5754322
+          }
+        ]
+      },
+      "text": "Lucas says midi-chlorians tied back to the Whills from his first Star Wars draft, an idea he never got the chance to explain.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "Early on, it was that Anakin had been more or less created by the midi-chlorians, and that the midi-chlorians had a very powerful relationship to the Whills [from the first draft of Star Wars], and the power of the Whills, and all that. I never really got a chance to explain the Whills part.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "del-toro",
+      "start_ms": 5833566,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I am sending my apprentice, Darth Maul, to join you.",
+        "cue_start_ms": 5833566,
+        "near": [
+          {
+            "text": "We are in complete control of the planet now.",
+            "cue_start_ms": 5823833
+          },
+          {
+            "text": "Good. I will see to it that in the senate things stay as they are.",
+            "cue_start_ms": 5826981
+          },
+          {
+            "text": "Yes, my lord.",
+            "cue_start_ms": 5837090
+          },
+          {
+            "text": "A Sith here?",
+            "cue_start_ms": 5838822
+          }
+        ]
+      },
+      "text": "Benicio del Toro was first cast as Darth Maul, but left when the character's lines were cut.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Benicio del Toro was initially cast as Darth Maul before later leaving the project when the character's lines were cut.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "knightley-decoy",
+      "start_ms": 6051329,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "This is my decoy,",
+        "cue_start_ms": 6051329,
+        "near": [
+          {
+            "text": "Whosa dis?",
+            "cue_start_ms": 6044590
+          },
+          {
+            "text": "I am Queen Amidala. - Huh?",
+            "cue_start_ms": 6047716
+          },
+          {
+            "text": "my protection, my loyal bodyguard.",
+            "cue_start_ms": 6053227
+          },
+          {
+            "text": "I'm sorry for my deception, but it was necessary to protect myself.",
+            "cue_start_ms": 6057245
+          }
+        ]
+      },
+      "text": "The decoy queen Sabe is a young Keira Knightley. She looked so much like Natalie Portman that she says their own mothers couldn't tell them apart.",
+      "category": "cast",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "The casting was influenced by Knightley's remarkable similarity to Natalie Portman, with Knightley admitting their mothers could not tell them apart.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Keira Knightley as Sabé, one of Queen Amidala's handmaidens who serves as her decoy throughout the majority of the film.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "maul-feathers",
+      "start_ms": 6145148,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "Lord Maul, be mindful.",
+        "cue_start_ms": 6145148,
+        "near": [
+          {
+            "text": "This is an unexpected move for her.",
+            "cue_start_ms": 6139899
+          },
+          {
+            "text": "It's too aggressive.",
+            "cue_start_ms": 6142864
+          },
+          {
+            "text": "Let them make the first move.",
+            "cue_start_ms": 6148016
+          },
+          {
+            "text": "Yes, my master.",
+            "cue_start_ms": 6150297
+          }
+        ]
+      },
+      "text": "Maul's horns were meant to be black feathers. Creature effects chief Nick Dudman misread the drawing and made them horns.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "with Nick Dudman’s awesome misunderstanding of my drawing -- because I had given him black feathers, and he thought they were horns -- is what created Darth Maul.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gungan-army",
+      "start_ms": 6284826,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "We are sending all troops to meet this army assembling near the swamp.",
+        "cue_start_ms": 6284826,
+        "near": [
+          {
+            "text": "Everything depends on it.",
+            "cue_start_ms": 6274944
+          },
+          {
+            "text": "She is more foolish than I thought.",
+            "cue_start_ms": 6282202
+          },
+          {
+            "text": "It appears to be made up of primitives.",
+            "cue_start_ms": 6289740
+          },
+          {
+            "text": "This will work to our advantage.",
+            "cue_start_ms": 6292997
+          }
+        ]
+      },
+      "text": "One script line, the Gungan army walks out to battle, cost the animators months of work, because for months there was no crowd system to animate hundreds of characters.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I remember there was one line in the script that said something along the lines of “The Gungan army walks out to battle.” That was six months of work -- that one sentence.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "Part of my problem was, for months, there was no crowd system, which meant there was no Gungan battle.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "n1-boats",
+      "start_ms": 6434384,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Quick! - Get to your ships!",
+        "cue_start_ms": 6434384,
+        "near": [
+          {
+            "text": "I thought the battle was going to take place far from here.",
+            "cue_start_ms": 6420621
+          },
+          {
+            "text": "This is too close.",
+            "cue_start_ms": 6424411
+          },
+          {
+            "text": "Ani, find cover.",
+            "cue_start_ms": 6431954
+          }
+        ]
+      },
+      "text": "The N-1 starfighter grew from F1 racing boats. Its boat-like hull is there because the designer first imagined it landing on water.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I thought, “Okay, what if we took the look of F1 boats and turned it into a spaceship?” And that’s where the design of the N-1 started to evolve.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I was originally thinking that the N-1 would actually land on water, and that’s why it has that.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mtt-elephant",
+      "start_ms": 6552204,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Activate the droids. - Yes, sir.",
+        "cue_start_ms": 6552204,
+        "near": [
+          {
+            "text": "Ouch time.",
+            "cue_start_ms": 6572043
+          }
+        ]
+      },
+      "text": "The MTT troop transport is an elephant: the slits are its eyes, the door is its trunk and the two guns are its tusks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "“If you look at the front of the MTT, the tiny little slits represent the elephant’s eyes and his forehead,” said Chiang. “And the trunk, I turned into the door, and the tusks actually become the two guns on the sides. “",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "caserta",
+      "start_ms": 6611145,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "My guess is the viceroy's in the throne room.",
+        "cue_start_ms": 6611145,
+        "near": [
+          {
+            "text": "Red group! Blue group! Everybody, this way!",
+            "cue_start_ms": 6613086
+          },
+          {
+            "text": "Hey, wait for me!",
+            "cue_start_ms": 6617082
+          },
+          {
+            "text": "Anakin, stay where you are. You'll be safe there.",
+            "cue_start_ms": 6618926
+          }
+        ]
+      },
+      "text": "The palace interiors are the Royal Palace of Caserta in Italy, used for four days after it was closed to visitors.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "The Royal Palace of Caserta in Italy was used as the interior of the Theed City Naboo Palace; it was used as a location for four days after it had been closed to visitors.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "duel-sanskrit",
+      "start_ms": 6635411,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "We'll handle this. - We'll take the long way.",
+        "cue_start_ms": 6635411,
+        "near": [
+          {
+            "text": "Hey, wait for me!",
+            "cue_start_ms": 6617082
+          },
+          {
+            "text": "Anakin, stay where you are. You'll be safe there.",
+            "cue_start_ms": 6618926
+          },
+          {
+            "text": "But I... - Stay in that cockpit.",
+            "cue_start_ms": 6621358
+          },
+          {
+            "text": "We gotta do something, R2.",
+            "cue_start_ms": 6658892
+          }
+        ]
+      },
+      "text": "Duel of the Fates sets lines from an old Welsh poem, Cad Goddeu, in Sanskrit. Williams arranged the syllables by ear, so the sung words don't really mean anything.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Duel of the Fates",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1360151592",
+          "quote": "The lyrics are based on a fragment of an archaic Welsh poem, Cad Goddeu (Battle of the Trees), and sung in Sanskrit. The translation was loose and Williams arranged it by ear, while rearranging the syllables, so the pronunciation of the Sanskrit is not accurate and the meaning of the stanza is lost in the actual singing.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Duel of the Fates",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1360151592",
+          "quote": "\"Duel of the Fates\" was composed by John Williams and recorded by the London Symphony Orchestra (LSO) and the London Voices",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "saber-blades",
+      "start_ms": 6708145,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "It's on automatic pilot.",
+        "cue_start_ms": 6708145,
+        "near": [
+          {
+            "text": "Nope. Wait. Here it is.",
+            "cue_start_ms": 6693996
+          },
+          {
+            "text": "Try to override it.",
+            "cue_start_ms": 6719081
+          }
+        ]
+      },
+      "text": "Making the duels, the Jedi and Sith burned through three hundred aluminum lightsaber blades. Maul's double-bladed prop was resin cast over a metal rod.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: 25 Things You Probably Didn't Know About the Making of Star Wars: The Phantom Menace (2024)",
+          "url": "https://www.starwars.com/news/20-bts-facts-star-wars-the-phantom-menace",
+          "quote": "The Jedi and Sith went through three hundred aluminum lightsaber blades while filming The Phantom Menace.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Darth Maul",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388633981",
+          "quote": "the prop for his lightsaber was made of resin, cast over a metal rod to which the two blades were attached.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fairbanks-flynn",
+      "start_ms": 6837950,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "This is tense!",
+        "cue_start_ms": 6837950,
+        "near": [
+          {
+            "text": "Ooh! Ooh! Mooie!",
+            "cue_start_ms": 6816930
+          },
+          {
+            "text": "The deflector shield is too strong.",
+            "cue_start_ms": 6826495
+          },
+          {
+            "text": "Whoa! R2, get us off this autopilot.",
+            "cue_start_ms": 6840843
+          },
+          {
+            "text": "It's gonna get us both killed.",
+            "cue_start_ms": 6844216
+          }
+        ]
+      },
+      "text": "Lucas kept moving this fight from location to location as a callback to the long, intense sword fights of Douglas Fairbanks and Errol Flynn movies.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I had the fight continually move locations so that we had some room to do it on various sets, and that was really a callback to the Douglas Fairbanks / Errol Flynn movies, where you have a really long, intense sword fight.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "keaton-jarjar",
+      "start_ms": 7067899,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "JarJar, usen da booma!",
+        "cue_start_ms": 7067899,
+        "near": [
+          {
+            "text": "Hey! Hey!",
+            "cue_start_ms": 7055733
+          },
+          {
+            "text": "Give me a lift!",
+            "cue_start_ms": 7058221
+          },
+          {
+            "text": "What? Mesa no have a booma!",
+            "cue_start_ms": 7069727
+          },
+          {
+            "text": "Here. Taken dis one.",
+            "cue_start_ms": 7071692
+          }
+        ]
+      },
+      "text": "Lucas wanted Jar Jar's battle to have Buster Keaton style physical comedy. Ahmed Best performed all of Jar Jar's motion in it himself.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "George really wanted that to feel like not only just a live-action battle, but he wanted it to have the same physical comedy as a Buster Keaton movie.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I was doing all the motion that Jar Jar did in the final battle scene.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "royal-guards",
+      "start_ms": 7252233,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "After her. This one's a decoy.",
+        "cue_start_ms": 7252233,
+        "near": [
+          {
+            "text": "Time for you to sign the treaty and end this pointless debate in the senate.",
+            "cue_start_ms": 7242627
+          },
+          {
+            "text": "Your occupation here has ended.",
+            "cue_start_ms": 7248604
+          },
+          {
+            "text": "Jam the doors.",
+            "cue_start_ms": 7272842
+          },
+          {
+            "text": "Now, Viceroy, we will discuss a new treaty.",
+            "cue_start_ms": 7278358
+          }
+        ]
+      },
+      "text": "Check the Naboo Royal Guards: Ray Park, the man under Maul's makeup, also played one of them. So did Mark Hamill's son Nathan.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Ray Park / Peter Serafinowicz (voice) as Darth Maul, Darth Sidious's Zabrak Sith apprentice, who wields a double-bladed lightsaber. Park also played as one of the Royal Guards of Naboo.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "Mark Hamill's son, Nathan makes a cameo appearance as one of the Royal Guards of Naboo.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kill-quigon",
+      "start_ms": 7477694,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "No, it... it's too late. It's...",
+        "cue_start_ms": 7477694,
+        "near": [
+          {
+            "text": "No. - Obi-Wan.",
+            "cue_start_ms": 7481291
+          },
+          {
+            "text": "Promise me you will train the boy.",
+            "cue_start_ms": 7487059
+          }
+        ]
+      },
+      "text": "Lucas killed Qui-Gon to show that Jedi aren't Superman. They are powerful, but as vulnerable as anyone else.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "I wanted to convey the idea that Jedi are all very powerful, but they’re also vulnerable -- which is why I wanted to kill Qui-Gon. That is to say, “Hey, these guys aren’t Superman.”",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "name-swap",
+      "start_ms": 7502474,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "Train him.",
+        "cue_start_ms": 7502474,
+        "near": [
+          {
+            "text": "Yes, Master.",
+            "cue_start_ms": 7489537
+          },
+          {
+            "text": "He is the chosen one.",
+            "cue_start_ms": 7495007
+          },
+          {
+            "text": "He... will bring balance.",
+            "cue_start_ms": 7497918
+          },
+          {
+            "text": "Now, Viceroy,",
+            "cue_start_ms": 7531187
+          }
+        ]
+      },
+      "text": "In the first draft the names were swapped: the older Jedi was Obi-Wan, and his young apprentice took that name after his death. They were switched back late in filming.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "According to McCaig, in the first draft of the script Neeson's character was originally named Obi-Wan Kenobi and McGregor's character was named Qui-Gon Jinn; with the young Qui-Gon taking on the name of Obi-Wan upon the elder Jedi's death. However, these roles were reversed late in filming.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "anakin-theme",
+      "start_ms": 7668142,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "The council have granted me permission to train you.",
+        "cue_start_ms": 7668142,
+        "near": [
+          {
+            "text": "What will happen to me now?",
+            "cue_start_ms": 7666118
+          },
+          {
+            "text": "You will be a Jedi, I promise.",
+            "cue_start_ms": 7671390
+          },
+          {
+            "text": "There's no doubt the mysterious warrior was a Sith.",
+            "cue_start_ms": 7683978
+          },
+          {
+            "text": "Mmm. Always two there are.",
+            "cue_start_ms": 7686780
+          }
+        ]
+      },
+      "text": "Listen to Anakin's theme: John Williams wrote slight hints of The Imperial March into it, to foreshadow his fall.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "While composing Anakin's theme, Williams tried to reflect the innocence of his childhood and to foreshadow his transformation into Darth Vader by using slight suggestions of \"The Imperial March\" in the melody.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rule-of-two",
+      "start_ms": 7693491,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "A master and an apprentice.",
+        "cue_start_ms": 7693491,
+        "near": [
+          {
+            "text": "Mmm. Always two there are.",
+            "cue_start_ms": 7686780
+          },
+          {
+            "text": "No more, no less.",
+            "cue_start_ms": 7690231
+          },
+          {
+            "text": "But which was destroyed?",
+            "cue_start_ms": 7696619
+          },
+          {
+            "text": "The master or the apprentice?",
+            "cue_start_ms": 7698372
+          }
+        ]
+      },
+      "text": "Lucas calls it the Rule of Two: Sith Lords kept killing each other off, so there is only ever a master and an apprentice.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "StarWars.com: \"All Films Are Personal\": An Oral History of Star Wars: Episode I The Phantom Menace (2019)",
+          "url": "https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history",
+          "quote": "That’s why I call it a Rule of Two -- there’s only two Sith Lords. There can’t be any more because they kill each other.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "benhur-parade",
+      "start_ms": 7725874,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "Hello, everybody!",
+        "cue_start_ms": 7725874,
+        "near": [
+          {
+            "text": "But which was destroyed?",
+            "cue_start_ms": 7696619
+          },
+          {
+            "text": "The master or the apprentice?",
+            "cue_start_ms": 7698372
+          }
+        ]
+      },
+      "text": "This victory parade closely resembles a Roman parade in Ben-Hur, a film the podrace and the Anakin and Sebulba rivalry also borrow from.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389191207",
+          "quote": "The film also notably borrows from Ben-Hur (1959), including the podrace sequence, which mirrors the chariot race scene, the rivalry between Anakin and Sebulba, which mirrors that of Ben-Hur and his former friend turned enemy Messala and the end celebration scene closely resembles a Roman parade in Ben-Hur.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

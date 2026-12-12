@@ -1,0 +1,3203 @@
+{
+  "format": "factrack/0.2",
+  "title": "Goldfinger",
+  "ids": {
+    "imdb": "tt0058150"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6611000,
+    "release": "Bond.50.Goldfinger.1964.BluRay.1080p.DTS-HD.MA.5.1.AVC.REMUX-FraMeSToR"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "dehn-cold-open",
+      "start_ms": 70000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. Ramirez and his friends will be out of business.",
+        "cue_start_ms": 187437,
+        "near": [
+          {
+            "text": "At least he won't be using heroin-flavored bananas to finance revolutions.",
+            "cue_start_ms": 190232
+          }
+        ]
+      },
+      "text": "Paul Dehn wanted the opening to be an action scene unrelated to the plot. Maibaum drew it from the novel instead, where Bond sits in Miami Airport brooding over a drug smuggler he'd killed.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Dehn also suggested the pre-credit sequence be an action scene with no relevance to the actual plot. Maibaum, however, based the pre-credit sequence on the opening scene of the novel, where Bond is waiting at Miami Airport contemplating his recent killing of a Latin American drug smuggler.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "brought in Paul Dehn to revise it",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pre-credits-set",
+      "start_ms": 125000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. Ramirez and his friends will be out of business.",
+        "cue_start_ms": 187437,
+        "near": [
+          {
+            "text": "At least he won't be using heroin-flavored bananas to finance revolutions.",
+            "cue_start_ms": 190232
+          }
+        ]
+      },
+      "text": "This South American town was never a location. It was a set at Pinewood Studios, which also housed a copy of Miami's Fontainebleau hotel.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The primary location was Pinewood Studios, home to, among other sets, a recreation of the Fontainebleau, the South American city of the pre-title sequence",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "terence-young",
+      "start_ms": 233775,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Where was I? Oh, yes.",
+        "cue_start_ms": 233775,
+        "near": [
+          {
+            "text": "I have a slight inferiority complex.",
+            "cue_start_ms": 230230
+          }
+        ]
+      },
+      "text": "Terence Young directed the first two Bonds but left after a pay dispute over a share of the profits. He made The Amorous Adventures of Moll Flanders instead.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Terence Young, who had directed the previous two films, chose to film The Amorous Adventures of Moll Flanders instead, after a pay dispute that saw him denied a percentage of the film's profits.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hamilton-superman",
+      "start_ms": 296671,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Positively shocking.",
+        "cue_start_ms": 296671,
+        "near": [
+          {
+            "text": "Shocking.",
+            "cue_start_ms": 290791
+          }
+        ]
+      },
+      "text": "Guy Hamilton had turned down Dr. No. Taking this one, he wanted Bond to be less of a superman, so he made the villains seem more powerful.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Broccoli and Saltzman turned instead to Guy Hamilton to direct. Hamilton, who had turned down directing Dr. No, felt that he needed to make Bond less of a \"superman\" by making the villains seem more powerful.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "titles-nolan",
+      "start_ms": 330000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Positively shocking.",
+        "cue_start_ms": 296671,
+        "near": [
+          {
+            "text": "Shocking.",
+            "cue_start_ms": 290791
+          }
+        ]
+      },
+      "text": "The gold woman in these titles isn't Shirley Eaton. It's Margaret Nolan, who also plays Dink, Bond's masseuse.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Margaret Nolan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383596445",
+          "quote": "She was also painted gold and wore a gold bikini for Robert Brownjohn's title-sequence, advertisements, and soundtrack cover (not Shirley Eaton as in the narrative of the film)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Margaret Nolan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383596445",
+          "quote": "Nolan played the role of Dink, Bond's masseuse",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "titles-projection",
+      "start_ms": 350000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Positively shocking.",
+        "cue_start_ms": 296671,
+        "near": [
+          {
+            "text": "Shocking.",
+            "cue_start_ms": 290791
+          }
+        ]
+      },
+      "text": "Robert Brownjohn projected clips of the Bond films onto Nolan's body. The idea came from seeing projector light fall on people as they stood up to leave a cinema.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The opening credit sequence was designed by graphic artist Robert Brownjohn, featuring clips of all James Bond films thus far projected on Margaret Nolan's body. Its design was inspired by seeing light projecting on people's bodies as they got up and left a cinema.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "titles-putt",
+      "start_ms": 372000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Positively shocking.",
+        "cue_start_ms": 296671,
+        "near": [
+          {
+            "text": "Shocking.",
+            "cue_start_ms": 290791
+          }
+        ]
+      },
+      "text": "Watch the golf putt: Brownjohn lined it up so the ball seems to roll down Nolan's cleavage.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Robert Brownjohn",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380266978",
+          "quote": "the deliberate lining up of a projected shot of a golf putt so that the ball appears to roll down gold painted model Margaret Nolan's cleavage, are also classic Brownjohn devices.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "titles-cost",
+      "start_ms": 392000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Positively shocking.",
+        "cue_start_ms": 296671,
+        "near": [
+          {
+            "text": "Shocking.",
+            "cue_start_ms": 290791
+          }
+        ]
+      },
+      "text": "These titles, shot by David Watkin, cost £5000. Brownjohn later fell out with Saltzman and never worked on another Bond film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Robert Brownjohn",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380266978",
+          "quote": "Goldfinger's title design, photographed by David Watkin cost £5000.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Robert Brownjohn",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380266978",
+          "quote": "Eventually Saltzman and Brownjohn fell out, and Brownjohn worked on no other Bond films.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "song-mack",
+      "start_ms": 412000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Positively shocking.",
+        "cue_start_ms": 296671,
+        "near": [
+          {
+            "text": "Shocking.",
+            "cue_start_ms": 290791
+          }
+        ]
+      },
+      "text": "Hamilton played John Barry \"Mack the Knife\" as a model for the gritty, rough sound he wanted from this song.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (Shirley Bassey song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390565101",
+          "quote": "One source of inspiration was the song \"Mack the Knife\", which Goldfinger director Guy Hamilton showed composer John Barry, thinking it was a \"gritty and rough\" song",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "song-midas",
+      "start_ms": 432000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Positively shocking.",
+        "cue_start_ms": 296671,
+        "near": [
+          {
+            "text": "Shocking.",
+            "cue_start_ms": 290791
+          }
+        ]
+      },
+      "text": "Lyricists Leslie Bricusse and Anthony Newley saw no footage. Told only about the gilded girl, they found their angle in King Midas and finished in a couple of days.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (Shirley Bassey song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390565101",
+          "quote": "Lyricists Leslie Bricusse and Anthony Newley were not shown any film footage or script excerpts, but were advised of the fatal gilding suffered by the Jill Masterson character",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (Shirley Bassey song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390565101",
+          "quote": "the pattern of the song became evident and the lyrics were completed within a couple of days at most.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "into-miami",
+      "start_ms": 470000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How's this?",
+        "cue_start_ms": 538079,
+        "near": [
+          {
+            "text": "That's nice. Very nice.",
+            "cue_start_ms": 539205
+          }
+        ]
+      },
+      "text": "This sweep onto Miami Beach's Fontainebleau hotel plays over Barry's big-band cue \"Into Miami\", a nod to his jazz roots.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Fontainebleau Miami Beach",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386262284",
+          "quote": "in the sweeping aerial shot that follows the opening credits and accompanies composer John Barry's big-band track \"Into Miami\"",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: John Barry (composer)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390246772",
+          "quote": "There is even an element of Barry's jazz roots in the big-band track \"Into Miami\", which follows the title credits and accompanies the film's iconic image of the camera lens zooming toward the Fontainebleau Hotel in Miami Beach.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-day",
+      "start_ms": 505000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How's this?",
+        "cue_start_ms": 538079,
+        "near": [
+          {
+            "text": "That's nice. Very nice.",
+            "cue_start_ms": 539205
+          }
+        ]
+      },
+      "text": "Filming began right here on 20 January 1964, with a tiny crew: Hamilton, Broccoli, Adam and cinematographer Ted Moore.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Principal photography commenced on 20 January 1964 in Miami Beach, Florida, at the Fontainebleau Hotel; the crew was small, consisting only of Hamilton, Broccoli, Adam and cinematographer Ted Moore.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "connery-marnie",
+      "start_ms": 545003,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I thought I'd find you in good hands.",
+        "cue_start_ms": 545003,
+        "near": [
+          {
+            "text": "- Dink, meet Felix Leiter. - Hello.",
+            "cue_start_ms": 551634
+          }
+        ]
+      },
+      "text": "Connery never went to Florida: he was busy making Marnie elsewhere in the United States. He, Fröbe, Eaton and Nolan shot these scenes on a Pinewood soundstage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Connery never travelled to Florida to film because he was shooting Marnie elsewhere in the United States.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Connery, Fröbe, Eaton, Nolan, who played Dink, and Willis, who played Goldfinger's card victim, all filmed their parts on a soundstage at Pinewood Studios",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "frobe-collins",
+      "start_ms": 582665,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He's British, but he doesn't sound like it.",
+        "cue_start_ms": 582665,
+        "near": [
+          {
+            "text": "Auric Goldfinger.",
+            "cue_start_ms": 579245
+          }
+        ]
+      },
+      "text": "Fröbe was German, and nearly every word Goldfinger says is another actor: TV actor Michael Collins, in what's often called one of the best dubs ever.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Gert Fröbe",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386910894",
+          "quote": "was a German actor who appeared in over 100, mostly German-produced films",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Goldfinger's dialogue was redubbed for the rest of the film by TV actor Michael Collins. The match is widely praised as one of the most successful dubs in cinema history.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "willis-swap",
+      "start_ms": 612529,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Morning, Mr. Simmons. Ready for our little game?",
+        "cue_start_ms": 612529,
+        "near": [
+          {
+            "text": "Sure, I'm ready.",
+            "cue_start_ms": 615073
+          }
+        ]
+      },
+      "text": "Austin Willis, the card victim Simmons, was first cast as Felix Leiter. He and Cec Linder traded parts at the last minute.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Willis was originally cast as Felix Leiter, but switched roles with Cec Linder at the last minute.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "canasta",
+      "start_ms": 665206,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Seven, 12, 18, 32, 44.",
+        "cue_start_ms": 665206,
+        "near": [
+          {
+            "text": "So soon?",
+            "cue_start_ms": 662704
+          }
+        ]
+      },
+      "text": "In the novel the cheating happens at two-handed canasta, and the mark is Junius du Pont, a man Bond knew from Casino Royale.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "a ploy to allow him to cheat Junius du Pont, a previous acquaintance of Bond's (from Casino Royale), at a game of two-handed Canasta.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eaton-terms",
+      "start_ms": 721012,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bond. James Bond.",
+        "cue_start_ms": 721012,
+        "near": [
+          {
+            "text": "Who are you?",
+            "cue_start_ms": 719928
+          }
+        ]
+      },
+      "text": "Shirley Eaton met Harry Saltzman at her agent's urging. She said yes on one condition: that her nude scenes be handled with taste.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Eaton was sent by her agent to meet Harry Saltzman and agreed to take the part if the nudity was done tastefully.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "joan-collins",
+      "start_ms": 745870,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Jill Masterson.",
+        "cue_start_ms": 745870,
+        "near": [
+          {
+            "text": "Tell me, Jill, why does he do it?",
+            "cue_start_ms": 749374
+          }
+        ]
+      },
+      "text": "Joan Collins was offered Jill first, but she was pregnant and said no.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Joan Collins had been originally offered the role but turned it down as she was pregnant with her son.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "frobe-german",
+      "start_ms": 779946,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now hear this, Goldfinger.",
+        "cue_start_ms": 779946,
+        "near": [
+          {
+            "text": "Your luck has just changed.",
+            "cue_start_ms": 781531
+          }
+        ]
+      },
+      "text": "Fröbe's voice does come back in one version: he dubbed his own lines for the film's German release.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "In the German version, Fröbe dubbed himself back again.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dub-speed",
+      "start_ms": 801384,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No, let's be generous. Let's make it 15,000.",
+        "cue_start_ms": 801384,
+        "near": [
+          {
+            "text": "Shall we say, $10,000?",
+            "cue_start_ms": 797588
+          }
+        ]
+      },
+      "text": "Fröbe learned his English lines phonetically but spoke them too slowly. To make the dub fit, he had to act at double speed.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Fröbe, who spoke little English, said his lines phonetically, but was too slow. To redub him, he had to double the speed of his performance to get the right tempo.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "connery-back",
+      "start_ms": 962000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's as bad as listening to the Beatles without earmuffs.",
+        "cue_start_ms": 951534,
+        "near": [
+          {
+            "text": "My dear girl, there are some things that just aren't done,",
+            "cue_start_ms": 942733
+          }
+        ]
+      },
+      "text": "Connery hurt his back filming Oddjob's blow in this scene. That settled his pay dispute: Eon agreed to give him 5% of the gross of each Bond film he made.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "After Connery suffered a back injury filming the scene in which Oddjob knocks Bond unconscious in Miami, the dispute was settled: Eon agreed to pay Connery 5% of the gross of each Bond film he starred in.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "photo-op",
+      "start_ms": 1077159,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Gold? All over?",
+        "cue_start_ms": 1077159,
+        "near": [
+          {
+            "text": "Gold paint.",
+            "cue_start_ms": 1065189
+          }
+        ]
+      },
+      "text": "Eon sold the film with this image from the first days of shooting, letting photographers onto the set to snap Eaton in her gold paint.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The film's marketing campaign began as soon as filming started in Florida, with Eon allowing photographers to enter the set to take pictures of Shirley Eaton painted in gold.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fleming-visit",
+      "start_ms": 1106355,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "008 can replace you.",
+        "cue_start_ms": 1106355,
+        "near": [
+          {
+            "text": "This isn't a personal vendetta, 007.",
+            "cue_start_ms": 1097471
+          }
+        ]
+      },
+      "text": "Ian Fleming visited the set in April 1964. He died that August, shortly before the film came out.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Ian Fleming visited the set of Goldfinger in April 1964; he died a few months later in August 1964, shortly before the film's release.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lee-times",
+      "start_ms": 1137428,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What do you know about gold? Not paint, bullion.",
+        "cue_start_ms": 1137428,
+        "near": [
+          {
+            "text": "I know it when I see it.",
+            "cue_start_ms": 1141265
+          }
+        ]
+      },
+      "text": "The Times review skipped past Connery but praised the \"excellent bit-part playing\" of Bernard Lee, as M, and Harold Sakata.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Connery's acting efforts were overlooked by this reviewer, who did say: \"There is some excellent bit-part playing by Mr. Bernard Lee and Mr. Harold Sakata",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Bernard Lee as M, 007's boss",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gold-scheme",
+      "start_ms": 1159075,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, the only gold I know about is the kind you wear.",
+        "cue_start_ms": 1159075,
+        "near": [
+          {
+            "text": "Now, what do you know about gold, Moneypenny?",
+            "cue_start_ms": 1156447
+          }
+        ]
+      },
+      "text": "Gold runs through the whole design, a scheme by Ken Adam and art director Peter Murton. Goldfinger's factory men even wear yellow sashes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The concept of the recurring gold theme running through the film was a design aspect conceived and executed by Ken Adam and art director Peter Murton.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Goldfinger's factory henchmen in the film wear yellow sashes",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "adam-boe",
+      "start_ms": 1229228,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I take it you mean smuggling?",
+        "cue_start_ms": 1229228,
+        "near": [
+          {
+            "text": "Yes.",
+            "cue_start_ms": 1231480
+          }
+        ]
+      },
+      "text": "Ken Adam had seen the Bank of England's vaults and knew real gold isn't stacked very high. That let him imagine Fort Knox with gold piled up to heaven.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Adam later told The Guardian that \"no one was allowed in Fort Knox",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "I knew from going to the Bank of England vaults that gold isn't stacked very high and it's all underwhelming. It gave me the chance to show the biggest gold repository in the world as I imagined it, with gold going up to heaven.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vernon-hdn",
+      "start_ms": 1260509,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Colonel Smithers is giving the lecture, 007.",
+        "cue_start_ms": 1260509,
+        "near": [
+          {
+            "text": "With an overdose of Bons Bois.",
+            "cue_start_ms": 1258507
+          }
+        ]
+      },
+      "text": "Richard Vernon, Colonel Smithers here, and Margaret Nolan, who played Dink, were both in A Hard Day's Night the same year.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Richard Vernon as Colonel Smithers, a Bank of England official; Margaret Nolan as Dink",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "(Vernon and Nolan both appeared in A Hard Day's Night that same year.)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nazi-gold",
+      "start_ms": 1333541,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "from the Nazi hoard at the bottom of Lake Toplitz",
+        "cue_start_ms": 1333541,
+        "near": [
+          {
+            "text": "in the Salzkammergut.",
+            "cue_start_ms": 1335376
+          }
+        ]
+      },
+      "text": "The Nazi gold bar bait was added for the film. Fleming's golf wager is simply $10,000.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "tempts him to bet £5,000 against a lost, historical Nazi gold bar, an incident not in the novel (the golf game is played for $10,000).",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "q-humour",
+      "start_ms": 1376959,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My, we are busy this morning.",
+        "cue_start_ms": 1376959,
+        "near": [
+          {
+            "text": "Morning, Q.",
+            "cue_start_ms": 1371829
+          }
+        ]
+      },
+      "text": "Hamilton told Desmond Llewelyn to play Q with humour. This scene starts the friendly sparring between Q and Bond that the series kept for decades.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Desmond Llewelyn is not credited in the opening sequence, but he plays Q",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Hamilton told him to inject humour into the character, thus beginning the friendly antagonism between Q and Bond that became a hallmark of the series.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "aston-deal",
+      "start_ms": 1398814,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now, pay attention, please.",
+        "cue_start_ms": 1398814,
+        "near": [
+          {
+            "text": "You'll be using this Aston Martin D85, with modifications.",
+            "cue_start_ms": 1393767
+          }
+        ]
+      },
+      "text": "Aston Martin was reluctant at first and only came round through a product placement deal.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The company was initially reluctant, but was finally convinced to make a product placement deal.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prototype-red",
+      "start_ms": 1442733,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ingenious. And useful, too.",
+        "cue_start_ms": 1442733,
+        "near": [
+          {
+            "text": "Allow a man to stop off for a quick one en route.",
+            "cue_start_ms": 1445277
+          }
+        ]
+      },
+      "text": "The gadget car was Aston's original DB5 prototype, chassis DP/216/1. It was painted Dubonnet Red and had already been on TV in The Saint.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Aston Martin DB5",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386567544",
+          "quote": "The first filming car, DP/216/1, was fitted with gadgets. This DB5 was the original prototype and was painted Dubonnet Red. Before it appeared in Goldfinger, it was used in episode 2.17, \"The Noble Sportsman,\" of The Saint.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "six-weeks",
+      "start_ms": 1472763,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We've installed some rather interesting modifications.",
+        "cue_start_ms": 1472763,
+        "near": [
+          {
+            "text": "Well, I won't keep you for more than an hour or so,",
+            "cue_start_ms": 1468801
+          }
+        ]
+      },
+      "text": "Effects man John Stears got Aston to lend the car. He and Adam then spent six weeks building these gadgets into it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Aston Martin DB5",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386567544",
+          "quote": "but Stears persuaded the company to make its DB5 prototype available.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Adam and engineer John Stears overhauled the prototype of the Aston Martin DB5 coupe, installing these and other features into a car over six weeks.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "worlds-fair",
+      "start_ms": 1500165,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Whatever you do, don't touch it.",
+        "cue_start_ms": 1500165,
+        "near": [
+          {
+            "text": "And why not?",
+            "cue_start_ms": 1502042
+          }
+        ]
+      },
+      "text": "Two DB5s went on show at the 1964 New York World's Fair, billed as \"the most famous car in the world\", and sales of the real car went up.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "the two Aston Martin DB5s were showcased at the 1964 New York World's Fair and it was dubbed \"the most famous car in the world\"; consequently, sales of the car rose.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stoke-park",
+      "start_ms": 1532448,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is Mr. Goldfinger.",
+        "cue_start_ms": 1532448,
+        "near": [
+          {
+            "text": "- Mr. Bond? - Yes?",
+            "cue_start_ms": 1530446
+          }
+        ]
+      },
+      "text": "The golf match was filmed at Stoke Park in Buckinghamshire. Bond came back to the club in Tomorrow Never Dies.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Sean Connery",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390442947",
+          "quote": "at Stoke Park Golf Club in Buckinghamshire",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Stoke Park, Buckinghamshire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388508291",
+          "quote": "Two James Bond films, Goldfinger (1964) and Tomorrow Never Dies (1997) have been filmed at the club.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sakata-cast",
+      "start_ms": 1559391,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, you must excuse Oddjob, Mr. Bond.",
+        "cue_start_ms": 1559391,
+        "near": [
+          {
+            "text": "He's an admirable manservant, but mute.",
+            "cue_start_ms": 1561810
+          }
+        ]
+      },
+      "text": "Harold Sakata had won an Olympic silver medal in weightlifting. Hamilton cast him after seeing him on a wrestling programme.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Director Guy Hamilton cast Sakata, an Olympic silver medalist weightlifter, as Oddjob after seeing him on a wrestling programme.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "slazenger",
+      "start_ms": 1707831,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No, it's not. He plays a Slazenger 1.",
+        "cue_start_ms": 1707831,
+        "near": [
+          {
+            "text": "Oh, what a pity. Here it is.",
+            "cue_start_ms": 1704953
+          }
+        ]
+      },
+      "text": "In the novel the balls are a Dunlop 1 and a Dunlop 7. The film made them Slazengers, the brand of the sweater Bond wears here.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "by switching the latter's Dunlop 1 golf ball with a Dunlop 7",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Sean Connery",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390442947",
+          "quote": "The golf scene saw him wear a Slazenger v-neck sweater",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "aha",
+      "start_ms": 1735192,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm still training him as a caddie.",
+        "cue_start_ms": 1735192,
+        "near": [
+          {
+            "text": "Successfully, too.",
+            "cue_start_ms": 1739488
+          }
+        ]
+      },
+      "text": "That \"Aha!\" is Oddjob's first line. He speaks just four times in the whole film.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Oddjob",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373263110",
+          "quote": "He speaks only four times in the film: in his first line, upon pretending to have found Goldfinger's missing golf ball, he exclaims, \"Aha!\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "erno-golf",
+      "start_ms": 1797129,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "One to go. That'll be the clincher.",
+        "cue_start_ms": 1797129,
+        "near": [
+          {
+            "text": "Fine.",
+            "cue_start_ms": 1799047
+          }
+        ]
+      },
+      "text": "Fittingly, the villain was named on a golf course: talk there with architect Ernő Goldfinger's cousin led Ian Fleming to borrow the name.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Ernő Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1379312035",
+          "quote": "A discussion on a golf course about Ernő with Goldfinger's cousin prompted Ian Fleming to name the James Bond adversary and villain Auric Goldfinger after Ernő",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goldprick",
+      "start_ms": 1853977,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It seems I'm too good for you.",
+        "cue_start_ms": 1853977,
+        "near": [
+          {
+            "text": "You win, Goldfinger.",
+            "cue_start_ms": 1852517
+          }
+        ]
+      },
+      "text": "When the book came out in 1959, the architect called in his lawyers. Fleming threatened to rename the villain \"Goldprick\"; it ended with costs paid and six free copies.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Ernő Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1379312035",
+          "quote": "Goldfinger consulted his lawyers when Goldfinger was published in 1959, which prompted Fleming to threaten to rename the character 'Goldprick', but eventually decided not to sue; Fleming's publishers agreed to pay his costs and gave him six free copies of the book.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "au-1",
+      "start_ms": 1913954,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Phantom III, '37, isn't she?",
+        "cue_start_ms": 1913954,
+        "near": [
+          {
+            "text": "She's a beauty.",
+            "cue_start_ms": 1912327
+          }
+        ]
+      },
+      "text": "Goldfinger's Rolls-Royce is a Phantom III, painted yellow. Its plate, AU 1, uses gold's chemical symbol.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "(precisely, a Rolls-Royce Phantom III)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Goldfinger has a yellow-painted Rolls-Royce with number plate \"AU 1\" (Au being the chemical symbol for gold)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hat-lock",
+      "start_ms": 1941857,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Many people have tried to involve themselves",
+        "cue_start_ms": 1941857,
+        "near": [
+          {
+            "text": "in my affairs, unsuccessfully.",
+            "cue_start_ms": 1944025
+          }
+        ]
+      },
+      "text": "The hat came from London hatters Lock & Co., with a chakram set into its brim. Effects man John Stears made it fly.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Oddjob",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373263110",
+          "quote": "The prop used in Goldfinger by Oddjob was made by British hat makers Lock & Co. The hat was then adapted by inserting a chakram into the brim. John Stears was responsible for making the hat fly.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hat-auction",
+      "start_ms": 1966548,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I own the club.",
+        "cue_start_ms": 1966548,
+        "near": [
+          {
+            "text": "Oh, nothing, Mr. Bond.",
+            "cue_start_ms": 1964463
+          }
+        ]
+      },
+      "text": "The hat sold at Christie's for £62,000 in 1998, then went for US$36,000 at another auction in 2006.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Oddjob",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373263110",
+          "quote": "In 1998, the hat was auctioned at Christie's in a sale of James Bond memorabilia. The hat sold for £62,000",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Oddjob",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373263110",
+          "quote": "The hat was then auctioned again in 2006, when the final price was US$36,000",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "southend",
+      "start_ms": 2028151,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "for the departure of their DS-400 flight to Geneva.",
+        "cue_start_ms": 2028151,
+        "near": [
+          {
+            "text": "British United Air Ferries announcing final call",
+            "cue_start_ms": 2024314
+          }
+        ]
+      },
+      "text": "This airfield is London Southend Airport. RAF Northolt played the film's American airports.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "London Southend Airport was used for the scene where Goldfinger flies to Switzerland.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "RAF Northolt for the American airports",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mustang",
+      "start_ms": 2131087,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Discipline, 007.",
+        "cue_start_ms": 2131087,
+        "near": [
+          {
+            "text": "Discipline.",
+            "cue_start_ms": 2134883
+          }
+        ]
+      },
+      "text": "Tilly's Mustang was supplied by Ford, which provided several of the film's cars.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Several cars were provided by the Ford Motor Company including a Mustang that Tilly Masterson drives",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "realp",
+      "start_ms": 2165000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Discipline, 007.",
+        "cue_start_ms": 2131087,
+        "near": [
+          {
+            "text": "Discipline.",
+            "cue_start_ms": 2134883
+          }
+        ]
+      },
+      "text": "This mountain drive was filmed on the small, winding roads near Realp in Switzerland.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Principal photography then moved to Switzerland, with the car chase being filmed at the small curved roads near Realp",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "furka",
+      "start_ms": 2210000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Discipline, 007.",
+        "cue_start_ms": 2131087,
+        "near": [
+          {
+            "text": "Discipline.",
+            "cue_start_ms": 2134883
+          }
+        ]
+      },
+      "text": "Tilly's shot at Goldfinger was filmed on the Furka Pass. One bend there is now signposted \"James Bond Strasse\", with a lookout point.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Tilly Masterson's attempt to snipe Goldfinger being shot in the Furka Pass",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Furka Pass",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1366795857",
+          "quote": "a curve of which is marked as \"James Bond Strasse\", complete with lookout point",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mallet-only",
+      "start_ms": 2322278,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Tilly Soames.",
+        "cue_start_ms": 2322278,
+        "near": [
+          {
+            "text": "What's your name, by the way?",
+            "cue_start_ms": 2319067
+          }
+        ]
+      },
+      "text": "Tania Mallet was a well-known model, and this was her only film role. She'd earlier auditioned for Tatiana in From Russia with Love.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Although Mallet was a well-known model, Goldfinger was her sole film role. She had previously auditioned for the role of Tatiana Romanova in From Russia with Love.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mallet-pay",
+      "start_ms": 2382171,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They say it will take 24 hours to get new tires.",
+        "cue_start_ms": 2382171,
+        "near": [
+          {
+            "text": "There's a hotel nearby.",
+            "cue_start_ms": 2384591
+          }
+        ]
+      },
+      "text": "Mallet bargained her fee up from £50 to £150 a week and was still unhappy: she made that much in a day modelling. Her contract even barred her from riding horses.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Tania Mallet",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383615023",
+          "quote": "She was initially offered £50 a week and managed to increase her fee to £150 a week after tough negotiations, but was still dismayed as she had been earning this kind of money daily as a model.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Tania Mallet",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383615023",
+          "quote": "including being unable to travel abroad or ride horses",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pilatus",
+      "start_ms": 2430000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, don't forget to write.",
+        "cue_start_ms": 2395852,
+        "near": [
+          {
+            "text": "Yes, I'm sure you can.",
+            "cue_start_ms": 2393641
+          }
+        ]
+      },
+      "text": "Goldfinger's factory is the real Pilatus Aircraft works at Stans.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "the exterior of the Pilatus Aircraft factory in Stans serving as Goldfinger's factory",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kwouk",
+      "start_ms": 2515388,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Smuggling is an art, Mr. Ling.",
+        "cue_start_ms": 2515388,
+        "near": [
+          {
+            "text": "In this case, the bodywork of my Rolls Royce",
+            "cue_start_ms": 2520351
+          }
+        ]
+      },
+      "text": "Burt Kwouk, Mr. Ling, had small parts in three Bond films, also turning up in the 1967 Casino Royale spoof and You Only Live Twice.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Burt Kwouk portrayed Ling, the Communist Chinese nuclear fission specialist",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Burt Kwouk",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390920263",
+          "quote": "had minor roles in three James Bond films. In Goldfinger (1964), he played Mr Ling, a Chinese expert in nuclear fission; in the non-Ian Fleming spoof Casino Royale (1967), he played a general; in You Only Live Twice (1967)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "black-hair",
+      "start_ms": 2611943,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let me go! You're breaking my back!",
+        "cue_start_ms": 2611943,
+        "near": [
+          {
+            "text": "What the hell are you doing here?",
+            "cue_start_ms": 2615029
+          }
+        ]
+      },
+      "text": "Tilly and Pussy both have black hair in the novel. On screen, nearly all of Goldfinger's women are blonde or red-blonde, to fit the gold theme.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "All of Goldfinger's female henchwomen in the film except his private jet's co-pilot (black hair) and stewardess (who is Korean) are red-blonde, or blonde, including Pussy Galore and her Flying Circus crew (both the characters Tilly Masterson and Pussy specifically have black hair in the novel)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "black-park",
+      "start_ms": 2700000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Quick. Get in the car. I'll take care of him.",
+        "cue_start_ms": 2648563,
+        "near": [
+          {
+            "text": "Somebody else around here isn't.",
+            "cue_start_ms": 2636926
+          }
+        ]
+      },
+      "text": "This night chase is supposedly in Switzerland, but it was filmed in Black Park.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Black Park",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390504740",
+          "quote": "where it was used for a night car chase (actually set in Switzerland and featuring Bond's Aston Martin DB5)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Black Park for the car chase involving Bond's Aston Martin and Goldfinger's henchmen inside the factory complex",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tilly-ahah",
+      "start_ms": 2786000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Run for that bracken when I tell you.",
+        "cue_start_ms": 2770142,
+        "near": [
+          {
+            "text": "Quick. Get in the car. I'll take care of him.",
+            "cue_start_ms": 2648563
+          }
+        ]
+      },
+      "text": "After killing Tilly, Oddjob orders her body removed with a pointed \"Ah! Ah!\", his second line in the film.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Oddjob",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373263110",
+          "quote": "The second time, after killing Tilly Masterson (Tania Mallet), he instructs his men to dispose of her body by merely pointing at them and saying, \"Ah! Ah!\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spikes",
+      "start_ms": 2850000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Run for that bracken when I tell you.",
+        "cue_start_ms": 2770142,
+        "near": [
+          {
+            "text": "Quick. Get in the car. I'll take care of him.",
+            "cue_start_ms": 2648563
+          }
+        ]
+      },
+      "text": "The tyre-shredding spikes, inspired by the scythed chariots of Ben-Hur, weren't in the car. They were built separately in the studio.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "the wheel-destroying spikes, inspired by Ben-Hur's scythed chariots, were entirely made in-studio",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ejector-dummy",
+      "start_ms": 2890000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Good evening, 007.",
+        "cue_start_ms": 3026941,
+        "near": [
+          {
+            "text": "My name is James Bond.",
+            "cue_start_ms": 3030402
+          }
+        ]
+      },
+      "text": "For the ejector seat gag, compressed air launched a seat with a dummy sitting on it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "the ejector seat used a seat thrown by compressed air, with a dummy sitting atop it.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goldfinger-avenue",
+      "start_ms": 2925000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Good evening, 007.",
+        "cue_start_ms": 3026941,
+        "near": [
+          {
+            "text": "My name is James Bond.",
+            "cue_start_ms": 3030402
+          }
+        ]
+      },
+      "text": "The chase's end, where Bond swerves at his own reflection and hits a wall, was shot on a road behind Pinewood's stages. It's now named Goldfinger Avenue.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The end of the chase, when Bond's Aston Martin crashes into a wall because of the mirror, as well as the chase immediately preceding it, were filmed on the road at the rear of Pinewood Studios Sound Stages A and E and the Prop Store. The road is now called Goldfinger Avenue.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crash-twice",
+      "start_ms": 2955000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Good evening, 007.",
+        "cue_start_ms": 3026941,
+        "near": [
+          {
+            "text": "My name is James Bond.",
+            "cue_start_ms": 3030402
+          }
+        ]
+      },
+      "text": "The crash was filmed twice. The first take, with the car bursting through the fake wall, ended up in the trailer.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The scene where the DB5 crashes was filmed twice, with the second take being used in the film. The first take, in which the car drives through the fake wall, can be seen in the trailer.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dp216-stolen",
+      "start_ms": 2990000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Good evening, 007.",
+        "cue_start_ms": 3026941,
+        "near": [
+          {
+            "text": "My name is James Bond.",
+            "cue_start_ms": 3030402
+          }
+        ]
+      },
+      "text": "The gadget car was later stripped and resold, showed up in The Cannonball Run, then was stolen from its Florida owner in 1997. It was still missing in 2021.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Aston Martin DB5",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386567544",
+          "quote": "Aston Martin later stripped this car, chassis number DP/216/1, of its weaponry and gadgetry and resold it.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Aston Martin DB5",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386567544",
+          "quote": "it later appeared in the film The Cannonball Run (1981)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Aston Martin DB5",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386567544",
+          "quote": "Chassis DP/216/1 DB5 was stolen in 1997 from its last owner in Florida and was reported to be still missing in 2021.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "laser-saw",
+      "start_ms": 3054885,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You are looking at an industrial laser",
+        "cue_start_ms": 3054885,
+        "near": [
+          {
+            "text": "I, too, have a new toy,",
+            "cue_start_ms": 3050256
+          }
+        ]
+      },
+      "text": "In the novel it's a circular saw. The film switched to a laser to feel fresher; lasers didn't even exist when the book was written in 1959.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Lasers did not exist in 1959 when the book was written",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "In the novel, Goldfinger uses a circular saw to try to kill Bond, but the filmmakers changed it to a laser to make the film feel fresher.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blowtorch",
+      "start_ms": 3096302,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is gold, Mr. Bond.",
+        "cue_start_ms": 3096302,
+        "near": [
+          {
+            "text": "All my life, I've been in love with its color,",
+            "cue_start_ms": 3099555
+          }
+        ]
+      },
+      "text": "For close-ups of the cut creeping through the metal, technician Bert Luxford was under the table with a blowtorch, heating it from below.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "For close-ups where the flame cuts through metal, technician Bert Luxford heated the metal with a blowtorch from underneath the table to which Bond was strapped.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "expect-die",
+      "start_ms": 3138552,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No, Mr. Bond. I expect you to die.",
+        "cue_start_ms": 3138552,
+        "near": [
+          {
+            "text": "Do you expect me to talk?",
+            "cue_start_ms": 3136383
+          }
+        ]
+      },
+      "text": "A 2013 Sky Movies poll voted this exchange the single best moment in the whole Bond series.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "was voted the number-one best moment in the James Bond film franchise in a 2013 Sky Movies poll.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "afi-villain",
+      "start_ms": 3211542,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Can you afford to take that chance?",
+        "cue_start_ms": 3211542,
+        "near": [
+          {
+            "text": "Two words you may have overheard,",
+            "cue_start_ms": 3203659
+          }
+        ]
+      },
+      "text": "The American Film Institute ranked Goldfinger the 49th-greatest film villain of the past 100 years.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "In 2003, the American Film Institute declared Auric Goldfinger the 49th-greatest villain in the past 100 years of film.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kitty-galore",
+      "start_ms": 3274521,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I must be dreaming.",
+        "cue_start_ms": 3274521,
+        "near": [
+          {
+            "text": "My name is Pussy Galore.",
+            "cue_start_ms": 3269600
+          }
+        ]
+      },
+      "text": "Fearing US censors, the producers thought about renaming her \"Kitty Galore\". They kept the name, and won the censor over by taking him and his wife to dinner.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Concerned about American censors, the producers thought about changing the character's name to \"Kitty Galore\"",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "we got round that by inviting him and his wife out to dinner",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "novel-acrobat",
+      "start_ms": 3348345,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm a damned good pilot.",
+        "cue_start_ms": 3348345,
+        "near": [
+          {
+            "text": "And just how personal is that?",
+            "cue_start_ms": 3344591
+          }
+        ]
+      },
+      "text": "In the novel she isn't a pilot. She's a former circus acrobat whose gang, the Cement Mixers, is based in Harlem.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Pussy Galore",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389264799",
+          "quote": "Attempting to go straight, she joined the circus and became an acrobat.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Pussy Galore",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389264799",
+          "quote": "based in Harlem, known as the Cement Mixers",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "avengers-joke",
+      "start_ms": 3378375,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You can turn off the charm.",
+        "cue_start_ms": 3378375,
+        "near": [
+          {
+            "text": "I'm immune.",
+            "cue_start_ms": 3380294
+          }
+        ]
+      },
+      "text": "In a 1965 Avengers episode, Steed gets a Christmas card from Cathy Gale and wonders what she's doing at Fort Knox. An in-joke: Blackman was off making this film.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Honor Blackman",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1376997487",
+          "quote": "In an episode of The Avengers, \"Too Many Christmas Trees\" (1965), John Steed received a Christmas card from Cathy Gale. Reading the envelope, he says in a puzzled voice, \"Whatever can she be doing at Fort Knox ...?\" It was an inside joke, as Blackman was filming Goldfinger at the time.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mei-lei",
+      "start_ms": 3465000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sydney, tell Mei-Lei to keep an eye on him.",
+        "cue_start_ms": 3430344,
+        "near": [
+          {
+            "text": "Apology is quite unnecessary.",
+            "cue_start_ms": 3421209
+          }
+        ]
+      },
+      "text": "Even the jet's hostess fits the scheme: Mei-Lei wears a golden bodice and a gold-trimmed sarong.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Goldfinger's Jetstar hostess, Mei-Lei, wears a golden bodice and gold-accented sarong.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kentucky-units",
+      "start_ms": 3604476,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Their flight plan gives Blue Grass Field, Kentucky, as their final destination.",
+        "cue_start_ms": 3604476,
+        "near": [
+          {
+            "text": "- Well, I'm glad he's making progress. - Yes, sir.",
+            "cue_start_ms": 3600722
+          }
+        ]
+      },
+      "text": "The Kentucky shots came from a second unit. Three weeks before release Hamilton went back with a small team, including Broccoli's stepson Michael G. Wilson as assistant director.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The second unit filmed in Kentucky, and these shots were edited into scenes filmed at Pinewood.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Just three weeks prior to the film's release, Hamilton and a small team, which included Broccoli's stepson and future producer Michael G. Wilson as assistant director, went for last-minute shoots in Kentucky.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wigs",
+      "start_ms": 3687309,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Talented chaps.",
+        "cue_start_ms": 3687309,
+        "near": [
+          {
+            "text": "They should be. I trained them.",
+            "cue_start_ms": 3688727
+          }
+        ]
+      },
+      "text": "In some scenes, Pussy Galore's Flying Circus is played by stuntmen in blonde wigs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pussy Galore",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389264799",
+          "quote": "Galore is the leader of Pussy Galore's Flying Circus, a group of women aviators connected with Goldfinger's \"Operation Grand Slam\" (played in certain scenes by stuntmen in blonde wigs).",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sakata-wrestler",
+      "start_ms": 3710790,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I thought you always took your hat off to a lady.",
+        "cue_start_ms": 3710790,
+        "near": [
+          {
+            "text": "Manners, Oddjob.",
+            "cue_start_ms": 3709456
+          }
+        ]
+      },
+      "text": "Sakata wrestled in Japan and mentored Rikidōzan. The producers liked his 284-pound build and his intimidating stare.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harold Sakata",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1366194892",
+          "quote": "Sakata also wrestled in Japan for the Japanese Wrestling Association between 1955 and 1957, and was an early mentor and sometimes-tag-partner to Rikidōzan.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Harold Sakata",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1366194892",
+          "quote": "weighed 284 pounds (129 kg)—which, when coupled with his intimidating gaze",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "america-market",
+      "start_ms": 3802007,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ah, welcome to Auric Stud, Mr. Bond.",
+        "cue_start_ms": 3802007,
+        "near": [
+          {
+            "text": "Lovely animal, isn't she?",
+            "cue_start_ms": 3806052
+          }
+        ]
+      },
+      "text": "Goldfinger became the third film with North American audiences in mind. The earlier films had stayed in the Caribbean and Europe.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "turned to Goldfinger as the third Bond film",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Goldfinger was chosen with the North American cinema market in mind, as the previous films had concentrated on the Caribbean and Europe.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-voice",
+      "start_ms": 3919332,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Goldfinger, why weren't we told that New York and the West Coast were in on this?",
+        "cue_start_ms": 3919332,
+        "near": [
+          {
+            "text": "Look who's talking.",
+            "cue_start_ms": 3923002
+          }
+        ]
+      },
+      "text": "Listen closely from here: Goldfinger's meeting with the Mafia is the one scene where you hear Fröbe's real voice.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Gert Fröbe as Auric Goldfinger, a wealthy, psychopathic man obsessed with gold.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The only time his real voice is heard is during his meeting with members of the Mafia at Auric Stud, while Bond is hidden below the model of Fort Knox.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "novel-truck",
+      "start_ms": 4022685,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "In its vaults are $15 billion,",
+        "cue_start_ms": 4022685,
+        "near": [
+          {
+            "text": "the entire gold supply of the United States.",
+            "cue_start_ms": 4027482
+          }
+        ]
+      },
+      "text": "In the novel he really means to carry off the $15 billion by truck and train, with help from the Mafia and the Purple Gang, a gang that actually existed.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "removing roughly $15 billion in gold bullion by truck and train with the help of American criminal organizations, including the Mafia, the Purple Gang (an organization that existed in real life)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ebert",
+      "start_ms": 4130000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "except crime!",
+        "cue_start_ms": 4089544,
+        "near": [
+          {
+            "text": "He has fired rockets to the moon,",
+            "cue_start_ms": 4081327
+          }
+        ]
+      },
+      "text": "Roger Ebert called Goldfinger his favourite Bond film and later put it on his Great Movies list.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Roger Ebert of the Chicago Sun-Times declared this to be his favourite Bond film and later added it to his Great Movies list.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "novel-critics",
+      "start_ms": 4243865,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I call it Operation Grand Slam.",
+        "cue_start_ms": 4243865,
+        "near": [
+          {
+            "text": "My plan is foolproof, gentlemen.",
+            "cue_start_ms": 4240486
+          }
+        ]
+      },
+      "text": "Critics of the novel said emptying Fort Knox would take hours if not days, and the Army would surely step in first. Keep that in mind for later.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "critics noting it would have taken hours, if not days, to remove $15 billion from Fort Knox, during which the U.S. Army would have inevitably intervened.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sarin",
+      "start_ms": 4264927,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They contain Delta 9.",
+        "cue_start_ms": 4264927,
+        "near": [
+          {
+            "text": "An invisible nerve gas which disperses 15 minutes",
+            "cue_start_ms": 4268556
+          }
+        ]
+      },
+      "text": "In the novel the plan is to poison Fort Knox's water supply with the nerve agent GB, better known as sarin.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "Goldfinger plans to contaminate the water supply at Fort Knox using the nerve agent GB (also known as Sarin)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "judo-script",
+      "start_ms": 4405735,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Who taught you judo?",
+        "cue_start_ms": 4405735,
+        "near": [
+          {
+            "text": "Pussy.",
+            "cue_start_ms": 4403274
+          }
+        ]
+      },
+      "text": "Blackman was cast because of judo-throwing Cathy Gale in The Avengers, and the script was rewritten to make Pussy a judo expert too.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Blackman was selected for the role because of her role as the skilled judoka Cathy Gale in The Avengers, for which she had received martial arts training. The script was rewritten to make Pussy Galore a judoka as well.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "budokwai",
+      "start_ms": 4426714,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We must have a few fast falls together sometime.",
+        "cue_start_ms": 4426714,
+        "near": [
+          {
+            "text": "The gun, of course.",
+            "cue_start_ms": 4414994
+          }
+        ]
+      },
+      "text": "Blackman really did judo: she practised at the Budokwai dojo during the 1960s.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Honor Blackman",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1376997487",
+          "quote": "During the 1960s, Blackman practised judo at the Budokwai dojo.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "novel-partners",
+      "start_ms": 4471384,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The gas!",
+        "cue_start_ms": 4471384,
+        "near": [
+          {
+            "text": "What's going on here?",
+            "cue_start_ms": 4464710
+          }
+        ]
+      },
+      "text": "In the novel the gangsters aren't gassed. They join the raid, each group promised at least $1 billion while Goldfinger keeps $5 billion.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "promises that each group will receive at least $1 billion, while he will keep $5 billion",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crusher-idea",
+      "start_ms": 4539535,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My chauffeur's an excellent driver.",
+        "cue_start_ms": 4539535,
+        "near": [
+          {
+            "text": "You'll be at the airport in a few minutes.",
+            "cue_start_ms": 4541412
+          }
+        ]
+      },
+      "text": "The car-crusher murder was suggested by Wolf Mankowitz, an uncredited writer on Dr. No.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Wolf Mankowitz, an un-credited screenwriter on Dr. No, suggested the scene where Oddjob puts his car into a car crusher to dispose of Mr. Solo's body.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leiter-miami",
+      "start_ms": 4612233,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Slow down. Don't crowd him.",
+        "cue_start_ms": 4612233,
+        "near": [
+          {
+            "text": "Are you blind or something? You missed the turn.",
+            "cue_start_ms": 4631377
+          }
+        ]
+      },
+      "text": "This Kentucky tail on Oddjob was actually filmed in Miami. Leiter's car is a Ford Thunderbird.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Miami also served as location to the scenes involving Leiter's pursuit of Oddjob.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "a Ford Thunderbird driven by Felix Leiter",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hamilton-return",
+      "start_ms": 4740000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "10 will get you 1, it's a drink or a dame.",
+        "cue_start_ms": 4685931,
+        "near": [
+          {
+            "text": "Where's this old pal of yours headed?",
+            "cue_start_ms": 4683679
+          }
+        ]
+      },
+      "text": "Hamilton thought a director should walk away after one Bond and recharge. He came back for Diamonds Are Forever, Live and Let Die and The Man with the Golden Gun.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Guy Hamilton",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389868071",
+          "quote": "\"after one Bond, you should walk away from it, charge your batteries, and then come back if you have something to say.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Guy Hamilton",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389868071",
+          "quote": "He returned to the Bond film franchise with the chase- and gadget-dependent Diamonds Are Forever (1971), Live and Let Die (1973) and The Man with the Golden Gun (1974).",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "plot-hole",
+      "start_ms": 4975512,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "60 men would take 12 days to load it onto 200 trucks.",
+        "cue_start_ms": 4975512,
+        "near": [
+          {
+            "text": "$15 billion in gold bullion weighs 10,500 tons.",
+            "cue_start_ms": 4969506
+          }
+        ]
+      },
+      "text": "Here Maibaum fixes the novel's most criticised hole. In the book Goldfinger really tries to empty Fort Knox; here Bond does the sums and shows it can't be done.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Maibaum fixed the novel's heavily criticised plot hole, where Goldfinger actually attempts to empty Fort Knox. In the film, Bond notes it would take twelve days for Goldfinger to steal the gold",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "red-china",
+      "start_ms": 5017971,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "His government's given you a bomb.",
+        "cue_start_ms": 5017971,
+        "near": [
+          {
+            "text": "I prefer to call it an atomic device.",
+            "cue_start_ms": 5020182
+          }
+        ]
+      },
+      "text": "A Red Chinese atom bomb was a topical touch at the time. The twist is that Goldfinger means to irradiate the gold, not steal it.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "before the villain reveals he actually intends to irradiate it with the then-topical concept of a Red Chinese atomic bomb.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blackman-name",
+      "start_ms": 5140218,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, the new Miss Galore.",
+        "cue_start_ms": 5140218,
+        "near": [
+          {
+            "text": "Well, how about it, handsome?",
+            "cue_start_ms": 5134546
+          }
+        ]
+      },
+      "text": "On the promotional tour, Blackman loved embarrassing interviewers by saying her character's name over and over.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "During promotion, Blackman took delight in embarrassing interviewers by repeatedly mentioning the character's name.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "russhon",
+      "start_ms": 5279524,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Commence Rock-a-bye Baby.",
+        "cue_start_ms": 5279524,
+        "near": [
+          {
+            "text": "Pussy Galore to Champagne leader.",
+            "cue_start_ms": 5277355
+          }
+        ]
+      },
+      "text": "Broccoli got permission to film around Fort Knox through his friend Lt. Colonel Charles Russhon.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Broccoli earned permission to film in the Fort Knox area with the help of his friend, Lt. Colonel Charles Russhon.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "500-feet",
+      "start_ms": 5323610,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Commence dive now.",
+        "cue_start_ms": 5323610,
+        "near": [
+          {
+            "text": "Champagne leader to Champagne section.",
+            "cue_start_ms": 5321525
+          }
+        ]
+      },
+      "text": "The pilots were told to stay above 3,000 feet. Hamilton called that \"hopeless\", so they flew at about 500, and the military went \"absolutely ape\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "the pilots were only allowed to fly above 3,000 feet. Hamilton recalled this was \"hopeless\", so they flew at about 500 feet, and \"the military went absolutely ape\".",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fainting",
+      "start_ms": 5372000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Commence spray on countdown.",
+        "cue_start_ms": 5336665,
+        "near": [
+          {
+            "text": "Ready for Rock-a-bye Baby.",
+            "cue_start_ms": 5334454
+          }
+        ]
+      },
+      "text": "All the fainting soldiers are the same group of men, moved from one spot to the next.",
+      "category": "revealing-mistake",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The scenes of people fainting involved the same set of soldiers moving to different locations.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sunburst",
+      "start_ms": 5452697,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The baby is asleep.",
+        "cue_start_ms": 5452697,
+        "near": [
+          {
+            "text": "Champagne leader to Grand Slam task force leader.",
+            "cue_start_ms": 5449653
+          }
+        ]
+      },
+      "text": "Pussy's pilots wear yellow sunburst badges, one more piece of the gold scheme.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Pussy's pilots all wear yellow sunburst insignia on their uniforms.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "adam-flyover",
+      "start_ms": 5530000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Champagne leader to Grand Slam task force leader.",
+        "cue_start_ms": 5449653,
+        "near": [
+          {
+            "text": "The baby is asleep.",
+            "cue_start_ms": 5452697
+          }
+        ]
+      },
+      "text": "Ken Adam got one flight over the real Fort Knox and remembered machine guns on the roof. Step out of your car near the fence, and a loudspeaker warned you off.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Adam later told The Guardian",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "I was allowed to fly over it once. It was quite frightening – they had machine guns on the roof. I was also allowed to drive around the perimeter but if you got out of the car there was a loudspeaker warning you to keep away.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cathedral",
+      "start_ms": 5690000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Good morning, Mr. Bond.",
+        "cue_start_ms": 5727889,
+        "near": [
+          {
+            "text": "For once, you're exactly where I want you.",
+            "cue_start_ms": 5729224
+          }
+        ]
+      },
+      "text": "Adam pictured the vault as a cathedral, with gold rising toward heaven. He had a hard time persuading Cubby and Hamilton at first.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "I came up with this cathedral-type design. I had a big job to persuade Cubby and the director Guy Hamilton at first.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prison",
+      "start_ms": 5729224,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "For once, you're exactly where I want you.",
+        "cue_start_ms": 5729224,
+        "near": [
+          {
+            "text": "Good morning, Mr. Bond.",
+            "cue_start_ms": 5727889
+          }
+        ]
+      },
+      "text": "Saltzman disliked the vault's prison-bar look. Hamilton liked it, so it got built.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Saltzman disliked the design's resemblance to a prison, but Hamilton liked it enough that it was built.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "comptroller",
+      "start_ms": 5770000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- The bomb's here. - Let's get moving, brigadier.",
+        "cue_start_ms": 5800169,
+        "near": [
+          {
+            "text": "Right, Jack. Move in.",
+            "cue_start_ms": 5802380
+          }
+        ]
+      },
+      "text": "Fort Knox's comptroller later wrote to Adam praising the vault, and United Artists got angry letters asking how a British crew got inside.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The comptroller of Fort Knox later sent a letter to Adam and the production team, complimenting them on their imaginative depiction of the vault. United Artists even had irate letters from people wondering \"how could a British film unit be allowed inside Fort Knox?\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prop-guard",
+      "start_ms": 5813433,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bomb disposal unit to accompany dog.",
+        "cue_start_ms": 5813433,
+        "near": [
+          {
+            "text": "...until I signal bomb has been neutralized.",
+            "cue_start_ms": 5810805
+          }
+        ]
+      },
+      "text": "The prop gold looked so real that Pinewood posted a 24-hour guard to keep the bars from being stolen.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "the set was deemed so realistic that Pinewood Studios had to post a 24-hour guard to keep the gold bar props from being stolen.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gold-pistol",
+      "start_ms": 5850428,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Goodbye, Mr. Bond.",
+        "cue_start_ms": 5850428,
+        "near": [
+          {
+            "text": "Mr. Ling, it is merely a matter of timing...",
+            "cue_start_ms": 5886631
+          }
+        ]
+      },
+      "text": "Goldfinger wears or carries gold in every scene. In his colonel's disguise, even the pistol is gold.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "also sports yellow or golden items or clothing in every film scene, including a golden pistol, when disguised as a colonel.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bomb-design",
+      "start_ms": 5886631,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. Ling, it is merely a matter of timing...",
+        "cue_start_ms": 5886631,
+        "near": [
+          {
+            "text": "Goodbye, Mr. Bond.",
+            "cue_start_ms": 5850428
+          }
+        ]
+      },
+      "text": "Hamilton asked the effects crew for an inventive bomb, not a realistic one. Bert Luxford said the result looked like an \"engineering work\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Hamilton requested the special effects crew get inventive instead of realistic. Technician Bert Luxford described the result as looking like an \"engineering work\", with a spinning engine, a chronometer and other decorative pieces.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kisch",
+      "start_ms": 5947150,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You can be a hero. I'm not!",
+        "cue_start_ms": 5947150,
+        "near": [
+          {
+            "text": "Don't be a fool.",
+            "cue_start_ms": 5945523
+          }
+        ]
+      },
+      "text": "Oddjob kills Kisch, played by Michael Mellinger, to stop him disarming the bomb. He'd rather die in the blast.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Michael Mellinger as Kisch",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Oddjob",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373263110",
+          "quote": "Oddjob kills Kisch to prevent him from disarming the bomb before engaging Bond.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Oddjob",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373263110",
+          "quote": "he is willing to die in the nuclear explosion in Fort Knox rather than allow the bomb's disarmament",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "simmons-fight",
+      "start_ms": 6000000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You can be a hero. I'm not!",
+        "cue_start_ms": 5947150,
+        "near": [
+          {
+            "text": "Don't be a fool.",
+            "cue_start_ms": 5945523
+          }
+        ]
+      },
+      "text": "Stunt coordinator Bob Simmons choreographed this vault fight, praised as one of the great fights ever put on film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Bob Simmons as stunt coordinator",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Simmons choreographing the fight sequence between Bond and Oddjob in the vault of Fort Knox, which was not just seen as one of the best Bond fights, but also \"must stand as one of the great cinematic combats\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oddjob-smile",
+      "start_ms": 6065000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You can be a hero. I'm not!",
+        "cue_start_ms": 5947150,
+        "near": [
+          {
+            "text": "Don't be a fool.",
+            "cue_start_ms": 5945523
+          }
+        ]
+      },
+      "text": "Oddjob grins at Bond even mid-fight. The only time he looks wary is when Bond turns the hat against him.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Oddjob",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373263110",
+          "quote": "He smiles broadly whenever he encounters Bond, even during their fight scene. The only time he shows anything resembling fear or wariness is when Bond attempts to use Oddjob's hat against him.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "anvil",
+      "start_ms": 6110000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, you boys! Get going! Hurry up!",
+        "cue_start_ms": 6274685,
+        "near": [
+          {
+            "text": "What kept you?",
+            "cue_start_ms": 6298083
+          }
+        ]
+      },
+      "text": "Oddjob's music uses repeated strokes on a metal anvil, and metallic chimes sound around him and the gold.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377309903",
+          "quote": "The distinctive music for Auric Goldfinger (Gert Fröbe)'s henchman, Oddjob (Harold Sakata), makes use of repeated strokes on a metallic anvil. Metallic chimes are also heard in many scenes associated with Oddjob or gold",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sakata-burn",
+      "start_ms": 6160000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, you boys! Get going! Hurry up!",
+        "cue_start_ms": 6274685,
+        "near": [
+          {
+            "text": "What kept you?",
+            "cue_start_ms": 6298083
+          }
+        ]
+      },
+      "text": "Sakata's hand was badly burned by the electrocution effect, but he kept holding the hat until Hamilton called cut.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harold Sakata",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1366194892",
+          "quote": "While filming Oddjob's death scene, in which the character is electrocuted, Sakata's hand was badly burnt by the effect, but he held on until he heard director Guy Hamilton call \"Cut\".",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "arrgh",
+      "start_ms": 6200000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, you boys! Get going! Hurry up!",
+        "cue_start_ms": 6274685,
+        "near": [
+          {
+            "text": "What kept you?",
+            "cue_start_ms": 6298083
+          }
+        ]
+      },
+      "text": "That final, drawn-out scream is the last of Oddjob's lines.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Oddjob",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373263110",
+          "quote": "The fourth time, as Bond electrocutes him in Fort Knox, he yells a final long, loud \"Arrgh!\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "toilet-note",
+      "start_ms": 6312807,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "She helped us switch the gas in the canisters.",
+        "cue_start_ms": 6312807,
+        "near": [
+          {
+            "text": "Not yet, but he won't get far.",
+            "cue_start_ms": 6310387
+          }
+        ]
+      },
+      "text": "In the novel, Bond tips off Leiter with a note taped under an airliner toilet seat.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "Bond foils Goldfinger's plan by writing a note to his American colleague Felix Leiter, containing the details of the impending operation, and taping it to the underside of an airplane toilet seat.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "model-jet",
+      "start_ms": 6334203,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Special plane, lunch at the White House. How come?",
+        "cue_start_ms": 6334203,
+        "near": [
+          {
+            "text": "The President wants to thank you personally.",
+            "cue_start_ms": 6336956
+          }
+        ]
+      },
+      "text": "The model of Goldfinger's JetStar was painted differently on its right side, so it could double as this presidential plane.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "The model jet used for wide shots of Goldfinger's Lockheed JetStar was painted differently on the right side to be used as the presidential plane that crashes at the film's end.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "israel-ban",
+      "start_ms": 6403856,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's very dangerous to fire guns in planes.",
+        "cue_start_ms": 6403856,
+        "near": [
+          {
+            "text": "I even had to warn Pussy about it.",
+            "cue_start_ms": 6406233
+          }
+        ]
+      },
+      "text": "Israel banned the film for months over Fröbe's Nazi Party links. It lifted the ban after a Jewish family publicly thanked him for protecting them in the war.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Goldfinger was temporarily banned in Israel because of Gert Fröbe's connections with the Nazi Party. The ban, however, was lifted after several months when a Jewish family publicly thanked Fröbe for protecting them from persecution during World War II.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "novel-window",
+      "start_ms": 6466627,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Playing his golden harp.",
+        "cue_start_ms": 6466627,
+        "near": [
+          {
+            "text": "What happened? Where's Goldfinger?",
+            "cue_start_ms": 6465000
+          }
+        ]
+      },
+      "text": "In the novel it's Oddjob who is sucked out of the window, and Bond strangles Goldfinger. The film gave the window to Goldfinger.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Oddjob",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373263110",
+          "quote": "He is killed when Bond uses a knife to shatter the window next to his seat on an aircraft, which depressurizes the plane and blows Oddjob out of the window. In the film version, this fate was instead given to Auric Goldfinger.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Auric Goldfinger",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373255782",
+          "quote": "strangling Goldfinger to death with his bare hands",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sing-sing",
+      "start_ms": 6510421,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is no time to be rescued.",
+        "cue_start_ms": 6510421,
+        "near": [
+          {
+            "text": "Oh, no, you don't.",
+            "cue_start_ms": 6507584
+          }
+        ]
+      },
+      "text": "The novel's plane ditches at sea and only Bond and Pussy survive. Her last line hints she's headed for prison: will he write to her in Sing Sing?",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Pussy Galore",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389264799",
+          "quote": "Bond and Pussy are the only ones who manage to escape into a life raft. The end of the novel hints that Pussy is sent to prison, as she says to Bond, \"Will you write to me in Sing Sing?\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bassey-bra",
+      "start_ms": 6543000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is no time to be rescued.",
+        "cue_start_ms": 6510421,
+        "near": [
+          {
+            "text": "Oh, no, you don't.",
+            "cue_start_ms": 6507584
+          }
+        ]
+      },
+      "text": "George Martin, then also producing the Beatles, ran the all-night session. Bassey slipped behind a partition to take off her bra for the big final note.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377309903",
+          "quote": "The session was produced by EMI in-house producer George Martin, who also was the Beatles' producer at the time.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (Shirley Bassey song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390565101",
+          "quote": "Initially, Bassey had problems with the climactic final note, which necessitated her slipping behind a studio partition between takes to remove her bra.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "billboard",
+      "start_ms": 6565000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is no time to be rescued.",
+        "cue_start_ms": 6510421,
+        "near": [
+          {
+            "text": "Oh, no, you don't.",
+            "cue_start_ms": 6507584
+          }
+        ]
+      },
+      "text": "This was the first Bond soundtrack to reach No. 1 on the Billboard 200, and it spent 70 weeks on the chart.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377309903",
+          "quote": "The album reached No. 1 on the Billboard 200 – the first James Bond soundtrack to do so, and spent 70 total weeks on the chart",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "premiere-doors",
+      "start_ms": 6587000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is no time to be rescued.",
+        "cue_start_ms": 6510421,
+        "near": [
+          {
+            "text": "Oh, no, you don't.",
+            "cue_start_ms": 6507584
+          }
+        ]
+      },
+      "text": "At the London premiere, police lost control of the crowd, a set of glass doors broke, and the film started ten minutes late.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "Goldfinger premiered at the Odeon Leicester Square in London on 17 September 1964",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Goldfinger (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388965470",
+          "quote": "police were unable to control the crowd. A set of glass doors to the cinema was accidentally broken and the premiere was shown ten minutes late because of the confusion.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

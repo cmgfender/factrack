@@ -1,0 +1,62 @@
+{
+  "format": "factrack/0.2",
+  "title": "Game of Thrones: The Last of the Starks",
+  "ids": {
+    "imdb": "tt0944947"
+  },
+  "episode": {
+    "season": 8,
+    "episode": 4
+  },
+  "reference": {
+    "runtime_ms": 4537259,
+    "release": "Game.of.Thrones.S08E04.720p.AMZN.WEB-DL.DDP5.1.H.264-GoT"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "coffee-cup",
+      "start_ms": 1012593,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "He climbed on a fucking dragon and fought.",
+        "cue_start_ms": 1012593,
+        "near": [
+          {
+            "text": "Here, north of the Wall, and then back here again.",
+            "cue_start_ms": 1005468
+          },
+          {
+            "text": "He keeps fighting. He keeps fighting.",
+            "cue_start_ms": 1009051
+          },
+          {
+            "text": "What kind of person climbs on a fucking dragon?",
+            "cue_start_ms": 1015593
+          },
+          {
+            "text": "A madman or a king!",
+            "cue_start_ms": 1018259
+          }
+        ]
+      },
+      "text": "Look at the table in front of Daenerys: a takeaway coffee cup from a local café was left on set, and HBO digitally erased it two days after the first broadcast.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia: The Last of the Starks",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389541321",
+          "quote": "During filming of the banquet scenes, a disposable coffee cup from a local café was accidentally left on the set; it was briefly visible in the original broadcast of the episode, but was digitally erased two days later.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

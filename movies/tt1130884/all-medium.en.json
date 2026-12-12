@@ -1,0 +1,633 @@
+{
+  "format": "factrack/0.2",
+  "title": "Shutter Island",
+  "ids": {
+    "imdb": "tt1130884"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8280000,
+    "release": "Shutter.Island.2010.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "lehane-blizzard",
+      "start_ms": 72864,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Pull yourself together, Teddy. Pull yourself together.",
+        "cue_start_ms": 72864,
+        "near": [
+          {
+            "text": "It's just water.",
+            "cue_start_ms": 82832
+          }
+        ]
+      },
+      "text": "Dennis Lehane based the island on Long Island in Boston Harbor, which he visited as a boy with his uncle and family during the blizzard of 1978.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "Lehane's inspiration for the hospital and island setting was Long Island in Boston Harbor, which he had visited as a child with his uncle and family during the blizzard of 1978.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "peddocks-fort",
+      "start_ms": 413496,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "An old Civil War fort.",
+        "cue_start_ms": 413496,
+        "near": [
+          {
+            "text": "Ward C is that building on the bluffs.",
+            "cue_start_ms": 410451
+          },
+          {
+            "text": "The most dangerous patients are housed there.",
+            "cue_start_ms": 415164
+          }
+        ]
+      },
+      "text": "The island itself was filmed on Peddocks Island in Boston Harbor in 2008. It really has an old fort: Fort Andrews, which guarded the harbor from 1904 through World War II.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "The film used Peddocks Island as a setting for the story's island.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Peddocks Island",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1356671286",
+          "quote": "In 2008, Peddocks Island was used for filming scenes in Martin Scorsese's Shutter Island",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Peddocks Island",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1356671286",
+          "quote": "the now-defunct Fort Andrews, active in harbor defense from 1904 to the end of World War II",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "columbia-lapsed",
+      "start_ms": 739113,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Rachel still believes the children are alive.",
+        "cue_start_ms": 739113,
+        "near": [
+          {
+            "text": "Thanks so much.",
+            "cue_start_ms": 736694
+          },
+          {
+            "text": "She also believes this place is her home in the Berkshires.",
+            "cue_start_ms": 742658
+          }
+        ]
+      },
+      "text": "Columbia optioned Lehane's novel in 2003 but let it lapse. Phoenix Pictures bought it and spent a year developing it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "The rights to Dennis Lehane's novel Shutter Island were first optioned to Columbia Pictures in 2003. Columbia did not act on the option, and it lapsed back to Lehane, who sold it to Phoenix Pictures. Phoenix hired Laeta Kalogridis, and together, they developed the film for a year.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mahler-quartet",
+      "start_ms": 1289663,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Quartet for Piano and Strings in A minor.",
+        "cue_start_ms": 1289663,
+        "near": [
+          {
+            "text": "Forgive me, gentlemen. My colleague, Dr. Jeremiah Naehring.",
+            "cue_start_ms": 1277109
+          },
+          {
+            "text": "Your poison, gentlemen?",
+            "cue_start_ms": 1296044
+          }
+        ]
+      },
+      "text": "That record is real Mahler, and rare: the piano quartet movement is one of his few early works, written as a student in Vienna. Almost all his music is for large orchestras.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "\"Quartet for Strings and Piano in A Minor\" (Gustav Mahler)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Gustav Mahler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389353730",
+          "quote": "Aside from early works such as a movement from a piano quartet composed when he was a student in Vienna, Mahler's works are generally designed for large orchestral forces",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ice-pick-freeman",
+      "start_ms": 1866698,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Procedures like the transorbital lobotomy.",
+        "cue_start_ms": 1866698,
+        "near": [
+          {
+            "text": "Psychosurgery.",
+            "cue_start_ms": 1865113
+          },
+          {
+            "text": "Some say the patients become reasonable, docile.",
+            "cue_start_ms": 1870785
+          }
+        ]
+      },
+      "text": "The transorbital lobotomy was popularized by Walter Freeman as the \"ice-pick\" lobotomy: fast, cheap, and possible in hospitals with no operating rooms.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Walter Jackson Freeman II",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390827830",
+          "quote": "Freeman popularized the transorbital lobotomy, often referred to as the “ice-pick” lobotomy to make the procedure faster, cheaper, and accessible for use in overcrowded psychiatric hospitals, where there were often no operating rooms, surgeons, or anesthesia",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dachau-reprisals",
+      "start_ms": 2545417,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "When we got through the gates at Dachau, the SS guards surrendered.",
+        "cue_start_ms": 2545417,
+        "near": [
+          {
+            "text": "Twice.",
+            "cue_start_ms": 2533656
+          },
+          {
+            "text": "The Kommandant tried to kill himself before we got there, but he...",
+            "cue_start_ms": 2558639
+          }
+        ]
+      },
+      "text": "The shootings Teddy describes echo real events. On April 29, 1945, US soldiers and prisoners killed SS guards at Dachau, most estimates say around 35 to 50.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Dachau liberation reprisals",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383068076",
+          "quote": "German SS troops were killed by outraged U.S. soldiers and concentration camp prisoners at the Dachau concentration camp on April 29, 1945",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Dachau liberation reprisals",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383068076",
+          "quote": "most estimates place the number killed at around 35 to 50",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "medfield-cottage",
+      "start_ms": 2846176,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ward C is inside a Civil War fort?",
+        "cue_start_ms": 2846176,
+        "near": [
+          {
+            "text": "They got an electrified fence around a septic facility.",
+            "cue_start_ms": 2842798
+          },
+          {
+            "text": "A Chief of Staff with ties to the OSS? Funding from HUAC?",
+            "cue_start_ms": 2849388
+          }
+        ]
+      },
+      "text": "Medfield, founded in 1892, was the first asylum built on the Cottage Plan, with patients working in a small community instead of cells. At its peak it had 58 buildings.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Medfield State Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373381712",
+          "quote": "The asylum was established in 1892 as the state's first facility for dealing with chronic mental patients.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Medfield State Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373381712",
+          "quote": "Medfield Insane Asylum was the first asylum built using the new Cottage Plan layout, where patients were integrated into a small community to work a specific job, rather than being confined to cells.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Medfield State Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373381712",
+          "quote": "The complex included 58 buildings at its height",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hitchcock-lewton",
+      "start_ms": 3245909,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I cry every night.",
+        "cue_start_ms": 3245909,
+        "near": [
+          {
+            "text": "You're dead.",
+            "cue_start_ms": 3239402
+          },
+          {
+            "text": "How am I supposed to survive?",
+            "cue_start_ms": 3253792
+          }
+        ]
+      },
+      "text": "Scorsese's influences here include Hitchcock and the very low-budget 1940s zombie films produced by Val Lewton.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "paying particular homage to Alfred Hitchcock's works",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "he was also influenced by several very low-budget 1940s zombie movies by Val Lewton",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dicaprio-nightmares",
+      "start_ms": 3798711,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Laeddis isn't dead.",
+        "cue_start_ms": 3798711,
+        "near": [
+          {
+            "text": "Why are you all wet, baby?",
+            "cue_start_ms": 3793915
+          },
+          {
+            "text": "He isn't gone.",
+            "cue_start_ms": 3801756
+          }
+        ]
+      },
+      "text": "The dark material followed DiCaprio home: he had nightmares of mass murder during the shoot and treated time with friends as therapy.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Leonardo DiCaprio",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389466766",
+          "quote": "Because of the film's disturbing scenes, DiCaprio had nightmares of mass murder during production and considered relaxing with his friends a form of therapy.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fifth-number-one",
+      "start_ms": 4173669,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Catch them, not kill them!",
+        "cue_start_ms": 4173669,
+        "near": [
+          {
+            "text": "Oh, you got Billings. What the fuck's the matter with you guys?",
+            "cue_start_ms": 4169748
+          },
+          {
+            "text": "- He jumped us. - You, give me a hand with him.",
+            "cue_start_ms": 4174837
+          }
+        ]
+      },
+      "text": "It was Scorsese's fifth film to open at number one, after Taxi Driver, Goodfellas, Cape Fear and The Departed.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "It is Scorsese's fifth movie to debut at the box office at #1, following Taxi Driver, Goodfellas, Cape Fear and The Departed.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ashecliffe-series",
+      "start_ms": 4657527,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Ashecliffe's that way. - I'm not going to Ashecliffe.",
+        "cue_start_ms": 4657527,
+        "near": [
+          {
+            "text": "I'll look it over later, that's all.",
+            "cue_start_ms": 4653065
+          },
+          {
+            "text": "I'm going to that lighthouse.",
+            "cue_start_ms": 4662407
+          }
+        ]
+      },
+      "text": "In 2014 Paramount Television and HBO were reported to be developing a prequel series called Ashecliffe. A PC game came out in 2010.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "A Shutter Island video game was released for PC in 2010.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "In August 2014, Paramount Television and HBO were reported to be developing a prequel TV series, Ashecliffe.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "clarkson-cave",
+      "start_ms": 5003415,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm Teddy Daniels. I'm a cop.",
+        "cue_start_ms": 5003415,
+        "near": [
+          {
+            "text": "Who are you?",
+            "cue_start_ms": 4999911
+          },
+          {
+            "text": "You're the marshal.",
+            "cue_start_ms": 5007627
+          }
+        ]
+      },
+      "text": "Patricia Clarkson danced around her apartment when Scorsese called, then heard it was \"just one scene\": \"you and Leonardo DiCaprio in a cave\".",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Patricia Clarkson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389876090",
+          "quote": "Recounting being cast in the part, Clarkson said",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Patricia Clarkson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389876090",
+          "quote": "And I do what I call the little 'Martin Scorsese dance' around my apartment.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Patricia Clarkson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389876090",
+          "quote": "Then I hear back, 'But it's just one scene.'",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Patricia Clarkson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389876090",
+          "quote": "Then I hear, 'It's you and Leonardo DiCaprio in a cave,'",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "medfield-closed",
+      "start_ms": 5788824,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No, thanks. I quit.",
+        "cue_start_ms": 5788824,
+        "near": [
+          {
+            "text": "Cigarette?",
+            "cue_start_ms": 5785613
+          },
+          {
+            "text": "- So you're taking the ferry? - Yes, absolutely.",
+            "cue_start_ms": 5791702
+          }
+        ]
+      },
+      "text": "Medfield State Hospital closed in April 2003. Its grounds have since been restored and opened to the public.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "The old Medfield State Hospital in Medfield, Massachusetts, was another key location.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Medfield State Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373381712",
+          "quote": "the property was closed in April 2003",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Medfield State Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373381712",
+          "quote": "The grounds have been restored and opened to the public",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lehane-adaptations",
+      "start_ms": 6593211,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Edward Daniels has exactly the same 13 letters as Andrew Laeddis.",
+        "cue_start_ms": 6593211,
+        "near": [
+          {
+            "text": "The names have the same letters.",
+            "cue_start_ms": 6589833
+          },
+          {
+            "text": "The same as Rachel Solando and Dolores Chanal.",
+            "cue_start_ms": 6596715
+          }
+        ]
+      },
+      "text": "Lehane has seen four novels filmed under their own titles: Mystic River, Gone Baby Gone, Shutter Island and Live by Night.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Dennis Lehane",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390974073",
+          "quote": "Four of his novels have been adapted into films of the same name: Clint Eastwood's Mystic River (2003), Martin Scorsese's Shutter Island (2010), and Gone Baby Gone (2007) and Live by Night (2016)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "worldwide-gross",
+      "start_ms": 7151644,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I wanna go home.",
+        "cue_start_ms": 7151644,
+        "near": [
+          {
+            "text": "I missed you.",
+            "cue_start_ms": 7142718
+          },
+          {
+            "text": "You are home.",
+            "cue_start_ms": 7156440
+          }
+        ]
+      },
+      "text": "Worldwide the film took in $294,805,697, at the time Scorsese's second-highest grosser.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "Eventually, it grossed worldwide $294,805,697 and became Scorsese's second highest-grossing film worldwide.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nyt-readers",
+      "start_ms": 7459827,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Why are you here?",
+        "cue_start_ms": 7459827,
+        "near": [
+          {
+            "text": "My daughter.",
+            "cue_start_ms": 7454488
+          },
+          {
+            "text": "Because I killed my wife.",
+            "cue_start_ms": 7464790
+          }
+        ]
+      },
+      "text": "In 2025 readers of The New York Times voted it number 169 on their list of the 100 best movies of the 21st century.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "In 2025, the film was voted for the \"Readers' Choice\" edition of The New York Times' list of \"The 100 Best Movies of the 21st Century\", finishing at number 169.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-in-book",
+      "start_ms": 7762171,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to live as a monster or to die as a good man?",
+        "cue_start_ms": 7762171,
+        "near": [
+          {
+            "text": "Which would be worse,",
+            "cue_start_ms": 7759376
+          },
+          {
+            "text": "Teddy?",
+            "cue_start_ms": 7776143
+          }
+        ]
+      },
+      "text": "This line isn't in Lehane's novel. Scorsese's psychiatric adviser James Gilligan read it as Andrew choosing the lobotomy out of guilt.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "a line that does not appear in the book",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "Professor James Gilligan of New York University was Scorsese's psychiatric adviser",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "I'm going to vicariously commit suicide by handing myself over to these people who're going to lobotomize me.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

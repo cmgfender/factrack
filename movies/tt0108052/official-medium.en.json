@@ -1,0 +1,888 @@
+{
+  "format": "factrack/0.2",
+  "title": "Schindler's List",
+  "ids": {
+    "imdb": "tt0108052"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 11328317,
+    "release": "Schindlers.List.1993.1080p.BluRay.REMUX.AVC.DT.1.mos-FGT.English"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "shabbat-bookend",
+      "start_ms": 143560,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Horowitz, Salomon.",
+        "cue_start_ms": 143560,
+        "near": [
+          {
+            "text": "Jews were ordered to register all family members and relocate to major cities.",
+            "cue_start_ms": 114823
+          },
+          {
+            "text": "More than 10,000 Jews from the countryside arrived in Krakow daily.",
+            "cue_start_ms": 118827
+          },
+          {
+            "text": "(MANY PEOPLE TALKING INDISTINCTLY)",
+            "cue_start_ms": 144978
+          },
+          {
+            "text": "Schneider, Sarah.",
+            "cue_start_ms": 149274
+          }
+        ]
+      },
+      "text": "Those opening Shabbat candles are a bookend. Spielberg wanted the film to begin with an ordinary Shabbat, before the onslaught.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Schindler's List",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389657658",
+          "quote": "Spielberg said that \"to start the film with the candles being lit ... would be a rich bookend, to start the film with a normal Shabbat service before the juggernaut against the Jews begins.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rekord-emalia",
+      "start_ms": 816691,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "That's why this one's in receivership.",
+        "cue_start_ms": 816691,
+        "near": [
+          {
+            "text": "You must have contacts in the Jewish business community,",
+            "cue_start_ms": 810852
+          },
+          {
+            "text": "working here.",
+            "cue_start_ms": 812937
+          },
+          {
+            "text": "What community? Jews can no longer own businesses.",
+            "cue_start_ms": 814022
+          },
+          {
+            "text": "But they wouldn't own it.",
+            "cue_start_ms": 818109
+          }
+        ]
+      },
+      "text": "The real company was Rekord Ltd, a bankrupt enamelware maker owned by Jewish investors. Schindler renamed it DEF, soon nicknamed \"Emalia\".",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "an enamelware factory called Rekord Ltd owned by a consortium of Jewish businessmen that had filed for bankruptcy earlier that year.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "He renamed it Deutsche Emailwarenfabrik (German Enamelware Factory) or DEF, and it soon became known by the nickname \"Emalia\".",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ghetto-crowding",
+      "start_ms": 1235276,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "It could not be better.",
+        "cue_start_ms": 1235276,
+        "near": [
+          {
+            "text": "How? Tell me.",
+            "cue_start_ms": 1239155
+          }
+        ]
+      },
+      "text": "The ghetto packed 15,000 Jews into a district where 3,000 people had lived: one apartment for every four families.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Kraków Ghetto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1363759534",
+          "quote": "Meanwhile, 15,000 Jews were crammed into an area previously inhabited by 3,000 people",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Kraków Ghetto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1363759534",
+          "quote": "As a result, one apartment was allocated to every four Jewish families, and many less fortunate lived on the street.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "factory-locations",
+      "start_ms": 1637928,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Take the round sheet of tin, dip it in soap emulsion,",
+        "cue_start_ms": 1637928,
+        "near": [
+          {
+            "text": "And you leave yours in your drawer. How many times I've told you?",
+            "cue_start_ms": 1621578
+          },
+          {
+            "text": "I'm a metal polisher.",
+            "cue_start_ms": 1626708
+          },
+          {
+            "text": "then place it centrally in the press.",
+            "cue_start_ms": 1645394
+          },
+          {
+            "text": "We obtain the soup pot. The soup pot.",
+            "cue_start_ms": 1664872
+          }
+        ]
+      },
+      "text": "These factory interiors were shot at a similar plant in Olkusz. The outside and the staircase scenes are Schindler's real factory.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Schindler's List",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389657658",
+          "quote": "Interior shots of the enamelware factory in Kraków were filmed at a similar facility in Olkusz, while exterior shots and the scenes on the factory stairs were filmed at the actual factory.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "emilie-1928",
+      "start_ms": 2134716,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Mrs. Schindler, Marek.",
+        "cue_start_ms": 2134716,
+        "near": [
+          {
+            "text": "You look wonderful.",
+            "cue_start_ms": 2127375
+          },
+          {
+            "text": "Be careful of the step, miss.",
+            "cue_start_ms": 2133006
+          },
+          {
+            "text": "(GLOOMY SUNDAY PLAYING)",
+            "cue_start_ms": 2141389
+          },
+          {
+            "text": "It's not a charade, all this?",
+            "cue_start_ms": 2149731
+          }
+        ]
+      },
+      "text": "Emilie met Oskar in 1928, when he came to her village selling electric motors to her father. They married after six weeks.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Emilie Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383128736",
+          "quote": "Emilie Pelzl first met Oskar Schindler in 1928, when he came to Alt Moletein to sell electric motors to her father. After dating for six weeks, the couple married on 6 March 1928",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "belzec",
+      "start_ms": 2746702,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Hauptscharführer, this gentleman thinks a mistake's been made.",
+        "cue_start_ms": 2746702,
+        "near": [
+          {
+            "text": "I asked you your name.",
+            "cue_start_ms": 2740529
+          },
+          {
+            "text": "Klaus Tauber.",
+            "cue_start_ms": 2741822
+          },
+          {
+            "text": "My plant manager is somewhere on this train.",
+            "cue_start_ms": 2750790
+          },
+          {
+            "text": "If it leaves with him on it, it'll disrupt production",
+            "cue_start_ms": 2753668
+          }
+        ]
+      },
+      "text": "From mid-1942, deportation trains like this one emptied the ghetto, most of its people going to the Belzec extermination camp.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Kraków Ghetto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1363759534",
+          "quote": "The ghetto was liquidated between June 1942 and March 1943, with most of its inhabitants deported to the Belzec extermination camp",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "plaszow-quarry",
+      "start_ms": 3090754,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Segregated, of course. The men in the barracks near the quarry.",
+        "cue_start_ms": 3090754,
+        "near": [
+          {
+            "text": "KUNDE: We expect a labor force of 25,000 to 30,000.",
+            "cue_start_ms": 3086584
+          },
+          {
+            "text": "PLASZOW FORCED LABOR CAMP UNDER CONSTRUCTION",
+            "cue_start_ms": 3089253
+          },
+          {
+            "text": "The women on the other side of the wire.",
+            "cue_start_ms": 3092840
+          },
+          {
+            "text": "GOETH: My place is where? There, sir.",
+            "cue_start_ms": 3094383
+          }
+        ]
+      },
+      "text": "The camp was rebuilt for the film in a nearby abandoned quarry, because high-rise apartments can be seen from the real Płaszów site.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Schindler's List",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389657658",
+          "quote": "the Płaszów camp had to be reconstructed in a nearby abandoned quarry, as modern high rise apartments were visible from the site of the original camp.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "march-1943",
+      "start_ms": 3434181,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I think we will start with Ghetto B.",
+        "cue_start_ms": 3434181,
+        "near": [
+          {
+            "text": "Absitzen und in Zweierreihen antreten!",
+            "cue_start_ms": 3424546
+          },
+          {
+            "text": "Kameraden! Schneller!",
+            "cue_start_ms": 3428675
+          },
+          {
+            "text": "(WHISTLE BLOWING) (INDISTINCT SHOUTING)",
+            "cue_start_ms": 3430510
+          }
+        ]
+      },
+      "text": "The real liquidation of the ghetto took place on 13–14 March 1943, under Göth's command.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Kraków Ghetto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1363759534",
+          "quote": "On 13–14 March 1943, the final 'liquidation' of the ghetto was carried out under the command of SS-Untersturmführer Amon Göth.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "red-coat-rotoscope",
+      "start_ms": 3990987,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Finish and join the lines, little Polish clicking soldier.",
+        "cue_start_ms": 3990987,
+        "near": [
+          {
+            "text": "I respectfully report I've been given orders",
+            "cue_start_ms": 3983813
+          },
+          {
+            "text": "to clear the bundles from the road,",
+            "cue_start_ms": 3985857
+          },
+          {
+            "text": "so there will be no obstructions to the thoroughfare.",
+            "cue_start_ms": 3987859
+          },
+          {
+            "text": "(BLOWS WHISTLE)",
+            "cue_start_ms": 4013760
+          }
+        ]
+      },
+      "text": "The girl in the red coat was shot in color. The rest of the color was then removed by hand, frame by frame, leaving only the coat.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Schindler's List",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389657658",
+          "quote": "scenes with the girl in the red coat were shot in color, and later rotoscoped over by hand to remove all color except for the coat.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cemeteries",
+      "start_ms": 4501497,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "The worst is over. We are workers now.",
+        "cue_start_ms": 4501497,
+        "near": [
+          {
+            "text": "(Soldiers Continue Shouting Names)",
+            "cue_start_ms": 4477890
+          },
+          {
+            "text": "Get appeal!",
+            "cue_start_ms": 4496867
+          },
+          {
+            "text": "do pracy!",
+            "cue_start_ms": 4499245
+          },
+          {
+            "text": "(Man Speaking German on Pa)",
+            "cue_start_ms": 4505418
+          }
+        ]
+      },
+      "text": "The real camp was built in one month with slave labour, on the grounds of two old Jewish cemeteries.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Amon Göth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380178215",
+          "quote": "Located on the grounds of two old Jewish cemeteries, the camp took one month to construct using slave labour.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "subcamp",
+      "start_ms": 4843672,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "What you want is your own sub-camp.",
+        "cue_start_ms": 4843672,
+        "near": [
+          {
+            "text": "Things are good.",
+            "cue_start_ms": 4830617
+          },
+          {
+            "text": "You don't want anybody telling you what to do.",
+            "cue_start_ms": 4832661
+          },
+          {
+            "text": "Do you have any idea what is involved? The paperwork alone,",
+            "cue_start_ms": 4854475
+          },
+          {
+            "text": "and then you've got to build the fucking thing.",
+            "cue_start_ms": 4857770
+          }
+        ]
+      },
+      "text": "Schindler did build his sub-camp at Emalia, at his own expense, and housed 450 Jews from other nearby factories there as well.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "convinced Göth to allow him to build (at Schindler's own expense) a subcamp at Emalia to house his workers and 450 Jews from other nearby factories.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "saw-death",
+      "start_ms": 5323819,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I beg to report that my heap of hinges was so unsatisfactory",
+        "cue_start_ms": 5323819,
+        "near": [
+          {
+            "text": "What did I just say? Here.",
+            "cue_start_ms": 5317187
+          },
+          {
+            "text": "Herr Kommandant.",
+            "cue_start_ms": 5322317
+          },
+          {
+            "text": "because the machines were being recalibrated this morning.",
+            "cue_start_ms": 5329658
+          },
+          {
+            "text": "I was put on to shoveling coal.",
+            "cue_start_ms": 5335372
+          }
+        ]
+      },
+      "text": "Survivor Poldek Pfefferberg summed up the commandant: \"When you saw Göth, you saw death.\"",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Amon Göth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380178215",
+          "quote": "Poldek Pfefferberg, another Schindlerjude (Schindler Jew), said: \"When you saw Göth, you saw death.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "every-second",
+      "start_ms": 5804549,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Goeth lined up everybody from the missing man's barracks.",
+        "cue_start_ms": 5804549,
+        "near": [
+          {
+            "text": "Bejski told me the other day, somebody escaped",
+            "cue_start_ms": 5798251
+          },
+          {
+            "text": "from a work detail outside the wire.",
+            "cue_start_ms": 5801713
+          },
+          {
+            "text": "He shot the man to the left of Bejski, the man to the right of him.",
+            "cue_start_ms": 5808219
+          },
+          {
+            "text": "He walked down the line shooting every other man with a pistol.",
+            "cue_start_ms": 5812056
+          }
+        ]
+      },
+      "text": "This matches the record: after one prisoner escaped, the commandant once ordered every second member of the work group shot.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Amon Göth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380178215",
+          "quote": "On one occasion, he ordered the shooting of every second member of a work group because one of the party had escaped.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goth-audit",
+      "start_ms": 6360271,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "STERN: I don't know, but they're in my office now reviewing our books.",
+        "cue_start_ms": 6360271,
+        "near": [
+          {
+            "text": "Amon the Good.",
+            "cue_start_ms": 6343087
+          },
+          {
+            "text": "GOETH: What do they want?",
+            "cue_start_ms": 6359228
+          },
+          {
+            "text": "As my accountant, tell me, should I be alarmed that the auditors",
+            "cue_start_ms": 6363899
+          },
+          {
+            "text": "are reviewing my books? Well...",
+            "cue_start_ms": 6368112
+          }
+        ]
+      },
+      "text": "The auditors will catch up with him: Göth was arrested for corruption on 13 September 1944.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "Göth had been arrested on 13 September 1944 for corruption and other abuses of power",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "birthday-kiss",
+      "start_ms": 6998575,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Thank you very much. Tell them thank you from me.",
+        "cue_start_ms": 6998575,
+        "near": [
+          {
+            "text": "Well, the staff, please.",
+            "cue_start_ms": 6974384
+          },
+          {
+            "text": "Thank you very much for the lovely cake. (OFFICER CLEARS THROAT)",
+            "cue_start_ms": 6976178
+          },
+          {
+            "text": "To ostatnia niedziela",
+            "cue_start_ms": 7010170
+          },
+          {
+            "text": "Dzisiaj sie rozstaniemy",
+            "cue_start_ms": 7014132
+          }
+        ]
+      },
+      "text": "This party is real: at his birthday party at the factory in 1942, Schindler kissed a Jewish girl on the cheek, and was arrested the next day.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "His second arrest, on 29 April 1942, was the result of his kissing a Jewish girl on the cheek at his birthday party at the factory the previous day.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "children-may-1944",
+      "start_ms": 7464749,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Those need selected for transport, Put Your Clothes Back On.",
+        "cue_start_ms": 7464749,
+        "near": [
+          {
+            "text": "that begged so wonderfully",
+            "cue_start_ms": 7446731
+          },
+          {
+            "text": "Then the Christ child came flown in",
+            "cue_start_ms": 7449525
+          },
+          {
+            "text": "and gave him What he desired",
+            "cue_start_ms": 7454697
+          },
+          {
+            "text": "Return to the barracks.",
+            "cue_start_ms": 7472173
+          }
+        ]
+      },
+      "text": "This happened: in May 1944, to make room for Hungarian prisoners, Göth had most of the camp's children sent to Auschwitz to be killed.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Amon Göth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380178215",
+          "quote": "In early May 1944, Göth was informed that 10,000 Hungarian Jews would soon be sent to be imprisoned in Płaszów.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Amon Göth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380178215",
+          "quote": "To create space for the new arrivals, on 14 May Göth ordered all children in the camp to be moved to the kindergarten. The next day, Göth had the majority of them, with only a few exceptions, sent to Auschwitz to be killed.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kiss-arrest",
+      "start_ms": 7880706,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "I violated the Race and Resettlement Act.",
+        "cue_start_ms": 7880706,
+        "near": [
+          {
+            "text": "What about you?",
+            "cue_start_ms": 7878621
+          },
+          {
+            "text": "Though I doubt anyone can point out the actual provision to me.",
+            "cue_start_ms": 7884251
+          },
+          {
+            "text": "I kissed a Jewish girl.",
+            "cue_start_ms": 7888464
+          }
+        ]
+      },
+      "text": "He spent five days in jail before his Nazi contacts got him out. He was also arrested twice on suspicion of black-market dealing.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "He remained in jail five days before his influential Nazi contacts could obtain his release.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "Schindler was arrested twice on suspicion of black market activities and once for breaking the Nuremberg Laws by kissing a Jewish girl, an action forbidden by the Race and Resettlement Act.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "madritsch",
+      "start_ms": 8566892,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "Come on, Julius, I know about the extra food and clothes you give them.",
+        "cue_start_ms": 8566892,
+        "near": [
+          {
+            "text": "SCHINDLER: You can do the same thing I'm doing.",
+            "cue_start_ms": 8562763
+          },
+          {
+            "text": "You might even make money at it.",
+            "cue_start_ms": 8564306
+          },
+          {
+            "text": "Paid for out of your own pocket.",
+            "cue_start_ms": 8569686
+          },
+          {
+            "text": "If we make a combined approach, we could",
+            "cue_start_ms": 8571521
+          }
+        ]
+      },
+      "text": "Julius Madritsch was real. In the end, 200 inmates from his textile factory went on the list.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "1,000 of Schindler's workers and 200 inmates from Julius Madritsch's textiles factory",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "auschwitz-gate",
+      "start_ms": 9245653,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "The Train Was Never Routed here. And Paperwork Mistake.",
+        "cue_start_ms": 9245653,
+        "near": [
+          {
+            "text": "Mom, where are we?",
+            "cue_start_ms": 9238104
+          },
+          {
+            "text": "They're in Auschwitz.",
+            "cue_start_ms": 9243985
+          },
+          {
+            "text": "Polish Woman: faster! Fast!",
+            "cue_start_ms": 9255872
+          },
+          {
+            "text": "German Woman: Die Schuhe Werfen!",
+            "cue_start_ms": 9257665
+          }
+        ]
+      },
+      "text": "The crew couldn't film inside the camp, so they built barracks just outside Birkenau's entrance and backed the train through the real gatehouse.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Schindler's List",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389657658",
+          "quote": "To avoid filming inside the actual death camp, the film crew constructed a replica of a portion of the camp just outside the entrance of Birkenau.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "The Hollywood Reporter: Schindler’s List Oral History: Steven Spielberg, Liam Neeson Look Back on Film (2024)",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/schindlers-list-oral-history-steven-spielberg-liam-neeson-1235830436/",
+          "quote": "If you’d let me back the train into Auschwitz, and then the train exits the gatehouse, it will appear as if it’s entering Auschwitz",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "only-case",
+      "start_ms": 9780688,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "Essential girls!",
+        "cue_start_ms": 9780688,
+        "near": [
+          {
+            "text": "Hey! Hey! Hey! What are you doing?",
+            "cue_start_ms": 9768884
+          },
+          {
+            "text": "These are mine! These are my workers! They should be on my train!",
+            "cue_start_ms": 9772763
+          },
+          {
+            "text": "They're skilled munitions workers! They're essential!",
+            "cue_start_ms": 9777518
+          },
+          {
+            "text": "Their fingers polish the insides of shell metal casings.",
+            "cue_start_ms": 9785609
+          }
+        ]
+      },
+      "text": "This is the only recorded case of so large a group leaving the camp alive while its gas chambers were still in operation.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Yad Vashem: Oskar and Emilie Schindler, Righteous Among the Nations",
+          "url": "https://www.yadvashem.org/righteous/stories/schindler.html",
+          "quote": "This is the only recorded case in the history of the extermination camp that such a large group of people were allowed to leave alive while the gas chambers were still in operation.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "churchill-radio",
+      "start_ms": 10302375,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "The unconditional surrender of Germany has just been announced.",
+        "cue_start_ms": 10302375,
+        "near": [
+          {
+            "text": "I think it's time the guards came into the factory.",
+            "cue_start_ms": 10294701
+          },
+          {
+            "text": "Japan, with all her treachery...",
+            "cue_start_ms": 10299372
+          },
+          {
+            "text": "At midnight tonight, the war is over.",
+            "cue_start_ms": 10308048
+          },
+          {
+            "text": "Tomorrow you'll begin the process",
+            "cue_start_ms": 10314721
+          }
+        ]
+      },
+      "text": "On 7 May 1945, Schindler and his workers really did gather on the factory floor to hear Churchill announce that Germany had surrendered.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "On 7 May 1945 he and his workers gathered on the factory floor to listen to British Prime Minister Winston Churchill announce over the radio that Germany had surrendered",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "liberated",
+      "start_ms": 10929585,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You have been liberated",
+        "cue_start_ms": 10929585,
+        "near": [
+          {
+            "text": "by the Soviet Army!",
+            "cue_start_ms": 10932255
+          },
+          {
+            "text": "Have you been in Poland?",
+            "cue_start_ms": 10942890
+          },
+          {
+            "text": "I just came from Poland.",
+            "cue_start_ms": 10944725
+          }
+        ]
+      },
+      "text": "The Red Army liberated the Brünnlitz camp on 9 May 1945.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Poldek Pfefferberg",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1372561092",
+          "quote": "The Jews at Brünnlitz were liberated on May 9, 1945, by the Red Army.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

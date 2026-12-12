@@ -1,0 +1,282 @@
+{
+  "format": "factrack/0.2",
+  "title": "Star Wars: Episode II - Attack of the Clones",
+  "ids": {
+    "imdb": "tt0121765"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8037485,
+    "release": "BluRay.720p.DTS.3Audio.x264-CHD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "dr-no",
+      "start_ms": 640382,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Take these. Be careful. They're very poisonous.",
+        "cue_start_ms": 640382,
+        "near": [
+          {
+            "text": "We'll have to try something more subtle this time, Zam.",
+            "cue_start_ms": 635878
+          },
+          {
+            "text": "My client is getting impatient.",
+            "cue_start_ms": 638247
+          },
+          {
+            "text": "And, Zam, there can be no mistakes this time.",
+            "cue_start_ms": 643319
+          },
+          {
+            "text": "Captain Typho has more than enough men downstairs.",
+            "cue_start_ms": 650092
+          }
+        ]
+      },
+      "text": "Sneaking poisonous creatures into Padmé's bedroom echoes a scene in Dr. No, the first 007 film. Obi-Wan's role here has been likened to James Bond's.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode II – Attack of the Clones",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388192466",
+          "quote": "Obi-Wan's role has been noted as similar to that of James Bond, and Zam Wesell's attempt on Padmé's life is similar to a scene in the first 007 film, Dr. No.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "quigon-statue",
+      "start_ms": 2067375,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Impossible. Perhaps the archives are incomplete.",
+        "cue_start_ms": 2067375,
+        "near": [
+          {
+            "text": "I hate to say it, but it looks like the system you're searching for...",
+            "cue_start_ms": 2062136
+          },
+          {
+            "text": "doesn't exist.",
+            "cue_start_ms": 2065573
+          },
+          {
+            "text": "If an item does not appear in our records...",
+            "cue_start_ms": 2070978
+          },
+          {
+            "text": "it does not exist.",
+            "cue_start_ms": 2074148
+          }
+        ]
+      },
+      "text": "Look among the busts in the Archives: one is a statue of Qui-Gon Jinn.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode II – Attack of the Clones",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388192466",
+          "quote": "Qui-Gon also appears earlier in the film in the form of a statue in his likeness during a background scene when Obi-Wan visits the Jedi Archives.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "django",
+      "start_ms": 3070266,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "Jango, welcome back.",
+        "cue_start_ms": 3070266,
+        "near": [
+          {
+            "text": "May we see him?",
+            "cue_start_ms": 3048378
+          },
+          {
+            "text": "Dad, Taun We's here.",
+            "cue_start_ms": 3054951
+          },
+          {
+            "text": "Was your trip productive?",
+            "cue_start_ms": 3073069
+          }
+        ]
+      },
+      "text": "The name nods to Django, Sergio Corbucci's 1966 spaghetti western. In early drafts, Fett's first name was J'mee.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Jango Fett",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378399262",
+          "quote": "His name is a reference to Sergio Corbucci's 1966 Spaghetti Western film Django, featuring a hyper-violent drifter of the same name played by Franco Nero.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Jango Fett",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378399262",
+          "quote": "In early drafts of Attack of the Clones, Fett's first name was \"J'mee\".",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "homestead-return",
+      "start_ms": 4297183,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Hello. How might I be of service? I am C...",
+        "cue_start_ms": 4297183,
+        "near": [
+          {
+            "text": "Stay with the ship, R2.",
+            "cue_start_ms": 4280633
+          },
+          {
+            "text": "The maker!",
+            "cue_start_ms": 4304957
+          },
+          {
+            "text": "Master Ani!",
+            "cue_start_ms": 4306926
+          }
+        ]
+      },
+      "text": "This is the original Lars homestead location in Tunisia, revisited 25 years after A New Hope. Daniels made the return there with George Lucas.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "StarWars.com: SWCA 2022: 8 Things We Learned from the Attack of the Clones 20th Anniversary Panel (2022)",
+          "url": "https://www.starwars.com/news/swca-2022-attack-of-the-clones-20-panel",
+          "quote": "The man behind our favorite protocol droid returned yet again for Attack of the Clones, and together with George Lucas made a “truly moving” return to the original Lars Homestead location in Tunisia. It had been 25 years since Star Wars: A New Hope was first released, and Daniels took the opportunity to make a request.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-day",
+      "start_ms": 5630050,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Senators, \"dellow felagates\":",
+        "cue_start_ms": 5630050,
+        "near": [
+          {
+            "text": "It's-a clear desa separatists made a pact...",
+            "cue_start_ms": 5624277
+          },
+          {
+            "text": "wesa desa Federation du Trade.",
+            "cue_start_ms": 5627280
+          },
+          {
+            "text": "In response to this direct threat to the Republic...",
+            "cue_start_ms": 5634454
+          },
+          {
+            "text": "mesa propose that the senate...",
+            "cue_start_ms": 5638592
+          }
+        ]
+      },
+      "text": "The very first day of shooting was a Senate Chamber scene with McDiarmid as Palpatine, later cut. At wrap, the engineer just smiled: only 70 more days to go.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: Saga Chronicles: Lucasfilm's Mike Blanchard on the Digital Innovation Behind Attack of the Clones (2022)",
+          "url": "https://www.starwars.com/news/saga-chronicles-star-wars-attack-of-the-clones-mike-blanchard",
+          "quote": "Could I also ask about the first day of the shoot? This involved a scene with Ian McDiarmid as Chancellor Palpatine in the Senate Chamber. It was later cut from the film.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "StarWars.com: Saga Chronicles: Lucasfilm's Mike Blanchard on the Digital Innovation Behind Attack of the Clones (2022)",
+          "url": "https://www.starwars.com/news/saga-chronicles-star-wars-attack-of-the-clones-mike-blanchard",
+          "quote": "At wrap, I said to Fred what a relief it was to finish the first day. He just smiled at me and said, “Only 70 more days to go.”",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-two-jedi",
+      "start_ms": 6609262,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "How pleasant of you to join us.",
+        "cue_start_ms": 6609262,
+        "near": [
+          {
+            "text": "This party's over.",
+            "cue_start_ms": 6611697
+          },
+          {
+            "text": "but foolish, my old Jedi friend.",
+            "cue_start_ms": 6629682
+          }
+        ]
+      },
+      "text": "Every Jedi in the arena is costumed individually. Biggar made sure we never see two of them who look the same.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: Clones at 20 | Trisha Biggar interview (2022)",
+          "url": "https://www.starwars.com/news/clones-at-20-trisha-biggar-interview",
+          "quote": "“I made sure that we didn't ever see two people who looked the same. There was the arena battle and there was a lot of Jedi made for that,” Biggar says, “because they're all individual people, from different places and different cultures and all with different builds and bodies.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "imperial-march",
+      "start_ms": 8029080,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "The shroud of the dark side has fallen.",
+        "cue_start_ms": 8029080,
+        "near": [
+          {
+            "text": "Victory, you say?",
+            "cue_start_ms": 8021339
+          },
+          {
+            "text": "Master Obi-Wan, not victory.",
+            "cue_start_ms": 8023841
+          }
+        ]
+      },
+      "text": "As the clone troopers board their ships, listen for The Imperial March: this film marks its first chronological appearance in the saga.",
+      "category": "music",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars: Episode II – Attack of the Clones",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388192466",
+          "quote": "The soundtrack recreates \"The Imperial March\" from the film The Empire Strikes Back for its first chronological appearance in Attack of the Clones, even though a hint of it appeared in the previous movie in one of the final scenes.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

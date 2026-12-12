@@ -1,0 +1,148 @@
+{
+  "format": "factrack/0.2",
+  "title": "Doctor Who: Blink",
+  "ids": {
+    "imdb": "tt0436992"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 10
+  },
+  "reference": {
+    "runtime_ms": 2678259,
+    "release": "Doctor.Who.2005.S03E10"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "wallpaper-story",
+      "start_ms": 374165,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "How is that possible?",
+        "cue_start_ms": 374165,
+        "near": [
+          {
+            "text": "It's got closer to the house.",
+            "cue_start_ms": 356815
+          },
+          {
+            "text": "How can my name be written here?",
+            "cue_start_ms": 369286
+          },
+          {
+            "text": "Who'd come here?",
+            "cue_start_ms": 380338
+          },
+          {
+            "text": "What are you doing? -It could be a burglar.",
+            "cue_start_ms": 383842
+          }
+        ]
+      },
+      "text": "Messages under wallpaper come from the original short story, where a 12-year-old Sally peels back her bedroom paper and finds 'Help me, Sally Sparrow.'",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "BBC Doctor Who: Blink - The Original Story",
+          "url": "https://www.bbc.co.uk/doctorwho/s4/features/stories/fiction_blink_the_original_story/page/1",
+          "quote": "And here is what was written under the wallpaper. 'Help me, Sally Sparrow'.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Blink (Doctor Who)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387403753",
+          "quote": "The short story is presented as a homework essay from Sally, though only 12 years old, who encounters evidence of the Doctor's presence from the past in her aunt's house while visiting.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scooby-1969",
+      "start_ms": 1760717,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "I knew you would live in Scooby Doo's house.",
+        "cue_start_ms": 1760717,
+        "near": [
+          {
+            "text": "Of course. Why? -I want you to meet me.",
+            "cue_start_ms": 1753168
+          },
+          {
+            "text": "Wester Drumlins.",
+            "cue_start_ms": 1756713
+          },
+          {
+            "text": "For God's sake, I don't live here.",
+            "cue_start_ms": 1764346
+          },
+          {
+            "text": "Okay. This is the one with the clearest sound.",
+            "cue_start_ms": 1768850
+          }
+        ]
+      },
+      "text": "A fitting joke: Scooby-Doo, Where Are You! first aired in 1969, the year the Doctor, Martha and Billy are stranded in.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "BBC Doctor Who: Fact File - Blink (2007)",
+          "url": "https://www.bbc.co.uk/doctorwho/episodes/2007/facts/fact_310.shtml",
+          "quote": "Scooby-Doo, Where Are You! was first broadcast in 1969 - the year that the Doctor, Martha and Billy were transported to by the Weeping Angels.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blink-montage",
+      "start_ms": 2595343,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Goodbye, Doctor.",
+        "cue_start_ms": 2595343,
+        "near": [
+          {
+            "text": "Okay, no worries. On you go. See you around some day.",
+            "cue_start_ms": 2572862
+          },
+          {
+            "text": "What was your name? -Sally Sparrow.",
+            "cue_start_ms": 2577825
+          },
+          {
+            "text": "Good to meet you, Sally Sparrow.",
+            "cue_start_ms": 2581204
+          }
+        ]
+      },
+      "text": "The closing montage was suggested by showrunner Russell T. Davies: once the title changed, he said to hit the word 'blink' over and over like a cheesy old trailer.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Gizmodo: Doctor Who's Original 'Blink' Ending Didn't Quite Put the Fear of Angels Into Us (2020)",
+          "url": "https://gizmodo.com/doctor-whos-original-blink-ending-didnt-quite-put-the-f-1845560236",
+          "quote": "When I changed the title, it was Russell who suggested I hit the word “blink” over and over again, like a cheesy old trailer.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Gizmodo: Doctor Who's Original 'Blink' Ending Didn't Quite Put the Fear of Angels Into Us (2020)",
+          "url": "https://gizmodo.com/doctor-whos-original-blink-ending-didnt-quite-put-the-f-1845560236",
+          "quote": "In a statement (according to RadioTimes), he said it was then-showrunner Russell T. Davies who suggested the episode’s final supercut,",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

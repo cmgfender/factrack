@@ -1,0 +1,348 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Dark Knight",
+  "ids": {
+    "imdb": "tt0468569"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8665810,
+    "release": "The.Dark.Knight.2008.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "heist-first",
+      "start_ms": 105105,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Three of a kind, let's do this. That's it? Three guys?",
+        "cue_start_ms": 105105,
+        "near": [
+          {
+            "text": "Two guys on the roof. Every guy gets a share. Five shares is plenty.",
+            "cue_start_ms": 108106
+          },
+          {
+            "text": "Six shares. Don't forget the guy who planned the job.",
+            "cue_start_ms": 111610
+          },
+          {
+            "text": "He thinks he can sit it out and still take a slice.",
+            "cue_start_ms": 114237
+          }
+        ]
+      },
+      "text": "This bank heist was the first scene shot. Doing it early tested IMAX, so it could be reshot on normal cameras if needed.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Dark Knight",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389256557",
+          "quote": "The first scene filmed was the bank heist, which was shot in the Old Chicago Main Post Office over five days. It was scheduled early to test the IMAX procedure, allowing it to be refilmed with traditional cameras if needed",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "boardroom",
+      "start_ms": 1075183,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "In China, Lau Security Investments stands for dynamic new growth.",
+        "cue_start_ms": 1075183,
+        "near": [
+          {
+            "text": "Yeah, well, I heard they have a different name for me down at MCU.",
+            "cue_start_ms": 1068676
+          },
+          {
+            "text": "I wouldn't know about that.",
+            "cue_start_ms": 1072722
+          },
+          {
+            "text": "A joint Chinese venture with Wayne Enterprises will be a powerhouse.",
+            "cue_start_ms": 1079145
+          },
+          {
+            "text": "Well, Mr. Lau...",
+            "cue_start_ms": 1083608
+          }
+        ]
+      },
+      "text": "This boardroom is the thirteenth floor of 330 North Wabash. Cinematographer Pfister added an 80-foot glass table.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Dark Knight",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389256557",
+          "quote": "and its thirteenth floor appears as Wayne Enterprises' boardroom; Pfister enhanced its large, panoramic windows and natural light with an 80-foot (24 m) glass table and reflective bulbs.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Dark Knight",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389256557",
+          "quote": "330 North Wabash served as offices used by Dent",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hong-kong",
+      "start_ms": 1910795,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Welcome to Hong Kong, Mr. Fox.",
+        "cue_start_ms": 1910795,
+        "near": [
+          {
+            "text": "Oh. There's only one spot open right now, so we're gonna have...",
+            "cue_start_ms": 1887522
+          },
+          {
+            "text": "Make it fast.",
+            "cue_start_ms": 1899367
+          },
+          {
+            "text": "Mr. Lau regrets he is unable to greet you in person today.",
+            "cue_start_ms": 1912380
+          },
+          {
+            "text": "I understand.",
+            "cue_start_ms": 1915258
+          }
+        ]
+      },
+      "text": "Hong Kong was the last stop: the final nine days of the shoot, including aerial shots from atop the International Finance Centre.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Dark Knight",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389256557",
+          "quote": "The final nine days of production took place in Hong Kong and included aerial footage from atop the International Finance Centre",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-meeting",
+      "start_ms": 2956906,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "We are tonight's entertainment.",
+        "cue_start_ms": 2956906,
+        "near": [
+          {
+            "text": "Stay hidden.",
+            "cue_start_ms": 2947355
+          },
+          {
+            "text": "Good evening, ladies and gentlemen.",
+            "cue_start_ms": 2950650
+          },
+          {
+            "text": "I only have one question:",
+            "cue_start_ms": 2961661
+          },
+          {
+            "text": "Where is Harvey Dent?",
+            "cue_start_ms": 2964205
+          }
+        ]
+      },
+      "text": "This party floor is in Two Illinois Center. The crew was excited to shoot it, as it's where Batman and the Joker first meet.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Dark Knight",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389256557",
+          "quote": "A floor of Two Illinois Center was decorated for Wayne's fundraiser. The crew was described as excited as this scene depicted the first meeting between Batman and the Joker.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lower-fifth",
+      "start_ms": 4498255,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Damn it! All units divert down onto Lower Fifth. I repeat, exit down.",
+        "cue_start_ms": 4498255,
+        "near": [
+          {
+            "text": "What the hell is that?",
+            "cue_start_ms": 4493375
+          },
+          {
+            "text": "Obstruction ahead, obstruction ahead!",
+            "cue_start_ms": 4495878
+          },
+          {
+            "text": "Exit down!",
+            "cue_start_ms": 4501884
+          },
+          {
+            "text": "Lower Fifth? We'll be like turkeys on Thanksgiving.",
+            "cue_start_ms": 4503177
+          }
+        ]
+      },
+      "text": "Gotham's Lower Fifth is Chicago's Lower Wacker Drive. The street had to be shut overnight for three weeks of the chase.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Dark Knight",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389256557",
+          "quote": "In July, three weeks were spent filming the truck chase scene, mainly on Wacker Drive, a multi-level street that had to be closed overnight.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Wacker Drive",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381320744",
+          "quote": "The car chase scene in The Dark Knight (2008) was filmed on Lower Wacker Drive.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-way-mirrors",
+      "start_ms": 5301593,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "To them, you're just a freak...",
+        "cue_start_ms": 5301593,
+        "near": [
+          {
+            "text": "-You're garbage who kills for money. -Don't talk like one of them. You're not.",
+            "cue_start_ms": 5293418
+          },
+          {
+            "text": "Even if you'd like to be.",
+            "cue_start_ms": 5297923
+          },
+          {
+            "text": "...like me.",
+            "cue_start_ms": 5304346
+          },
+          {
+            "text": "They need you right now...",
+            "cue_start_ms": 5305847
+          }
+        ]
+      },
+      "text": "The set's two-way mirrors kept showing the actors themselves. Bale says they couldn't stop laughing at the two freaks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Empire: The Dark Knight: The Original Feature (2008)",
+          "url": "https://www.empireonline.com/movies/features/dark-knight/",
+          "quote": "and they have these two-way mirrors, so everywhere we looked we were looking at ourselves, and you suddenly see what you're looking like to everybody else. And we were just a couple of freaks!",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Empire: The Dark Knight: The Original Feature (2008)",
+          "url": "https://www.empireonline.com/movies/features/dark-knight/",
+          "quote": "We both couldn't stop laughing!",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brachs",
+      "start_ms": 6779173,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "It's Gotham General.",
+        "cue_start_ms": 6779173,
+        "near": [
+          {
+            "text": "-Did you clear the building? Yeah.",
+            "cue_start_ms": 6782134
+          },
+          {
+            "text": "You must know how many were inside.",
+            "cue_start_ms": 6786806
+          },
+          {
+            "text": "You have patient lists, roll call.",
+            "cue_start_ms": 6788682
+          }
+        ]
+      },
+      "text": "The hospital blown up here was a real building: a former Brach's candy factory on Cicero Avenue, due for demolition anyway.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Dark Knight",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389256557",
+          "quote": "A former Brach's candy factory on Cicero Avenue scheduled for demolition was used to film the Gotham General Hospital explosion in August 2007.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Dark Knight",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389256557",
+          "quote": "The Gotham General Hospital explosion was not in the script but added during filming because Corbould believed it could be done.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "batpod-ending",
+      "start_ms": 8617150,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Because we have to chase him.",
+        "cue_start_ms": 8617150,
+        "near": [
+          {
+            "text": "Why's he running, Dad?",
+            "cue_start_ms": 8614147
+          },
+          {
+            "text": "Okay, we're going in! Go, go! Move!",
+            "cue_start_ms": 8618651
+          },
+          {
+            "text": "He didn't do anything wrong.",
+            "cue_start_ms": 8627618
+          },
+          {
+            "text": "Because he's the hero Gotham deserves, but not the one it needs right now.",
+            "cue_start_ms": 8631956
+          }
+        ]
+      },
+      "text": "The script always ended with Batman fleeing the police, but he was first going to leap across rooftops, not ride the Batpod.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Dark Knight",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389256557",
+          "quote": "it had always depicted Batman fleeing from police but was changed from him leaping across rooftops to escaping on the Batpod, his motorcycle-like vehicle.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

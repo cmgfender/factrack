@@ -1,0 +1,355 @@
+{
+  "format": "factrack/0.2",
+  "title": "Good Will Hunting",
+  "ids": {
+    "imdb": "tt0119217"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7439499,
+    "release": "Good.Will.Hunting.1997"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "kellys",
+      "start_ms": 573544,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "- I could go for a Whopper. - Let's go to Kelly's.",
+        "cue_start_ms": 573544,
+        "near": [
+          {
+            "text": "Oh, what, Morgan, you're not gonna go talk to her?",
+            "cue_start_ms": 569833
+          },
+          {
+            "text": "Fuck her.",
+            "cue_start_ms": 572085
+          },
+          {
+            "text": "Morgan, I'm not goin' to Kelly's just 'cause you like the take-out girl.",
+            "cue_start_ms": 576297
+          },
+          {
+            "text": "- It's 15 minutes out of our way. - What the fuck are we gonna do? We can't spare 15 minutes?",
+            "cue_start_ms": 579424
+          }
+        ]
+      },
+      "text": "Kelly's is a real Boston roast-beef spot. Miramax's marketers wanted chain restaurants, but Affleck and Damon fought for local places like Kelly's and The Tasty.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Good Will Hunting",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389921651",
+          "quote": "The marketing team at Miramax wanted to use several chain restaurants as sets, but Affleck and Damon championed distinctive Boston locations like The Tasty and Kelly's Roast Beef.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ramanujan",
+      "start_ms": 2173352,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "- Well, he, he mailed it to Hardy at Cambridge. - Yeah. Cambridge. Yeah.",
+        "cue_start_ms": 2173352,
+        "near": [
+          {
+            "text": "that had baffled mathematicians for years.",
+            "cue_start_ms": 2168140
+          },
+          {
+            "text": "Yes. Continued fractions. Yeah, he, he wrote, uh...",
+            "cue_start_ms": 2170183
+          },
+          {
+            "text": "And Hardy immediately recognized the brilliance of his work...",
+            "cue_start_ms": 2177356
+          },
+          {
+            "text": "and brought him over to England, and then they worked together for years...",
+            "cue_start_ms": 2180692
+          }
+        ]
+      },
+      "text": "Ramanujan was real. He wrote to G. H. Hardy in 1913 and died in 1920 at just 32.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Srinivasa Ramanujan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388072940",
+          "quote": "On 16 January 1913, Ramanujan wrote to G. H. Hardy, whom he knew from studying Orders of Infinity (1910).",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Srinivasa Ramanujan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388072940",
+          "quote": "compelled Ramanujan's return to India, where he died in 1920 at the age of 32.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bench-memorial",
+      "start_ms": 3052219,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Your move, chief.",
+        "cue_start_ms": 3052219,
+        "near": [
+          {
+            "text": "Then I'm fascinated. I'm in.",
+            "cue_start_ms": 3032869
+          },
+          {
+            "text": "But you don't wanna do that, do you, sport?",
+            "cue_start_ms": 3038874
+          },
+          {
+            "text": "You're terrified of what you might say.",
+            "cue_start_ms": 3044254
+          }
+        ]
+      },
+      "text": "Fans later made this Public Garden bench a makeshift memorial to Williams, leaving flowers and chalking his lines from the film, this one included.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "CBS News: Robin Williams makeshift memorial spotted at \"Good Will Hunting\" bench (2014)",
+          "url": "https://www.cbsnews.com/news/robin-williams-makeshift-memorial-spotted-at-good-will-hunting-bench/",
+          "quote": "Several of Williams' quotes from the film, including \"Sorry guys, I went to see about a girl\" and \"Your move chief,\" could be seen written in chalk next to the bench.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "CBS News: Robin Williams makeshift memorial spotted at \"Good Will Hunting\" bench (2014)",
+          "url": "https://www.cbsnews.com/news/robin-williams-makeshift-memorial-spotted-at-good-will-hunting-bench/",
+          "quote": "Several fans gathered Monday night in Boston's Public Garden to leave flowers and messages at a park bench where Williams and his \"Hunting\" co-star Matt Damon once sat together",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fisk-rat",
+      "start_ms": 3882611,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "\"Get over!\" And then it hits the foul pole.",
+        "cue_start_ms": 3882611,
+        "near": [
+          {
+            "text": "But that's nothin', 'cause Fisk, he's wavin' at the ball like a madman.",
+            "cue_start_ms": 3878232
+          },
+          {
+            "text": "- You know, \"Get over! Get over!\" - Yeah, I've seen that. Right. Right.",
+            "cue_start_ms": 3880734
+          },
+          {
+            "text": "Well, he goes ape-shit, and 35,000 fans, you know, they charge the field. You know?",
+            "cue_start_ms": 3885947
+          },
+          {
+            "text": "- Yeah, and he's fuckin' blowin' people outta the way. - And he's goin', goin', \"Look out!",
+            "cue_start_ms": 3890743
+          }
+        ]
+      },
+      "text": "The famous shot of Fisk waving the ball fair exists because NBC's scoreboard cameraman was distracted by a rat and filmed Fisk instead of the ball.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: 1975 World Series",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387946012",
+          "quote": "(The cameraman in the scoreboard was supposed to follow the flight of the ball but was distracted by a nearby rat and ended up capturing Fisk instead.)",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: 1975 World Series",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387946012",
+          "quote": "NBC's left-field game camera (in the scoreboard) caught Fisk wildly waving his arms to his right after hitting the ball",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kaczynski",
+      "start_ms": 4607347,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "- Yeah, so who was he? - Ted Kaczynski.",
+        "cue_start_ms": 4607347,
+        "near": [
+          {
+            "text": "Then he went on to Berkeley. He was assistant professor.",
+            "cue_start_ms": 4601092
+          },
+          {
+            "text": "Showed amazing potential. Then he moved to Montana and he blew the competition away.",
+            "cue_start_ms": 4603261
+          },
+          {
+            "text": "Haven't heard of him.",
+            "cue_start_ms": 4610350
+          },
+          {
+            "text": "- Hey, Timmy! - Yo!",
+            "cue_start_ms": 4612268
+          }
+        ]
+      },
+      "text": "Sean's example is real. Kaczynski earned his Michigan math Ph.D. in 1967 and became Berkeley's youngest-ever assistant professor.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Ted Kaczynski",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389409702",
+          "quote": "In 1962, Kaczynski enrolled at the University of Michigan, where he earned his Master of Arts and Ph.D. in mathematics in 1964 and 1967, respectively.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Ted Kaczynski",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389409702",
+          "quote": "In late 1967, the 25-year-old Kaczynski became an acting assistant professor at the University of California, Berkeley, where he taught mathematics. He was the youngest assistant professor in the history of the university.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "glashow",
+      "start_ms": 5405979,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "I can't do this proof.",
+        "cue_start_ms": 5405979,
+        "near": [
+          {
+            "text": "You're right. This is probably a total waste of my time.",
+            "cue_start_ms": 5383002
+          },
+          {
+            "text": "Yeah, you're right, Will.",
+            "cue_start_ms": 5401684
+          },
+          {
+            "text": "But you can. And when it comes to that, it's only about...",
+            "cue_start_ms": 5410275
+          },
+          {
+            "text": "It's just a handful of people in the world who can tell the difference between you and me.",
+            "cue_start_ms": 5413611
+          }
+        ]
+      },
+      "text": "Will was first a physics prodigy. Nobel physicist Sheldon Glashow told the writers to make him a mathematician and sent them to MIT's Daniel Kleitman.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Good Will Hunting",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389921651",
+          "quote": "Affleck and Damon tried to enlist Nobel Prize-winning physicist Sheldon Glashow's help to write accurate dialogues, but Glashow insisted that Will be a mathematician instead and introduced them to Professor Daniel Kleitman of MIT in the spring of 1997.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "three-takes",
+      "start_ms": 6129481,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "but in 20 years, if you're still livin' here...",
+        "cue_start_ms": 6129481,
+        "near": [
+          {
+            "text": "You know, be neighbours. You know, have little kids.",
+            "cue_start_ms": 6117913
+          },
+          {
+            "text": "Fuckin' take them to Little League together up Foley Field.",
+            "cue_start_ms": 6120124
+          },
+          {
+            "text": "Look, you're my best friend so don't take this the wrong way...",
+            "cue_start_ms": 6126896
+          },
+          {
+            "text": "comin' over to my house to watch the Patriot's games, still workin' construction...",
+            "cue_start_ms": 6133359
+          }
+        ]
+      },
+      "text": "Ben nailed this speech on the first of three takes, then kept going, unable to believe it was already over.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Boston Magazine: Good Will Hunting: An Oral History (2013)",
+          "url": "https://www.bostonmagazine.com/arts-entertainment/2013/01/02/good-will-hunting-oral-history/5/",
+          "quote": "That scene, we did three takes on Ben. He got it in the first take and I knew we were done, we could go home.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Boston Magazine: Good Will Hunting: An Oral History (2013)",
+          "url": "https://www.bostonmagazine.com/arts-entertainment/2013/01/02/good-will-hunting-oral-history/5/",
+          "quote": "And he knew it, but he couldn’t believe that it was over.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mass-pike",
+      "start_ms": 7273780,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "He's not there.",
+        "cue_start_ms": 7273780,
+        "near": [
+          {
+            "text": "I'll fake it through the day",
+            "cue_start_ms": 7292421
+          },
+          {
+            "text": "Sean, if the professor calls about that job...",
+            "cue_start_ms": 7296507
+          },
+          {
+            "text": "just tell him sorry.",
+            "cue_start_ms": 7299843
+          }
+        ]
+      },
+      "text": "Will's road west is real. The film's final shots of him driving away were filmed on the Massachusetts Turnpike.",
+      "category": "location",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Good Will Hunting",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389921651",
+          "quote": "The film ends with Will driving away on the Massachusetts Turnpike.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

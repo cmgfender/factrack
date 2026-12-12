@@ -1,0 +1,2719 @@
+{
+  "format": "factrack/0.2",
+  "title": "Avengers: Age of Ultron",
+  "ids": {
+    "imdb": "tt2395427"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8010163,
+    "release": "Avengers.Age.of.Ultron.2015.1080p.BluRay.x265-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "mega-shot",
+      "start_ms": 42800,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Report to your stations immediately.",
+        "cue_start_ms": 42800,
+        "near": [
+          {
+            "text": "This is not a drill.",
+            "cue_start_ms": 44960
+          }
+        ]
+      },
+      "text": "This raid contains one of three mega shots in the film, a single take of over a minute that took about 7 to 10 days to shoot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: Casting the vendors on Avengers (2015)",
+          "url": "https://www.fxguide.com/?p=57995",
+          "quote": "“It was one of three mega shots in the film – it’s over a minute long,” notes Townsend. “It was shot over a period of about 7-10 days – a massive undertaking.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pocket-cams",
+      "start_ms": 188560,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Deploy the rest of the tanks.",
+        "cue_start_ms": 188560,
+        "near": [
+          {
+            "text": "They have to be after the sceptre.",
+            "cue_start_ms": 182920
+          },
+          {
+            "text": "Can we hold them? - They're the Avengers.",
+            "cue_start_ms": 186080
+          },
+          {
+            "text": "Concentrate fire on the weak ones.",
+            "cue_start_ms": 190320
+          },
+          {
+            "text": "A hit may make them close ranks.",
+            "cue_start_ms": 192360
+          }
+        ]
+      },
+      "text": "Eight tiny Blackmagic Pocket Cinema Cameras were bolted to impact points around these battles. Davis said they never lost one.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Definition: Age Of Ultron ignores DSLR crash cams for 16mm digital in your pocket (2015)",
+          "url": "https://definitionmagazine.com/features/age-of-ultron-ignores-dslr-crash-cams-for-16mm-digital-in-your-pocket/",
+          "quote": "“For this we used eight Pocket Cinema Cameras, which we then mounted to impact points around the set.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Definition: Age Of Ultron ignores DSLR crash cams for 16mm digital in your pocket (2015)",
+          "url": "https://definitionmagazine.com/features/age-of-ultron-ignores-dslr-crash-cams-for-16mm-digital-in-your-pocket/",
+          "quote": "They were essentially in the line of fire, though we weren’t that frivolous with them and we never lost one as a result.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-line",
+      "start_ms": 313160,
+      "duration_ms": 6600,
+      "anchor": {
+        "text": "You didn't see that coming?",
+        "cue_start_ms": 313160,
+        "near": [
+          {
+            "text": "facebook.com/groups/getdirectlink/ In this group you will be able to get Direct Download link of Movies and TV Shows.",
+            "cue_start_ms": 290360
+          },
+          {
+            "text": "We have an Enhanced in the field.",
+            "cue_start_ms": 325760
+          }
+        ]
+      },
+      "text": "Remember this taunt. Pietro's dying words are a callback to the first line he and Hawkeye share here.",
+      "category": "easter-egg",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "The Atlantic (via Yahoo): Spoilers: The Most Joss-Whedon-y Twist in Avengers: Age of Ultron (2015)",
+          "url": "https://www.yahoo.com/news/spoilers-most-joss-whedon-y-twist-avengers-age-150400452.html",
+          "quote": "Quicksilver takes the bullets intended for Hawkeye, expiring with yet another callback on his lips, this one to the first line shared between the two characters in the movie’s opening scene.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bourne-wood",
+      "start_ms": 349280,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "I'm closing in.",
+        "cue_start_ms": 349280,
+        "near": [
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 338080
+          },
+          {
+            "text": "Stark, we really need to get inside.",
+            "cue_start_ms": 346400
+          },
+          {
+            "text": "Jarvis, am I closing in?",
+            "cue_start_ms": 353400
+          },
+          {
+            "text": "Do you see a power source for that shield?",
+            "cue_start_ms": 356520
+          }
+        ]
+      },
+      "text": "This forest fight used a Spider-cam rig on location at Bourne Wood in the UK. The finished shots have 8 or 9 major stitches.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "fxguide: Casting the vendors on Avengers (2015)",
+          "url": "https://www.fxguide.com/?p=57995",
+          "quote": "production utilized a Spider-cam rig set up on location (at Bourne Wood in the UK).",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "fxguide: Casting the vendors on Avengers (2015)",
+          "url": "https://www.fxguide.com/?p=57995",
+          "quote": "Then they stitched it together – so there’s 8 or 9 different major stitches in the sequence",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-running",
+      "start_ms": 377280,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "The Enhanced? - He's a blur.",
+        "cue_start_ms": 377280,
+        "near": [
+          {
+            "text": "Great, I want to poke it with something.",
+            "cue_start_ms": 361240
+          },
+          {
+            "text": "The drawbridge is down, people.",
+            "cue_start_ms": 371200
+          },
+          {
+            "text": "All the new players we've faced, I've never seen this.",
+            "cue_start_ms": 379960
+          },
+          {
+            "text": "In fact, I still haven't.",
+            "cue_start_ms": 382480
+          }
+        ]
+      },
+      "text": "Quicksilver's run was first shot on a treadmill against green screen. It looked dull, so Taylor-Johnson sprinted outdoors over real terrain instead.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "BuzzFeed News: Meet The Newest Members Of The Avengers Franchise (set visit, 2015)",
+          "url": "https://www.buzzfeednews.com/article/adambvary/quicksilver-scarlet-witch-avengers-age-of-ultron-set-visit",
+          "quote": "The obvious option — shooting Taylor-Johnson running on a treadmill in front of a green screen — proved to be a non-starter. \"There was no real life to it,\" said Taylor-Johnson. \"It looked really dull.\" Instead, the production started shooting Taylor-Johnson outdoors, as he sprinted over natural terrain.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dover-castle",
+      "start_ms": 454720,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "The wall to your left.",
+        "cue_start_ms": 454720,
+        "near": [
+          {
+            "text": "I know you're hiding more than files.",
+            "cue_start_ms": 448680
+          },
+          {
+            "text": "Hey, J, give me an IR scan of the room, real quick.",
+            "cue_start_ms": 451960
+          },
+          {
+            "text": "I'm reading steel reinforcement",
+            "cue_start_ms": 456360
+          },
+          {
+            "text": "And an air current.",
+            "cue_start_ms": 459240
+          }
+        ]
+      },
+      "text": "The interiors of Strucker's Hydra base were shot inside Dover Castle.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "with Dover Castle used for interior shots of Strucker's Hydra base in Sokovia",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "arm-stroke",
+      "start_ms": 482200,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Hey, big guy.",
+        "cue_start_ms": 482200,
+        "near": [
+          {
+            "text": "Sun's getting real low.",
+            "cue_start_ms": 486480
+          }
+        ]
+      },
+      "text": "Whedon said he didn't realize how flirtatious this stroke of the Hulk's arm was until he saw the finished Hulk render.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Rolling Stone: Secrets of 'Avengers: Age of Ultron': Joss Whedon Tells All (2015), page 5",
+          "url": "https://www.rollingstone.com/culture/culture-news/secrets-of-avengers-age-of-ultron-joss-whedon-tells-all-122771/5/",
+          "quote": "That’s something where I was like, there’s physicality to it, but until they finished the rendered art of the Hulk, I didn’t realize how flirtatious it was.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "portal-echo",
+      "start_ms": 621120,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I got eyes on the prize.",
+        "cue_start_ms": 621120,
+        "near": [
+          {
+            "text": "Yeah, I got something bigger.",
+            "cue_start_ms": 592360
+          }
+        ]
+      },
+      "text": "Whedon wanted this nightmare to echo the portal from the first Avengers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network: ILM Tackles Marvel's 'Avengers: Age of Ultron' (2015)",
+          "url": "https://www.awn.com/vfxworld/ilm-tackles-marvel-s-avengers-age-ultron",
+          "quote": "Joss wanted it to echo the idea of the portal that they had in the first Avengers. That was one of the things we did with our Singapore group",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "the-grab",
+      "start_ms": 684280,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Why didn't you do more?",
+        "cue_start_ms": 684280,
+        "near": [
+          {
+            "text": "You could have saved us.",
+            "cue_start_ms": 672880
+          }
+        ]
+      },
+      "text": "Whedon debated ending on Wanda's smile or her grab before the title. He chose the grab because it says the problem is Tony.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "“It was a big decision whether to go off on [Scarlet Witch’s] smile or the grab,” Joss Whedon says of his choice of shot immediately before the film’s title. “Ultimately, the grab says, ‘We have a problem and the problem is Tony.’",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-mutants",
+      "start_ms": 935160,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "He's fast and she's weird.",
+        "cue_start_ms": 935160,
+        "near": [
+          {
+            "text": "Her thing is neuroelectric interfacing,",
+            "cue_start_ms": 930120
+          },
+          {
+            "text": "telekinesis, mental manipulation.",
+            "cue_start_ms": 932320
+          },
+          {
+            "text": "Well, they're gonna show up again.",
+            "cue_start_ms": 937480
+          },
+          {
+            "text": "Agreed. File says they volunteered",
+            "cue_start_ms": 939680
+          }
+        ]
+      },
+      "text": "Fox owned the X-Men film rights, so in this universe the word mutant could not even be said.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "BuzzFeed News: Meet The Newest Members Of The Avengers Franchise (set visit, 2015)",
+          "url": "https://www.buzzfeednews.com/article/adambvary/quicksilver-scarlet-witch-avengers-age-of-ultron-set-visit",
+          "quote": "The X-Men movie rights, however, are owned by 20th Century Fox, whereas Marvel Studios is a subsidiary of the Walt Disney Company.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "BuzzFeed News: Meet The Newest Members Of The Avengers Franchise (set visit, 2015)",
+          "url": "https://www.buzzfeednews.com/article/adambvary/quicksilver-scarlet-witch-avengers-age-of-ultron-set-visit",
+          "quote": "Not even the word \"mutant\" can be uttered in the Marvel Cinematic Universe.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hulkbuster-first",
+      "start_ms": 1164080,
+      "duration_ms": 6600,
+      "anchor": {
+        "text": "Not looking over your shoulder for Veronica.",
+        "cue_start_ms": 1164080,
+        "near": [
+          {
+            "text": "What if you were sipping margaritas on a sun-drenched beach,",
+            "cue_start_ms": 1158680
+          },
+          {
+            "text": "turning brown instead of green?",
+            "cue_start_ms": 1161400
+          },
+          {
+            "text": "Don't hate. I helped design Veronica.",
+            "cue_start_ms": 1166560
+          },
+          {
+            "text": "As a worst-case measure, right?",
+            "cue_start_ms": 1168240
+          }
+        ]
+      },
+      "text": "Veronica is the Hulkbuster armor from the comics, which had never appeared in a film before this one.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Animation World Network: ILM Revs Up the 'Avengers' Action with Hulk v. Hulkbuster (2015)",
+          "url": "https://www.awn.com/vfxworld/ilm-revs-avengers-action-hulk-v-hulkbuster",
+          "quote": "the Hulkbuster has been in the comic books but we haven’t seen it in the films",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ultron-comics",
+      "start_ms": 1189720,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "That's three days. Give me three days.",
+        "cue_start_ms": 1189720,
+        "near": [
+          {
+            "text": "But Jarvis can't download a data schematic this dense.",
+            "cue_start_ms": 1184760
+          },
+          {
+            "text": "We can only do it while we have the sceptre here.",
+            "cue_start_ms": 1187760
+          },
+          {
+            "text": "So you're going for artificial intelligence,",
+            "cue_start_ms": 1191400
+          },
+          {
+            "text": "and you don't want to tell the team?",
+            "cue_start_ms": 1193120
+          }
+        ]
+      },
+      "text": "In the comics, Hank Pym built Ultron. Edgar Wright had first claim on Pym for Ant-Man, so here Pym has no part in Ultron's creation.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Whedon added that Ultron's origin would differ from his comics roots, and that Hank Pym would not be involved with Ultron's creation.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Whedon disclosed that Edgar Wright had rights to the character first through his inclusion in Ant-Man",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "birth",
+      "start_ms": 1297760,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "Hello, I am Jarvis.",
+        "cue_start_ms": 1297760,
+        "near": [
+          {
+            "text": "I always do.",
+            "cue_start_ms": 1280360
+          },
+          {
+            "text": "You are Ultron, a global peacekeeping initiative",
+            "cue_start_ms": 1300400
+          },
+          {
+            "text": "designed by Mr. Stark.",
+            "cue_start_ms": 1303400
+          },
+          {
+            "text": "Our sentience integration trials have been unsuccessful,",
+            "cue_start_ms": 1305240
+          }
+        ]
+      },
+      "text": "This cyberspace scene began as Ultron searching for information. A script change turned it into his birth.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network: Animal Logic Gets Graphic for 'Avengers: Age of Ultron' (2015)",
+          "url": "https://www.awn.com/vfxworld/animal-logic-gets-graphic-avengers-age-ultron",
+          "quote": "“It became more like Ultron would dive into cyberspace to manipulate something or search for some information,” reveals Bath. “Then it changed to become where Ultron gains consciousness. It’s literally a birth.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stan-lee",
+      "start_ms": 1513880,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Neither was Omaha Beach, blondie.",
+        "cue_start_ms": 1513880,
+        "near": [
+          {
+            "text": "in the barrels built from the wreck of Grunhel's fleet.",
+            "cue_start_ms": 1509120
+          },
+          {
+            "text": "It is not meant for mortal men.",
+            "cue_start_ms": 1512080
+          },
+          {
+            "text": "Stop trying to scare us. Come on.",
+            "cue_start_ms": 1516000
+          },
+          {
+            "text": "All right.",
+            "cue_start_ms": 1520120
+          }
+        ]
+      },
+      "text": "Stan Lee named this drinking contest with Thor his favorite cameo. It was also the first time he got to say his catchphrase, Excelsior, on screen.",
+      "category": "cast",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "CinemaBlend: The Best Stan Lee Cameo, According To Stan Lee (2016)",
+          "url": "https://www.cinemablend.com/new/Best-Stan-Lee-Cameo-According-Stan-Lee-119717.html",
+          "quote": "Lee said his favorite was actually his appearance in Avengers: Age of Ultron where he had an opportunity to have a drinking contest with Thor.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "CinemaBlend: The Best Stan Lee Cameo, According To Stan Lee (2016)",
+          "url": "https://www.cinemablend.com/new/Best-Stan-Lee-Cameo-According-Stan-Lee-119717.html",
+          "quote": "It’s also the first time he got to spout his own personal catchphrase, \"Excelsior!\"",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thin-man",
+      "start_ms": 1564520,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "And here comes this guy,",
+        "cue_start_ms": 1564520,
+        "near": [
+          {
+            "text": "Fact is, he's not like anybody I've ever known.",
+            "cue_start_ms": 1554520
+          },
+          {
+            "text": "All my friends are fighters.",
+            "cue_start_ms": 1559760
+          },
+          {
+            "text": "spends his life avoiding the fight",
+            "cue_start_ms": 1567800
+          },
+          {
+            "text": "because he knows he'll win.",
+            "cue_start_ms": 1569680
+          }
+        ]
+      },
+      "text": "Whedon briefly aped a 1940s look for this early Ruffalo and Johansson scene and told them to do The Thin Man. Neither knew the film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "Whedon says of briefly aping a 1940s aesthetic for an early scene between Mark Ruffalo and Scarlet Johansson in Avengers HQ.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "I actually said to Mark and Scarlet, ‘You guys should do ‘The Thin Man’!’ Then they both asked me what ‘The Thin Man’ was",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hammer-setup",
+      "start_ms": 1716520,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Go ahead, Steve. No pressure.",
+        "cue_start_ms": 1716520,
+        "near": [
+          {
+            "text": "Just represent. Pull.",
+            "cue_start_ms": 1703960
+          },
+          {
+            "text": "All right, let's go.",
+            "cue_start_ms": 1705080
+          },
+          {
+            "text": "Come on, Cap.",
+            "cue_start_ms": 1721040
+          },
+          {
+            "text": "And, Widow?",
+            "cue_start_ms": 1733680
+          }
+        ]
+      },
+      "text": "Whedon says this game was in the script before he thought of the cheer moment it sets up: the Vision lifting the hammer.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "Both of those things were in the script before I came up with the idea of [the Vision lifting Mjolnir].",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "frankenstein",
+      "start_ms": 1817520,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Ultron. - In the flesh.",
+        "cue_start_ms": 1817520,
+        "near": [
+          {
+            "text": "But, down in the real world, we're faced with ugly choices.",
+            "cue_start_ms": 1808040
+          },
+          {
+            "text": "Who sent you?",
+            "cue_start_ms": 1811920
+          },
+          {
+            "text": "Or, no, not yet.",
+            "cue_start_ms": 1819720
+          },
+          {
+            "text": "Not this chrysalis.",
+            "cue_start_ms": 1822040
+          }
+        ]
+      },
+      "text": "Whedon thinks of this first Ultron as resembling the 1910 Frankenstein film: a mummy-like figure with strings of tattered cloth on its arms.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "[The first Ultron] I always think of as resembling the very first movie of ‘Frankenstein,’ which I’ve only ever seen a still from. It’s this weird, screaming almost mummy-like kind of guy with strings of tattered cloth coming off his arms.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "the 16-minute silent version of Mary Shelley’s classic tale was shot in 1910",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spader-sling",
+      "start_ms": 1927680,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "You just didn't think it through.",
+        "cue_start_ms": 1927680,
+        "near": [
+          {
+            "text": "That was dramatic.",
+            "cue_start_ms": 1922160
+          },
+          {
+            "text": "I'm sorry, I know you mean well.",
+            "cue_start_ms": 1925000
+          },
+          {
+            "text": "You want to protect the world",
+            "cue_start_ms": 1930800
+          },
+          {
+            "text": "but you don't want it to change.",
+            "cue_start_ms": 1932320
+          }
+        ]
+      },
+      "text": "Spader suggested playing this broken-down Ultron with his arm in a sling or weights around his ankles.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "fxguide: Casting the vendors on Avengers (2015)",
+          "url": "https://www.fxguide.com/?p=57995",
+          "quote": "“He said he’d like to do something with his body like have his arm in a sling or weights around his ankles,” relates Townsend.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-strings",
+      "start_ms": 1948560,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "There's only one path to peace.",
+        "cue_start_ms": 1948560,
+        "near": [
+          {
+            "text": "if it's not allowed to evolve?",
+            "cue_start_ms": 1937520
+          },
+          {
+            "text": "With these? These puppets.",
+            "cue_start_ms": 1942520
+          },
+          {
+            "text": "The Avengers' extinction.",
+            "cue_start_ms": 1952320
+          },
+          {
+            "text": "I had strings, but now I'm free.",
+            "cue_start_ms": 1960880
+          }
+        ]
+      },
+      "text": "Ultron's song is \"I've Got No Strings\" from Disney's Pinocchio (1940). It was also used to striking effect in the film's trailer.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Entertainment Weekly and The Hollywood Reporter noted the effective use of the song \"I've Got No Strings\" from Pinocchio (1940) in the trailer.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "godzilla-couple",
+      "start_ms": 2203080,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "The geometry of belief.",
+        "cue_start_ms": 2203080,
+        "near": [
+          {
+            "text": "could be equally close to God.",
+            "cue_start_ms": 2198440
+          },
+          {
+            "text": "I like that.",
+            "cue_start_ms": 2201400
+          },
+          {
+            "text": "You're wondering why you can't look inside my head.",
+            "cue_start_ms": 2207120
+          },
+          {
+            "text": "Sometimes it's hard.",
+            "cue_start_ms": 2209960
+          }
+        ]
+      },
+      "text": "Olsen and Taylor-Johnson had just played a married couple in Godzilla (2014), where they spend most of the film apart.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "BuzzFeed News: Meet The Newest Members Of The Avengers Franchise (set visit, 2015)",
+          "url": "https://www.buzzfeednews.com/article/adambvary/quicksilver-scarlet-witch-avengers-age-of-ultron-set-visit",
+          "quote": "Olsen and Taylor-Johnson had also recently worked together on 2014's Godzilla, where they played a married couple who spend almost the entire movie apart.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "himself",
+      "start_ms": 2277200,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "All of these are... - Me.",
+        "cue_start_ms": 2277200,
+        "near": [
+          {
+            "text": "This is a start, but there's something",
+            "cue_start_ms": 2273640
+          },
+          {
+            "text": "we need to begin the real work.",
+            "cue_start_ms": 2275280
+          },
+          {
+            "text": "I have what the Avengers never will. Harmony.",
+            "cue_start_ms": 2279600
+          },
+          {
+            "text": "They're discordant. Disconnected.",
+            "cue_start_ms": 2283160
+          }
+        ]
+      },
+      "text": "Whedon said one reason for adding the twins: all of Ultron's henchmen are Ultron, so he needed someone to talk to.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Rolling Stone: Secrets of 'Avengers: Age of Ultron': Joss Whedon Tells All (2015), page 5",
+          "url": "https://www.rollingstone.com/culture/culture-news/secrets-of-avengers-age-of-ultron-joss-whedon-tells-all-122771/5/",
+          "quote": "And there will be someone for Ultron to talk to — because all of Ultron’s henchmen are Ultron!",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "why-volunteer",
+      "start_ms": 2333360,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "I grab her,",
+        "cue_start_ms": 2333360,
+        "near": [
+          {
+            "text": "Our parents go in",
+            "cue_start_ms": 2327640
+          },
+          {
+            "text": "and the whole building starts coming apart.",
+            "cue_start_ms": 2329560
+          },
+          {
+            "text": "roll under the bed, and the second shell hits.",
+            "cue_start_ms": 2335560
+          },
+          {
+            "text": "But it doesn't go off.",
+            "cue_start_ms": 2338040
+          }
+        ]
+      },
+      "text": "Orphaned at 10 by a bomb attack, the pair volunteered for their fate in Whedon's script. They don't like America, and they don't like the Avengers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "BuzzFeed News: Meet The Newest Members Of The Avengers Franchise (set visit, 2015)",
+          "url": "https://www.buzzfeednews.com/article/adambvary/quicksilver-scarlet-witch-avengers-age-of-ultron-set-visit",
+          "quote": "the twins — who, in his script, were orphaned at 10 when their parents were killed in a bomb attack — volunteered for this fate",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "BuzzFeed News: Meet The Newest Members Of The Avengers Franchise (set visit, 2015)",
+          "url": "https://www.buzzfeednews.com/article/adambvary/quicksilver-scarlet-witch-avengers-age-of-ultron-set-visit",
+          "quote": "\"They don't like America, and they don't like the Avengers,\" Whedon told BuzzFeed News",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wakinda",
+      "start_ms": 2507400,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "If this guy got out of Wakanda",
+        "cue_start_ms": 2507400,
+        "near": [
+          {
+            "text": "In a much less friendly way.",
+            "cue_start_ms": 2500560
+          },
+          {
+            "text": "What dialect? - Wakanada.",
+            "cue_start_ms": 2502200
+          },
+          {
+            "text": "with some of their trade goods...",
+            "cue_start_ms": 2508600
+          },
+          {
+            "text": "I thought your father said he got the last of it.",
+            "cue_start_ms": 2510000
+          }
+        ]
+      },
+      "text": "The story was originally going to Wakanda. With no Black Panther cast, it shrank until Whedon called it 'Wakinda'.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "“We were originally going to Wakanda,” Joss Whedon explains in one part of the Age of Ultron commentary, “but, because we weren’t using anybody from ‘Black Panther,’ we kept going less and less to Wakanda until I referred to it as ‘Wakinda’.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ship-yard",
+      "start_ms": 2547960,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "I sent you six short-range heat-seekers",
+        "cue_start_ms": 2547960,
+        "near": [
+          {
+            "text": "Where is this guy now?",
+            "cue_start_ms": 2519280
+          },
+          {
+            "text": "Don't tell me your men swindled you.",
+            "cue_start_ms": 2546000
+          },
+          {
+            "text": "and got a boat full of rusted parts.",
+            "cue_start_ms": 2550560
+          },
+          {
+            "text": "Now, you will make it right,",
+            "cue_start_ms": 2553200
+          }
+        ]
+      },
+      "text": "The ship graveyard is real. A small team shot it at a ship breaking yard on the coast of Bangladesh, changing a ship's name and painting out people.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "fxguide: Casting the vendors on Avengers (2015)",
+          "url": "https://www.fxguide.com/?p=57995",
+          "quote": "A small team was sent to Bangladesh to shoot both aerials and ground based shots of the beached ships. What you see there is real; we changed a ship’s name, painted out a few people",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Chittagong Ship Breaking Yard",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388117743",
+          "quote": "A scene of the movie Avengers: Age of Ultron was shot at the ship breaking yards of Chittagong.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fan-casting",
+      "start_ms": 2597400,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Strucker's prize pupils.",
+        "cue_start_ms": 2597400,
+        "near": [
+          {
+            "text": "Yeah. The Enhanced.",
+            "cue_start_ms": 2593800
+          },
+          {
+            "text": "Do you want a candy? Hmm?",
+            "cue_start_ms": 2602200
+          },
+          {
+            "text": "I was sorry to hear about Strucker.",
+            "cue_start_ms": 2605360
+          },
+          {
+            "text": "But then, he knew what kind of world he was helping create.",
+            "cue_start_ms": 2608080
+          }
+        ]
+      },
+      "text": "Andy Serkis got Klaue thanks to a fan. Producer Jeremy Latcham looked online and found fan art casting Serkis as Klaw.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "Some fan had put out Andy Serkis as Klaw and, obviously, we were already working with Andy.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "“When we thought of it,” Whedon continues, “Jeremy [Latcham] went through and looked at images of Klaw online.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kill-daddy",
+      "start_ms": 2761880,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "You're gonna break your old man's heart.",
+        "cue_start_ms": 2761880,
+        "near": [
+          {
+            "text": "Stark is... He's a sickness!",
+            "cue_start_ms": 2756280
+          },
+          {
+            "text": "Ah, Junior.",
+            "cue_start_ms": 2758320
+          },
+          {
+            "text": "If I have to.",
+            "cue_start_ms": 2764720
+          },
+          {
+            "text": "Nobody has to break anything.",
+            "cue_start_ms": 2768080
+          }
+        ]
+      },
+      "text": "Whedon called Ultron a new Frankenstein myth: we create something in our own image and it turns on us, asking why it was made.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Whedon compared Ultron to Frankenstein's monster, saying, \"It's our new Frankenstein myth [...] We create something in our own image and the thing turns on us. It has that pain of 'Well, why was I made? I want to kill Daddy.'\"",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dancer",
+      "start_ms": 2889240,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "It's time for some mind games.",
+        "cue_start_ms": 2889240,
+        "near": [
+          {
+            "text": "Stay down, kid.",
+            "cue_start_ms": 2885680
+          },
+          {
+            "text": "Guys? Is this a code green?",
+            "cue_start_ms": 2893040
+          },
+          {
+            "text": "Thor, status.",
+            "cue_start_ms": 2911200
+          },
+          {
+            "text": "The girl tried to warp my mind.",
+            "cue_start_ms": 2912880
+          }
+        ]
+      },
+      "text": "Whedon was inspired by dancers for these movements, so Olsen trained mostly with a dancer instead of doing stunt training.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Olsen revealed that Whedon was inspired by dancers as a way to visually represent how the character moves. As such, Olsen mostly trained with a dancer in lieu of traditional stunt training.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "loki-cut",
+      "start_ms": 3044800,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Is it him?",
+        "cue_start_ms": 3044800,
+        "near": [
+          {
+            "text": "Are you ready for our dance?",
+            "cue_start_ms": 3033680
+          },
+          {
+            "text": "Is that the first son of Odin?",
+            "cue_start_ms": 3046200
+          },
+          {
+            "text": "Heimdall, your eyes. - Oh.",
+            "cue_start_ms": 3048640
+          },
+          {
+            "text": "They see everything.",
+            "cue_start_ms": 3050800
+          }
+        ]
+      },
+      "text": "Loki was filmed walking Thor through this dream, complete with an Anthony Hopkins impression. Marvel cut him.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "ComingSoon.net: Joss Whedon Describes Battles with Marvel Over Avengers: Age of Ultron (2015)",
+          "url": "https://www.comingsoon.net/?p=437087",
+          "quote": "We had Loki in the second part of [Thor’s] dream and [Marvel] was like, ‘Well that doesn’t work and we don’t want to introduce Loki’ this late.’”",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "ComingSoon.net: Joss Whedon Describes Battles with Marvel Over Avengers: Age of Ultron (2015)",
+          "url": "https://www.comingsoon.net/?p=437087",
+          "quote": "Tom doing his Anthony Hopkins impression",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rivoli",
+      "start_ms": 3066160,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "Imagine it.",
+        "cue_start_ms": 3066160,
+        "near": [
+          {
+            "text": "Wake up!",
+            "cue_start_ms": 3056440
+          },
+          {
+            "text": "The war is over, Steve.",
+            "cue_start_ms": 3060680
+          },
+          {
+            "text": "I can still save you!",
+            "cue_start_ms": 3076640
+          },
+          {
+            "text": "We're all dead! Can you not see?",
+            "cue_start_ms": 3078560
+          }
+        ]
+      },
+      "text": "Steve's dance hall is the Rivoli Ballroom in London, where Atwell filmed while extras danced the Lindy Hop.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Hayley Atwell, who played Peggy Carter in previous MCU films, filmed scenes inside the Rivoli Ballroom in London while extras performed the Lindy Hop",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "buffy-masks",
+      "start_ms": 3086600,
+      "duration_ms": 6600,
+      "anchor": {
+        "text": "You're a destroyer, Odinson.",
+        "cue_start_ms": 3086600,
+        "near": [
+          {
+            "text": "Imagine it.",
+            "cue_start_ms": 3066160
+          },
+          {
+            "text": "I can still save you!",
+            "cue_start_ms": 3076640
+          },
+          {
+            "text": "We're all dead! Can you not see?",
+            "cue_start_ms": 3078560
+          },
+          {
+            "text": "See where your power leads.",
+            "cue_start_ms": 3092000
+          }
+        ]
+      },
+      "text": "The three masks in this dream are a wolf, a ram and a hart, Whedon's nod to Buffy the Vampire Slayer.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "they are based on three animals. A wolf, a ram and a hart. Some of you might know what that means to me.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "A very subtle easter egg actually ties the Marvel Cinematic Universe to the world of Joss Whedon’s own Buffy the Vampire Slayer!",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "joburg",
+      "start_ms": 3192480,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "I'm calling in Veronica.",
+        "cue_start_ms": 3192480,
+        "near": [
+          {
+            "text": "Not for a while.",
+            "cue_start_ms": 3185920
+          },
+          {
+            "text": "The whole team is down.",
+            "cue_start_ms": 3187960
+          },
+          {
+            "text": "You got no backup here.",
+            "cue_start_ms": 3190160
+          },
+          {
+            "text": "We need backup!",
+            "cue_start_ms": 3205320
+          }
+        ]
+      },
+      "text": "This fight was filmed in Johannesburg. For two weeks a second unit shot Hulk background plates in the business district without the main cast.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Second unit crews shot action sequences without the main cast, to be used as background plates for scenes featuring the Hulk, in the Central Business District of Johannesburg for a period of two weeks.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "joe-fixit",
+      "start_ms": 3301560,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "You're Bruce Banner.",
+        "cue_start_ms": 3301560,
+        "near": [
+          {
+            "text": "Will you listen to me?",
+            "cue_start_ms": 3295040
+          },
+          {
+            "text": "That little witch is messing with your mind.",
+            "cue_start_ms": 3296680
+          },
+          {
+            "text": "You're stronger than her. You're smarter than her.",
+            "cue_start_ms": 3299200
+          },
+          {
+            "text": "Right, right, right, don't mention puny Banner.",
+            "cue_start_ms": 3303920
+          }
+        ]
+      },
+      "text": "The team considered a gray Hulk with red eyes for this scene, but dropped it to avoid confusion with Joe Fixit, the gray Hulk of the comics.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "the visual effects team considered depicting the Hulk when manipulated by Wanda Maximoff as being grey skinned with red eyes, but eventually decided against it, as they did not want to confuse audiences who might associate it with \"Joe Fixit\"",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-911",
+      "start_ms": 3416480,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "Everybody, out!",
+        "cue_start_ms": 3416480,
+        "near": [
+          {
+            "text": "Okay, pal, we're gonna get you out of town.",
+            "cue_start_ms": 3387600
+          },
+          {
+            "text": "Not that way, not that way.",
+            "cue_start_ms": 3391440
+          },
+          {
+            "text": "Come on, Bruce! You gotta work with me.",
+            "cue_start_ms": 3401120
+          },
+          {
+            "text": "Going down?",
+            "cue_start_ms": 3424520
+          }
+        ]
+      },
+      "text": "Whedon wanted to avoid callously evoking 9/11 here, but insisted the city damage have a real price.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "“Even now, many years later, the last thing we want to do is egregiously evoke the specter of 9-11,” says Whedon.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "“You don’t just bust up a city and nobody pays for it.”",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hulk-looks",
+      "start_ms": 3452520,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "That's comprehensive. Show me something.",
+        "cue_start_ms": 3452520,
+        "near": [
+          {
+            "text": "Going down?",
+            "cue_start_ms": 3424520
+          },
+          {
+            "text": "Damage report?",
+            "cue_start_ms": 3450640
+          },
+          {
+            "text": "How quickly can we buy this building?",
+            "cue_start_ms": 3466560
+          }
+        ]
+      },
+      "text": "The moment of the Hulk looking at the destruction was first shot with him already changed back to Banner.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "the scene was initially shot with the Hulk having already transformed back into Bruce Banner",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "farm-fight",
+      "start_ms": 3644960,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "I'm home.",
+        "cue_start_ms": 3644960,
+        "near": [
+          {
+            "text": "Safe house.",
+            "cue_start_ms": 3634800
+          },
+          {
+            "text": "Let's hope.",
+            "cue_start_ms": 3637120
+          },
+          {
+            "text": "Company. Sorry, didn't call ahead.",
+            "cue_start_ms": 3650120
+          }
+        ]
+      },
+      "text": "Marvel executives were not thrilled with the farm scenes or the dream sequences. Whedon fought to keep both.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "The executives were not \"thrilled\" with the scenes at Hawkeye's farm or the dream sequences the Avengers experience because of Wanda.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cardellini",
+      "start_ms": 3809720,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You know I totally support your avenging.",
+        "cue_start_ms": 3809720,
+        "near": [
+          {
+            "text": "Someone's gonna have to teach them some manners.",
+            "cue_start_ms": 3803920
+          },
+          {
+            "text": "That someone being you.",
+            "cue_start_ms": 3806600
+          },
+          {
+            "text": "I couldn't be prouder.",
+            "cue_start_ms": 3812680
+          },
+          {
+            "text": "But I see those guys...",
+            "cue_start_ms": 3816080
+          }
+        ]
+      },
+      "text": "Whedon called Linda Cardellini the secret weapon of this movie.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "Linda Cardellini is the secret weapon of this movie",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bedroom-reshoot",
+      "start_ms": 3986920,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "What did you dream?",
+        "cue_start_ms": 3986920,
+        "near": [
+          {
+            "text": "The kind that seems normal at the time,",
+            "cue_start_ms": 3982280
+          },
+          {
+            "text": "but when you wake...",
+            "cue_start_ms": 3985480
+          },
+          {
+            "text": "That I was an Avenger.",
+            "cue_start_ms": 3989280
+          },
+          {
+            "text": "That I was anything more",
+            "cue_start_ms": 3993120
+          }
+        ]
+      },
+      "text": "As first shot, this scene answered the question: he rejected her. It was reshot to save the answer for the end of the movie.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "In the bedroom scene - and this is going to be on the DVD - when we first shot it the question was answered and he rejected her.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "the reasoning was that you shouldn’t answer the question until the end of the movie",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-a-threat",
+      "start_ms": 4037480,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Where in the world am I not a threat?",
+        "cue_start_ms": 4037480,
+        "near": [
+          {
+            "text": "I want you to understand that, um...",
+            "cue_start_ms": 4030920
+          },
+          {
+            "text": "where can I go?",
+            "cue_start_ms": 4034960
+          },
+          {
+            "text": "You're not a threat to me. - Are you sure?",
+            "cue_start_ms": 4039920
+          },
+          {
+            "text": "There's no future with me.",
+            "cue_start_ms": 4046600
+          }
+        ]
+      },
+      "text": "Whedon wrote this line on purpose, to plant the idea that he might leave the world behind.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "\"I specifically put in the line, 'Where in the world am I not a threat?' I wanted to leave people with the idea that if this is the last movie, that he may have left the world behind.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ugly-barn",
+      "start_ms": 4184920,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "but our tractor doesn't seem to want to start at all.",
+        "cue_start_ms": 4184920,
+        "near": [
+          {
+            "text": "Every time.",
+            "cue_start_ms": 4176960
+          },
+          {
+            "text": "Clint said you wouldn't mind,",
+            "cue_start_ms": 4183720
+          },
+          {
+            "text": "I thought maybe you might... - Yeah, I'll give her a kick.",
+            "cue_start_ms": 4187760
+          },
+          {
+            "text": "Don't take from my pile.",
+            "cue_start_ms": 4193560
+          }
+        ]
+      },
+      "text": "Whedon said the shot of Tony stepping into the barn is a homage to The Good, the Bad and the Ugly.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "Later, when Robert Downey Jr.’s Tony Stark steps into the barn, Whedon acknowledges the homage to The Good, The Bad and The Ugly.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fury-gun",
+      "start_ms": 4230800,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "like Eugene O'Neill long,",
+        "cue_start_ms": 4230800,
+        "near": [
+          {
+            "text": "You never even hesitated.",
+            "cue_start_ms": 4227400
+          },
+          {
+            "text": "Look, it's been a really long day,",
+            "cue_start_ms": 4229360
+          },
+          {
+            "text": "so how's about we skip to the part where you're useful.",
+            "cue_start_ms": 4232520
+          },
+          {
+            "text": "Look me in the eye and tell me",
+            "cue_start_ms": 4234720
+          }
+        ]
+      },
+      "text": "Jackson called this a cameo. Fury skips the action, he said, because there is not a lot he could do except shoot a gun.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Jackson described the role as a cameo, saying the character didn't participate in the action scenes because \"There's not a lot I could do except shoot a gun.\"",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-project",
+      "start_ms": 4524200,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "I'm gonna finish reflooring that sunroom",
+        "cue_start_ms": 4524200,
+        "near": [
+          {
+            "text": "What are you gonna do?",
+            "cue_start_ms": 4516440
+          },
+          {
+            "text": "I don't know. Something dramatic, I hope.",
+            "cue_start_ms": 4517760
+          },
+          {
+            "text": "as soon as I get back.",
+            "cue_start_ms": 4526120
+          },
+          {
+            "text": "Yeah, then you'll find another part of the house to tear apart.",
+            "cue_start_ms": 4528120
+          }
+        ]
+      },
+      "text": "Whedon shot this goodbye two ways. The studio quite liked a 'come back home to me' version, which he hated.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "I shot that scene two ways. I had written as, 'Go save the world, honey, and come back home to me!' Then I thought, 'Oh! I hate this.' But the studio quite liked it",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "norn",
+      "start_ms": 4566400,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If the water's spirits accept me,",
+        "cue_start_ms": 4566400,
+        "near": [
+          {
+            "text": "The Water of Sight.",
+            "cue_start_ms": 4558240
+          },
+          {
+            "text": "In every realm, there's a reflection.",
+            "cue_start_ms": 4562800
+          },
+          {
+            "text": "I can return to my dream",
+            "cue_start_ms": 4567880
+          },
+          {
+            "text": "and find what I missed.",
+            "cue_start_ms": 4570640
+          }
+        ]
+      },
+      "text": "In a longer cut, a Norn possessed him in the pool while Selvig asked the questions. Whedon said Marvel forced a trade: give us the cave or lose the farm.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "how it would work was that he’d go in the pool and the Norn possess him, basically, and Erik Selvig asks all the questions",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "ComingSoon.net: Joss Whedon Describes Battles with Marvel Over Avengers: Age of Ultron (2015)",
+          "url": "https://www.comingsoon.net/?p=437087",
+          "quote": "“With the cave, it really turned into: they pointed a gun at the farm’s head and said, ‘Give us the cave, or we’ll take out the farm,’ — in a civilized way.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ultron-prime",
+      "start_ms": 4679400,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "You said we would destroy the Avengers,",
+        "cue_start_ms": 4679400,
+        "near": [
+          {
+            "text": "How could you?",
+            "cue_start_ms": 4676680
+          },
+          {
+            "text": "How could I what?",
+            "cue_start_ms": 4678080
+          },
+          {
+            "text": "make a better world.",
+            "cue_start_ms": 4682720
+          },
+          {
+            "text": "It will be better.",
+            "cue_start_ms": 4684080
+          }
+        ]
+      },
+      "text": "Ultron Prime was ILM's most complex hero character ever, with 2000 controllers, 600 of them in his face.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network: ILM Tackles Marvel's 'Avengers: Age of Ultron' (2015)",
+          "url": "https://www.awn.com/vfxworld/ilm-tackles-marvel-s-avengers-age-ultron",
+          "quote": "Ultron Prime was the most complex hero character ILM has ever done, with 2000 controllers, 600 in his face alone.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mapo",
+      "start_ms": 4805000,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "No manifest.",
+        "cue_start_ms": 4805000,
+        "near": [
+          {
+            "text": "We did.",
+            "cue_start_ms": 4800960
+          },
+          {
+            "text": "I got a private jet taking off across town.",
+            "cue_start_ms": 4802200
+          },
+          {
+            "text": "That could be him.",
+            "cue_start_ms": 4806400
+          },
+          {
+            "text": "There. It's a truck from the lab.",
+            "cue_start_ms": 4808400
+          }
+        ]
+      },
+      "text": "The Seoul chase shot from March 30 on the Mapo Bridge, then at spots like Cheongdam Bridge and Gangnam Boulevard.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Filming in South Korea began on March 30 on the Mapo Bridge, and continued through April 14 at various locations in Seoul, such as Cheongdam Bridge, Digital Media City, Gangnam Boulevard",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bike-sandwich",
+      "start_ms": 4913760,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "I'm always picking up after you boys.",
+        "cue_start_ms": 4913760,
+        "near": [
+          {
+            "text": "We got a window. Four, three...",
+            "cue_start_ms": 4898480
+          },
+          {
+            "text": "Give him hell.",
+            "cue_start_ms": 4901800
+          },
+          {
+            "text": "They're heading under the overpass. I've got no shot.",
+            "cue_start_ms": 4916840
+          },
+          {
+            "text": "Which way?",
+            "cue_start_ms": 4918840
+          }
+        ]
+      },
+      "text": "Natasha's bike drop mixed a stunt rider, a CG head and a partly CG bike, which the effects team called a sandwich.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: Casting the vendors on Avengers (2015)",
+          "url": "https://www.fxguide.com/?p=57995",
+          "quote": "When it’s dropping from the Quinjet it’s a CG motorbike, but real body and CG head – a sandwich!",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "train-light",
+      "start_ms": 5148920,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Can you stop this thing?",
+        "cue_start_ms": 5148920,
+        "near": [
+          {
+            "text": "Damn it.",
+            "cue_start_ms": 5145040
+          },
+          {
+            "text": "Civilians in our path.",
+            "cue_start_ms": 5146560
+          }
+        ]
+      },
+      "text": "The train set was shot with no moving light at all. The passing archways of sunlight in the tunnel were added in compositing.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: Casting the vendors on Avengers (2015)",
+          "url": "https://www.fxguide.com/?p=57995",
+          "quote": "the train set piece itself was shot with no interactive or moving light at all. It was all compositing to make it look like it was moving through there.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tony-villain",
+      "start_ms": 5337920,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "We're monsters, buddy. We've gotta own it.",
+        "cue_start_ms": 5337920,
+        "near": [
+          {
+            "text": "But they're already saying it.",
+            "cue_start_ms": 5333480
+          },
+          {
+            "text": "We're mad scientists.",
+            "cue_start_ms": 5336000
+          },
+          {
+            "text": "Make a stand.",
+            "cue_start_ms": 5341640
+          },
+          {
+            "text": "It's not a loop.",
+            "cue_start_ms": 5348280
+          }
+        ]
+      },
+      "text": "Whedon said on the commentary that you can watch this film and say Tony Stark is the villain: a good man corrupted by his own anxiety.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "One of the things that also sort of hit me late in the game is that you can look at this film and straight up say, ‘Tony Stark is the villain.’ It’s not just the beard. He’s a good man who is corrupted by his own anxiety.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vision-birth",
+      "start_ms": 5625120,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "I am sorry. That was",
+        "cue_start_ms": 5625120,
+        "near": [
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 5630000
+          }
+        ]
+      },
+      "text": "The Vision's birth is fully CG. Framestore built his body for these shots, starting from scans of Paul Bettany.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: Casting the vendors on Avengers (2015)",
+          "url": "https://www.fxguide.com/?p=57995",
+          "quote": "features a fully CG Vision bursting from his cradle after being blasted by Thor’s lightning. Framestore worked on the body of Vision for these shots",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "fxguide: Casting the vendors on Avengers (2015)",
+          "url": "https://www.fxguide.com/?p=57995",
+          "quote": "We started with scans of Paul Bettany",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bettany-cast",
+      "start_ms": 5663560,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "We reconfigured Jarvis's matrix",
+        "cue_start_ms": 5663560,
+        "near": [
+          {
+            "text": "Not alone.",
+            "cue_start_ms": 5659880
+          },
+          {
+            "text": "Why does your Vision sound like Jarvis?",
+            "cue_start_ms": 5661520
+          },
+          {
+            "text": "to create something new.",
+            "cue_start_ms": 5666760
+          },
+          {
+            "text": "I think I've had my fill of new.",
+            "cue_start_ms": 5668760
+          }
+        ]
+      },
+      "text": "Bettany was surprised to be cast as the Vision, since MCU actors are rarely cast as a second character.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Bettany stated that he was surprised when Whedon asked him if he wanted to be the Vision because once an actor has been cast as a particular character in the MCU, they usually are not cast as another.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vision-comics",
+      "start_ms": 5742320,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "I don't want to kill Ultron.",
+        "cue_start_ms": 5742320,
+        "near": [
+          {
+            "text": "if you're the monster that Ultron made you to be...",
+            "cue_start_ms": 5731640
+          },
+          {
+            "text": "What will you do?",
+            "cue_start_ms": 5734160
+          },
+          {
+            "text": "He's unique and he's in pain.",
+            "cue_start_ms": 5744800
+          },
+          {
+            "text": "But that pain will roll over the Earth.",
+            "cue_start_ms": 5749680
+          }
+        ]
+      },
+      "text": "In the comics the Vision debuted in The Avengers #57 (1968), built by Ultron from the body of the original Human Torch.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Vision (Marvel Comics)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389391791",
+          "quote": "Created by Roy Thomas and artist John Buscema, the character first appeared in The Avengers #57 (published in August 1968)",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Vision (Marvel Comics)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389391791",
+          "quote": "Later, Ultron had built the Vision from the body of the original Human Torch",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fort-bard",
+      "start_ms": 5858080,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "is getting them out.",
+        "cue_start_ms": 5858080,
+        "near": [
+          {
+            "text": "But the people of Sokovia, they didn't.",
+            "cue_start_ms": 5852240
+          },
+          {
+            "text": "So our priority",
+            "cue_start_ms": 5855880
+          },
+          {
+            "text": "We're under attack! Clear the city! Now!",
+            "cue_start_ms": 5859400
+          },
+          {
+            "text": "Get off your asses.",
+            "cue_start_ms": 5870120
+          }
+        ]
+      },
+      "text": "Sokovia's streets are Fort Bard and nearby towns in Italy, where crews swapped local storefronts for Cyrillic signs.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "The region doubled as the fictional Eastern European nation of Sokovia, with crews replacing local storefronts with Cyrillic script.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "On March 22, production moved to Fort Bard, Italy",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mark-45",
+      "start_ms": 6087640,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Boss, it's working. He's burning Ultron out of the net.",
+        "cue_start_ms": 6087640,
+        "near": [
+          {
+            "text": "All right.",
+            "cue_start_ms": 6060800
+          },
+          {
+            "text": "Friday, the Vision?",
+            "cue_start_ms": 6086240
+          },
+          {
+            "text": "He won't escape through there.",
+            "cue_start_ms": 6089840
+          },
+          {
+            "text": "You shut me out.",
+            "cue_start_ms": 6096120
+          }
+        ]
+      },
+      "text": "Iron Man's armor here is the new Mark 45, more streamlined and colorful than the older suits, which made its joints tricky to rig.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network: ILM Tackles Marvel's 'Avengers: Age of Ultron' (2015)",
+          "url": "https://www.awn.com/vfxworld/ilm-tackles-marvel-s-avengers-age-ultron",
+          "quote": "A new Iron Man Mark 45 suit gets introduced in the film. As explained by Snow, “It was quite a different stylistic direction from some of the older suits and had its own challenges because it was more streamlined and things fit closer together.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Animation World Network: ILM Tackles Marvel's 'Avengers: Age of Ultron' (2015)",
+          "url": "https://www.awn.com/vfxworld/ilm-tackles-marvel-s-avengers-age-ultron",
+          "quote": "The Mark 45 was a bit more colourful than some of the other suits.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "re-entry",
+      "start_ms": 6177920,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "You, Avengers, you are my meteor.",
+        "cue_start_ms": 6177920,
+        "near": [
+          {
+            "text": "The inevitability.",
+            "cue_start_ms": 6169840
+          },
+          {
+            "text": "You rise, only to fall.",
+            "cue_start_ms": 6171920
+          },
+          {
+            "text": "My swift and terrible sword.",
+            "cue_start_ms": 6181680
+          },
+          {
+            "text": "And the earth will crack",
+            "cue_start_ms": 6183600
+          }
+        ]
+      },
+      "text": "Whedon wanted the falling city to look like a space capsule re-entry or a meteor, so the effects team gave it a glow and a comet-like trail.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network: ILM Tackles Marvel's 'Avengers: Age of Ultron' (2015)",
+          "url": "https://www.awn.com/vfxworld/ilm-tackles-marvel-s-avengers-age-ultron",
+          "quote": "“Joss wanted it to feel like a space capsule re-entry, or like a meteor.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Animation World Network: ILM Tackles Marvel's 'Avengers: Age of Ultron' (2015)",
+          "url": "https://www.awn.com/vfxworld/ilm-tackles-marvel-s-avengers-age-ultron",
+          "quote": "We gave it a re-entry type glow, and a long vapour trail like a comet.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "only-actors",
+      "start_ms": 6375920,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "and I have a bow and arrow.",
+        "cue_start_ms": 6375920,
+        "near": [
+          {
+            "text": "Okay. Look, the city is flying,",
+            "cue_start_ms": 6371120
+          },
+          {
+            "text": "we're fighting an army of robots,",
+            "cue_start_ms": 6373080
+          },
+          {
+            "text": "None of this makes sense.",
+            "cue_start_ms": 6377280
+          },
+          {
+            "text": "Okay? And I can't do my job and babysit.",
+            "cue_start_ms": 6384640
+          }
+        ]
+      },
+      "text": "Whedon called this some of his favorite material. It exists because Renner and the twins were the only actors he had when shooting began in Italy.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Rolling Stone: Secrets of 'Avengers: Age of Ultron': Joss Whedon Tells All (2015), page 5",
+          "url": "https://www.rollingstone.com/culture/culture-news/secrets-of-avengers-age-of-ultron-joss-whedon-tells-all-122771/5/",
+          "quote": "There’s stuff between Hawkeye and the Scarlet Witch that’s some of my favorite stuff in the movie, and it’s there because they’re the only actors I had. When we started shooting in Italy, I had Quicksilver, Scarlet Witch, and Jeremy Renner",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "war-photos",
+      "start_ms": 6539400,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Keep up, old man!",
+        "cue_start_ms": 6539400,
+        "near": [
+          {
+            "text": "All right, coming to you.",
+            "cue_start_ms": 6537600
+          },
+          {
+            "text": "Nobody would know.",
+            "cue_start_ms": 6543240
+          },
+          {
+            "text": "\"The last I saw him, an Ultron was sitting on him.",
+            "cue_start_ms": 6548600
+          }
+        ]
+      },
+      "text": "Cinematographer Ben Davis looked at war photography for this third-act battle, and kept angles off the line of fire, as real combat camera crews do.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "British Cinematographer: Ben Davis BSC / Avengers: Age Of Ultron & Genius",
+          "url": "https://britishcinematographer.co.uk/?p=2672",
+          "quote": "The aim was to get something very real so we looked at quite a bit of war photography, which influenced the third act featuring a big battle.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "British Cinematographer: Ben Davis BSC / Avengers: Age Of Ultron & Genius",
+          "url": "https://britishcinematographer.co.uk/?p=2672",
+          "quote": "\"War photographers and camera operators don't stand in the line of fire,\" Davis comments",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "helicarrier",
+      "start_ms": 6693080,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "She's dusty, but she'll do.",
+        "cue_start_ms": 6693080,
+        "near": [
+          {
+            "text": "Nice, right?",
+            "cue_start_ms": 6689160
+          },
+          {
+            "text": "Pulled her out of mothballs with a couple of old friends.",
+            "cue_start_ms": 6690480
+          },
+          {
+            "text": "Fury, you son of a bitch.",
+            "cue_start_ms": 6695080
+          },
+          {
+            "text": "Ooh! You kiss your mother with that mouth?",
+            "cue_start_ms": 6696680
+          }
+        ]
+      },
+      "text": "ILM's aerial battle around this restored Helicarrier was done mostly by its London team.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network: ILM Tackles Marvel's 'Avengers: Age of Ultron' (2015)",
+          "url": "https://www.awn.com/vfxworld/ilm-tackles-marvel-s-avengers-age-ultron",
+          "quote": "ILM handled the scenes primarily with their London team.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Animation World Network: ILM Tackles Marvel's 'Avengers: Age of Ultron' (2015)",
+          "url": "https://www.awn.com/vfxworld/ilm-tackles-marvel-s-avengers-age-ultron",
+          "quote": "Our linkup points were the restored Helicarrier from Avengers",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "digital-thor",
+      "start_ms": 6907240,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Is that the best you can do?",
+        "cue_start_ms": 6907240,
+        "near": [
+          {
+            "text": "What's the drill? - This is the drill.",
+            "cue_start_ms": 6898640
+          },
+          {
+            "text": "If Ultron gets a hand on the core, we lose.",
+            "cue_start_ms": 6900480
+          },
+          {
+            "text": "You had to ask.",
+            "cue_start_ms": 6919120
+          },
+          {
+            "text": "This is the best I can do.",
+            "cue_start_ms": 6920800
+          }
+        ]
+      },
+      "text": "Many wide shots of this church fight use a digital double of Thor fighting alongside Iron Man and the Vision.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: Casting the vendors on Avengers (2015)",
+          "url": "https://www.fxguide.com/?p=57995",
+          "quote": "there’s a lot of shots at the very end where Iron Man, Vision and Thor are fighting Ultron outside the church and that’s a digital Thor.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dead-man",
+      "start_ms": 7102080,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "it'd make a nice workspace for Laura, huh?",
+        "cue_start_ms": 7102080,
+        "near": [
+          {
+            "text": "The dining room.",
+            "cue_start_ms": 7098840
+          },
+          {
+            "text": "If I knock out that east wall,",
+            "cue_start_ms": 7100160
+          },
+          {
+            "text": "Put up some baffling.",
+            "cue_start_ms": 7105200
+          },
+          {
+            "text": "She can't hear the kids running around. What do you think?",
+            "cue_start_ms": 7106480
+          }
+        ]
+      },
+      "text": "Whedon called this farm talk part of his campaign to make you believe Hawkeye was a dead man, masking who would really die.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "“That scene between the two of them was obviously part of my ongoing campaign to ensure the belief that Hawkeye is a dead man,” says Whedon.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fuzzy-shoulder",
+      "start_ms": 7136800,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Sun's getting real low.",
+        "cue_start_ms": 7136800,
+        "near": [
+          {
+            "text": "We don't have a lot of time.",
+            "cue_start_ms": 7117240
+          },
+          {
+            "text": "So get your ass on a boat.",
+            "cue_start_ms": 7118960
+          },
+          {
+            "text": "You're safe now. You're gonna be okay. Buckle up.",
+            "cue_start_ms": 7139080
+          },
+          {
+            "text": "Secure your gear, find a seat.",
+            "cue_start_ms": 7144280
+          }
+        ]
+      },
+      "text": "Whedon had more Hulk leeway this time, so he could shoot him like a character, even framing over a fuzzy Hulk shoulder, once out of the question.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Rolling Stone: Secrets of 'Avengers: Age of Ultron': Joss Whedon Tells All (2015), page 4",
+          "url": "https://www.rollingstone.com/culture/culture-news/secrets-of-avengers-age-of-ultron-joss-whedon-tells-all-122771/4/",
+          "quote": "With this one, we had more leeway, and I got to do what I wanted to do, which was shoot him like a character. We have shots in this movie where I just shoot over your shoulder and you have a fuzzy Hulk shoulder in the frame — that would’ve been out of the question before.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "seven-samurai",
+      "start_ms": 7294960,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "Oh, for God's sake.",
+        "cue_start_ms": 7294960,
+        "near": [
+          {
+            "text": "Zrinka! - Costel! Baby!",
+            "cue_start_ms": 7313000
+          }
+        ]
+      },
+      "text": "Whedon cited Seven Samurai for this death: the old guys make it through, the young ones miss the mark.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "I think, ultimately, of Seven Samurai. The old guys make it through; it’s the young guys that tend to miss the mark.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pietro-alt",
+      "start_ms": 7331240,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "It's been a long day.",
+        "cue_start_ms": 7331240,
+        "near": [
+          {
+            "text": "Zrinka! - Costel! Baby!",
+            "cue_start_ms": 7313000
+          },
+          {
+            "text": "No, no, I'm fine.",
+            "cue_start_ms": 7327240
+          },
+          {
+            "text": "If you stay here, you'll die.",
+            "cue_start_ms": 7349760
+          },
+          {
+            "text": "I just did.",
+            "cue_start_ms": 7354600
+          }
+        ]
+      },
+      "text": "Just in case, Whedon also shot a version where he wakes up, and one with him in the final scene beside his sister.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "ComingSoon.net: Joss Whedon Describes Battles with Marvel Over Avengers: Age of Ultron (2015)",
+          "url": "https://www.comingsoon.net/?p=437087",
+          "quote": "“We did actually shoot him in the last scene, in an outfit with his sister,” Whedon admits. “And we did shoot him waking up",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shield-shape",
+      "start_ms": 7372600,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "It felt like that.",
+        "cue_start_ms": 7372600,
+        "near": [
+          {
+            "text": "If you stay here, you'll die.",
+            "cue_start_ms": 7349760
+          },
+          {
+            "text": "I just did.",
+            "cue_start_ms": 7354600
+          },
+          {
+            "text": "Do you know how it felt?",
+            "cue_start_ms": 7356760
+          }
+        ]
+      },
+      "text": "Ultron's chest breaks in the same shape as the broken shield in Tony's vision. Whedon said Feige would be one of the few to cheer.",
+      "category": "easter-egg",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "We very deliberately had that come apart in the exact same shape as his vision of disaster",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "ComingSoon.net: 10 Great Reveals from Joss Whedon's Avengers: Age of Ultron Commentary (2015)",
+          "url": "https://www.comingsoon.net/?p=618779",
+          "quote": "I think I said that five people would cheer at this and Kevin Feige said ‘Yes, but I will be one of them.'",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fat-man",
+      "start_ms": 7471960,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "So help me out. I need you...",
+        "cue_start_ms": 7471960,
+        "near": [
+          {
+            "text": "The job is finished.",
+            "cue_start_ms": 7459160
+          },
+          {
+            "text": "Now I need you to turn this bird around, okay?",
+            "cue_start_ms": 7461040
+          },
+          {
+            "text": "We can't track you in stealth mode.",
+            "cue_start_ms": 7468040
+          }
+        ]
+      },
+      "text": "When Scarlett came in for ADR and saw this last shot drifting away from him, she said, 'Fat man in a little car.' The director has called the sequence that ever since.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "when Scarlett came in to do some ADR and saw the sequence shot together for the first time. She saw that last shot when he’s sitting [in the Quinjet], and the camera’s drifting away from him, and she just goes, 'Oh! It’s so sad! Fat man in a little car...' And that’s the only thing I call that sequence now.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dangerous-child",
+      "start_ms": 7523520,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Of death.",
+        "cue_start_ms": 7523520,
+        "near": [
+          {
+            "text": "You're afraid.",
+            "cue_start_ms": 7519760
+          },
+          {
+            "text": "Of you?",
+            "cue_start_ms": 7521760
+          },
+          {
+            "text": "You're the last one.",
+            "cue_start_ms": 7525400
+          },
+          {
+            "text": "You were supposed to be the last.",
+            "cue_start_ms": 7527440
+          }
+        ]
+      },
+      "text": "Spader saw Ultron as brand new and immature, a very dangerous child with too much power.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "he's got too much power, too much strength and speed and size, so he's a very dangerous child.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "method-hq",
+      "start_ms": 7764640,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "there's nothing that can't be explained.",
+        "cue_start_ms": 7764640,
+        "near": [
+          {
+            "text": "I do.",
+            "cue_start_ms": 7761120
+          },
+          {
+            "text": "Besides this one,",
+            "cue_start_ms": 7763040
+          },
+          {
+            "text": "That man has no regard for lawn maintenance.",
+            "cue_start_ms": 7774320
+          },
+          {
+            "text": "I'm gonna miss him, though. And you're gonna miss me.",
+            "cue_start_ms": 7780000
+          }
+        ]
+      },
+      "text": "The new Avengers training facility was largely digital. Method Studios lifted the actors from the set and placed them in a CG environment.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Method Studios created the interior of the new Avengers training facility by digitally designing the training facility, extracting the characters from the original set and placing them into the new CG environment.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spidey-marvel",
+      "start_ms": 7789520,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "Well, it's time for me to tap out.",
+        "cue_start_ms": 7789520,
+        "near": [
+          {
+            "text": "There's gonna be a lot of manful tears.",
+            "cue_start_ms": 7782720
+          },
+          {
+            "text": "I will miss you, Tony.",
+            "cue_start_ms": 7786480
+          },
+          {
+            "text": "Maybe I should take a page out of Barton's book.",
+            "cue_start_ms": 7792200
+          },
+          {
+            "text": "Build Pepper a farm, hope nobody blows it up.",
+            "cue_start_ms": 7794520
+          }
+        ]
+      },
+      "text": "Whedon wanted Captain Marvel and Spider-Man in the new lineup, but neither deal was done in time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "I would have put both of them in, but neither of the deals were made",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "If we could have a Captain Marvel there...' And they talked about it. And Spider-Man",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "falcon-suit",
+      "start_ms": 7819960,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "I'm home.",
+        "cue_start_ms": 7819960,
+        "near": [
+          {
+            "text": "I think someone else came out.",
+            "cue_start_ms": 7810400
+          },
+          {
+            "text": "You all right?",
+            "cue_start_ms": 7816200
+          },
+          {
+            "text": "You wanna keep staring at the wall, or do you wanna go to work?",
+            "cue_start_ms": 7829320
+          },
+          {
+            "text": "I mean, it's a pretty interesting wall.",
+            "cue_start_ms": 7832240
+          }
+        ]
+      },
+      "text": "This scene was reshot to give Falcon the new suit designed for Ant-Man. He was first filmed in his Winter Soldier outfit.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "Feige said that it was decided to reshoot the final scene of the film to incorporate the new Falcon suit designed for Ant-Man (2015)",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Avengers: Age of Ultron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454610",
+          "quote": "as Falcon was originally shot in his original suit from The Winter Soldier",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-assemble",
+      "start_ms": 7844960,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Let's beat them into shape.",
+        "cue_start_ms": 7844960,
+        "near": [
+          {
+            "text": "Well, we're not the '27 Yankees.",
+            "cue_start_ms": 7838120
+          },
+          {
+            "text": "We got some hitters.",
+            "cue_start_ms": 7840560
+          },
+          {
+            "text": "They're good. They're not a team.",
+            "cue_start_ms": 7842400
+          }
+        ]
+      },
+      "text": "Whedon made sure Evans was never filmed saying the word assemble, in case an executive wanted it put back in.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Empire: Joss Whedon Reveals 10 Avengers: Age Of Ultron Secrets (2015)",
+          "url": "https://www.empireonline.com/movies/features/joss-whedon-avengers-ultron-secrets/",
+          "quote": "I made sure that we never shot Chris Evans saying [the 'assemble!' of 'Avengers assemble!'] I was positive that some executive was gonna go, 'You forgot to put in the last word!'",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

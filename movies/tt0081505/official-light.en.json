@@ -1,0 +1,323 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Shining",
+  "ids": {
+    "imdb": "tt0081505"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8247829,
+    "release": "The Shining (1980) US Cut (1080p 35mm AVC)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "halloween-move-in",
+      "start_ms": 359208,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "our season here runs from May 15th to October 30th.",
+        "cue_start_ms": 359208,
+        "near": [
+          {
+            "text": "I agree with them.",
+            "cue_start_ms": 352166
+          },
+          {
+            "text": "Yeah, I was about to explain that...",
+            "cue_start_ms": 356541
+          },
+          {
+            "text": "Then we close down completely until the following May.",
+            "cue_start_ms": 363583
+          },
+          {
+            "text": "Do you mind if I ask why you do that?",
+            "cue_start_ms": 367249
+          }
+        ]
+      },
+      "text": "Do the math: a season ending October 30 means the Torrances moved in on Halloween.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Ullman tells Jack that the hotel's season runs from May 15 to October 30, meaning that the Torrances moved in on Halloween (October 31).",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lounge-fire",
+      "start_ms": 1234690,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "This is our Colorado Lounge.",
+        "cue_start_ms": 1234690,
+        "near": [
+          {
+            "text": "Fine. - I'd better collect my family first.",
+            "cue_start_ms": 1223606
+          },
+          {
+            "text": "Oh, yes.",
+            "cue_start_ms": 1225940
+          },
+          {
+            "text": "Oh, it's beautiful !",
+            "cue_start_ms": 1237273
+          },
+          {
+            "text": "My God !",
+            "cue_start_ms": 1240106
+          }
+        ]
+      },
+      "text": "In February 1979 a fire at Elstree badly damaged the Overlook set, then the biggest ever built there, and it had to be rebuilt. The shoot ran 56 weeks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: Searching for Shelley Duvall, the Reclusive 'The Shining' Icon (2021)",
+          "url": "https://www.hollywoodreporter.com/feature/searching-for-shelley-duvall-the-reclusive-icon-on-fleeing-hollywood-and-the-scars-of-making-the-shining-4130256/",
+          "quote": "Where 3 Women took six weeks to shoot from start to finish, The Shining took 56. That was partly because of a fire at EMI Elstree Studios in February 1979 that badly damaged the Overlook Hotel set — at the time the largest ever constructed there — requiring it to be rebuilt.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "In February 1979, the Colorado Lounge set at Elstree was badly damaged in a fire, causing a delay in the production.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "room-217",
+      "start_ms": 2010730,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "What about Room 237?",
+        "cue_start_ms": 2010730,
+        "near": [
+          {
+            "text": "in this particular hotel over the years.",
+            "cue_start_ms": 2000813
+          },
+          {
+            "text": "And not all of them was good.",
+            "cue_start_ms": 2005063
+          },
+          {
+            "text": "Room 237?",
+            "cue_start_ms": 2016730
+          },
+          {
+            "text": "You're scared of Room 237, ain't you?",
+            "cue_start_ms": 2020230
+          }
+        ]
+      },
+      "text": "In the novel it's Room 217. Timberline Lodge, the hotel's exterior, asked Kubrick to change it so guests wouldn't fear that room, so he picked the nonexistent 237.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Timberline Lodge",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375813696",
+          "quote": "The staff and owners were concerned that guests would be reluctant to stay in Room 217 if it were featured in a horror movie; the management requested the room number be changed to the fictional Room 237, which Kubrick granted.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "danny-40-days",
+      "start_ms": 2766787,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "I know you've got more.",
+        "cue_start_ms": 2766787,
+        "near": [
+          {
+            "text": "All right, you!",
+            "cue_start_ms": 2763996
+          },
+          {
+            "text": "Don't have!",
+            "cue_start_ms": 2777329
+          },
+          {
+            "text": "No fair anymore.",
+            "cue_start_ms": 2778371
+          }
+        ]
+      },
+      "text": "As a child actor, Danny Lloyd could only work 40 days in the whole year, from nine to four, so his scenes often had to be dropped mid-day.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Photographing Stanley Kubrick's The Shining (John Alcott interview, 1980; reposted 2019)",
+          "url": "https://theasc.com/articles/flashback-the-shining",
+          "quote": "For example, we had problems with shooting all of young Danny’s scenes because he was only allowed to shoot 40 days out of the whole year. His time was from nine in the morning until four in the afternoon",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-paintings",
+      "start_ms": 4256410,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "will have the local forecast later on Newswatch.",
+        "cue_start_ms": 4256410,
+        "near": [
+          {
+            "text": "The heat and humidity are supposed to climb.",
+            "cue_start_ms": 4249577
+          },
+          {
+            "text": "Local beaches should be jammed.",
+            "cue_start_ms": 4251993
+          },
+          {
+            "text": "Our weather expert, Walter Cronice...",
+            "cue_start_ms": 4254160
+          }
+        ]
+      },
+      "text": "Look at Hallorann's bedroom: two similar paintings of nude women hang on opposite walls, another of the film's doubles.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "In Hallorann's Miami bedroom, two paintings showing similar nude black women are seen on opposite walls just before he experiences a \"shining\".",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-gradys",
+      "start_ms": 5146533,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Grady, sir. Delbert Grady.",
+        "cue_start_ms": 5146533,
+        "near": [
+          {
+            "text": "Won't keep you a moment, sir.",
+            "cue_start_ms": 5138575
+          },
+          {
+            "text": "What do they call you around here, Jeevesy?",
+            "cue_start_ms": 5144575
+          },
+          {
+            "text": "Delbert Grady.",
+            "cue_start_ms": 5157408
+          }
+        ]
+      },
+      "text": "Ullman called the killer Charles Grady, but this man is Delbert. The film's assistant editor suspects Stanley didn't want the story to fit together too neatly.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Early in the film, Stuart Ullman tells Jack of a previous caretaker, Charles Grady, who, in 1970, succumbed to cabin fever, murdered his family and then killed himself. Later, Jack meets a ghostly butler named Grady. Jack says that he knows about the murders, claiming to recognize Grady from pictures, but the butler introduces himself as Delbert Grady.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "But I also think that Stanley did NOT want the whole story to fit together too neatly",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thirty-five-takes",
+      "start_ms": 6398031,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "You are concerned about him.",
+        "cue_start_ms": 6398031,
+        "near": [
+          {
+            "text": "You believe his health might be at stake.",
+            "cue_start_ms": 6390115
+          },
+          {
+            "text": "And are you concerned about me?",
+            "cue_start_ms": 6403115
+          },
+          {
+            "text": "Of course I am.",
+            "cue_start_ms": 6406198
+          }
+        ]
+      },
+      "text": "Duvall said Kubrick printed nothing until at least the 35th take, with full performance from the first rehearsal. Crying day after day, her body rebelled.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: Searching for Shelley Duvall, the Reclusive 'The Shining' Icon (2021)",
+          "url": "https://www.hollywoodreporter.com/feature/searching-for-shelley-duvall-the-reclusive-icon-on-fleeing-hollywood-and-the-scars-of-making-the-shining-4130256/",
+          "quote": "Duvall says, “[Kubrick] doesn’t print anything until at least the 35th take. Thirty-five takes, running and crying and carrying a little boy, it gets hard. And full performance from the first rehearsal. That’s difficult.”",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "heres-johnny",
+      "start_ms": 7450655,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Here's Johnny!",
+        "cue_start_ms": 7450655,
+        "near": [
+          {
+            "text": "Stop it!",
+            "cue_start_ms": 7445238
+          }
+        ]
+      },
+      "text": "Nicholson improvised this, borrowing Ed McMahon's Tonight Show intro. Kubrick, long in England, didn't know the line and nearly used another take.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Jack's line, \"Heeeere's Johnny!\", is taken from Ed McMahon's introduction to The Tonight Show Starring Johnny Carson, and was improvised by Nicholson.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Shining (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389249430",
+          "quote": "Kubrick, who had lived in England for some time, was unaware of the significance of the line, and nearly used a different take.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

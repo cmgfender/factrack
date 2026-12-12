@@ -1,0 +1,593 @@
+{
+  "format": "factrack/0.2",
+  "title": "From Russia with Love",
+  "ids": {
+    "imdb": "tt0057076"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6900000,
+    "release": "From.Russia.With.Love.1963.1080p.BluRay.x265-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "first-cold-open",
+      "start_ms": 45000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Exactly 1 minute 52 seconds. That's excellent.",
+        "cue_start_ms": 168800,
+        "near": [
+          {
+            "text": "My congratulations, sir. A brilliant coup.",
+            "cue_start_ms": 467744
+          }
+        ]
+      },
+      "text": "This is the series' first pre-title sequence. Editor Peter Hunt and Young moved Grant's training scene up front while the film was still being shot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Hunt and Young came up with the idea of moving the Red Grant training sequence to the beginning of the film (prior to the main title)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "a signature feature that has been an enduring hallmark of every Bond film since",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spassky",
+      "start_ms": 380000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My congratulations, sir. A brilliant coup.",
+        "cue_start_ms": 467744,
+        "near": [
+          {
+            "text": "Siamese fighting fish. Fascinating creatures.",
+            "cue_start_ms": 494518
+          }
+        ]
+      },
+      "text": "Kronsteen's winning game is real: a replay of Boris Spassky beating David Bronstein in 1960.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Kronsteen wins the game with a reenactment of Boris Spassky's victory over David Bronstein in 1960.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "deighton",
+      "start_ms": 757638,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This Grant's one of the best men we've ever had.",
+        "cue_start_ms": 757638,
+        "near": [
+          {
+            "text": "Through the training area.",
+            "cue_start_ms": 754969
+          }
+        ]
+      },
+      "text": "The first screenwriter was Len Deighton, who scouted Istanbul with the producers but was let go for lack of progress. Johanna Harwood and Richard Maibaum took over.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "The original screenwriter was Len Deighton, who accompanied Harry Saltzman, Syd Cain, and Terence Young to Istanbul, but he was replaced because of a lack of progress.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Thus, two of Dr. No's writers, Johanna Harwood and Richard Maibaum, returned for the second film in the series.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "punt-couple",
+      "start_ms": 1080438,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I said it's great sport, this punting.",
+        "cue_start_ms": 1080438,
+        "near": [
+          {
+            "text": "- Great sport, this! - What did you say?",
+            "cue_start_ms": 1077477
+          }
+        ]
+      },
+      "text": "The couple in the punt are uncredited Michael Culver and Elizabeth Counsell.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Uncredited performances include Michael Culver and Elizabeth Counsell as a couple in a punt",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "q-credit",
+      "start_ms": 1389934,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Is that all, sir? - Yes, thanks very much.",
+        "cue_start_ms": 1389934,
+        "near": [
+          {
+            "text": "- You got it? - Yes, I think so.",
+            "cue_start_ms": 1387807
+          }
+        ]
+      },
+      "text": "Llewelyn gets no credit at the start of the film. He appears only in the end credits, as \"Boothroyd\".",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "screen credit for Llewelyn was omitted at the opening of the film and is reserved for the exit credits, where he is credited simply as \"Boothroyd\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cistern-justinian",
+      "start_ms": 2088041,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Emperor Constantine built it as a reservoir... 1,600 years ago.",
+        "cue_start_ms": 2088041,
+        "near": [
+          {
+            "text": "Quite a place you've got here.",
+            "cue_start_ms": 2085872
+          }
+        ]
+      },
+      "text": "Kerim's history is off. The Basilica Cistern was built in the 6th century under Emperor Justinian I, not Constantine.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Basilica Cistern",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1365846547",
+          "quote": "was built in the 6th century during the reign of Byzantine emperor Justinian I",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Basilica Cistern",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1365846547",
+          "quote": "The Basilica Cistern, or Cisterna Basilica",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "six-weeks",
+      "start_ms": 2389696,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Raki! Filthy stuff!",
+        "cue_start_ms": 2389696,
+        "near": [
+          {
+            "text": "Kerim Bey!",
+            "cue_start_ms": 2380771
+          }
+        ]
+      },
+      "text": "Aliza Gur and Martine Beswick rehearsed their fight with stunt arranger Peter Perkins for six weeks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "after Aliza Gur and Martine Beswick were cast, they spent six weeks practising their fight choreography with stunt work arranger Peter Perkins",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "007-theme",
+      "start_ms": 2720000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Did you get Krilencu? - No.",
+        "cue_start_ms": 2796741,
+        "near": [
+          {
+            "text": "- She's saying... - Yes, I think I got it without the subtitles!",
+            "cue_start_ms": 2582417
+          }
+        ]
+      },
+      "text": "Under the gunfight is Barry's new \"007\" theme, which became the series' second theme. This version is called \"007 Takes the Lektor\" on the album.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Barry introduced the percussive theme \"007\"",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "the second version, titled \"007 Takes the Lektor\", is the one used during the gunfight at the Gypsy camp",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "call-me-bwana",
+      "start_ms": 3030583,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "She has a lovely mouth, that Anita.",
+        "cue_start_ms": 3030583,
+        "near": [
+          {
+            "text": "- Do you notice anything? - Not yet.",
+            "cue_start_ms": 3027497
+          }
+        ]
+      },
+      "text": "A plug: Krilencu dies inside a billboard for Call Me Bwana, Eon's Bob Hope comedy with Anita Ekberg. Syd Cain added it.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Cain also later added a promotion to another movie Eon was producing, making Krilencu's death happen inside a billboard for Call Me Bwana.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Call Me Bwana",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390417905",
+          "quote": "Hope's co-stars include Edie Adams and Anita Ekberg playing secret agents.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hagia-change",
+      "start_ms": 3362724,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We are now approaching the most interesting corner of Saint Sophia.",
+        "cue_start_ms": 3362724,
+        "near": [
+          {
+            "text": "Including these two great...",
+            "cue_start_ms": 3366895
+          }
+        ]
+      },
+      "text": "A late change on set: originally Bond killed the spy here. Now Grant does it, and Bond just finds the body.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "a late change during shooting involved Grant killing the bespectacled spy at Hagia Sophia instead of Bond, who ends up just finding the man dead",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "camera-ferry",
+      "start_ms": 3685483,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Talk into this.",
+        "cue_start_ms": 3685483,
+        "near": [
+          {
+            "text": "All right. What do you want to know?",
+            "cue_start_ms": 3679394
+          }
+        ]
+      },
+      "text": "Filming began at Pinewood on 1 April 1963 and wrapped on 23 August.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Filming began on April 1, 1963, at Pinewood Studios.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Principal photography wrapped on 23 August.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "karp",
+      "start_ms": 4069757,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. and Mrs. David Somerset.",
+        "cue_start_ms": 4069757,
+        "near": [
+          {
+            "text": "I have rarely seen a handsomer couple.",
+            "cue_start_ms": 4067088
+          }
+        ]
+      },
+      "text": "A real case is buried in this plot: in 1950 US naval attaché Eugene Karp died after boarding the same famous train in Budapest, with Soviet killers already aboard.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (novel)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385182652",
+          "quote": "He also knew of the story of Eugene Karp and his journey on the Orient Express",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: From Russia with Love (novel)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385182652",
+          "quote": "Soviet assassins were already on the train.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: From Russia with Love (novel)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385182652",
+          "quote": "in February 1950, took the Orient Express from Budapest to Paris",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "young-double",
+      "start_ms": 4499740,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They killed each other.",
+        "cue_start_ms": 4499740,
+        "near": [
+          {
+            "text": "- No tea? - Later. Keep the door locked.",
+            "cue_start_ms": 4478845
+          }
+        ]
+      },
+      "text": "Armendáriz's last shots were finished with a stunt double and with Terence Young himself standing in as Kerim.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Remaining shots after Armendáriz left London had a stunt double and Terence Young himself as stand-ins.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nash-actor",
+      "start_ms": 4928930,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Nash, Captain Nash. - Bond, travelling as Somerset.",
+        "cue_start_ms": 4928930,
+        "near": [
+          {
+            "text": "My card.",
+            "cue_start_ms": 4932975
+          }
+        ]
+      },
+      "text": "The real Captain Nash, killed off-screen, is played by the film's production manager, William Hill.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "the film's production manager William Hill as Captain Nash",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hurn-pistol",
+      "start_ms": 5257569,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That must be about 20 miles from here...",
+        "cue_start_ms": 5257569,
+        "near": [
+          {
+            "text": "A truck, in fact.",
+            "cue_start_ms": 5255609
+          }
+        ]
+      },
+      "text": "For the poster stills, the prop Walther never arrived. Photographer David Hurn lent his own long-barrelled air pistol, and it ended up a Bond symbol.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "When the prop Walther PPK pistol did not arrive, Hurn volunteered the use of his own Walther LP-53 air pistol.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: David Hurn",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385180569",
+          "quote": "The pistol became a symbol of James Bond on many film posters of the series.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fight-three-weeks",
+      "start_ms": 5690000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Keep them there.",
+        "cue_start_ms": 5620405,
+        "near": [
+          {
+            "text": "You won't be needing this...",
+            "cue_start_ms": 5770128
+          }
+        ]
+      },
+      "text": "The fight took three weeks to film and was violent enough to worry some on the crew. Shaw and Connery did most of it themselves.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "The scene took three weeks to film and was violent enough to worry some on the production. Robert Shaw and Connery did most of the stunts themselves.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "heli-miniature",
+      "start_ms": 6050000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You hide under the truck.",
+        "cue_start_ms": 6023572,
+        "near": [
+          {
+            "text": "I'll get them away from here.",
+            "cue_start_ms": 6020903
+          }
+        ]
+      },
+      "text": "A real helicopter was hard to get, and the effects crew were nearly arrested trying to borrow one at an air base. Much of the chase used a radio-controlled miniature.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "the special effects crew were nearly arrested trying to get one at a local airbase",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "The helicopter chase was filmed with a radio controlled miniature helicopter.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gotell-burned",
+      "start_ms": 6507480,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There's a saying in England. Where there's smoke, there's fire.",
+        "cue_start_ms": 6507480,
+        "near": [
+          {
+            "text": "Keep your hands up, Mr. Bond. We're sending a boat to take you off.",
+            "cue_start_ms": 6492007
+          }
+        ]
+      },
+      "text": "This explosion, shot at Pinewood, got out of control. It burned Walter Gotell's eyelids and seriously injured three stuntmen.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "the explosion, shot in Pinewood, got out of control, burning Walter Gotell's eyelids and seriously injuring three stuntmen",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jfk-last",
+      "start_ms": 6885000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- What is it? - I'll show you.",
+        "cue_start_ms": 6797500,
+        "near": [
+          {
+            "text": "He was right, you know.",
+            "cue_start_ms": 6795289
+          }
+        ]
+      },
+      "text": "On 20 November 1963, this was the last film President Kennedy watched at the White House before his assassination.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "On 20 November 1963, From Russia with Love was the last film President Kennedy saw at the White House before his assassination.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

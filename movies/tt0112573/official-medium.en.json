@@ -1,0 +1,903 @@
+{
+  "format": "factrack/0.2",
+  "title": "Braveheart",
+  "ids": {
+    "imdb": "tt0112573"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10234307,
+    "release": "Braveheart.1995.1080p.BluRay.H264.AAC-RARBG.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "father-alan",
+      "start_ms": 143018,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Among the farmers of that shire was Malcolm Wallace,",
+        "cue_start_ms": 143018,
+        "near": [
+          {
+            "text": "So Longshanks invited them to talks of truce,",
+            "cue_start_ms": 131882
+          },
+          {
+            "text": "no weapons, one page only.",
+            "cue_start_ms": 135594
+          },
+          {
+            "text": "a commoner with his own lands.",
+            "cue_start_ms": 145687
+          },
+          {
+            "text": "He had two sons, John and William.",
+            "cue_start_ms": 147564
+          }
+        ]
+      },
+      "text": "The real Wallace's father was Alan, not Malcolm: William named him in a letter from 1297. The film follows Blind Harry's poem of the 1470s.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Reactor: Medieval Matters: The Many Sins of Braveheart, Michael Livingston (2018)",
+          "url": "https://reactormag.com/medieval-matters-the-many-sins-of-braveheart/",
+          "quote": "the real William Wallace (who named Alan his dad in a letter from 1297) than it is in a totally fabricated “William Wallace” who is the subject of The Wallace, a verse biography (ahem) written in the 1470s, roughly 170 years after its subject died, by a poet named Blind Harry.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "isabella-two",
+      "start_ms": 1036119,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "It was widely whispered that for the princess to conceive,",
+        "cue_start_ms": 1036119,
+        "near": [
+          {
+            "text": "Longshanks had chosen the daughter of his rival,",
+            "cue_start_ms": 1007090
+          },
+          {
+            "text": "Longshanks would have to do the honors himself.",
+            "cue_start_ms": 1039789
+          },
+          {
+            "text": "That may have been what he had in mind all along.",
+            "cue_start_ms": 1043668
+          },
+          {
+            "text": "Scotland. My land.",
+            "cue_start_ms": 1050925
+          }
+        ]
+      },
+      "text": "The real Princess Isabella was only about two years old when Wallace's revolt began.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Reactor: Medieval Matters: The Many Sins of Braveheart, Michael Livingston (2018)",
+          "url": "https://reactormag.com/medieval-matters-the-many-sins-of-braveheart/",
+          "quote": "Princess Isabella was two years old when Wallace killed Heselrig",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kilts",
+      "start_ms": 1400816,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "The English won't let us train with weapons,",
+        "cue_start_ms": 1400816,
+        "near": [
+          {
+            "text": "You win.",
+            "cue_start_ms": 1395144
+          },
+          {
+            "text": "Call it a test of soldiery, then.",
+            "cue_start_ms": 1398397
+          },
+          {
+            "text": "so we train with stones.",
+            "cue_start_ms": 1403319
+          },
+          {
+            "text": "The test of a soldier is not in his arm. It's here.",
+            "cue_start_ms": 1404820
+          }
+        ]
+      },
+      "text": "Those kilts are centuries early: the belted plaid only arrived in the 16th century, and in Wallace's day no Scots wore belted plaids, let alone kilts.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "beginning with the wearing of belted plaid (feileadh mór léine), which was not introduced until the 16th century, by Wallace and his men. In that period \"no Scots [...] wore belted plaids (let alone kilts of any kind).\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "weather",
+      "start_ms": 1736610,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "-Grand soft evening, huh? -Aye, it's that.",
+        "cue_start_ms": 1736610,
+        "near": [
+          {
+            "text": "Good evening, sir.",
+            "cue_start_ms": 1732815
+          },
+          {
+            "text": "Young Wallace.",
+            "cue_start_ms": 1734149
+          },
+          {
+            "text": "I was wondering if I might have a word with your daughter.",
+            "cue_start_ms": 1740114
+          },
+          {
+            "text": "What do you want to have a word with her about?",
+            "cue_start_ms": 1744535
+          }
+        ]
+      },
+      "text": "The rain is real: though it was shot in summer, it was cold, wet and rainy, and the star lost fifteen pounds while eating everything in sight.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "GamesRadar+/Total Film: The Story Behind Braveheart (2010)",
+          "url": "https://www.gamesradar.com/the-story-behind-braveheart",
+          "quote": "“I lost like fifteen pounds during the production, and I was eating everything in sight.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "GamesRadar+/Total Film: The Story Behind Braveheart (2010)",
+          "url": "https://www.gamesradar.com/the-story-behind-braveheart",
+          "quote": "“It was the weather, because although it was shot in the summer it was still very cold and wet and rainy.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "love-stories",
+      "start_ms": 2230145,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "I will love you my whole life,",
+        "cue_start_ms": 2230145,
+        "near": [
+          {
+            "text": "And I you,",
+            "cue_start_ms": 2240822
+          }
+        ]
+      },
+      "text": "Don't call writer Randall Wallace a war-movie man: he corrects people that what he actually writes are love stories.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "CinemaBlend: 25 Years After Braveheart, Its Writer Reveals The Most Emotional Fan Reaction (2020)",
+          "url": "https://cinemablend.com/news/2549128/25-years-after-braveheart-its-writer-reveals-the-most-emotional-fan-reaction-and-why-the-movies-success-was-a-surprise",
+          "quote": "Yet when asked why enjoys making “war movies,” Wallace quickly corrects people in stating that he actually writes “love stories.”",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "CinemaBlend: 25 Years After Braveheart, Its Writer Reveals The Most Emotional Fan Reaction (2020)",
+          "url": "https://cinemablend.com/news/2549128/25-years-after-braveheart-its-writer-reveals-the-most-emotional-fan-reaction-and-why-the-movies-success-was-a-surprise",
+          "quote": "if you ask writer Randall Wallace",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "heselrig",
+      "start_ms": 2685600,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "All of you know full well",
+        "cue_start_ms": 2685600,
+        "near": [
+          {
+            "text": "the great pains I've always taken",
+            "cue_start_ms": 2688227
+          },
+          {
+            "text": "never to be too strict, too rigid with the application of our laws.",
+            "cue_start_ms": 2691439
+          },
+          {
+            "text": "And as a consequence,",
+            "cue_start_ms": 2696944
+          }
+        ]
+      },
+      "text": "The real rebellion's famous flashpoint came at Lanark, in the May 1297 attack that historians call the Action at Lanark.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Reactor: Medieval Matters: The Many Sins of Braveheart, Michael Livingston (2018)",
+          "url": "https://reactormag.com/medieval-matters-the-many-sins-of-braveheart/",
+          "quote": "One of these groups conducted the so-called Action at Lanark: the May 1297 assassination of William Heselrig, the English sheriff there.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ewart-27",
+      "start_ms": 3228142,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "-MacAulish! MacAulish! -Wallace! Wallace!",
+        "cue_start_ms": 3228142,
+        "near": [
+          {
+            "text": "MacAulish! MacAulish!",
+            "cue_start_ms": 3224430
+          },
+          {
+            "text": "Wallace! Wallace!",
+            "cue_start_ms": 3232229
+          }
+        ]
+      },
+      "text": "One of the few agreed facts: the real man killed the sheriff of Lanark at age 27, apparently after his wife was murdered.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "he killed the sheriff of Lanark when he was 27, apparently after the murder of his wife",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cut-scene",
+      "start_ms": 3688393,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "One day, you will be a king,",
+        "cue_start_ms": 3688393,
+        "near": [
+          {
+            "text": "and I leave you here to quell this little rebellion.",
+            "cue_start_ms": 3679009
+          },
+          {
+            "text": "Understood? Is it?",
+            "cue_start_ms": 3682387
+          },
+          {
+            "text": "at least try to act like one.",
+            "cue_start_ms": 3692314
+          },
+          {
+            "text": "Get away from me!",
+            "cue_start_ms": 3698445
+          }
+        ]
+      },
+      "text": "Gibson says he cut a scene that let you understand Prince Edward's plight and pain, because it stalled the first act.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "We cut a scene out, unfortunately ... where you really got to know that character [Edward II] and to understand his plight and his pain ... But it just stopped the film in the first act so much",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "Gibson defended his depiction of Prince Edward as weak and ineffectual",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "schiltron",
+      "start_ms": 4089002,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Long spears, twice as long as a man.",
+        "cue_start_ms": 4089002,
+        "near": [
+          {
+            "text": "We'll make spears.",
+            "cue_start_ms": 4084664
+          },
+          {
+            "text": "Hundreds of them.",
+            "cue_start_ms": 4087500
+          },
+          {
+            "text": "-That long? -Aye.",
+            "cue_start_ms": 4092005
+          },
+          {
+            "text": "Some men are longer than others.",
+            "cue_start_ms": 4095341
+          }
+        ]
+      },
+      "text": "Long spears were real tactics: historically, spear formations called schiltrons held firm against charging knights, who made little impression.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Battle of Falkirk",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387770767",
+          "quote": "the schiltrons held firm, with the knights making little impression on the dense forest of long spears",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wages",
+      "start_ms": 4465878,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "I didn't come here to fight so they could own more lands.",
+        "cue_start_ms": 4465878,
+        "near": [
+          {
+            "text": "So many.",
+            "cue_start_ms": 4459622
+          },
+          {
+            "text": "Then I'll have to work for them.",
+            "cue_start_ms": 4468840
+          },
+          {
+            "text": "Nor me.",
+            "cue_start_ms": 4471342
+          },
+          {
+            "text": "All right, lads! I'm not dying for these bastards.",
+            "cue_start_ms": 4473845
+          }
+        ]
+      },
+      "text": "For the reservist extras the pay was great for 1994 Ireland: £260 Punts in hand, with the army providing food and accommodation.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TheJournal.ie: Watch 1,500 Irish soldiers groan with pain on the Braveheart battlefield (2014)",
+          "url": "https://www.thejournal.ie/article.php?id=1668903",
+          "quote": "We received £260 Punts into our hands with the army providing accommodation and food in the Army Barracks.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "TheJournal.ie: Watch 1,500 Irish soldiers groan with pain on the Braveheart battlefield (2014)",
+          "url": "https://www.thejournal.ie/article.php?id=1668903",
+          "quote": "The money was great for 1994 Ireland.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bartlett-1216",
+      "start_ms": 4849386,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "for 100 years of theft, rape and murder.",
+        "cue_start_ms": 4849386,
+        "near": [
+          {
+            "text": "Lower your flags and march straight back to England,",
+            "cue_start_ms": 4843088
+          },
+          {
+            "text": "stopping at every home you pass by to beg forgiveness",
+            "cue_start_ms": 4846675
+          },
+          {
+            "text": "Do that and your men shall live.",
+            "cue_start_ms": 4852932
+          },
+          {
+            "text": "Do it not and every one of you will die today.",
+            "cue_start_ms": 4855768
+          }
+        ]
+      },
+      "text": "Not quite a century of invasions: Robert Bartlett notes that in the hundred years before 1297 the king of England invaded only once, for ten days in January 1216.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "As Robert Bartlett wrote “In fact, in the hundred years before 1297, the year of that battle [of Dunbar], the king of England had led an army into Scotland only once, for ten days in January 1216.”",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "horse-fall",
+      "start_ms": 5292537,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Send the infantry.",
+        "cue_start_ms": 5292537,
+        "near": [
+          {
+            "text": "-Milord... -You lead them!",
+            "cue_start_ms": 5294039
+          }
+        ]
+      },
+      "text": "Gibson later said a horse nearly killed him while filming a battle scene; his stunt double saved him as the horse fell.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "Gibson also later said that while filming a battle scene a horse nearly \"killed him\" but his stunt double was able to save him as the horse fell.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "balliol-1292",
+      "start_ms": 5650770,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "long known to support the Balliol clan,",
+        "cue_start_ms": 5650770,
+        "near": [
+          {
+            "text": "inasmuch as you and your captains hail from a region",
+            "cue_start_ms": 5646683
+          },
+          {
+            "text": "may we invite you to continue your support",
+            "cue_start_ms": 5653732
+          },
+          {
+            "text": "and uphold our rightful claim?",
+            "cue_start_ms": 5656609
+          },
+          {
+            "text": "Damn the Balliol clan!",
+            "cue_start_ms": 5659571
+          }
+        ]
+      },
+      "text": "The Balliol claim was real: in 1292, by a decision that seems fair by the rules of the time, John Balliol was chosen as king.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Reactor: Medieval Matters: The Many Sins of Braveheart, Michael Livingston (2018)",
+          "url": "https://reactormag.com/medieval-matters-the-many-sins-of-braveheart/",
+          "quote": "In 1292, through a decision that seems to be fair by the rules of the time, John Balliol was chosen to be king and matters were seemingly settled.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "edward-flanders",
+      "start_ms": 6050628,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "where I was fighting to expand your future kingdom.",
+        "cue_start_ms": 6050628,
+        "near": [
+          {
+            "text": "We've sent riders to speed any word.",
+            "cue_start_ms": 6046332
+          },
+          {
+            "text": "I heard the word in France,",
+            "cue_start_ms": 6048751
+          },
+          {
+            "text": "The word, my son,",
+            "cue_start_ms": 6054632
+          },
+          {
+            "text": "is that our entire northern army is annihilated,",
+            "cue_start_ms": 6055967
+          }
+        ]
+      },
+      "text": "The real Edward was campaigning in Flanders in 1297, where the King of Germany failed to join him and the allies had to seek a truce in October.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Edward I of England",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389587215",
+          "quote": "However, the King of Germany failed to join Edward in Flanders, obliging the allies to seek a truce in October 1297.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "princess-wales",
+      "start_ms": 6398893,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "I am the Princess of Wales.",
+        "cue_start_ms": 6398893,
+        "near": [
+          {
+            "text": "I come as the king's servant and with his authority.",
+            "cue_start_ms": 6401020
+          },
+          {
+            "text": "To do what?",
+            "cue_start_ms": 6405024
+          },
+          {
+            "text": "To discuss the king's proposals.",
+            "cue_start_ms": 6407526
+          }
+        ]
+      },
+      "text": "She couldn't have been: Isabella and Edward II only married at Boulogne-sur-Mer on 25 January 1308, after he was already king.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Isabella of France",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389185422",
+          "quote": "Isabella and Edward II were finally married at Boulogne-sur-Mer on 25 January 1308.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "was not married to Edward II until he was already king",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gold-scoff",
+      "start_ms": 6808760,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "That's what happens when you send a woman.",
+        "cue_start_ms": 6808760,
+        "near": [
+          {
+            "text": "You brought back the money, of course.",
+            "cue_start_ms": 6795622
+          },
+          {
+            "text": "No. I gave it to ease the suffering of the children of this war.",
+            "cue_start_ms": 6801753
+          },
+          {
+            "text": "Forgive me, sire.",
+            "cue_start_ms": 6813515
+          },
+          {
+            "text": "I thought that generosity might demonstrate your greatness",
+            "cue_start_ms": 6815267
+          }
+        ]
+      },
+      "text": "This scoffing at Isabella for giving gold to the poor would have been unlikely from the real king, a religious man who gave generously to charity.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "the film's scene where he scoffs cynically at Isabella for distributing gold to the poor after Wallace refuses it as a bribe would have been unlikely",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "as a religious man, he gave generously to charity",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-irish",
+      "start_ms": 7202529,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Arrows cost money. Use up the Irish. The dead cost nothing.",
+        "cue_start_ms": 7202529,
+        "near": [
+          {
+            "text": "Not the archers.",
+            "cue_start_ms": 7197232
+          },
+          {
+            "text": "My scouts tell me their archers are miles away",
+            "cue_start_ms": 7198942
+          },
+          {
+            "text": "and no threat to us.",
+            "cue_start_ms": 7201069
+          },
+          {
+            "text": "And send in the infantry and cavalry.",
+            "cue_start_ms": 7206992
+          }
+        ]
+      },
+      "text": "Those Irish conscripts never existed: no Irish troops fought at Falkirk.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "The \"Irish conscripts\" at the Battle of Falkirk are unhistorical; there were no Irish troops at Falkirk",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ballymore",
+      "start_ms": 7514132,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "Send in our reinforcements.",
+        "cue_start_ms": 7514132,
+        "near": [
+          {
+            "text": "Send in the rest!",
+            "cue_start_ms": 7516885
+          },
+          {
+            "text": "Bring me Wallace.",
+            "cue_start_ms": 7529022
+          },
+          {
+            "text": "Alive, if possible.",
+            "cue_start_ms": 7531566
+          }
+        ]
+      },
+      "text": "Fire stunts were real: one reservist extra recalls being surrounded by sheets of fire at Ballymore Eustace.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "The Irish Times: Braveheart faithful join Mel Gibson and cast to mark 30th anniversary of production (2025)",
+          "url": "https://www.irishtimes.com/culture/film/2025/08/09/braveheart-faithful-join-cast-and-hollywood-star-gibson-to-mark-30th-anniversary-of-production",
+          "quote": "Stunt performances were a standout memory for Moloney, who recalled being “surrounded by sheets of fire in Ballymore Eustace”.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bruce-falkirk",
+      "start_ms": 8040908,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "and I saw it in his face on the battlefield,",
+        "cue_start_ms": 8040908,
+        "near": [
+          {
+            "text": "and he fights for something that I've never had.",
+            "cue_start_ms": 8031649
+          },
+          {
+            "text": "And I took it from him when I betrayed him,",
+            "cue_start_ms": 8038447
+          },
+          {
+            "text": "and it's tearing me apart!",
+            "cue_start_ms": 8044453
+          },
+          {
+            "text": "All men betray, all lose heart.",
+            "cue_start_ms": 8047373
+          }
+        ]
+      },
+      "text": "Robert the Bruce probably did not fight on the English side at Falkirk, though a few medieval sources claim it.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "but he probably did not fight on the English side at the Battle of Falkirk (although this claim does appear in a few medieval sources)",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "Robert the Bruce did change sides",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-handed",
+      "start_ms": 8391216,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "He's given up his sword.",
+        "cue_start_ms": 8391216,
+        "near": [
+          {
+            "text": "It's William Wallace, sure.",
+            "cue_start_ms": 8388005
+          },
+          {
+            "text": "Be ready.",
+            "cue_start_ms": 8394136
+          }
+        ]
+      },
+      "text": "Gibson's two-handed long sword wasn't in wide use at the time; a one-handed sword and shield would have been more accurate.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "The two-handed long swords used by Gibson in the film were not in wide use in the period. A one-handed sword and shield would have been more accurate",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "menteith",
+      "start_ms": 8950984,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Longshanks required Wallace.",
+        "cue_start_ms": 8950984,
+        "near": [
+          {
+            "text": "You rotting bastard!",
+            "cue_start_ms": 8940932
+          },
+          {
+            "text": "Why? Why?",
+            "cue_start_ms": 8944352
+          },
+          {
+            "text": "So did our nobles.",
+            "cue_start_ms": 8954321
+          },
+          {
+            "text": "That was the price of your crown.",
+            "cue_start_ms": 8956615
+          }
+        ]
+      },
+      "text": "The real betrayer was a Scottish knight loyal to Edward, John de Menteith, who handed Wallace to English soldiers at Robroyston near Glasgow on 5 August 1305.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: William Wallace",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960913",
+          "quote": "Wallace evaded capture by the English until 5 August 1305, when John de Menteith, a Scottish knight loyal to Edward, turned Wallace over to English soldiers at Robroyston, near Glasgow",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "edward-iii",
+      "start_ms": 9362895,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "A child who is not of your line grows in my belly.",
+        "cue_start_ms": 9362895,
+        "near": [
+          {
+            "text": "death comes to us all.",
+            "cue_start_ms": 9340623
+          },
+          {
+            "text": "But before it comes to you, know this.",
+            "cue_start_ms": 9352552
+          },
+          {
+            "text": "Your blood dies with you.",
+            "cue_start_ms": 9358099
+          },
+          {
+            "text": "Your son will not sit long on the throne, I swear it.",
+            "cue_start_ms": 9369360
+          }
+        ]
+      },
+      "text": "The implied child, Edward III, was really born to Isabella in 1312.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Isabella of France",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389185422",
+          "quote": "In 1312, Isabella gave birth to the future Edward III",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "edward-death",
+      "start_ms": 10030020,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "After the beheading,",
+        "cue_start_ms": 10030020,
+        "near": [
+          {
+            "text": "William Wallace's body was torn to pieces.",
+            "cue_start_ms": 10032481
+          },
+          {
+            "text": "His head was set on London Bridge,",
+            "cue_start_ms": 10038612
+          },
+          {
+            "text": "his arms and legs sent to the four corners of Britain",
+            "cue_start_ms": 10043117
+          }
+        ]
+      },
+      "text": "History disagrees with this ending: Edward I died almost two years after Wallace's execution.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Braveheart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389407713",
+          "quote": "Furthermore, Edward died almost two years after Wallace's execution, not on the same day.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

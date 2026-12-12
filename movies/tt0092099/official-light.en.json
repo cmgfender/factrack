@@ -1,0 +1,356 @@
+{
+  "format": "factrack/0.2",
+  "title": "Top Gun",
+  "ids": {
+    "imdb": "tt0092099"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6265010,
+    "release": "Top Gun (1986) 1080p BrRip x264 1.29GB YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "danger-zone-origin",
+      "start_ms": 248708,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "- Morning, Scott. - Morning, Vince.",
+        "cue_start_ms": 248708,
+        "near": [
+          {
+            "text": "- Morning, Wells. - Morning, sir.",
+            "cue_start_ms": 250335
+          },
+          {
+            "text": "Ghost Rider, this is Strike.",
+            "cue_start_ms": 256007
+          }
+        ]
+      },
+      "text": "The producers auditioned over 300 songs against this carrier opening and nothing fit, so Bruckheimer asked Giorgio Moroder to write one. The result was Danger Zone.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Danger Zone (song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387612895",
+          "quote": "They tested compositions against the dailies of the opening scenes at the aircraft carrier. Nothing satisfied them and Bruckheimer asked soundtrack producer Giorgio Moroder to write something. With the help of songwriter Tom Whitlock, he composed \"Danger Zone\"",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Ultimate Classic Rock: How Kenny Loggins Ended Up Recording 'Danger Zone' For 'Top Gun' (2020)",
+          "url": "https://ultimateclassicrock.com/kenny-loggins-danger-zone-top-gun/",
+          "quote": "“The producers and the music supervisor came to the studio with over 300 songs to audition against various scenes,” Whitlock recalled in a 2014 interview.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kill-ratio",
+      "start_ms": 978020,
+      "duration_ms": 11700,
+      "anchor": {
+        "text": "During Korea, the Navy kill ratio was 12-to-1.",
+        "cue_start_ms": 978020,
+        "near": [
+          {
+            "text": "We shot down 12 of their jets for every one of ours.",
+            "cue_start_ms": 981148
+          },
+          {
+            "text": "During Vietnam, that ratio fell to 3-to-1.",
+            "cue_start_ms": 984068
+          },
+          {
+            "text": "Our pilots become dependent upon missiles.",
+            "cue_start_ms": 986403
+          }
+        ]
+      },
+      "text": "The briefing mixes up its wars. A contemporary account of the shoot gives Korea's ratio as 17 to 1; 12 to 1 was what the Navy reached after Top Gun graduates went back to Vietnam.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "During the first years of the war, the kill ratio was three enemy planes (MIGs) shot down for every one American plane destroyed. (During Korea, the average had been 17 to 1 and in World War II, 15 to 1.)",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "When Top Gun graduates returned to the second half of the Vietnam War, the Navy’s kill ratio zoomed to 12 to 1.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "choreographed",
+      "start_ms": 1785201,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "Gentlemen, this is your first hop.",
+        "cue_start_ms": 1785201,
+        "near": [
+          {
+            "text": "while you were showboating with this MiG?",
+            "cue_start_ms": 1777694
+          },
+          {
+            "text": "Cougar was doing just fine.",
+            "cue_start_ms": 1780905
+          },
+          {
+            "text": "The jets you are flying against",
+            "cue_start_ms": 1786870
+          },
+          {
+            "text": "are smaller, faster and more manoeuvrable,",
+            "cue_start_ms": 1788246
+          }
+        ]
+      },
+      "text": "The dogfights were planned shot by shot with Tony Scott and flown by real Top Gun instructors and Miramar pilots, who flew from maneuver cards until they ran out of fuel.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "Choreographed by Scott, aerial coordinator Dick Stevens and Top Gun commander Bob Willard, the extremely complex dogfighting maneuvers were flown by actual Top Gun instructors and pilots based at Miramar.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "They’d put them on a card and then go out and perform them for one-and-a-half hours, until they ran out of gas.”",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "top-gun-house",
+      "start_ms": 2647229,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "\"You know, Charlie, he's a smart guy.",
+        "cue_start_ms": 2647229,
+        "near": [
+          {
+            "text": "And then",
+            "cue_start_ms": 2640723
+          },
+          {
+            "text": "I thought about it.",
+            "cue_start_ms": 2642558
+          },
+          {
+            "text": "I thought",
+            "cue_start_ms": 2644727
+          },
+          {
+            "text": "\"Why don't you just tell him why you've got him here.\"",
+            "cue_start_ms": 2650482
+          }
+        ]
+      },
+      "text": "Charlie's home is the Graves House in Oceanside. In 2020 the cottage was moved down the street and later turned into a pie shop.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "In 1985, Paramount Pictures rented the Graves House, now commonly called the Top Gun House, a historic Oceanside Folk Victorian/Queen Anne cottage located at 102 North Pacific Street, and used it as the home of Charlotte 'Charlie' Blackwood.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "In May 2020, The Graves House was relocated and later renovated into a pie shop called High Pie located at 250 North Pacific Street.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kc-barbeque",
+      "start_ms": 3700782,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Maverick, would you go fetch him?",
+        "cue_start_ms": 3700782,
+        "near": [
+          {
+            "text": "You break my will",
+            "cue_start_ms": 3694400
+          },
+          {
+            "text": "- Doesn't he ever embarrass you? - Goose? Hell, no.",
+            "cue_start_ms": 3703117
+          },
+          {
+            "text": "- Well, there was the time... - Admiral's daughter.",
+            "cue_start_ms": 3706412
+          },
+          {
+            "text": "- What? - Come on.",
+            "cue_start_ms": 3708915
+          }
+        ]
+      },
+      "text": "The piano bar is Kansas City Barbeque in San Diego. A 2008 kitchen fire destroyed much of its movie memorabilia, but the original piano survived.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "until a kitchen fire on June 26, 2008, destroyed much of the restaurant. Some memorabilia and props, including the original piano used in the film, survived the fire,",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "The San Diego restaurant and bar Kansas City Barbeque served as a filming location for two scenes shot in July 1985.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "79-errors",
+      "start_ms": 4439019,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "We find that the F-14 flat spin was induced by the disruption of airflow",
+        "cue_start_ms": 4439019,
+        "near": [
+          {
+            "text": "without you.",
+            "cue_start_ms": 4410949
+          },
+          {
+            "text": "He'd have hated it, but he would've done it.",
+            "cue_start_ms": 4414453
+          },
+          {
+            "text": "into the starboard engine.",
+            "cue_start_ms": 4443982
+          },
+          {
+            "text": "This disruption stalled the engine,",
+            "cue_start_ms": 4446151
+          }
+        ]
+      },
+      "text": "Former F-14 radar officer Ward Carroll loves the film but counted 79 departures from naval aviation procedure, technical mistakes and continuity errors.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Carroll identified 79 departures from naval aviation procedure, technical mistakes, and continuity errors in a 2019 article for Military.com.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Journalist and former F-14 RIO Ward Carroll considered the movie iconic and culturally relevant,",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "houston-preview",
+      "start_ms": 5192272,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "We have a crisis situation.",
+        "cue_start_ms": 5192272,
+        "near": [
+          {
+            "text": "I hate to break up the party before it really gets out of hand,",
+            "cue_start_ms": 5185098
+          },
+          {
+            "text": "but there is work to be done.",
+            "cue_start_ms": 5188101
+          },
+          {
+            "text": "Some of you have to depart immediately.",
+            "cue_start_ms": 5189519
+          },
+          {
+            "text": "Ice, Slider.",
+            "cue_start_ms": 5194732
+          }
+        ]
+      },
+      "text": "Test screenings were nervous. A Houston preview came right after the Challenger disaster and the audience sat in silence, which the producers feared meant a flop.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Entertainment Tonight: 'Top Gun' 30 Years Later: Jerry Bruckheimer Talks Surprise Success and Disastrous Test Screening (2016)",
+          "url": "https://www.etonline.com/features/188695_jerry_bruckheimer_looks_back_on_top_gun_30_years_later",
+          "quote": "We had a preview in Houston [Texas]. Unfortunately, it was right after the [Challenger] shuttle disaster, and so the audience was dead. There was not a peep or sound.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "five-dollar-fine",
+      "start_ms": 6136673,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "I thought of being an instructor, sir.",
+        "cue_start_ms": 6136673,
+        "near": [
+          {
+            "text": "They gave you your choice of duty, son.",
+            "cue_start_ms": 6129792
+          },
+          {
+            "text": "Anything, anywhere. Do you believe that shit?",
+            "cue_start_ms": 6131251
+          },
+          {
+            "text": "Where do you think you wanna go?",
+            "cue_start_ms": 6133754
+          },
+          {
+            "text": "Top Gun?",
+            "cue_start_ms": 6140135
+          }
+        ]
+      },
+      "text": "At the real Top Gun, quoting the movie gets you an instant $5 fine, since it clashes with the school's professional atmosphere.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: United States Navy Strike Fighter Tactics Instructor program",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373317367",
+          "quote": "Quoting Top Gun while at the school incurs an immediate $5 fine, as it is seen as conflicting with the institute's atmosphere of professionalism.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

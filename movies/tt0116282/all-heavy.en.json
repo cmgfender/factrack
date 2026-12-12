@@ -1,0 +1,2039 @@
+{
+  "format": "factrack/0.2",
+  "title": "Fargo",
+  "ids": {
+    "imdb": "tt0116282"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5658948,
+    "release": "Fargo.1996.REMASTERED.1080p.BluRay.x264.AAC5.1-[YTS.MX].eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "true-story-card",
+      "start_ms": 224019,
+      "duration_ms": 12000,
+      "anchor": {
+        "text": "I'm Jerry Lundegaard.",
+        "cue_start_ms": 224019,
+        "near": [
+          {
+            "text": "You're Jerry Lundegaard?",
+            "cue_start_ms": 227064
+          },
+          {
+            "text": "Shep Proudfoot said...",
+            "cue_start_ms": 229733
+          }
+        ]
+      },
+      "text": "The opening card says this is a true story set in Minnesota in 1987, told exactly as it happened. The end credits still carry the standard 'no similarity to actual persons' disclaimer.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "As the prologue explains, “This is a true story. The events depicted in this film took place in Minnesota in 1987. At the request of the survivors, the names have been changed. Out of respect for the dead, the rest has been told exactly as it occurred.” Except there’s also the usual disclaimer: “No similarity to actual persons, living or dead, is intended or should be inferred.”",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "king-of-clubs",
+      "start_ms": 257970,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "So, we all set on this thing, then?",
+        "cue_start_ms": 257970,
+        "near": [
+          {
+            "text": "This is my associate, Gaear Grimsrud.",
+            "cue_start_ms": 254174
+          },
+          {
+            "text": "Yeah. How you doing?",
+            "cue_start_ms": 256468
+          },
+          {
+            "text": "Sure, Jerry. We're all set. Why wouldn't we be?",
+            "cue_start_ms": 260514
+          },
+          {
+            "text": "Yeah, no, I'm sure you are.",
+            "cue_start_ms": 262391
+          }
+        ]
+      },
+      "text": "This bar was the King of Clubs, a pool hall on Central Avenue in northeast Minneapolis. It was torn down in 2003 and replaced with low-income housing.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "Jerry's initial meeting with Carl and Gaear was shot at a pool hall and bar called the King of Clubs on Central Avenue in northeast Minneapolis. It was demolished in 2003 and replaced by low-income housing.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "macy-tough-walk",
+      "start_ms": 281243,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Yeah, but the deal was the car first,",
+        "cue_start_ms": 281243,
+        "near": [
+          {
+            "text": "No, that's not it, Jerry.",
+            "cue_start_ms": 276280
+          },
+          {
+            "text": "The new vehicle plus $40,000.",
+            "cue_start_ms": 278782
+          },
+          {
+            "text": "then the 40,000, like as if it was the ransom.",
+            "cue_start_ms": 283912
+          },
+          {
+            "text": "I thought Shep told you.",
+            "cue_start_ms": 287291
+          }
+        ]
+      },
+      "text": "Macy first walked in as if he had a gun on his hip, to look tough for the hired thugs. Ethan burst out laughing and told him not to do that.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "BFI: \"I love playing the rascal\": William H. Macy looks back at Fargo (2021)",
+          "url": "https://www.bfi.org.uk/interviews/fargo-william-h-macy-coen-brothers",
+          "quote": "And I walked in in such a way that they wouldn’t mess with me. I straightened my back. I took longer strides, and I walked in as if I had a gun strapped to my hip. I walked in like the baddest ass, looking around. And Ethan erupted laughing.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "true-story-shifts",
+      "start_ms": 332169,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "It's like robbing Peter to pay Paul.",
+        "cue_start_ms": 332169,
+        "near": [
+          {
+            "text": "you pay the ransom, what, 80,000 bucks?",
+            "cue_start_ms": 325662
+          },
+          {
+            "text": "I mean, you give us half the ransom, 40,000, you keep half.",
+            "cue_start_ms": 328207
+          },
+          {
+            "text": "It doesn't make any sense.",
+            "cue_start_ms": 333745
+          },
+          {
+            "text": "Okay, see, it's not me paying the ransom.",
+            "cue_start_ms": 334938
+          }
+        ]
+      },
+      "text": "Joel Coen's account keeps shifting. In 1996 he told a reporter the real murders didn't even happen in Minnesota; after 2015 he called the story completely made up.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "In 1996, Joel Coen told a reporter that—contrary to the opening graphic—the actual murders were not committed in Minnesota.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "After Thompson's death in 2015, Joel Coen changed the explanation again: \"[The story was] completely made up. Or, as we like to say, the only thing true about it is that it's a story.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stormare-blond",
+      "start_ms": 365994,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Okay, so there's that. And even if they did, I wouldn't get it,",
+        "cue_start_ms": 365994,
+        "near": [
+          {
+            "text": "It's all part of this...",
+            "cue_start_ms": 360197
+          },
+          {
+            "text": "They don't know I need it, see?",
+            "cue_start_ms": 364201
+          },
+          {
+            "text": "so there's that on top, then.",
+            "cue_start_ms": 369289
+          },
+          {
+            "text": "See, these are personal matters.",
+            "cue_start_ms": 370874
+          }
+        ]
+      },
+      "text": "The directors had Stormare dye his hair and beard platinum blond. They laughed that he looked like Kenny Rogers on methamphetamine, and he kept only the hair.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "MPR News: 'Fargo' 30 years later: How the Coen Brothers film put Minnesota on the map (2026)",
+          "url": "https://www.mprnews.org/story/2026/04/14/fargo-movie-30th-anniversary-coen-brothers-legacy",
+          "quote": "So they dyed my hair and my beard blonde, platinum blonde. And I met them in Soho, and they started laughing and said, ‘You look like Kenny Rogers on methamphetamine.’",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "MPR News: 'Fargo' 30 years later: How the Coen Brothers film put Minnesota on the map (2026)",
+          "url": "https://www.mprnews.org/story/2026/04/14/fargo-movie-30th-anniversary-coen-brothers-legacy",
+          "quote": "Stormare complained that his look was causing too many people to stop and stare at him, and he asked to ditch either the beard or the hairstyle.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-shot-in-fargo",
+      "start_ms": 401071,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "How was Fargo?",
+        "cue_start_ms": 401071,
+        "near": [
+          {
+            "text": "Fuck it. Let's take a look at that Cierra.",
+            "cue_start_ms": 386223
+          },
+          {
+            "text": "Hi, hon! Welcome back!",
+            "cue_start_ms": 398443
+          },
+          {
+            "text": "Yeah, real good.",
+            "cue_start_ms": 402656
+          },
+          {
+            "text": "Dad's here.",
+            "cue_start_ms": 404575
+          }
+        ]
+      },
+      "text": "Despite the title, not a frame was shot in Fargo. The city's visitors bureau still shows original scripts and props, wood chipper included.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "While none of Fargo was filmed in Fargo, the Fargo-Moorhead Convention & Visitors Bureau exhibits original script copies and several props used in the film, including the wood chipper prop.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "parking-lot-plan",
+      "start_ms": 487574,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "I mean a parking lot.",
+        "cue_start_ms": 487574,
+        "near": [
+          {
+            "text": "It's a heck of a lot. What did you say you were gonna put there?",
+            "cue_start_ms": 481652
+          },
+          {
+            "text": "A lot. It's a... I know it's a lot.",
+            "cue_start_ms": 484655
+          },
+          {
+            "text": "Well, 750,000 is a lot.",
+            "cue_start_ms": 488825
+          },
+          {
+            "text": "Yeah, well, it's a chunk, but...",
+            "cue_start_ms": 492537
+          }
+        ]
+      },
+      "text": "Macy defends Jerry: he calls the parking-structure idea a good plan and thinks it didn't need to go wrong.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "BFI: \"I love playing the rascal\": William H. Macy looks back at Fargo (2021)",
+          "url": "https://www.bfi.org.uk/interviews/fargo-william-h-macy-coen-brothers",
+          "quote": "Jerry came up with this magnificent idea for a parking structure that was going to make somebody a lot of money, and his father-in-law, yet again, is just going to steal it from him. I think it was a good plan. It went wrong, but it didn’t need to go wrong.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "trucoat",
+      "start_ms": 585839,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "I sat right here and said I didn't want any TruCoat.",
+        "cue_start_ms": 585839,
+        "near": [
+          {
+            "text": "We sat right here in this room",
+            "cue_start_ms": 581710
+          },
+          {
+            "text": "and went over this and over this.",
+            "cue_start_ms": 583170
+          },
+          {
+            "text": "You don't get it, you get oxidation problems.",
+            "cue_start_ms": 590927
+          },
+          {
+            "text": "It'll cost you a heck of a lot more than $500.",
+            "cue_start_ms": 593013
+          }
+        ]
+      },
+      "text": "Ethan says the TruCoat argument is almost word for word what happened when he bought a car a few years earlier.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "Ethan: This scene revolves round the TruCoat Jerry is trying to sell. It is almost a verbatim transcript of my experience.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "Joel: Jerry is a car salesman – just like the real man – but a lot comes from Ethan’s experience buying a car five years ago.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "deakins-garage",
+      "start_ms": 818154,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Say, you know those two fellas",
+        "cue_start_ms": 818154,
+        "near": [
+          {
+            "text": "Yeah. Okay.",
+            "cue_start_ms": 800303
+          },
+          {
+            "text": "Say, Shep, how you doing there?",
+            "cue_start_ms": 816111
+          },
+          {
+            "text": "you put me in touch with up there in Fargo?",
+            "cue_start_ms": 820156
+          },
+          {
+            "text": "I put you in touch with Grimsrud.",
+            "cue_start_ms": 822008
+          }
+        ]
+      },
+      "text": "For this garage scene the cinematographer swapped every fluorescent tube for daylight tubes and put a warm 200-watt cage light under the car.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Fargo: Cold-Blooded Scheming (1996)",
+          "url": "https://theasc.com/articles/fargo-cold-blooded-scheming",
+          "quote": "Because the location was a working car lot, I also changed all of the fluorescent tubes to daylight tubes. I used a practical cage light with a 200-watt bulb on a dimmer that I put under the car the guy was working on.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stormare-eastwood",
+      "start_ms": 908203,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Would it kill you to say something?",
+        "cue_start_ms": 908203,
+        "near": [
+          {
+            "text": "or John Hancock building, whatever.",
+            "cue_start_ms": 899110
+          },
+          {
+            "text": "You ever been to Minneapolis?",
+            "cue_start_ms": 901821
+          },
+          {
+            "text": "I did.",
+            "cue_start_ms": 911289
+          },
+          {
+            "text": "\"No.\" That's the first thing you've said in the last four hours.",
+            "cue_start_ms": 912916
+          }
+        ]
+      },
+      "text": "Stormare says Grimsrud's silence was modeled on Clint Eastwood in films like Dirty Harry, a man who knew silence says more than words.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "MPR News: 'Fargo' 30 years later: How the Coen Brothers film put Minnesota on the map (2026)",
+          "url": "https://www.mprnews.org/story/2026/04/14/fargo-movie-30th-anniversary-coen-brothers-legacy",
+          "quote": "To perform Grimsrud, Stormare said he channeled Clint Eastwood’s performances from movies like “Dirty Harry” and \"The Good, the Bad and the Ugly.\"",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "MPR News: 'Fargo' 30 years later: How the Coen Brothers film put Minnesota on the map (2026)",
+          "url": "https://www.mprnews.org/story/2026/04/14/fargo-movie-30th-anniversary-coen-brothers-legacy",
+          "quote": "He was a groundbreaking trendsetter, for me, who knew that silence speaks louder than words,” Stormare said.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gmac-fax",
+      "start_ms": 1023818,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "Why don't I just fax you over a copy?",
+        "cue_start_ms": 1023818,
+        "near": [
+          {
+            "text": "but I can't read the serial numbers here, so if you could read me...",
+            "cue_start_ms": 1015435
+          },
+          {
+            "text": "Yeah, but... See...",
+            "cue_start_ms": 1018897
+          },
+          {
+            "text": "I don't have them in front of me.",
+            "cue_start_ms": 1022442
+          },
+          {
+            "text": "That's what I have, and I can't read the darn thing.",
+            "cue_start_ms": 1027030
+          }
+        ]
+      },
+      "text": "Ebert pointed out how badly this fraud is covered: faxes with smudged numbers, and GM isn't fooled.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "RogerEbert.com: Fargo review (1996)",
+          "url": "https://www.rogerebert.com/reviews/fargo-1996",
+          "quote": "He’s being pestered with persistent calls from General Motors, inquiring about the illegible serial number on the paperwork for the same missing tan Ciera. He tries sending faxes in which the number is smudged. GM isn’t fooled.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "finders-fee",
+      "start_ms": 1241536,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "What kind of finder's fee were you looking for?",
+        "cue_start_ms": 1241536,
+        "near": [
+          {
+            "text": "Congratulations, Jer.",
+            "cue_start_ms": 1238241
+          },
+          {
+            "text": "Yeah, thanks, Stan. Well, it's a pretty...",
+            "cue_start_ms": 1239575
+          },
+          {
+            "text": "The financials are pretty thorough,",
+            "cue_start_ms": 1246916
+          },
+          {
+            "text": "so the only thing we don't know is your fee.",
+            "cue_start_ms": 1249335
+          }
+        ]
+      },
+      "text": "Joel and Ethan first pictured Jerry as rotund and bald. Casting Bill went the other way: neat and put together, but tight and repressed.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "We imagined him a sloven, uncomfortable in his body, a little overweight. Casting Bill we went in the other direction. He is very put together, but tight and repressed.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "BFI: \"I love playing the rascal\": William H. Macy looks back at Fargo (2021)",
+          "url": "https://www.bfi.org.uk/interviews/fargo-william-h-macy-coen-brothers",
+          "quote": "I’m pretty sure Joel and Ethan envisioned Jerry as being a different looking guy. The first script, which I no longer have, described him as being rotund, fat, bald.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "macy-audition",
+      "start_ms": 1294547,
+      "duration_ms": 11700,
+      "anchor": {
+        "text": "If I wanted bank interest on 750,000,",
+        "cue_start_ms": 1294547,
+        "near": [
+          {
+            "text": "I'd pay you back the principal and interest.",
+            "cue_start_ms": 1287582
+          },
+          {
+            "text": "Heck, I'd go one over prime?",
+            "cue_start_ms": 1290293
+          },
+          {
+            "text": "I'd go to Midwest Federal, talk to old Bill Diehl.",
+            "cue_start_ms": 1296674
+          },
+          {
+            "text": "He's at North Star. He's at...",
+            "cue_start_ms": 1299761
+          }
+        ]
+      },
+      "text": "Macy first read for a smaller part. After being asked to read Jerry, he flew to New York, crashed their casting session and joked he'd shoot Ethan's dog if he didn't get the role.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "BFI: \"I love playing the rascal\": William H. Macy looks back at Fargo (2021)",
+          "url": "https://www.bfi.org.uk/interviews/fargo-william-h-macy-coen-brothers",
+          "quote": "I found out they were going to New York and holding a casting session there. So I got my Lutheran ass on an aeroplane and crashed the audition. I said: “I want to audition again.” Then I made the joke to Ethan, which was: “I’ll shoot your dog if you don’t give me this role.”",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "The Coens initially considered William H. Macy for a smaller role, but they were so impressed by his reading that they asked him to read for the role of Jerry.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ice-scraper",
+      "start_ms": 1342678,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "I assume, if you're not interested,",
+        "cue_start_ms": 1342678,
+        "near": [
+          {
+            "text": "Well, look. I don't want to cut you out of the loop,",
+            "cue_start_ms": 1337507
+          },
+          {
+            "text": "but this here's a good deal.",
+            "cue_start_ms": 1340092
+          },
+          {
+            "text": "you won't mind if we move on it independently.",
+            "cue_start_ms": 1344972
+          }
+        ]
+      },
+      "text": "In the windshield-scraping scene coming up, the Coen brothers told Macy to cut loose. He says he broke two or three ice scrapers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "MPR News: 'We Don't Talk Like That': Reflecting on 'Fargo' 20 years later (2016)",
+          "url": "https://www.mprnews.org/story/2016/08/19/fargo-we-dont-talk-like-that-doc",
+          "quote": "For that famous scene, Macy recalls in the documentary, the Coen brothers told him to really cut loose.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "MPR News: 'We Don't Talk Like That': Reflecting on 'Fargo' 20 years later (2016)",
+          "url": "https://www.mprnews.org/story/2016/08/19/fargo-we-dont-talk-like-that-doc",
+          "quote": "\"I think I ended up breaking two or three ice scrapers,\" Macy laughed.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rehearsed-call",
+      "start_ms": 1508844,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "It's something... Jeez. It's terrible.",
+        "cue_start_ms": 1508844,
+        "near": [
+          {
+            "text": "Wade, it's Jerry. I... We gotta talk.",
+            "cue_start_ms": 1506133
+          },
+          {
+            "text": "Yeah, Wade Gustafson, please.",
+            "cue_start_ms": 1522108
+          }
+        ]
+      },
+      "text": "Macy's idea: Jerry practices his panicked call before dialing. He doesn't think the rehearsal was in the script, but it made it into the film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "BFI: \"I love playing the rascal\": William H. Macy looks back at Fargo (2021)",
+          "url": "https://www.bfi.org.uk/interviews/fargo-william-h-macy-coen-brothers",
+          "quote": "It was my gag to practice the phone call before I called Wade. If memory serves, I just said, “I got an idea,” and that’s what I did. And it made it into the film. I don’t think that was scripted.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "night-road",
+      "start_ms": 1564984,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Jesus, that's more than I've heard you say all week.",
+        "cue_start_ms": 1564984,
+        "near": [
+          {
+            "text": "or I'll throw you back into the trunk, you know.",
+            "cue_start_ms": 1562273
+          },
+          {
+            "text": "The tags.",
+            "cue_start_ms": 1580207
+          },
+          {
+            "text": "All right, it's just the tags.",
+            "cue_start_ms": 1587048
+          }
+        ]
+      },
+      "text": "No moonlight effect for the night drive: Deakins lit it only with 12-volt lamps on the car's bumper, as if from the headlights, so the road is pure black.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Fargo: Cold-Blooded Scheming (1996)",
+          "url": "https://theasc.com/articles/fargo-cold-blooded-scheming",
+          "quote": "We decided not to do anything like an ambient moonlight effect; we lit the nighttime chase with 12-volt rigs attached to the bumper of the car, as though the shots were lit by washes off the headlights.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "trooper-cast",
+      "start_ms": 1683352,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Can I see your license and registration, please?",
+        "cue_start_ms": 1683352,
+        "near": [
+          {
+            "text": "You're required to display temporary tags,",
+            "cue_start_ms": 1677012
+          },
+          {
+            "text": "either in the plate area or taped to the inside of the back window.",
+            "cue_start_ms": 1679515
+          },
+          {
+            "text": "Yeah, I was gonna tape up those... The tag.",
+            "cue_start_ms": 1690109
+          },
+          {
+            "text": "You know, to be in full compliance, but it must have...",
+            "cue_start_ms": 1693529
+          }
+        ]
+      },
+      "text": "The trooper is James Gaulke. The witnesses about to drive past include J. Todd Anderson, the film's own storyboard artist.",
+      "category": "cast",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "James Gaulke as the Minnesota State Trooper Gaear kills, J. Todd Anderson (the film's storyboard artist) and Michelle Suzanne LeDoux as the witnesses Gaear kills",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oh-daddy",
+      "start_ms": 1788958,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "You are smooth, smooth, you know?",
+        "cue_start_ms": 1788958,
+        "near": [
+          {
+            "text": "You'll take care of it.",
+            "cue_start_ms": 1782785
+          },
+          {
+            "text": "Oh, daddy.",
+            "cue_start_ms": 1793128
+          },
+          {
+            "text": "Just clear him off the road.",
+            "cue_start_ms": 1796799
+          }
+        ]
+      },
+      "text": "Macy praised how this is played: no quip, just Buscemi's stunned face. He calls the film's violence banal and horrifying, the way it should be.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "BFI: \"I love playing the rascal\": William H. Macy looks back at Fargo (2021)",
+          "url": "https://www.bfi.org.uk/interviews/fargo-william-h-macy-coen-brothers",
+          "quote": "A good example is when Peter Stormare grabs the poor cop and shoots him point blank, and Buscemi’s sitting there going, “Oh mama”, because he can’t even talk.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "BFI: \"I love playing the rascal\": William H. Macy looks back at Fargo (2021)",
+          "url": "https://www.bfi.org.uk/interviews/fargo-william-h-macy-coen-brothers",
+          "quote": "It’s not quippy, jokey violence. It’s banal and it’s horrifying.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "marge-late",
+      "start_ms": 2039666,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Hi. It's Marge.",
+        "cue_start_ms": 2039666,
+        "near": [
+          {
+            "text": "Oh, my. Where?",
+            "cue_start_ms": 2043086
+          }
+        ]
+      },
+      "text": "Our first look at Chief Marge Gunderson comes a third of the way in. Ebert says this is where the film finds its center.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "RogerEbert.com: Great Movie: Fargo",
+          "url": "https://www.rogerebert.com/reviews/great-movie-fargo-1996",
+          "quote": "Our first shot of Chief Marge Gunderson (Frances McDormand) comes deep into the film.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "RogerEbert.com: Great Movie: Fargo",
+          "url": "https://www.rogerebert.com/reviews/great-movie-fargo-1996",
+          "quote": "but when things go wrong and Marge and her husband, Norm (John Carroll Lynch), are introduced, the movie finds its center.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mcdormand-prep",
+      "start_ms": 2101103,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "Thanks, hon. Time to shove off.",
+        "cue_start_ms": 2101103,
+        "near": [
+          {
+            "text": "You gotta eat a breakfast.",
+            "cue_start_ms": 2084419
+          },
+          {
+            "text": "Love you, Margie.",
+            "cue_start_ms": 2103939
+          },
+          {
+            "text": "Love you, hon.",
+            "cue_start_ms": 2105107
+          }
+        ]
+      },
+      "text": "To prepare, McDormand learned to fire a gun and spent days talking with a pregnant police officer. She may have based Marge partly on her sister, a prison chaplain.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "Frances McDormand learned how to use and fire a gun, spent days talking with a pregnant police officer and developed a backstory for her character along with John Carroll Lynch, who played her husband. She said she may have modeled Marge on her sister, a chaplain at a women's maximum-security prison.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-horizon",
+      "start_ms": 2175844,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Yeah, looks pretty bad.",
+        "cue_start_ms": 2175844,
+        "near": [
+          {
+            "text": "So what's the deal now?",
+            "cue_start_ms": 2173175
+          },
+          {
+            "text": "Gary says triple homicide?",
+            "cue_start_ms": 2174509
+          },
+          {
+            "text": "Two of them are over here.",
+            "cue_start_ms": 2177179
+          },
+          {
+            "text": "Where is everybody?",
+            "cue_start_ms": 2179222
+          }
+        ]
+      },
+      "text": "The brothers wanted no visible line between sky and snow: a blank void with a few graphic details. They shot on gray days and avoided blue skies.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "Joel: The key thing about the exteriors was that we couldn’t see the line between the sky and the snow. Up angles would be very similar to down angles: we wanted to have this void, blank, featureless look in which we put certain graphic details.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Fargo: Cold-Blooded Scheming (1996)",
+          "url": "https://theasc.com/articles/fargo-cold-blooded-scheming",
+          "quote": "It was very important for us to shoot on non-sunny days.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chasing-snow",
+      "start_ms": 2213674,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Where's the state trooper?",
+        "cue_start_ms": 2213674,
+        "near": [
+          {
+            "text": "It's in the head and the hand there.",
+            "cue_start_ms": 2205165
+          },
+          {
+            "text": "I guess that's a defensive wound.",
+            "cue_start_ms": 2209211
+          },
+          {
+            "text": "Back there a good piece, in the ditch next to his prowler.",
+            "cue_start_ms": 2216009
+          },
+          {
+            "text": "So we got a trooper pulls someone over.",
+            "cue_start_ms": 2221973
+          }
+        ]
+      },
+      "text": "That winter had too little snow around Minneapolis, so the crew moved to North Dakota to chase it. The director says the flatter, bleaker land made better exteriors.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "American Cinematographer: Fargo: Cold-Blooded Scheming (1996)",
+          "url": "https://theasc.com/articles/fargo-cold-blooded-scheming",
+          "quote": "we were unlucky in that there was very little snow in Minnesota while we were shooting there. We actually ended up moving to North Dakota for the end of the show — chasing the snow.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Fargo: Cold-Blooded Scheming (1996)",
+          "url": "https://theasc.com/articles/fargo-cold-blooded-scheming",
+          "quote": "On the other hand, the landscape up there is even flatter and more bleak than it is around Minneapolis.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "accent-character",
+      "start_ms": 2263056,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "It's just morning sickness.",
+        "cue_start_ms": 2263056,
+        "near": [
+          {
+            "text": "You okay, Margie?",
+            "cue_start_ms": 2257342
+          },
+          {
+            "text": "Yeah. I'm fine.",
+            "cue_start_ms": 2258927
+          },
+          {
+            "text": "Well, that passed.",
+            "cue_start_ms": 2267436
+          },
+          {
+            "text": "Yeah. Now I'm hungry again.",
+            "cue_start_ms": 2270355
+          }
+        ]
+      },
+      "text": "Dialect coach Liz Himelstein says the Coens stressed the accent in the script itself, so the dialect became almost another character.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "MPR News: 'We Don't Talk Like That': Reflecting on 'Fargo' 20 years later (2016)",
+          "url": "https://www.mprnews.org/story/2016/08/19/fargo-we-dont-talk-like-that-doc",
+          "quote": "The Coen brothers, who were raised in St. Louis Park, Minn., emphasized the accent in their original script, Himelstein said: \"That really allowed for the dialect to almost be another character.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lou-pilot",
+      "start_ms": 2356024,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "I'm not sure that I agree with you 100%",
+        "cue_start_ms": 2356024,
+        "near": [
+          {
+            "text": "before he could finish filling out the tag number.",
+            "cue_start_ms": 2346223
+          },
+          {
+            "text": "So, I got the State looking for a Cierra with a tag starting \"DLR.\"",
+            "cue_start_ms": 2349351
+          },
+          {
+            "text": "They don't got no match yet.",
+            "cue_start_ms": 2352938
+          },
+          {
+            "text": "on your police work there, Lou.",
+            "cue_start_ms": 2358193
+          }
+        ]
+      },
+      "text": "A 1997 TV pilot set in Brainerd starred Edie Falco as Marge, with Bruce Bohne back as Lou. Kathy Bates directed it; it never went to series.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "In 1997, a pilot was filmed for an intended television series based on the film. Set in Brainerd shortly after the events of the film, it starred Edie Falco as Marge Gunderson and Bruce Bohne reprising his role as Officer Lou. It was directed by Kathy Bates",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "skim",
+      "start_ms": 2411621,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "$1 million is a lot of damn money.",
+        "cue_start_ms": 2411621,
+        "near": [
+          {
+            "text": "where's my guarantee they're gonna let her go?",
+            "cue_start_ms": 2408702
+          },
+          {
+            "text": "Well, they...",
+            "cue_start_ms": 2410579
+          },
+          {
+            "text": "Yeah, but... There they are. They got my daughter.",
+            "cue_start_ms": 2413089
+          },
+          {
+            "text": "Think this thing through here, Wade.",
+            "cue_start_ms": 2415183
+          }
+        ]
+      },
+      "text": "Jerry's double fraud: the kidnappers think the ransom is $80,000, his father-in-law is told $1 million. If he doesn't deliver it himself, Jerry keeps $920,000.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "RogerEbert.com: Great Movie: Fargo",
+          "url": "https://www.rogerebert.com/reviews/great-movie-fargo-1996",
+          "quote": "he will tell the kidnappers they’re splitting an $80,000 ransom but tell his father-in-law the ransom is $1 million",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "RogerEbert.com: Great Movie: Fargo",
+          "url": "https://www.rogerebert.com/reviews/great-movie-fargo-1996",
+          "quote": "The father-in-law insists on personally delivering the ransom, which means Jerry can’t cut out the $920,000.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eating",
+      "start_ms": 2710253,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "What do we got here, Arby's?",
+        "cue_start_ms": 2710253,
+        "near": [
+          {
+            "text": "Thanks, hon.",
+            "cue_start_ms": 2704539
+          },
+          {
+            "text": "You bet. Thanks for lunch.",
+            "cue_start_ms": 2705874
+          },
+          {
+            "text": "Yeah. Looks pretty good.",
+            "cue_start_ms": 2708042
+          },
+          {
+            "text": "Found out the Hautmans are entering a painting this year.",
+            "cue_start_ms": 2717135
+          }
+        ]
+      },
+      "text": "Ethan says food mattered for Marge: she is always eating in her scenes with Norm. Joel adds that nothing gets in the way of lunch.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "Ethan: Food was particularly important for Marge. She is always eating in the scenes with Norm.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "She wants to catch the killer, but nothing gets in the way of lunch.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kokernot",
+      "start_ms": 2775568,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "So where you girls from?",
+        "cue_start_ms": 2775568,
+        "near": [
+          {
+            "text": "But I dropped out, though.",
+            "cue_start_ms": 2772298
+          },
+          {
+            "text": "Yeah. She dropped.",
+            "cue_start_ms": 2773466
+          },
+          {
+            "text": "Chaska. Le Sueur.",
+            "cue_start_ms": 2777111
+          },
+          {
+            "text": "But I went to high school in White Bear Lake.",
+            "cue_start_ms": 2779030
+          }
+        ]
+      },
+      "text": "One of these women, Larissa Kokernot, was also a dialect coach. She taught McDormand 'Minnesota nice' and its agreeable head-nodding.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "Another dialect coach, Larissa Kokernot (who also played one of the prostitutes), noted that the \"small-town, Minnesota accent is close to the sound of the Nords and the Swedes\", which is \"where the musicality comes from\". She taught McDormand \"Minnesota nice\" and the characteristic head-nodding to show agreement.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cabin",
+      "start_ms": 2853604,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "Been here for days.",
+        "cue_start_ms": 2853604,
+        "near": [
+          {
+            "text": "Jesus Christ.",
+            "cue_start_ms": 2847015
+          },
+          {
+            "text": "Fucking shitbox.",
+            "cue_start_ms": 2850560
+          },
+          {
+            "text": "Damn it. Nothing to do.",
+            "cue_start_ms": 2856691
+          },
+          {
+            "text": "Fucking TV doesn't even...",
+            "cue_start_ms": 2859861
+          }
+        ]
+      },
+      "text": "The 'Moose Lake' hideout stood on Square Lake near May, Minnesota. In 2002 the cabin was moved to Barnes, Wisconsin.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "The kidnappers' Moose Lake hideout stood on the shore of Square Lake, near May, Minnesota. The cabin was relocated to Barnes, Wisconsin, in 2002.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "carl-motormouth",
+      "start_ms": 3105189,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "We've incurred risk, Jerry.",
+        "cue_start_ms": 3105189,
+        "near": [
+          {
+            "text": "We now want the entire 80,000.",
+            "cue_start_ms": 3100309
+          },
+          {
+            "text": "For Christ's sake here.",
+            "cue_start_ms": 3101936
+          },
+          {
+            "text": "I'm coming into town tomorrow.",
+            "cue_start_ms": 3106524
+          },
+          {
+            "text": "You have the money ready.",
+            "cue_start_ms": 3107775
+          }
+        ]
+      },
+      "text": "This was Steve's fourth film with the brothers, after only small parts. They first hired him because he could talk incredibly fast, and Carl has the most lines.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "This is the fourth movie that we have done with Steve – unfortunately we have always just had little parts for him in the past.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "We first cast him in Miller’s Crossing because we were looking for someone who could talk incredibly fast. Carl’s part is the most verbal in Fargo",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "edina-station",
+      "start_ms": 3224684,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "Calls made from the lobby pay phone at the Blue Ox.",
+        "cue_start_ms": 3224684,
+        "near": [
+          {
+            "text": "What you got there?",
+            "cue_start_ms": 3220763
+          },
+          {
+            "text": "The numbers you asked for.",
+            "cue_start_ms": 3222181
+          },
+          {
+            "text": "Two to Minneapolis that night.",
+            "cue_start_ms": 3227436
+          },
+          {
+            "text": "First one's a trucking company",
+            "cue_start_ms": 3229563
+          }
+        ]
+      },
+      "text": "The police headquarters interiors were shot in the Edina police station, which has since been completely rebuilt.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "The Edina police station where the interior police headquarters scenes were filmed is still in operation but has been completely rebuilt.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "radisson-buffet",
+      "start_ms": 3369245,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "a good place for lunch in the downtown area?",
+        "cue_start_ms": 3369245,
+        "near": [
+          {
+            "text": "Yeah. Well, thanks a bunch.",
+            "cue_start_ms": 3365157
+          },
+          {
+            "text": "Say, say, would you happen to know",
+            "cue_start_ms": 3366367
+          },
+          {
+            "text": "The Radisson.",
+            "cue_start_ms": 3372998
+          },
+          {
+            "text": "Oh, yeah? Is it reasonable?",
+            "cue_start_ms": 3375501
+          }
+        ]
+      },
+      "text": "Ebert loved that the big-city investigation pauses so Marge can find a good buffet. She is steered to the one at the Radisson.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "RogerEbert.com: Great Movie: Fargo",
+          "url": "https://www.rogerebert.com/reviews/great-movie-fargo-1996",
+          "quote": "Venturing to the big city on her investigation, she asks a friend for a tip on a good place to eat, and is steered to the buffet at the Radisson.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "on-location",
+      "start_ms": 3533617,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Well, Mr. Proudfoot, this call came in past 3:00 in the morning.",
+        "cue_start_ms": 3533617,
+        "near": [
+          {
+            "text": "Anyone else residing there?",
+            "cue_start_ms": 3530364
+          },
+          {
+            "text": "It's just hard for me to believe you don't remember anyone calling.",
+            "cue_start_ms": 3537705
+          },
+          {
+            "text": "Now, I know you've had some problems.",
+            "cue_start_ms": 3542334
+          },
+          {
+            "text": "Struggling with the narcotics,",
+            "cue_start_ms": 3544712
+          }
+        ]
+      },
+      "text": "Except for a couple of small bathroom sets, the whole film was shot in real locations, mostly lit by window light.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Fargo: Cold-Blooded Scheming (1996)",
+          "url": "https://theasc.com/articles/fargo-cold-blooded-scheming",
+          "quote": "The last movie we did with Roger was shot entirely on stage, and this movie was entirely real locations with the exception of two small bathroom sets,” explains Joel. “Most of the interiors, which were mainly small bedrooms, houses, and offices as opposed to big spaces, were lit by window-light during the day.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dealership",
+      "start_ms": 3606774,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "And I was just wondering if you'd had any new vehicles",
+        "cue_start_ms": 3606774,
+        "near": [
+          {
+            "text": "My father-in-law, he's the owner.",
+            "cue_start_ms": 3599491
+          },
+          {
+            "text": "investigating some malfeasance.",
+            "cue_start_ms": 3604938
+          },
+          {
+            "text": "stolen off the lot in the past couple of weeks.",
+            "cue_start_ms": 3609318
+          },
+          {
+            "text": "Specifically a tan Cutlass Cierra.",
+            "cue_start_ms": 3613614
+          }
+        ]
+      },
+      "text": "The dealership was Wally McCarthy Oldsmobile in Richfield. Best Buy's national headquarters now stands on the site.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "Wade's car dealership was filmed at Wally McCarthy Oldsmobile in Richfield, Minnesota, a southern suburb of Minneapolis, a site now occupied by Best Buy's national corporate headquarters.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "paul-bunyan",
+      "start_ms": 3636470,
+      "duration_ms": 11800,
+      "anchor": {
+        "text": "Yeah, you know, we got that big statue up there.",
+        "cue_start_ms": 3636470,
+        "near": [
+          {
+            "text": "So, you haven't had any vehicles go missing, then?",
+            "cue_start_ms": 3642101
+          },
+          {
+            "text": "Nope. No, ma'am.",
+            "cue_start_ms": 3645813
+          },
+          {
+            "text": "Okey-dokey. Thanks a bunch.",
+            "cue_start_ms": 3648232
+          }
+        ]
+      },
+      "text": "The 24-foot Paul Bunyan statue was built for the film and later taken down. It stood near Bathgate, North Dakota, by the Canadian border, nowhere near the town it supposedly guards.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "The 24-foot Paul Bunyan statue was built for the film (and subsequently dismantled) on Pembina County Highway 1, four miles west of Bathgate, North Dakota, near the Canadian border.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mike-mirror",
+      "start_ms": 3748081,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "You're living in Edina, then?",
+        "cue_start_ms": 3748081,
+        "near": [
+          {
+            "text": "Yeah. You know, it's the Radisson, so it's pretty good.",
+            "cue_start_ms": 3737112
+          },
+          {
+            "text": "Yeah, yeah, yeah. A couple of years now.",
+            "cue_start_ms": 3749583
+          },
+          {
+            "text": "It's actually Eden Prairie.",
+            "cue_start_ms": 3751752
+          },
+          {
+            "text": "That school district.",
+            "cue_start_ms": 3753587
+          }
+        ]
+      },
+      "text": "Many viewers find the Mike Yanagita thread baffling. Ebert argued Mike works as a mirror of Jerry: another lonely man hiding desperation behind lies.",
+      "category": "reception",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "RogerEbert.com: Great Movie: Fargo",
+          "url": "https://www.rogerebert.com/reviews/great-movie-fargo-1996",
+          "quote": "There is a scene many viewers find inexplicable.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "RogerEbert.com: Great Movie: Fargo",
+          "url": "https://www.rogerebert.com/reviews/great-movie-fargo-1996",
+          "quote": "I think Mike works as a mirror of Jerry, and that the dinner scene acts as the link between Marge’s first and second interviews with him.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "feliciano",
+      "start_ms": 3976393,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "You been to the Celebrity Room before?",
+        "cue_start_ms": 3976393,
+        "near": [
+          {
+            "text": "What do you do?",
+            "cue_start_ms": 3968635
+          },
+          {
+            "text": "With other clients?",
+            "cue_start_ms": 3977978
+          },
+          {
+            "text": "It's nice.",
+            "cue_start_ms": 3981982
+          }
+        ]
+      },
+      "text": "José Feliciano plays himself. He really did play the Carlton Celebrity Room, but it had been closed for nearly ten years, so this was shot at the Chanhassen Dinner Theatre.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "The Carlton Celebrity Room was an actual venue in Bloomington, Minnesota, and José Feliciano did once appear there, but it had been closed for almost ten years when filming began. The Feliciano scene was shot at the Chanhassen Dinner Theatre in Chanhassen, near Minneapolis.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "Singer José Feliciano has a cameo appearance as himself.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "garage-smokestack",
+      "start_ms": 4091258,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "I want you to put this money in the Dayton Radisson parking ramp, top level,",
+        "cue_start_ms": 4091258,
+        "near": [
+          {
+            "text": "Yeah, I got the money, but...",
+            "cue_start_ms": 4087937
+          },
+          {
+            "text": "Don't you fucking but me, Jerry.",
+            "cue_start_ms": 4089464
+          },
+          {
+            "text": "30 minutes, Jerry, we wrap this thing up.",
+            "cue_start_ms": 4094302
+          },
+          {
+            "text": "Okay. But...",
+            "cue_start_ms": 4096029
+          }
+        ]
+      },
+      "text": "The rooftop drop was chosen for a smokestack belching on a nearby building. There was no snow, so effects crews snowed the whole area.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Fargo: Cold-Blooded Scheming (1996)",
+          "url": "https://theasc.com/articles/fargo-cold-blooded-scheming",
+          "quote": "We chose that location because there was a smokestack belching away on the roof of a nearby building, and we wanted to use that as a background for part of the scene. The special effects people had to snow that entire area because there was no snow.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "attendant-booth",
+      "start_ms": 4313104,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Open the fucking gate!",
+        "cue_start_ms": 4313104,
+        "near": [
+          {
+            "text": "May I have your ticket, please?",
+            "cue_start_ms": 4310935
+          }
+        ]
+      },
+      "text": "The garage exit was filmed at downtown Minneapolis's Centre Village parking ramp.",
+      "category": "location",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "CBS Minnesota (WCCO): 'Fargo' Cast Members Reflect As Iconic Minnesota Movie Turns 25 (2021)",
+          "url": "https://www.cbsnews.com/minnesota/news/fargo-cast-members-reflect-as-iconic-minnesota-movie-turns-25-how-could-you-ever-be-in-a-better-film/",
+          "quote": "An attendant in the movie is killed in a booth at the Centre Village parking ramp in downtown Minneapolis.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mohra-hallock",
+      "start_ms": 4455246,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "So I'm tending bar down there at Ecklund and Swedlin's last Tuesday,",
+        "cue_start_ms": 4455246,
+        "near": [
+          {
+            "text": "Officer Olson.",
+            "cue_start_ms": 4450366
+          },
+          {
+            "text": "Yeah. Righto.",
+            "cue_start_ms": 4451618
+          },
+          {
+            "text": "and this little guy's drinking,",
+            "cue_start_ms": 4458499
+          },
+          {
+            "text": "and he says: \"Where can a guy find some action?",
+            "cue_start_ms": 4460293
+          }
+        ]
+      },
+      "text": "Mr. Mohra is Bain Boehlke. His house is in Hallock, in northwest Minnesota.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "Bain Boehlke as Mr. Mohra",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "the house where Mr. Mohra describes the \"funny looking little guy\" to police is in Hallock, in northwest Minnesota.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "buried-money",
+      "start_ms": 4543251,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Oh, yeah. Got a front coming in.",
+        "cue_start_ms": 4543251,
+        "near": [
+          {
+            "text": "but thanks for calling her in.",
+            "cue_start_ms": 4537996
+          },
+          {
+            "text": "Looks like she's gonna turn cold tomorrow.",
+            "cue_start_ms": 4540581
+          },
+          {
+            "text": "Jesus Christ.",
+            "cue_start_ms": 4567275
+          }
+        ]
+      },
+      "text": "Soon Steve's character buries the ransom in the snow, and it is never recovered. Ethan says real life is like that: things of big concern just fall by the wayside.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "Ethan: Here Steve is burying the ransom-money which is never recovered.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Sight and Sound (BFI): The Coen brothers on Fargo (1996)",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/joel-ethan-coen-brothers-fargo-1996",
+          "quote": "And in real life things happen, objects of big dramatic concern just fall by the wayside.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kumiko",
+      "start_ms": 4567275,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Jesus Christ.",
+        "cue_start_ms": 4567275,
+        "near": [
+          {
+            "text": "Looks like she's gonna turn cold tomorrow.",
+            "cue_start_ms": 4540581
+          },
+          {
+            "text": "Oh, yeah. Got a front coming in.",
+            "cue_start_ms": 4543251
+          }
+        ]
+      },
+      "text": "The buried cash inspired Kumiko, the Treasure Hunter (2014), built on an urban legend about Takako Konishi, a woman said to have gone searching for it.",
+      "category": "reference",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Kumiko, the Treasure Hunter",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1341620086",
+          "quote": "The story is based on the urban legend surrounding Takako Konishi, and her search of the fictional ransom money seen buried in the snow from the 1996 film Fargo.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Kumiko, the Treasure Hunter",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1341620086",
+          "quote": "Kumiko, the Treasure Hunter is a 2014 American drama film co-written and directed by David Zellner.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tv-money",
+      "start_ms": 4739363,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Mike's had psychiatric problems.",
+        "cue_start_ms": 4739363,
+        "near": [
+          {
+            "text": "He didn't...",
+            "cue_start_ms": 4734483
+          },
+          {
+            "text": "He never... No! No, they never married.",
+            "cue_start_ms": 4736485
+          },
+          {
+            "text": "Oh, my.",
+            "cue_start_ms": 4741908
+          },
+          {
+            "text": "Yeah, he's been struggling.",
+            "cue_start_ms": 4743409
+          }
+        ]
+      },
+      "text": "The FX series Fargo, from 2014, shares this film's world. Its first season brings Carl's buried ransom back in a short subplot.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "Existing in the same fictional continuity as the film, each season features a different story, cast, and timespan. The episode \"Eating the Blame\" from the first season reintroduced the buried ransom money for a minor three-episode subplot.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "A follow-up TV series inspired by the film, with the Coens as executive producers, debuted on FX in April 2014.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "snippy-oscar",
+      "start_ms": 4889638,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Sir, you have no call to get snippy with me.",
+        "cue_start_ms": 4889638,
+        "near": [
+          {
+            "text": "I answered the darn...",
+            "cue_start_ms": 4881547
+          },
+          {
+            "text": "I'm just doing my job here.",
+            "cue_start_ms": 4892558
+          },
+          {
+            "text": "I'm not... I'm not arguing here.",
+            "cue_start_ms": 4897021
+          }
+        ]
+      },
+      "text": "McDormand won the Best Actress Oscar for this role, and the Coens won Best Original Screenplay.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "Fargo received seven Oscar nominations at the 69th Academy Awards, including Best Picture, Best Director, and Best Supporting Actor for Macy, winning two: Best Actress for McDormand and Best Original Screenplay for the Coens.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bruce-campbell",
+      "start_ms": 5014680,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "I told you it was over, and I thought I made myself very clear.",
+        "cue_start_ms": 5014680,
+        "near": [
+          {
+            "text": "All right.",
+            "cue_start_ms": 5006088
+          },
+          {
+            "text": "Yeah. Detective Sibert, please.",
+            "cue_start_ms": 5010593
+          },
+          {
+            "text": "You did. You made yourself perfectly clear.",
+            "cue_start_ms": 5017433
+          },
+          {
+            "text": "But something's come up.",
+            "cue_start_ms": 5020311
+          }
+        ]
+      },
+      "text": "The soap on the TV is old footage from Generations, a Michigan soap featuring Bruce Campbell in the mid-1980s. He's uncredited.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "Bruce Campbell has an uncredited appearance via footage from Generations, a Michigan-area soap opera he appeared on during the mid-1980s.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stormare-hamlet",
+      "start_ms": 5092550,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "How the fuck do you split a fucking car, you dummy?",
+        "cue_start_ms": 5092550,
+        "near": [
+          {
+            "text": "I'm taking the Cierra.",
+            "cue_start_ms": 5087336
+          },
+          {
+            "text": "We split that.",
+            "cue_start_ms": 5088921
+          },
+          {
+            "text": "With a fucking chain saw?",
+            "cue_start_ms": 5096095
+          },
+          {
+            "text": "One of us pays the other for half.",
+            "cue_start_ms": 5098347
+          }
+        ]
+      },
+      "text": "Before Fargo, Stormare was best known in Sweden for playing Hamlet for Ingmar Bergman in 1988.",
+      "category": "cast",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Peter Stormare",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384827076",
+          "quote": "He rose to prominence in Sweden for playing Hamlet for Ingmar Bergman in his 1988 production of the play, and in America for portraying Gaear Grimsrud in the film Fargo (1996).",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "RogerEbert.com: Great Movie: Fargo",
+          "url": "https://www.rogerebert.com/reviews/great-movie-fargo-1996",
+          "quote": "Everyone remembers the scene where Stormare (who once played Hamlet for Bergman) pushes his partner’s leg into the wood-chipper.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "helle-crafts",
+      "start_ms": 5200574,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "There's the car! There's the car!",
+        "cue_start_ms": 5200574,
+        "near": [
+          {
+            "text": "It's everywhere. They'll find them.",
+            "cue_start_ms": 5196320
+          },
+          {
+            "text": "Yeah, we got a lead on this...",
+            "cue_start_ms": 5199365
+          },
+          {
+            "text": "Whose car?",
+            "cue_start_ms": 5202034
+          },
+          {
+            "text": "My car! My car! Tan Cierra! Tan Cierra!",
+            "cue_start_ms": 5203118
+          }
+        ]
+      },
+      "text": "The special-edition DVD says the woodchipper ending drew on the 1986 murder of Helle Crafts in Connecticut, whose husband put her body through a woodchipper.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "The special edition DVD contains an account that Fargo was inspired by the 1986 murder of Helle Crafts, a Danish–American flight attendant from Connecticut at the hands of her husband, Richard, who disposed of her body through a wood chipper.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chipper-tourism",
+      "start_ms": 5408490,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "And I guess that was your accomplice in the wood chipper.",
+        "cue_start_ms": 5408490,
+        "near": [
+          {
+            "text": "So that was Mrs. Lundegaard on the floor in there.",
+            "cue_start_ms": 5400190
+          },
+          {
+            "text": "And those three people in Brainerd.",
+            "cue_start_ms": 5416707
+          },
+          {
+            "text": "And for what?",
+            "cue_start_ms": 5424506
+          },
+          {
+            "text": "For a little bit of money.",
+            "cue_start_ms": 5427175
+          }
+        ]
+      },
+      "text": "The chipper is now a Fargo tourist stop. The visitors center has the original and a replica, and people pose with a fake leg, a baby or a small dog.",
+      "category": "reception",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "MPR News: 'Fargo' 30 years later: How the Coen Brothers film put Minnesota on the map (2026)",
+          "url": "https://www.mprnews.org/story/2026/04/14/fargo-movie-30th-anniversary-coen-brothers-legacy",
+          "quote": "The Fargo-Moorhead visitors center has both the original and a replica, which tourists take advantage of for photo ops.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "MPR News: 'Fargo' 30 years later: How the Coen Brothers film put Minnesota on the map (2026)",
+          "url": "https://www.mprnews.org/story/2026/04/14/fargo-movie-30th-anniversary-coen-brothers-legacy",
+          "quote": "Some people put their babies in the chipper as a joke. Other people, if they have a tiny little dog, will put their tiny little dog in the chipper. They also have a fake leg you can put in,",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bismarck-motel",
+      "start_ms": 5532698,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Mr. Anderson, is this your burgundy '98 out here?",
+        "cue_start_ms": 5532698,
+        "near": [
+          {
+            "text": "Mr. Anderson?",
+            "cue_start_ms": 5528568
+          },
+          {
+            "text": "Could you open the door, please?",
+            "cue_start_ms": 5539079
+          }
+        ]
+      },
+      "text": "The motel 'outside of Bismarck' is the Hitching Post Motel in Forest Lake, north of Minneapolis. It is still open.",
+      "category": "location",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "The motel \"outside of Bismarck\", where the police finally catch up with Jerry, is the Hitching Post Motel in Forest Lake, north of Minneapolis.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "CBS Minnesota (WCCO): 'Fargo' Cast Members Reflect As Iconic Minnesota Movie Turns 25 (2021)",
+          "url": "https://www.cbsnews.com/minnesota/news/fargo-cast-members-reflect-as-iconic-minnesota-movie-turns-25-how-could-you-ever-be-in-a-better-film/",
+          "quote": "The motel's still open today.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lost-sheep",
+      "start_ms": 5614780,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "Hautman's blue-winged teal got the 29-cent.",
+        "cue_start_ms": 5614780,
+        "near": [
+          {
+            "text": "It's just a three-cent.",
+            "cue_start_ms": 5611109
+          },
+          {
+            "text": "It's terrific.",
+            "cue_start_ms": 5613612
+          },
+          {
+            "text": "People don't much use the three-cent.",
+            "cue_start_ms": 5618116
+          },
+          {
+            "text": "For Pete's... Of course they do.",
+            "cue_start_ms": 5620327
+          }
+        ]
+      },
+      "text": "Carter Burwell's score is built on a Norwegian folk song, 'The Lost Sheep' (Den bortkomne sauen).",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "The main motif is based on a Norwegian folk song, \"The Lost Sheep\" (Norwegian: Den bortkomne sauen).",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "As with most Coen brothers films, the score was composed by Carter Burwell.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "registry",
+      "start_ms": 5657322,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Two more months.",
+        "cue_start_ms": 5657322,
+        "near": [
+          {
+            "text": "Heck, Norm, you know, we're doing pretty good.",
+            "cue_start_ms": 5644101
+          },
+          {
+            "text": "I love you, Margie.",
+            "cue_start_ms": 5649648
+          },
+          {
+            "text": "I love you, Norm.",
+            "cue_start_ms": 5652484
+          }
+        ]
+      },
+      "text": "In 2006 Fargo was added to the National Film Registry. In 1998 the AFI had already ranked it number 84 among the 100 greatest movies.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "In 2006, it was selected for preservation in the United States National Film Registry by the Library of Congress as \"culturally, historically, or aesthetically significant\".",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Fargo (1996 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388960714",
+          "quote": "1998: AFI's 100 Years...100 Movies - #84",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

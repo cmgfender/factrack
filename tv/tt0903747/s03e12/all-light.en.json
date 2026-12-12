@@ -1,0 +1,134 @@
+{
+  "format": "factrack/0.2",
+  "title": "Breaking Bad: Half Measures",
+  "ids": {
+    "imdb": "tt0903747"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 12
+  },
+  "reference": {
+    "runtime_ms": 2789164,
+    "release": "Breaking.Bad.S03E12.720p.BluRay.X264-REWARD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "windy-montage",
+      "start_ms": 169044,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "So if it's okay, I was thinking about using this one for the test.",
+        "cue_start_ms": 169044,
+        "near": [
+          {
+            "text": "Mom's brakes are very sticky...",
+            "cue_start_ms": 174508
+          },
+          {
+            "text": "...and you barely press down on them and it's like a screech.",
+            "cue_start_ms": 176718
+          }
+        ]
+      },
+      "text": "The upbeat opening sequence of Wendy's working day at the Crossroads Motel plays over \"Windy\", a sunny pop single by the Association.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "The A.V. Club: Breaking Bad: \"Half Measures\" (2010)",
+          "url": "https://www.avclub.com/breaking-bad-half-measures-1798165158",
+          "quote": "Typically arresting montage in the cold open showing Wendy the prostitute turning tricks at the Crossroads Motel, set to the Association's bouncy pop hit \"Windy.\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "saul-desk-gags",
+      "start_ms": 1046296,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "I really don't. - Well, let's brainstorm.",
+        "cue_start_ms": 1046296,
+        "near": [
+          {
+            "text": "Why didn't you tell me? Let's wait then. That's a joke. The kid ain't coming.",
+            "cue_start_ms": 1036036
+          },
+          {
+            "text": "Okay, so, what's plan B? - I don't know.",
+            "cue_start_ms": 1040749
+          },
+          {
+            "text": "You really think he's serious? - That's why I'm here, Saul.",
+            "cue_start_ms": 1050008
+          },
+          {
+            "text": "The way he was talking, he is going to do it. Or try, at least.",
+            "cue_start_ms": 1053720
+          }
+        ]
+      },
+      "text": "Small gags in Saul's office: Walt tries to steady the lawyer's desk scales of justice with binder clips, and Saul keeps losing at solitaire on his computer.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "The A.V. Club: Breaking Bad: \"Half Measures\" (2010)",
+          "url": "https://www.avclub.com/breaking-bad-half-measures-1798165158",
+          "quote": "Meanwhile, Walter can't make Saul's scales of justice balance with binder clips, while Saul can't win at computer Klondike.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fring-crack",
+      "start_ms": 2024358,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "No more children.",
+        "cue_start_ms": 2024358,
+        "near": [
+          {
+            "text": "Bring them back.",
+            "cue_start_ms": 1998373
+          },
+          {
+            "text": "And you...",
+            "cue_start_ms": 2032866
+          },
+          {
+            "text": "...you keep the peace.",
+            "cue_start_ms": 2038455
+          }
+        ]
+      },
+      "text": "One critic read this order as the first crack in Gus's armor: a toothless rule that shows he isn't really in control of the situation.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "The A.V. Club: Breaking Bad: \"Half Measures\" (2010)",
+          "url": "https://www.avclub.com/breaking-bad-half-measures-1798165158",
+          "quote": "The moment Gus tells the dealers \"No more children,\" and apparently thinks that this toothless proscription solves the moral problem Jesse has brought to his attention, is the moment he reveals that he doesn't have control of the situation.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "The A.V. Club: Breaking Bad: \"Half Measures\" (2010)",
+          "url": "https://www.avclub.com/breaking-bad-half-measures-1798165158",
+          "quote": "It's the first crack in the Fring armor, isn't it?",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

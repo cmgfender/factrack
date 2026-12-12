@@ -1,0 +1,1958 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Whiplash",
+  "ids": {
+    "imdb": "tt2582802"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5844890,
+    "release": "Whiplash (2014) (EN)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "cymbal-feet",
+    "caravan",
+    "levy-title",
+    "six-hours",
+    "teller-self-taught",
+    "monstrous",
+    "cracked-ribs",
+    "no-soul",
+    "real-musicians",
+    "setups",
+    "short-award",
+    "short-johnny",
+    "storyboards",
+    "fuqua",
+    "lang-trainer",
+    "training",
+    "upswingin",
+    "shaffer-model",
+    "hard-charts",
+    "buddy-rich",
+    "sundance-wins",
+    "la-theaters",
+    "division-three",
+    "full-metal",
+    "hallway-trap",
+    "hurwitz",
+    "simmons-oscar",
+    "bleeding",
+    "director-crash",
+    "fletcher-costume",
+    "gargoyle",
+    "jump-cuts",
+    "la-la-land",
+    "moral-question",
+    "no-excuse",
+    "one-date",
+    "sober-summer",
+    "sweet-between",
+    "what-is-wrong",
+    "benoist",
+    "dread",
+    "no-slap",
+    "princeton-band",
+    "not-my-tempo",
+    "reiser",
+    "final-time",
+    "oscars",
+    "slate-rebuttal"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-06",
+      "runtime_ms": 5844990,
+      "notes": {
+        "benoist": 827480,
+        "bleeding": 3688480,
+        "buddy-rich": 1527400,
+        "caravan": 3368600,
+        "cracked-ribs": 4206520,
+        "cymbal-feet": 4772560,
+        "director-crash": 4021800,
+        "division-three": 2736960,
+        "dread": 1981600,
+        "final-time": 1772760,
+        "fletcher-costume": 152280,
+        "full-metal": 5190320,
+        "fuqua": 3853040,
+        "gargoyle": 1290720,
+        "hallway-trap": 1387560,
+        "hard-charts": 2861800,
+        "hurwitz": 2581960,
+        "jump-cuts": 5557880,
+        "la-la-land": 5001280,
+        "la-theaters": 2266880,
+        "lang-trainer": 963760,
+        "levy-title": 1065840,
+        "monstrous": 4264880,
+        "moral-question": 4855880,
+        "no-excuse": 4678240,
+        "no-slap": 1662120,
+        "no-soul": 5617000,
+        "not-my-tempo": 3457320,
+        "one-date": 3034000,
+        "oscars": 5534200,
+        "princeton-band": 748440,
+        "real-musicians": 658200,
+        "reiser": 361440,
+        "setups": 5502840,
+        "shaffer-model": 2042560,
+        "short-award": 4953320,
+        "short-johnny": 442240,
+        "simmons-oscar": 1315680,
+        "six-hours": 5448560,
+        "slate-rebuttal": 4906600,
+        "sober-summer": 4490200,
+        "storyboards": 3602320,
+        "sundance-wins": 2536000,
+        "sweet-between": 3244920,
+        "teller-self-taught": 194240,
+        "training": 2634400,
+        "upswingin": 5320640,
+        "what-is-wrong": 3133440
+      },
+      "quiet": []
+    }
+  },
+  "notes": [
+    {
+      "id": "benoist",
+      "start_ms": 827480,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I'm Nicole. Nice to meet you, Nicole.",
+        "cue_start_ms": 827480,
+        "near": [
+          {
+            "text": "Oh, I'm Andrew.",
+            "cue_start_ms": 824640
+          },
+          {
+            "text": "Andrew. Yeah.",
+            "cue_start_ms": 825920
+          },
+          {
+            "text": "Nice to meet you too.",
+            "cue_start_ms": 829880
+          },
+          {
+            "text": "So you wanna take me out. I would love to take you out.",
+            "cue_start_ms": 831920
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Nicole is played by Melissa Benoist.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Melissa Benoist as Nicole, Andrew's girlfriend",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bleeding",
+      "start_ms": 3688480,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Alternates, you wanna clean the blood off my drum set?",
+        "cue_start_ms": 3688480,
+        "near": [
+          {
+            "text": "Don't stop.",
+            "cue_start_ms": 3662360
+          },
+          {
+            "text": "you earned the part.",
+            "cue_start_ms": 3684040
+          },
+          {
+            "text": "Okay, we can start now.",
+            "cue_start_ms": 3695040
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Teller handles most of the musical scenes himself, including the ones where his character plays until his hands bleed.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Grantland: Full Metal Jazz - The war in Damien Chazelle's 'Whiplash' and the making of an exciting new filmmaker (2014)",
+          "url": "https://grantland.com/features/whiplash-damien-chazelle-making-of-miles-teller-jk-simmons/",
+          "quote": "He performs in most of the musical scenes in the movie, his character playing until his hands bleed",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "buddy-rich",
+      "start_ms": 1527400,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "We got Buddy Rich here.",
+        "cue_start_ms": 1527400,
+        "near": [
+          {
+            "text": "Let's hear some fills.",
+            "cue_start_ms": 1514760
+          },
+          {
+            "text": "A little trouble there. Just pick it up at 17.",
+            "cue_start_ms": 1538040
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Fletcher is modeled on the director's old band instructor, pushed further with touches of Buddy Rich and other bandleaders famous for treating players harshly.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "He based the conductor, Terence Fletcher, on his former band instructor (who died in 2003) but \"pushed it further\", adding elements of Buddy Rich and other band leaders known for their harsh treatment.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "caravan",
+      "start_ms": 3368600,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Let's get to work, huh? How about \"Caravan,\" bar 105?",
+        "cue_start_ms": 3368600,
+        "near": [
+          {
+            "text": "I just thought you should know.",
+            "cue_start_ms": 3349160
+          },
+          {
+            "text": "Two bars for free.",
+            "cue_start_ms": 3380840
+          },
+          {
+            "text": "It's not quite right, Connolly. Um...",
+            "cue_start_ms": 3390440
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This standard comes out of Duke Ellington's band: Juan Tizol co-wrote it with Ellington, who first played it in 1936.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Caravan (Juan Tizol and Duke Ellington song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381946088",
+          "quote": "\"Caravan\" is an American jazz standard by Juan Tizol and Duke Ellington, first performed by Ellington in 1936.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cracked-ribs",
+      "start_ms": 4206520,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Piece of shit. I'll fucking kill you.",
+        "cue_start_ms": 4206520,
+        "near": [
+          {
+            "text": "Gentlemen, ladies, I apologize",
+            "cue_start_ms": 4195800
+          },
+          {
+            "text": "on behalf of Shaffer Conservatory.",
+            "cue_start_ms": 4198880
+          },
+          {
+            "text": "- Fuck you. - Get the...",
+            "cue_start_ms": 4208920
+          },
+          {
+            "text": "Get the fuck off me. Get off me. Fuck off.",
+            "cue_start_ms": 4210720
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This tackle was real enough to damage J.K.'s ribs. Teller had urged a stunt double; his co-star insisted he was fine.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The A.V. Club: Whiplash maestro Damien Chazelle on drumming, directing, and J.K. Simmons (2014)",
+          "url": "https://www.avclub.com/whiplash-maestro-damien-chazelle-on-drumming-directing-1798273033",
+          "quote": "And J.K. cracked two ribs when Miles tackles him in that scene.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Associated Press: Q&A: Damien Chazelle, Miles Teller, J.K. Simmons on 'Whiplash' returning to theaters after 10 years (2024)",
+          "url": "https://www.news4jax.com/entertainment/2024/09/18/qa-damien-chazelle-miles-teller-jk-simmons-on-whiplash-returning-to-theaters-after-10-years/",
+          "quote": "TELLER: You've been milking that story for 10 years! I said, \"Get a stunt double.\" You said, \"I'm fine.\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cymbal-feet",
+      "start_ms": 4772560,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Jo Jones threw a cymbal at his head. Exactly.",
+        "cue_start_ms": 4772560,
+        "near": [
+          {
+            "text": "Otherwise, we're depriving the world of the next Louis Armstrong.",
+            "cue_start_ms": 4761560
+          },
+          {
+            "text": "I told you about how Charlie Parker became Charlie Parker, right?",
+            "cue_start_ms": 4768800
+          },
+          {
+            "text": "Parker's a young kid, pretty good on the sax.",
+            "cue_start_ms": 4775560
+          },
+          {
+            "text": "Gets up to play at a cutting session, and he fucks it up.",
+            "cue_start_ms": 4777880
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In the real 1936 incident, Jo Jones didn't aim at Parker's head. He threw a cymbal onto the floor near Parker's feet to get him off the stage.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Jo Jones",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384424174",
+          "quote": "One famous instance of his irritable temper was in the spring of 1936, during a jam session at the Reno Club in Kansas City.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Jo Jones",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384424174",
+          "quote": "as a sign of contempt, Jones threw a cymbal from his drum kit onto the floor near Parker's feet to get him to leave the stage.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "director-crash",
+      "start_ms": 4021800,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Hey. Hey, hey.",
+        "cue_start_ms": 4021800,
+        "near": [
+          {
+            "text": "Are you okay? Are you okay?",
+            "cue_start_ms": 4023240
+          },
+          {
+            "text": "I gotta get my sticks. No, stay away from the car.",
+            "cue_start_ms": 4026360
+          },
+          {
+            "text": "I've called 911. Look, I gotta go.",
+            "cue_start_ms": 4029440
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Life imitated art: Chazelle was in a serious car accident during filming and hospitalized, yet returned to set the next day.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Chazelle was involved in a serious car accident in the third week of filming and was hospitalized with possible concussion, but he returned to set the following day to wrap the shoot on time.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "division-three",
+      "start_ms": 2736960,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Is that true? That's fantastic. It's Division Three.",
+        "cue_start_ms": 2736960,
+        "near": [
+          {
+            "text": "- Living up to your title. - I scored a 93-yard touchdown.",
+            "cue_start_ms": 2731480
+          },
+          {
+            "text": "School record, school record.",
+            "cue_start_ms": 2735040
+          },
+          {
+            "text": "It's Carlton football. It's not even Division Two, it's Division Three.",
+            "cue_start_ms": 2743560
+          },
+          {
+            "text": "You got any friends, Andy? No.",
+            "cue_start_ms": 2748400
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The football-playing cousins are there on purpose: Chazelle wanted to show how intense effort in art goes unnoticed by an outside world that doesn't care.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "But it was less sports specific and more what it feels like to be giving your all to something and then going to the outside world and no one really cares.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dread",
+      "start_ms": 1981600,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "My dad says that I have... I have trouble making eye contact.",
+        "cue_start_ms": 1981600,
+        "near": [
+          {
+            "text": "Every time I saw you at the theater, your eyes were glued to the floor.",
+            "cue_start_ms": 1974120
+          },
+          {
+            "text": "Really? Oh... Mm-hm.",
+            "cue_start_ms": 1978080
+          },
+          {
+            "text": "My parents like to criticize me too.",
+            "cue_start_ms": 1986200
+          },
+          {
+            "text": "Growing up, my mom said I had a really big chin,",
+            "cue_start_ms": 1989600
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chazelle's own band years were pure dread: he couldn't eat before rehearsals, lost sleep and sweated through them.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "The A.V. Club: Whiplash maestro Damien Chazelle on drumming, directing, and J.K. Simmons (2014)",
+          "url": "https://www.avclub.com/whiplash-maestro-damien-chazelle-on-drumming-directing-1798273033",
+          "quote": "That was my overall emotion during those years. Just dread. And not being able to eat meals before rehearsals and losing sleep and sweating my ass off.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "final-time",
+      "start_ms": 1772760,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "So for the final father-fucking time,",
+        "cue_start_ms": 1772760,
+        "near": [
+          {
+            "text": "whose Mommy left Daddy when she figured out he wasn't Eugene O'Neill.",
+            "cue_start_ms": 1764080
+          },
+          {
+            "text": "Who's now weeping and slobbering all over my drum set",
+            "cue_start_ms": 1767760
+          },
+          {
+            "text": "like a fucking 9-year-old girl.",
+            "cue_start_ms": 1770640
+          },
+          {
+            "text": "Start practicing harder, Neiman.",
+            "cue_start_ms": 1781800
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This rant lives on at home: Teller says his wife yells a cleaned-up version of it at him when he's moving too slowly.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Associated Press: Q&A: Damien Chazelle, Miles Teller, J.K. Simmons on 'Whiplash' returning to theaters after 10 years (2024)",
+          "url": "https://www.news4jax.com/entertainment/2024/09/18/qa-damien-chazelle-miles-teller-jk-simmons-on-whiplash-returning-to-theaters-after-10-years/",
+          "quote": "TELLER: Sometimes my wife will yell out \"for the final father effing time\" if she feels like I'm not moving at a good pace.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fletcher-costume",
+      "start_ms": 152280,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "What year are you?",
+        "cue_start_ms": 152280,
+        "near": [
+          {
+            "text": "No. Stay.",
+            "cue_start_ms": 141400
+          },
+          {
+            "text": "Andrew Neiman, sir.",
+            "cue_start_ms": 150480
+          },
+          {
+            "text": "I'm first year.",
+            "cue_start_ms": 154120
+          },
+          {
+            "text": "Do you know who I am? Yes, sir.",
+            "cue_start_ms": 156080
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Fletcher's all-black look was Simmons's idea: he proposed a black T-shirt tucked into black pants, and Chazelle seized on it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Grantland: Full Metal Jazz - The war in Damien Chazelle's 'Whiplash' and the making of an exciting new filmmaker (2014)",
+          "url": "https://grantland.com/features/whiplash-damien-chazelle-making-of-miles-teller-jk-simmons/",
+          "quote": "Coincidentally, Simmons studied conducting in college — when he suggested a black T-shirt tucked into black pants for Fletcher's uniform, Chazelle jumped on it.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "full-metal",
+      "start_ms": 5190320,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "which looks like everybody except Cal, tonight could change your life.",
+        "cue_start_ms": 5190320,
+        "near": [
+          {
+            "text": "All right, gang, listen up. Now, for those of you who are new at this,",
+            "cue_start_ms": 5186400
+          },
+          {
+            "text": "The folks out there make a phone call, you could be a Blue Note signee,",
+            "cue_start_ms": 5195120
+          },
+          {
+            "text": "an EMC client, a Lincoln Center core.",
+            "cue_start_ms": 5200520
+          },
+          {
+            "text": "On the other hand,",
+            "cue_start_ms": 5205080
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Reitman, who helped get it made, summed up the pitch problem: they were trying to make Full Metal Jacket at Juilliard.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Grantland: Full Metal Jazz - The war in Damien Chazelle's 'Whiplash' and the making of an exciting new filmmaker (2014)",
+          "url": "https://grantland.com/features/whiplash-damien-chazelle-making-of-miles-teller-jk-simmons/",
+          "quote": "obviously, it's not an easy movie to get made,\" Reitman says. \"We were trying to make Full Metal Jacket at Juilliard, and that's not something easy to get green-lit.\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fuqua",
+      "start_ms": 3853040,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Well, glad you could fit us into your busy schedule, darling.",
+        "cue_start_ms": 3853040,
+        "near": [
+          {
+            "text": "You just tell that little fucking redhead I'll...",
+            "cue_start_ms": 3844920
+          },
+          {
+            "text": "I'm gonna be there, okay? Fuck.",
+            "cue_start_ms": 3847040
+          },
+          {
+            "text": "Hey. Hey. Sorry I'm late.",
+            "cue_start_ms": 3850840
+          },
+          {
+            "text": "Connolly's playing the part. Like fucking hell.",
+            "cue_start_ms": 3858520
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Reading the script, Simmons pictured a director like Antoine Fuqua. At lunch he met a skinny, curly-headed kid from Jersey instead.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Grantland: Full Metal Jazz - The war in Damien Chazelle's 'Whiplash' and the making of an exciting new filmmaker (2014)",
+          "url": "https://grantland.com/features/whiplash-damien-chazelle-making-of-miles-teller-jk-simmons/",
+          "quote": "\"I read Whiplash and I wanted to do it,\" Simmons says. \"Damien and I set up a meeting to sit down and have lunch. When I read the script and saw the jazz music setting, and when I read the name of the filmmaker was Damien Chazelle, I immediately got this mental image of Antoine Fuqua.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Grantland: Full Metal Jazz - The war in Damien Chazelle's 'Whiplash' and the making of an exciting new filmmaker (2014)",
+          "url": "https://grantland.com/features/whiplash-damien-chazelle-making-of-miles-teller-jk-simmons/",
+          "quote": "this skinny little curly-headed kid from Jersey comes up and I go, 'Hey, nice to meet you.'",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gargoyle",
+      "start_ms": 1290720,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "There's no fucking Mars bar down there. What are you looking at?",
+        "cue_start_ms": 1290720,
+        "near": [
+          {
+            "text": "It's okay. Play.",
+            "cue_start_ms": 1271600
+          },
+          {
+            "text": "Look up here. Look at me.",
+            "cue_start_ms": 1294280
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chazelle's key early note to J. K. Simmons: take the screaming past the normal limit. He wanted a monster, a gargoyle, an animal, not a human being.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Early on, Chazelle gave J. K. Simmons direction that \"I want you to take it past what you think the normal limit would be,\" telling him: \"I don't want to see a human being on-screen any more. I want to see a monster, a gargoyle, an animal.\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hallway-trap",
+      "start_ms": 1387560,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Parents musicians? No.",
+        "cue_start_ms": 1387560,
+        "near": [
+          {
+            "text": "Two, two, three. Two, two, three.",
+            "cue_start_ms": 1371440
+          },
+          {
+            "text": "If he put half the effort into playing the trombone...",
+            "cue_start_ms": 1374680
+          },
+          {
+            "text": "What do they do? My dad's a writer.",
+            "cue_start_ms": 1390400
+          },
+          {
+            "text": "Oh, what's he written?",
+            "cue_start_ms": 1394240
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This gentle hallway chat is a setup. Chazelle enjoyed playing on the actor's sweet-dad image here, before he goes for the jugular in the next scene.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The A.V. Club: Whiplash maestro Damien Chazelle on drumming, directing, and J.K. Simmons (2014)",
+          "url": "https://www.avclub.com/whiplash-maestro-damien-chazelle-on-drumming-directing-1798273033",
+          "quote": "To play on that sweet-dad kind of thing was part of the fun, especially in the hallway scene with Miles where he seems to be showing his softer side, only to go in for the jugular in the next scene.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hard-charts",
+      "start_ms": 2861800,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "\"Quarter note equals 330.\" Oh.",
+        "cue_start_ms": 2861800,
+        "near": [
+          {
+            "text": "Neiman. Stick around a minute. Mm.",
+            "cue_start_ms": 2851200
+          },
+          {
+            "text": "See the tempo marking on there? Uh...",
+            "cue_start_ms": 2858720
+          },
+          {
+            "text": "That is a double-time swing.",
+            "cue_start_ms": 2864560
+          },
+          {
+            "text": "That's what got you in here, right? Oh, yeah.",
+            "cue_start_ms": 2867520
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The charts are genuinely hard. Chazelle picked some of the most complex drum charts around and refused to simplify them for his actor.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "The A.V. Club: Whiplash maestro Damien Chazelle on drumming, directing, and J.K. Simmons (2014)",
+          "url": "https://www.avclub.com/whiplash-maestro-damien-chazelle-on-drumming-directing-1798273033",
+          "quote": "We were picking some of the most complicated charts for drummers. It was important to me that we not tone down the difficulty of the music to accommodate a less-than-pro drummer.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hurwitz",
+      "start_ms": 2581960,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "\"Cherokee.\" From the top.",
+        "cue_start_ms": 2581960,
+        "near": [
+          {
+            "text": "All right, let's get to work, ladies.",
+            "cue_start_ms": 2573280
+          },
+          {
+            "text": "Tanner, what you doing? It's core only. I don't have time for alternates.",
+            "cue_start_ms": 2576120
+          },
+          {
+            "text": "Tanner, are you a fucking statue? Let's go. Get off the stool.",
+            "cue_start_ms": 2593720
+          },
+          {
+            "text": "Don't forget to turn Neiman's pages. Here we go.",
+            "cue_start_ms": 2604680
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The score is by Justin Hurwitz, Chazelle's Harvard roommate, who has scored all of his films.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Justin Hurwitz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389688709",
+          "quote": "Hurwitz attended Harvard University, where he was roommates with director Damien Chazelle.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Justin Hurwitz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389688709",
+          "quote": "He is best known for his longtime friendship and collaboration with director Damien Chazelle, scoring each of his films",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jump-cuts",
+      "start_ms": 5557880,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Three, four.",
+        "cue_start_ms": 5557880,
+        "near": [
+          {
+            "text": "I'm guessing most of you folks have heard...",
+            "cue_start_ms": 5537040
+          },
+          {
+            "text": "I'll cue you in.",
+            "cue_start_ms": 5552560
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Where the actor's hits in close-up were slightly off the track, the editor lined up every drum hit by hand using jump cuts and dropped frames.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: Oscars: 'Boyhood,' 'Whiplash' and 'Imitation Game' Editors Reveal How They Cut Their Films (2015)",
+          "url": "https://www.hollywoodreporter.com/news/oscars-boyhood-whiplash-editors-reveal-758291",
+          "quote": "I needed to line the pictures up, manually, for every drum hit. The most precise way was with jump cuts and taking out frames. And that had to be imperceptible.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "The Hollywood Reporter: Oscars: 'Boyhood,' 'Whiplash' and 'Imitation Game' Editors Reveal How They Cut Their Films (2015)",
+          "url": "https://www.hollywoodreporter.com/news/oscars-boyhood-whiplash-editors-reveal-758291",
+          "quote": "For instance, there's a portion of the final performance during which there's an extreme close-up of the drums where the sync was close but not perfect.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "la-la-land",
+      "start_ms": 5001280,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "- Hello? - Hey, Nicole, it's Andrew.",
+        "cue_start_ms": 5001280,
+        "near": [
+          {
+            "text": "Hey. Uh...",
+            "cue_start_ms": 4974840
+          },
+          {
+            "text": "Take the weekend. Think about it.",
+            "cue_start_ms": 4976840
+          },
+          {
+            "text": "Hi. Hey.",
+            "cue_start_ms": 5005760
+          },
+          {
+            "text": "It's been a while since I talked to you. Um...",
+            "cue_start_ms": 5009320
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whiplash was written out of frustration while Chazelle struggled to get his musical La La Land off the ground.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Chazelle wrote the film \"initially in frustration\" while trying to get his musical La La Land off the ground.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "la-theaters",
+      "start_ms": 2266880,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "The Shaffer Conservatory Studio Band.",
+        "cue_start_ms": 2266880,
+        "near": [
+          {
+            "text": "I can still fucking see you, Mini-Me!",
+            "cue_start_ms": 2239920
+          },
+          {
+            "text": "Let's go. Hurry the fuck up. Let's go.",
+            "cue_start_ms": 2253920
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The film was shot around Los Angeles, at locations including the Palace Theater, the Orpheum Theatre and the Hotel Barclay.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Principal photography began in September 2013, with filming taking place throughout Los Angeles, including the Hotel Barclay, Palace Theater, and the Orpheum Theatre.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lang-trainer",
+      "start_ms": 963760,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "You the new alternate? Yeah. I'm Andrew Neiman.",
+        "cue_start_ms": 963760,
+        "near": [
+          {
+            "text": "- This is good. - You get on that?",
+            "cue_start_ms": 954360
+          },
+          {
+            "text": "That's it.",
+            "cue_start_ms": 957560
+          },
+          {
+            "text": "You are fucking kidding me.",
+            "cue_start_ms": 959240
+          },
+          {
+            "text": "Tune the set to B-flat, then turn my pages.",
+            "cue_start_ms": 966280
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Neiman's rival Carl is played by real jazz drummer Nate Lang, who also coached Teller, including switching his grip from matched to traditional.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Supporting actor and jazz drummer Nate Lang, who plays Neiman's rival Carl, trained Teller in the specifics of jazz drumming; this included changing his grip from matched to traditional.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "levy-title",
+      "start_ms": 1065840,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Nineteen years old. Isn't he cute?",
+        "cue_start_ms": 1065840,
+        "near": [
+          {
+            "text": "We got a squeaker today, people. Neiman.",
+            "cue_start_ms": 1062240
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The film is named after Hank Levy's big-band piece Whiplash, first recorded by Don Ellis on his 1973 album Soaring.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Hank Levy",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387892639",
+          "quote": "The 2014 jazz film Whiplash takes its title from Levy's composition which originally appeared on the 1973 album Soaring by Don Ellis and portions of which are played throughout the course of the film.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "monstrous",
+      "start_ms": 4264880,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "His mother claims this started during his time as Fletcher's student.",
+        "cue_start_ms": 4264880,
+        "near": [
+          {
+            "text": "What does that have to do with me?",
+            "cue_start_ms": 4260680
+          },
+          {
+            "text": "He suffered from anxiety and depression.",
+            "cue_start_ms": 4262440
+          },
+          {
+            "text": "Now, the Caseys aren't wealthy, they don't wanna file suit.",
+            "cue_start_ms": 4269280
+          },
+          {
+            "text": "So, what do they want?",
+            "cue_start_ms": 4275200
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chazelle wrote Fletcher as monstrous on purpose: in his mind, wrecking 99 lives would be worth it if it produced one Charlie Parker.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "Chazelle: I just mean selling his philosophy. I intentionally wrote Fletcher to be as monstrous and destructive as possible. He leaves this wreckage in his wake, but he doesn't give a shit. In his mind if he destroys 99 people's lives and it leads to one person becoming a Charlie Parker, then it was worth it.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "moral-question",
+      "start_ms": 4855880,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "There are no two words in the English language more harmful",
+        "cue_start_ms": 4855880,
+        "near": [
+          {
+            "text": "I tell you, man, and every Starbucks \"jazz\" album",
+            "cue_start_ms": 4848360
+          },
+          {
+            "text": "just proves my point, really.",
+            "cue_start_ms": 4852720
+          },
+          {
+            "text": "than \"good job.\"",
+            "cue_start_ms": 4860880
+          },
+          {
+            "text": "But is there a line?",
+            "cue_start_ms": 4867200
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "For the director, this is the crux of the film: if brutalizing someone yields great art even once, does that justify it?",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Grantland: Full Metal Jazz - The war in Damien Chazelle's 'Whiplash' and the making of an exciting new filmmaker (2014)",
+          "url": "https://grantland.com/features/whiplash-damien-chazelle-making-of-miles-teller-jk-simmons/",
+          "quote": "\"For me, the crux of Whiplash is a moral question: If there's a case, even one isolated case, that brutalizing someone yields great art, does that justify the behavior?\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-excuse",
+      "start_ms": 4678240,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "I'm not at Shaffer anymore.",
+        "cue_start_ms": 4678240,
+        "near": [
+          {
+            "text": "I don't know if you heard. Uh...",
+            "cue_start_ms": 4675280
+          },
+          {
+            "text": "Yeah, I did hear that.",
+            "cue_start_ms": 4681160
+          },
+          {
+            "text": "Did you quit?",
+            "cue_start_ms": 4684560
+          },
+          {
+            "text": "Not exactly.",
+            "cue_start_ms": 4688000
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chazelle says there's no excuse for treating people like Fletcher does, but he tried to make Fletcher's philosophy as persuasive as he could.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "At the end of the day there's no excuse for treating people that way, even if you do get a genius drum solo out of it. But it was important for me to write Fletcher in a way that I believe him.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-slap",
+      "start_ms": 1662120,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Now, was I rushing or was I dragging?",
+        "cue_start_ms": 1662120,
+        "near": [
+          {
+            "text": "In four, damn it. Look at me.",
+            "cue_start_ms": 1655720
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Did Chazelle's own conductor ever slap him like this? He laughed: no, thank god.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "Chazelle: (Laughs) No. No I did not get slapped in the face. Thank god.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-soul",
+      "start_ms": 5617000,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "I'm gonna gouge out your motherfucking eyes.",
+        "cue_start_ms": 5617000
+      },
+      "lang": "en",
+      "text": "The first cut of this finale followed the director's animatic and had no soul. Cross added the leads' looks at each other to fix it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: Oscars: 'Boyhood,' 'Whiplash' and 'Imitation Game' Editors Reveal How They Cut Their Films (2015)",
+          "url": "https://www.hollywoodreporter.com/news/oscars-boyhood-whiplash-editors-reveal-758291",
+          "quote": "I used that to put together the first assembly, but when we looked at the cut, it functioned but didn't have any soul. We needed to inject our characters in there and see their relationship — their looks at each other, their characters' arc.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-my-tempo",
+      "start_ms": 3457320,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Not my fucking tempo!",
+        "cue_start_ms": 3457320,
+        "near": [
+          {
+            "text": "Looks like that might be all night. Neiman.",
+            "cue_start_ms": 3449440
+          },
+          {
+            "text": "Sorry, guys. Hate to put you through this.",
+            "cue_start_ms": 3462040
+          },
+          {
+            "text": "If you need to fucking take a dump or get a coffee,",
+            "cue_start_ms": 3466480
+          },
+          {
+            "text": "whatever, now might be a good time.",
+            "cue_start_ms": 3469560
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The line stuck. A decade on, its star says strangers still yell \"not my tempo\" at him, often after a bad golf shot.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Associated Press: Q&A: Damien Chazelle, Miles Teller, J.K. Simmons on 'Whiplash' returning to theaters after 10 years (2024)",
+          "url": "https://www.news4jax.com/entertainment/2024/09/18/qa-damien-chazelle-miles-teller-jk-simmons-on-whiplash-returning-to-theaters-after-10-years/",
+          "quote": "The one thing that's frustrating for me is that people just yell out at me all the time, \" not my tempo.\"",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Associated Press: Q&A: Damien Chazelle, Miles Teller, J.K. Simmons on 'Whiplash' returning to theaters after 10 years (2024)",
+          "url": "https://www.news4jax.com/entertainment/2024/09/18/qa-damien-chazelle-miles-teller-jk-simmons-on-whiplash-returning-to-theaters-after-10-years/",
+          "quote": "It's usually if I'm playing in a charity golf tournament and I hit a bad shot, they say, \"not my tempo!\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "one-date",
+      "start_ms": 3034000,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "This is why I don't think we should be together.",
+        "cue_start_ms": 3034000,
+        "near": [
+          {
+            "text": "I said not now! If you want the fucking part, earn it.",
+            "cue_start_ms": 3008880
+          },
+          {
+            "text": "I'm just gonna lay it out there.",
+            "cue_start_ms": 3032080
+          },
+          {
+            "text": "And I've thought about it a lot, and this is what's gonna happen.",
+            "cue_start_ms": 3037560
+          },
+          {
+            "text": "I'm gonna keep pursuing what I'm pursuing.",
+            "cue_start_ms": 3041200
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chazelle admits his hero is awful here. After about one date, he decides she will weigh him down.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "Chazelle: Yeah, they went on like one date and he's like, \"You're going to weigh me down.\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oscars",
+      "start_ms": 5534200,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Now we're gonna slow it down a little bit.",
+        "cue_start_ms": 5534200,
+        "near": [
+          {
+            "text": "I'm guessing most of you folks have heard...",
+            "cue_start_ms": 5537040
+          },
+          {
+            "text": "I'll cue you in.",
+            "cue_start_ms": 5552560
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The film also won Academy Awards for Tom Cross's film editing and for its sound mixing by Craig Mann, Ben Wilkins and Thomas Curley.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Tom Cross won the Academy Award for Best Film Editing while Craig Mann, Ben Wilkins, and Thomas Curley won the Academy Award for Best Sound Mixing.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "princeton-band",
+      "start_ms": 748440,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "Room B-16 tomorrow morning, 6:00 a.m. Don't be late.",
+        "cue_start_ms": 748440,
+        "near": [
+          {
+            "text": "Drums, with me.",
+            "cue_start_ms": 726360
+          },
+          {
+            "text": "Thank you, Joe.",
+            "cue_start_ms": 728200
+          },
+          {
+            "text": "No, no, no. Other drums.",
+            "cue_start_ms": 730760
+          },
+          {
+            "text": "All right, everybody, from the top.",
+            "cue_start_ms": 760320
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chazelle drew on his own years in Princeton High School's studio band, and the dread he felt there.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "While attending Princeton High School, writer-director Damien Chazelle was in a \"very competitive\" studio band and drew on the dread he felt in those years.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-musicians",
+      "start_ms": 658200,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Down the line. Trumpets, bars seven and eight.",
+        "cue_start_ms": 658200,
+        "near": [
+          {
+            "text": "Dude, what have you been practicing?",
+            "cue_start_ms": 631040
+          },
+          {
+            "text": "May I?",
+            "cue_start_ms": 643840
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Nearly all the band members are real professional musicians or music students, most never on screen before. Chazelle wanted them really tuning and setting up.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "Pretty much everyone else. It was important to me that we had real people, so you know we'd see them actually set up and actually tune.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "Most of those guys had never been on screen before and they were either professional musicians or music students.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "reiser",
+      "start_ms": 361440,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Listen, when you get to be my age, you get perspective.",
+        "cue_start_ms": 361440,
+        "near": [
+          {
+            "text": "What does that mean? Just...",
+            "cue_start_ms": 353440
+          },
+          {
+            "text": "Other options? Just, you know...",
+            "cue_start_ms": 355560
+          },
+          {
+            "text": "It's just life.",
+            "cue_start_ms": 359520
+          },
+          {
+            "text": "I don't want perspective.",
+            "cue_start_ms": 364480
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Andrew's gentle, supportive father Jim is played by Paul Reiser.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Paul Reiser as Jim Neiman, Andrew's father",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "setups",
+      "start_ms": 5502840,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "Come on, let's go home.",
+        "cue_start_ms": 5502840,
+        "near": [
+          {
+            "text": "That was a little extra avant-garde there from the rhythm section.",
+            "cue_start_ms": 5488480
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Teller recalls about 140 setups in one day on this film. On Fantastic 4 or Insurgent, a day meant 10 or 12.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: How Damien Chazelle Cut Together Whiplash's Complicated Drum Solo Scene (2023)",
+          "url": "https://www.slashfilm.com/1191234/how-damien-chazelle-cut-together-whiplashs-complicated-drum-solo-scene",
+          "quote": "As Teller recalled it, \"We did 140 set-ups which is unbelievable, I mean 'Fantastic 4,' 'Insurgent,' you're doing like 10, 12 setups a day, and on that movie we did like 140 one day, which was insane.\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shaffer-model",
+      "start_ms": 2042560,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Why'd you pick Shaffer? It's the best music school in the country.",
+        "cue_start_ms": 2042560,
+        "near": [
+          {
+            "text": "So Fordham was just like a random school?",
+            "cue_start_ms": 2037120
+          },
+          {
+            "text": "No, I applied to a bunch of schools, Fordham let me in.",
+            "cue_start_ms": 2039440
+          },
+          {
+            "text": "Well, Fordham was Fordham.",
+            "cue_start_ms": 2047160
+          },
+          {
+            "text": "I don't love it there, to be honest.",
+            "cue_start_ms": 2061760
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Shaffer is made up. Chazelle based it on a mix of Juilliard, Eastman and Lincoln Conservatory.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "It's a mix of Juilliard and Eastman and Lincoln Conservatory.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "short-award",
+      "start_ms": 4953320,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "I need somebody who really knows those charts.",
+        "cue_start_ms": 4953320,
+        "near": [
+          {
+            "text": "I'm using the Studio Band playlist.",
+            "cue_start_ms": 4946640
+          },
+          {
+            "text": "You know, \"Caravan,\" \"Whiplash.\"",
+            "cue_start_ms": 4949120
+          },
+          {
+            "text": "What about Ryan Connolly?",
+            "cue_start_ms": 4959360
+          },
+          {
+            "text": "All Connolly ever was to me was incentive for you.",
+            "cue_start_ms": 4962200
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The 18-minute short version won the short film Jury Award for fiction at Sundance 2013, which brought in the money for this feature.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "The eighteen-minute short film received acclaim after debuting at the 2013 Sundance Film Festival, winning the short film Jury Award for fiction, which attracted investors to produce the complete version of the script.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "short-johnny",
+      "start_ms": 442240,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Things were hurting with Neiman on the kits.",
+        "cue_start_ms": 442240,
+        "near": [
+          {
+            "text": "How you feeling, man?",
+            "cue_start_ms": 438520
+          },
+          {
+            "text": "It's been too long. Been too long.",
+            "cue_start_ms": 440240
+          },
+          {
+            "text": "Come on, man.",
+            "cue_start_ms": 444720
+          },
+          {
+            "text": "- What? - He's fine.",
+            "cue_start_ms": 446000
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In the 2013 short version, the drummer was played by Johnny Simmons, no relation to J. K. Simmons, who played Fletcher in both.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Right of Way Films and Blumhouse Productions helped Chazelle turn fifteen pages of his original screenplay into a short film, Whiplash (2013), starring Johnny Simmons as Neiman and J. K. Simmons (no relation) as Fletcher.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "simmons-oscar",
+      "start_ms": 1315680,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "I've carried your fat ass for too long.",
+        "cue_start_ms": 1315680,
+        "near": [
+          {
+            "text": "Then why the fuck didn't you say so?",
+            "cue_start_ms": 1310320
+          },
+          {
+            "text": "I won't have you cost us a competition",
+            "cue_start_ms": 1317680
+          },
+          {
+            "text": "because your mind's on a Happy Meal instead of on pitch.",
+            "cue_start_ms": 1319640
+          },
+          {
+            "text": "Jackson, congratulations, you're fourth chair.",
+            "cue_start_ms": 1322600
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This role won J. K. Simmons the Academy Award for Best Supporting Actor at the 87th Academy Awards.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "At the 87th Academy Awards, J. K. Simmons received the Academy Award for Best Supporting Actor for his performance",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "six-hours",
+      "start_ms": 5448560,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Yeah, I guess maybe you don't have it.",
+        "cue_start_ms": 5448560
+      },
+      "lang": "en",
+      "text": "The extras playing the festival crowd were only available for 6 hours, so every shot facing the audience had to be filmed in one go.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: How Damien Chazelle Cut Together Whiplash's Complicated Drum Solo Scene (2023)",
+          "url": "https://www.slashfilm.com/1191234/how-damien-chazelle-cut-together-whiplashs-complicated-drum-solo-scene",
+          "quote": "because we only had extras as audience members in the theater for 6 hours, so everything pointed in that direction had to be done at once.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "slate-rebuttal",
+      "start_ms": 4906600,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And I will never apologize for how I tried.",
+        "cue_start_ms": 4906600,
+        "near": [
+          {
+            "text": "But I tried.",
+            "cue_start_ms": 4898840
+          },
+          {
+            "text": "I actually fucking tried.",
+            "cue_start_ms": 4901440
+          },
+          {
+            "text": "And that's more than most people ever do.",
+            "cue_start_ms": 4904480
+          },
+          {
+            "text": "I'll see you later.",
+            "cue_start_ms": 4925240
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Not every critic bought this. Slate's Forrest Wickman argued Fletcher isn't making a Charlie Parker but the kind of musician who'd throw a cymbal at him.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Forrest Wickman of Slate said Whiplash distorted jazz history and promoted a misleading idea of genius, adding, \"In all likelihood, Fletcher isn't making a Charlie Parker. He's making the kind of musician that would throw a cymbal at him.\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sober-summer",
+      "start_ms": 4490200,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "And I loaded the pantry up with Gushers.",
+        "cue_start_ms": 4490200,
+        "near": [
+          {
+            "text": "The young lady changed her mind at the last moment.",
+            "cue_start_ms": 4485000
+          },
+          {
+            "text": "I've been deeply indebted to her ever since.",
+            "cue_start_ms": 4487280
+          },
+          {
+            "text": "Saw that. Okay.",
+            "cue_start_ms": 4492720
+          },
+          {
+            "text": "All right.",
+            "cue_start_ms": 4495360
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chazelle sees these months without drums as an addict trying to stay sober: perhaps healthier, but certainly not happy.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "He's perhaps healthier during that summer season before he runs back into Fletcher, but he's certainly not happy.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "Chazelle: It was his addiction, and certainly destructive.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "storyboards",
+      "start_ms": 3602320,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Don't slow down.",
+        "cue_start_ms": 3602320,
+        "near": [
+          {
+            "text": "Maybe it's time",
+            "cue_start_ms": 3590520
+          },
+          {
+            "text": "to finally bring this home. What do you say?",
+            "cue_start_ms": 3593360
+          },
+          {
+            "text": "Show me.",
+            "cue_start_ms": 3597000
+          },
+          {
+            "text": "Pick it up.",
+            "cue_start_ms": 3606920
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Drumming scenes were mapped in advance: about 150 pages of crude storyboards placed each camera for every bar of music.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "We would set up multiple cameras and I had everything storyboarded so we knew where each camera would be for each bar of music. Big storyboard, like 150 pages of crude drawings.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sundance-wins",
+      "start_ms": 2536000,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "And in first place,",
+        "cue_start_ms": 2536000,
+        "near": [
+          {
+            "text": "Shaffer Conservatory.",
+            "cue_start_ms": 2538120
+          },
+          {
+            "text": "Hey. Don't fucking touch my folder, man.",
+            "cue_start_ms": 2553600
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Shaffer wins here, and so did the film: it opened Sundance 2014 and took both the Audience Award and the Grand Jury Prize, Dramatic.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Whiplash premiered in competition at the 2014 Sundance Film Festival on January 16, as the festival's opening film, where it won the Audience Award Dramatic and the Grand Jury Prize Dramatic.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sweet-between",
+      "start_ms": 3244920,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "I came across a kid in a practice room working on his scales.",
+        "cue_start_ms": 3244920,
+        "near": [
+          {
+            "text": "Just listen for a minute.",
+            "cue_start_ms": 3234360
+          },
+          {
+            "text": "Six years ago...",
+            "cue_start_ms": 3241320
+          },
+          {
+            "text": "He was early second year and he'd started at Shaffer with a lot of hope.",
+            "cue_start_ms": 3249680
+          },
+          {
+            "text": "Like all you guys.",
+            "cue_start_ms": 3257160
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Between takes, Simmons was as sweet as can be with the young musicians, which Chazelle credits for keeping the shoot from becoming a nightmare.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Chazelle said that, between takes, Simmons was \"as sweet as can be\", which he credits for keeping \"the shoot from being nightmarish\".",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "teller-self-taught",
+      "start_ms": 194240,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Sorry, I thought... Show me your rudiments.",
+        "cue_start_ms": 194240,
+        "near": [
+          {
+            "text": "Did I ask you to start playing?",
+            "cue_start_ms": 185720
+          },
+          {
+            "text": "Sorry, I... I asked why you stopped playing,",
+            "cue_start_ms": 187880
+          },
+          {
+            "text": "and your answer was to turn into a wind-up monkey.",
+            "cue_start_ms": 190640
+          },
+          {
+            "text": "No, double-time. Double it.",
+            "cue_start_ms": 208240
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Miles Teller taught himself drums at fifteen, but it was rock drumming only, with no formal training, and jazz is its own thing.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "Having taught himself to play drums at age fifteen, Teller performed much of the drumming.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "The A.V. Club: Whiplash maestro Damien Chazelle on drumming, directing, and J.K. Simmons (2014)",
+          "url": "https://www.avclub.com/whiplash-maestro-damien-chazelle-on-drumming-directing-1798273033",
+          "quote": "He had been drumming since his teens, but purely rock drumming and never with any formal training. Jazz is its own thing.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "training",
+      "start_ms": 2634400,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "- Is that from drumming? - Yeah. It's nothing.",
+        "cue_start_ms": 2634400,
+        "near": [
+          {
+            "text": "Don't forget to turn Neiman's pages. Here we go.",
+            "cue_start_ms": 2604680
+          },
+          {
+            "text": "One, two, three, four. Two, two, three, four.",
+            "cue_start_ms": 2608760
+          },
+          {
+            "text": "What did you do to your hand?",
+            "cue_start_ms": 2632480
+          },
+          {
+            "text": "So how's it going with the Studio Band?",
+            "cue_start_ms": 2637000
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Teller trained with Nate Lang up to four hours a day for two months just to pass as a respectable jazz drummer.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Grantland: Full Metal Jazz - The war in Damien Chazelle's 'Whiplash' and the making of an exciting new filmmaker (2014)",
+          "url": "https://grantland.com/features/whiplash-damien-chazelle-making-of-miles-teller-jk-simmons/",
+          "quote": "Training with Nate Lang, who plays his rival in the film, Teller worked up to four hours a day for two months just to resemble a respectable jazz drummer.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "upswingin",
+      "start_ms": 5320640,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "by Tim Simonec called \"Upswingin'.\"",
+        "cue_start_ms": 5320640,
+        "near": [
+          {
+            "text": "I'm Terence Fletcher, these are some of the best musicians in New York,",
+            "cue_start_ms": 5310120
+          },
+          {
+            "text": "which means they're some of the best musicians in the world.",
+            "cue_start_ms": 5313440
+          },
+          {
+            "text": "We're gonna do some old standards, but we're gonna start with a new tune",
+            "cue_start_ms": 5316400
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Upswingin' is by Tim Simonec. Apart from Whiplash and Caravan, the band's big-band music was composed for the film.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Whiplash (2014 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389282078",
+          "quote": "he leads the band into Tim Simonec's \"Upswingin'\", a song that Andrew does not know nor have the sheet music to.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "The two central charts in the movie, \"Whiplash\" and \"Caravan,\" were preexisting charts that I played as a drummer and meant a lot to me as a musician. We licensed those. Then it just became a matter of building out the rest of the musical soundscape. Everything else was composed originally for the movie.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "what-is-wrong",
+      "start_ms": 3133440,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "What the fuck is wrong with you?",
+        "cue_start_ms": 3133440,
+        "near": [
+          {
+            "text": "because you have bigger things to pursue.",
+            "cue_start_ms": 3126480
+          },
+          {
+            "text": "That's exactly my point.",
+            "cue_start_ms": 3131960
+          },
+          {
+            "text": "You're right. We should not be dating.",
+            "cue_start_ms": 3138200
+          },
+          {
+            "text": "I'm okay. Thanks.",
+            "cue_start_ms": 3148080
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chazelle built the story like an addiction, and this is where the outside world finally barges in with this very question.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Filmmaker Magazine: \"I Did Not Get Slapped in the Face\": Damien Chazelle on Whiplash (2014)",
+          "url": "https://filmmakermagazine.com/?p=87862",
+          "quote": "And we build that all the way up to the moment where the outside moment comes marching in going, \"What the fuck is wrong with you?\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

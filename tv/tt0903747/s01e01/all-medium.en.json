@@ -1,0 +1,375 @@
+{
+  "format": "factrack/0.2",
+  "title": "Breaking Bad: Pilot",
+  "ids": {
+    "imdb": "tt0903747"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 3431484,
+    "release": "Breaking.Bad.S01E01.720p.BluRay.X264-REWARD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "pants-easter-egg",
+      "start_ms": 182929,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "I only had you in my heart.",
+        "cue_start_ms": 182929,
+        "near": [
+          {
+            "text": "that you'll come to learn about me in the next few days.",
+            "cue_start_ms": 174164
+          },
+          {
+            "text": "I just want you to know",
+            "cue_start_ms": 177316
+          },
+          {
+            "text": "that no... no matter how it may look,",
+            "cue_start_ms": 179539
+          },
+          {
+            "text": "Good-bye.",
+            "cue_start_ms": 191446
+          }
+        ]
+      },
+      "text": "Those lost pants return: years later, Walt rolls his $11 million barrel through the desert past the pants he lost in this first episode.",
+      "category": "reference",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "TheWrap: Breaking Bad's flashback to the start was the last thing the show shot (2013)",
+          "url": "https://www.thewrap.com/breaking-bad-last-nights-flashback-to-the-beginning-was-the-very-last-thing-the-show-shot/",
+          "quote": "As Walt pushes his $11 million barrel through the desert, he passes the pants he lost in that very first episode.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gilligan-directs",
+      "start_ms": 513277,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Is there something wrong with your table?",
+        "cue_start_ms": 513277,
+        "near": [
+          {
+            "text": "It is growth, then decay, then transformation.",
+            "cue_start_ms": 494359
+          },
+          {
+            "text": "It is fascinating, really.",
+            "cue_start_ms": 501763
+          },
+          {
+            "text": "Okay. Ionic bonds...",
+            "cue_start_ms": 518277
+          },
+          {
+            "text": "Are you done?",
+            "cue_start_ms": 530226
+          }
+        ]
+      },
+      "text": "Gilligan directed the pilot with very little directing experience. The line producer was told he had done maybe one or two X-Files episodes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TV Guide: Breaking Bad pilot oral history, 10th anniversary (2018)",
+          "url": "https://www.tvguide.com/news/breaking-bad-pilot-oral-history-10th-anniversary/",
+          "quote": "Karen Moore (line producer): [My agent] said, \"Oh, the script is written by our client Vince Gilligan, and he's also going to direct it.\" I said, \"Great. What else has he directed?\" And there was this long pause and they went, \"Ummm, an episode, maybe two episodes of X-Files.\"",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "los-alamos",
+      "start_ms": 869203,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "up to Los Alamos.",
+        "cue_start_ms": 869203,
+        "near": [
+          {
+            "text": "And then what after that?",
+            "cue_start_ms": 861100
+          },
+          {
+            "text": "I was thinking of driving",
+            "cue_start_ms": 867011
+          },
+          {
+            "text": "The visitor center has an exhibit on...",
+            "cue_start_ms": 871861
+          },
+          {
+            "text": "It's really supposed to be...",
+            "cue_start_ms": 874344
+          }
+        ]
+      },
+      "text": "Los Alamos has history for the Whites: Skyler, 11 years younger than Walt, met him as a diner hostess near his old job at Los Alamos National Laboratory.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Skyler White",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390095533",
+          "quote": "Skyler is 11 years younger than Walt, whom she met when she was a hostess at a diner near Walt's former place of work, near the Los Alamos National Laboratory.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "riverside-dea",
+      "start_ms": 1360630,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "It's the last house on the right. See it?",
+        "cue_start_ms": 1360630,
+        "near": [
+          {
+            "text": "I've been, uh, thinking about that offer...",
+            "cue_start_ms": 1354069
+          },
+          {
+            "text": "that ride-along.",
+            "cue_start_ms": 1357793
+          },
+          {
+            "text": "Not the two-story one. The one next to it.",
+            "cue_start_ms": 1362836
+          },
+          {
+            "text": "The kind of... I don't know, what do you call that?",
+            "cue_start_ms": 1364663
+          }
+        ]
+      },
+      "text": "The story was first set in Riverside, California, where a real DEA agent friend of Gilligan's worked. A New Mexico tax credit moved it to Albuquerque.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TV Guide: Breaking Bad pilot oral history, 10th anniversary (2018)",
+          "url": "https://www.tvguide.com/news/breaking-bad-pilot-oral-history-10th-anniversary/",
+          "quote": "Gilligan had originally intended the story to take place in Riverside, California, where a DEA agent he was friends with in real life was based. But the setting of the show was changed to Albuquerque for budgetary reasons, thanks in part to a tax credit that was offered in New Mexico.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sony-paul",
+      "start_ms": 1664564,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "How'd you find me?",
+        "cue_start_ms": 1664564,
+        "near": [
+          {
+            "text": "It's me.",
+            "cue_start_ms": 1655624
+          },
+          {
+            "text": "I'm alone.",
+            "cue_start_ms": 1656936
+          },
+          {
+            "text": "You're still in our filing system.",
+            "cue_start_ms": 1666416
+          },
+          {
+            "text": "So your aunt owns this place, right?",
+            "cue_start_ms": 1671551
+          }
+        ]
+      },
+      "text": "Sony refused to hire Aaron Paul because he didn't look like a meth dealer. Gilligan said he wouldn't make the show without him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388625342",
+          "quote": "When Sony Pictures Television refused to hire Paul on the basis that he did not look like a meth dealer, Gilligan told them that he would not make the show if Paul was not picked for the role.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dea-teaching",
+      "start_ms": 1967615,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "a round bottom boiling flask. 5,000 milliliters.",
+        "cue_start_ms": 1967615,
+        "near": [
+          {
+            "text": "Griffin beakers, your Erlenmeyer flask.",
+            "cue_start_ms": 1962627
+          },
+          {
+            "text": "But the pi ce de r sistance:",
+            "cue_start_ms": 1964940
+          },
+          {
+            "text": "Well, I cook in one of those.",
+            "cue_start_ms": 1975221
+          },
+          {
+            "text": "The big one.",
+            "cue_start_ms": 1977113
+          }
+        ]
+      },
+      "text": "The real DEA taught Cranston and Paul how to cook a believable batch on screen.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TV Insider: 'Breaking Bad' Turns 10, a look back at the pilot (2018)",
+          "url": "https://www.tvinsider.com/659994/breaking-bad-10th-anniversary-look-back-pilot-set-visit",
+          "quote": "Starting with what, for most of us, was our first look at what really goes down in a meth lab, courtesy of the real DEA teaching Cranston and Paul how to believably whip up a batch.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "awakening",
+      "start_ms": 2355554,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Well, you'll have one shot. You better make it good.",
+        "cue_start_ms": 2355554,
+        "near": [
+          {
+            "text": "Get off me. Get off me!",
+            "cue_start_ms": 2348567
+          },
+          {
+            "text": "I'll mess you up, man.",
+            "cue_start_ms": 2354136
+          },
+          {
+            "text": "What, are you waiting for your girlfriends?",
+            "cue_start_ms": 2358849
+          },
+          {
+            "text": "You better go. Take it.",
+            "cue_start_ms": 2360884
+          }
+        ]
+      },
+      "text": "Cranston calls this Walt's awakening: before the diagnosis he'd have backed down. For Mitte it was one of his very first days on set.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment: Breaking Bad pilot oral history with Gilligan, Cranston and Paul (2018)",
+          "url": "https://www.yahoo.com/lifestyle/breaking-bad-turns-10-vince-gilligan-bryan-cranston-aaron-paul-break-pilot-142151768.html",
+          "quote": "I think that was an awakening scene when we were trying jeans on in a store and some bullies were picking on my son. And before the cancer diagnosis, Walt would have handled it completely different.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Yahoo Entertainment: Breaking Bad pilot oral history with Gilligan, Cranston and Paul (2018)",
+          "url": "https://www.yahoo.com/lifestyle/breaking-bad-turns-10-vince-gilligan-bryan-cranston-aaron-paul-break-pilot-142151768.html",
+          "quote": "To me that scene was very impactful because, one, it was one of my very first days being on set.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tired-dog",
+      "start_ms": 2690005,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Hey, poochie.",
+        "cue_start_ms": 2690005,
+        "near": [
+          {
+            "text": "Tell me that ain't the finest scante",
+            "cue_start_ms": 2682995
+          },
+          {
+            "text": "you ever laid eyes on.",
+            "cue_start_ms": 2685326
+          },
+          {
+            "text": "Go ahead, try it.",
+            "cue_start_ms": 2687411
+          },
+          {
+            "text": "Jesus Christ.",
+            "cue_start_ms": 2692987
+          }
+        ]
+      },
+      "text": "The \"vicious\" attack dog was exhausted after the first take biting the dummy; the trainer said he'd need about 25 minutes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment: Breaking Bad pilot oral history with Gilligan, Cranston and Paul (2018)",
+          "url": "https://www.yahoo.com/lifestyle/breaking-bad-turns-10-vince-gilligan-bryan-cranston-aaron-paul-break-pilot-142151768.html",
+          "quote": "The funny part about it was that we did our first take, and the dog started biting on the dummy. As soon as we cut, the dog was literally exhausted.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Yahoo Entertainment: Breaking Bad pilot oral history with Gilligan, Cranston and Paul (2018)",
+          "url": "https://www.yahoo.com/lifestyle/breaking-bad-turns-10-vince-gilligan-bryan-cranston-aaron-paul-break-pilot-142151768.html",
+          "quote": "The trainer was like, \"Probably about 25 minutes.\"",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rv-destroy",
+      "start_ms": 3293742,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "We gotta... clean this up.",
+        "cue_start_ms": 3293742,
+        "near": [
+          {
+            "text": "We gotta...",
+            "cue_start_ms": 3290037
+          }
+        ]
+      },
+      "text": "Lyons warned Vince they had only one RV and asked about a series. Told to just destroy it, he got a call six months later: \"we're gonna need the RV again.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TV Guide: Breaking Bad pilot oral history, 10th anniversary (2018)",
+          "url": "https://www.tvguide.com/news/breaking-bad-pilot-oral-history-10th-anniversary/",
+          "quote": "Lyons: I said, \"We only have one of these, Vince. So, when we crack it up, that's it. What about if we go to series? Are we going to use it?\" And he said, \"Absolutely not. Just destroy it.\" ... And then of course, six months later when we came back to do the series, Vince called me up and said, \"Uh, we're gonna need the RV again.\"",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

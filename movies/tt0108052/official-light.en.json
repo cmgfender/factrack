@@ -1,0 +1,419 @@
+{
+  "format": "factrack/0.2",
+  "title": "Schindler's List",
+  "ids": {
+    "imdb": "tt0108052"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 11328317,
+    "release": "Schindlers.List.1993.1080p.BluRay.REMUX.AVC.DT.1.mos-FGT.English"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "rekord-emalia",
+      "start_ms": 816691,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "That's why this one's in receivership.",
+        "cue_start_ms": 816691,
+        "near": [
+          {
+            "text": "You must have contacts in the Jewish business community,",
+            "cue_start_ms": 810852
+          },
+          {
+            "text": "working here.",
+            "cue_start_ms": 812937
+          },
+          {
+            "text": "What community? Jews can no longer own businesses.",
+            "cue_start_ms": 814022
+          },
+          {
+            "text": "But they wouldn't own it.",
+            "cue_start_ms": 818109
+          }
+        ]
+      },
+      "text": "The real company was Rekord Ltd, a bankrupt enamelware maker owned by Jewish investors. Schindler renamed it DEF, soon nicknamed \"Emalia\".",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "an enamelware factory called Rekord Ltd owned by a consortium of Jewish businessmen that had filed for bankruptcy earlier that year.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "He renamed it Deutsche Emailwarenfabrik (German Enamelware Factory) or DEF, and it soon became known by the nickname \"Emalia\".",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "factory-locations",
+      "start_ms": 1637928,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Take the round sheet of tin, dip it in soap emulsion,",
+        "cue_start_ms": 1637928,
+        "near": [
+          {
+            "text": "And you leave yours in your drawer. How many times I've told you?",
+            "cue_start_ms": 1621578
+          },
+          {
+            "text": "I'm a metal polisher.",
+            "cue_start_ms": 1626708
+          },
+          {
+            "text": "then place it centrally in the press.",
+            "cue_start_ms": 1645394
+          },
+          {
+            "text": "We obtain the soup pot. The soup pot.",
+            "cue_start_ms": 1664872
+          }
+        ]
+      },
+      "text": "These factory interiors were shot at a similar plant in Olkusz. The outside and the staircase scenes are Schindler's real factory.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Schindler's List",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389657658",
+          "quote": "Interior shots of the enamelware factory in Kraków were filmed at a similar facility in Olkusz, while exterior shots and the scenes on the factory stairs were filmed at the actual factory.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "plaszow-quarry",
+      "start_ms": 3090754,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Segregated, of course. The men in the barracks near the quarry.",
+        "cue_start_ms": 3090754,
+        "near": [
+          {
+            "text": "KUNDE: We expect a labor force of 25,000 to 30,000.",
+            "cue_start_ms": 3086584
+          },
+          {
+            "text": "PLASZOW FORCED LABOR CAMP UNDER CONSTRUCTION",
+            "cue_start_ms": 3089253
+          },
+          {
+            "text": "The women on the other side of the wire.",
+            "cue_start_ms": 3092840
+          },
+          {
+            "text": "GOETH: My place is where? There, sir.",
+            "cue_start_ms": 3094383
+          }
+        ]
+      },
+      "text": "The camp was rebuilt for the film in a nearby abandoned quarry, because high-rise apartments can be seen from the real Płaszów site.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Schindler's List",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389657658",
+          "quote": "the Płaszów camp had to be reconstructed in a nearby abandoned quarry, as modern high rise apartments were visible from the site of the original camp.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "red-coat-rotoscope",
+      "start_ms": 3990987,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Finish and join the lines, little Polish clicking soldier.",
+        "cue_start_ms": 3990987,
+        "near": [
+          {
+            "text": "I respectfully report I've been given orders",
+            "cue_start_ms": 3983813
+          },
+          {
+            "text": "to clear the bundles from the road,",
+            "cue_start_ms": 3985857
+          },
+          {
+            "text": "so there will be no obstructions to the thoroughfare.",
+            "cue_start_ms": 3987859
+          },
+          {
+            "text": "(BLOWS WHISTLE)",
+            "cue_start_ms": 4013760
+          }
+        ]
+      },
+      "text": "The girl in the red coat was shot in color. The rest of the color was then removed by hand, frame by frame, leaving only the coat.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Schindler's List",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389657658",
+          "quote": "scenes with the girl in the red coat were shot in color, and later rotoscoped over by hand to remove all color except for the coat.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "subcamp",
+      "start_ms": 4843672,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "What you want is your own sub-camp.",
+        "cue_start_ms": 4843672,
+        "near": [
+          {
+            "text": "Things are good.",
+            "cue_start_ms": 4830617
+          },
+          {
+            "text": "You don't want anybody telling you what to do.",
+            "cue_start_ms": 4832661
+          },
+          {
+            "text": "Do you have any idea what is involved? The paperwork alone,",
+            "cue_start_ms": 4854475
+          },
+          {
+            "text": "and then you've got to build the fucking thing.",
+            "cue_start_ms": 4857770
+          }
+        ]
+      },
+      "text": "Schindler did build his sub-camp at Emalia, at his own expense, and housed 450 Jews from other nearby factories there as well.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "convinced Göth to allow him to build (at Schindler's own expense) a subcamp at Emalia to house his workers and 450 Jews from other nearby factories.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "every-second",
+      "start_ms": 5804549,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Goeth lined up everybody from the missing man's barracks.",
+        "cue_start_ms": 5804549,
+        "near": [
+          {
+            "text": "Bejski told me the other day, somebody escaped",
+            "cue_start_ms": 5798251
+          },
+          {
+            "text": "from a work detail outside the wire.",
+            "cue_start_ms": 5801713
+          },
+          {
+            "text": "He shot the man to the left of Bejski, the man to the right of him.",
+            "cue_start_ms": 5808219
+          },
+          {
+            "text": "He walked down the line shooting every other man with a pistol.",
+            "cue_start_ms": 5812056
+          }
+        ]
+      },
+      "text": "This matches the record: after one prisoner escaped, the commandant once ordered every second member of the work group shot.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Amon Göth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380178215",
+          "quote": "On one occasion, he ordered the shooting of every second member of a work group because one of the party had escaped.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "birthday-kiss",
+      "start_ms": 6998575,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Thank you very much. Tell them thank you from me.",
+        "cue_start_ms": 6998575,
+        "near": [
+          {
+            "text": "Well, the staff, please.",
+            "cue_start_ms": 6974384
+          },
+          {
+            "text": "Thank you very much for the lovely cake. (OFFICER CLEARS THROAT)",
+            "cue_start_ms": 6976178
+          },
+          {
+            "text": "To ostatnia niedziela",
+            "cue_start_ms": 7010170
+          },
+          {
+            "text": "Dzisiaj sie rozstaniemy",
+            "cue_start_ms": 7014132
+          }
+        ]
+      },
+      "text": "This party is real: at his birthday party at the factory in 1942, Schindler kissed a Jewish girl on the cheek, and was arrested the next day.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "His second arrest, on 29 April 1942, was the result of his kissing a Jewish girl on the cheek at his birthday party at the factory the previous day.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "madritsch",
+      "start_ms": 8566892,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "Come on, Julius, I know about the extra food and clothes you give them.",
+        "cue_start_ms": 8566892,
+        "near": [
+          {
+            "text": "SCHINDLER: You can do the same thing I'm doing.",
+            "cue_start_ms": 8562763
+          },
+          {
+            "text": "You might even make money at it.",
+            "cue_start_ms": 8564306
+          },
+          {
+            "text": "Paid for out of your own pocket.",
+            "cue_start_ms": 8569686
+          },
+          {
+            "text": "If we make a combined approach, we could",
+            "cue_start_ms": 8571521
+          }
+        ]
+      },
+      "text": "Julius Madritsch was real. In the end, 200 inmates from his textile factory went on the list.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "1,000 of Schindler's workers and 200 inmates from Julius Madritsch's textiles factory",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shower-actresses",
+      "start_ms": 9291532,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "You'll get soap and a belting and you will go in the shower for disinfectant!",
+        "cue_start_ms": 9291532,
+        "near": [
+          {
+            "text": "get there faster! Schneller!",
+            "cue_start_ms": 9283900
+          },
+          {
+            "text": "Woman: quickly undress.",
+            "cue_start_ms": 9288571
+          },
+          {
+            "text": "get undressed quickly!",
+            "cue_start_ms": 9295870
+          },
+          {
+            "text": "Schneller! Take this soap and fast!",
+            "cue_start_ms": 9301834
+          }
+        ]
+      },
+      "text": "Filming this was too much for several actresses, who broke down. One of them had been born in a concentration camp.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Schindler's List",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389657658",
+          "quote": "Several actresses broke down when filming the shower scene, including one who was born in a concentration camp.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "churchill-radio",
+      "start_ms": 10302375,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "The unconditional surrender of Germany has just been announced.",
+        "cue_start_ms": 10302375,
+        "near": [
+          {
+            "text": "I think it's time the guards came into the factory.",
+            "cue_start_ms": 10294701
+          },
+          {
+            "text": "Japan, with all her treachery...",
+            "cue_start_ms": 10299372
+          },
+          {
+            "text": "At midnight tonight, the war is over.",
+            "cue_start_ms": 10308048
+          },
+          {
+            "text": "Tomorrow you'll begin the process",
+            "cue_start_ms": 10314721
+          }
+        ]
+      },
+      "text": "On 7 May 1945, Schindler and his workers really did gather on the factory floor to hear Churchill announce that Germany had surrendered.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Oskar Schindler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388426778",
+          "quote": "On 7 May 1945 he and his workers gathered on the factory floor to listen to British Prime Minister Winston Churchill announce over the radio that Germany had surrendered",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

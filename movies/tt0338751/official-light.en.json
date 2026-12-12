@@ -1,0 +1,381 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Aviator",
+  "ids": {
+    "imdb": "tt0338751"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10200000,
+    "release": "The.Aviator.2004.BluRay.1080p.DTS-HD.MA.5.1.AVC.HYBRID.REMUX-FraMeSToR"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "two-color",
+      "start_ms": 107607,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You know the cholera?",
+        "cue_start_ms": 107607,
+        "near": [
+          {
+            "text": "Yes, Mother.",
+            "cue_start_ms": 109359
+          }
+        ]
+      },
+      "text": "Look at the colors: for its first 52 minutes the film imitates early bipack color film, showing only reds and cyans, so anything green comes out blue.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Aviator (2004 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390388047",
+          "quote": "For the first 52 minutes of the film, scenes appear in shades of only red and cyan; green objects are rendered as blue.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Aviator (2004 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390388047",
+          "quote": "this was done to emulate the look of early bipack color films, in particular the Multicolor process, which Hughes owned",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "models-not-cgi",
+      "start_ms": 831538,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome to Hell's Angels.",
+        "cue_start_ms": 831538,
+        "near": [
+          {
+            "text": "Find me some clouds!",
+            "cue_start_ms": 829620
+          },
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 836960
+          }
+        ]
+      },
+      "text": "The planes in this film are mostly flying scale models, not CGI. The poor reaction to Pearl Harbor's CGI planes helped push Scorsese toward models.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Aviator (2004 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390388047",
+          "quote": "a decision was made to film flying sequences with scale models rather than CGI special effects. The critical reaction to the CGI models in Pearl Harbor (2001) had been a crucial factor in Scorsese's decision",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blanchett-first",
+      "start_ms": 1669000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If it would be convenient, Miss Hepburn.",
+        "cue_start_ms": 1669000,
+        "near": [
+          {
+            "text": "Now, Mr. Hughes?",
+            "cue_start_ms": 1666164
+          }
+        ]
+      },
+      "text": "Cate Blanchett won the Oscar for playing Hepburn, the first time anyone won an Academy Award for playing another Academy Award winner.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Cate Blanchett",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389084754",
+          "quote": "This made Blanchett the first actor in history to win an Academy Award for portraying another Academy Award-winning actor.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "go-faster",
+      "start_ms": 2841004,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "352 on the last run.",
+        "cue_start_ms": 2841004,
+        "near": [
+          {
+            "text": "-Howard! -How did we do?",
+            "cue_start_ms": 2837751
+          },
+          {
+            "text": "She'll go faster.",
+            "cue_start_ms": 2845133
+          }
+        ]
+      },
+      "text": "The record was 352.39 mph over four passes. Afterward Hughes really said, \"We can fix her; she'll go faster.\"",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Hughes H-1 Racer",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383763071",
+          "quote": "Hughes broke the landplane speed record clocking 352.39 mph (567.12 km/h) averaged over four timed passes",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Hughes H-1 Racer",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383763071",
+          "quote": "When his compatriots arrived at the crash site Hughes said \"We can fix her; she'll go faster.\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "russell-bra",
+      "start_ms": 3890094,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We are not getting enough production out of Jane Russell's breasts.",
+        "cue_start_ms": 3890094,
+        "near": [
+          {
+            "text": "Should give the proper uplift ratios and reduce need for torque support on the front.",
+            "cue_start_ms": 3885464
+          }
+        ]
+      },
+      "text": "Hughes really did design an underwire bra for Jane Russell. She said it hurt so much she wore her own instead, padded with tissue, and he never knew.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Outlaw",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390255596",
+          "quote": "he designed a cantilevered underwire bra to emphasize her figure",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Outlaw",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390255596",
+          "quote": "Russell did not wear the bra during filming",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Outlaw",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390255596",
+          "quote": "Russell padded the cups with tissue and tightened the shoulder straps",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Outlaw",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390255596",
+          "quote": "\"I never wore it in The Outlaw, and he never knew.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pan-am-first",
+      "start_ms": 5013800,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Pan Am's working out of the Cocoanut Grove?",
+        "cue_start_ms": 5013800,
+        "near": [
+          {
+            "text": "Well, blow me down.",
+            "cue_start_ms": 5010797
+          },
+          {
+            "text": "-Hello, Jack. -Hello, Juan.",
+            "cue_start_ms": 5016177
+          }
+        ]
+      },
+      "text": "Juan Trippe founded Pan Am. Its first flight, in October 1927, went from Key West to Havana in a hired floatplane.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Juan Trippe",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389544850",
+          "quote": "the founder of Pan American World Airways",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Juan Trippe",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389544850",
+          "quote": "Pan Am's first flight took off on October 19, 1927, from Key West, Florida, to Havana, Cuba, in a hired Fairchild FC-2 floatplane",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dicaprio-ocd",
+      "start_ms": 5924626,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-The tool shop's ready. -I wanna see the blueprints.",
+        "cue_start_ms": 5924626,
+        "near": [
+          {
+            "text": "But can we at least proceed with the instrument panel?",
+            "cue_start_ms": 5921582
+          },
+          {
+            "text": "Look, Howard, the deadline is now completely unrealistic.",
+            "cue_start_ms": 5927254
+          }
+        ]
+      },
+      "text": "DiCaprio had a mild form of OCD as a child, and it came back while he was making this film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Aviator (2004 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390388047",
+          "quote": "DiCaprio suffered from a mild version of the disorder as a child, which returned when filming the movie.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "house-movers",
+      "start_ms": 6738356,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Two hundred and twenty feet long, it towers higher than a five-story building.",
+        "cue_start_ms": 6738356,
+        "near": [
+          {
+            "text": "The hull of the world's mightiest airplane, a flying boat built by Howard Hughes.",
+            "cue_start_ms": 6733142
+          },
+          {
+            "text": "Power lines have to be cut as it starts the trip from Culver City...",
+            "cue_start_ms": 6742694
+          }
+        ]
+      },
+      "text": "The real move used a house-moving company, which hauled the plane through the streets to Long Beach in three large sections.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Hughes H-4 Hercules",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386301702",
+          "quote": "A house moving company transported the airplane on streets to Pier E (now Pier T) in Long Beach, California. They moved it in three large sections",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "screening-room",
+      "start_ms": 7802794,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If there is any variation of these instructions...",
+        "cue_start_ms": 7802794,
+        "near": [
+          {
+            "text": "...even to the smallest degree...",
+            "cue_start_ms": 7807299
+          }
+        ]
+      },
+      "text": "The famous seclusion came later in real life: in 1957 Hughes spent over four months in a screening room, living on milk, chocolate bars and chicken.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Howard Hughes",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390484166",
+          "quote": "In 1957, Hughes told his aides that he wanted to screen some movies at a film studio near his home. He stayed in the studio's darkened screening room for more than four months, never leaving. He ate only chocolate bars and chicken and drank only milk",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "transfixed-nation",
+      "start_ms": 8701984,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...acquired from Mr. John Meyer. Mr. Meyer works for you, does he not?",
+        "cue_start_ms": 8701984,
+        "near": [
+          {
+            "text": "We have in our possession receipts in the amount of $170,000...",
+            "cue_start_ms": 8696604
+          },
+          {
+            "text": "-He does. -And what is his official title?",
+            "cue_start_ms": 8706447
+          }
+        ]
+      },
+      "text": "The real hearings transfixed the country in August and November 1947, and General Elliott Roosevelt was called to testify too.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Howard Hughes",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390484166",
+          "quote": "General Elliott Roosevelt and numerous other USAAF officers were also called to testify in hearings that transfixed the nation during August and November 1947",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "26-seconds",
+      "start_ms": 9524598,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We are airborne, ladies and gentlemen. I don't believe that Hughes...",
+        "cue_start_ms": 9524598,
+        "near": [
+          {
+            "text": "And something momentarily cuts out. I believe we are airborne.",
+            "cue_start_ms": 9519134
+          },
+          {
+            "text": "...meant this to be. I don't know.",
+            "cue_start_ms": 9528351
+          }
+        ]
+      },
+      "text": "The real flight lasted 26 seconds, about 70 feet above the water at 135 mph for roughly a mile, and the plane never left ground effect.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Hughes H-4 Hercules",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386301702",
+          "quote": "remaining airborne for 26 seconds at 70 ft (21 m) off the water at a speed of 135 miles per hour (217 km/h) for about one mile (1.6 km). At this altitude, the aircraft still experienced ground effect.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

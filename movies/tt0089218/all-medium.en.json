@@ -1,0 +1,634 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Goonies",
+  "ids": {
+    "imdb": "tt0089218"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6501700,
+    "release": "The.Goonies.1985.REMASTERED.1080p.BluRay.x265-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "cliff-hanger",
+      "start_ms": 251460,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Chunk: Oh, wow, a police chase!",
+        "cue_start_ms": 251460,
+        "near": [
+          {
+            "text": "Oh, shit!",
+            "cue_start_ms": 259426
+          },
+          {
+            "text": "What are we doing here?",
+            "cue_start_ms": 271104
+          },
+          {
+            "text": "Trust in your mother, boys.",
+            "cue_start_ms": 272689
+          }
+        ]
+      },
+      "text": "The arcade game Chunk is playing when the chase goes by is Cliff Hanger, a 1983 laserdisc game built from Miyazaki's Lupin III film The Castle of Cagliostro.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Cliff Hanger (video game)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386575494",
+          "quote": "In the film The Goonies (1985), the character Chunk is playing Cliff Hanger when he sees the Fratelli Brothers driving past while being chased by the police.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: The Goonies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388234761",
+          "quote": "Cliff Hanger, a 1983 arcade laserdisc video game featured in the film; the game itself is based on Hayao Miyazaki's Lupin III anime film Castle of Cagliostro (1979).",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flavel-house",
+      "start_ms": 805096,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "My dad's giving it back to the museum",
+        "cue_start_ms": 805096,
+        "near": [
+          {
+            "text": "You want a breathing problem? You got one.",
+            "cue_start_ms": 799716
+          },
+          {
+            "text": "What'll happen to the stuff in the attic?",
+            "cue_start_ms": 802385
+          },
+          {
+            "text": "or the new assistant curly... \"Curney\"...",
+            "cue_start_ms": 807140
+          },
+          {
+            "text": "Curator. - Wait, guys.",
+            "cue_start_ms": 811144
+          }
+        ]
+      },
+      "text": "The museum where Mr. Walsh works is the real Flavel House, an 1885 Queen Anne mansion built for George Flavel, a river bar pilot.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Captain George Flavel House Museum",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1372916367",
+          "quote": "It was built in 1885 in the Queen Anne architectural style, by George Flavel, a Columbia River bar pilot who was one of the area's first millionaires.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: The Goonies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388234761",
+          "quote": "The museum where Mikey's father works is, in reality, the Captain George Flavel House Museum.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "walsh-house",
+      "start_ms": 1346887,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Mikey: What'll we do about that country club? It's killing our parents.",
+        "cue_start_ms": 1346887,
+        "near": [
+          {
+            "text": "Shut up, data.",
+            "cue_start_ms": 1339004
+          },
+          {
+            "text": "Mouth: Jesus!",
+            "cue_start_ms": 1343217
+          },
+          {
+            "text": "If we don't do something...",
+            "cue_start_ms": 1352685
+          },
+          {
+            "text": "There'll be a golf course where we're standing.",
+            "cue_start_ms": 1354770
+          }
+        ]
+      },
+      "text": "The Walsh home is a real house at 368 38th Street. Fans flocked so much, 1,200 to 1,500 a day around the 30th anniversary, that access was limited in 2015.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Goonies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388234761",
+          "quote": "The home used for the Walsh family has become a tourist attraction, receiving between 1,200 and 1,500 visitors a day during the summer of the 30th anniversary. As a result, in August 2015, the residents and owners of the home, their neighbors, and the city of Astoria took steps to limit public access to the home.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: The Goonies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388234761",
+          "quote": "The Walsh family home is a real home on the eastern end of the town, at 368 38th Street.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "restaurant-replica",
+      "start_ms": 1727726,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Right to the restaurant. The rich stuff is there.",
+        "cue_start_ms": 1727726,
+        "near": [
+          {
+            "text": "Six, seven, eight, nine...",
+            "cue_start_ms": 1705954
+          },
+          {
+            "text": "Sixty and another 40 is an even 100.",
+            "cue_start_ms": 1725182
+          },
+          {
+            "text": "I don't know about it, Mikey.",
+            "cue_start_ms": 1730771
+          },
+          {
+            "text": "Hey. It's getting late.",
+            "cue_start_ms": 1733649
+          }
+        ]
+      },
+      "text": "The derelict seaside restaurant was a replica built for the film in Ecola State Park. It has since been torn down.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "The Oregon Encyclopedia (Oregon Historical Society): The Goonies (Film)",
+          "url": "https://www.oregonencyclopedia.org/articles/the-goonies-film/",
+          "quote": "A replica of an abandoned restaurant (since demolished) was built at nearby Ecola State Park, and some scenes were filmed at Haystack Rock.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "matuszak-nfl",
+      "start_ms": 2061560,
+      "duration_ms": 13000,
+      "anchor": {
+        "text": "Look at the feast I made you. Wanna eat it?",
+        "cue_start_ms": 2061560,
+        "near": [
+          {
+            "text": "Oh, man, that stinks.",
+            "cue_start_ms": 2032489
+          },
+          {
+            "text": "What the hell is that?",
+            "cue_start_ms": 2038495
+          },
+          {
+            "text": "You're ruining it! Look at the feast I made you.",
+            "cue_start_ms": 2058390
+          },
+          {
+            "text": "You're just like mom and Francis. You never let me finish.",
+            "cue_start_ms": 2073196
+          }
+        ]
+      },
+      "text": "Sloth is John Matuszak, the first overall pick in the 1973 NFL draft, who spent most of his career with the Raiders and retired after his second Super Bowl. Sloth wears a Raiders shirt in some scenes.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: John Matuszak",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385529198",
+          "quote": "Matuszak was selected by the Houston Oilers with the first overall pick in the 1973 NFL draft and played most of his career with the Oakland / Los Angeles Raiders until retiring after winning his second Super Bowl in 1981.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: John Matuszak",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385529198",
+          "quote": "but is frequently remembered as deformed captive Sloth in The Goonies, the makeup for which took five hours to apply. Sloth wears a Raiders shirt in some scenes.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "italian-protest",
+      "start_ms": 2575948,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "I recognize these people. Brand: Look, it's the fratellis.",
+        "cue_start_ms": 2575948,
+        "near": [
+          {
+            "text": "I knew these people were from the ozone.",
+            "cue_start_ms": 2569734
+          },
+          {
+            "text": "You get 25 years for counterfeiting!",
+            "cue_start_ms": 2572653
+          },
+          {
+            "text": "He was upstairs! - The guy who tried to sing.",
+            "cue_start_ms": 2579327
+          },
+          {
+            "text": "You guys never listen to me.",
+            "cue_start_ms": 2582163
+          }
+        ]
+      },
+      "text": "In 1985 Italian-American groups protested the film, alongside Prizzi's Honor, for showing Italian-Americans as criminals or buffoons like the Fratellis.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: The Goonies (1985)",
+          "url": "https://catalog.afi.com/Film/68268-THE-GOONIES",
+          "quote": "A 12 Jul 1985 DV news item stated that the film was protested by an alliance of Italian-American organizations and anti-defamation advocates. Both The Goonies and Prizzi’s Honor (1985, see entry) were criticized for depicting negative Italian stereotypes.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: The Goonies (1985)",
+          "url": "https://catalog.afi.com/Film/68268-THE-GOONIES",
+          "quote": "portraying Italian-Americans as “either criminals or buffoons” such as the characters in The Goonies’ “Fratelli Gang.”",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cohen-lawyer",
+      "start_ms": 2938936,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "What seems to be the problem? - Mister, I need a ride.",
+        "cue_start_ms": 2938936,
+        "near": [
+          {
+            "text": "Wait a sec! Hold it!",
+            "cue_start_ms": 2930678
+          },
+          {
+            "text": "Stop! I'm just a kid!",
+            "cue_start_ms": 2933556
+          },
+          {
+            "text": "My friends and I had a run-in with disgusting people.",
+            "cue_start_ms": 2942189
+          },
+          {
+            "text": "You might've heard of them, the fratellis. We found their hideout.",
+            "cue_start_ms": 2945317
+          }
+        ]
+      },
+      "text": "Jeff Cohen became an entertainment lawyer. He helped his client and old co-star Ke Huy Quan negotiate his Everything Everywhere All at Once contract.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Ke Huy Quan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387589760",
+          "quote": "He remains close friends with his Goonies co-star Jeff Cohen, who is also Quan's entertainment lawyer and helped Quan negotiate his contract to star in Everything Everywhere All at Once.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "booty-traps-reunion",
+      "start_ms": 3327324,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "I'm setting Booty traps. - Booby traps.",
+        "cue_start_ms": 3327324,
+        "near": [
+          {
+            "text": "Hey, look at this.",
+            "cue_start_ms": 3317439
+          },
+          {
+            "text": "They're gonna kill us. We're dead. - Where are you going?",
+            "cue_start_ms": 3323529
+          },
+          {
+            "text": "That's what I said. I'll set booby traps in case anyone follows us...",
+            "cue_start_ms": 3329618
+          },
+          {
+            "text": "Like the fratellis. We'll hear them coming.",
+            "cue_start_ms": 3333664
+          }
+        ]
+      },
+      "text": "Decades later Quan reunited on screen with Astin in Love Hurts and said shooting with him took him back to 1985 and this very booby-traps exchange.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Goonies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388234761",
+          "quote": "When we finally shot our first scene together, I was transported back to 1985. All the cameras and everyone around us disappeared — it was just me and him. I was that kid again, remembering that exchange: 'Hey Data, where are you going?' 'I'm setting booty traps.' 'You mean booby traps.'",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: The Goonies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388234761",
+          "quote": "Later that day, Feldman, Cohen and Green joined Quan and Astin on the red carpet for their movie premiere of Love Hurts.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "opening-weekend",
+      "start_ms": 3740987,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "This is an authentic doubloon.",
+        "cue_start_ms": 3740987,
+        "near": [
+          {
+            "text": "It has to do with the buried treasure.",
+            "cue_start_ms": 3735857
+          },
+          {
+            "text": "Jake, look at the date on it.",
+            "cue_start_ms": 3738235
+          },
+          {
+            "text": "Give it to me.",
+            "cue_start_ms": 3743281
+          },
+          {
+            "text": "Chunk: I told you so.",
+            "cue_start_ms": 3745116
+          }
+        ]
+      },
+      "text": "Opening weekend brought in $9.1 million from 1,705 theaters. Warner Bros. still hoped for a bigger audience and planned two new ad campaigns.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: The Goonies (1985)",
+          "url": "https://catalog.afi.com/Film/68268-THE-GOONIES",
+          "quote": "On 11 Jun 1985, LAHExam reported that the film grossed $9.1 million at 1,705 theaters in its opening weekend. Although Warner Bros. was pleased with the results, the studio was hoping the film would gain a larger audience and planned two new advertising campaigns.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "baby-ruth",
+      "start_ms": 4045792,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "want a candy bar? Look, I got a baby Ruth.",
+        "cue_start_ms": 4045792,
+        "near": [
+          {
+            "text": "You try to make your frosting look rugged.",
+            "cue_start_ms": 4034822
+          },
+          {
+            "text": "Ah! Oh!",
+            "cue_start_ms": 4050380
+          },
+          {
+            "text": "Ruth, Ruth, Ruth, baby Ruth.",
+            "cue_start_ms": 4052799
+          }
+        ]
+      },
+      "text": "Not a random candy bar: Nabisco paid $100,000 to place Baby Ruth in the film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Baby Ruth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388807584",
+          "quote": "In 1985, Nabisco paid $100,000 for the product placement of Baby Ruth to appear in the film The Goonies.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stage-16",
+      "start_ms": 4593756,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Data: Oh, great. Brand: It looks like a boat mast.",
+        "cue_start_ms": 4593756,
+        "near": [
+          {
+            "text": "Jake: Watch your step, ma. Mama: Watch your own.",
+            "cue_start_ms": 4578491
+          },
+          {
+            "text": "Brand: What is this? Mikey: Keep going.",
+            "cue_start_ms": 4592171
+          },
+          {
+            "text": "Jerk alert!",
+            "cue_start_ms": 4600221
+          },
+          {
+            "text": "Somebody's coming.",
+            "cue_start_ms": 4618072
+          }
+        ]
+      },
+      "text": "The underground scenes were filmed at Warner Bros. in Burbank. The ship's cavern was on Stage 16, one of the largest sound stages in the United States.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Goonies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388234761",
+          "quote": "Underground scenes were filmed at Warner Bros. Studios in Burbank, California, including the cavernous set where the Goonies find One-Eyed Willy's ship, which was in Stage 16, one of the largest sound stages in the United States.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ship-first-sight",
+      "start_ms": 5030950,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Oh, my God. - Oh, wow!",
+        "cue_start_ms": 5030950,
+        "near": [
+          {
+            "text": "- Are you okay, Mouth? Andy? - Are you okay, Stef.",
+            "cue_start_ms": 5025236
+          }
+        ]
+      },
+      "text": "The young actors laid eyes on the pirate ship for the first time in this shot. They were so overwhelmed it was reshot: you're watching the second take.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Goonies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388234761",
+          "quote": "the characters' first glimpse of the ship was also the actors' first view of it, bringing about a more realistic performance.",
+          "retrieved": "2026-12-12"
+        },
+        {
+          "name": "Wikipedia: The Goonies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388234761",
+          "quote": "However, that particular scene in the final cut was actually the second take, due to the cast feeling so overwhelmed at first sight that the scene had to be reshot.",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "matuszak-38",
+      "start_ms": 5647725,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Chunk. - No, it's captain chunk.",
+        "cue_start_ms": 5647725,
+        "near": [
+          {
+            "text": "Sloth! How'd he get out?",
+            "cue_start_ms": 5630542
+          },
+          {
+            "text": "Sloth, save them! Save them, it's mouth and Stef!",
+            "cue_start_ms": 5632877
+          },
+          {
+            "text": "Give me the sword. Aah!",
+            "cue_start_ms": 5651855
+          },
+          {
+            "text": "Captain chunk says let's get the hell out of here!",
+            "cue_start_ms": 5654399
+          }
+        ]
+      },
+      "text": "John Matuszak died a few years after the film, at only 38, before Sloth became a cult favorite.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "American Cinematographer: Underground Wonders for The Goonies (AC, Dec. 1985)",
+          "url": "https://theasc.com/articles/underground-wonders-for-the-goonies",
+          "quote": "Former Oakland Raider defensive lineman John Matuszak played the role of Sloth under heavy prosthetic makeup. He, unfortunately, passed away just a few years later at the age of 38, before he could really see the lasting impact and cult status that both the movie and his memorable character would achieve.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cave-in",
+      "start_ms": 5971382,
+      "duration_ms": 12300,
+      "anchor": {
+        "text": "It's not a candle, it's dynamite! - Dynamite!",
+        "cue_start_ms": 5971382,
+        "near": [
+          {
+            "text": "I got the last candle. Mikey, get it.",
+            "cue_start_ms": 5963082
+          },
+          {
+            "text": "Is there a way out or what?",
+            "cue_start_ms": 5966669
+          },
+          {
+            "text": "This is a funny candle. It's sparkling.",
+            "cue_start_ms": 5968921
+          },
+          {
+            "text": "Mama: Women and children first!",
+            "cue_start_ms": 5999452
+          }
+        ]
+      },
+      "text": "ILM's cave-in used an 18-foot foam wall with rocks lightly glued to its face, struck from behind so they fell, shot at high speed. McAlister called it probably their most complicated shot.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "American Cinematographer: Underground Wonders for The Goonies (AC, Dec. 1985)",
+          "url": "https://theasc.com/articles/underground-wonders-for-the-goonies",
+          "quote": "We built a wall about 18 feet tall, made out of foam with urethane foam sprayed on the back. With very light glue and plaster we mounted rocks all over the face of this cliff, so that when we’d beat on the back side all the rocks would fall off. We shot it at high speed and added some smoke and light flares and such.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "American Cinematographer: Underground Wonders for The Goonies (AC, Dec. 1985)",
+          "url": "https://theasc.com/articles/underground-wonders-for-the-goonies",
+          "quote": "It was probably the most complicated shot in the movie for us.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "house-sold",
+      "start_ms": 6355432,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "you're looking at the richest people in astoria. Now sign it.",
+        "cue_start_ms": 6355432,
+        "near": [
+          {
+            "text": "That makes us the richest people in astoria.",
+            "cue_start_ms": 6348467
+          },
+          {
+            "text": "Perkins: Walsh",
+            "cue_start_ms": 6353430
+          },
+          {
+            "text": "I'm sure gonna miss being a goonie.",
+            "cue_start_ms": 6369154
+          },
+          {
+            "text": "What's she saying, mouth?",
+            "cue_start_ms": 6382960
+          }
+        ]
+      },
+      "text": "In 2023 the real Goonies house on 38th Street, built in 1896, sold for $1,650,777 to a Kansas entrepreneur who is a fan.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "The Oregon Encyclopedia (Oregon Historical Society): The Goonies (Film)",
+          "url": "https://www.oregonencyclopedia.org/articles/the-goonies-film/",
+          "quote": "In 2023, the 1896 Goonies house on 38th Street sold for $1,650,777 to a Kansas entrepreneur and Goonies fan.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "format": "factrack/0.2",
+  "title": "Breaking Bad: Felina",
+  "ids": {
+    "imdb": "tt0903747"
+  },
+  "episode": {
+    "season": 5,
+    "episode": 16
+  },
+  "reference": {
+    "runtime_ms": 3270253,
+    "release": "Breaking.Bad.S05E16.720p.HDTV.x264-IMMERSE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "title-anagram",
+      "start_ms": 316857,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Yes, hello, this is David Linn",
+        "cue_start_ms": 316857,
+        "near": [
+          {
+            "text": "from The New York Times.",
+            "cue_start_ms": 318826
+          },
+          {
+            "text": "May I speak with Susan, please?",
+            "cue_start_ms": 320444
+          }
+        ]
+      },
+      "text": "\"Felina\" is an anagram of \"finale\". It also nods to Feleena from \"El Paso\" by Marty Robbins, respelled so the anagram works.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Felina (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383688709",
+          "quote": "The episode title, \"Felina\", is an anagram of the word \"finale.\" It is also inspired by the character Feleena from the song \"El Paso\" by Marty Robbins, which is featured throughout the episode.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Felina (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383688709",
+          "quote": "The writers changed the subject's name from Feleena to Felina so that, when used as the title, it could serve as an anagram of finale.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alaska-hope",
+      "start_ms": 1090993,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "You said he moved to Alaska.",
+        "cue_start_ms": 1090993,
+        "near": [
+          {
+            "text": "I mean, um, you know.",
+            "cue_start_ms": 1084020
+          },
+          {
+            "text": "That's what I heard.",
+            "cue_start_ms": 1092745
+          },
+          {
+            "text": "Right on, Jesse.",
+            "cue_start_ms": 1094830
+          },
+          {
+            "text": "Passing the torch.",
+            "cue_start_ms": 1095981
+          }
+        ]
+      },
+      "text": "Gilligan likes to think Jesse gets away and really does move to Alaska, to a peaceful life close to nature.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "The Week: Breaking Bad: 7 secrets about the series finale (2013)",
+          "url": "https://theweek.com/articles/459440/breaking-bad-7-secrets-about-series-finale",
+          "quote": "All these terrible things he's witnessed are going to scar him as well, but the romantic in me wants to believe that he gets away with it and moves to Alaska and has a peaceful life communing with nature.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "The Week: Breaking Bad: 7 secrets about the series finale (2013)",
+          "url": "https://theweek.com/articles/459440/breaking-bad-7-secrets-about-series-finale",
+          "quote": "Breaking Bad leaves Jesse's future as an open-ended question, but both Vince Gilligan and star Aaron Paul think he has a brighter future on the horizon.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lottery-tickets",
+      "start_ms": 1941571,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Those numbers are GPS coordinates.",
+        "cue_start_ms": 1941571,
+        "near": [
+          {
+            "text": "on my birthday,",
+            "cue_start_ms": 1934814
+          },
+          {
+            "text": "and that I gave you that ticket.",
+            "cue_start_ms": 1938034
+          },
+          {
+            "text": "For what?",
+            "cue_start_ms": 1945658
+          },
+          {
+            "text": "A burial site.",
+            "cue_start_ms": 1950329
+          }
+        ]
+      },
+      "text": "Propmaster Mark Hansen prepped about a hundred of these tickets, in every state of wrinkled and dirty, all dusted with Albuquerque's red clay.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "DGA Quarterly: Shot to Remember: Walter White Comes Clean (2019)",
+          "url": "https://www.dga.org/craft/dgaq/issues/1903-summer-2019/shot-to-remember-breaking-bad",
+          "quote": "We have the best propmaster in the business, Mark Hansen. He had about a hundred of these tickets prepped in all possible variations of wrinkled and dirty, all of them dusted with the proper Albuquerque red iron oxide clay.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chekhov-ricin",
+      "start_ms": 3009105,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Kind of under the weather?",
+        "cue_start_ms": 3009105,
+        "near": [
+          {
+            "text": "It's Walt.",
+            "cue_start_ms": 3004768
+          },
+          {
+            "text": "How are you feeling?",
+            "cue_start_ms": 3007103
+          },
+          {
+            "text": "Like you've got the flu?",
+            "cue_start_ms": 3012325
+          },
+          {
+            "text": "That would be the ricin I gave you.",
+            "cue_start_ms": 3015195
+          }
+        ]
+      },
+      "text": "Leaving the ricin unused was never an option: the writers follow Chekhov's rule that a gun shown in Act 1 must go off by Act 3.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Salon: Vince Gilligan explains inspiration behind \"Breaking Bad\" ending (2013)",
+          "url": "https://salon.com/2013/09/30/vince_gilligan_explains_inspiration_behind_breaking_bad_ending",
+          "quote": "The writers and I all subscribe to the dramatic philosophy of playwright Chekhov, who said that if you establish a gun in Act 1, you better have it get fired at somebody by Act 3.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

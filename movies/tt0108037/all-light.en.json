@@ -1,0 +1,287 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Sandlot",
+  "ids": {
+    "imdb": "tt0108037"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6060000,
+    "release": "The.Sandlot.1993.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "called-shot-inning",
+      "start_ms": 64773,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The story goes that in the bottom of the ninth inning with two outs,",
+        "cue_start_ms": 64773,
+        "near": [
+          {
+            "text": "and it happened in the 1932 World Series.",
+            "cue_start_ms": 60935
+          },
+          {
+            "text": "a full count, and the tying run on base,",
+            "cue_start_ms": 68401
+          }
+        ]
+      },
+      "text": "The real called shot didn't come at the end of the game. Ruth hit it in the fifth inning of Game 3 at Wrigley Field, with the score tied 4–4.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Babe Ruth's called shot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386909867",
+          "quote": "Babe Ruth's called shot was a home run hit by Babe Ruth of the New York Yankees against the Chicago Cubs in the fifth inning of Game 3 of the 1932 World Series, held on October 1, 1932, at Wrigley Field in Chicago.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Babe Ruth's called shot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386909867",
+          "quote": "With the score tied 4–4 in the fifth inning, he took strike one from pitcher Charlie Root.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dodger-dog",
+      "start_ms": 1020102,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yeah, yeah. Oscar Mayer even. Foot-long!",
+        "cue_start_ms": 1020102,
+        "near": [
+          {
+            "text": "Come on, Benny, man. The kid is a L-7 weenie.",
+            "cue_start_ms": 1013721
+          },
+          {
+            "text": "Dodger dog! A weenie!",
+            "cue_start_ms": 1023647
+          }
+        ]
+      },
+      "text": "Fitting pair of insults: the Dodger Stadium hot dog started out sold as a \"Foot Long\". Thomas Arthur, concessions manager there from 1962, renamed it the Dodger Dog, since it's only 10 inches.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Dodger Dog",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378573210",
+          "quote": "The \"Dodger Dog\" was created by Thomas Arthur, who worked for 29 years (1962–1991) as the food concessions manager at Dodger Stadium.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Dodger Dog",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378573210",
+          "quote": "Originally, the 10-inch dog was sold as a \"Foot Long\", but Thomas Arthur decided truth in advertising was the best path.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "squints-lawsuit",
+      "start_ms": 1744826,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The legend of The Beast goes back a long time...",
+        "cue_start_ms": 1744826,
+        "near": [
+          {
+            "text": "Now quiet.",
+            "cue_start_ms": 1740739
+          },
+          {
+            "text": "before any of us could even pick up a baseball.",
+            "cue_start_ms": 1751332
+          }
+        ]
+      },
+      "text": "A real childhood classmate of Evans, Michael Polydoros, sued Fox in 1998, saying Squints was based on him and humiliated him. He lost: the courts sided with the filmmakers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "In 1998, Michael Polydoros sued 20th Century Fox and the producers of the film for defamation.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "Polydoros, a childhood classmate of David Mickey Evans, the writer and director of The Sandlot, claimed that the character Michael \"Squints\" Palledorous was derogatory and caused him shame and humiliation.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "The trial court found in favor of the film-makers, and that finding was affirmed by the California Court of Appeal.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "trabant",
+      "start_ms": 3019433,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's ride!",
+        "cue_start_ms": 3019433,
+        "near": [
+          {
+            "text": "- Smooth. - The best.",
+            "cue_start_ms": 3018098
+          }
+        ]
+      },
+      "text": "The spinning ride is a Trabant, and it's early: Chance sold the first Trabant in 1963, a year after the summer this story takes place.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "While celebrating their victory at a fair that night, all the boys get sick after chewing tobacco and riding the Trabant.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Trabant (ride)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1255092163",
+          "quote": "The Wipeout and Trabant are models of amusement rides manufactured by Chance Rides.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Trabant (ride)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1255092163",
+          "quote": "The first ride was sold in 1963 and it became very popular with traveling shows.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "In 1962, Scott \"Scotty\" Smalls moves to the San Fernando Valley",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "karen-allen",
+      "start_ms": 3767054,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Even my own mom, a grown-up girl,",
+        "cue_start_ms": 3767054,
+        "near": [
+          {
+            "text": "It was salt in an open wound.",
+            "cue_start_ms": 3764635
+          },
+          {
+            "text": "knew who Babe Ruth was.",
+            "cue_start_ms": 3770016
+          }
+        ]
+      },
+      "text": "Smalls's mom is Karen Allen, Marion Ravenwood from Raiders of the Lost Ark. She came back to that role in Kingdom of the Crystal Skull and Dial of Destiny.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Karen Allen",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389192718",
+          "quote": "Allen's career-changing role came with the blockbuster movie Raiders of the Lost Ark (1981), directed by Steven Spielberg, in which she played Marion Ravenwood",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Karen Allen",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389192718",
+          "quote": "She reprised her role as Marion Ravenwood in Indiana Jones and the Kingdom of the Crystal Skull (2008) and Indiana Jones and the Dial of Destiny (2023).",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pf-flyers",
+      "start_ms": 4694106,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "shoes guaranteed to make a kid run faster and jump higher,",
+        "cue_start_ms": 4694106,
+        "near": [
+          {
+            "text": "even when Benny brought out the secret weapon,",
+            "cue_start_ms": 4691311
+          },
+          {
+            "text": "We can't let him do this, man.",
+            "cue_start_ms": 4700779
+          }
+        ]
+      },
+      "text": "Benny's shoes are PF Flyers \"Center Hi\". The brand made a limited-edition shoe for the movie's 20th anniversary and reissued it again in 2018.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: PF Flyers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390508274",
+          "quote": "The \"Center Hi\" was also the same model featured in 1993's The Sandlot.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: PF Flyers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390508274",
+          "quote": "P.F. Flyers featured in the 1993 film The Sandlot; for the film's 20th anniversary, a limited edition shoe was made. In 2018, P.F. Flyers created another limited run reissue.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pablo",
+      "start_ms": 5743571,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now pinch running for the Los Angeles Dodgers,",
+        "cue_start_ms": 5743571,
+        "near": [
+          {
+            "text": "And the nickname stuck with him for the rest of his life.",
+            "cue_start_ms": 5738774
+          },
+          {
+            "text": "Benny \"the Jet\" Rodriguez!",
+            "cue_start_ms": 5745573
+          }
+        ]
+      },
+      "text": "Grown-up Benny is Mike Vitar's real older brother, Pablo, who joined the Los Angeles Police Department in 1996.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Mike Vitar",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1354803457",
+          "quote": "His older brother, Pablo, played the older version of his character, Benny, in The Sandlot, after which he joined the Los Angeles Police Department in 1996.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

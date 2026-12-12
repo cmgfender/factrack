@@ -1,0 +1,1277 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Sandlot",
+  "ids": {
+    "imdb": "tt0108037"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6060000,
+    "release": "The.Sandlot.1993.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "called-shot-inning",
+      "start_ms": 64773,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The story goes that in the bottom of the ninth inning with two outs,",
+        "cue_start_ms": 64773,
+        "near": [
+          {
+            "text": "and it happened in the 1932 World Series.",
+            "cue_start_ms": 60935
+          },
+          {
+            "text": "a full count, and the tying run on base,",
+            "cue_start_ms": 68401
+          }
+        ]
+      },
+      "text": "The real called shot didn't come at the end of the game. Ruth hit it in the fifth inning of Game 3 at Wrigley Field, with the score tied 4–4.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Babe Ruth's called shot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386909867",
+          "quote": "Babe Ruth's called shot was a home run hit by Babe Ruth of the New York Yankees against the Chicago Cubs in the fifth inning of Game 3 of the 1932 World Series, held on October 1, 1932, at Wrigley Field in Chicago.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Babe Ruth's called shot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386909867",
+          "quote": "With the score tied 4–4 in the fifth inning, he took strike one from pitcher Charlie Root.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "narrator-evans",
+      "start_ms": 210418,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I was from another state, and I didn't have a single friend in a thousand miles.",
+        "cue_start_ms": 210418,
+        "near": [
+          {
+            "text": "it should've started off with loads of great things happening for me...",
+            "cue_start_ms": 203953
+          },
+          {
+            "text": "It was a lousy way to end up the fifth grade,",
+            "cue_start_ms": 215965
+          }
+        ]
+      },
+      "text": "The grown-up Smalls narrating the movie is its director and co-writer, David Mickey Evans, uncredited.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "David Mickey Evans as adult Scott Smalls (narrator, voice-only, uncredited)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: David Mickey Evans",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389192449",
+          "quote": "A baseball fan, Evans directed and co-wrote The Sandlot (1993).",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "salt-lake",
+      "start_ms": 329037,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'd never seen anyplace like it.",
+        "cue_start_ms": 329037,
+        "near": [
+          {
+            "text": "I'd followed them to the sandlot once after school.",
+            "cue_start_ms": 325491
+          },
+          {
+            "text": "It was like their own little baseball kingdom or something.",
+            "cue_start_ms": 331748
+          }
+        ]
+      },
+      "text": "The story is set in California's San Fernando Valley, but the sandlot is in Utah. Filming started in Salt Lake City in June 1992, and most of it was shot along the Wasatch Front.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "Filming began in June 1992 in Salt Lake City, Utah.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: American Fork, Utah",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390270270",
+          "quote": "The 1992 film The Sandlot was mostly filmed on the Wasatch Front.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "In 1962, Scott \"Scotty\" Smalls moves to the San Fernando Valley with his unnamed mother and new stepfather, Bill.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vitar-carnival",
+      "start_ms": 414831,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, Benny! Come on, Benny! Hit a homer!",
+        "cue_start_ms": 414831,
+        "near": [
+          {
+            "text": "- Come on! - Hey, batter, batter, batter!",
+            "cue_start_ms": 417625
+          },
+          {
+            "text": "Watch out!",
+            "cue_start_ms": 420753
+          }
+        ]
+      },
+      "text": "Mike Vitar, Benny, found acting by chance: a casting manager spotted him standing in line for a ride at a school carnival. He gave up acting after 1997.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Mike Vitar",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1354803457",
+          "quote": "He started acting as a teenager when a casting manager spotted him in line for a ride at a school carnival. Vitar retired from acting after 1997.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bidding",
+      "start_ms": 603894,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "But I'm not good at anything, Mom.",
+        "cue_start_ms": 603894,
+        "near": [
+          {
+            "text": "Lots of them.",
+            "cue_start_ms": 599599
+          },
+          {
+            "text": "Face it. I'm just an egghead.",
+            "cue_start_ms": 606731
+          }
+        ]
+      },
+      "text": "Danny DeVito and Richard Donner were among the producers who tried to buy this script. Island World won it and let Evans direct, after Donner had replaced him on his earlier script, Radio Flyer.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "The film was announced in 1991, with Danny DeVito, Michael Shamberg, Richard Donner, and Lauren Shuler Donner trying to buy the rights to the screenplay and produce the film.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "Eventually Island World won the rights, and hired David Mickey Evans to direct the script he co-wrote with Robert Gunter.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: David Mickey Evans",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389192449",
+          "quote": "The former was originally to be directed by Evans, but he was replaced by Richard Donner due to his inexperience.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "script-sale",
+      "start_ms": 778110,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Okay. Scotty, keep your eye on the ball.",
+        "cue_start_ms": 778110,
+        "near": [
+          {
+            "text": "Okay. Got it.",
+            "cue_start_ms": 781322
+          },
+          {
+            "text": "Ow! Oh, my eye!",
+            "cue_start_ms": 786410
+          }
+        ]
+      },
+      "text": "Selling this script made Evans one of the best-paid screenwriters of the day: it went for over $1,000,000.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: David Mickey Evans",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389192449",
+          "quote": "Evans became one of the highest paid screenwriters during this time, selling the screenplays to both Radio Flyer and The Sandlot for over $1,000,000 each.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leopardi",
+      "start_ms": 949573,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mike \"Squints\" Palledorous.",
+        "cue_start_ms": 949573,
+        "near": [
+          {
+            "text": "Anyway, Scott, that's Timmy and Tommy Timmons.",
+            "cue_start_ms": 944485
+          },
+          {
+            "text": "Alan McClellan. We call him Yeah-Yeah.",
+            "cue_start_ms": 952159
+          }
+        ]
+      },
+      "text": "Chauncey Leopardi was 11 when he played Squints. He later turned up as the bully Alan White on Freaks and Geeks.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Chauncey Leopardi",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381662193",
+          "quote": "He is best known for his role at 11 years old as Michael \"Squints\" Palledorous in the 1993 film The Sandlot.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Chauncey Leopardi",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381662193",
+          "quote": "He also appeared as bully Alan White on the short-lived NBC series Freaks and Geeks",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dodger-dog",
+      "start_ms": 1020102,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yeah, yeah. Oscar Mayer even. Foot-long!",
+        "cue_start_ms": 1020102,
+        "near": [
+          {
+            "text": "Come on, Benny, man. The kid is a L-7 weenie.",
+            "cue_start_ms": 1013721
+          },
+          {
+            "text": "Dodger dog! A weenie!",
+            "cue_start_ms": 1023647
+          }
+        ]
+      },
+      "text": "Fitting pair of insults: the Dodger Stadium hot dog started out sold as a \"Foot Long\". Thomas Arthur, concessions manager there from 1962, renamed it the Dodger Dog, since it's only 10 inches.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Dodger Dog",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378573210",
+          "quote": "The \"Dodger Dog\" was created by Thomas Arthur, who worked for 29 years (1962–1991) as the food concessions manager at Dodger Stadium.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Dodger Dog",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378573210",
+          "quote": "Originally, the 10-inch dog was sold as a \"Foot Long\", but Thomas Arthur decided truth in advertising was the best path.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mighty-ducks",
+      "start_ms": 1052593,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Smalls, you take left center, okay?",
+        "cue_start_ms": 1052593,
+        "near": [
+          {
+            "text": "Man, base up, you blockheads.",
+            "cue_start_ms": 1044126
+          },
+          {
+            "text": "Okay. Um, where exactly is that?",
+            "cue_start_ms": 1055387
+          }
+        ]
+      },
+      "text": "Benny and Kenny both ended up in the Mighty Ducks films. Brandon Adams played Jesse Hall in the first two, and Mike Vitar played Luis Mendoza in the last two.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Brandon Adams (actor)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1376018066",
+          "quote": "known for having played Jesse Hall in the first two Mighty Ducks movies and Kenny DeNunez in The Sandlot.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Mike Vitar",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1354803457",
+          "quote": "appeared as Benjamin Franklin \"Benny the Jet\" Rodriguez in The Sandlot (1993) and Luis Mendoza in the final two Mighty Ducks films.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "renna",
+      "start_ms": 1416456,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hamilton \"the Babe\" Porter.",
+        "cue_start_ms": 1416456,
+        "near": [
+          {
+            "text": "\"Long-ball\" Porter.",
+            "cue_start_ms": 1420043
+          },
+          {
+            "text": "Come on, DeNunez.",
+            "cue_start_ms": 1421711
+          }
+        ]
+      },
+      "text": "This was Patrick Renna's first audition, and he was the last of the boys to be cast. The Boston kid had played Little League himself.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Patrick Renna",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1371318508",
+          "quote": "The Sandlot was his first audition, in which Renna was the last to be cast.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Patrick Renna",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1371318508",
+          "quote": "As a child, Renna played Little League Baseball.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Patrick Renna",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1371318508",
+          "quote": "Renna was born on the North End of Boston on March 3, 1979.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "squints-lawsuit",
+      "start_ms": 1744826,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The legend of The Beast goes back a long time...",
+        "cue_start_ms": 1744826,
+        "near": [
+          {
+            "text": "Now quiet.",
+            "cue_start_ms": 1740739
+          },
+          {
+            "text": "before any of us could even pick up a baseball.",
+            "cue_start_ms": 1751332
+          }
+        ]
+      },
+      "text": "A real childhood classmate of Evans, Michael Polydoros, sued Fox in 1998, saying Squints was based on him and humiliated him. He lost: the courts sided with the filmmakers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "In 1998, Michael Polydoros sued 20th Century Fox and the producers of the film for defamation.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "Polydoros, a childhood classmate of David Mickey Evans, the writer and director of The Sandlot, claimed that the character Michael \"Squints\" Palledorous was derogatory and caused him shame and humiliation.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "The trial court found in favor of the film-makers, and that finding was affirmed by the California Court of Appeal.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shelton",
+      "start_ms": 2017598,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Wendy Peffercorn. Mmm.",
+        "cue_start_ms": 2017598,
+        "near": [
+          {
+            "text": "- What's the matter? - Geez.",
+            "cue_start_ms": 2004919
+          },
+          {
+            "text": "- Whoa! - Wow!",
+            "cue_start_ms": 2021728
+          }
+        ]
+      },
+      "text": "Wendy is Marley Shelton, billed here as \"Marlee\". This role raised her profile; she later turned up in Sin City and Grindhouse.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "Marley Shelton (credited as Marlee Shelton) as Wendy Peffercorn",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Marley Shelton",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388478001",
+          "quote": "Shelton found her profile raised significantly when she appeared in the 1993 film The Sandlot, playing the lifeguard Wendy Peffercorn.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Marley Shelton",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388478001",
+          "quote": "She is best known for her roles as Wendy Peffercorn in The Sandlot (1993), the Customer in Sin City (2005), Dr. Dakota Block in Grindhouse (2007)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ogden-pool",
+      "start_ms": 2128626,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Scam pool honeys!",
+        "cue_start_ms": 2128626,
+        "near": [
+          {
+            "text": "So what are we gonna do?",
+            "cue_start_ms": 2122328
+          },
+          {
+            "text": "Benny would've played ball all day, all night,",
+            "cue_start_ms": 2133131
+          }
+        ]
+      },
+      "text": "The pool scenes were shot at the Lorin Farr Community Pool in Ogden, Utah, next to the city's old stadium.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Ogden Stadium",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384320931",
+          "quote": "Pool scenes in the 1993 sports film The Sandlot were filmed at the Lorin Farr Community Pool near the stadium.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Ogden Stadium",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384320931",
+          "quote": "Ogden Stadium, also known as Ogden Pioneer Stadium, is a multi-purpose stadium located within Lorin Farr Park",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "magic-moment",
+      "start_ms": 2482229,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He did. He had kissed a woman,",
+        "cue_start_ms": 2482229,
+        "near": [
+          {
+            "text": "and he had kissed her long and good.",
+            "cue_start_ms": 2484940
+          },
+          {
+            "text": "We got banned from the pool forever that day.",
+            "cue_start_ms": 2487485
+          }
+        ]
+      },
+      "text": "The kiss plays to the Drifters' original \"This Magic Moment\", with Ben E. King on lead. It peaked at No. 16 in April 1960.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: This Magic Moment",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390606093",
+          "quote": "It was first recorded by the Drifters, with Ben E. King singing lead.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: This Magic Moment",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390606093",
+          "quote": "The Drifters version spent 11 weeks on the Billboard Hot 100 and reached No. 16 on April 2, 1960.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "horneff",
+      "start_ms": 2720050,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Shut your mouth, Phillips.",
+        "cue_start_ms": 2720050,
+        "near": [
+          {
+            "text": "Yeah, it's easy when you play with a bunch of rejects and a fat kid, Rodriguez.",
+            "cue_start_ms": 2716046
+          },
+          {
+            "text": "What'd you say, crap face?",
+            "cue_start_ms": 2721385
+          }
+        ]
+      },
+      "text": "Phillips was Wil Horneff's first film role. Leads in Ghost in the Machine and Born to Be Wild came soon after.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Wil Horneff",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386908627",
+          "quote": "His first film appearance was a relatively minor role in the cult film The Sandlot as Phillips, the arch-rival of the title characters.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Wil Horneff",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386908627",
+          "quote": "This was soon followed by an appearance in the TV series Law & Order, as well as leading roles in films such as Ghost in the Machine and Born to Be Wild.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "american-fork",
+      "start_ms": 2942689,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So we all went to celebrate,",
+        "cue_start_ms": 2942689,
+        "near": [
+          {
+            "text": "In fact, we beat the crap out of those guys.",
+            "cue_start_ms": 2940228
+          },
+          {
+            "text": "and we did the stupidest thing any of us had ever done.",
+            "cue_start_ms": 2945067
+          }
+        ]
+      },
+      "text": "The carnival was set up in American Fork, Utah, on State Street by Robinson Park.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: American Fork, Utah",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390270270",
+          "quote": "The carnival scene was filmed in American Fork on State Street by Robinson Park.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tequila",
+      "start_ms": 2987401,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's plug, wad, chewing tobacco.",
+        "cue_start_ms": 2987401,
+        "near": [
+          {
+            "text": "Geez, Smalls. I suppose you don't even know who the Babe is either.",
+            "cue_start_ms": 2980769
+          },
+          {
+            "text": "What do you do with it?",
+            "cue_start_ms": 2990696
+          }
+        ]
+      },
+      "text": "The chew is Big Chief, and the ride that follows is set to the Champs' \"Tequila\", a No. 1 hit from 1958 that won a Grammy at the very first ceremony.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Tequila (The Champs song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390435760",
+          "quote": "The song was featured in the famous carnival scene from the 1993 film, The Sandlot, where the main characters get sick from Big Chief chewing tobacco",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Tequila (The Champs song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390435760",
+          "quote": "It became a No. 1 hit on both the pop and R&B charts at the time of its release",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Tequila (The Champs song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390435760",
+          "quote": "In 1958, \"Tequila\" won a Grammy for Best Rhythm & Blues Performance at the 1st Annual Grammy Awards.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "trabant",
+      "start_ms": 3019433,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's ride!",
+        "cue_start_ms": 3019433,
+        "near": [
+          {
+            "text": "- Smooth. - The best.",
+            "cue_start_ms": 3018098
+          }
+        ]
+      },
+      "text": "The spinning ride is a Trabant, and it's early: Chance sold the first Trabant in 1963, a year after the summer this story takes place.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "While celebrating their victory at a fair that night, all the boys get sick after chewing tobacco and riding the Trabant.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Trabant (ride)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1255092163",
+          "quote": "The Wipeout and Trabant are models of amusement rides manufactured by Chance Rides.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Trabant (ride)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1255092163",
+          "quote": "The first ride was sold in 1963 and it became very popular with traveling shows.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "In 1962, Scott \"Scotty\" Smalls moves to the San Fernando Valley",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bazooka",
+      "start_ms": 3208914,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "we swore off the hard stuff forever and just stuck to Bazooka.",
+        "cue_start_ms": 3208914,
+        "near": [
+          {
+            "text": "A couple days after we all got over acting like big shots,",
+            "cue_start_ms": 3205368
+          },
+          {
+            "text": "The day we all got back together for some baseball",
+            "cue_start_ms": 3213793
+          }
+        ]
+      },
+      "text": "Bazooka was a postwar gum: Topps launched it in 1947 for a penny, and started wrapping it in Bazooka Joe comics in 1953.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Bazooka (chewing gum)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384822430",
+          "quote": "Bazooka bubble gum was launched shortly after World War II in 1947 in the U.S. by the Topps Company of Brooklyn, New York.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Bazooka (chewing gum)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384822430",
+          "quote": "The bubble gum was packaged in a red, white, and blue color scheme and originally sold for 1 penny.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Bazooka (chewing gum)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384822430",
+          "quote": "Beginning in 1953, Topps changed the packaging to include small comic strips with the gum, featuring the character \"Bazooka Joe\".",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sylvester",
+      "start_ms": 3579909,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "But it was signed by Babe Ruth.",
+        "cue_start_ms": 3579909,
+        "near": [
+          {
+            "text": "and swiped a ball that was signed by Babe Ruth,",
+            "cue_start_ms": 3570066
+          },
+          {
+            "text": "Babe Ruth!",
+            "cue_start_ms": 3597594
+          }
+        ]
+      },
+      "text": "Ruth's most famous signed ball: in 1926 he wrote a promise of a home run on one for Johnny Sylvester, a hospitalized 11-year-old, then hit three in that Wednesday's World Series game.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Babe Ruth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390775388",
+          "quote": "The 1926 World Series was also known for Ruth's promise to Johnny Sylvester, a hospitalized 11-year-old boy who had been injured by a kick from a horse.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Babe Ruth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390775388",
+          "quote": "Ruth went on to hit three home runs in Game 4 of the World Series that Wednesday.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "karen-allen",
+      "start_ms": 3767054,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Even my own mom, a grown-up girl,",
+        "cue_start_ms": 3767054,
+        "near": [
+          {
+            "text": "It was salt in an open wound.",
+            "cue_start_ms": 3764635
+          },
+          {
+            "text": "knew who Babe Ruth was.",
+            "cue_start_ms": 3770016
+          }
+        ]
+      },
+      "text": "Smalls's mom is Karen Allen, Marion Ravenwood from Raiders of the Lost Ark. She came back to that role in Kingdom of the Crystal Skull and Dial of Destiny.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Karen Allen",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389192718",
+          "quote": "Allen's career-changing role came with the blockbuster movie Raiders of the Lost Ark (1981), directed by Steven Spielberg, in which she played Marion Ravenwood",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Karen Allen",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389192718",
+          "quote": "She reprised her role as Marion Ravenwood in Indiana Jones and the Kingdom of the Crystal Skull (2008) and Indiana Jones and the Dial of Destiny (2023).",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "heading-home",
+      "start_ms": 3962541,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Obviously, we're dealing with a superior intelligence.",
+        "cue_start_ms": 3962541,
+        "near": [
+          {
+            "text": "I think we've seriously underestimated The Beast.",
+            "cue_start_ms": 3958162
+          },
+          {
+            "text": "Okay, guys, almost ready.",
+            "cue_start_ms": 3970007
+          }
+        ]
+      },
+      "text": "Leopardi played Squints again 14 years later, in the 2007 sequel The Sandlot: Heading Home.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Chauncey Leopardi",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381662193",
+          "quote": "In 2007, he reprised his role of \"Squints\" in the third installment of The Sandlot series, 14 years after the original film's release.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "erector",
+      "start_ms": 4282069,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I collected every piece of Erector Set I had,",
+        "cue_start_ms": 4282069,
+        "near": [
+          {
+            "text": "So we quit messing around and pulled out all the stops.",
+            "cue_start_ms": 4278774
+          },
+          {
+            "text": "science against nature.",
+            "cue_start_ms": 4287866
+          }
+        ]
+      },
+      "text": "A.C. Gilbert dreamed up the Erector Set in 1911 watching steel girders go up to electrify a train line, and started selling it in 1913.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Erector Set",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381663354",
+          "quote": "Erector was first envisioned by Alfred Carlton Gilbert (A.C. Gilbert) in 1911, as he rode the train from New Haven to New York City.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Erector Set",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381663354",
+          "quote": "This section of track was being converted to electrical power, and Gilbert watched as steel girders were erected to carry the power lines, inspiring him to develop the toy.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Erector Set",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381663354",
+          "quote": "The first Erector set was made there in 1913",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lafleur",
+      "start_ms": 4522518,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You're the Babe.",
+        "cue_start_ms": 4522518,
+        "near": [
+          {
+            "text": "But you're really him.",
+            "cue_start_ms": 4517930
+          },
+          {
+            "text": "Of Crash, and a hundred other dopey names.",
+            "cue_start_ms": 4528065
+          }
+        ]
+      },
+      "text": "Ruth is Art LaFleur, who had already played a real ballplayer in Field of Dreams: Chick Gandil, of 1919 Black Sox infamy.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "Art LaFleur as Babe Ruth \"The Great Bambino\"",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Art LaFleur",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390074136",
+          "quote": "In addition to playing Babe Ruth, LaFleur also appeared as baseball player Chick Gandil of 1919 Black Sox infamy, in Field of Dreams.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pf-flyers",
+      "start_ms": 4694106,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "shoes guaranteed to make a kid run faster and jump higher,",
+        "cue_start_ms": 4694106,
+        "near": [
+          {
+            "text": "even when Benny brought out the secret weapon,",
+            "cue_start_ms": 4691311
+          },
+          {
+            "text": "We can't let him do this, man.",
+            "cue_start_ms": 4700779
+          }
+        ]
+      },
+      "text": "Benny's shoes are PF Flyers \"Center Hi\". The brand made a limited-edition shoe for the movie's 20th anniversary and reissued it again in 2018.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: PF Flyers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390508274",
+          "quote": "The \"Center Hi\" was also the same model featured in 1993's The Sandlot.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: PF Flyers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390508274",
+          "quote": "P.F. Flyers featured in the 1993 film The Sandlot; for the film's 20th anniversary, a limited edition shoe was made. In 2018, P.F. Flyers created another limited run reissue.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wipe-out",
+      "start_ms": 4901354,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yeah! All right, Benny!",
+        "cue_start_ms": 4901354,
+        "near": [
+          {
+            "text": "Oh, shit!",
+            "cue_start_ms": 4903023
+          },
+          {
+            "text": "Come on! What are we waiting for? Let's get him!",
+            "cue_start_ms": 4917871
+          }
+        ]
+      },
+      "text": "The chase music, the Surfaris' \"Wipe Out\", is from the future too: the single first came out in January 1963.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Wipe Out (song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390462152",
+          "quote": "The single was first issued on the independent label DFS in January 1963 and Princess in February, then picked up for national distribution on Dot in April.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Wipe Out (song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390462152",
+          "quote": "the tune was first performed and recorded by the Surfaris, who became famous with the single in 1963.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jones",
+      "start_ms": 5376204,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So you're the ones that've been making all that racket.",
+        "cue_start_ms": 5376204,
+        "near": [
+          {
+            "text": "We tried to get it back.",
+            "cue_start_ms": 5374911
+          },
+          {
+            "text": "Yes, sir.",
+            "cue_start_ms": 5378790
+          }
+        ]
+      },
+      "text": "Mr. Mertle is James Earl Jones, back in a baseball fable after playing Terence Mann in 1989's Field of Dreams. He's the only cast member who returned for The Sandlot 2.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Field of Dreams",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390911836",
+          "quote": "James Earl Jones as Terence Mann",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "The Sandlot 2 (2005) – a direct-to-video sequel in which a new Sandlot gang is featured.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Field of Dreams",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390911836",
+          "quote": "The film was released on April 21, 1989, by Universal Pictures in the United States",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "The only returning cast member is James Earl Jones as Mr. Mertle.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "murderers-row",
+      "start_ms": 5506000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, man. Murderers' Row!",
+        "cue_start_ms": 5506000,
+        "near": [
+          {
+            "text": "Lou Gehrig!",
+            "cue_start_ms": 5509504
+          },
+          {
+            "text": "Babe Ruth!",
+            "cue_start_ms": 5511714
+          }
+        ]
+      },
+      "text": "Murderers' Row means the top six of the 1927 Yankees lineup: Combs, Koenig, Ruth, Gehrig, Meusel and Lazzeri. That team went 110–44 and swept the World Series.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Murderers' Row",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385410962",
+          "quote": "The nickname is particularly used for the first six hitters in the 1927 team lineup: Earle Combs, Mark Koenig, Babe Ruth, Lou Gehrig, Bob Meusel, and Tony Lazzeri.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Murderers' Row",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385410962",
+          "quote": "they went 110–44 (.714) the next year, won the A.L. pennant by 19 games, and swept the Pittsburgh Pirates in the World Series.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "george",
+      "start_ms": 5539659,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "George? I sure did. And he knew me.",
+        "cue_start_ms": 5539659,
+        "near": [
+          {
+            "text": "You knew Babe Ruth?",
+            "cue_start_ms": 5537406
+          },
+          {
+            "text": "He was almost as great a hitter as I was.",
+            "cue_start_ms": 5544038
+          }
+        ]
+      },
+      "text": "Babe Ruth's real name was George Herman Ruth. He broke in as a star left-handed pitcher for the Red Sox before the Yankees made him a slugger.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Babe Ruth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390775388",
+          "quote": "George Herman \"Babe\" Ruth (February 6, 1895 – August 16, 1948) was an American professional baseball player",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Babe Ruth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390775388",
+          "quote": "he began his MLB career as a star left-handed pitcher for the Boston Red Sox, but achieved his greatest fame as a slugging outfielder for the New York Yankees.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tv-series",
+      "start_ms": 5693688,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Squints grew up and married Wendy Peffercorn.",
+        "cue_start_ms": 5693688,
+        "near": [
+          {
+            "text": "but they became multimillionaires when they invented mini-malls.",
+            "cue_start_ms": 5688265
+          },
+          {
+            "text": "They have nine kids.",
+            "cue_start_ms": 5696524
+          }
+        ]
+      },
+      "text": "A Disney+ sequel series would have brought the whole original gang back as grown-ups coaching their kids in the 1980s. It was cancelled in November 2023 because of the long SAG-AFTRA strike.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot (franchise)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387418552",
+          "quote": "Each of the original cast members was confirmed to reprise their roles from the first film.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot (franchise)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387418552",
+          "quote": "The series was going to take place during the 1980s with each of the original characters, now in their 30's, coaching their collective children.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot (franchise)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387418552",
+          "quote": "In November 2023, the series was cancelled due to the lengthy SAG-AFTRA strike.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pablo",
+      "start_ms": 5743571,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now pinch running for the Los Angeles Dodgers,",
+        "cue_start_ms": 5743571,
+        "near": [
+          {
+            "text": "And the nickname stuck with him for the rest of his life.",
+            "cue_start_ms": 5738774
+          },
+          {
+            "text": "Benny \"the Jet\" Rodriguez!",
+            "cue_start_ms": 5745573
+          }
+        ]
+      },
+      "text": "Grown-up Benny is Mike Vitar's real older brother, Pablo, who joined the Los Angeles Police Department in 1996.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Mike Vitar",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1354803457",
+          "quote": "His older brother, Pablo, played the older version of his character, Benny, in The Sandlot, after which he joined the Los Angeles Police Department in 1996.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "arliss",
+      "start_ms": 5793204,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I don't believe it! The Jet stole home! The Jet stole home!",
+        "cue_start_ms": 5793204,
+        "near": [
+          {
+            "text": "Safe! Safe! Safe!",
+            "cue_start_ms": 5790868
+          }
+        ]
+      },
+      "text": "The grown-up Smalls in the broadcast booth is Arliss Howard, uncredited.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "Arliss Howard as adult Scott Smalls (live action, uncredited)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "As adults, Smalls is a sports commentator and Benny plays for the Los Angeles Dodgers.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "newman-score",
+      "start_ms": 5900000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I don't believe it! The Jet stole home! The Jet stole home!",
+        "cue_start_ms": 5793204,
+        "near": [
+          {
+            "text": "Safe! Safe! Safe!",
+            "cue_start_ms": 5790868
+          }
+        ]
+      },
+      "text": "David Newman's score wasn't released at all until 2006, as a limited CD. An expanded edition followed in 2018 for the 25th anniversary.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "The film's original score was composed by David Newman, and was not released until 2006, when a limited edition was released as part of the Varèse Sarabande CD Club.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Sandlot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390803214",
+          "quote": "Subsequently, in 2018 a remastered and expanded limited edition re-issue of the original motion picture score was published by La-La Land Records in observance of the film's 25th anniversary.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

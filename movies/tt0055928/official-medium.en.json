@@ -1,0 +1,476 @@
+{
+  "format": "factrack/0.2",
+  "title": "Dr. No",
+  "ids": {
+    "imdb": "tt0055928"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6590000,
+    "release": "Bond.50.Dr.No.1962.BluRay.1080p.DTS-HD.MA.5.1.AVC.REMUX-FraMeSToR"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "theme-barry",
+      "start_ms": 85000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "W6N, W6N, W6N, calling GYW.",
+        "cue_start_ms": 268685,
+        "near": [
+          {
+            "text": "How do you hear me? Over.",
+            "cue_start_ms": 275150
+          }
+        ]
+      },
+      "text": "John Barry arranged the theme without credit. He later claimed he wrote it, but Norman won two libel cases over that, the last against The Sunday Times in 2001.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "John Barry, who would later go on to compose the music for eleven Bond films, arranged the Bond theme but was uncredited",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Monty Norman",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380430703",
+          "quote": "Norman won two different libel actions refuting Barry's claim that he was the composer, the last against The Sunday Times in 2001.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rights-50k",
+      "start_ms": 385010,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No, sir, it's not a technical fault.",
+        "cue_start_ms": 385010,
+        "near": [
+          {
+            "text": "Yes, sir.",
+            "cue_start_ms": 387512
+          }
+        ]
+      },
+      "text": "Fleming sold the screen rights to all his Bond novels for $50,000, holding back only Casino Royale and Thunderball.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "Fleming sold him the rights to all of the James Bond novels except Casino Royale and Thunderball for $50,000.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "topical",
+      "start_ms": 700074,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "More or less.",
+        "cue_start_ms": 700074,
+        "near": [
+          {
+            "text": "with a radio beam or something, isn't it?",
+            "cue_start_ms": 698031
+          }
+        ]
+      },
+      "text": "The story felt timely: there were claims that American rockets tested at Cape Canaveral were going astray.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "Broccoli and Saltzman chose Dr. No: the timing was apposite, with claims that American rocket testing at Cape Canaveral had problems with rockets going astray.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "palisadoes",
+      "start_ms": 1025942,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Mr. Bond, sir? -Yes.",
+        "cue_start_ms": 1025942,
+        "near": [
+          {
+            "text": "I'm Mr. Jones, sir. Chauffeur from Government House.",
+            "cue_start_ms": 1030279
+          }
+        ]
+      },
+      "text": "This airport is the real Palisadoes Airport in Kingston, where filming began on 16 January 1962.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "Filming began on location at Palisadoes Airport in Kingston, Jamaica, on 16 January 1962.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "one-sound-editor",
+      "start_ms": 1329119,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Fantastic. -No less.",
+        "cue_start_ms": 1329119,
+        "near": [
+          {
+            "text": "Cyanide in a cigarette?",
+            "cue_start_ms": 1327409
+          }
+        ]
+      },
+      "text": "With so little money, only one sound editor was hired. Normally there'd be two, one for effects and one for dialogue.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "only one sound editor was hired (normally there are two, one for sound effects and another for dialogue)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leiter-first",
+      "start_ms": 1851892,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That so? Mine's a guy in Washington.",
+        "cue_start_ms": 1851892,
+        "near": [
+          {
+            "text": "My tailor. Savile Row.",
+            "cue_start_ms": 1849848
+          }
+        ]
+      },
+      "text": "Bond and Felix Leiter meet on screen for the first time. Leiter isn't in this novel at all, and the 2006 reboot staged their first meeting all over again.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "This is Bond and Leiter's first time meeting each other on film and Leiter does not appear in the novel.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "in the 2006 reboot of the film series, Casino Royale, Leiter and Bond are seen meeting one another again for the first time.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "room-745",
+      "start_ms": 2377333,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sit down.",
+        "cue_start_ms": 2377333,
+        "near": [
+          {
+            "text": "Why have you disobeyed my strictest rule and come in daylight?",
+            "cue_start_ms": 2387135
+          }
+        ]
+      },
+      "text": "This bare room where Dent meets Dr. No cost just £745 to build.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "the room where Dent meets Dr. No costing only £745 to build",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "taro-offer",
+      "start_ms": 2777483,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There's a coincidence. So have I.",
+        "cue_start_ms": 2777483,
+        "near": [
+          {
+            "text": "No. I have the afternoon off.",
+            "cue_start_ms": 2775022
+          }
+        ]
+      },
+      "text": "LeWars was first offered Miss Taro but backed away from the role's sexual side.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Marguerite LeWars",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1379410950",
+          "quote": "She was first offered the role of Miss Taro but she was reluctant because of the sexual theme involved.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "taro-conquest",
+      "start_ms": 3304510,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Forgive me. Book her, superintendent, will you?",
+        "cue_start_ms": 3304510,
+        "near": [
+          {
+            "text": "What's going on?",
+            "cue_start_ms": 3302758
+          }
+        ]
+      },
+      "text": "Zena Marshall's Miss Taro is often counted as Bond's first \"conquest\" made in the line of duty.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Honey Ryder",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387692150",
+          "quote": "Miss Taro (Zena Marshall) was Bond's first mission-related \"conquest\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "honeychile",
+      "start_ms": 3831828,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Ryder what? -Honey Ryder.",
+        "cue_start_ms": 3831828,
+        "near": [
+          {
+            "text": "-What's your name? -Ryder.",
+            "cue_start_ms": 3828158
+          }
+        ]
+      },
+      "text": "Her name began as a real nickname: the author's friend Patricia Wilder was known as Honey Chile, and the novel gave it to its heroine.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (novel)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385181415",
+          "quote": "His friend Patricia Wilder found that her nickname of Honey Chile was used for the novel's main female character",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Honey Ryder",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387692150",
+          "quote": "her name was shortened and spelled Honey Ryder",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ua-1m",
+      "start_ms": 4142555,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Damn mosquitoes! -Rub water all over yourself.",
+        "cue_start_ms": 4142555,
+        "near": [
+          {
+            "text": "It's the salt they're after.",
+            "cue_start_ms": 4145975
+          }
+        ]
+      },
+      "text": "United Artists would only put up $1 million. Its UK arm later added $100,000 to pay for blowing up Dr. No's base at the climax.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "The producers asked United Artists for financing, but the studio would only put up $1 million. Later, the UK arm of United Artists provided an extra $100,000 to create the climax where Dr. No's base explodes.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pinewood-home",
+      "start_ms": 4745324,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All right then. Take off all their clothes.",
+        "cue_start_ms": 4745324,
+        "near": [
+          {
+            "text": "-What's he going to do? -Do as he says.",
+            "cue_start_ms": 4747826
+          }
+        ]
+      },
+      "text": "From here on it's Ken Adam's Pinewood sets: Dr. No's base, the air duct, and the Secret Service offices back home. Pinewood became home to most later Bond films.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "with sets designed by Ken Adam, which included Dr. No's base, the ventilation duct and the interior of the British Secret Service headquarters. The studio was used on the majority of later Bond films.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pickup-shot",
+      "start_ms": 5093630,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How do you feel?",
+        "cue_start_ms": 5093630,
+        "near": [
+          {
+            "text": "Sleepy.",
+            "cue_start_ms": 5097843
+          }
+        ]
+      },
+      "text": "Bond's waking and first sight of Honey was a pick-up shot filmed in a ten-foot space on an otherwise empty soundstage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "Bond's awakening and first sighting of Honey was a pick-up shot filmed in a ten-foot-long space on an otherwise empty soundstage",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-villain",
+      "start_ms": 5615819,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I never fail, Mr. Bond.",
+        "cue_start_ms": 5615819,
+        "near": [
+          {
+            "text": "The Americans are prepared for any trouble.",
+            "cue_start_ms": 5611689
+          }
+        ]
+      },
+      "text": "After Charles Gray died in 2000, Wiseman was the last surviving main villain of Connery's United Artists Bond films.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Joseph Wiseman",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389014592",
+          "quote": "Following the death of Charles Gray in 2000, Wiseman was the last surviving main villain of the James Bond films that Sean Connery made for United Artists.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "reactor-small",
+      "start_ms": 5940000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The roadblock is about 3,000 feet away.",
+        "cue_start_ms": 5971757,
+        "near": [
+          {
+            "text": "The launch area is completely cleared for safety.",
+            "cue_start_ms": 5979265
+          }
+        ]
+      },
+      "text": "A schoolboy visitor, future director Brian Trenchard-Smith, noticed that Adam's reactor set was much smaller than it looks on screen.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "Filmmaker Brian Trenchard-Smith, who visited Pinewood with his Wellington College film society during the shooting of the film",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Dr. No (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389117850",
+          "quote": "Adam's set for the nuclear reactor was \"a lot smaller than it looks on the screen.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "grammy-hall",
+      "start_ms": 6529000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Throw us your line.",
+        "cue_start_ms": 6498075,
+        "near": [
+          {
+            "text": "Now that you're here, you'd better give us a tow.",
+            "cue_start_ms": 6495489
+          }
+        ]
+      },
+      "text": "The original recording by the John Barry Seven and Orchestra went into the Grammy Hall of Fame in 2008.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: James Bond Theme",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390398364",
+          "quote": "In 2008, the original recording of \"The James Bond Theme\" by The John Barry Seven and Orchestra on the United Artists label was inducted into the Grammy Hall of Fame.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}
