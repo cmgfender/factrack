@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "600-debt",
+  "start_ms": 10646411,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Went to sleep at Bill Hale's.",
+    "cue_start_ms": 10646411,
+    "near": [
+      {
+        "text": "Where'd you go after you killed Anna Brown?",
+        "cue_start_ms": 10642802
+      },
+      {
+        "text": "Mm-hmm. What'd you do then?",
+        "cue_start_ms": 10648368
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Morrison's price: he said Hale hired him to kill Anna in exchange for forgiving a $600 debt.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: William King Hale",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388592548",
+      "quote": "Morrison later confessed to the murder saying Hale had hired him in exchange for forgiving a $600 debt Morrison owed.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
