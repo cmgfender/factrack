@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "blackwells-island",
+  "start_ms": 852373,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- You're going to Hellgate, son. - There he is. Get him.",
+    "cue_start_ms": 852373,
+    "near": [
+      {
+        "text": "Come here, boy.",
+        "cue_start_ms": 850955
+      },
+      {
+        "text": "- Priest Vallon died a noble death... - Let go of me!",
+        "cue_start_ms": 855459
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The orphanage sat on Blackwell's Island, an East River island of hospitals and prisons. It was renamed Welfare Island, and today it's Roosevelt Island.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Roosevelt Island",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387927113",
+      "quote": "later Blackwell's Island. During much of the 19th and 20th centuries, the island was used by hospitals and prisons, with very limited access. It was renamed Welfare Island in 1921.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Roosevelt Island",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387927113",
+      "quote": "renamed it after former U.S. president Franklin D. Roosevelt in 1973",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
