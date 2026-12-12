@@ -93,6 +93,10 @@ checked an AI draft against its proof, and that you license it under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every note here (`tracks/LICENSE.md`). The forms
 ask you to tick this. Code, the spec and the libraries are MIT.
 
+Your license covers your own words. The dialogue line that places a note (`anchor`, `near`) and its proof quote
+belong to the film's or source's owners, so neither you nor Factrack can license them. That's why they must stay
+short: one line to place the note, a sentence or two to prove it.
+
 Commits in a pull request need a sign-off line (`git commit -s`), which certifies the
 [Developer Certificate of Origin](https://developercertificate.org/): that you have the right to submit the work under
 this repository's licences.

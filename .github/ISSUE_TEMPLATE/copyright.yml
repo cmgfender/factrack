@@ -1,0 +1,22 @@
+name: Ask for a removal (rights holders)
+description: You own a film, episode or source quoted here and want a dialogue line or quote removed.
+title: "Removal request: "
+labels: ["copyright"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling us. Factrack quotes short dialogue lines to place notes, and short quotes to prove them.
+        Those belong to you, not to Factrack, and we remove them promptly when asked. See COPYRIGHT.md.
+  - type: input
+    id: title
+    attributes: { label: Title, description: "The film or episode, with its IMDb ID if you have it.", placeholder: "tt0111161" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What to remove, description: "The lines or quotes you mean, or 'all dialogue for this title'." }
+    validations: { required: true }
+  - type: input
+    id: who
+    attributes: { label: Who you represent, description: "The rights holder you act for." }
+    validations: { required: true }
