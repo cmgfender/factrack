@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "home-turf",
+  "start_ms": 1690034,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Next time, we don't bet outside the neighborhood.",
+    "cue_start_ms": 1690034,
+    "near": [
+      {
+        "text": "Make a right turn over here when the light turns green.",
+        "cue_start_ms": 1684028
+      },
+      {
+        "text": "Come on with this light. What is this, a coffee and cake light over here?",
+        "cue_start_ms": 1691994
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This was home turf for the director and his star: Scorsese grew up in Little Italy, and so did De Niro.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Martin Scorsese",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390574281",
+      "quote": "He grew up in the Little Italy neighborhood of the city's Manhattan borough.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Little Italy, Manhattan",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390129568",
+      "quote": "It is also the setting for the Martin Scorsese film Mean Streets (1973), starring Harvey Keitel and Robert De Niro, the latter of whom also grew up in the neighborhood",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
