@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "chinese-anachronism",
+  "start_ms": 2011574,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "at Sparrow's Chinese Pagoda in Mott Street.",
+    "cue_start_ms": 2011574,
+    "near": [
+      {
+        "text": "Every year the Natives celebrated the killing of my father all over again...",
+        "cue_start_ms": 2005818
+      },
+      {
+        "text": "The Chinks hated the Natives worse than we did.",
+        "cue_start_ms": 2016829
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Too early: big Chinese migration to New York didn't start until 1869, and the Chinese theater on Pell Street wasn't finished until the 1890s.",
+  "category": "anachronism",
+  "sources": [
+    {
+      "name": "Wikipedia: Gangs of New York",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+      "quote": "significant Chinese migration to New York City did not begin until 1869",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Gangs of New York",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+      "quote": "The Chinese theater on Pell St. was not finished until the 1890s.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
