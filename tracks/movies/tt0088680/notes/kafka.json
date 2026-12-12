@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "kafka",
+  "start_ms": 3848218,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "May I enter?",
+    "cue_start_ms": 3848218,
+    "near": [
+      {
+        "text": "I can't let you in at the moment.",
+        "cue_start_ms": 3849762
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This exchange was Scorsese's own addition, inspired by Kafka's parable Before the Law, where a doorkeeper tells a man that entry is possible, but not now.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: After Hours (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390385650",
+      "quote": "One of Scorsese's contributions involved the dialogue between Paul and the doorman at Club Berlin, which was inspired by Franz Kafka's \"Before the Law\"",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Before the Law",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387447981",
+      "quote": "the doorkeeper says it is possible \"but not now (jetzt aber nicht)\"",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
