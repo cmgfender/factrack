@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "reversed-pitch",
+  "start_ms": 6255081,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "The right wing just dipped. I'm losing starboard engine.",
+    "cue_start_ms": 6255081,
+    "near": [
+      {
+        "text": "-Jesus. -What is it, Howard?",
+        "cue_start_ms": 6250535
+      },
+      {
+        "text": "Increasing power to 2800 rpm.",
+        "cue_start_ms": 6259044
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The cause was the contra-rotating propellers, which tended to suddenly reverse pitch. Hughes later sued their maker, Hamilton Standard, and won.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Hughes XF-11",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1370332605",
+      "quote": "these proved troublesome in testing, having a tendency to suddenly and inexplicably reverse pitch",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Hughes XF-11",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1370332605",
+      "quote": "Hughes successfully brought suit against Hamilton Standard for the malfunctioning contra-rotating blades in the right propeller",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
