@@ -1,0 +1,45 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "met",
+  "start_ms": 6176336,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "The art museum in the park, 2:30 tomorrow.",
+    "cue_start_ms": 6176336,
+    "near": [
+      {
+        "text": "- In New York? - Alone. Somewhere we can be alone.",
+        "cue_start_ms": 6173792
+      },
+      {
+        "text": "I'll be at the door.",
+        "cue_start_ms": 6179423
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The art museum is the Metropolitan Museum of Art, founded in 1870. The first part of its building at the edge of Central Park went up in 1880.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Metropolitan Museum of Art",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390057859",
+      "quote": "The Metropolitan Museum of Art was founded in 1870.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Metropolitan Museum of Art",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390057859",
+      "quote": "along the Museum Mile on the eastern edge of Central Park",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Metropolitan Museum of Art",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390057859",
+      "quote": "The first portion of the approximately 2-million-square-foot (190,000 m2) building was built in 1880.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
