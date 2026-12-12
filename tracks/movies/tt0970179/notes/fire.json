@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "fire",
+  "start_ms": 1285159,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "There was a fire.",
+    "cue_start_ms": 1285159,
+    "near": [
+      {
+        "text": "Your father's dead.",
+        "cue_start_ms": 1287787
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Fire is part of the real story too: that brass machine arrived in pieces in 1928 after being in a fire, and needed a great deal of work to restore.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Maillardet's automaton",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390902284",
+      "quote": "In November 1928 the Franklin Institute received the pieces of a brass machine.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Maillardet's automaton",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390902284",
+      "quote": "Having been in a fire, its restoration involved a considerable amount of work.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

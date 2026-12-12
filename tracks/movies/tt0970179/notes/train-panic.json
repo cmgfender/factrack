@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "train-panic",
+  "start_ms": 4167705,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "was called A Train Arrives in the Station,",
+    "cue_start_ms": 4167705,
+    "near": [
+      {
+        "text": "\"In 1895, one of the very first films ever shown",
+        "cue_start_ms": 4163284
+      },
+      {
+        "text": "which had nothing more than a train coming into the station.\"",
+        "cue_start_ms": 4170208
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The famous screaming audience is probably a myth. No reports from the time describe people panicking at the Lumières' 1895 train film.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Hugo (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390802924",
+      "quote": "Several viewings of the 1895 film L'Arrivée d'un train en gare de La Ciotat are portrayed",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: L'Arrivée d'un train en gare de La Ciotat",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387484872",
+      "quote": "Martin Loiperdinger notes that there are no contemporary reports of audiences panicking at the sight",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
