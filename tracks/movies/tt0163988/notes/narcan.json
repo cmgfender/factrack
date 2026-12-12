@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "narcan",
+  "start_ms": 2495950,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "It's a heroin overdose. Let's break out the Narcan.",
+    "cue_start_ms": 2495950,
+    "near": [
+      {
+        "text": "- What do you mean he's dead? - He's not dead.",
+        "cue_start_ms": 2492700
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Narcan is naloxone, which reverses opioid overdoses. It was patented in 1961 and approved for overdoses in the US in 1971.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Naloxone",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388625877",
+      "quote": "Naloxone, sold under the brand name Narcan among others, is an opioid antagonist",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Naloxone",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388625877",
+      "quote": "Naloxone was patented in 1961 and approved for opioid overdose in the United States in 1971.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
