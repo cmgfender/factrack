@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "deputy-sheriff",
+  "start_ms": 663194,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "You see, I am officially reserve deputy sheriff in Fairfax.",
+    "cue_start_ms": 663194,
+    "near": [
+      {
+        "text": "Yes, sir.",
+        "cue_start_ms": 661368
+      },
+      {
+        "text": "I don't want to bring unwanted eyes.",
+        "cue_start_ms": 669107
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "True: Hale was a reserve deputy sheriff in Fairfax. He also had a 5,000-acre ranch and leased another 45,000 acres from Osage landowners.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: William King Hale",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388592548",
+      "quote": "He also served as a reserve deputy sheriff for Fairfax.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: William King Hale",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388592548",
+      "quote": "he owned a 5,000-acre (20 km2) ranch (and leased another 45,000 acres (180 km2) from Osage landowners)",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

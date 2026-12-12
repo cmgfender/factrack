@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "texas-ranger",
+  "start_ms": 7453411,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- You a Pinkerton? What are you? - No, sir, I was a Texas Ranger.",
+    "cue_start_ms": 7453411,
+    "near": [
+      {
+        "text": "You a detective? Mmm.",
+        "cue_start_ms": 7450976
+      },
+      {
+        "text": "I'm now with the federal government.",
+        "cue_start_ms": 7457237
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "True: Tom White served in the Texas Rangers from 1905 to 1909, then worked as a railroad special agent before joining the Bureau.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Thomas Bruce White Sr.",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1370562147",
+      "quote": "He enlisted in the Texas Rangers from 1905 to 1909 with three of his four siblings.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Thomas Bruce White Sr.",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1370562147",
+      "quote": "worked as a special agent for the Santa Fe Railway and the Southern Pacific Railroad until 1917",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
