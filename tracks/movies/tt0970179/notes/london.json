@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "london",
+  "start_ms": 1114196,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "It must've been made in London.",
+    "cue_start_ms": 1114196,
+    "near": [
+      {
+        "text": "...this one can write.",
+        "cue_start_ms": 1108024
+      },
+      {
+        "text": "Where Mother was from.",
+        "cue_start_ms": 1116824
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "A good guess: the real machine was built in London around 1800, by a Swiss mechanician.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Maillardet's automaton",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390902284",
+      "quote": "is an automaton built in London c. 1800 by a Swiss mechanician, Henri Maillardet",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

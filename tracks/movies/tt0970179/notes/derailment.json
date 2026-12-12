@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "derailment",
+  "start_ms": 5010964,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Boy on the track! There's a boy on the track!",
+    "cue_start_ms": 5010964,
+    "near": [
+      {
+        "text": "Get out of the way! There's a boy!",
+        "cue_start_ms": 5013926
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Hugo's nightmare restages a real crash. In 1895 an express overran the buffers at Gare Montparnasse, crossed the concourse and burst through the station wall.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Montparnasse derailment",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384974286",
+      "quote": "derailed at its Gare Montparnasse terminus at 16:00 on 22 October 1895",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Wikipedia: Montparnasse derailment",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384974286",
+      "quote": "After running through the buffer stop, the train crossed the station concourse and crashed through the station wall.",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
