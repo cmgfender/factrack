@@ -1596,7 +1596,7 @@ class Follower {
     if (state != 'playing') return _pos;
     var dt = at - _at;
     if (dt > staleMs) dt = staleMs;
-    final ease = dt >= 0 ? _err * max(0.0, 1 - dt / easeMs) : _err;
+    final ease = dt >= 0 ? _err * max(0.0, 1 - dt / max(easeMs, rate > 0 ? -_err / rate : 0)) : _err;
     return max(0, _halfUp(_pos + dt * rate - ease));
   }
 

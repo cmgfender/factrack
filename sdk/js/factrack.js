@@ -1139,7 +1139,7 @@ export class Follower {
     if (this.state !== "playing") return this._pos;
     let dt = at - this._at;
     if (dt > STALE_MS) dt = STALE_MS;
-    const ease = dt >= 0 ? this._err * Math.max(0, 1 - dt / EASE_MS) : this._err;
+    const ease = dt >= 0 ? this._err * Math.max(0, 1 - dt / Math.max(EASE_MS, this.rate > 0 ? -this._err / this.rate : 0)) : this._err;
     return Math.max(0, halfUp(this._pos + dt * this.rate - ease));
   }
 
