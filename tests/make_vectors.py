@@ -511,6 +511,8 @@ def follow_cases():
         return {"at": at}
 
     return [
+        run("half speed, late report must not rewind", [rep(0, 100000, rate=0.5), rep(10000, 103600, rate=0.5),
+                                                       look(10000), look(11000), look(12000), look(13000)], []),
         run("start partway, then play on", [rep(1_000, 65_000), look(1_000), look(5_000), look(25_000)]),
         run("small differences are eased, never jumped", [rep(0, 100_000), rep(10_000, 111_000), look(10_000),
                                                            look(11_000), look(12_000), look(20_000),

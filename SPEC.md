@@ -933,7 +933,7 @@ sessions read directly, keeps its own clock between reports, which come only eve
 2. **Clock.** After a report the position is its `position_ms`, moved on at `rate` while playing, and held while
    paused or buffering. A report is applied at the app's own (monotonic) time it arrived.
 3. **Jumps and easing.** A report more than 1.5 seconds from the clock is a seek: jump to it. A smaller difference
-   is eased out over 2 seconds, so the clock never jumps or runs backwards for a late report. A change between
+   is eased out over 2 seconds (longer if necessary to avoid reversing at slow playback rates), so the clock never jumps or runs backwards for a late report. A change between
    playing, paused and buffering takes the report's position at once.
 4. **Lost.** Playing with no report for 30 seconds, the player is lost: stop the clock there, say so, and jump when
    reports come back.
