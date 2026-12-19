@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "precinct",
+  "start_ms": 128000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "J.P., update on the Morgenthau murder?",
+    "cue_start_ms": 132424,
+    "near": [
+      {
+        "text": "Yeah. Good news for all you murder fans.",
+        "cue_start_ms": 135051
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The station you see outside is the real 78th Precinct, a block south of Barclays Center. There's no actual 99th: Brooklyn precincts can run up to 99, but none has been given that number.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+      "quote": "is the actual 78th Precinct building at the corner of Sixth Avenue and Bergen Street, one block south of the Barclays Center",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Brooklyn Nine-Nine",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391520835",
+      "quote": "If the 99th Precinct were real, it would be considered a Brooklyn police precinct (where numbers can theoretically range from 60 to 99), but no precinct has yet been assigned the number \"99\".",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
