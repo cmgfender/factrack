@@ -574,7 +574,8 @@ Constants: AGREE = 1,500, WRONG = 10,000, RATIO = 4, SPEEDS = (1, 24000/25025, 2
    after) ÷ 2)`; if only one exists and all matched offsets lie within AGREE of each other (largest − smallest ≤
    AGREE), the shift is that one's offset; otherwise the note is **hidden** (method `neighbour` when not hidden).
 5. **Move.** Each note that isn't hidden gets `start_ms = max(0, floor(start_ms × speed) + shift)` and
-   `sync: {"method": "anchor" | "neighbour" | "scaled"}`. Durations don't change. The fitted track keeps note order,
+   `sync: {"method": "anchor" | "neighbour" | "scaled"}`, and `duration_ms = max(1, floor(duration_ms × speed))`
+   (a copy played faster shows each note for less time). The fitted track keeps note order,
    leaves hidden notes out, and, if there were cues, sets `reference.runtime_ms` to the end of the last cue and
    leaves out `editions` (their maps start from the reference's clock, which the times are no longer on).
 
@@ -705,11 +706,15 @@ A Renderer writes a track as SubRip text:
    no line ends with:    （「『【〔〈《〘〖｛［〝‘“
    ```
 4. One line is one page. Otherwise the note needs P = ceil(lines ÷ 2) pages: re-wrap at each width from 42 down to 1
-   and use the first that gives exactly 2 × P lines; if none does, keep the 42-character wrap. Pages are consecutive
-   pairs of lines.
-5. With c<sub>k</sub> the number of characters on page k's lines (not counting line breaks) and C their total (1 if
-   0), page k starts at `start + floor(duration × (c₀ + … + c<sub>k−1</sub>) ÷ C)` and ends where the next page
-   starts; the last page ends at `start + duration`.
+   and use the first that gives exactly 2 × P lines; if none does, use the narrowest width that still gives as many
+   lines as the 42-character wrap (its lines are the most even, so the last page is never a lone word). Pages are
+   consecutive pairs of lines.
+5. A note's duration is its `duration_ms`, but no longer than until the next note (in the order of step 1) starts: a
+   fitted copy that lost a scene can bring two notes closer than they last, and subtitles never overlap. A note cut
+   this way to less than 2,000 ms (or its own `duration_ms`, if that is shorter) is left out: it couldn't be read. With c<sub>k</sub> the number of characters on page k's lines (not counting line
+   breaks) and C their total (1 if 0), page k starts at `start + floor(duration × (c₀ + … + c<sub>k−1</sub>) ÷ C)`
+   and ends where the next page starts; the last page ends at `start + duration`. A page that ends where it starts
+   (a note only a few milliseconds long) is left out.
 6. Number cues from 1. A cue is its number, a line `HH:MM:SS,mmm --> HH:MM:SS,mmm` (hours at least two digits), its
    lines, each followed by `\n`. Cues are separated by one empty line. UTF-8, no byte-order mark.
 7. Optionally, `{\an8}` at the start of each cue's text asks players to show it at the top of the screen.
@@ -720,8 +725,10 @@ Most players show one subtitle track at a time, so a Renderer **MAY** also write
 and the trivia together. Events are the trivia pages from 8.1 (with their lines) and every dialogue cue whose end is
 after its start (with its lines). Cut the timeline at every event start and end. For each slice between consecutive
 cut points, the active events are those that start at or before the slice's start and end at or after its end; skip
-slices with none. The slice's text is every active trivia line (each wrapped as `<i>…</i>` unless italics are off),
-then every active dialogue line, in event order. A slice whose text equals the previous slice's text and which starts
+slices with none. The slice's text is every active dialogue line, then every active trivia line (each wrapped as
+`<i>…</i>` unless italics are off), in event order. The trivia comes last so that, with subtitles shown from the bottom
+of the screen up, it stays in one place while dialogue comes and goes above it. A Renderer **MAY** keep a dialogue
+line's own `<i>…</i>` italics (the parsed cue's lines have none, 6.1). A slice whose text equals the previous slice's text and which starts
 where that one ends extends it. Write the slices as cues as in 8.1 step 6.
 
 ### 8.3 WebVTT

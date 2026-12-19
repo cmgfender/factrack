@@ -525,6 +525,7 @@ export function sync(track, cues) {
       method = "neighbour";
     } else { shift = 0; method = "scaled"; }
     n.start_ms = Math.max(0, Math.trunc(n.start_ms * speed) + shift);
+    n.duration_ms = Math.max(1, Math.trunc(n.duration_ms * speed));
     n.sync = { method };
     kept.push(n);
   });
@@ -774,6 +775,7 @@ export function unchecked(note) {
   return origin !== "human" && !(note && note.reviewed === true);
 }
 const LINE_WIDTH = 42, LINES_PER_PAGE = 2;
+const CUT_SHORT_MS = 2000; // a note the next one cuts shorter than this is left out of subtitles (SPEC 8.1 step 5)
 const cps = s => [...s].length; // count code points, like Python
 
 export function fmt(ms) {
@@ -834,6 +836,7 @@ export function pages(text) {
     const cand = wrap(text, w);
     if (cand.length === target) { best = cand; break; }
     if (cand.length > target) break;
+    best = cand; // no even wrap yet: the narrowest with as many lines balances them, so no lone last word
   }
   const out = [];
   for (let i = 0; i < best.length; i += LINES_PER_PAGE) out.push(best.slice(i, i + LINES_PER_PAGE));
@@ -857,13 +860,16 @@ function splitDuration(start, duration, pageList) {
 function notePages(track, prefix, label = UNCHECKED_LABEL) {
   const out = [];
   const notes = ((track && Array.isArray(track.notes) && track.notes) || []).filter(usable).sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
-  for (const note of notes) {
+  notes.forEach((note, k) => {
+    // A note ends where the next one starts (a copy that cut a scene can bring two notes closer than they last).
+    const duration = k + 1 === notes.length ? note.duration_ms : Math.min(note.duration_ms, notes[k + 1].start_ms - note.start_ms);
+    if (duration < Math.min(note.duration_ms, CUT_SHORT_MS)) return; // cut too short to read: the next note takes over
     const body = plain(clean(note.text));
     let text = prefix.trim() ? clean(prefix + body) : body;
     if (unchecked(note) && label.trim()) text = clean(text + " (" + plain(clean(label)) + ")"); // SPEC 8.1 step 2
     const pl = pages(text);
-    splitDuration(note.start_ms, note.duration_ms, pl).forEach(([s, e], i) => out.push([s, e, pl[i]]));
-  }
+    splitDuration(note.start_ms, duration, pl).forEach(([s, e], i) => { if (e > s) out.push([s, e, pl[i]]); });
+  });
   return out;
 }
 
@@ -897,7 +903,7 @@ export function toCombinedSrt(track, dialogue, { prefix = DEFAULT_PREFIX, italic
     let t = active.filter(ev => ev[2] === "t").flatMap(ev => ev[3]);
     const d = active.filter(ev => ev[2] === "d").flatMap(ev => ev[3]);
     if (italic) t = t.map(l => `<i>${l}</i>`);
-    const body = t.concat(d).join("\n");
+    const body = d.concat(t).join("\n"); // the trivia last, at the bottom: it stays put while dialogue comes and goes
     const last = slices[slices.length - 1];
     if (last && last[1] === a && last[2] === body) last[1] = b;
     else slices.push([a, b, body]);
