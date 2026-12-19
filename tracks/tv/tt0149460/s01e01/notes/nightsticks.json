@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "nightsticks",
+  "start_ms": 797200,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Let us handle this, weirdie.",
+    "cue_start_ms": 797200,
+    "near": [
+      {
+        "text": "Please, officers, there's no need to use force.",
+        "cue_start_ms": 793589
+      },
+      {
+        "text": "Oh, come on.",
+        "cue_start_ms": 802075
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The cops' weapons look like Star Wars lightsabers but work like plain nightsticks.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Space Pilot 3000",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392261891",
+      "quote": "use weapons which are visually similar to lightsabers used in the Star Wars film series; however, they are functionally more similar to nightsticks",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
