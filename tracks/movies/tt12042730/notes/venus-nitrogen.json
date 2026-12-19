@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "venus-nitrogen",
+  "start_ms": 7451475,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "a new strain of nitrogen-resistant Taumoeba.",
+    "cue_start_ms": 7451475,
+    "near": [
+      {
+        "text": "Obviously, I had to figure out how to breed",
+        "cue_start_ms": 7449801
+      },
+      {
+        "text": "And guess what I used?",
+        "cue_start_ms": 7455417
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Venus's air is only 3.5% nitrogen, but it's so thick that Venus holds about four times as much nitrogen as Earth.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Atmosphere of Venus",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387870492",
+      "quote": "Venus's atmosphere is composed of 96.5% carbon dioxide and 3.5% nitrogen",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Atmosphere of Venus",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387870492",
+      "quote": "its total nitrogen content is roughly four times higher than Earth's",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

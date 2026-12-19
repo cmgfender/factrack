@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "speed-of-light",
+  "start_ms": 514457,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "186,000 miles per second!",
+    "cue_start_ms": 514457,
+    "near": [
+      {
+        "text": "It's melting your hands, Olivia!",
+        "cue_start_ms": 513224
+      },
+      {
+        "text": "Oh! Give her a round of applause.",
+        "cue_start_ms": 517055
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Olivia's right. Light travels at exactly 299,792,458 meters per second, which rounds to 186,000 miles per second.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Speed of light",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389663362",
+      "quote": "The speed of light in vacuum is a universal physical constant denoted c (in ISO and IEC standards c0),  exactly equal to 299792458 m⋅s.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Speed of light",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389663362",
+      "quote": "miles per second186000miles per hour671000000",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

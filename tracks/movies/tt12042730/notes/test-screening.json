@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "test-screening",
+  "start_ms": 6021091,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I go home six years slower.",
+    "cue_start_ms": 6021091,
+    "near": [
+      {
+        "text": "I can give.",
+        "cue_start_ms": 6016147
+      },
+      {
+        "text": "That's too much.",
+        "cue_start_ms": 6026134
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The first test screening ran 3 hours and 45 minutes. It was cut down to this length after audience feedback.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Project Hail Mary (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392322504",
+      "quote": "The initial test screening of the film was 3 hours and 45 minutes long, and was cut down to the final length due to feedback from the screenings.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

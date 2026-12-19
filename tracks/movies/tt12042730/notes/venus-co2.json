@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "venus-co2",
+  "start_ms": 1286592,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Venus's atmosphere is mostly CO2.",
+    "cue_start_ms": 1286592,
+    "near": [
+      {
+        "text": "Maybe fresh air?",
+        "cue_start_ms": 1284632
+      },
+      {
+        "text": "Maybe that's fresh air to them.",
+        "cue_start_ms": 1288530
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "True: Venus's atmosphere is 96.5% carbon dioxide and 3.5% nitrogen.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Atmosphere of Venus",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387870492",
+      "quote": "Venus's atmosphere is composed of 96.5% carbon dioxide and 3.5% nitrogen",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

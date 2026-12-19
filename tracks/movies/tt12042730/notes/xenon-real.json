@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "xenon-real",
+  "start_ms": 2654927,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Up is down! Left is right! Xenon's a solid!",
+    "cue_start_ms": 2654927,
+    "near": [
+      {
+        "text": "Still Xenon!",
+        "cue_start_ms": 2653024
+      },
+      {
+        "text": "Aliens are real!",
+        "cue_start_ms": 2657902
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "In reality xenon is a noble gas, and a solid only when very cold. Real spacecraft use it too, as propellant for ion thrusters.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Xenon",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390192000",
+      "quote": "It is a dense, colorless, odorless noble gas found in Earth's atmosphere in trace amounts.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Xenon",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390192000",
+      "quote": "as a propellant for ion thrusters in spacecraft",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
