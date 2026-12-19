@@ -736,6 +736,8 @@ SyncResult sync(Json track, List<Cue> cues) {
     }
     final start = ((n['start_ms'] as int) * speed).truncate() + shift;
     n['start_ms'] = start < 0 ? 0 : start;
+    final length = ((n['duration_ms'] as int) * speed).truncate();
+    n['duration_ms'] = length < 1 ? 1 : length;
     n['sync'] = {'method': method};
     kept.add(n);
   }
@@ -1128,6 +1130,7 @@ List<List<String>> pages(String text) {
       break;
     }
     if (cand.length > target) break;
+    best = cand; // no even wrap yet: the narrowest with as many lines balances them, so no lone last word
   }
   return [for (var i = 0; i < best.length; i += _linesPerPage) best.sublist(i, (i + _linesPerPage).clamp(0, best.length))];
 }
@@ -1140,14 +1143,21 @@ List<List<dynamic>> _notePages(Json track, String prefix, [String label = unchec
       return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
     });
   final out = <List<dynamic>>[];
-  for (final note in notes) {
+  for (var k = 0; k < notes.length; k++) {
+    final note = notes[k];
+    // A note ends where the next one starts (a copy that cut a scene can bring two notes closer than they last).
+    final start = note['start_ms'] as int;
+    var duration = note['duration_ms'] as int;
+    if (k + 1 < notes.length && (notes[k + 1]['start_ms'] as int) - start < duration) {
+      duration = (notes[k + 1]['start_ms'] as int) - start;
+    }
+    if (duration <= 0) continue;
     final body = _plain(_clean(note['text'] as String));
     var text = _trim(prefix).isNotEmpty ? _clean(prefix + body) : body;
     if (unchecked(note) && _trim(label).isNotEmpty) text = _clean('$text (${_plain(_clean(label))})'); // SPEC 8.1 step 2
     final pl = pages(text);
     final sizes = [for (final p in pl) p.fold<int>(0, (n, l) => n + _cps(l))];
     final total = sizes.fold<int>(0, (a, b) => a + b) == 0 ? 1 : sizes.fold<int>(0, (a, b) => a + b);
-    final start = note['start_ms'] as int, duration = note['duration_ms'] as int;
     var acc = 0;
     for (var i = 0; i < pl.length; i++) {
       final s = start + (duration * acc) ~/ total;
@@ -1200,7 +1210,7 @@ String toCombinedSrt(Json track, List<Cue> dialogue, {String prefix = defaultPre
     var t = [for (final ev in active) if (ev[2] == 't') ...(ev[3] as List<String>)];
     final d = [for (final ev in active) if (ev[2] == 'd') ...(ev[3] as List<String>)];
     if (italic) t = [for (final l in t) '<i>$l</i>'];
-    final body = [...t, ...d].join('\n');
+    final body = [...d, ...t].join('\n'); // the trivia last, at the bottom: it stays put while dialogue comes and goes
     if (slices.isNotEmpty && slices.last[1] == a && slices.last[2] == body) {
       slices.last[1] = b;
     } else {
