@@ -33,12 +33,12 @@ jobs:
       OPENSUBTITLES_USERNAME: ${{ secrets.OPENSUBTITLES_USERNAME }}
       OPENSUBTITLES_PASSWORD: ${{ secrets.OPENSUBTITLES_PASSWORD }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { fetch-depth: 0 }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: pip install jsonschema
-      - uses: actions/cache/restore@v4
+      - uses: actions/cache/restore@v5
         with:
           path: .place-state.json
           key: place-state-${{ github.run_id }}
@@ -82,7 +82,7 @@ jobs:
               subprocess.run(["gh", "api", f"repos/{repo}/pulls", "-f", f"title={msg}", "-f", f"head={branch}",
                               "-f", "base=main", "-F", "body=@/tmp/pr.md"])
           PY
-      - uses: actions/cache/save@v4
+      - uses: actions/cache/save@v5
         if: always()
         with:
           path: .place-state.json
