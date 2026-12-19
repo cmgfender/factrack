@@ -11,6 +11,8 @@ Open, community-made trivia for movies and TV: short, sourced notes that pop up 
 like a friend who knows the film leaning over at just the right moment. Every note carries its proof. Any app can show them, in as little or as much
 detail as its viewers want.
 
+To watch with notes today, the [Factrack app for Apple TV](https://charleschuckcharlie.com/factrack) shows them over your Plex library.
+
 ## Quick start: notes in your player in 5 minutes
 
 Copy [`sdk/js/factrack.js`](sdk/js/factrack.js) into your project (one file, no dependencies), then:
