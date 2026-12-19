@@ -694,8 +694,9 @@ A Renderer writes a track as SubRip text:
 2. Collapse and trim the note's `text`. Replace `<` by `‹` (U+2039), `>` by `›` (U+203A), `{` by `(` and `}` by `)`,
    so a note can never restyle or move the subtitles. If the prefix (default `ⓘ `, U+24D8 U+0020) isn't empty after
    trimming, the text is prefix + text, collapsed and trimmed again. For an unchecked AI note (5), append a space and
-   the label in parentheses, `(AI, not checked)`, with the same replacements, then collapse and trim again. A
-   Renderer **MAY** use the label translated into the track's language, and **MUST NOT** leave it out.
+   the label in parentheses, `(AI, not checked)`, with the same replacements and collapsed and trimmed, its spaces
+   written as no-break spaces (U+00A0) so a line never breaks inside it; then trim again. A Renderer **MAY** use the
+   label translated into the track's language, and **MUST NOT** leave it out.
 3. **Wrap** greedily at 42 columns. Split the text at spaces into words. Within a word, a line may also break before
    or after a wide character, except before a character of the first set below or after one of the second (kinsoku
    shori). Add each piece to the current line (with its space, if it began a word) when the line's columns stay

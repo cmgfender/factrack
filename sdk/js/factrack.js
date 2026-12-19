@@ -866,7 +866,8 @@ function notePages(track, prefix, label = UNCHECKED_LABEL) {
     if (duration < Math.min(note.duration_ms, CUT_SHORT_MS)) return; // cut too short to read: the next note takes over
     const body = plain(clean(note.text));
     let text = prefix.trim() ? clean(prefix + body) : body;
-    if (unchecked(note) && label.trim()) text = clean(text + " (" + plain(clean(label)) + ")"); // SPEC 8.1 step 2
+    // SPEC 8.1 step 2: say it's unchecked AI, with no-break spaces so the label is never split across two lines
+    if (unchecked(note) && label.trim()) text = (text + " (" + plain(clean(label)).replaceAll(" ", "\u00a0") + ")").trim();
     const pl = pages(text);
     splitDuration(note.start_ms, duration, pl).forEach(([s, e], i) => { if (e > s) out.push([s, e, pl[i]]); });
   });

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Subtitles (SPEC 8.1 step 2): the "(AI, not checked)" label on an unchecked AI note is written with no-break spaces,
+  so it is never split across two lines ("(AI, not" / "checked)" happened on more than half of real AI notes). New
+  vector `render/11-unchecked-label-kept-whole`; `render/08` and `render-combined/02` updated.
 - Subtitles (SPEC 8.1, 8.2, 6.3): a note's subtitle ends where the next note starts, so a fitted copy that lost a
   scene never shows two notes on top of each other (a note cut to under 2 seconds is left out, and a page with no
   time on screen is never written); a note that can't be paged evenly is wrapped as evenly as it can
