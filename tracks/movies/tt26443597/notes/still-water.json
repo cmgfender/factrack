@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "still-water",
+  "start_ms": 2714015,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Follow me. Come on!",
+    "cue_start_ms": 2714015,
+    "near": [
+      {
+        "text": "Run!",
+        "cue_start_ms": 2709968
+      },
+      {
+        "text": "Wait. Why are you helping us?",
+        "cue_start_ms": 2718227
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Unlike Moana's ocean, Marsh Market water had to be mostly still, so it was simulated as a flat tank in Houdini, with wakes tuned to avoid whitewater.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Laughing Place",
+      "url": "https://www.laughingplace.com/disney-entertainment/siggraph-zootopia-2/",
+      "quote": "For Marsh Market, the water needed to be largely still, so all the renders were done with a flat tank simulation in the 3D and VFX software package, Houdini.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Laughing Place",
+      "url": "https://www.laughingplace.com/disney-entertainment/siggraph-zootopia-2/",
+      "quote": "the water had to be toned down and tuned to not feature whitewater and foaming effects in the wakes",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
