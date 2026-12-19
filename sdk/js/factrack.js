@@ -796,6 +796,8 @@ const clean = t => t.replace(/\s+/g, " ").trim();
 // Characters subtitle players read as markup are shown as lookalikes, so a note can never restyle the subtitles.
 const PLAIN = { "<": "\u2039", ">": "\u203a", "{": "(", "}": ")" };
 const plain = t => t.replace(/[<>{}]/g, c => PLAIN[c]);
+// Control characters that aren't whitespace: a stray NUL can make a player read the whole file as another encoding
+const noControls = t => t.replace(/[\u0000-\u0008\u000e-\u001f\u007f-\u009f]/g, "");
 
 // A line may not start with closing punctuation, or end with opening punctuation (kinsoku shori).
 const NO_START = new Set(Array.from("、。，．・：；？！ー）」』】〕〉》〙〗｝］〟’”ゝゞヽヾぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ"));
@@ -882,13 +884,14 @@ function notePages(track, prefix, label = UNCHECKED_LABEL) {
     // A note ends where the next one starts (a copy that cut a scene can bring two notes closer than they last).
     const duration = k + 1 === notes.length ? note.duration_ms : Math.min(note.duration_ms, notes[k + 1].start_ms - note.start_ms);
     if (duration < Math.min(note.duration_ms, CUT_SHORT_MS)) return; // cut too short to read: the next note takes over
-    const body = plain(clean(note.text));
+    const body = plain(clean(noControls(note.text)));
     const lead = prefix.trim() ? clean(prefix) : "";
     // A prefix ending in a space stays with the first word (a no-break space, written as a space)
     const join = lead && body && /\s$/.test(prefix) ? NBSP : "";
     let text = lead + join + body;
     // SPEC 8.1 step 2: say it's unchecked AI, with no-break spaces so the label is never split across two lines
-    if (unchecked(note) && label.trim()) text = (text + " (" + plain(clean(label)).replaceAll(" ", "\u00a0") + ")").trim();
+    const kept = plain(clean(noControls(label)));
+    if (unchecked(note) && kept) text = (text + " (" + kept.replaceAll(" ", "\u00a0") + ")").trim();
     const pl = pages(text);
     if (join) pl[0][0] = pl[0][0].replace(NBSP, " ");
     splitDuration(note.start_ms, duration, pl).forEach(([s, e], i) => { if (e > s) out.push([s, e, pl[i]]); });

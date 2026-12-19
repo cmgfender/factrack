@@ -334,9 +334,13 @@ def render_cases():
     ai["notes"][2].update(origin="human", reviewed=False)
     ai["notes"][3].pop("origin", None)
     ai["notes"][3]["reviewed"] = "true"  # only the JSON value true counts as reviewed
+    # SPEC 8.1 step 2: control characters (NUL, escape codes, NEL, DEL, C1) never reach the file; tabs are spaces
+    controls = track(("k1", 10000, 6000, "A stray\x00 NUL, an escape \x1b[31m code and a bell\x07 vanish."),
+                     ("k2", 30000, 6000, "Tabs\tand\x0bvertical tabs are spaces; NEL\x85, DEL\x7f and \x9b C1 go."))
     combined_ai = track(("u1", 9000, 8000, "Written by AI and not checked yet."))
     combined_ai["notes"][0].update(origin="ai", reviewed=False)
-    return ({"06-untrusted-markup": markup, "07-wide-scripts": wide, "08-unchecked-ai-untrusted": ai},
+    return ({"06-untrusted-markup": markup, "07-wide-scripts": wide, "08-unchecked-ai-untrusted": ai,
+             "13-untrusted-control-characters": controls},
             {"01-overlaps": (combined, dialogue), "02-unchecked-ai": (combined_ai, dialogue)})
 
 
