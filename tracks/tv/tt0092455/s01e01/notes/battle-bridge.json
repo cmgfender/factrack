@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "battle-bridge",
+  "start_ms": 869357,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I'm transferring command to the Battle Bridge.",
+    "cue_start_ms": 869357,
+    "near": [
+      {
+        "text": "Note in ship's log that at this startime",
+        "cue_start_ms": 866354
+      },
+      {
+        "text": "Preparing to detach saucer section, so that families",
+        "cue_start_ms": 884998
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The battle bridge is a re-dressed set: the Enterprise bridge from Star Trek III: The Search for Spock.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Encounter at Farpoint",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388270440",
+      "quote": "including a re-dress of the Enterprise's bridge from Star Trek III: The Search for Spock to act as the Enterprise's battle bridge in the new series",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
