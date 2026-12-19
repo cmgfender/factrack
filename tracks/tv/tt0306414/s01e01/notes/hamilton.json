@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "hamilton",
+  "start_ms": 2346136,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- What you mean? - Hamilton. He ain't no president.",
+    "cue_start_ms": 2346136,
+    "near": [
+      {
+        "text": "- That shit ain't money. - He ain't no president.",
+        "cue_start_ms": 2342716
+      },
+      {
+        "text": "Nigger, is you crazy?",
+        "cue_start_ms": 2349473
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "He's right: Alexander Hamilton was never president. He was the first U.S. secretary of the treasury, under George Washington.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Alexander Hamilton",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392138149",
+      "quote": "served as the first U.S. secretary of the treasury from 1789 to 1795 under the presidency of George Washington",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
