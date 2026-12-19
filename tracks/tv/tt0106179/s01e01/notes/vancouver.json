@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "vancouver",
+  "start_ms": 551750,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "This must be the place.",
+    "cue_start_ms": 551750,
+    "near": [
+      {
+        "text": "Please remain seated.",
+        "cue_start_ms": 549666
+      },
+      {
+        "text": "You didn't mention yesterday",
+        "cue_start_ms": 572062
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Bellefleur, Oregon is really the Vancouver area. The show stayed there for five years, moving to Los Angeles for its sixth season at Duchovny's behest.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Pilot (The X-Files)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+      "quote": "Filming for the episode took place in and around Vancouver, British Columbia, Canada.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Pilot (The X-Files)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+      "quote": "The series would use the Vancouver area for production for the next five years, although production would move to Los Angeles from the beginning of the sixth season at the behest of Duchovny.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
