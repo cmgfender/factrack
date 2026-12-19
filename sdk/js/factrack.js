@@ -612,9 +612,15 @@ export function toCut(track, { edition, durationMs } = {}) {
   const notes = (Array.isArray(out.notes) ? out.notes : []).filter(usable).sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
   const kept = [], hidden = [];
   for (const n of notes) {
-    const r = cut.map.find(([a, b]) => a <= n.start_ms && n.start_ms < b);
-    if (!r) { hidden.push(n.id); continue; }
-    n.start_ms += r[2];
+    let k = cut.map.findIndex(([a, b]) => a <= n.start_ms && n.start_ms < b);
+    if (k < 0) { hidden.push(n.id); continue; }
+    // The note's scene ends where its range does, unless the next range carries straight on (same shift)
+    let [, end, shift] = cut.map[k];
+    while (k + 1 < cut.map.length && cut.map[k + 1][0] === end && cut.map[k + 1][2] === shift) end = cut.map[++k][1];
+    const room = end - n.start_ms;
+    if (room < Math.min(n.duration_ms, CUT_SHORT_MS)) { hidden.push(n.id); continue; } // the scene changes first
+    n.start_ms += shift;
+    n.duration_ms = Math.min(n.duration_ms, room);
     n.sync = { method: "edition" };
     kept.push(n);
   }
@@ -775,6 +781,8 @@ export function unchecked(note) {
   return origin !== "human" && !(note && note.reviewed === true);
 }
 const LINE_WIDTH = 42, LINES_PER_PAGE = 2;
+const MIN_WIDTH = 21; // the narrowest width a note is re-wrapped at to fill its pages evenly (SPEC 8.1 step 4)
+const NBSP = "\u00a0";
 const CUT_SHORT_MS = 2000; // a note the next one cuts shorter than this is left out of subtitles (SPEC 8.1 step 5)
 const cps = s => [...s].length; // count code points, like Python
 
@@ -793,10 +801,19 @@ const plain = t => t.replace(/[<>{}]/g, c => PLAIN[c]);
 const NO_START = new Set(Array.from("、。，．・：；？！ー）」』】〕〉》〙〗｝］〟’”ゝゞヽヾぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ"));
 const NO_END = new Set(Array.from("（「『【〔〈《〘〖｛［〝‘“"));
 
-/** How wide a line is: wide (Chinese and Japanese) characters count two, everything else one. */
+// Also two columns on screen, but written with spaces between words, so lines break only at spaces: Hangul, and
+// emoji (SPEC 2, double-width characters).
+const DOUBLE = [[0x1100, 0x115F], [0xA960, 0xA97F], [0xAC00, 0xD7A3], [0x1F300, 0x1F64F], [0x1F680, 0x1F6FF],
+  [0x1F900, 0x1F9FF], [0x1FA70, 0x1FAFF]];
+export function isDouble(ch) {
+  const o = ch.codePointAt(0);
+  return o >= 0x1100 && (isWide(ch) || DOUBLE.some(([a, b]) => a <= o && o <= b));
+}
+
+/** How wide a line is: double-width characters (Chinese, Japanese, Korean, emoji) count two, others one. */
 export function columns(text) {
   let n = 0;
-  for (const c of text) n += isWide(c) ? 2 : 1;
+  for (const c of text) n += isDouble(c) ? 2 : 1;
   return n;
 }
 
@@ -805,7 +822,8 @@ function units(text) {
   for (const word of text.split(" ")) {
     let piece = "", sep = " ", prev = "";
     for (const ch of word) {
-      if (piece && (isWide(ch) || isWide(prev)) && !NO_START.has(ch) && !NO_END.has(prev)) {
+      if (piece && (isWide(ch) || isWide(prev)) && !NO_START.has(ch) && !NO_END.has(prev)
+          && ch !== NBSP && prev !== NBSP) { // never beside a no-break space
         out.push([sep, piece]); piece = ""; sep = "";
       }
       piece += ch; prev = ch;
@@ -832,7 +850,7 @@ export function pages(text) {
   if (lines.length <= 1) return [lines.length ? lines : [""]];
   const target = 2 * Math.ceil(lines.length / LINES_PER_PAGE);
   let best = lines;
-  for (let w = LINE_WIDTH; w > 0; w--) {
+  for (let w = LINE_WIDTH; w >= MIN_WIDTH; w--) { // never narrower: one very long word can't squeeze the rest
     const cand = wrap(text, w);
     if (cand.length === target) { best = cand; break; }
     if (cand.length > target) break;
@@ -865,10 +883,14 @@ function notePages(track, prefix, label = UNCHECKED_LABEL) {
     const duration = k + 1 === notes.length ? note.duration_ms : Math.min(note.duration_ms, notes[k + 1].start_ms - note.start_ms);
     if (duration < Math.min(note.duration_ms, CUT_SHORT_MS)) return; // cut too short to read: the next note takes over
     const body = plain(clean(note.text));
-    let text = prefix.trim() ? clean(prefix + body) : body;
+    const lead = prefix.trim() ? clean(prefix) : "";
+    // A prefix ending in a space stays with the first word (a no-break space, written as a space)
+    const join = lead && body && /\s$/.test(prefix) ? NBSP : "";
+    let text = lead + join + body;
     // SPEC 8.1 step 2: say it's unchecked AI, with no-break spaces so the label is never split across two lines
     if (unchecked(note) && label.trim()) text = (text + " (" + plain(clean(label)).replaceAll(" ", "\u00a0") + ")").trim();
     const pl = pages(text);
+    if (join) pl[0][0] = pl[0][0].replace(NBSP, " ");
     splitDuration(note.start_ms, duration, pl).forEach(([s, e], i) => { if (e > s) out.push([s, e, pl[i]]); });
   });
   return out;

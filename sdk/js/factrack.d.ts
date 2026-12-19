@@ -116,6 +116,8 @@ export function toVtt(track: Track, opts?: { prefix?: string; top?: boolean; unc
 export function parseVtt(text: string, opts?: { tsZero?: number }): Cue[];
 export function columns(text: string): number;
 export function isWide(ch: string): boolean;
+/** Takes two columns on screen: a wide character, Hangul or an emoji (SPEC 2). */
+export function isDouble(ch: string): boolean;
 export function usable(note: unknown): boolean;
 
 /** The MPEG-TS time an HLS stream starts at (SPEC 6.1), used for X-TIMESTAMP-MAP. */

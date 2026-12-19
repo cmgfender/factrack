@@ -742,6 +742,12 @@ def cut_cases():
         ("10-no-editions", cut_track(editions=[]), "Theatrical Cut", 8640000),
         ("11-untrusted-editions", cut_track(editions=bad), "Cut", 8640000),
         ("12-name-superset", cut_track(), "The Theatrical Cut (Remastered)", None),
+        # A note ends with its scene in that cut (two ranges with one shift are one scene); a note whose scene ends
+        # less than 2 s after it starts is hidden.
+        ("13-scene-ends-at-the-cut", cut_track(editions=cut_track()["editions"] + [
+            {"edition": "Broadcast Cut", "runtime_ms": 8000000,
+             "map": [[0, 9000, 0], [100000, 200000, -50000], [200000, 300000, -50000], [300000, 400000, -40000]]}]),
+         "Broadcast Cut", None),
     ]
     out = []
     for name, track, edition, duration in runs:

@@ -78,8 +78,11 @@ vectors, so that every app keeps giving the same result.
   *Trimming* removes whitespace from both ends; *collapsing* replaces each run of whitespace with one U+0020.
 - **Wide characters** are those in U+2E80–U+2FFF, U+3001–U+303F, U+3040–U+31FF, U+3400–U+4DBF, U+4E00–U+9FFF,
   U+F900–U+FAFF, U+FE30–U+FE4F, U+FF00–U+FFEF and U+20000–U+3FFFF: Chinese, Japanese and their punctuation, which are
-  written without spaces between words and take two columns on screen. The **columns** of a string are its
-  characters, counting each wide character twice.
+  written without spaces between words and take two columns on screen. **Double-width characters** are the wide
+  characters plus Korean Hangul (U+1100–U+115F, U+A960–U+A97F, U+AC00–U+D7A3) and emoji (U+1F300–U+1F64F,
+  U+1F680–U+1F6FF, U+1F900–U+1F9FF, U+1FA70–U+1FAFF): they also take two columns, but Korean is written with spaces
+  between words, so only wide characters change where a line may break (8.1). The **columns** of a string are its
+  characters, counting each double-width character twice.
 - **Title keys.** A movie is identified by its IMDb id (`tt` and 7 to 9 digits), or if it has none by `tmdb-` and its
   TMDB id. An episode is identified by its show's key (IMDb id, else `tmdb-` or `tvdb-` and the show's id) plus its
   season and episode numbers.
@@ -162,7 +165,7 @@ express. Readers follow 11.1, which is more forgiving.
 | `format` | in a note file | string | `factrack-note/0.2`. Omitted inside bundles and tracks |
 | `id` | yes | string | `[a-z0-9][a-z0-9-]{0,47}`. Unique within the title, and the note file's name |
 | `start_ms` | yes | integer | When the note appears, in the reference copy |
-| `duration_ms` | yes | integer | 3,000 to 20,000, and at least 50 ms per column of `text` (at most 20 columns a second, so 10 Chinese or Japanese characters) |
+| `duration_ms` | yes | integer | 3,000 to 20,000, and at least 50 ms per column of `text` (at most 20 columns a second, so 10 Chinese, Japanese or Korean characters) |
 | `anchor` | yes | object | The dialogue line spoken at `start_ms`: `text` (non-empty) and `cue_start_ms` (when that line starts in the reference copy) |
 | `anchor.near` | no | array | Up to 4 nearby lines, `{"text", "cue_start_ms"}`, used when another release words the anchor line differently |
 | `lang` | yes | string | Language of `text` |
@@ -638,8 +641,11 @@ A Fitter then moves the track to that cut:
    `D − 900000 ≤ R ≤ D + 60000` (a copy runs on past its last line, for its end credits, by up to 15 minutes), that
    candidate is the cut.
 4. **Move.** If no cut was found, or it is the reference, the track is returned as it is. Otherwise each usable note
-   (4) whose `start_ms` is in a range of the cut's map gets `start_ms + shift_ms` and `sync: {"method": "edition"}`;
-   the others are **hidden**. The result keeps every member except `editions`, which it leaves out; its `reference`
+   (4) whose `start_ms` is in a range of the cut's map is moved; the others are **hidden**. The note's *scene* ends at
+   its range's `to_ms`, or, while the next range of the map starts there with the same `shift_ms` (the cut carries
+   straight on), at that range's `to_ms`. With *room* = scene end − `start_ms`: if room is less than 2,000 ms (or
+   the note's own `duration_ms`, if that is shorter) the note is hidden, as the scene changes before it could be read;
+   otherwise it gets `start_ms + shift_ms`, `duration_ms` no longer than room, and `sync: {"method": "edition"}`. The result keeps every member except `editions`, which it leaves out; its `reference`
    is `{"runtime_ms": R, "edition": the cut's name}`; its notes are those kept, sorted by `start_ms`, then `id`.
 
 It reports as 6.4, with `anchored` 0, `speed` 1 and `edition`: the cut's name, or null when no cut was found
@@ -693,22 +699,25 @@ A Renderer writes a track as SubRip text:
 1. Sort notes by `start_ms`, then `id`.
 2. Collapse and trim the note's `text`. Replace `<` by `‹` (U+2039), `>` by `›` (U+203A), `{` by `(` and `}` by `)`,
    so a note can never restyle or move the subtitles. If the prefix (default `ⓘ `, U+24D8 U+0020) isn't empty after
-   trimming, the text is prefix + text, collapsed and trimmed again. For an unchecked AI note (5), append a space and
+   trimming, the text is the prefix collapsed and trimmed, then a no-break space (U+00A0) if the prefix ended in
+   whitespace and the text isn't empty, then the text. That no-break space keeps the prefix on its first word's line
+   (step 3), so `ⓘ` never stands alone; it is written as a space (U+0020). For an unchecked AI note (5), append a space and
    the label in parentheses, `(AI, not checked)`, with the same replacements and collapsed and trimmed, its spaces
    written as no-break spaces (U+00A0) so a line never breaks inside it; then trim again. A Renderer **MAY** use the
    label translated into the track's language, and **MUST NOT** leave it out.
 3. **Wrap** greedily at 42 columns. Split the text at spaces into words. Within a word, a line may also break before
    or after a wide character, except before a character of the first set below or after one of the second (kinsoku
-   shori). Add each piece to the current line (with its space, if it began a word) when the line's columns stay
+   shori), and never beside a no-break space. Add each piece to the current line (with its space, if it began a word) when the line's columns stay
    within the width; otherwise start a new line with it. A piece wider than the width gets a line of its own.
 
    ```
    no line starts with:  、。，．・：；？！ー）」』】〕〉》〙〗｝］〟’”ゝゞヽヾぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ
    no line ends with:    （「『【〔〈《〘〖｛［〝‘“
    ```
-4. One line is one page. Otherwise the note needs P = ceil(lines ÷ 2) pages: re-wrap at each width from 42 down to 1
-   and use the first that gives exactly 2 × P lines; if none does, use the narrowest width that still gives as many
-   lines as the 42-character wrap (its lines are the most even, so the last page is never a lone word). Pages are
+4. One line is one page. Otherwise the note needs P = ceil(lines ÷ 2) pages: re-wrap at each width from 42 down to 21
+   and use the first that gives exactly 2 × P lines; if none does, use the narrowest of those widths that still gives
+   as many lines as the 42-character wrap (its lines are the most even, so the last page is never a lone word). No
+   narrower: one very long word (a URL, a German compound) would otherwise squeeze the rest of the note into a column. Pages are
    consecutive pairs of lines.
 5. A note's duration is its `duration_ms`, but no longer than until the next note (in the order of step 1) starts: a
    fitted copy that lost a scene can bring two notes closer than they last, and subtitles never overlap. A note cut
