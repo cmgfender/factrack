@@ -1,0 +1,29 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "no-locks",
+  "start_ms": 2367782,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "There are no locks anywhere in this house, sir.",
+    "cue_start_ms": 2367782,
+    "near": [
+      {
+        "text": "Say, what's this with the door? There isn't any lock.",
+        "cue_start_ms": 2363403
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Wilder places his camera to steer your eye to these doors with their locks removed.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "TCM",
+      "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+      "quote": "using camera placement to draw the viewer's attention to a pair of doors in which the locks have been removed",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
