@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ride-lowpass",
+  "start_ms": 3310677,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Okay. Okay!",
+    "cue_start_ms": 3310677,
+    "near": [
+      {
+        "text": "Okay.",
+        "cue_start_ms": 3292025
+      },
+      {
+        "text": "Come on!",
+        "cue_start_ms": 3336903
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Listen as the second wave of sand hits: the mixers cut the high end, keeping the wind but clearing room for the music. It shifts the scene from the worm to Paul.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Mix",
+      "url": "https://www.mixonline.com/post-and-broadcast/the-dynamic-sound-of-dune-part-two",
+      "quote": "Hemphill tried using a low-pass filter to take out high-end frequencies on the second wave of sand that engulfs Paul.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Mix",
+      "url": "https://www.mixonline.com/post-and-broadcast/the-dynamic-sound-of-dune-part-two",
+      "quote": "It transformed the sequence from being about the worm to being about Paul, who’s mastered riding it.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
