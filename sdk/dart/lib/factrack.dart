@@ -849,14 +849,27 @@ SyncResult toCut(Json track, {String? edition, int? durationMs}) {
   }
   all.sort(order);
   final kept = <Json>[], hidden = <String>[];
+  final map = cut.map!;
   for (final n in all) {
     final s = n['start_ms'] as int;
-    final r = cut.map!.where((r) => r[0] <= s && s < r[1]).firstOrNull;
-    if (r == null) {
+    var k = map.indexWhere((r) => r[0] <= s && s < r[1]);
+    if (k < 0) {
       hidden.add(n['id'] as String);
       continue;
     }
-    n['start_ms'] = s + r[2];
+    // The note's scene ends where its range does, unless the next range carries straight on (same shift)
+    var end = map[k][1];
+    final shift = map[k][2];
+    while (k + 1 < map.length && map[k + 1][0] == end && map[k + 1][2] == shift) {
+      end = map[++k][1];
+    }
+    final room = end - s, full = n['duration_ms'] as int;
+    if (room < (full < _cutShortMs ? full : _cutShortMs)) {
+      hidden.add(n['id'] as String); // the scene changes before it could be read
+      continue;
+    }
+    n['start_ms'] = s + shift;
+    n['duration_ms'] = full < room ? full : room;
     n['sync'] = {'method': 'edition'};
     kept.add(n);
   }
@@ -1060,6 +1073,8 @@ bool unchecked(Map note) {
   return origin != 'human' && note['reviewed'] != true;
 }
 const _lineWidth = 42, _linesPerPage = 2;
+const _minWidth = 21; // the narrowest width a note is re-wrapped at to fill its pages evenly (SPEC 8.1 step 4)
+const _nbsp = 0xA0;
 const _cutShortMs = 2000; // a note the next one cuts shorter than this is left out of subtitles (SPEC 8.1 step 5)
 int _cps(String s) => s.runes.length;
 
@@ -1079,8 +1094,19 @@ String _plain(String t) => t.replaceAllMapped(RegExp(r'[<>{}]'), (m) => _plainMa
 final _noStart = '、。，．・：；？！ー）」』】〕〉》〙〗｝］〟’”ゝゞヽヾぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ'.runes.toSet();
 final _noEnd = '（「『【〔〈《〘〖｛［〝‘“'.runes.toSet();
 
-/// How wide a line is: wide (Chinese and Japanese) characters count two, everything else one.
-int columns(String text) => text.runes.fold(0, (n, r) => n + (_isWideRune(r) ? 2 : 1));
+// Also two columns on screen, but written with spaces between words, so lines break only at spaces: Hangul, and
+// emoji (SPEC 2, double-width characters).
+const _double = [
+  [0x1100, 0x115F], [0xA960, 0xA97F], [0xAC00, 0xD7A3], [0x1F300, 0x1F64F], [0x1F680, 0x1F6FF], //
+  [0x1F900, 0x1F9FF], [0x1FA70, 0x1FAFF],
+];
+bool _isDoubleRune(int o) => o >= 0x1100 && (_isWideRune(o) || _double.any((r) => r[0] <= o && o <= r[1]));
+
+/// Takes two columns on screen: a wide character, Hangul or an emoji (SPEC 2).
+bool isDouble(String ch) => _isDoubleRune(ch.runes.first);
+
+/// How wide a line is: double-width characters (Chinese, Japanese, Korean, emoji) count two, others one.
+int columns(String text) => text.runes.fold(0, (n, r) => n + (_isDoubleRune(r) ? 2 : 1));
 
 List<List<String>> _units(String text) {
   final out = <List<String>>[];
@@ -1088,7 +1114,8 @@ List<List<String>> _units(String text) {
     var piece = '', sep = ' ';
     int? prev;
     for (final r in word.runes) {
-      if (piece.isNotEmpty && (_isWideRune(r) || _isWideRune(prev!)) && !_noStart.contains(r) && !_noEnd.contains(prev)) {
+      if (piece.isNotEmpty && (_isWideRune(r) || _isWideRune(prev!)) && !_noStart.contains(r) && !_noEnd.contains(prev) &&
+          r != _nbsp && prev != _nbsp) { // never beside a no-break space
         out.add([sep, piece]);
         piece = '';
         sep = '';
@@ -1124,7 +1151,7 @@ List<List<String>> pages(String text) {
   if (lines.length <= 1) return [lines.isNotEmpty ? lines : ['']];
   final target = 2 * ((lines.length + _linesPerPage - 1) ~/ _linesPerPage);
   var best = lines;
-  for (var w = _lineWidth; w > 0; w--) {
+  for (var w = _lineWidth; w >= _minWidth; w--) { // never narrower: one very long word can't squeeze the rest
     final cand = wrap(text, w);
     if (cand.length == target) {
       best = cand;
@@ -1155,10 +1182,14 @@ List<List<dynamic>> _notePages(Json track, String prefix, [String label = unchec
     final full = note['duration_ms'] as int;
     if (duration < (full < _cutShortMs ? full : _cutShortMs)) continue; // cut too short to read: the next note takes over
     final body = _plain(_clean(note['text'] as String));
-    var text = _trim(prefix).isNotEmpty ? _clean(prefix + body) : body;
+    final lead = _trim(prefix).isNotEmpty ? _clean(prefix) : '';
+    // A prefix ending in a space stays with the first word (a no-break space, written as a space)
+    final join = lead.isNotEmpty && body.isNotEmpty && RegExp(r'\s$').hasMatch(prefix) ? '\u00a0' : '';
+    var text = '$lead$join$body';
     // SPEC 8.1 step 2: say it's unchecked AI, with no-break spaces so the label is never split across two lines
     if (unchecked(note) && _trim(label).isNotEmpty) text = _trim('$text (${_plain(_clean(label)).replaceAll(' ', '\u00a0')})');
     final pl = pages(text);
+    if (join.isNotEmpty) pl[0][0] = pl[0][0].replaceFirst('\u00a0', ' ');
     final sizes = [for (final p in pl) p.fold<int>(0, (n, l) => n + _cps(l))];
     final total = sizes.fold<int>(0, (a, b) => a + b) == 0 ? 1 : sizes.fold<int>(0, (a, b) => a + b);
     var acc = 0;

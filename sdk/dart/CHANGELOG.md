@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Subtitles (SPEC 2, 8.1, 6.7): Korean and emoji count as two columns, so a Korean note is wrapped to fit the screen;
+  one very long word no longer squeezes the rest of a note into a narrow column (notes are re-wrapped no narrower
+  than 21 columns); the "ⓘ" prefix is joined to the first word, so it never stands alone at the end of a line; and on
+  a copy of another cut without subtitles, a note ends where its scene does (a note with under 2 seconds left before
+  the cut is hidden) instead of running on into the next scene. New vectors `render/12-long-words-korean-emoji` and
+  `cut` case `13-scene-ends-at-the-cut`; `cut` and `session/04` updated.
 - Subtitles (SPEC 8.1 step 2): the "(AI, not checked)" label on an unchecked AI note is written with no-break spaces,
   so it is never split across two lines ("(AI, not" / "checked)" happened on more than half of real AI notes). New
   vector `render/11-unchecked-label-kept-whole`; `render/08` and `render-combined/02` updated.

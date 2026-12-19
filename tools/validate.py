@@ -131,7 +131,7 @@ def note_problems(n: dict, runtime: int | None = None) -> list[str]:
     for lang, text in texts:
         if re.search(r"https?://", text):
             out.append(f"note {nid} ({lang}): put links in sources, not in the note text")
-        width = columns(text)  # Chinese and Japanese characters count two: they take longer to read
+        width = columns(text)  # Chinese, Japanese, Korean and emoji count two: they take longer to read
         if dur and width * 1000 / dur > MAX_CPS:
             need = -(-width * 1000 // MAX_CPS) / 1000
             out.append(f"note {nid} ({lang}): too fast to read ({width} characters in {dur / 1000:g} s; "
