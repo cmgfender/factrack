@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "knowledge-warehouse",
+  "start_ms": 2790000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Tomorrow.",
+    "cue_start_ms": 2782688,
+    "near": [
+      {
+        "text": "Yes.",
+        "cue_start_ms": 2780060
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The vast Pentagon evidence room where the implant is stored was really a document warehouse at the headquarters of Canadian TV network Knowledge.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Pilot (The X-Files)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+      "quote": "storing the implant amongst other identical ones in a vast evidence room within the Pentagon",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Pilot (The X-Files)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+      "quote": "The episode's final warehouse scene was filmed in a document warehouse belonging to the headquarters of the Canadian television network Knowledge.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
