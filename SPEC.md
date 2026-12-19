@@ -1156,4 +1156,5 @@ be the same copy, so a title's `reference.hash` lets an app playing that exact f
 **Video files.** Apps and Servers that scan folders read files with these extensions, in any letter case: `3gp`,
 `avi`, `divx`, `flv`, `iso`, `m2ts`, `m4v`, `mkv`, `mov`, `mp4`, `mpeg`, `mpg`, `mts`, `ogm`, `ogv`, `ts`, `vob`,
 `webm`, `wmv`. Files and folders whose names start with `.`, and folders named `extras`, `featurettes`, `behind the
-scenes`, `deleted scenes`, `trailers` or `samples`, are not titles.
+scenes`, `deleted scenes`, `trailers` or `samples`, are not titles. Nor are the files inside a DVD or Blu-ray
+folder (`VIDEO_TS`, `BDMV`): they are pieces of one disc, and no player reads a subtitle file beside them.
