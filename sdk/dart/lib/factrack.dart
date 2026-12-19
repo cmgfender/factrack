@@ -1156,7 +1156,8 @@ List<List<dynamic>> _notePages(Json track, String prefix, [String label = unchec
     if (duration < (full < _cutShortMs ? full : _cutShortMs)) continue; // cut too short to read: the next note takes over
     final body = _plain(_clean(note['text'] as String));
     var text = _trim(prefix).isNotEmpty ? _clean(prefix + body) : body;
-    if (unchecked(note) && _trim(label).isNotEmpty) text = _clean('$text (${_plain(_clean(label))})'); // SPEC 8.1 step 2
+    // SPEC 8.1 step 2: say it's unchecked AI, with no-break spaces so the label is never split across two lines
+    if (unchecked(note) && _trim(label).isNotEmpty) text = _trim('$text (${_plain(_clean(label)).replaceAll(' ', '\u00a0')})');
     final pl = pages(text);
     final sizes = [for (final p in pl) p.fold<int>(0, (n, l) => n + _cps(l))];
     final total = sizes.fold<int>(0, (a, b) => a + b) == 0 ? 1 : sizes.fold<int>(0, (a, b) => a + b);
