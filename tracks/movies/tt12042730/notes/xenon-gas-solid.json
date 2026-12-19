@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "xenon-gas-solid",
+  "start_ms": 4045002,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "He uses a metal form of xenon.",
+    "cue_start_ms": 4045002,
+    "near": [
+      {
+        "text": "He's a mechanic, I think.",
+        "cue_start_ms": 4043339
+      },
+      {
+        "text": "He can make anything.",
+        "cue_start_ms": 4047182
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Weir's \"xenonite\" is invented. Real xenon is famously unreactive, though it can form a few compounds.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Xenon",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390192000",
+      "quote": "Although generally unreactive, it can undergo a few chemical reactions such as the formation of xenon hexafluoroplatinate, the first noble gas compound to be synthesized.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
