@@ -1119,7 +1119,9 @@ an app says it couldn't tell which episode it is, as for any title it can't matc
 are removed first. The year is the last four-digit number from 1880 to 2099 that has no digit either side, isn't
 followed by `x` and a digit, and has some text before it; the title is the text before it. With no year, the title is
 the text before the first release word (`1080p`, `BluRay`, `WEBRip`, `x265`, `REMUX` and the others in
-`identify.json`'s reference). Spaces are collapsed and spaces, brackets, `-`, `.` and `,` are trimmed from both ends.
+`identify.json`'s reference). Spaces are collapsed and spaces, brackets, `-`, `.` and `,` are trimmed from both ends,
+first the end, then the start, except a bracket that pairs with one left in the title: `The Office (US)`,
+`(500) Days of Summer` and `[REC]` keep theirs.
 A movie whose file name gives no year or no title uses its folder's name instead. An episode uses the text before
 `S01E02`, else the show's folder.
 

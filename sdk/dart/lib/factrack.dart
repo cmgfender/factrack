@@ -1437,11 +1437,30 @@ String _cleanName(String s) {
   return s.contains(' ') ? s.replaceAll('_', ' ') : s.replaceAll(RegExp(r'[._]'), ' ');
 }
 
-String _tidy(String s) => s
-    .replaceAll(RegExp(r'[ \t]+'), ' ')
-    .trim()
-    .replaceAll(RegExp(r'^[\s\-\[\](){}.,]+'), '')
-    .replaceAll(RegExp(r'[\s\-\[\](){}.,]+$'), '');
+// Spaces, dashes, dots, commas and brackets trimmed from both ends, except a bracket that is part of the name:
+// "The Office (US)" and "(500) Days of Summer" keep theirs (SPEC Appendix D).
+const _pairs = {'(': ')', '[': ']', '{': '}'};
+const _junk = ' \t\n\r\f\v-[](){}.,';
+int _count(String s, String c) => c.allMatches(s).length;
+
+String _tidy(String s) {
+  s = s.replaceAll(RegExp(r'[ \t]+'), ' ').trim();
+  while (s.isNotEmpty && _junk.contains(s[s.length - 1])) {
+    final c = s[s.length - 1];
+    String? opener;
+    _pairs.forEach((o, cl) {
+      if (cl == c) opener = o;
+    });
+    if (opener != null && _count(s, opener!) >= _count(s, c)) break;
+    s = s.substring(0, s.length - 1);
+  }
+  while (s.isNotEmpty && _junk.contains(s[0])) {
+    final close = _pairs[s[0]];
+    if (close != null && _count(s, close) >= _count(s, s[0])) break;
+    s = s.substring(1);
+  }
+  return s;
+}
 
 (String, int?) _titleYear(String name) {
   final s = _cleanName(name);

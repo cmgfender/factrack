@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Finding a title from a file (`identify`, SPEC Appendix D): a bracket that is part of the name stays, so
+  `The Office (US)`, `(500) Days of Summer` and `[REC]` are searched for by their real names.
 - Second screens (SPEC 10.1, 10.2): `Follower` follows playback on another device from now-playing reports, with a
   smooth clock (jumps past 1.5 s, eases smaller differences over 2 s, holds on pause, stops when the player is lost)
   and the notes seen and skipped; `pick_session` picks the viewer's own session or says to ask. Checked against the
