@@ -1060,6 +1060,7 @@ bool unchecked(Map note) {
   return origin != 'human' && note['reviewed'] != true;
 }
 const _lineWidth = 42, _linesPerPage = 2;
+const _cutShortMs = 2000; // a note the next one cuts shorter than this is left out of subtitles (SPEC 8.1 step 5)
 int _cps(String s) => s.runes.length;
 
 String fmt(int ms) {
@@ -1151,7 +1152,8 @@ List<List<dynamic>> _notePages(Json track, String prefix, [String label = unchec
     if (k + 1 < notes.length && (notes[k + 1]['start_ms'] as int) - start < duration) {
       duration = (notes[k + 1]['start_ms'] as int) - start;
     }
-    if (duration <= 0) continue;
+    final full = note['duration_ms'] as int;
+    if (duration < (full < _cutShortMs ? full : _cutShortMs)) continue; // cut too short to read: the next note takes over
     final body = _plain(_clean(note['text'] as String));
     var text = _trim(prefix).isNotEmpty ? _clean(prefix + body) : body;
     if (unchecked(note) && _trim(label).isNotEmpty) text = _clean('$text (${_plain(_clean(label))})'); // SPEC 8.1 step 2
@@ -1163,7 +1165,7 @@ List<List<dynamic>> _notePages(Json track, String prefix, [String label = unchec
       final s = start + (duration * acc) ~/ total;
       acc += sizes[i];
       final e = i == pl.length - 1 ? start + duration : start + (duration * acc) ~/ total;
-      out.add([s, e, pl[i]]);
+      if (e > s) out.add([s, e, pl[i]]); // a page with no time on screen is left out
     }
   }
   return out;

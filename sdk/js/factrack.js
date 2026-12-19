@@ -775,6 +775,7 @@ export function unchecked(note) {
   return origin !== "human" && !(note && note.reviewed === true);
 }
 const LINE_WIDTH = 42, LINES_PER_PAGE = 2;
+const CUT_SHORT_MS = 2000; // a note the next one cuts shorter than this is left out of subtitles (SPEC 8.1 step 5)
 const cps = s => [...s].length; // count code points, like Python
 
 export function fmt(ms) {
@@ -862,12 +863,12 @@ function notePages(track, prefix, label = UNCHECKED_LABEL) {
   notes.forEach((note, k) => {
     // A note ends where the next one starts (a copy that cut a scene can bring two notes closer than they last).
     const duration = k + 1 === notes.length ? note.duration_ms : Math.min(note.duration_ms, notes[k + 1].start_ms - note.start_ms);
-    if (duration <= 0) return;
+    if (duration < Math.min(note.duration_ms, CUT_SHORT_MS)) return; // cut too short to read: the next note takes over
     const body = plain(clean(note.text));
     let text = prefix.trim() ? clean(prefix + body) : body;
     if (unchecked(note) && label.trim()) text = clean(text + " (" + plain(clean(label)) + ")"); // SPEC 8.1 step 2
     const pl = pages(text);
-    splitDuration(note.start_ms, duration, pl).forEach(([s, e], i) => out.push([s, e, pl[i]]));
+    splitDuration(note.start_ms, duration, pl).forEach(([s, e], i) => { if (e > s) out.push([s, e, pl[i]]); });
   });
   return out;
 }

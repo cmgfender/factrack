@@ -3,11 +3,12 @@
 ## Unreleased
 
 - Subtitles (SPEC 8.1, 8.2, 6.3): a note's subtitle ends where the next note starts, so a fitted copy that lost a
-  scene never shows two notes on top of each other; a note that can't be paged evenly is wrapped as evenly as it can
+  scene never shows two notes on top of each other (a note cut to under 2 seconds is left out, and a page with no
+  time on screen is never written); a note that can't be paged evenly is wrapped as evenly as it can
   be, so its last page is never a lone word shown for under a second; in the dialogue + trivia track the trivia now
   comes after the dialogue, so it stays in one place at the bottom instead of jumping up and down as lines come and
   go; and fitting to a faster or slower copy (PAL speed) now scales each note's length too. Checked against the new
-  `render/09-lone-words-and-overlaps` vector and the updated `render-combined` and `sync/03-pal-speedup` vectors.
+  `render/09-lone-words-and-overlaps` and `render/10-untrusted-millisecond-note` vectors and the updated `render-combined` and `sync/03-pal-speedup` vectors.
 - Finding a title from a file (`identify`, SPEC Appendix D): a bracket that is part of the name stays, so
   `The Office (US)`, `(500) Days of Summer` and `[REC]` are searched for by their real names.
 - Second screens (SPEC 10.1, 10.2): `Follower` follows playback on another device from now-playing reports, with a

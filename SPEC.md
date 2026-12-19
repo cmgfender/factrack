@@ -710,10 +710,11 @@ A Renderer writes a track as SubRip text:
    lines as the 42-character wrap (its lines are the most even, so the last page is never a lone word). Pages are
    consecutive pairs of lines.
 5. A note's duration is its `duration_ms`, but no longer than until the next note (in the order of step 1) starts: a
-   fitted copy that lost a scene can bring two notes closer than they last, and subtitles never overlap. A note whose
-   duration is then 0 is left out. With c<sub>k</sub> the number of characters on page k's lines (not counting line
+   fitted copy that lost a scene can bring two notes closer than they last, and subtitles never overlap. A note cut
+   this way to less than 2,000 ms (or its own `duration_ms`, if that is shorter) is left out: it couldn't be read. With c<sub>k</sub> the number of characters on page k's lines (not counting line
    breaks) and C their total (1 if 0), page k starts at `start + floor(duration × (c₀ + … + c<sub>k−1</sub>) ÷ C)`
-   and ends where the next page starts; the last page ends at `start + duration`.
+   and ends where the next page starts; the last page ends at `start + duration`. A page that ends where it starts
+   (a note only a few milliseconds long) is left out.
 6. Number cues from 1. A cue is its number, a line `HH:MM:SS,mmm --> HH:MM:SS,mmm` (hours at least two digits), its
    lines, each followed by `\n`. Cues are separated by one empty line. UTF-8, no byte-order mark.
 7. Optionally, `{\an8}` at the start of each cue's text asks players to show it at the top of the screen.
