@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "thumper-mallet",
+  "start_ms": 7582440,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Someone set off a thumper.",
+    "cue_start_ms": 7582440,
+    "near": [
+      {
+        "text": "It's a thumper.",
+        "cue_start_ms": 7575520
+      },
+      {
+        "text": "Paul, run!",
+        "cue_start_ms": 7598160
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The thumper's sound was made by hammering the ground with a rubber mallet, and Zimmer folded its heartbeat rhythm into the score itself.",
+  "category": "music",
+  "sources": [
+    {
+      "name": "Fast Company",
+      "url": "https://www.fastcompany.com/90697830/deconstructing-the-psychedelic-sounds-of-dune",
+      "quote": "hammering the earth with a rubber mallet to capture the sound of a “thumper” gadget",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "TheWrap",
+      "url": "https://www.thewrap.com/dune-composer-hans-zimmer-interview/",
+      "quote": "He collaborated with the sound team to meld the heartbeat rhythm of the thumper used to lure desert sandworms into the score itself",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
