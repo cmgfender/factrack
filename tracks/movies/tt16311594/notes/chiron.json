@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "chiron",
+  "start_ms": 593018,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Louis Chiron was 57 years old when he won the Monaco Grand Prix.",
+    "cue_start_ms": 593018,
+    "near": [
+      {
+        "text": "Yes, you can if you've done it before. That's the whole point.",
+        "cue_start_ms": 590349
+      },
+      {
+        "text": "- Louis who? - Philippe Étancelin, 56 years old.",
+        "cue_start_ms": 597147
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Rubén's trivia is off: Louis Chiron won Monaco in 1931. His real record is the oldest driver to start a World Championship race, sixth at the 1955 Monaco Grand Prix aged 55.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Louis Chiron",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386712776",
+      "quote": "He won the 1931 Monaco Grand Prix and 1931 French Grand Prix in a Bugatti T51.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Louis Chiron",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386712776",
+      "quote": "He is still the oldest driver ever to have started a race in the Formula One World Championship, having taken sixth place in the 1955 Monaco Grand Prix when he was 55.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

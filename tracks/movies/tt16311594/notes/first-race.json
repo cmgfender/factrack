@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "first-race",
+  "start_ms": 2089054,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "the circuit where on the 13th of May 1950 the Formula 1 World Championship began.",
+    "cue_start_ms": 2089054,
+    "near": [
+      {
+        "text": "Welcome along to Silverstone,",
+        "cue_start_ms": 2087261
+      },
+      {
+        "text": "Today, we kick off the final nine races of this thrilling championship season",
+        "cue_start_ms": 2094727
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "True: the Formula One World Championship began here at Silverstone on 13 May 1950.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: 1950 British Grand Prix",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389847038",
+      "quote": "was a Formula One motor race held on 13 May 1950 at the Silverstone Circuit in Silverstone, England.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: 1950 British Grand Prix",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389847038",
+      "quote": "It was the first World Championship Formula One race",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
