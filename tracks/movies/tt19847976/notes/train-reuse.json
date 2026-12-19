@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "train-reuse",
+  "start_ms": 1630320,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "This is the final boarding for the Emerald City Unlimited.",
+    "cue_start_ms": 1630320,
+    "near": [
+      {
+        "text": "Attention, passengers.",
+        "cue_start_ms": 1628485
+      },
+      {
+        "text": "Doors will be closing shortly.",
+        "cue_start_ms": 1634032
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Sets were recycled between films: the life-size train to the Emerald City came back as Glinda's own locomotive.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Wicked: For Good",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391032901",
+      "quote": "Many sets from Wicked were repurposed in Wicked: For Good, such as the life-sized train to Emerald City doubling as Glinda's personal locomotive, and the Governor's Mansion in Munchkinland using elements of Shiz University's library and Madame Morrible's office.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

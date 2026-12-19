@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "two-films",
+  "start_ms": 9992,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "there's been 12 tide turns",
+    "cue_start_ms": 9992,
+    "near": [
+      {
+        "text": "Citizens of Oz,",
+        "cue_start_ms": 6947
+      },
+      {
+        "text": "since the Wicked Witch of the West escaped with our Grimmerie.",
+        "cue_start_ms": 12244
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Universal made the musical into two films so it wouldn't have to drop plot points. This one adapts Act II of the stage show.",
+  "category": "adaptation",
+  "sources": [
+    {
+      "name": "Wikipedia: Wicked: For Good",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391032901",
+      "quote": "The adaptation was split into two parts to avoid omitting plot points and further develop the characters.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Playbill",
+      "url": "https://playbill.com/article/all-the-changes-wicked-for-good-made-to-act-2-of-wicked",
+      "quote": "writing down every change we noticed between the new film and Act II of the Wicked stage show on which it is based",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
