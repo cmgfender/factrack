@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "wichita",
+  "start_ms": 197017,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Recently, it was Coach Lasso leading the Division II Wichita State Shockers",
+    "cue_start_ms": 197017,
+    "near": [
+      {
+        "text": "one Theodore \"Ted\" Lasso.",
+        "cue_start_ms": 194682
+      },
+      {
+        "text": "to their first ever national title in American football.",
+        "cue_start_ms": 201480
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Small problem with Ted's résumé: Wichita State hasn't had a football team since 1986, when the university dropped the program as too expensive.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Wichita State Shockers football",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1332322101",
+      "quote": "On December 2, 1986, Wichita State President Warren Armstrong announced that the university would no longer sponsor football due to the financial strain the program placed on the university.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
