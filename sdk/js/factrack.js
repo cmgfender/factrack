@@ -1033,7 +1033,24 @@ function nfoIds(nfo) {
 }
 
 const cleanName = s => { s = s.replace(TAG, " "); return s.includes(" ") ? s.replaceAll("_", " ") : s.replace(/[._]/g, " "); };
-const tidy = s => s.replace(/[ \t]+/g, " ").trim().replace(/^[\s\-\[\](){}.,]+/, "").replace(/[\s\-\[\](){}.,]+$/, "");
+// Spaces, dashes, dots, commas and brackets trimmed from both ends, except a bracket that is part of the name:
+// "The Office (US)" and "(500) Days of Summer" keep theirs (SPEC Appendix D).
+const PAIRS = { "(": ")", "[": "]", "{": "}" };
+const JUNK = " \t\n\r\f\v-[](){}.,";
+const count = (s, c) => s.split(c).length - 1;
+function tidy(s) {
+  s = s.replace(/[ \t]+/g, " ").trim();
+  while (s && JUNK.includes(s[s.length - 1])) {
+    const c = s[s.length - 1], opener = Object.keys(PAIRS).find(o => PAIRS[o] === c);
+    if (opener && count(s, opener) >= count(s, c)) break;
+    s = s.slice(0, -1);
+  }
+  while (s && JUNK.includes(s[0])) {
+    if (PAIRS[s[0]] && count(s, PAIRS[s[0]]) >= count(s, s[0])) break;
+    s = s.slice(1);
+  }
+  return s;
+}
 
 function titleYear(name) {
   const s = cleanName(name);
