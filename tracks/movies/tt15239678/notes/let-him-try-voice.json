@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "let-him-try-voice",
+  "start_ms": 6122000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Let him try!",
+    "cue_start_ms": 6099667,
+    "near": [
+      {
+        "text": "Reverend Mother, it is forbidden.",
+        "cue_start_ms": 6091390
+      },
+      {
+        "text": "What the hell?",
+        "cue_start_ms": 6145613
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Jessica's Voice in this scene is partly re-recording mixer Ron Bartlett. Short on time, he hung a mic at home, matched her lines and pitched his own voice down.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Mix",
+      "url": "https://www.mixonline.com/post-and-broadcast/the-dynamic-sound-of-dune-part-two",
+      "quote": "To beef up her performance, Bartlett used his own voice, recorded at his home studio during the premix.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Mix",
+      "url": "https://www.mixonline.com/post-and-broadcast/the-dynamic-sound-of-dune-part-two",
+      "quote": "I matched my performance to Jessica’s, like ADR, and used zplane’s Elastique Pitch V2 to pitch it down",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
