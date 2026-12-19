@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "overpass-bridge",
+  "start_ms": 5257884,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Tell me something.",
+    "cue_start_ms": 5257884,
+    "near": [
+      {
+        "text": "Ain't a whole lot else you can do.",
+        "cue_start_ms": 5252913
+      },
+      {
+        "text": "Who gets through this gate into the United States?",
+        "cue_start_ms": 5259519
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This border crossing is a set: the bridge is a freeway overpass in Las Vegas, New Mexico, with a checkpoint built for the film.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: No Country for Old Men",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391671907",
+      "quote": "the U.S.-Mexico border crossing bridge was actually a freeway overpass in Las Vegas, New Mexico, with a border checkpoint set built",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
