@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "uss-ohio",
+  "start_ms": 3576031,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "The only submarine in range is the Ohio.",
+    "cue_start_ms": 3576031,
+    "near": [
+      {
+        "text": "Jack Bledsoe's boat.",
+        "cue_start_ms": 3579451
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "USS Ohio is a real submarine: the lead boat of its class, commissioned in 1981 and later converted to carry cruise missiles.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: USS Ohio (SSGN-726)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1374674733",
+      "quote": "USS Ohio (hull number SSBN-726/SSGN-726), the lead boat of her class of nuclear-powered fleet ballistic missile submarines (SSBN)",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: USS Ohio (SSGN-726)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1374674733",
+      "quote": "Commissioned11 November 1981",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: USS Ohio (SSGN-726)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1374674733",
+      "quote": "She was commissioned with the hull designation of SSBN-726, and with her conversion to a guided missile submarine she was re-designated SSGN-726.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
