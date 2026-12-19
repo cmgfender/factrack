@@ -1156,5 +1156,10 @@ be the same copy, so a title's `reference.hash` lets an app playing that exact f
 **Video files.** Apps and Servers that scan folders read files with these extensions, in any letter case: `3gp`,
 `avi`, `divx`, `flv`, `iso`, `m2ts`, `m4v`, `mkv`, `mov`, `mp4`, `mpeg`, `mpg`, `mts`, `ogm`, `ogv`, `ts`, `vob`,
 `webm`, `wmv`. Files and folders whose names start with `.`, and folders named `extras`, `featurettes`, `behind the
-scenes`, `deleted scenes`, `trailers` or `samples`, are not titles. Nor are the files inside a DVD or Blu-ray
-folder (`VIDEO_TS`, `BDMV`): they are pieces of one disc.
+scenes`, `deleted scenes`, `interviews`, `scenes`, `shorts`, `clips`, `other`, `trailers`, `samples`, `sample`,
+`backdrops` or `theme-music`, are not titles. Nor are the extras kept beside a title, named as media servers name
+them: a file whose name without its extension ends in `trailer` or `sample` after a space, `.`, `_` or `-` (or is just
+that word), or in `-behindthescenes`, `-deleted`, `-deletedscene`, `-featurette`, `-interview`, `-scene`, `-short`,
+`-other`, `-clip` or `-extra`, in any letter case and optionally followed by digits: `Heat (1995)-trailer.mkv`,
+`Heat (1995)-deleted2.mkv`, `trailer.mkv`. Nor are the files inside a DVD or Blu-ray folder (`VIDEO_TS`, `BDMV`): they
+are pieces of one disc.
