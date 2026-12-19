@@ -1,0 +1,593 @@
+{
+  "format": "factrack/0.2",
+  "title": "Tombstone",
+  "ids": {
+    "imdb": "tt0108358"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7800000,
+    "release": "Tombstone.1993.1080p.BluRay.DDP.5.1.H.265-iVy"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "mitchum",
+      "start_ms": 38039,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "1879. The Civil War is over,",
+        "cue_start_ms": 38039,
+        "near": [
+          {
+            "text": "and the resulting economic explosion spurs the great migration west.",
+            "cue_start_ms": 41209
+          },
+          {
+            "text": "Farmers, ranchers, prospectors, killers and thieves seek their fortunes.",
+            "cue_start_ms": 45755
+          }
+        ]
+      },
+      "text": "The narrator is Robert Mitchum, in one of his last film jobs.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Robert Mitchum",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387232255",
+          "quote": "Mitchum continued to appear in films until the mid-1990s, such as Jim Jarmusch's Dead Man, and he narrated the Western Tombstone.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "russell-ghost",
+      "start_ms": 497289,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Forget it. I'm retired. - Excuse me?",
+        "cue_start_ms": 497289,
+        "near": [
+          {
+            "text": "Mr Earp. My name's Dake.",
+            "cue_start_ms": 491700
+          },
+          {
+            "text": "I said forget it. I don't want the job, and that's final.",
+            "cue_start_ms": 500584
+          }
+        ]
+      },
+      "text": "Kurt Russell later claimed he ghost-directed the film, handing Cosmatos shot lists. Val Kilmer said Russell 'essentially' directed it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Kurt Russell",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388191493",
+          "quote": "Russell later claimed in a 2006 interview that he had ghost-directed Tombstone on behalf of credited director George P. Cosmatos, saying he gave Cosmatos shot lists.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Tombstone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381504629",
+          "quote": "Co-star Val Kilmer has supported Russell's statements about working heavily behind the scenes and stating that Russell \"essentially\" directed the film",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mustaches",
+      "start_ms": 969553,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The name's John Behan, Cochise County Sheriff.",
+        "cue_start_ms": 969553,
+        "near": [
+          {
+            "text": "Newcomers, eh?",
+            "cue_start_ms": 967217
+          },
+          {
+            "text": "- Just hit town, did ya? - Just this minute.",
+            "cue_start_ms": 973014
+          }
+        ]
+      },
+      "text": "Every mustache in the film is real except Behan's. Jon Tenney had to be clean-shaven for his previous job, so his was the only fake.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Tombstone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381504629",
+          "quote": "All the mustaches in the movie were real except Jon Tenney's (Sheriff Behan), who had to be clean-shaven for his prior project and was thus the only fake mustache.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "buck-taylor",
+      "start_ms": 1501584,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Turkey Creek Jack Johnson,",
+        "cue_start_ms": 1501584,
+        "near": [
+          {
+            "text": "Sheriff, may I present a pair of fellow sophisticates.",
+            "cue_start_ms": 1498289
+          },
+          {
+            "text": "Texas Jack Vermillion.",
+            "cue_start_ms": 1503211
+          }
+        ]
+      },
+      "text": "Turkey Creek Jack is Buck Taylor, Newly O'Brien on TV's Gunsmoke.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Tombstone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381504629",
+          "quote": "Buck Taylor as John \"Turkey Creek Jack\" Johnson",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Buck Taylor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384733631",
+          "quote": "best known for his roles as gunsmith-turned-Deputy U.S Marshal Newly O'Brien in the CBS television series Gunsmoke",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pinafore",
+      "start_ms": 2089755,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Bravo! Bravo! - Ma'am? Miss Marcus?",
+        "cue_start_ms": 2089755,
+        "near": [
+          {
+            "text": "I'll remember you said that.",
+            "cue_start_ms": 2082039
+          }
+        ]
+      },
+      "text": "The real Josephine Marcus did come to Tombstone in October 1880, and she was then living with Sheriff Behan.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Josephine Earp",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390888663",
+          "quote": "What is known for certain is that she traveled to Tombstone using the name Josephine Marcus in October 1880.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Josephine Earp",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390888663",
+          "quote": "She met Wyatt in 1881 in the frontier boom town of Tombstone in Arizona Territory, when she was living with Johnny Behan, sheriff of Cochise County, Arizona.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lang-90",
+      "start_ms": 2410158,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Who was that other idiot? - lke Clanton.",
+        "cue_start_ms": 2410158,
+        "near": [
+          {
+            "text": "Curly Bill, huh?",
+            "cue_start_ms": 2407781
+          },
+          {
+            "text": "That's Wyatt Earp. Made a name for himself as a peace officer in Kansas.",
+            "cue_start_ms": 2417833
+          }
+        ]
+      },
+      "text": "Stephen Lang (Ike) once told Kilmer he would ignore their first 90 seconds together, because that's how long Kilmer's 'bullshit' took.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Val Kilmer",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388759133",
+          "quote": "Tombstone co-star Stephen Lang recounts an on-set interaction where, after prior problems, he finally told Kilmer, \"Look, from now on, Val, I'm just going to discount the first, say, 90 seconds that we're together because it takes that long for you to get through your bullshit.\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chopin",
+      "start_ms": 2926007,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Frederic fucking Chopin.",
+        "cue_start_ms": 2926007,
+        "near": [
+          {
+            "text": "Yes, well, this happens to be a nocturne.",
+            "cue_start_ms": 2918166
+          },
+          {
+            "text": "Oh, yeah.",
+            "cue_start_ms": 2939437
+          }
+        ]
+      },
+      "text": "Kilmer couldn't play the piano. He practised this one Chopin nocturne for months to play it here.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Val Kilmer",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388759133",
+          "quote": "In the film, Doc Holliday performs Chopin's Nocturne in E minor, Op.72, No. 1; however, Kilmer did not play the piano and he practiced that one piece for months in preparation.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "white-accident",
+      "start_ms": 3268349,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- What? - Case dismissed. Can you beat it?",
+        "cue_start_ms": 3268349,
+        "near": [
+          {
+            "text": "Then Spicer leans forward and he says,",
+            "cue_start_ms": 3262969
+          },
+          {
+            "text": "After all that? Aw, hell, who cares?",
+            "cue_start_ms": 3271352
+          }
+        ]
+      },
+      "text": "The real Fred White testified before he died that he thought the gun went off by accident. Curly Bill was acquitted with a verdict of accidental death.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Curly Bill Brocius",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378695137",
+          "quote": "Before dying, White testified that he thought the pistol had accidentally discharged and that he did not believe that Curly Bill shot him on purpose.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Curly Bill Brocius",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378695137",
+          "quote": "Brocius was acquitted with a verdict of accidental death.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "helldorado-ike",
+      "start_ms": 3856770,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm gonna send them to hell on a shutter. You tell 'em that.",
+        "cue_start_ms": 3856770,
+        "near": [
+          {
+            "text": "You tell the Earps, I see 'em on the street and Doc Holliday,",
+            "cue_start_ms": 3852391
+          },
+          {
+            "text": "Pick these guns up.",
+            "cue_start_ms": 3866238
+          }
+        ]
+      },
+      "text": "Stephen Lang's Ike is the Cowboys' second-in-command, and the film draws heavily on the memoir of deputy Billy Breakenridge, Helldorado.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Ike Clanton",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388226292",
+          "quote": "Stephen Lang played Clanton in the movie Tombstone (1993), which draws heavily on the Billy Breakenridge book Helldorado: Bringing the Law to the Mesquite. In the film, Clanton is portrayed as being second-in-command of the Clanton Gang.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thirty-seconds",
+      "start_ms": 4435682,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Doc, behind us!",
+        "cue_start_ms": 4435682,
+        "near": [
+          {
+            "text": "Give me your goddamned gun! Damn it!",
+            "cue_start_ms": 4430885
+          },
+          {
+            "text": "I got you now, you son of a bitch.",
+            "cue_start_ms": 4464711
+          }
+        ]
+      },
+      "text": "The real gunfight was over almost at once: six or seven men fired about 30 shots in around 30 seconds.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Gunfight at the O.K. Corral",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383957186",
+          "quote": "The six or seven men with guns fired about 30 shots in around 30 seconds.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "holli-days",
+      "start_ms": 4766095,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm your huckleberry.",
+        "cue_start_ms": 4766095,
+        "near": [
+          {
+            "text": "Don't any of ya have the guts to play for blood?",
+            "cue_start_ms": 4763593
+          },
+          {
+            "text": "That's just my game.",
+            "cue_start_ms": 4770141
+          }
+        ]
+      },
+      "text": "Tombstone, Arizona, now holds Doc Holli-Days every August, and Kilmer was its first grand marshal in 2017.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Doc Holliday",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389878631",
+          "quote": "Tombstone, Arizona, also holds an annual Doc Holli-Days, which started in 2017 and celebrates the gunfighter-dentist on the 2nd weekend of August each year.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Doc Holliday",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389878631",
+          "quote": "Val Kilmer, who played Doc in 1993's Tombstone, was the grand marshal in 2017",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-game",
+      "start_ms": 5251414,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You were right, Wyatt. They got me good.",
+        "cue_start_ms": 5251414,
+        "near": [
+          {
+            "text": "Easy, Morg. Is that better?",
+            "cue_start_ms": 5243114
+          },
+          {
+            "text": "Don't let 'em get you, brother. You're the one.",
+            "cue_start_ms": 5257920
+          }
+        ]
+      },
+      "text": "The real Morgan was shot through a door window while playing billiards. He told his brothers, 'This is the last game of pool I'll ever play.'",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Morgan Earp",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390109511",
+          "quote": "Two and a half months later, on March 18, 1882, they ambushed Morgan, shooting him at night through the window of a door while he was playing billiards and killed him.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Morgan Earp",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390109511",
+          "quote": "This is the last game of pool I'll ever play.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stilwell-train",
+      "start_ms": 5562808,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Right behind you, Stillwell.",
+        "cue_start_ms": 5562808,
+        "near": [
+          {
+            "text": "- That's Virgil with the women. - He's mine!",
+            "cue_start_ms": 5555801
+          },
+          {
+            "text": "- All aboard! - Hey, Mattie! Where's Wyatt?",
+            "cue_start_ms": 5559096
+          }
+        ]
+      },
+      "text": "Real history: two days after Morgan's murder, Wyatt was escorting Virgil to a train in Tucson, and shot Frank Stilwell in the rail yard.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Earp Vendetta Ride",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380593042",
+          "quote": "On March 20, two days after Morgan's murder, Wyatt Earp and his brothers Warren and James along with Doc Holliday, and two other deputies were escorting Virgil and his wife Allie to a California-bound train in Tucson.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Ike Clanton",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388226292",
+          "quote": "Wyatt shot and killed Frank Stilwell, who was lying in wait at the Tucson, Arizona, rail yard.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "iron-springs",
+      "start_ms": 5873785,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Did you ever see anything like that before?",
+        "cue_start_ms": 5873785,
+        "near": [
+          {
+            "text": "No. No!",
+            "cue_start_ms": 5859104
+          },
+          {
+            "text": "Hell, I ain't never even heard of anything like that.",
+            "cue_start_ms": 5876580
+          }
+        ]
+      },
+      "text": "This really happened, at Iron Springs on March 24, 1882. Curly Bill fired his shotgun at Wyatt from about 50 feet and missed.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Curly Bill Brocius",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378695137",
+          "quote": "The Earp posse unexpectedly encountered Curly Bill and other Cowboys on March 24, 1882, at Iron Springs (present-day Mescal Springs).",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Curly Bill Brocius",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378695137",
+          "quote": "Now, Brocius fired at Earp with his shotgun from about 50 feet (15 m), but missed.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "batman",
+      "start_ms": 6566477,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm your huckleberry.",
+        "cue_start_ms": 6566477,
+        "near": [
+          {
+            "text": "I didn't think ya had it in you.",
+            "cue_start_ms": 6563850
+          },
+          {
+            "text": "Why, Johnny Ringo,",
+            "cue_start_ms": 6572233
+          }
+        ]
+      },
+      "text": "Joel Schumacher saw this film in December 1993 and was so impressed by Kilmer's Doc that he thought him perfect for Batman. Kilmer got Batman Forever.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Val Kilmer",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388759133",
+          "quote": "In December 1993 Batman Forever director Joel Schumacher had seen Tombstone and was most impressed with Kilmer's performance as Doc Holliday. Schumacher felt him to be perfect for the role of Batman",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "this-is-funny",
+      "start_ms": 7130541,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is funny.",
+        "cue_start_ms": 7130541,
+        "near": [
+          {
+            "text": "Thanks for always bein' there, Doc.",
+            "cue_start_ms": 7095256
+          },
+          {
+            "text": "I'll be damned.",
+            "cue_start_ms": 7126036
+          }
+        ]
+      },
+      "text": "Doc's real last words, per his nurses: 'This is funny.' He'd always expected to die with his boots on. He was 36, and Wyatt didn't hear for two months.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Doc Holliday",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389878631",
+          "quote": "The nurses said that his last words were, \"This is funny.\" He always figured he would be killed someday with his boots on.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Doc Holliday",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389878631",
+          "quote": "He was 36. Wyatt Earp did not learn of Holliday's death until two months afterward.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "broughton",
+      "start_ms": 7450000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Tom Mix wept.",
+        "cue_start_ms": 7313140,
+        "near": [
+          {
+            "text": "were early Western movie stars William S. Hart and Tom Mix.",
+            "cue_start_ms": 7308469
+          }
+        ]
+      },
+      "text": "Bruce Broughton composed the score, but union problems meant he couldn't conduct it himself, as he normally does. David Snell conducted most of it.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Tombstone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381504629",
+          "quote": "David Snell conducted most of the score (although Broughton normally conducts his own scores, union problems mandated another conductor here)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

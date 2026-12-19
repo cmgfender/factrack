@@ -1,0 +1,631 @@
+{
+  "format": "factrack/0.2",
+  "title": "Harry Potter and the Sorcerer's Stone",
+  "ids": {
+    "imdb": "tt0241527"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9180000,
+    "release": "Harry.Potter.and.the.Sorcerers.Stone.2001.1080p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "privet-bracknell",
+      "start_ms": 287062,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Here he comes, the birthday boy. - Happy birthday, son.",
+        "cue_start_ms": 287062,
+        "near": [
+          {
+            "text": "Wake up, cousin! We're going to the zoo!",
+            "cue_start_ms": 272505
+          },
+          {
+            "text": "Cook breakfast. And try not to burn anything.",
+            "cue_start_ms": 294194
+          },
+          {
+            "text": "- Yes, Aunt Petunia. - I want everything to be perfect...",
+            "cue_start_ms": 297572
+          }
+        ]
+      },
+      "text": "Privet Drive is Picket Post Close in Bracknell, Berkshire. The street shoot ran two days instead of one, so residents were paid more. Later films used a cheaper studio set.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Filming for Privet Drive took place on Picket Post Close in Bracknell, Berkshire. Filming in the street took two days instead of the planned single day, so payments to the street's residents were correspondingly increased.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "For all the subsequent film's scenes set in Privet Drive, filming took place on a constructed set in Leavesden Film Studios, which proved to be cheaper than filming on location.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dudley-2001",
+      "start_ms": 657593,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No blasted letters today! No, sir.",
+        "cue_start_ms": 657593,
+        "near": [
+          {
+            "text": "- Because there's no post on Sundays? - Right you are, Harry!",
+            "cue_start_ms": 648793
+          },
+          {
+            "text": "No post on Sunday.",
+            "cue_start_ms": 653422
+          },
+          {
+            "text": "Not one single bloody letter. Not one!",
+            "cue_start_ms": 662097
+          }
+        ]
+      },
+      "text": "The book sets Harry's eleventh birthday in 1991, but the film ignores that: on the Privet Drive set, Dudley's primary school certificates are dated 2001.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "In the book, Harry's eleventh birthday is in 1991. On the film set for 4 Privet Drive, Dudley's certificates from primary school bear the year 2001.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "diagon-set",
+      "start_ms": 1261646,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Over there, all your bits and bobs for doing wizardry.",
+        "cue_start_ms": 1261646,
+        "near": [
+          {
+            "text": "Here, you get your quills and ink.",
+            "cue_start_ms": 1258892
+          },
+          {
+            "text": "It's a world-class racing broom.",
+            "cue_start_ms": 1290423
+          },
+          {
+            "text": "Look at it! The new Nimbus 2000!",
+            "cue_start_ms": 1292883
+          }
+        ]
+      },
+      "text": "Stuart Craig was asked to film Diagon Alley on a real old street, but built his own set instead, mixing Tudor, Georgian and Queen Anne buildings.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Although originally asked to use an existing old street to film the Diagon Alley scenes, Craig decided to build his own set, comprising Tudor, Georgian and Queen Anne architecture.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kings-cross",
+      "start_ms": 1893767,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"Platform 93/4\"?",
+        "cue_start_ms": 1893767,
+        "near": [
+          {
+            "text": "Well, he'll be wanting to see me. Your train leaves in 10 minutes.",
+            "cue_start_ms": 1880463
+          },
+          {
+            "text": "Here's your ticket. Stick to your ticket, that's very important.",
+            "cue_start_ms": 1885551
+          },
+          {
+            "text": "But, Hagrid, there must be a mistake. This says platform 93/4.",
+            "cue_start_ms": 1896228
+          }
+        ]
+      },
+      "text": "As in the book, these scenes were shot at the real King's Cross Station in London.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "with King's Cross Station also being used as the book specifies",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goathland",
+      "start_ms": 2279105,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Right, then. First years, this way, please!",
+        "cue_start_ms": 2279105,
+        "near": [
+          {
+            "text": "You've got dirt on your nose. Did you know?",
+            "cue_start_ms": 2261128
+          },
+          {
+            "text": "Just there.",
+            "cue_start_ms": 2264799
+          },
+          {
+            "text": "Come on, first years, don't be shy. Come on now, hurry up.",
+            "cue_start_ms": 2283109
+          }
+        ]
+      },
+      "text": "The station where the train arrives was filmed at Goathland railway station in North Yorkshire, on 2 October 2000.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Filming at the North Yorkshire's Goathland railway station took place on 2 October 2000.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cleese-nick",
+      "start_ms": 2863972,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I know you. You're Nearly Headless Nick.",
+        "cue_start_ms": 2863972,
+        "near": [
+          {
+            "text": "Hello, Sir Nicholas. Have a nice summer?",
+            "cue_start_ms": 2852503
+          },
+          {
+            "text": "Dismal. Once again, my request to join the Headless Hunt has been denied.",
+            "cue_start_ms": 2855506
+          },
+          {
+            "text": "I prefer Sir Nicholas, if you don't mind.",
+            "cue_start_ms": 2867100
+          }
+        ]
+      },
+      "text": "Nearly Headless Nick is John Cleese, who joined the cast in November 2000.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "In November 2000, Julie Walters and John Cleese joined the cast as Molly Weasley and Nearly-Headless Nick, respectively.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stop-smiling",
+      "start_ms": 3213482,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Turn it to rum. Actually managed a weak tea yesterday, before...",
+        "cue_start_ms": 3213482,
+        "near": [
+          {
+            "text": "Eye of rabbit...",
+            "cue_start_ms": 3208686
+          },
+          {
+            "text": "What's Seamus trying to do to the water?",
+            "cue_start_ms": 3210562
+          },
+          {
+            "text": "Mail's here.",
+            "cue_start_ms": 3224911
+          }
+        ]
+      },
+      "text": "Columbus shot with multiple cameras and cut often because he struggled to get the young cast to stop smiling into the camera.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Columbus said the film had a lot of cuts and was filmed with multiple cameras because he had trouble getting the young cast to \"stop smiling\" into the camera.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "trophy-room",
+      "start_ms": 3647116,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You never told me your father was a Seeker too.",
+        "cue_start_ms": 3647116,
+        "near": [
+          {
+            "text": "I've never played. What if I make a fool of myself?",
+            "cue_start_ms": 3630142
+          },
+          {
+            "text": "You won't make a fool of yourself. It's in your blood.",
+            "cue_start_ms": 3633770
+          },
+          {
+            "text": "I didn't know.",
+            "cue_start_ms": 3651788
+          }
+        ]
+      },
+      "text": "The Hogwarts trophy room was filmed at Christ Church, Oxford.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "while Christ Church, Oxford, was the location for the Hogwarts trophy room",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "troll-schmidt",
+      "start_ms": 4193613,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's going into the girls' bathroom.",
+        "cue_start_ms": 4193613,
+        "near": [
+          {
+            "text": "- What? - Hermione! She doesn't know.",
+            "cue_start_ms": 4170382
+          },
+          {
+            "text": "I think the troll's left the dungeon.",
+            "cue_start_ms": 4186481
+          },
+          {
+            "text": "Hermione, move!",
+            "cue_start_ms": 4226812
+          }
+        ]
+      },
+      "text": "Sony Pictures Imageworks made the mountain troll, with actor Michael Q. Schmidt as the reference for its body.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Sony Pictures Imageworks produced the Quidditch scenes, as well as the effects for the mountain troll, with actor Michael Q. Schmidt serving as reference for the troll's body.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "quidditch-effects",
+      "start_ms": 4850955,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's Snape. He's jinxing the broom!",
+        "cue_start_ms": 4850955,
+        "near": [
+          {
+            "text": "What's going on with Harry's broomstick?",
+            "cue_start_ms": 4838776
+          },
+          {
+            "text": "- Jinxing the broom? What do we do? - Leave it to me.",
+            "cue_start_ms": 4853374
+          },
+          {
+            "text": "Come on, Hermione!",
+            "cue_start_ms": 4879524
+          }
+        ]
+      },
+      "text": "The film has nearly 600 effects shots from several companies. This Quidditch match was Sony Pictures Imageworks' work.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "The film features nearly 600 special effects shots, involving numerous companies.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Sony Pictures Imageworks produced the Quidditch scenes",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bodleian",
+      "start_ms": 5346566,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Flamel. Nicholas Flamel. Where are you?",
+        "cue_start_ms": 5346566,
+        "near": [
+          {
+            "text": "There was no name. It just said, \"Use it well.\"",
+            "cue_start_ms": 5307611
+          },
+          {
+            "text": "Famous Fire-Eaters. Fifteenth-Century Fiends.",
+            "cue_start_ms": 5340477
+          },
+          {
+            "text": "Who's there?",
+            "cue_start_ms": 5371215
+          }
+        ]
+      },
+      "text": "The Hogwarts library is Duke Humfrey's Library, part of Oxford's Bodleian.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Duke Humfrey's Library, part of the Bodleian, was used as the Hogwarts Library.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shot-twice",
+      "start_ms": 5854066,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I had you looking in the wrong section. How could I be so stupid?",
+        "cue_start_ms": 5854066,
+        "near": [
+          {
+            "text": "I checked this out weeks ago for a bit of light reading.",
+            "cue_start_ms": 5859989
+          },
+          {
+            "text": "This is light?",
+            "cue_start_ms": 5863284
+          },
+          {
+            "text": "The what?",
+            "cue_start_ms": 5876755
+          }
+        ]
+      },
+      "text": "Because the US title differs, every scene naming the stone was shot twice: once with the actors saying \"Philosopher's\" and once with \"Sorcerer's\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Because the American title was different, all scenes that mention the philosopher's stone by name had to be shot twice, once with the actors saying \"philosopher's\" and once with \"sorcerer's\".",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "detention-change",
+      "start_ms": 6176049,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You'll be serving detention with Hagrid tonight.",
+        "cue_start_ms": 6176049,
+        "near": [
+          {
+            "text": "Was a time detention found you hanging by your thumbs in the dungeons.",
+            "cue_start_ms": 6165748
+          },
+          {
+            "text": "God, I miss the screaming.",
+            "cue_start_ms": 6170669
+          },
+          {
+            "text": "He's got a little job to do inside the Dark Forest.",
+            "cue_start_ms": 6179552
+          }
+        ]
+      },
+      "text": "In the book, Harry and Hermione smuggle Norbert out and Filch catches them. The film has Dumbledore take the dragon, so Malfoy catching them at Hagrid's hut leads here instead.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "In the film, the responsibility of taking Norbert away is given to Dumbledore, while in the book, Harry and Hermione have to bring him by hand to Charlie Weasley's friends.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "while in the film, all three protagonists receive detention after Malfoy finds them in Hagrid's hut after hours",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lewis-leeds",
+      "start_ms": 6830526,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You'll get Gryffindor into trouble again. I'll fight you.",
+        "cue_start_ms": 6830526,
+        "near": [
+          {
+            "text": "Neither should you. You're sneaking out again, aren't you?",
+            "cue_start_ms": 6820683
+          },
+          {
+            "text": "Neville, I'm really sorry about this. Petrificus Totalus.",
+            "cue_start_ms": 6835324
+          }
+        ]
+      },
+      "text": "Matthew Lewis, a fan of the books, got Neville through an open audition at a Leeds hotel, then a screen test for Chris Columbus two months later.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Matthew Lewis (actor)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384885874",
+          "quote": "Lewis, a fan of the series, initially attended an open audition at the Queens Hotel, Leeds, before being contacted two months later to perform a screen test for director Chris Columbus, eventually earning the role of Neville Longbottom.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hart-lennon",
+      "start_ms": 7650750,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yes, he does seem the type, doesn't he?",
+        "cue_start_ms": 7650750,
+        "near": [
+          {
+            "text": "No, it can't be. Snape, he was the...",
+            "cue_start_ms": 7646705
+          },
+          {
+            "text": "Next to him, who would suspect...",
+            "cue_start_ms": 7654003
+          }
+        ]
+      },
+      "text": "Quirrell's Ian Hart has played John Lennon more than once: in The Hours and Times, then as the Hamburg-era Lennon in Backbeat.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Ian Hart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383643659",
+          "quote": "In 1991, Hart played John Lennon in the low-budget independent film The Hours and Times.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Ian Hart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383643659",
+          "quote": "He played Lennon twice more: a slightly younger Lennon during the Beatles' 1960-62 Hamburg period in Backbeat (1994)",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "divinity-school",
+      "start_ms": 8069745,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Good afternoon, Harry.",
+        "cue_start_ms": 8069745,
+        "near": [
+          {
+            "text": "- Tokens from your admirers? - Admirers?",
+            "cue_start_ms": 8074375
+          },
+          {
+            "text": "What happened in the dungeons between you and Professor Quirrell is a secret.",
+            "cue_start_ms": 8079088
+          },
+          {
+            "text": "So, naturally, the whole school knows.",
+            "cue_start_ms": 8085302
+          }
+        ]
+      },
+      "text": "This hospital wing scene was filmed in the Divinity School at the University of Oxford.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Oxford University's Divinity School served as the Hogwarts Hospital Wing",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hedwigs-theme",
+      "start_ms": 8597472,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Feels strange to be going home, doesn't it?",
+        "cue_start_ms": 8597472,
+        "near": [
+          {
+            "text": "But we're not allowed to do magic away from Hogwarts. You know that.",
+            "cue_start_ms": 8582084
+          },
+          {
+            "text": "I do. But your cousin don't, do he?",
+            "cue_start_ms": 8587630
+          },
+          {
+            "text": "I'm not going home.",
+            "cue_start_ms": 8600809
+          }
+        ]
+      },
+      "text": "John Williams kept \"Hedwig's Theme\" in his score because everyone seemed to like it. It went on to recur throughout the whole series.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "One of the main themes is entitled \"Hedwig's Theme\"; Williams retained it for his finished score as \"everyone seemed to like it,\" and it became a recurring theme throughout the series.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,789 @@
+{
+  "format": "factrack/0.2",
+  "title": "F1",
+  "ids": {
+    "imdb": "tt16311594"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9300000,
+    "release": "F1.The.Movie.2025.1080p.BluRay.x265-YAWNTiC (English SDH)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "peak-geico",
+      "start_ms": 185528,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sonny Hayes back in the Porsche for Peak Geico Chip Hart Racing,",
+        "cue_start_ms": 185528,
+        "near": [
+          {
+            "text": "The crowds may have gone home, but the racing continues.",
+            "cue_start_ms": 182233
+          },
+          {
+            "text": "the midnight shift.",
+            "cue_start_ms": 189073
+          }
+        ]
+      },
+      "text": "Peak and GEICO really did back Sonny's Daytona team, played on track by Wright Motorsports in IMSA. Brand deals across the film brought in at least $40 million, by Forbes estimates.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "Peak and GEICO were sponsors of the fictional \"Chip Hart Racing\" (played by Wright Motorsports in IMSA) team from the 24 Hours of Daytona scenes.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "Sponsorships from various brands featured in the film brought in at least $40 million, according to Forbes estimates.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chiron",
+      "start_ms": 593018,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Louis Chiron was 57 years old when he won the Monaco Grand Prix.",
+        "cue_start_ms": 593018,
+        "near": [
+          {
+            "text": "Yes, you can if you've done it before. That's the whole point.",
+            "cue_start_ms": 590349
+          },
+          {
+            "text": "- Louis who? - Philippe Étancelin, 56 years old.",
+            "cue_start_ms": 597147
+          }
+        ]
+      },
+      "text": "Rubén's trivia is off: Louis Chiron won Monaco in 1931. His real record is the oldest driver to start a World Championship race, sixth at the 1955 Monaco Grand Prix aged 55.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Louis Chiron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386712776",
+          "quote": "He won the 1931 Monaco Grand Prix and 1931 French Grand Prix in a Bugatti T51.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Louis Chiron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386712776",
+          "quote": "He is still the oldest driver ever to have started a race in the Formula One World Championship, having taken sixth place in the 1955 Monaco Grand Prix when he was 55.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mclaren-hq",
+      "start_ms": 1080338,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And there is only our future.",
+        "cue_start_ms": 1080338,
+        "near": [
+          {
+            "text": "There's only this car.",
+            "cue_start_ms": 1078503
+          },
+          {
+            "text": "Yes. Our future.",
+            "cue_start_ms": 1084092
+          }
+        ]
+      },
+      "text": "The APXGP headquarters is the McLaren Technology Centre, Norman Foster's glass building curved around a lake. It was also a Coruscant spaceport in Andor.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: McLaren Technology Centre",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386089771",
+          "quote": "It was also used as the headquarters of the fictional F1 team APXGP in the F1 movie.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: McLaren Technology Centre",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386089771",
+          "quote": "The main building is a large, roughly semi-circular, glass-walled building, designed by architect Norman Foster",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: McLaren Technology Centre",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386089771",
+          "quote": "one formal lake directly opposite that completes the circle of the building",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: McLaren Technology Centre",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386089771",
+          "quote": "The McLaren Technology Centre was the filming location for a Coruscant spaceport",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sony-cameras",
+      "start_ms": 1516107,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yeah, she's got something.",
+        "cue_start_ms": 1516107,
+        "near": [
+          {
+            "text": "- Come on. -",
+            "cue_start_ms": 1513062
+          },
+          {
+            "text": "Yeah, you mean had something.",
+            "cue_start_ms": 1517567
+          }
+        ]
+      },
+      "text": "With Sony's help, the cameras shrank to about a quarter of the size of Top Gun: Maverick's, so up to four could ride on a car at once. The bodies and transmitters were hidden in the floor.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "With help from Sony, the cameras were shrunk to about a quarter of the size of those from Maverick such that up to four cameras could be set up onto the cars at a time",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "The camera bodies and RF transmitters were stashed in the floor of the cars.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "british-gp-shoot",
+      "start_ms": 1853611,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. Hayes. Hi. Don Cavendish. Um, welcome back to the UK.",
+        "cue_start_ms": 1853611,
+        "near": [
+          {
+            "text": "Ah, yes. Next question. Thank you. Yes, Don. Yeah.",
+            "cue_start_ms": 1850149
+          },
+          {
+            "text": "It's been a while, mmm?",
+            "cue_start_ms": 1856614
+          }
+        ]
+      },
+      "text": "The press scenes and race here were shot during the real weekend, July 7–9, 2023, outside the official sessions. APXGP even had its own garage and motorhome.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "including filming during the British Grand Prix weekend between July 7–9, outside of the official F1 sessions",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "The APXGP team had its own garage and motorhome during the weekend",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "In July 2023, principal photography began at the Silverstone Circuit in the United Kingdom",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "back-of-grid",
+      "start_ms": 2288629,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's Hayes in P22. His car hasn't moved.",
+        "cue_start_ms": 2288629,
+        "near": [
+          {
+            "text": "Oh, no. There's a problem for Apex.",
+            "cue_start_ms": 2285959
+          },
+          {
+            "text": "Hang on. I got power trouble.",
+            "cue_start_ms": 2291965
+          }
+        ]
+      },
+      "text": "At the real British Grand Prix, the two APXGP cars lined up at the back of the grid, and stunt drivers drove part of the formation lap.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "Their two cars were placed at the back of the grid with stunt drivers driving a part of the formation lap.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "zimmer-rush",
+      "start_ms": 2759641,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Back home we call that a participation trophy.",
+        "cue_start_ms": 2759641,
+        "near": [
+          {
+            "text": "Formula 1.",
+            "cue_start_ms": 2758473
+          },
+          {
+            "text": "Joshua, Joshua! Josh!",
+            "cue_start_ms": 2762477
+          }
+        ]
+      },
+      "text": "This is Hans Zimmer's second Formula One score after Ron Howard's Rush, and his 13th film with Jerry Bruckheimer, a run that began with the NASCAR movie Days of Thunder.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "It is also Zimmer's second Formula One-related score, following the Ron Howard-directed film Rush (2013).",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "This marks Zimmer's 13th collaboration with Bruckheimer, beginning with Days of Thunder (1990).",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Days of Thunder",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391840481",
+          "quote": "It also features appearances by real life NASCAR racers",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eau-rouge",
+      "start_ms": 3097812,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "When you're going 200 miles per hour into Eau Rouge,",
+        "cue_start_ms": 3097812,
+        "near": [
+          {
+            "text": "Okay... ...let me explain this.",
+            "cue_start_ms": 3093433
+          },
+          {
+            "text": "it's good to know who's got your back.",
+            "cue_start_ms": 3100231
+          }
+        ]
+      },
+      "text": "Eau Rouge is named after the creek the Spa circuit crosses there. The stream was the border between Belgium and the German Empire until 1920.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Eau Rouge",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1374502821",
+          "quote": "The Eau Rouge has lent its name to the Raidillon de l'Eau Rouge corner",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Circuit de Spa-Francorchamps",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388358715",
+          "quote": "Eau Rouge creek was the Belgian-German Empire border until 1920",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "safety-car",
+      "start_ms": 3560524,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So that will bring out a safety car, which always shakes up a race.",
+        "cue_start_ms": 3560524,
+        "near": [
+          {
+            "text": "Plan C for \"chaos.\"",
+            "cue_start_ms": 3557813
+          },
+          {
+            "text": "Slows down the leaders, leaves the field bunched up together,",
+            "cue_start_ms": 3563903
+          }
+        ]
+      },
+      "text": "The sport's first safety car reportedly was a yellow Porsche 914, sent out in treacherous weather at the 1973 Canadian race.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Safety car",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392027919",
+          "quote": "The first use of a safety car in Formula One is reported to have taken place at the 1973 Canadian Grand Prix, where a yellow Porsche 914 was called for duty following various incidents under treacherous weather conditions.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "monza-silverstone",
+      "start_ms": 4228191,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and with rain potentially forecast, anything can happen.",
+        "cue_start_ms": 4228191,
+        "near": [
+          {
+            "text": "But there's still a long way to go in this race,",
+            "cue_start_ms": 4225939
+          },
+          {
+            "text": "Tires are gone. Coming in.",
+            "cue_start_ms": 4232738
+          }
+        ]
+      },
+      "text": "The strike kept the cast from filming at Monza, and a repaving ruled out a return, so their Monza scenes were shot at Silverstone with digital Monza backgrounds from scans made in Italy.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "The SAG-AFTRA strike was underway when production first began shooting for the Monza scenes in Italy, which meant the cast could not film.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "However, scheduling of the Monza race and a re-paving of the entire track meant that a second round of filming there could not take place.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "We shot Silverstone for Monza and then relied on the array vehicle and scanning done in Italy to create a digital version of the Monza backgrounds.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brands-crash",
+      "start_ms": 4545000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Pearce pulls alongside the Red Bull,",
+        "cue_start_ms": 4541880,
+        "near": [
+          {
+            "text": "No, no!",
+            "cue_start_ms": 4539419
+          },
+          {
+            "text": "he's wheels ahead, for the first time ever...",
+            "cue_start_ms": 4543673
+          }
+        ]
+      },
+      "text": "This fiery Monza crash was actually filmed at Brands Hatch, which also stood in for Jerez in the onboard footage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "Brands Hatch—which was used as a stand-in for the onboard Jerez footage and the fiery crash scene in Italian Grand Prix.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lose-my-mind",
+      "start_ms": 4892000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And that's Hayes in the upgraded Apex.",
+        "cue_start_ms": 4909372,
+        "near": [
+          {
+            "text": "♪ In my world, in my mind Always running out of time ♪",
+            "cue_start_ms": 4905952
+          },
+          {
+            "text": "Now the team were penalized back to last place after Monza,",
+            "cue_start_ms": 4911541
+          }
+        ]
+      },
+      "text": "\"Lose My Mind\" by Don Toliver featuring Doja Cat was the lead single from F1 the Album, released April 30, 2025.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Lose My Mind (Don Toliver song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390868489",
+          "quote": "\"Lose My Mind\" is a song by American rapper and singer Don Toliver featuring fellow American rapper and singer Doja Cat.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Lose My Mind (Don Toliver song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390868489",
+          "quote": "It was released on April 30, 2025, through RCA Records, Atlantic Records, and Apple Video Programming as the lead single from the soundtrack album of the film F1.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brundle-spa",
+      "start_ms": 5201330,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and everyone keeping it clean as into La Source we go.",
+        "cue_start_ms": 5201330,
+        "near": [
+          {
+            "text": "And it's a decent start,",
+            "cue_start_ms": 5199745
+          },
+          {
+            "text": "Ferrari ahead of Red Bull,",
+            "cue_start_ms": 5204375
+          }
+        ]
+      },
+      "text": "Commentator Martin Brundle took the last podium of his own F1 career here at Spa.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Martin Brundle",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385777866",
+          "quote": "what would be his last F1 podium, at Spa, being the highlights",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tiesto",
+      "start_ms": 5749294,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Can you introduce me to Carlos Sainz?",
+        "cue_start_ms": 5749294,
+        "near": [
+          {
+            "text": "Apex GP.",
+            "cue_start_ms": 5747960
+          },
+          {
+            "text": "I'll go get him.",
+            "cue_start_ms": 5753382
+          }
+        ]
+      },
+      "text": "The club DJ is Tiësto, playing the host DJ. In 2004 he became the first DJ to play live on stage at an Olympic Games.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Tiësto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388143797",
+          "quote": "He appears in the film F1 as the host DJ.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Tiësto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388143797",
+          "quote": "making him the first DJ to play live on stage at an Olympic Games at the 2004 Summer Olympics opening ceremony",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vegas",
+      "start_ms": 6285955,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...blasting along Las Vegas Boulevard, 210 miles an hour.",
+        "cue_start_ms": 6285955,
+        "near": [
+          {
+            "text": "Hard on the brakes now, and into the chicane.",
+            "cue_start_ms": 6290460
+          }
+        ]
+      },
+      "text": "The Las Vegas Grand Prix is a night race on a street circuit along the Strip. Its first running, November 18, 2023, was the first Formula One race in the city since 1982's Caesars Palace Grand Prix.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Las Vegas Grand Prix",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387058996",
+          "quote": "It is conducted as a night race on a temporary street circuit that includes parts of the Las Vegas Strip.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Las Vegas Grand Prix",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387058996",
+          "quote": "The inaugural Las Vegas Grand Prix, held on November 18, 2023, marked the first Formula One race in Las Vegas since the 1982 Caesars Palace Grand Prix",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hemsworths",
+      "start_ms": 6866285,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome to the Paddock Club, for our most valued guests.",
+        "cue_start_ms": 6866285,
+        "near": [
+          {
+            "text": "Please, uh, grab a drink, make yourselves at home,",
+            "cue_start_ms": 6869663
+          }
+        ]
+      },
+      "text": "Chris Hemsworth, who played James Hunt in Rush, appears with his brother Liam as race-goers.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "Chris Hemsworth and his brother Liam also appear as attendees of a race.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Rush (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388374763",
+          "quote": "The film stars Chris Hemsworth as Hunt",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "yas-marina",
+      "start_ms": 7214800,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All set for our season finale here in Abu Dhabi where it's lights out.",
+        "cue_start_ms": 7214800,
+        "near": [
+          {
+            "text": "Elbows out.",
+            "cue_start_ms": 7212005
+          },
+          {
+            "text": "And away we go. Good start there for Joshua Pearce.",
+            "cue_start_ms": 7220431
+          }
+        ]
+      },
+      "text": "Yas Marina has hosted the season-ending Abu Dhabi Grand Prix since 2009, and the track runs under the W Abu Dhabi hotel.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Yas Marina Circuit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389974687",
+          "quote": "It has hosted the season-ending Formula One Abu Dhabi Grand Prix since 2009.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Yas Marina Circuit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389974687",
+          "quote": "The circuit goes under the W Abu Dhabi – Yas Island hotel.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "budget",
+      "start_ms": 7683059,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The stewards have no choice but to red flag this race.",
+        "cue_start_ms": 7683059,
+        "near": [
+          {
+            "text": "and substantial damage to the barriers.",
+            "cue_start_ms": 7680557
+          },
+          {
+            "text": "Miracle.",
+            "cue_start_ms": 7686313
+          }
+        ]
+      },
+      "text": "Puck reported a $300 million budget. Bruckheimer and Kosinski disputed it, pointing to rebates and sponsorships, and other sources put it at $200 million.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "In May 2024, Puck's Matthew Belloni reported the film's budget to be $300 million.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "Bruckheimer and Kosinski disputed the claim; the former cited rebates and sponsorships as lowering the budget",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "some industry sources reported the film's budget to be $200 million",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leclerc-chiron",
+      "start_ms": 8099767,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And Leclerc's in danger from Sonny Hayes. Round the outside, he's up into P3.",
+        "cue_start_ms": 8099767,
+        "near": [
+          {
+            "text": "and Pearce rockets past Leclerc and up into second.",
+            "cue_start_ms": 8095305
+          },
+          {
+            "text": "Perfect teamwork.",
+            "cue_start_ms": 8105315
+          }
+        ]
+      },
+      "text": "Back to the Monaco talk: in 2024 Leclerc matched a feat Chiron alone had held, a Monegasque winning the Monaco Grand Prix.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Louis Chiron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386712776",
+          "quote": "Until 2024, when Charles Leclerc matched his achievement, he was the only Monegasque driver to have won the Monaco Grand Prix.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oscars",
+      "start_ms": 8429972,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- And this man wins his first Grand Prix. - Well done.",
+        "cue_start_ms": 8429972,
+        "near": [
+          {
+            "text": "Absolutely. It's a race for the ages. An absolute thriller.",
+            "cue_start_ms": 8425551
+          },
+          {
+            "text": "- It's been 30 years in the making. - Well done!",
+            "cue_start_ms": 8433559
+          }
+        ]
+      },
+      "text": "The film earned four Academy Award nominations, Best Picture among them, and won Best Sound.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "the film secured four Academy Awards nominations, including Best Picture (winning Best Sound)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "baja-1000",
+      "start_ms": 8847097,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm told you're looking for a driver.",
+        "cue_start_ms": 8847097,
+        "near": [
+          {
+            "text": "Buenas.",
+            "cue_start_ms": 8842092
+          },
+          {
+            "text": "What's your name?",
+            "cue_start_ms": 8849850
+          }
+        ]
+      },
+      "text": "The Baja 1000 is an off-road race down Mexico's Baja California Peninsula. Its first official race started in Tijuana on October 31, 1967, as the NORRA Mexican 1000 Rally.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Baja 1000",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391891921",
+          "quote": "Off-road race on Mexico's Baja California Peninsula",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Baja 1000",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391891921",
+          "quote": "The first official race started in Tijuana, Baja California, on October 31, 1967, and was named the NORRA Mexican 1000 Rally.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,2043 @@
+{
+  "format": "factrack/0.2",
+  "title": "Chinatown",
+  "ids": {
+    "imdb": "tt0071315"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7738146,
+    "release": "Chinatown.1974.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "sepia-joke",
+      "start_ms": 154905,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "All right, Curly, enough's enough.",
+        "cue_start_ms": 154905,
+        "near": [
+          {
+            "text": "You can't eat the Venetian blinds. I just had them installed on Wednesday.",
+            "cue_start_ms": 156824
+          },
+          {
+            "text": "Down the hatch.",
+            "cue_start_ms": 177719
+          }
+        ]
+      },
+      "text": "Polanski starts with a nod to old noir: square, sepia-toned titles sit in the middle of the wide frame, then dissolve to the first color shot, a black-and-white photo.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM: Chinatown (1974), AFI Top 100 (Felicia Feaster, 2003)",
+          "url": "https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974",
+          "quote": "Polanski begins the movie with a noir joke: The Academy-ratio sepia-toned main titles float in the center of the Panavision frame and then dissolve to the film's first color shot, a close-up of a B&W photo.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mulholland",
+      "start_ms": 311937,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Water and Power? - He's Chief Engineer.",
+        "cue_start_ms": 311937,
+        "near": [
+          {
+            "text": "What is your husband's first name?",
+            "cue_start_ms": 305263
+          },
+          {
+            "text": "Hollis Mulwray.",
+            "cue_start_ms": 309226
+          },
+          {
+            "text": "Chief Engineer?",
+            "cue_start_ms": 316441
+          },
+          {
+            "text": "Mrs. Mulwray, this...",
+            "cue_start_ms": 325450
+          }
+        ]
+      },
+      "text": "According to his granddaughter, Hollis Mulwray is loosely based on William Mulholland, the real chief engineer of the city's Water and Power department.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "The character of Hollis Mulwray was inspired by and loosely based on Irish immigrant William Mulholland (1855–1935) according to Mulholland's granddaughter. Mulholland was the superintendent and chief engineer of the Los Angeles Department of Water and Power, who oversaw the construction of the aqueduct",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "council-chambers",
+      "start_ms": 367242,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "Los Angeles is a desert community.",
+        "cue_start_ms": 367242,
+        "near": [
+          {
+            "text": "Now remember, we live next door to the ocean,",
+            "cue_start_ms": 361403
+          },
+          {
+            "text": "but we also live on the edge of a desert.",
+            "cue_start_ms": 364239
+          },
+          {
+            "text": "Beneath this building, beneath our streets, is a desert.",
+            "cue_start_ms": 369953
+          },
+          {
+            "text": "And without water, the dust will rise up and cover us",
+            "cue_start_ms": 373832
+          }
+        ]
+      },
+      "text": "This hearing was shot on location in the real Los Angeles City Council chambers at City Hall.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "The iconic scene of the LA City Council hearing about the proposed aqueduct was filmed on location at the Los Angeles City Council Chambers of City Hall.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "van-der-lip",
+      "start_ms": 418710,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "over 500 lives were lost when the Van der Lip Dam gave way.",
+        "cue_start_ms": 418710,
+        "near": [
+          {
+            "text": "Mr. Mulwray?",
+            "cue_start_ms": 403945
+          },
+          {
+            "text": "In case you've forgotten, gentlemen,",
+            "cue_start_ms": 416666
+          },
+          {
+            "text": "Core samples have shown that beneath this bedrock",
+            "cue_start_ms": 424549
+          },
+          {
+            "text": "is shale similar to the permeable shale in the Van der Lip disaster.",
+            "cue_start_ms": 427552
+          }
+        ]
+      },
+      "text": "The 'Van der Lip Dam' is a nod to the St. Francis Dam collapse of March 1928. Mulholland himself had built that dam.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "This alludes to the St. Francis Dam disaster of March 12, 1928.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "Mulholland built this dam after completing the aqueduct and its failure was the greatest man-made disaster in the history of California.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "owens-farmers",
+      "start_ms": 482774,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Who's paying you to do that, Mr. Mulwray?",
+        "cue_start_ms": 482774,
+        "near": [
+          {
+            "text": "You don't have an answer for that so quick, do you?",
+            "cue_start_ms": 472556
+          },
+          {
+            "text": "You steal water from the Valley, ruin the grazing,",
+            "cue_start_ms": 476226
+          },
+          {
+            "text": "starve the livestock!",
+            "cue_start_ms": 480772
+          },
+          {
+            "text": "That's what I want to know!",
+            "cue_start_ms": 485235
+          }
+        ]
+      },
+      "text": "Andersen sees these squeezed-out farmers as stand-ins for the Owens Valley settlers whose homesteads dried up when Los Angeles took their water.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "The disgruntled San Fernando Valley farmers of Chinatown, forced to sell off their land at bargain prices because of an artificial drought, seem like stand-ins for the Owens Valley settlers whose homesteads turned to dust when Los Angeles took the water that irrigated them.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "point-fermin",
+      "start_ms": 777694,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "I had to go back three times to pick up the watches.",
+        "cue_start_ms": 777694,
+        "near": [
+          {
+            "text": "Jeez, he was there all night. - That's right.",
+            "cue_start_ms": 773606
+          },
+          {
+            "text": "Yesterday he went to three reservoirs,",
+            "cue_start_ms": 787036
+          },
+          {
+            "text": "a men's room at a Richfield gas station, and The Pig'n Whistle.",
+            "cue_start_ms": 788955
+          },
+          {
+            "text": "The guy's got water on the brain.",
+            "cue_start_ms": 792667
+          }
+        ]
+      },
+      "text": "The trick with cheap pocket watches under car tires was filmed on the 700 block of West Paseo del Mar at Point Fermin Park in San Pedro.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "the 700 block of West Paseo del Mar at Point Fermin Park (where \"Gittes\" put the cheap pocket watches under automobile wheels) and other areas in San Pedro",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pig-n-whistle",
+      "start_ms": 832415,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Well, they got into a terrific argument outside The Pig'n Whistle.",
+        "cue_start_ms": 832415,
+        "near": [
+          {
+            "text": "So what do you got?",
+            "cue_start_ms": 807056
+          },
+          {
+            "text": "What about?",
+            "cue_start_ms": 838671
+          },
+          {
+            "text": "I don't know. The traffic was pretty loud.",
+            "cue_start_ms": 839839
+          },
+          {
+            "text": "I heard only one thing, though.",
+            "cue_start_ms": 842383
+          }
+        ]
+      },
+      "text": "The Pig'n Whistle was a real Hollywood Blvd. hangout next to the Egyptian Theatre. For the film, the Pacific Dining Car restaurant reportedly stood in for it.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "The Pig 'n Whistle restaurant, which is only seen in a photograph, but mentioned as the site where \"Hollis Mulwray\" and Cross had an argument, was a restaurant on Hollywood Blvd., adjacent to the famed Egyptian Theatre.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "According to a 1988 article on the film's locations, the Pacific Dining Car restaurant stood in for the Pig 'n Whistle.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cortez-echo-park",
+      "start_ms": 885134,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "They're in Echo Park in a rowboat. A rowboat!",
+        "cue_start_ms": 885134,
+        "near": [
+          {
+            "text": "He's found himself some cute little twist, the old buzzard...",
+            "cue_start_ms": 878920
+          },
+          {
+            "text": "Okay. Slow down. Where are you?",
+            "cue_start_ms": 881714
+          },
+          {
+            "text": "I'm at Glendale and Douglas.",
+            "cue_start_ms": 883299
+          },
+          {
+            "text": "Echo Park.",
+            "cue_start_ms": 892141
+          }
+        ]
+      },
+      "text": "Stanley Cortez was the first cameraman; John A. Alonzo took over and is the only one credited. An on-set photo shows Cortez shot the Echo Park Lake scenes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "An on-set photograph in the AmCin article confirms that Cortez shot the Echo Park Lake and the \"El Macando Apartments\" sequences",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Early HR production charts list the film's director of photography as Stanley Cortez, but only John A. Alonzo is credited onscreen.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "joke-protest",
+      "start_ms": 1062061,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So the guy says, \"Why don't you do what the Chinese do?\"",
+        "cue_start_ms": 1062061,
+        "near": [
+          {
+            "text": "Anyway, this guy who got tired of screwing his wife",
+            "cue_start_ms": 1057140
+          },
+          {
+            "text": "said to his friend, \"What do I do?\" - An honest living, you understand?",
+            "cue_start_ms": 1059559
+          },
+          {
+            "text": "He says, \"What do the Chinese do?\"",
+            "cue_start_ms": 1064063
+          },
+          {
+            "text": "He says, \"The Chinese they screw a little and they get tired...\"",
+            "cue_start_ms": 1065773
+          }
+        ]
+      },
+      "text": "This joke drew protest: Asian Americans for Fair Media marched outside Mann's Chinese Theatre, where the film opened in L.A., and named it in particular.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "members of an organization called Asian Americans for Fair Media marched in front of Mann's Chinese Theatre, where the film opened in Los Angeles, to protest the film. Representatives of the group singled out racist comments, and in particular a joke about \"a Chinaman\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fonda-dunaway",
+      "start_ms": 1179178,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "You see, I'm Mrs. Evelyn Mulwray.",
+        "cue_start_ms": 1179178,
+        "near": [
+          {
+            "text": "That's what I thought.",
+            "cue_start_ms": 1177552
+          },
+          {
+            "text": "You know, Mr. Mulwray's wife?",
+            "cue_start_ms": 1181347
+          },
+          {
+            "text": "Not that Mulwray?",
+            "cue_start_ms": 1185101
+          }
+        ]
+      },
+      "text": "Producer Robert Evans especially wanted Jane Fonda as Evelyn, but Polanski made the final call and picked Faye Dunaway.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TCM: Chinatown (1974), AFI Top 100 (Felicia Feaster, 2003)",
+          "url": "https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974",
+          "quote": "He particularly wanted Jane Fonda in the coveted role of Evelyn but the final choice was made by Polanski: Faye Dunaway.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "TCM: Chinatown (1974), AFI Top 100 (Felicia Feaster, 2003)",
+          "url": "https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974",
+          "quote": "Meanwhile, producer Evans occupied himself with casting decisions.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "script-cuts",
+      "start_ms": 1382631,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "You know, after you've worked with a man for a certain length of time,",
+        "cue_start_ms": 1382631,
+        "near": [
+          {
+            "text": "with all this business in the papers about Mr. Mulwray.",
+            "cue_start_ms": 1372163
+          },
+          {
+            "text": "Right this way.",
+            "cue_start_ms": 1375166
+          },
+          {
+            "text": "you come to know his habits, his values.",
+            "cue_start_ms": 1387261
+          },
+          {
+            "text": "You come to know him.",
+            "cue_start_ms": 1389930
+          }
+        ]
+      },
+      "text": "Polanski admired Towne's characters and dialogue but wrote that the script couldn't be filmed as it was. He asked for drastic cuts, fewer characters and a simpler story.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "TCM: Chinatown (1974), AFI Top 100 (Felicia Feaster, 2003)",
+          "url": "https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974",
+          "quote": "When Polanski first read the script he was impressed by Towne's detailed characters and ear for great dialogue. But he declared in his autobiography that \"it simply couldn't have been filmed as it stood.\" He asked Towne to provide drastic cuts, prune several characters and otherwise rework and simplify the script.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "one-man-split",
+      "start_ms": 1444652,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "Relax, Mulvihill. Glad to see you. You know Claude Mulvihill here?",
+        "cue_start_ms": 1444652,
+        "near": [
+          {
+            "text": "They wrote you a letter!",
+            "cue_start_ms": 1438229
+          },
+          {
+            "text": "But then you'd have to be able to read.",
+            "cue_start_ms": 1440064
+          },
+          {
+            "text": "Well, I hope so. He's working for us.",
+            "cue_start_ms": 1448531
+          },
+          {
+            "text": "Doing what?",
+            "cue_start_ms": 1451200
+          }
+        ]
+      },
+      "text": "Historian Vincent Brook sees the real Mulholland split into noble Mulwray and thug Mulvihill, while the greedy land syndicate is squeezed into one monster: Noah Cross.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "Author Vincent Brook considers real-life Mulholland to be split, in the film, into \"noble Water and Power chief Hollis Mulwray\" and \"mobster muscle Claude Mulvihill\", just as Land syndicate and Combination members, who \"exploited their insider knowledge\" on account of \"personal greed\", are \"condensed into the singular, and singularly monstrous, Noah Cross\".",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "molino-house",
+      "start_ms": 1689563,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Actually, I came to see your husband, Mrs. Mulwray.",
+        "cue_start_ms": 1689563,
+        "near": [
+          {
+            "text": "Would you like something to drink?",
+            "cue_start_ms": 1695652
+          },
+          {
+            "text": "What are you having?",
+            "cue_start_ms": 1697571
+          },
+          {
+            "text": "Iced tea. - That'll be fine, thank you.",
+            "cue_start_ms": 1698822
+          }
+        ]
+      },
+      "text": "The Mulwray mansion is a real house at 1315 South Molino Avenue in Pasadena.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "1315 South Molino Avenue in Pasadena (home of \"Evelyn Mulwray\")",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Among principal locations verified from contemporary sources were the Spanish-style El Macondo Apartments",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "el-macondo",
+      "start_ms": 1712252,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "and he's checked out of his apartment at the El Macondo.",
+        "cue_start_ms": 1712252,
+        "near": [
+          {
+            "text": "My husband's at the office.",
+            "cue_start_ms": 1706080
+          },
+          {
+            "text": "Actually, he's not, Mrs. Mulwray,",
+            "cue_start_ms": 1709458
+          },
+          {
+            "text": "That's not his apartment.",
+            "cue_start_ms": 1714838
+          },
+          {
+            "text": "Anyway, I...",
+            "cue_start_ms": 1719176
+          }
+        ]
+      },
+      "text": "The El Macondo is real too: Spanish-style apartments at 1400 Havenhurst Drive in West Hollywood, where Gittes took his photos from a roof.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "the Spanish-style El Macondo Apartments at 1400 Havenhurst Drive in West Hollywood (where Gittes took photographs from a roof)",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "costumes",
+      "start_ms": 1824156,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "I went riding rather early.",
+        "cue_start_ms": 1824156,
+        "near": [
+          {
+            "text": "If I can see him, I can help him.",
+            "cue_start_ms": 1813562
+          },
+          {
+            "text": "Did you talk to him this morning?",
+            "cue_start_ms": 1819234
+          },
+          {
+            "text": "Looks like you went quite a distance.",
+            "cue_start_ms": 1826742
+          },
+          {
+            "text": "I was riding bareback.",
+            "cue_start_ms": 1828660
+          }
+        ]
+      },
+      "text": "Anthea Sylbert's period costumes won praise, and Dunaway's 1930s look got its own multipage spread in the fashion paper W before the film was even out.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Critics had high praise for Chinatown, citing not only the direction, screenplay and acting, but also Richard Sylbert's art direction and Anthea Sylbert's period costumes. Dunaway's costumes and 1930s look received particular attention in fashion magazines, such as W, which devoted a 28 December 1973 multipage feature to her clothes.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dreaded-dunaway",
+      "start_ms": 2051133,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "do you happen to know the name of the young lady in question?",
+        "cue_start_ms": 2051133,
+        "near": [
+          {
+            "text": "There is no possibility that he would have taken his own life?",
+            "cue_start_ms": 2042374
+          },
+          {
+            "text": "Or where she might be? - Certainly not.",
+            "cue_start_ms": 2057055
+          },
+          {
+            "text": "You and your husband never discussed her?",
+            "cue_start_ms": 2059224
+          }
+        ]
+      },
+      "text": "Polanski clashed again and again with Dunaway; his private nickname for her was 'the dreaded Dunaway.' He still said the tantrums proved worthwhile.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM: Chinatown (1974), AFI Top 100 (Felicia Feaster, 2003)",
+          "url": "https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974",
+          "quote": "Additionally, Polanski clashed again and again with Dunaway, though he said, \"When shooting was over, everything – even Faye Dunaway's tantrums – proved worthwhile.\" (Polanski's private nickname for the actress was \"the dreaded Dunaway.\")",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hollenbeck",
+      "start_ms": 2262510,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Yeah, right under Hollenbeck Bridge. What's wrong with that?",
+        "cue_start_ms": 2262510,
+        "near": [
+          {
+            "text": "Yeah. Got drunk, passed out in the bottom of the riverbed.",
+            "cue_start_ms": 2257005
+          },
+          {
+            "text": "The L.A. River?",
+            "cue_start_ms": 2260717
+          },
+          {
+            "text": "Well, it's dry as a bone, Morty.",
+            "cue_start_ms": 2266097
+          },
+          {
+            "text": "It's not completely dry.",
+            "cue_start_ms": 2268391
+          }
+        ]
+      },
+      "text": "The bridge seen as Hollenbeck in the film is actually the Olympic Blvd. Bridge.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "the Olympic Blvd. Bridge (which stood in for The Hollenbeck Bridge)",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Chinatown used locations all over Los Angeles County, and in some cases used actual addresses in the dialogue.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "polanski-cameo",
+      "start_ms": 2542957,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Hello, Claude. Where'd you get the midget?",
+        "cue_start_ms": 2542957,
+        "near": [
+          {
+            "text": "Son of a bitch! Goddamn Florsheim shoe.",
+            "cue_start_ms": 2521769
+          },
+          {
+            "text": "Hold it there, kitty-cat! Hold it!",
+            "cue_start_ms": 2533865
+          },
+          {
+            "text": "You're a very nosy fellow, kitty-cat, huh?",
+            "cue_start_ms": 2551132
+          },
+          {
+            "text": "You know what happens to nosy fellows?",
+            "cue_start_ms": 2554052
+          }
+        ]
+      },
+      "text": "The knife man in the white suit and bow tie is Roman Polanski himself, in a cameo.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Polanski, who appears in the picture as the man wearing a white suit and bowtie who cuts Jake's nose.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bandage-risk",
+      "start_ms": 2601891,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "I want the big boys that are making the payoffs.",
+        "cue_start_ms": 2601891,
+        "near": [
+          {
+            "text": "Think you can nail Mulvihill? They'll claim you were trespassing.",
+            "cue_start_ms": 2596552
+          },
+          {
+            "text": "Don't want Mulvihill.",
+            "cue_start_ms": 2600181
+          },
+          {
+            "text": "Then what do you do?",
+            "cue_start_ms": 2604852
+          },
+          {
+            "text": "Sue the shit out of them.",
+            "cue_start_ms": 2606354
+          }
+        ]
+      },
+      "text": "A big star hiding his face under a bandage for much of the film was seen as a real risk. It won Nicholson respect as an actor who put the craft first.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TCM: Chinatown (1974), AFI Top 100 (Felicia Feaster, 2003)",
+          "url": "https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974",
+          "quote": "The role was considered a real risk for Nicholson, who appears for a good portion of the film wearing a large white bandage over his nose after a bloody run-in with a switchblade.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "TCM: Chinatown (1974), AFI Top 100 (Felicia Feaster, 2003)",
+          "url": "https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974",
+          "quote": "earned him respect in the industry as an actor committed to his craft above all",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "metier",
+      "start_ms": 2870743,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Look, I do matrimonial work. It's my métier.",
+        "cue_start_ms": 2870743,
+        "near": [
+          {
+            "text": "I was grateful.",
+            "cue_start_ms": 2863027
+          },
+          {
+            "text": "Mrs. Mulwray, you'll have to explain that.",
+            "cue_start_ms": 2866489
+          },
+          {
+            "text": "When a wife tells me that she's happy that her husband is cheating on her,",
+            "cue_start_ms": 2873204
+          },
+          {
+            "text": "it runs contrary to my experience.",
+            "cue_start_ms": 2876249
+          }
+        ]
+      },
+      "text": "One critic wondered why a hard-boiled gumshoe would use a word like 'métier', and saw here a gentler, sadder take on the Bogart type.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "RogerEbert.com: Great Movie: Chinatown (Roger Ebert)",
+          "url": "https://www.rogerebert.com/reviews/great-movie-chinatown-1974",
+          "quote": "“I’m in matrimonial work,” he says, and adds, “it’s my metier.” His metier? What’s he doing with a word like that?",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "RogerEbert.com: Great Movie: Chinatown (Roger Ebert)",
+          "url": "https://www.rogerebert.com/reviews/great-movie-chinatown-1974",
+          "quote": "takes the Bogart line and gentles it down. He plays a nice, sad man.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "packard",
+      "start_ms": 2976349,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "No. I have my own car. The Packard.",
+        "cue_start_ms": 2976349,
+        "near": [
+          {
+            "text": "You must've had a reason to ask me that.",
+            "cue_start_ms": 2966380
+          },
+          {
+            "text": "No. I'm just a snoop.",
+            "cue_start_ms": 2968549
+          },
+          {
+            "text": "Wait a minute, sonny.",
+            "cue_start_ms": 2979769
+          },
+          {
+            "text": "I think you better come with me.",
+            "cue_start_ms": 2981771
+          }
+        ]
+      },
+      "text": "Studio publicity said the film used sixty-five vintage cars, the star being Evelyn's cream-colored Packard convertible.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "According to studio publicity notes, the production used sixty-five vintage cars, highlighted by Evelyn's cream-colored Packard convertible.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "water-wealth",
+      "start_ms": 3172169,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "You mean, he owned the entire water supply for the city?",
+        "cue_start_ms": 3172169,
+        "near": [
+          {
+            "text": "He owned it.",
+            "cue_start_ms": 3163661
+          },
+          {
+            "text": "He owned the Water Department?",
+            "cue_start_ms": 3166914
+          },
+          {
+            "text": "How did they get it away from him?",
+            "cue_start_ms": 3182346
+          },
+          {
+            "text": "Mr. Mulwray felt the public should own the water.",
+            "cue_start_ms": 3185140
+          }
+        ]
+      },
+      "text": "Ebert argued the biggest crime here isn't incest or murder but one against the city's future, by men who know that controlling water means controlling wealth.",
+      "category": "reception",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "RogerEbert.com: Great Movie: Chinatown (Roger Ebert)",
+          "url": "https://www.rogerebert.com/reviews/great-movie-chinatown-1974",
+          "quote": "The crimes in “Chinatown” include incest and murder, but the biggest crime is against the city’s own future, by men who see that to control the water is to control the wealth.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "towne-fee",
+      "start_ms": 3450781,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "$35 a day, plus 20 to my associates,",
+        "cue_start_ms": 3450781,
+        "near": [
+          {
+            "text": "Drink? - No, thank you.",
+            "cue_start_ms": 3440020
+          },
+          {
+            "text": "What is your usual salary?",
+            "cue_start_ms": 3447736
+          },
+          {
+            "text": "plus expenses,",
+            "cue_start_ms": 3455452
+          },
+          {
+            "text": "plus a bonus if I show results.",
+            "cue_start_ms": 3457955
+          }
+        ]
+      },
+      "text": "Towne turned down a six-figure offer to adapt The Great Gatsby for Robert Evans. Instead Evans paid him $25,000 to write this original story.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Saturday Evening Post: Chinatown at 50: Five Reasons It's Still a Great Movie (2024)",
+          "url": "https://www.saturdayeveningpost.com/2024/07/chinatown-at-50-five-reasons-its-still-a-great-movie/",
+          "quote": "Screenwriter Robert Towne had a shot at a six-figure payday to adapt The Great Gatsby for producer Robert Evans.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "The Saturday Evening Post: Chinatown at 50: Five Reasons It's Still a Great Movie (2024)",
+          "url": "https://www.saturdayeveningpost.com/2024/07/chinatown-at-50-five-reasons-its-still-a-great-movie/",
+          "quote": "Towne declined the Gatsby gig, wanting to pursue his own project; Evans took him up on that, paying Towne a much smaller figure ($25,000) to pen his original screenplay.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gitts",
+      "start_ms": 3658739,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "Mr. Gitts? - Gittes.",
+        "cue_start_ms": 3658739,
+        "near": [
+          {
+            "text": "How do you do?",
+            "cue_start_ms": 3662242
+          },
+          {
+            "text": "You've got a nasty reputation, Mr. Gitts. I like that.",
+            "cue_start_ms": 3664328
+          }
+        ]
+      },
+      "text": "Everyone else says 'Gittes' with two syllables, but in both of his scenes with Gittes, Noah Cross keeps saying it as one.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Although the surname of character \"Jake Gittes\" (Jack Nicholson) is pronounced as two syllables throughout the film, during his two meetings with \"Noah Cross\" (John Huston), Cross repeatedly mispronounces the name as one syllable.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "anjelica",
+      "start_ms": 3766012,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Are you sleeping with her?",
+        "cue_start_ms": 3766012,
+        "near": [
+          {
+            "text": "What are you charging her?",
+            "cue_start_ms": 3758004
+          },
+          {
+            "text": "My usual fee, plus a bonus if I get results.",
+            "cue_start_ms": 3761842
+          },
+          {
+            "text": "Come, come, Mr. Gitts.",
+            "cue_start_ms": 3770600
+          },
+          {
+            "text": "You don't have to think about that to remember, do you?",
+            "cue_start_ms": 3771768
+          }
+        ]
+      },
+      "text": "Nicholson had just started an on-off relationship with Anjelica Huston, John Huston's daughter, which made this question land close to home.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Sight and Sound (BFI): The magnificent '74: Chinatown",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/magnificent-74-chinatown",
+          "quote": "But Nicholson had just started an on-off relationship with Anjelica Huston, so when Cross asks Jake, nastily, if he’s sleeping with his daughter, the question cuts across the bias of fiction into something real.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "you-dont-know",
+      "start_ms": 3798462,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "You may think you know what you're dealing with,",
+        "cue_start_ms": 3798462,
+        "near": [
+          {
+            "text": "I don't want her taken advantage of.",
+            "cue_start_ms": 3791371
+          },
+          {
+            "text": "Sit down. - What for?",
+            "cue_start_ms": 3793874
+          },
+          {
+            "text": "but believe me, you don't.",
+            "cue_start_ms": 3801923
+          },
+          {
+            "text": "Why is that funny?",
+            "cue_start_ms": 3805093
+          }
+        ]
+      },
+      "text": "Towne said his hero thinks he has all the answers, and that the line 'You think you know what's going on but you don't' was meant to be ironic.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Maclean's: Robert Towne looks back on 'Chinatown' (2009)",
+          "url": "https://www.macleans.ca/uncategorized/robert-towne-looks-back-on-chinatown/",
+          "quote": "He felt he knew all the answers, whereas in the end he’s confronted by the enormity of the water scandal and the corruption that’s involved",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Maclean's: Robert Towne looks back on 'Chinatown' (2009)",
+          "url": "https://www.macleans.ca/uncategorized/robert-towne-looks-back-on-chinatown/",
+          "quote": "The phrase “You think you know what’s going on but you don’t” has an intentional irony.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "made-this-city",
+      "start_ms": 3921876,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Hollis Mulwray made this city,",
+        "cue_start_ms": 3921876,
+        "near": [
+          {
+            "text": "I'd like to help her if I can.",
+            "cue_start_ms": 3914911
+          },
+          {
+            "text": "I had no idea you and Hollis were that fond of one another.",
+            "cue_start_ms": 3917080
+          },
+          {
+            "text": "and he made me a fortune.",
+            "cue_start_ms": 3924879
+          },
+          {
+            "text": "We were a lot closer than Evelyn realized.",
+            "cue_start_ms": 3928717
+          }
+        ]
+      },
+      "text": "Cross's praise echoes the real Mulholland's legend: his aqueduct, finished in the early 1900s, was widely credited with making the modern city possible.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "Mulholland was considered by many to be the man who made Los Angeles possible by building the Los Angeles Aqueduct in the early 1900s.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-docudrama",
+      "start_ms": 4094507,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sir, this is not a lending library. It's the Hall of Records.",
+        "cue_start_ms": 4094507,
+        "near": [
+          {
+            "text": "If that's what it says.",
+            "cue_start_ms": 4087250
+          },
+          {
+            "text": "Can I check one of these volumes out?",
+            "cue_start_ms": 4090879
+          },
+          {
+            "text": "How about a ruler? - A ruler?",
+            "cue_start_ms": 4098678
+          },
+          {
+            "text": "Yeah. The print's real fine. I left my glasses home.",
+            "cue_start_ms": 4102599
+          }
+        ]
+      },
+      "text": "The story feels so real that it became accepted L.A. lore. Thom Andersen's film Los Angeles Plays Itself pushes back: it isn't a docudrama, it's fiction.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Sight and Sound (BFI): The magnificent '74: Chinatown",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/magnificent-74-chinatown",
+          "quote": "Thom Andersen complains that its deftly constructed account of watercourse wrangling at the end of the Depression era has acquired the status of accepted LA lore. “Chinatown isn’t a docudrama,” he chides us to remember, “it’s a fiction”",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "In his 2004 film essay and documentary Los Angeles Plays Itself, film scholar Thom Andersen",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fillmore",
+      "start_ms": 4305551,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "The name's Gittes. I'm a private investigator.",
+        "cue_start_ms": 4305551,
+        "near": [
+          {
+            "text": "Why don't you pick on somebody your own size?",
+            "cue_start_ms": 4296042
+          },
+          {
+            "text": "I said cut that out! Give the man a chance to say something!",
+            "cue_start_ms": 4297919
+          },
+          {
+            "text": "I'm not with either one of them.",
+            "cue_start_ms": 4309347
+          },
+          {
+            "text": "Then what you doing out here, mister?",
+            "cue_start_ms": 4312225
+          }
+        ]
+      },
+      "text": "The orange grove chase was filmed in the town of Fillmore.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "the town of Fillmore (where Gittes was chased through orange groves)",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Many of the period locations, which date back to the 1920s and 1930s, remain intact as of 2009.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "insider-land",
+      "start_ms": 4422710,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "In the last three months, Robert Knox has bought 7,000 acres,",
+        "cue_start_ms": 4422710,
+        "near": [
+          {
+            "text": "To the Valley?",
+            "cue_start_ms": 4410156
+          },
+          {
+            "text": "Everything you can see. Everything around us.",
+            "cue_start_ms": 4411491
+          },
+          {
+            "text": "I was at the Hall of Records today.",
+            "cue_start_ms": 4413993
+          },
+          {
+            "text": "Emma Dill, 12,000, Clarence Speer, 5,000,",
+            "cue_start_ms": 4426631
+          }
+        ]
+      },
+      "text": "Here the film does echo history: Mulholland's aqueduct also made its promoters rich through insider land deals in the San Fernando Valley.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "Mulholland's project enriched its promoters through insider land deals in the San Fernando Valley, just like the dam project in Chinatown.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "trilogy",
+      "start_ms": 4646267,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "You're looking at the owners of a 50,000-acre empire.",
+        "cue_start_ms": 4646267,
+        "near": [
+          {
+            "text": "They're all there. Every goddamn name.",
+            "cue_start_ms": 4637049
+          },
+          {
+            "text": "They can't be.",
+            "cue_start_ms": 4649895
+          },
+          {
+            "text": "They may not know it, but they are.",
+            "cue_start_ms": 4655943
+          },
+          {
+            "text": "Hello, girls. - Hello.",
+            "cue_start_ms": 4660239
+          }
+        ]
+      },
+      "text": "Towne planned a trilogy on L.A.'s resources: water here, oil in The Two Jakes, and land in Gittes vs. Gittes. The sequel's failure killed the third.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "The second part, The Two Jakes, has Gittes caught up in another grab for a natural resource—oil—in the 1940s.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "the second film's commercial and critical failure scuttled plans to make Gittes vs. Gittes, about the third finite resource—land—in Los Angeles, circa 1968.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bed-scene",
+      "start_ms": 4831410,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Maid's night off?",
+        "cue_start_ms": 4831410,
+        "near": [
+          {
+            "text": "Why? - What do you mean, why?",
+            "cue_start_ms": 4834413
+          },
+          {
+            "text": "Nobody's here, that's why. - I gave everyone the night off.",
+            "cue_start_ms": 4837124
+          }
+        ]
+      },
+      "text": "Polanski says he was alone in wanting Gittes and Evelyn to sleep together, one of two points where he and Towne disagreed.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "TCM: Chinatown (1974), AFI Top 100 (Felicia Feaster, 2003)",
+          "url": "https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974",
+          "quote": "Polanski and Towne disagreed on two essential features of the film. Polanski stated, \"I was alone in wanting Gittes and Evelyn Mulwray to go to bed together",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vice-cop",
+      "start_ms": 4906860,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "As little as possible.",
+        "cue_start_ms": 4906860,
+        "near": [
+          {
+            "text": "In Chinatown. - What were you doing there?",
+            "cue_start_ms": 4897643
+          },
+          {
+            "text": "Working for the District Attorney. - Doing what?",
+            "cue_start_ms": 4903315
+          },
+          {
+            "text": "The District Attorney gives his men advice like that?",
+            "cue_start_ms": 4908696
+          },
+          {
+            "text": "They do in Chinatown.",
+            "cue_start_ms": 4913033
+          }
+        ]
+      },
+      "text": "Towne got the title and this exchange from a Hungarian vice cop who had worked in L.A.'s Chinatown, where, he felt, police did best doing nothing.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "He took the title (and the exchange \"What did you do in Chinatown?\" / \"As little as possible\") from a Hungarian vice cop, who had worked in Los Angeles's Chinatown",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "The vice cop thought that \"police were better off in Chinatown doing nothing, because you could never tell what went on there\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "iris-flaw",
+      "start_ms": 4992404,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "It's a flaw in the iris.",
+        "cue_start_ms": 4992404,
+        "near": [
+          {
+            "text": "There's something black in the green part of your eye.",
+            "cue_start_ms": 4986398
+          },
+          {
+            "text": "Oh, that.",
+            "cue_start_ms": 4990694
+          },
+          {
+            "text": "A flaw? - Yes.",
+            "cue_start_ms": 4997951
+          },
+          {
+            "text": "A sort of birthmark.",
+            "cue_start_ms": 5001455
+          }
+        ]
+      },
+      "text": "One critic's look back at 1974 ends on this detail, calling Chinatown the year's troubling, sublime center: 'the flaw in Evelyn Mulwray's iris.'",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Sight and Sound (BFI): The magnificent '74: Chinatown",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/magnificent-74-chinatown",
+          "quote": "Chinatown, the troubling and sublime epicentre of 1974 at the movies, is the flaw in Evelyn Mulwray’s iris.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chinatown-past",
+      "start_ms": 5118864,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "I ended up making sure that she was hurt.",
+        "cue_start_ms": 5118864,
+        "near": [
+          {
+            "text": "Why was it bad luck?",
+            "cue_start_ms": 5108520
+          },
+          {
+            "text": "I was trying to keep someone from being hurt.",
+            "cue_start_ms": 5115152
+          },
+          {
+            "text": "Was there a woman involved?",
+            "cue_start_ms": 5130042
+          },
+          {
+            "text": "Of course.",
+            "cue_start_ms": 5134379
+          }
+        ]
+      },
+      "text": "Only the last sequence is set in Chinatown. The title points to Jake's hazy past as a cop there; this line is about the closest he comes to explaining it.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Only the film's final sequence is set in Chinatown (on North Spring Street), where the picture's iconic line of dialogue, \"Forget it, Jake, it's Chinatown,\" was spoken by \"Walsh\" (Joe Mantell).",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "The subject is given some explanation by Jake himself when he tells \"Evelyn Mulwray\" (Faye Dunaway) that he tried to prevent someone from being hurt, but ultimately caused her to be hurt.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fragile-china",
+      "start_ms": 5288158,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "You don't know how dangerous. You don't know how crazy.",
+        "cue_start_ms": 5288158,
+        "near": [
+          {
+            "text": "He wanted to know where she was.",
+            "cue_start_ms": 5275812
+          },
+          {
+            "text": "I want you to listen to me.",
+            "cue_start_ms": 5281360
+          },
+          {
+            "text": "Now, my father is a very dangerous man.",
+            "cue_start_ms": 5283487
+          },
+          {
+            "text": "Are you trying to tell me that he might be behind all this?",
+            "cue_start_ms": 5292996
+          }
+        ]
+      },
+      "text": "Ebert saw Dunaway's Evelyn as cool and elegant, yet at moments, especially when her father comes up, as fragile as china.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "RogerEbert.com: Great Movie: Chinatown (Roger Ebert)",
+          "url": "https://www.rogerebert.com/reviews/great-movie-chinatown-1974",
+          "quote": "played by Dunaway as a cool, elegant woman who sometimes–especially when her father is mentioned — seems fragile as china",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goldsmith",
+      "start_ms": 5541328,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "It's either that or you drive yourself to the police.",
+        "cue_start_ms": 5541328,
+        "near": [
+          {
+            "text": "Give me the keys.",
+            "cue_start_ms": 5536239
+          },
+          {
+            "text": "The police?",
+            "cue_start_ms": 5544915
+          },
+          {
+            "text": "Come on, Mrs. Mulwray.",
+            "cue_start_ms": 5547000
+          },
+          {
+            "text": "You've got your husband's girlfriend tied up in there.",
+            "cue_start_ms": 5548418
+          }
+        ]
+      },
+      "text": "Jerry Goldsmith's score replaced Phillip Lambro's after a failed preview. With little time left, Goldsmith finished it in eight to ten days.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Evans had insisted Goldsmith be brought onto the project to compose a new score after a preview of the film with Lambro's music proved unsuccessful.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Goldsmith, Towne and others revealed that time constrictions forced Goldsmith to finish the score in eight to ten days.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-good-sex",
+      "start_ms": 5696566,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "I borrowed your husband's car. I'll bring it back in the morning.",
+        "cue_start_ms": 5696566,
+        "near": [
+          {
+            "text": "And he put up with more from me than you'll ever know.",
+            "cue_start_ms": 5667620
+          },
+          {
+            "text": "I wanted him to be happy.",
+            "cue_start_ms": 5673918
+          },
+          {
+            "text": "But aren't you going... Coming back with me?",
+            "cue_start_ms": 5701279
+          },
+          {
+            "text": "Don't worry. I'm not going to tell anybody about this.",
+            "cue_start_ms": 5703740
+          }
+        ]
+      },
+      "text": "The famous trumpet solo is by studio player Uan Rasey. Goldsmith told him to play it sexy, but 'like it's not good sex!'",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "Goldsmith's score, with \"haunting\" trumpet solos by Hollywood studio musician and MGM's first trumpet Uan Rasey",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "Rasey related that Goldsmith \"told [him] to play it sexy — but like it's not good sex!\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kensington",
+      "start_ms": 5808845,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "If Ida wants to see me, she can call me at my office.",
+        "cue_start_ms": 5808845,
+        "near": [
+          {
+            "text": "Who? - Ida Sessions. You remember Ida.",
+            "cue_start_ms": 5794873
+          },
+          {
+            "text": "Yeah, I do? - Sure, you do.",
+            "cue_start_ms": 5800044
+          },
+          {
+            "text": "I tell you what, pal.",
+            "cue_start_ms": 5805842
+          }
+        ]
+      },
+      "text": "Ida Sessions's bungalow court is a real building at 848 E. Kensington Road in Angelino Heights.",
+      "category": "location",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "a bungalow court apartment building at 848 E. Kensington Road in Angelino Heights (where \"Ida Sessions\" was found murdered)",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "little-violence",
+      "start_ms": 6077155,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Somebody slam a bedroom window on it?",
+        "cue_start_ms": 6077155,
+        "near": [
+          {
+            "text": "Well, just to make sure, we had Loach here give you a call.",
+            "cue_start_ms": 6072275
+          },
+          {
+            "text": "What happened to your nose, Gittes?",
+            "cue_start_ms": 6075361
+          },
+          {
+            "text": "Nope. Your wife got excited. She crossed her legs a little too quick.",
+            "cue_start_ms": 6081951
+          },
+          {
+            "text": "You understand what I mean, pal?",
+            "cue_start_ms": 6085705
+          }
+        ]
+      },
+      "text": "The nose slashing became one of the most talked-about scenes. Towne found that curious: people call the film violent, he said, but it has very little violence in it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM: Chinatown (1974), AFI Top 100 (Felicia Feaster, 2003)",
+          "url": "https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974",
+          "quote": "\"It's a curious thing about that scene,\" Towne has said. \"Many people have called the movie violent. But it actually has very little violence in it.\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-leaks",
+      "start_ms": 6232810,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "They only dump the water at night.",
+        "cue_start_ms": 6232810,
+        "near": [
+          {
+            "text": "What the hell are you talking about? - Come on. I'll show you.",
+            "cue_start_ms": 6204448
+          },
+          {
+            "text": "It's too late. - Too late for what?",
+            "cue_start_ms": 6230975
+          },
+          {
+            "text": "Reach anybody? - Yelburton. He's the new chief.",
+            "cue_start_ms": 6237106
+          },
+          {
+            "text": "Yeah, I know who he is. Go on! - He says...",
+            "cue_start_ms": 6240151
+          }
+        ]
+      },
+      "text": "History was gentler: in 1903 and 1904, water really did drain away into the ocean, but through faulty valves and gates, and Mulholland found and stopped the leaks.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "Rather than a deliberate release, Mulholland was able to figure out that because of faulty valves and gates in the water system, large quantities of water were being released in the overflow sewer system and then into the ocean. Mulholland was able to stop the leaks.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "The event that the movie refers to occurred in late 1903 and 1904",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "water-motif",
+      "start_ms": 6360438,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Salt water very bad for grass.",
+        "cue_start_ms": 6360438,
+        "near": [
+          {
+            "text": "Yeah, yeah. Bad for the glass.",
+            "cue_start_ms": 6355599
+          },
+          {
+            "text": "Oh, yes. Bad for glass.",
+            "cue_start_ms": 6357601
+          },
+          {
+            "text": "Salt water?",
+            "cue_start_ms": 6378581
+          },
+          {
+            "text": "Very, very bad. See?",
+            "cue_start_ms": 6380624
+          }
+        ]
+      },
+      "text": "Water runs all through the film. On Jake's first visit the camera lingers on this pond, and what he finds in it later leads him to the killer.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Bolstering its prominent theme of Los Angeles' need for water, within the films there are numerous references to different types of water. For example, when Jake first goes to the Mulwray house, the camera lingers on the backyard pond and waterfall",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "Later, when Jake discovers a pair of broken glasses in the pond, it leads to his eventually solving Mulwray's murder.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sister-daughter",
+      "start_ms": 6653188,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Kahn, please, go back.",
+        "cue_start_ms": 6653188,
+        "near": [
+          {
+            "text": "All of it!",
+            "cue_start_ms": 6642845
+          },
+          {
+            "text": "For God's sake, keep her upstairs. Go back!",
+            "cue_start_ms": 6655607
+          },
+          {
+            "text": "My father and I...",
+            "cue_start_ms": 6665617
+          }
+        ]
+      },
+      "text": "After 'Forget it, Jake,' this exchange became the film's other famous line.",
+      "category": "reception",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "In addition to \"Forget it, Jake, it's Chinatown,\" another line of the film's dialogue that has become famous is \"She's my daughter. She's my sister...She's my sister and my daughter,\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nicholson-mother",
+      "start_ms": 6724927,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "I was 15.",
+        "cue_start_ms": 6724927,
+        "near": [
+          {
+            "text": "To Mexico.",
+            "cue_start_ms": 6707534
+          },
+          {
+            "text": "Hollis came and took care of me.",
+            "cue_start_ms": 6715459
+          },
+          {
+            "text": "I wanted to, but I...",
+            "cue_start_ms": 6730015
+          }
+        ]
+      },
+      "text": "Life echoed the plot: in 1974, while filming The Fortune, Nicholson learned from Time magazine researchers that his 'sister' was actually his mother.",
+      "category": "cast",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "In 1974, after making Chinatown and while filming The Fortune, Nicholson was informed by Time magazine researchers that his \"sister\" was actually his mother",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alameda",
+      "start_ms": 6830073,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "He lives at 1712 Alameda. Do you know where that is?",
+        "cue_start_ms": 6830073,
+        "near": [
+          {
+            "text": "Katherine, say hello to Mr. Gittes.",
+            "cue_start_ms": 6817728
+          },
+          {
+            "text": "J.J. Gittes and Associates.",
+            "cue_start_ms": 6858852
+          }
+        ]
+      },
+      "text": "In the story Chinatown's street is Alameda, but the scene was shot on quieter North Spring and Ord streets, with modern streetlights off and period facades added.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "The Chinatown sequence, which in the story is supposed to take place on Alameda Street, was actually shot on the less commercial North Spring and Ord streets.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "modern street lights were turned off and period facades were placed over existing buildings to heighten its 1930s look.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oscars",
+      "start_ms": 7103346,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Just drive slow for a block or two, will you, Curly?",
+        "cue_start_ms": 7103346,
+        "near": [
+          {
+            "text": "How much do you owe me?",
+            "cue_start_ms": 7112189
+          },
+          {
+            "text": "Gee, Mr. Gittes, we're going out tomorrow.",
+            "cue_start_ms": 7114024
+          }
+        ]
+      },
+      "text": "Chinatown got 11 Oscar nominations but won only one: Best Original Screenplay for Towne. Most of the big awards that year went to The Godfather Part II.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "TCM: Chinatown (1974), AFI Top 100 (Felicia Feaster, 2003)",
+          "url": "https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974",
+          "quote": "Nominated for 11 of the major Oscars, Chinatown surprisingly earned just one, for Robert Towne's Original Screenplay.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "most of the major Academy Awards that year went to The Godfather Part II",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "annexation",
+      "start_ms": 7351845,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "By incorporating the Valley into the city. Simple as that.",
+        "cue_start_ms": 7351845,
+        "near": [
+          {
+            "text": "or you bring L.A. To the water.",
+            "cue_start_ms": 7347674
+          },
+          {
+            "text": "How are you gonna do that?",
+            "cue_start_ms": 7350635
+          },
+          {
+            "text": "How much are you worth? - I have no idea.",
+            "cue_start_ms": 7357392
+          },
+          {
+            "text": "How much do you want?",
+            "cue_start_ms": 7359686
+          }
+        ]
+      },
+      "text": "Anachronism: by 1937, most of the San Fernando Valley had already been annexed by Los Angeles in the 1910s and 1920s.",
+      "category": "anachronism",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "The plot point within the film that bringing water to the San Fernando Valley would lead to its annexation by the city of Los Angeles is anachronistic. By 1937, when the story of Chinatown takes place, most of the San Fernando Valley had already been incorporated into the city through several annexations in the 1910s and 1920s.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "roman-was-right",
+      "start_ms": 7631416,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Better call the captain. Get an ambulance.",
+        "cue_start_ms": 7631416,
+        "near": [
+          {
+            "text": "Oh, no!",
+            "cue_start_ms": 7629872
+          },
+          {
+            "text": "No! - Turn him loose. Turn them all loose.",
+            "cue_start_ms": 7634210
+          },
+          {
+            "text": "Lord. - No!",
+            "cue_start_ms": 7636337
+          }
+        ]
+      },
+      "text": "Towne at first found this ending too melodramatic. Polanski told him it was perfect, and Towne later said that in the end Polanski was right.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Maclean's: Robert Towne looks back on 'Chinatown' (2009)",
+          "url": "https://www.macleans.ca/uncategorized/robert-towne-looks-back-on-chinatown/",
+          "quote": "felt it was excessively melodramatic and he said, “No, I think it’s perfect,” and in the end I think he was right.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "Towne retrospectively concluded that \"Roman was right\", later arguing that Polanski's stark and simple ending",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-jakes",
+      "start_ms": 7677754,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "You want to do your partner a big favor?",
+        "cue_start_ms": 7677754,
+        "near": [
+          {
+            "text": "No! No! No! No! No! - Don't look. Don't look. Don't look.",
+            "cue_start_ms": 7649434
+          },
+          {
+            "text": "Just get him the hell out of here!",
+            "cue_start_ms": 7689265
+          }
+        ]
+      },
+      "text": "The story continued in The Two Jakes (1990), set in 1948 and directed by Nicholson from Towne's script. Mantell, Perry Lopez and James Hong came back too.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "The result was finally released in 1990 as The Two Jakes, co-produced by Nicholson, Evans and several others. That film picked up the story of Jake Gittes in 1948.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "which was directed by Nicholson and written by Towne. In addition to Nicholson, actors Mantell, Lopez and James Hong reprised their roles from Chinatown.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-line",
+      "start_ms": 7705281,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Forget it, Jake. It's Chinatown.",
+        "cue_start_ms": 7705281,
+        "near": [
+          {
+            "text": "Go home, Jake.",
+            "cue_start_ms": 7694437
+          },
+          {
+            "text": "I'm doing you a favor.",
+            "cue_start_ms": 7696981
+          },
+          {
+            "text": "Get off the street!",
+            "cue_start_ms": 7732225
+          }
+        ]
+      },
+      "text": "Spoken by Joe Mantell as Walsh, this line ranks 74th in a list of the greatest movie quotes.",
+      "category": "reception",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Chinatown (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389478662",
+          "quote": "\"Forget it, Jake, it's Chinatown\" – Ranked 74th",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "AFI Catalog of Feature Films: Chinatown (1974)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/54409",
+          "quote": "where the picture's iconic line of dialogue, \"Forget it, Jake, it's Chinatown,\" was spoken by \"Walsh\" (Joe Mantell)",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

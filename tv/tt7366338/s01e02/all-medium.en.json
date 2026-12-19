@@ -1,0 +1,374 @@
+{
+  "format": "factrack/0.2",
+  "title": "Chernobyl: Please Remain Calm",
+  "ids": {
+    "imdb": "tt7366338"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 2
+  },
+  "reference": {
+    "runtime_ms": 3480539,
+    "release": "Chernobyl.S01E02.Please.Remain.Calm.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb-en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "cost-of-lies",
+      "start_ms": 5090,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "What is the cost of lies?",
+        "cue_start_ms": 5090,
+        "near": [
+          {
+            "text": "Who is to blame?",
+            "cue_start_ms": 10081
+          },
+          {
+            "text": "It doesn't matter.",
+            "cue_start_ms": 15790
+          },
+          {
+            "text": "It doesn't look right.",
+            "cue_start_ms": 17456
+          }
+        ]
+      },
+      "text": "Creator Craig Mazin has said Chernobyl's lesson is not that modern nuclear power is dangerous, but that lying, arrogance and suppressing criticism are.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "Mazin said that \"The lesson of Chernobyl isn't that modern nuclear power is dangerous. The lesson is that lying, arrogance, and suppression of criticism are dangerous\".",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "radioactive-patients",
+      "start_ms": 390873,
+      "duration_ms": 11900,
+      "anchor": {
+        "text": "He was a firefighter from Chernobyl.",
+        "cue_start_ms": 390873,
+        "near": [
+          {
+            "text": "Get it all off.",
+            "cue_start_ms": 383206
+          },
+          {
+            "text": "We're taking it down to the basement.",
+            "cue_start_ms": 385915
+          },
+          {
+            "text": "Can you stop pushing, please?",
+            "cue_start_ms": 392581
+          },
+          {
+            "text": "We have our orders!",
+            "cue_start_ms": 396122
+          }
+        ]
+      },
+      "text": "Robert Gale, a doctor who treated Chernobyl victims, says the series overstated symptoms by suggesting patients were radioactive. An engineer praised its radiation-sickness portrayal.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "Robert Gale, a doctor who treated Chernobyl victims, states that the miniseries overstated the symptoms by suggesting that the patients were radioactive.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "Oleksiy Breus, a Chernobyl engineer, commends the portrayal of the symptoms of radiation poisoning",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-3-6",
+      "start_ms": 696581,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "And as for the radiation... - Yes, 3.6 roentgen,",
+        "cue_start_ms": 696581,
+        "near": [
+          {
+            "text": "that Professor Legasov is mistaken.",
+            "cue_start_ms": 692196
+          },
+          {
+            "text": "Bryukhanov reports that the reactor core is intact.",
+            "cue_start_ms": 694122
+          },
+          {
+            "text": "which, by the way, is not the equivalent of one chest X-ray,",
+            "cue_start_ms": 699081
+          },
+          {
+            "text": "but rather 400 chest X-rays.",
+            "cue_start_ms": 701831
+          }
+        ]
+      },
+      "text": "That night the reactor crew could only tell that radiation was above 3.6 roentgen per hour; real levels in some areas were far higher.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "The reactor crew could ascertain only that the radiation levels were somewhere above 0.001 R/s (3.6 R/h), while the true levels were vastly higher in some areas.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bridge-legend",
+      "start_ms": 1086206,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Mikhail! - Lyudmilla.",
+        "cue_start_ms": 1086206,
+        "near": [
+          {
+            "text": "Now I don't need you.",
+            "cue_start_ms": 1057729
+          },
+          {
+            "text": "Can you help me? I need to find my husband. - No. Not now.",
+            "cue_start_ms": 1078665
+          },
+          {
+            "text": "Take her.",
+            "cue_start_ms": 1087790
+          },
+          {
+            "text": "Take her away from here, please.",
+            "cue_start_ms": 1089456
+          }
+        ]
+      },
+      "text": "The show implies the onlookers on the \"Bridge of Death\" later died, showing them with radiation burns. That is now generally held to be an urban legend.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "The miniseries suggests that the spectators subsequently died, and depicts them with radiation burns, a claim which is now generally held to be an urban legend.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "Artistic license was also used in the depiction of the \"Bridge of Death\", from which spectators in Pripyat watched the aftermath of the explosion.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "villains-critique",
+      "start_ms": 1578873,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Fomin, why did the Deputy Chairman see graphite on the roof?",
+        "cue_start_ms": 1578873,
+        "near": [
+          {
+            "text": "Graphite is only found in the core,",
+            "cue_start_ms": 1570748
+          },
+          {
+            "text": "where it's used as a neutron flux moderator.",
+            "cue_start_ms": 1572956
+          },
+          {
+            "text": "Well, that... that can't be.",
+            "cue_start_ms": 1583581
+          },
+          {
+            "text": "Comrade Shcherbina, my apologies, but graphite...",
+            "cue_start_ms": 1586247
+          }
+        ]
+      },
+      "text": "Fomin is played by Adrian Rawlins, Bryukhanov by Con O'Neill. Chernobyl engineer Oleksiy Breus argues the real men were distorted into villains.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "Breus, the Chernobyl engineer, argues that the characters of Viktor Bryukhanov, Nikolai Fomin and Anatoly Dyatlov were \"distorted and misrepresented, as if they were villains\".",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "Con O'Neill as Viktor Bryukhanov, the director of Chernobyl.\nAdrian Rawlins as Nikolai Fomin, the chief engineer at Chernobyl.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "guest-house",
+      "start_ms": 1935706,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "There's a hotel.",
+        "cue_start_ms": 1935706,
+        "near": [
+          {
+            "text": "I'm going to get you 5,000 tons of sand and boron.",
+            "cue_start_ms": 1923997
+          }
+        ]
+      },
+      "text": "The hotel scenes, like several of the council meetings, were shot at Vilnius's former Government Guest House, which kept its Soviet architecture.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Please Remain Calm (Chernobyl)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380920538",
+          "quote": "Several scenes of the meeting of the council were filmed at the former Government Guest House in Vilnius, which also kept its Soviet architecture. Scenes set at the hotel were also filmed at the Government Guest House",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vilnius-pripyat",
+      "start_ms": 2349373,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "There are 50,000 people in this city.",
+        "cue_start_ms": 2349373,
+        "near": [
+          {
+            "text": "It's been smooth. Twenty drops.",
+            "cue_start_ms": 2336247
+          },
+          {
+            "text": "Professor Ilyin, who's also on the commission,",
+            "cue_start_ms": 2352498
+          },
+          {
+            "text": "says the radiation isn't high enough to evacuate.",
+            "cue_start_ms": 2357206
+          },
+          {
+            "text": "Ilyin isn't a physicist.",
+            "cue_start_ms": 2360164
+          }
+        ]
+      },
+      "text": "Pripyat was filmed in Fabijoniškės, a district of Vilnius, Lithuania, chosen because it kept an authentic Soviet atmosphere.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "Initial filming started on May 13, 2018, in Fabijoniškės, a residential district in Vilnius, Lithuania, which was used to portray the Ukrainian city of Pripyat, since the district maintained an authentic Soviet atmosphere.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "western-grip",
+      "start_ms": 2788414,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "I said turn around. This is a restricted zone.",
+        "cue_start_ms": 2788414,
+        "near": [
+          {
+            "text": "Do you have permission?",
+            "cue_start_ms": 2793716
+          },
+          {
+            "text": "Listen to me, I need to speak to someone urgently.",
+            "cue_start_ms": 2795373
+          }
+        ]
+      },
+      "text": "The Moscow Times spotted small design errors, such as Soviet soldiers holding their weapons in a Western style.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "a review from the Moscow Times highlights some small design errors: for instance, Soviet soldiers are inaccurately shown as holding their weapons in Western style",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sluice-order",
+      "start_ms": 3186790,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "Unfortunately, the tanks are sealed shut by a sluice gate,",
+        "cue_start_ms": 3186790,
+        "near": [
+          {
+            "text": "But we may have a solution.",
+            "cue_start_ms": 3182414
+          },
+          {
+            "text": "We can pump the water from the tanks.",
+            "cue_start_ms": 3184915
+          },
+          {
+            "text": "and the gate can only be opened manually",
+            "cue_start_ms": 3190289
+          },
+          {
+            "text": "from within the duct system itself.",
+            "cue_start_ms": 3192498
+          }
+        ]
+      },
+      "text": "This matches the record: the government commission ordered the bubbler pools drained by opening their sluice gates, after which fire brigade pumps drained the basement.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "Unaware of this, the government commission directed that the bubbler pools be drained by opening its sluice gates.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "Once the bubbler pool gates were opened, fire brigade pumps were then used to drain the basement.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

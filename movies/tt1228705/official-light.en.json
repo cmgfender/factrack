@@ -1,0 +1,282 @@
+{
+  "format": "factrack/0.2",
+  "title": "Iron Man 2",
+  "ids": {
+    "imdb": "tt1228705"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7458910,
+    "release": "Iron.Man.2.2010.PROPER.720p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "stan-lee-larry",
+      "start_ms": 615908,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "Larry King. - Larry!",
+        "cue_start_ms": 615908,
+        "near": [
+          {
+            "text": "Hey, the oracle of Oracle. What a pleasure.",
+            "cue_start_ms": 612154
+          },
+          {
+            "text": "Nice to see you. - Call me. Call me.",
+            "cue_start_ms": 614323
+          },
+          {
+            "text": "Yes, my people, my people.",
+            "cue_start_ms": 618160
+          },
+          {
+            "text": "Come on, Tony. There we go.",
+            "cue_start_ms": 620621
+          }
+        ]
+      },
+      "text": "That's Stan Lee in his cameo, playing himself. The joke is that Tony mistakes him for Larry King.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Iron Man 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452140",
+          "quote": "and Stan Lee appears as himself (but is mistaken for Larry King).",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "elon-cameo",
+      "start_ms": 1620745,
+      "duration_ms": 6300,
+      "anchor": {
+        "text": "Elon, how's it going? Those Merlin engines are fantastic.",
+        "cue_start_ms": 1620745,
+        "near": [
+          {
+            "text": "Great. Make it us. - Okay.",
+            "cue_start_ms": 1614488
+          },
+          {
+            "text": "Mr. Musk. How are you? - Hi, Pepper.",
+            "cue_start_ms": 1616240
+          },
+          {
+            "text": "Thank you. Yeah, I've got an idea for an electric jet.",
+            "cue_start_ms": 1623080
+          },
+          {
+            "text": "You do? - Yeah.",
+            "cue_start_ms": 1625166
+          }
+        ]
+      },
+      "text": "That really is Elon Musk, playing himself. Oracle's Larry Ellison also makes a cameo as himself.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Iron Man 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452140",
+          "quote": "Tesla Motors CEO Elon Musk, and Oracle Corporation CEO Larry Ellison appear as themselves.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "loki-tattoo",
+      "start_ms": 2363820,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Did I?",
+        "cue_start_ms": 2363820,
+        "near": [
+          {
+            "text": "The reason I'm alive is 'cause you had a shot, you took it,",
+            "cue_start_ms": 2360108
+          },
+          {
+            "text": "you missed.",
+            "cue_start_ms": 2362194
+          },
+          {
+            "text": "If you can make God bleed,",
+            "cue_start_ms": 2367908
+          },
+          {
+            "text": "the people will cease to believe in him.",
+            "cue_start_ms": 2371036
+          }
+        ]
+      },
+      "text": "One of Rourke's own tattoos read 'Loki', after a dog of his that had died. Feige had it removed digitally to avoid confusion with the Loki coming in Thor.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Iron Man 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452140",
+          "quote": "One of Rourke's tattoos read \"Loki\", the name of one of his dogs that had died prior to filming, which Feige requested be digitally removed as it felt it would lead to confusion regarding the comics character Loki, who was set to appear in Thor (2011).",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fireplace-blast",
+      "start_ms": 3532363,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "We don't have to do this, Tony.",
+        "cue_start_ms": 3532363,
+        "near": [
+          {
+            "text": "Put your hand down.",
+            "cue_start_ms": 3528776
+          },
+          {
+            "text": "You think you got what it takes to wear that suit?",
+            "cue_start_ms": 3530069
+          },
+          {
+            "text": "You wanna be the War Machine, take your shot.",
+            "cue_start_ms": 3533948
+          },
+          {
+            "text": "Put it down! - You gonna take a shot?",
+            "cue_start_ms": 3535699
+          }
+        ]
+      },
+      "text": "The blast when the two suits fire at each other mixed real fire elements with simulated fire, showing the air vaporizing into a shockwave.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network: Going More Real World on 'Iron Man 2' (2010)",
+          "url": "https://www.awn.com/vfxworld/going-more-real-world-iron-man-2",
+          "quote": "For the fireplace explosion, we were also able to build on some practical elements with some fluid-simulated fire where the two suits face off against one other and the RTs interact to make the effect of where the air vaporizes and create a shockwave.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "super-soldier",
+      "start_ms": 4428800,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "City of the Future? City of Tomorrow? City of...",
+        "cue_start_ms": 4428800,
+        "near": [
+          {
+            "text": "and for the first time in human history, the possibility of world peace.",
+            "cue_start_ms": 4416996
+          }
+        ]
+      },
+      "text": "Favreau hinted that this family's legacy reaches further than its heir knows: 'Part of the history of the Stark family is the super-soldier program.'",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "MTV News: 'Iron Man 2' Director Explains Appearance Of Captain America's Shield (2010)",
+          "url": "https://www.mtv.com/news/1638812/iron-man-2-director-explains-appearance-of-captain-americas-shield/",
+          "quote": "\"Part of the history of the Stark family is the super-soldier program,\" Favreau said.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hammer-dance",
+      "start_ms": 5563975,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "That's what I'm talking about. Thanks for coming.",
+        "cue_start_ms": 5563975,
+        "near": [
+          {
+            "text": "Thank you, Happy-",
+            "cue_start_ms": 5536948
+          },
+          {
+            "text": "Justin Hammer. His presentation will begin shortly in the main pavilion.",
+            "cue_start_ms": 5538325
+          },
+          {
+            "text": "this country has had to place its brave men and women in harm's way,",
+            "cue_start_ms": 5569981
+          },
+          {
+            "text": "but then the Iron Man arrived,",
+            "cue_start_ms": 5574653
+          }
+        ]
+      },
+      "text": "Hammer's little dance is pure Rockwell. He said he only dances for about two seconds, his usual 'James Brown goofball' moves.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Time Out: The Hot Seat: Sam Rockwell (2010)",
+          "url": "https://www.timeout.com/film/the-hot-seat-sam-rockwell",
+          "quote": "Well, no. I dance a little in Iron Man. I think it's just for, like, two seconds. I just did, like, goofball shit that I do. James Brown goofball shit.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "late-whiplash",
+      "start_ms": 6403481,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "Okay, you got a spot. Where's mine?",
+        "cue_start_ms": 6403481,
+        "near": [
+          {
+            "text": "It's called being a badass. - Fine.",
+            "cue_start_ms": 6394847
+          },
+          {
+            "text": "All right. You go up top. I'll draw them in.",
+            "cue_start_ms": 6398059
+          },
+          {
+            "text": "Don't stay down here. This is the worst place to be.",
+            "cue_start_ms": 6401520
+          },
+          {
+            "text": "It's the kill box, Tony. Okay? This is where you go to die.",
+            "cue_start_ms": 6404815
+          }
+        ]
+      },
+      "text": "Whiplash joining this final fight in a new hand-made suit was a last-minute addition, and it took 60 new shots.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Animation World Network: Going More Real World on 'Iron Man 2' (2010)",
+          "url": "https://www.awn.com/vfxworld/going-more-real-world-iron-man-2",
+          "quote": "Apparently Whiplash's hand-crafted suit for the final battle was a last minute addition that required 60 new shots to raise the stakes.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

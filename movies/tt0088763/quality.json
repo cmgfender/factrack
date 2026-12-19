@@ -1,0 +1,41 @@
+{
+  "en": {
+    "tier": "gold",
+    "next": [
+      {
+        "need": "coverage",
+        "window_ms": 180000,
+        "have": 0.76,
+        "want": 0.8,
+        "spoilers": false
+      },
+      {
+        "need": "gap",
+        "from_ms": 6162907,
+        "to_ms": 6694104,
+        "longest_ms": 480000,
+        "spoilers": false
+      },
+      {
+        "need": "facts",
+        "have": 41,
+        "want": 45
+      },
+      {
+        "need": "timing",
+        "notes": [
+          "stoltz-method",
+          "stoltz-recast"
+        ]
+      },
+      {
+        "need": "signoff"
+      },
+      {
+        "need": "people",
+        "have": 0,
+        "want": 10
+      }
+    ]
+  }
+}

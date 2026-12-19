@@ -1,0 +1,2075 @@
+{
+  "format": "factrack/0.2",
+  "title": "Top Gun",
+  "ids": {
+    "imdb": "tt0092099"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6265010,
+    "release": "Top Gun (1986) 1080p BrRip x264 1.29GB YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "danger-zone-origin",
+      "start_ms": 248708,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "- Morning, Scott. - Morning, Vince.",
+        "cue_start_ms": 248708,
+        "near": [
+          {
+            "text": "- Morning, Wells. - Morning, sir.",
+            "cue_start_ms": 250335
+          },
+          {
+            "text": "Ghost Rider, this is Strike.",
+            "cue_start_ms": 256007
+          }
+        ]
+      },
+      "text": "The producers auditioned over 300 songs against this carrier opening and nothing fit, so Bruckheimer asked Giorgio Moroder to write one. The result was Danger Zone.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Danger Zone (song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387612895",
+          "quote": "They tested compositions against the dailies of the opening scenes at the aircraft carrier. Nothing satisfied them and Bruckheimer asked soundtrack producer Giorgio Moroder to write something. With the help of songwriter Tom Whitlock, he composed \"Danger Zone\"",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Ultimate Classic Rock: How Kenny Loggins Ended Up Recording 'Danger Zone' For 'Top Gun' (2020)",
+          "url": "https://ultimateclassicrock.com/kenny-loggins-danger-zone-top-gun/",
+          "quote": "“The producers and the music supervisor came to the studio with over 300 songs to audition against various scenes,” Whitlock recalled in a 2014 interview.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-carriers",
+      "start_ms": 273441,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Who's up there?",
+        "cue_start_ms": 273441,
+        "near": [
+          {
+            "text": "We have unknown aircraft.",
+            "cue_start_ms": 257675
+          },
+          {
+            "text": "Inbound, Mustang.",
+            "cue_start_ms": 259385
+          },
+          {
+            "text": "Your vector, 090 for bogey.",
+            "cue_start_ms": 260845
+          }
+        ]
+      },
+      "text": "The carrier footage is real: the unit filmed aboard the working carriers Enterprise and Ranger, with jets flown by actual Top Gun pilots.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "Top Gun shows audiences “the real thing,” shot aboard aircraft carriers U.S.S. Ranger and U.S.S. Enterprise, at Naval Air Base Miramar, and inside moving F-14 and F-5 cockpits flown by actual Top Gun pilots.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-cuba",
+      "start_ms": 327453,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Are we supposed to have visitors today?",
+        "cue_start_ms": 327453,
+        "near": [
+          {
+            "text": "We're at ten miles, 900 knots closure.",
+            "cue_start_ms": 321364
+          },
+          {
+            "text": "Ghost Rider, take Angels ten left, 30.",
+            "cue_start_ms": 324325
+          },
+          {
+            "text": "Negative, sir.",
+            "cue_start_ms": 328997
+          },
+          {
+            "text": "- Merlin, see if he's a single. - Roger.",
+            "cue_start_ms": 337880
+          }
+        ]
+      },
+      "text": "The Navy had script approval and asked for changes: this opening dogfight was moved to international waters. In earlier drafts it happened over Cuba.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "The Navy was influential in relation to script approval, which resulted in changes being made. The opening dogfight was moved to international waters as opposed to Cuba, the language was toned down,",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mig-28",
+      "start_ms": 384927,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "MIG-28s. No one's been this close before.",
+        "cue_start_ms": 384927,
+        "near": [
+          {
+            "text": "He's coming right at us.",
+            "cue_start_ms": 375960
+          },
+          {
+            "text": "Okay, buddy, what's on your mind?",
+            "cue_start_ms": 377545
+          },
+          {
+            "text": "Holy shit, there's two of them.",
+            "cue_start_ms": 382133
+          },
+          {
+            "text": "What the hell are they doing here? What's the position?",
+            "cue_start_ms": 386929
+          }
+        ]
+      },
+      "text": "There is no such plane as a MiG-28; Soviet fighters got odd numbers. The 'MiGs' are Northrop F-5 Tiger IIs dressed up for the film.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "TCM: Top Gun (Frank Miller, 2003)",
+          "url": "https://www.tcm.com/articles/21800/top-gun",
+          "quote": "the planes are incorrectly identified as MiG 28's, a nonexistent classification (the Soviets used even numbers for ground craft; fighter planes had odd numbers). The planes were actually specially dressed F-5 Tiger II's.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "The fictitious MIG-28 enemy aircraft was depicted by the Northrop F-5.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cockpit-35mm",
+      "start_ms": 428846,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "I'm going for missile lock.",
+        "cue_start_ms": 428846,
+        "near": [
+          {
+            "text": "-launch the Alert Five aircraft. - Yes, sir.",
+            "cue_start_ms": 422381
+          },
+          {
+            "text": "Air speed, 300. Go get him, Mav.",
+            "cue_start_ms": 426803
+          },
+          {
+            "text": "Let's see if we can scare this guy out of here.",
+            "cue_start_ms": 431224
+          },
+          {
+            "text": "Come on, lock up, baby.",
+            "cue_start_ms": 434519
+          }
+        ]
+      },
+      "text": "Cockpit shots came from small cameras bolted in facing the crew. It was the first time 35mm film had flown inside an F-14, and each load ran just two minutes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "The two-minute film loads meant the pilot only had one pop at a time. The camera angles and f-stops were all predetermined and set by Stevens, Scott and Kimball. This was the first time 35mm had flown inside an F-14.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "Both cameras were mounted facing aft, aimed at the pilots.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "altman-bird",
+      "start_ms": 536412,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Watch the birdie.",
+        "cue_start_ms": 536412,
+        "near": [
+          {
+            "text": "Let's see if we can have a little fun with him.",
+            "cue_start_ms": 519687
+          },
+          {
+            "text": "Is this your idea of fun, Mav?",
+            "cue_start_ms": 526903
+          },
+          {
+            "text": "Jeez, I crack myself up.",
+            "cue_start_ms": 539540
+          },
+          {
+            "text": "This is a great shot, Mav. I should be a photographer.",
+            "cue_start_ms": 548466
+          }
+        ]
+      },
+      "text": "The F-14 flipping the bird was flown by Scott Altman, a VF-51 pilot who later became a NASA astronaut. The 'MiG' pilot was Navy officer Robert F. Willard.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Scott Altman",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378505474",
+          "quote": "Altman performed many of the aerial stunts in the 1986 film Top Gun, most notably in the scene where Tom Cruise's character, Maverick, \"flips the bird\" at the enemy MiG pilot (played by Robert F. Willard).",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Future NASA astronaut Scott Altman was among the pilots of VF-51 who flew F-14 aircraft for many of the film's stunt sequences",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "deck-crash-cut",
+      "start_ms": 748582,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "We're too low, Cougar.",
+        "cue_start_ms": 748582,
+        "near": [
+          {
+            "text": "Cougar, you're well below glide path, three-quarters of a mile. Call the ball.",
+            "cue_start_ms": 731524
+          },
+          {
+            "text": "Roger, ball.",
+            "cue_start_ms": 736904
+          },
+          {
+            "text": "Increase power. Some more power!",
+            "cue_start_ms": 751752
+          },
+          {
+            "text": "Higher! Higher! Higher, damn it!",
+            "cue_start_ms": 754380
+          }
+        ]
+      },
+      "text": "Another script change removed a scene in which a jet crashed on the deck of a carrier.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "the language was toned down, and a scene that involved a crash on the deck of an aircraft carrier was also scrapped.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ship-cheque",
+      "start_ms": 837922,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Son, your ego is writing cheques your body can't cash.",
+        "cue_start_ms": 837922,
+        "near": [
+          {
+            "text": "What you should have done was land your plane.",
+            "cue_start_ms": 832500
+          },
+          {
+            "text": "You don't own that plane, the taxpayers do.",
+            "cue_start_ms": 835252
+          },
+          {
+            "text": "You've been busted.",
+            "cue_start_ms": 841217
+          },
+          {
+            "text": "You lost your qualifications as section leader three times.",
+            "cue_start_ms": 842676
+          }
+        ]
+      },
+      "text": "Tony Scott wanted planes backlit by the sun. When the captain turned the ship, Scott was told a turn cost $25,000, so he wrote a check to turn it back.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "When Scott asked if they could continue on their previous course and speed, he was informed by the commander that it cost US$25,000 (equivalent to $71,000 in 2023) to turn the ship, and to continue on course. Scott wrote the carrier's captain a check so that the ship could be turned",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "california-article",
+      "start_ms": 897481,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "are going to Top Gun.",
+        "cue_start_ms": 897481,
+        "near": [
+          {
+            "text": "I'm gonna send you up against the best.",
+            "cue_start_ms": 892977
+          },
+          {
+            "text": "You two characters",
+            "cue_start_ms": 895229
+          },
+          {
+            "text": "For five weeks, you're gonna fly against the best fighter pilots in the world.",
+            "cue_start_ms": 900568
+          },
+          {
+            "text": "You were number two, Cougar was number one.",
+            "cue_start_ms": 904280
+          }
+        ]
+      },
+      "text": "The film began with a magazine story: Ehud Yonay's 'Top Guns' in California magazine, May 1983. Bruckheimer says they loved its title and its aerial photos.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "“Not only did we like the title and strong aerial photography, but we were attracted to this uncommon environment, with its own terminology and its bigger-than-life characters,” says Bruckheimer.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "The primary inspiration for the film was the article \"Top Guns\" by Ehud Yonay, from the May 1983 issue of California magazine",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kill-ratio",
+      "start_ms": 978020,
+      "duration_ms": 11700,
+      "anchor": {
+        "text": "During Korea, the Navy kill ratio was 12-to-1.",
+        "cue_start_ms": 978020,
+        "near": [
+          {
+            "text": "We shot down 12 of their jets for every one of ours.",
+            "cue_start_ms": 981148
+          },
+          {
+            "text": "During Vietnam, that ratio fell to 3-to-1.",
+            "cue_start_ms": 984068
+          },
+          {
+            "text": "Our pilots become dependent upon missiles.",
+            "cue_start_ms": 986403
+          }
+        ]
+      },
+      "text": "The briefing mixes up its wars. A contemporary account of the shoot gives Korea's ratio as 17 to 1; 12 to 1 was what the Navy reached after Top Gun graduates went back to Vietnam.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "During the first years of the war, the kill ratio was three enemy planes (MIGs) shot down for every one American plane destroyed. (During Korea, the average had been 17 to 1 and in World War II, 15 to 1.)",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "When Top Gun graduates returned to the second half of the Vietnam War, the Navy’s kill ratio zoomed to 12 to 1.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-arrogant",
+      "start_ms": 1097139,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "That's pretty arrogant, considering the company you're in.",
+        "cue_start_ms": 1097139,
+        "near": [
+          {
+            "text": "And they have the option to come back here to be Top Gun instructors.",
+            "cue_start_ms": 1084918
+          },
+          {
+            "text": "You think your name's gonna be on that plaque?",
+            "cue_start_ms": 1091175
+          },
+          {
+            "text": "I like that in a pilot.",
+            "cue_start_ms": 1105856
+          },
+          {
+            "text": "Just remember, when it's over out there, we're all on the same team.",
+            "cue_start_ms": 1109109
+          }
+        ]
+      },
+      "text": "Real instructors say Maverick's swagger is the opposite of what they want. One former Top Gun commander said they look for humble, approachable crews.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Smithsonian: 'Top Gun' Is Back. But Is the Elite Navy Fighter Pilot School Really Like the Movies? (2022)",
+          "url": "https://www.smithsonianmag.com/smithsonian-institution/top-gun-is-back-but-is-the-elite-navy-fighter-pilot-school-really-like-the-movies-180980149/",
+          "quote": "\"one former TOPGUN commanding officer stated, 'We are not looking for someone who is arrogant or overconfident. We are looking for aircrew who are humble and approachable; traits that will make them effective teachers in the end.'\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kilmer-reluctant",
+      "start_ms": 1177511,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "That's him. Iceman.",
+        "cue_start_ms": 1177511,
+        "near": [
+          {
+            "text": "I'm telling you, I'd be happy to find a girl who'd talk dirty to me.",
+            "cue_start_ms": 1165999
+          },
+          {
+            "text": "you want to know who the best is?",
+            "cue_start_ms": 1175342
+          },
+          {
+            "text": "That's the way he flies, ice-cold, no mistakes.",
+            "cue_start_ms": 1180514
+          },
+          {
+            "text": "Just wears you down. You get bored, frustrated,",
+            "cue_start_ms": 1183600
+          }
+        ]
+      },
+      "text": "Val Kilmer didn't want to play Kazansky. He found the script silly and disliked warmongering, but he owed the studio a film under contract.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Val Kilmer was reluctant to play Kazansky as he found the script \"silly\" and disliked warmongering in films, but took the role as he was under contractual obligations with the studio",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "barefoot",
+      "start_ms": 1387846,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "- I'm Charlotte Blackwood. - I'm Maverick.",
+        "cue_start_ms": 1387846,
+        "near": [
+          {
+            "text": "How long have you two been doing this act?",
+            "cue_start_ms": 1380964
+          },
+          {
+            "text": "- Puberty? 'Right, puberty.",
+            "cue_start_ms": 1384634
+          },
+          {
+            "text": "Did your mother not like you or something?",
+            "cue_start_ms": 1392517
+          },
+          {
+            "text": "No, it's my callsign.",
+            "cue_start_ms": 1394603
+          }
+        ]
+      },
+      "text": "Kelly McGillis was taller than Tom Cruise, so she played her scenes with him shoeless to match his height.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "While filming her scenes, McGillis had to be shoeless to match Cruise's height.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Kelly McGillis, Val Kilmer, and Tom Skerritt also appear in supporting roles.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "civilian-not-enlisted",
+      "start_ms": 1542292,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Now, you'll also be trained and evaluated by a few civilian specialists.",
+        "cue_start_ms": 1542292,
+        "near": [
+          {
+            "text": "Your friend was magnificent.",
+            "cue_start_ms": 1531281
+          },
+          {
+            "text": "The civilians are here because they are our very best source",
+            "cue_start_ms": 1546296
+          },
+          {
+            "text": "of information on enemy aircraft.",
+            "cue_start_ms": 1548673
+          },
+          {
+            "text": "One of the most qualified is our TAGREP,",
+            "cue_start_ms": 1551051
+          }
+        ]
+      },
+      "text": "Charlie was once an enlisted Navy woman. Because officers may not fraternize with enlisted personnel, she was rewritten as a civilian contractor.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Maverick's love interest was also changed from a female enlisted member of the Navy to a civilian contractor with the Navy, due to the U.S. military's prohibition of fraternization between officers and enlisted personnel.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "christine-fox",
+      "start_ms": 1630714,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Lieutenant, I have top-secret clearance.",
+        "cue_start_ms": 1630714,
+        "near": [
+          {
+            "text": "It's classified.",
+            "cue_start_ms": 1627085
+          },
+          {
+            "text": "I could tell you, but then I'd have to kill you.",
+            "cue_start_ms": 1628962
+          },
+          {
+            "text": "The Pentagon sees to it that I know more than you.",
+            "cue_start_ms": 1633925
+          },
+          {
+            "text": "Well, ma'am, it doesn't seem so in this case, now, does it?",
+            "cue_start_ms": 1638596
+          }
+        ]
+      },
+      "text": "Charlie was modeled on Christine Fox, a civilian mathematician at the Center for Naval Analyses who developed carrier-defense tactics.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Christine \"Legs\" Fox, a civilian mathematician employed by the Center for Naval Analyses as a specialist in Maritime Air Superiority (MAS), developing tactics for aircraft carrier defense.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "choreographed",
+      "start_ms": 1785201,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "Gentlemen, this is your first hop.",
+        "cue_start_ms": 1785201,
+        "near": [
+          {
+            "text": "while you were showboating with this MiG?",
+            "cue_start_ms": 1777694
+          },
+          {
+            "text": "Cougar was doing just fine.",
+            "cue_start_ms": 1780905
+          },
+          {
+            "text": "The jets you are flying against",
+            "cue_start_ms": 1786870
+          },
+          {
+            "text": "are smaller, faster and more manoeuvrable,",
+            "cue_start_ms": 1788246
+          }
+        ]
+      },
+      "text": "The dogfights were planned shot by shot with Tony Scott and flown by real Top Gun instructors and Miramar pilots, who flew from maneuver cards until they ran out of fuel.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "Choreographed by Scott, aerial coordinator Dick Stevens and Top Gun commander Bob Willard, the extremely complex dogfighting maneuvers were flown by actual Top Gun instructors and pilots based at Miramar.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "They’d put them on a card and then go out and perform them for one-and-a-half hours, until they ran out of gas.”",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fallon",
+      "start_ms": 1844844,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Watch the mountains.",
+        "cue_start_ms": 1844844,
+        "near": [
+          {
+            "text": "You can run, kid, but you can't hide.",
+            "cue_start_ms": 1829287
+          },
+          {
+            "text": "Come on, Jester. Let's see if I can give you a run for your money here.",
+            "cue_start_ms": 1835752
+          },
+          {
+            "text": "I still got him. He's still back there.",
+            "cue_start_ms": 1856856
+          },
+          {
+            "text": "Come on, Mav. Do some of that pilot shit.",
+            "cue_start_ms": 1858942
+          }
+        ]
+      },
+      "text": "Most flying over land, like this chase through the mountains, was filmed at Naval Air Station Fallon in Nevada using cameras on the ground.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Most of the sequences of the aircraft maneuvering over land were shot at Naval Air Station Fallon, in Nevada, using ground-mounted cameras.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tracker",
+      "start_ms": 1919711,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "We're going ballistic, Mav. Go get him.",
+        "cue_start_ms": 1919711,
+        "near": [
+          {
+            "text": "Okay, Mav, let's turn and burn.",
+            "cue_start_ms": 1897689
+          },
+          {
+            "text": "He's going vertical, so am I.",
+            "cue_start_ms": 1918001
+          },
+          {
+            "text": "He's going for the hard deck.",
+            "cue_start_ms": 1931514
+          },
+          {
+            "text": "Let's get down there first and nail him, Mav.",
+            "cue_start_ms": 1932682
+          }
+        ]
+      },
+      "text": "The ground cameras sat on an Air Force tracking turret built from a howitzer mount, carrying telephoto lenses of up to 4800mm.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "A large turret on wheels, modified directly from a howitzer mount, the tracker consists of a rack of cameras that can turn 360 degrees. The cameras are equipped with extreme telephoto lenses (up to 4800mm).",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "Twenty pilots participated in these scenes, which were filmed with an elaborate tracking system owned by the Air Force.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "berserk-pilot",
+      "start_ms": 1989113,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Sorry, Goose but it's time to buzz the tower.",
+        "cue_start_ms": 1989113,
+        "near": [
+          {
+            "text": "Negative, Ghost Rider, the pattern is full.",
+            "cue_start_ms": 1983941
+          },
+          {
+            "text": "No. No, Mav. This is not a good idea.",
+            "cue_start_ms": 1986402
+          },
+          {
+            "text": "Goddamn son of a bitch.",
+            "cue_start_ms": 2003419
+          },
+          {
+            "text": "Great balls of fire!",
+            "cue_start_ms": 2010802
+          }
+        ]
+      },
+      "text": "Scott Altman also flew the tower flybys. They worried locals, who phoned the base and the news media about a pilot gone berserk.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Altman was the pilot seen \"flipping the bird\" in the film's well-known opening sequence, as well as piloting the aircraft shown \"buzzing the tower\" throughout the film. The infamous \"buzzing the tower\" sequence raised concern among residents who called the base and local news media to report a \"berserk pilot\".",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pettigrew",
+      "start_ms": 2166582,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Top Gun rules of engagement exist for your safety",
+        "cue_start_ms": 2166582,
+        "near": [
+          {
+            "text": "with that circus-stunt flyby.",
+            "cue_start_ms": 2160076
+          },
+          {
+            "text": "Lieutenant Mitchell.",
+            "cue_start_ms": 2164789
+          },
+          {
+            "text": "and for that of your team.",
+            "cue_start_ms": 2169001
+          },
+          {
+            "text": "They are not flexible, nor am I.",
+            "cue_start_ms": 2170586
+          }
+        ]
+      },
+      "text": "The Navy suggested the film's technical adviser: Capt. Pete Pettigrew, a former Top Gun instructor who became a key part of the team.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "they suggested a technical adviser, a former Top Gun instructor, Capt. Pete Pettigrew, who lived in Southern California and eventually became a key member of our team.”",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "elevator-cap",
+      "start_ms": 2394643,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "I don't date students.",
+        "cue_start_ms": 2394643,
+        "near": [
+          {
+            "text": "to ask me out for dinner.",
+            "cue_start_ms": 2388679
+          },
+          {
+            "text": "- No. - No?",
+            "cue_start_ms": 2391474
+          },
+          {
+            "text": "I can see it's dangerous for you.",
+            "cue_start_ms": 2405905
+          },
+          {
+            "text": "But if the government trusts me,",
+            "cue_start_ms": 2408491
+          }
+        ]
+      },
+      "text": "This elevator scene was a later reshoot. McGillis had since dyed her hair brown for Made in Heaven, so she wears a cap to hide it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Reshoots after Top Gun's filming wrapped conflicted with Made in Heaven, in which McGillis starred with brown hair. Top Gun's filmmakers were forced to hide her hair color, which for example resulted in the scene shot in an elevator featured McGillis in a baseball cap.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "volleyball",
+      "start_ms": 2437520,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Crash and burn, huh, Mav?",
+        "cue_start_ms": 2437520,
+        "near": [
+          {
+            "text": "But if the government trusts me,",
+            "cue_start_ms": 2408491
+          },
+          {
+            "text": "maybe you could.",
+            "cue_start_ms": 2411994
+          },
+          {
+            "text": "It takes a lot more than just fancy flying.",
+            "cue_start_ms": 2420836
+          },
+          {
+            "text": "you stink.",
+            "cue_start_ms": 2448030
+          }
+        ]
+      },
+      "text": "Scott later admitted he had no real plan for the volleyball game beyond showing off the cast: he had them strip down and sprayed them with baby oil.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Entertainment Tonight: 'Top Gun' 30 Years Later: Jerry Bruckheimer Talks Surprise Success and Disastrous Test Screening (2016)",
+          "url": "https://www.etonline.com/features/188695_jerry_bruckheimer_looks_back_on_top_gun_30_years_later",
+          "quote": "“I knew I had to show off all the guys, but I didn’t have a point of view… so, I just shot the sh*t out of it. I got the guys to get all their gear off and their pants and sprayed them in baby oil.”",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "top-gun-house",
+      "start_ms": 2647229,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "\"You know, Charlie, he's a smart guy.",
+        "cue_start_ms": 2647229,
+        "near": [
+          {
+            "text": "And then",
+            "cue_start_ms": 2640723
+          },
+          {
+            "text": "I thought about it.",
+            "cue_start_ms": 2642558
+          },
+          {
+            "text": "I thought",
+            "cue_start_ms": 2644727
+          },
+          {
+            "text": "\"Why don't you just tell him why you've got him here.\"",
+            "cue_start_ms": 2650482
+          }
+        ]
+      },
+      "text": "Charlie's home is the Graves House in Oceanside. In 2020 the cottage was moved down the street and later turned into a pie shop.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "In 1985, Paramount Pictures rented the Graves House, now commonly called the Top Gun House, a historic Oceanside Folk Victorian/Queen Anne cottage located at 102 North Pacific Street, and used it as the home of Charlotte 'Charlie' Blackwood.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "In May 2020, The Graves House was relocated and later renovated into a pie shop called High Pie located at 250 North Pacific Street.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oceanside-start",
+      "start_ms": 2723639,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "I haven't heard this in years.",
+        "cue_start_ms": 2723639,
+        "near": [
+          {
+            "text": "An old friend?",
+            "cue_start_ms": 2717716
+          },
+          {
+            "text": "My folks loved it.",
+            "cue_start_ms": 2721303
+          },
+          {
+            "text": "My mother used to call down from her room",
+            "cue_start_ms": 2727476
+          },
+          {
+            "text": "and have me play this over and over again.",
+            "cue_start_ms": 2729978
+          }
+        ]
+      },
+      "text": "Oceanside was also where shooting began, on June 26, 1985, before the company moved to Miramar for the jets.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "Filming commenced on June 26, 1985 in Oceanside, California, later moving to Miramar for several weeks to begin the scenes which involved an impressive line-up of F-14 Tomcats, F-5 Tigers and A-4 Skyhawks.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "edwards-ryan",
+      "start_ms": 3018558,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "Goose tells me you're in love with one of your instructors.",
+        "cue_start_ms": 3018558,
+        "near": [
+          {
+            "text": "\"he's got eight.\"",
+            "cue_start_ms": 2999748
+          },
+          {
+            "text": "- Hi! - Daddy!",
+            "cue_start_ms": 3008090
+          },
+          {
+            "text": "So, Maverick,",
+            "cue_start_ms": 3017057
+          },
+          {
+            "text": "- Is that right? - I didn't tell her that.",
+            "cue_start_ms": 3021937
+          }
+        ]
+      },
+      "text": "Goose's wife is played by Meg Ryan, who was dating Anthony Edwards off screen at the time, TCM says. Her breakthrough, When Harry Met Sally, came three years later.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TCM: Top Gun (Frank Miller, 2003)",
+          "url": "https://www.tcm.com/articles/21800/top-gun",
+          "quote": "Edwards' on-screen wife and off-screen girlfriend, Meg Ryan, was three years away from her breakthrough performance in When Harry Met Sally... (1989).",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tacts",
+      "start_ms": 3040163,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Moment of choice.",
+        "cue_start_ms": 3040163,
+        "near": [
+          {
+            "text": "The bogey has good position right here.",
+            "cue_start_ms": 3035909
+          },
+          {
+            "text": "All right, freeze-frame.",
+            "cue_start_ms": 3038120
+          },
+          {
+            "text": "The F-14 is defensive.",
+            "cue_start_ms": 3041790
+          },
+          {
+            "text": "He has a chance to bug out right here.",
+            "cue_start_ms": 3043917
+          }
+        ]
+      },
+      "text": "The combat-replay screen is a real Miramar system called TACTS. Its graphics flickered on film, so Kimball shot them at 32 frames a second and rear-projected them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "To alleviate this problem, Kimball filmed the graphic directly off the screen onto 35mm film running at 32 fps, employing a 144-degree shutter to eliminate flicker.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "A very real-looking special effect — real, because it actually exists — was the Miramar TACTS Trailer.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "36-million",
+      "start_ms": 3093216,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "with a $30 million plane, lieutenant.",
+        "cue_start_ms": 3093216,
+        "near": [
+          {
+            "text": "you're dead.",
+            "cue_start_ms": 3090672
+          },
+          {
+            "text": "Well, that's a big gamble",
+            "cue_start_ms": 3092007
+          },
+          {
+            "text": "Unfortunately, the gamble worked.",
+            "cue_start_ms": 3102976
+          },
+          {
+            "text": "The MiG never got a clean shot.",
+            "cue_start_ms": 3105020
+          }
+        ]
+      },
+      "text": "Charlie lowballs it. At the time each F-14 was reported to cost $36 million, and it could climb 30,000 feet in a minute.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "The F-14 Tomcat is the U.S. Navy’s supreme fighting machine. Costing $36 million each, it can climb 30,000 feet in one minute,",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "breath-reshoot",
+      "start_ms": 3213628,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "And I just don't want anyone to know that I've fallen for you.",
+        "cue_start_ms": 3213628,
+        "near": [
+          {
+            "text": "but I can't say that in there.",
+            "cue_start_ms": 3208123
+          },
+          {
+            "text": "I was afraid that everyone in that TACTS trailer",
+            "cue_start_ms": 3209791
+          },
+          {
+            "text": "would see right through me.",
+            "cue_start_ms": 3211793
+          }
+        ]
+      },
+      "text": "The love scene that follows was added for Take My Breath Away. The demo so impressed Scott and the producers that they shot new romantic scenes for it.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Take My Breath Away",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1379971066",
+          "quote": "A demo of the song, sung by a background singer, impressed director Tony Scott and producers Bruckheimer and Don Simpson, who decided to film new romantic scenes between Tom Cruise and Kelly McGillis to feature the song.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "need-for-speed",
+      "start_ms": 3332247,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "I feel the need,",
+        "cue_start_ms": 3332247,
+        "near": [
+          {
+            "text": "- What's that? - He won another one.",
+            "cue_start_ms": 3327033
+          },
+          {
+            "text": "- Really? - Yeah.",
+            "cue_start_ms": 3329744
+          },
+          {
+            "text": "-the need for speed. - The need for speed.",
+            "cue_start_ms": 3334457
+          },
+          {
+            "text": "Gentlemen, this is hop 19.",
+            "cue_start_ms": 3341131
+          }
+        ]
+      },
+      "text": "The AFI ranked this line No. 94 among the greatest movie quotes. It also lent its name to the Need for Speed racing games.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "\"I feel the need—the need for speed\" started the car race series with The Need For Speed.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "AFI's 100 Years...100 Movie Quotes:\n\"I feel the need—the need for speed.\" – #94",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "astrovision",
+      "start_ms": 3355937,
+      "duration_ms": 11400,
+      "anchor": {
+        "text": "There they are. Three miles, left, 10 o'clock.",
+        "cue_start_ms": 3355937,
+        "near": [
+          {
+            "text": "First place, Iceman.",
+            "cue_start_ms": 3350223
+          },
+          {
+            "text": "Second place, Maverick, just two points behind.",
+            "cue_start_ms": 3351599
+          },
+          {
+            "text": "I don't think they see us yet.",
+            "cue_start_ms": 3358481
+          },
+          {
+            "text": "Okay, I see them.",
+            "cue_start_ms": 3359607
+          }
+        ]
+      },
+      "text": "Most air-to-air shots came from Clay Lacy's Learjet, fitted with a periscope camera called Astrovision. Ninety percent was shot that way, says aerial coordinator Dick Stevens.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "“We used cameramen from the Air Force to shoot from the back seat, but 90 percent of it was shot by Lacy using the Astrovision System,” admitted Stevens.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "Pilot Clay Lacy employed his Astrovision process to film these sequences. It involved his Lear jet rigged with a kind of snorkel camera system,",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pentagon-scripts",
+      "start_ms": 3558139,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "The Defence Department regrets to inform you",
+        "cue_start_ms": 3558139,
+        "near": [
+          {
+            "text": "Shit. There's Jester.",
+            "cue_start_ms": 3551591
+          },
+          {
+            "text": "Bingo, Maverick's dead. You're out of there, kid.",
+            "cue_start_ms": 3553593
+          },
+          {
+            "text": "that your sons are dead because they were stupid.",
+            "cue_start_ms": 3560266
+          },
+          {
+            "text": "Okay, knock it off, gentlemen.",
+            "cue_start_ms": 3566314
+          }
+        ]
+      },
+      "text": "The film's success set off a rush of military movies. Months after its release, the Pentagon was reportedly reviewing over 200 screenplays.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Time: The Pentagon Goes Hollywood (1986)",
+          "url": "https://content.time.com/time/magazine/article/0,9171,962933,00.html",
+          "quote": "The combination of Top Gun’s box-office success and America’s current mood of gung-ho patriotism has sent studios scrambling to produce war movies: the Pentagon is currently reviewing more than 200 screenplays.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kc-barbeque",
+      "start_ms": 3700782,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Maverick, would you go fetch him?",
+        "cue_start_ms": 3700782,
+        "near": [
+          {
+            "text": "You break my will",
+            "cue_start_ms": 3694400
+          },
+          {
+            "text": "- Doesn't he ever embarrass you? - Goose? Hell, no.",
+            "cue_start_ms": 3703117
+          },
+          {
+            "text": "- Well, there was the time... - Admiral's daughter.",
+            "cue_start_ms": 3706412
+          },
+          {
+            "text": "- What? - Come on.",
+            "cue_start_ms": 3708915
+          }
+        ]
+      },
+      "text": "The piano bar is Kansas City Barbeque in San Diego. A 2008 kitchen fire destroyed much of its movie memorabilia, but the original piano survived.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "until a kitchen fire on June 26, 2008, destroyed much of the restaurant. Some memorabilia and props, including the original piano used in the film, survived the fire,",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "The San Diego restaurant and bar Kansas City Barbeque served as a filming location for two scenes shot in July 1985.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "midair-original",
+      "start_ms": 3844425,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Okay, gentlemen, this is hop 31.",
+        "cue_start_ms": 3844425,
+        "near": [
+          {
+            "text": "Two weeks to graduation.",
+            "cue_start_ms": 3846552
+          },
+          {
+            "text": "Top Gun trophy is still up for grabs, so every point counts.",
+            "cue_start_ms": 3848513
+          }
+        ]
+      },
+      "text": "In the original script Goose died in a midair collision. The Navy objected to so many crashes, so the film used an ejection accident that really happened at Miramar.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Time: The Pentagon Goes Hollywood (1986)",
+          "url": "https://content.time.com/time/magazine/article/0,9171,962933,00.html",
+          "quote": "In the original script, for instance, Cruise’s sidekick dies in a midair collision. When the Navy complained that too many pilots were crashing, the filmmakers opted for an incident that actually occurred at Miramar: a spinout in which a copilot was killed as he tried to eject.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "art-scholl",
+      "start_ms": 4025564,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "He's in a flat spin. He's heading out to sea.",
+        "cue_start_ms": 4025564,
+        "near": [
+          {
+            "text": "This is not good! This is not good!",
+            "cue_start_ms": 4021769
+          },
+          {
+            "text": "Mayday, mayday. Mav's in trouble.",
+            "cue_start_ms": 4023854
+          },
+          {
+            "text": "Altitude 8,000, 7,000.",
+            "cue_start_ms": 4030903
+          },
+          {
+            "text": "Six. We're at six, Mav.",
+            "cue_start_ms": 4034949
+          }
+        ]
+      },
+      "text": "A flat spin also cost a life off screen. Stunt pilot Art Scholl was filming a spin for the movie in 1985 when his camera plane failed to recover and went into the Pacific.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Art Scholl",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389155762",
+          "quote": "Scholl died during the filming of Top Gun when his Pitts S-2 camera plane failed to recover from a spin and plunged into the Pacific Ocean. He had entered the spin intentionally in order to capture it on film using on-board cameras.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Military.com: A Stunt Pilot Died Filming 'Top Gun' in the Same Flat Spin That Almost Killed Maverick (2022)",
+          "url": "https://www.military.com/off-duty/stunt-pilot-died-filming-top-gun-same-flat-spin-almost-killed-maverick.html",
+          "quote": "On Sept. 16, 1985, Scholl's mechanic, Kevin Kammer, and another stunt pilot, Chuck Wentworth were following Scholl while watching the area for air traffic",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ocean-rescue",
+      "start_ms": 4180886,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "- Goose is dead. - I know.",
+        "cue_start_ms": 4180886,
+        "near": [
+          {
+            "text": "How you doing?",
+            "cue_start_ms": 4174922
+          },
+          {
+            "text": "I'm all right.",
+            "cue_start_ms": 4176882
+          },
+          {
+            "text": "You fly jets long enough, something like this happens",
+            "cue_start_ms": 4187935
+          },
+          {
+            "text": "He was my RIO, my responsibility.",
+            "cue_start_ms": 4192857
+          }
+        ]
+      },
+      "text": "Cruise and Edwards spent two days in cold ocean water for the rescue. Cruise did his own stunt here and got so tangled in his parachute lines that divers pulled him out.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "Tom Cruise and Tony Edwards had to spend two rigorous days in chilling ocean water to film the air-sea rescue.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "“At one point Cruise got tangled up in his parachute strings — he did his own stuntwork here — so the scuba divers had to fish him out.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cooperman-sunsets",
+      "start_ms": 4208414,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "But there will be others.",
+        "cue_start_ms": 4208414,
+        "near": [
+          {
+            "text": "In my squadron in Vietnam, we lost eight of 18 aircraft.",
+            "cue_start_ms": 4199071
+          },
+          {
+            "text": "Ten men.",
+            "cue_start_ms": 4202241
+          },
+          {
+            "text": "First one dies, you die too.",
+            "cue_start_ms": 4205202
+          },
+          {
+            "text": "You can count on it.",
+            "cue_start_ms": 4211750
+          }
+        ]
+      },
+      "text": "Jack Cooperman shot the rescue from a helicopter and underwater. He says the sunsets were created in the camera with filters.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "Jack Cooperman, ASC photographed both above the surface (from a helicopter) and undersea during the air-sea rescue sequence. “We were able to exaggerate the sunset with filters,” Cooperman said.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "“The wide shots really worked well, with the filters set for the horizon. Actually, we created sunsets in the camera.”",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "79-errors",
+      "start_ms": 4439019,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "We find that the F-14 flat spin was induced by the disruption of airflow",
+        "cue_start_ms": 4439019,
+        "near": [
+          {
+            "text": "without you.",
+            "cue_start_ms": 4410949
+          },
+          {
+            "text": "He'd have hated it, but he would've done it.",
+            "cue_start_ms": 4414453
+          },
+          {
+            "text": "into the starboard engine.",
+            "cue_start_ms": 4443982
+          },
+          {
+            "text": "This disruption stalled the engine,",
+            "cue_start_ms": 4446151
+          }
+        ]
+      },
+      "text": "Former F-14 radar officer Ward Carroll loves the film but counted 79 departures from naval aviation procedure, technical mistakes and continuity errors.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Carroll identified 79 departures from naval aviation procedure, technical mistakes, and continuity errors in a 2019 article for Military.com.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Journalist and former F-14 RIO Ward Carroll considered the movie iconic and culturally relevant,",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "saab-ad",
+      "start_ms": 4544208,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "- Hey, where the hell are you going? - It's not good.",
+        "cue_start_ms": 4544208,
+        "near": [
+          {
+            "text": "Take the shot, kid. Take the shot.",
+            "cue_start_ms": 4527274
+          },
+          {
+            "text": "You can engage any time, Maverick.",
+            "cue_start_ms": 4531069
+          },
+          {
+            "text": "It... It doesn't look good.",
+            "cue_start_ms": 4546585
+          },
+          {
+            "text": "What do you mean, it doesn't look good?",
+            "cue_start_ms": 4548212
+          }
+        ]
+      },
+      "text": "Tony Scott got the job on the strength of a Saab commercial in which a Saab 900 turbo races a Saab 37 Viggen fighter jet.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Tony Scott was hired to direct on the strength of a commercial he had done for Swedish automaker Saab in the early 1980s, where a Saab 900 turbo is shown racing a Saab 37 Viggen fighter jet.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "David Cronenberg and John Carpenter were approached to direct the film, but both declined.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fox-pentagon",
+      "start_ms": 4750205,
+      "duration_ms": 11800,
+      "anchor": {
+        "text": "You don't even have a ticket, do you?",
+        "cue_start_ms": 4750205,
+        "near": [
+          {
+            "text": "It's good to see you.",
+            "cue_start_ms": 4741321
+          },
+          {
+            "text": "Where you going?",
+            "cue_start_ms": 4747369
+          },
+          {
+            "text": "Listen, I've seen all the evidence, and it's not your responsibility.",
+            "cue_start_ms": 4753708
+          },
+          {
+            "text": "It's not your fault.",
+            "cue_start_ms": 4758672
+          }
+        ]
+      },
+      "text": "Christine Fox, the analyst who inspired the heroine, did go to Washington. In 2013 she became Acting Deputy Secretary of Defense, then the highest-ranking woman in Pentagon history.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Christine Fox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378160628",
+          "quote": "Christine Fox (born May 26, 1955) is an American military civilian official and politician, who served as the Acting Deputy Secretary of Defense from December 3, 2013 until Robert Work's confirmation on May 1, 2014.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Christine Fox",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378160628",
+          "quote": "In her role as acting deputy secretary, she became the highest-ranking woman ever to work in the Pentagon.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "recruiting",
+      "start_ms": 4779776,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "you were larger than life.",
+        "cue_start_ms": 4779776,
+        "near": [
+          {
+            "text": "No, you don't understand.",
+            "cue_start_ms": 4773728
+          },
+          {
+            "text": "When I first met you,",
+            "cue_start_ms": 4776815
+          },
+          {
+            "text": "Look at you.",
+            "cue_start_ms": 4784072
+          },
+          {
+            "text": "You're not gonna be happy unless you're going Mach 2",
+            "cue_start_ms": 4787576
+          }
+        ]
+      },
+      "text": "The Navy set up recruiting booths at some theaters. A popular claim says applications for naval aviator rose 500%, but later analyses suggest enlistment grew about 8%.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "After the film's release, a popular claim arose that the number of young men who joined the Navy wanting to be naval aviators went up by 500%; however, its accuracy has since been disputed, with modern analyses indicating a more modest total Navy enlistment increase of 8%.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "The Navy had recruitment booths in some theaters to attract enthusiastic patrons.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vf-51",
+      "start_ms": 4916204,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "VF-51, the Oriskany.",
+        "cue_start_ms": 4916204,
+        "near": [
+          {
+            "text": "-because Mike will be right down, okay? - Great, thank you.",
+            "cue_start_ms": 4892264
+          },
+          {
+            "text": "I flew with your old man.",
+            "cue_start_ms": 4914244
+          },
+          {
+            "text": "You're a lot like he was.",
+            "cue_start_ms": 4921543
+          },
+          {
+            "text": "Only better",
+            "cue_start_ms": 4924004
+          }
+        ]
+      },
+      "text": "Viper's old squadron supplied the movie's jets. The jets came from VF-51 'Screaming Eagles' and VF-111 'Sundowners,' a nod in Sundown's callsign.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "which then consisted of F-14 squadrons VF-51 \"Screaming Eagles\" (which Mike \"Viper\" Metcalf mentions in the scene at his home) and VF-111 \"Sundowners\" (which was referenced by Marcus \"Sundown\" Williams' callsign and helmet design).",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ridley-convinced",
+      "start_ms": 5005877,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "My options, sir.",
+        "cue_start_ms": 5005877,
+        "near": [
+          {
+            "text": "So you were there?",
+            "cue_start_ms": 4998286
+          },
+          {
+            "text": "I was there.",
+            "cue_start_ms": 5000330
+          },
+          {
+            "text": "First, you've acquired enough points to show up tomorrow",
+            "cue_start_ms": 5011466
+          },
+          {
+            "text": "and graduate with your Top Gun class.",
+            "cue_start_ms": 5014010
+          }
+        ]
+      },
+      "text": "Cruise was filming Legend in London and wasn't keen on the part. Tony's brother Ridley Scott talked him into it, and Cruise had the script reworked with him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Cruise was offered the part while he was in London filming Legend; he was reluctant to take the part, but Tony's brother Ridley Scott convinced him to take it. Cruise liked the script but thought it needed work",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "houston-preview",
+      "start_ms": 5192272,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "We have a crisis situation.",
+        "cue_start_ms": 5192272,
+        "near": [
+          {
+            "text": "I hate to break up the party before it really gets out of hand,",
+            "cue_start_ms": 5185098
+          },
+          {
+            "text": "but there is work to be done.",
+            "cue_start_ms": 5188101
+          },
+          {
+            "text": "Some of you have to depart immediately.",
+            "cue_start_ms": 5189519
+          },
+          {
+            "text": "Ice, Slider.",
+            "cue_start_ms": 5194732
+          }
+        ]
+      },
+      "text": "Test screenings were nervous. A Houston preview came right after the Challenger disaster and the audience sat in silence, which the producers feared meant a flop.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Entertainment Tonight: 'Top Gun' 30 Years Later: Jerry Bruckheimer Talks Surprise Success and Disastrous Test Screening (2016)",
+          "url": "https://www.etonline.com/features/188695_jerry_bruckheimer_looks_back_on_top_gun_30_years_later",
+          "quote": "We had a preview in Houston [Texas]. Unfortunately, it was right after the [Challenger] shuttle disaster, and so the audience was dead. There was not a peep or sound.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "28-fps",
+      "start_ms": 5420458,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "- Maverick's up and ready in Alert Five. - Good, good.",
+        "cue_start_ms": 5420458,
+        "near": [
+          {
+            "text": "Roger, Ice, you got the lead.",
+            "cue_start_ms": 5414869
+          },
+          {
+            "text": "I'm on your left side, a little low.",
+            "cue_start_ms": 5416662
+          },
+          {
+            "text": "Hollywood, my bogey's still locked up.",
+            "cue_start_ms": 5425421
+          },
+          {
+            "text": "He's drifting to the left.",
+            "cue_start_ms": 5427632
+          }
+        ]
+      },
+      "text": "To make the flight deck feel heavy and unreal, scenes there were shot slightly off speed, at about 28 frames a second, even the dialogue.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "They decided to shoot slightly off-speed (about 28 frames-per-second) to achieve the altered, weighty perception of reality experienced on deck. They even shot dialogue at 28 fps.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "super-35",
+      "start_ms": 5695191,
+      "duration_ms": 11400,
+      "anchor": {
+        "text": "I've got tone! I've got tone! Firing!",
+        "cue_start_ms": 5695191,
+        "near": [
+          {
+            "text": "Good tone. I've got good tone.",
+            "cue_start_ms": 5692855
+          },
+          {
+            "text": "Two MiGs, dead ahead. Closing at 800 miles an hour.",
+            "cue_start_ms": 5710748
+          },
+          {
+            "text": "I see them. I see them. I'm gonna take them down the left side.",
+            "cue_start_ms": 5713167
+          }
+        ]
+      },
+      "text": "The film was shot in Super 35 because anamorphic lenses were too big for the cockpits. Under G-forces, the cinematographer said, a five-pound lens begins to weigh 100 pounds.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "The film was shot in the Super 35 format, as anamorphic lenses were too large to fit inside the cockpits of the fighter jets.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Flying High With Top Gun (Les Paul Robley, 1986; reposted 2021)",
+          "url": "https://theasc.com/article/flying-high-with-top-gun/",
+          "quote": "A five-pound lens begins to weigh 100 pounds when turning a corner.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lexington-jet",
+      "start_ms": 5963417,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Mustang, this is Maverick requesting flyby.",
+        "cue_start_ms": 5963417,
+        "near": [
+          {
+            "text": "Mustang, this is Voodoo three.",
+            "cue_start_ms": 5944815
+          },
+          {
+            "text": "Remaining MiGs are bugging out.",
+            "cue_start_ms": 5946734
+          },
+          {
+            "text": "Negative, Ghost Rider. The pattern is full.",
+            "cue_start_ms": 5967421
+          },
+          {
+            "text": "Excuse me. Something I should know about?",
+            "cue_start_ms": 5972343
+          }
+        ]
+      },
+      "text": "One of the jets used in the film, BuNo 160694, went to the USS Lexington Museum in Corpus Christi, Texas, where it still sits.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "After filming wrapped up, one of the aircraft used (BuNo 160694) was sent to the USS Lexington Museum in Corpus Christi, Texas, where it resides today.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kilmer-sequel",
+      "start_ms": 6061765,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "You can be my wingman anytime.",
+        "cue_start_ms": 6061765,
+        "near": [
+          {
+            "text": "What the hell happened to you guys? Hollywood!",
+            "cue_start_ms": 6048085
+          },
+          {
+            "text": "You are still dangerous.",
+            "cue_start_ms": 6055843
+          },
+          {
+            "text": "You can be mine.",
+            "cue_start_ms": 6066437
+          }
+        ]
+      },
+      "text": "Kilmer returned to the role 34 years later in Top Gun: Maverick, playing him as dying while he was himself declining from cancer.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "he reprised the role 34 years later, portraying a dying Kazansky as he himself was declining from terminal cancer.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "Val Kilmer was reluctant to play Kazansky",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "five-dollar-fine",
+      "start_ms": 6136673,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "I thought of being an instructor, sir.",
+        "cue_start_ms": 6136673,
+        "near": [
+          {
+            "text": "They gave you your choice of duty, son.",
+            "cue_start_ms": 6129792
+          },
+          {
+            "text": "Anything, anywhere. Do you believe that shit?",
+            "cue_start_ms": 6131251
+          },
+          {
+            "text": "Where do you think you wanna go?",
+            "cue_start_ms": 6133754
+          },
+          {
+            "text": "Top Gun?",
+            "cue_start_ms": 6140135
+          }
+        ]
+      },
+      "text": "At the real Top Gun, quoting the movie gets you an instant $5 fine, since it clashes with the school's professional atmosphere.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: United States Navy Strike Fighter Tactics Instructor program",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373317367",
+          "quote": "Quoting Top Gun while at the school incurs an immediate $5 fine, as it is seen as conflicting with the institute's atmosphere of professionalism.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "radar-radio",
+      "start_ms": 6225304,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Hello, Pete Mitchell.",
+        "cue_start_ms": 6225304,
+        "near": [
+          {
+            "text": "I heard the best of the best were gonna be back here,",
+            "cue_start_ms": 6231977
+          },
+          {
+            "text": "This could be complicated.",
+            "cue_start_ms": 6240986
+          }
+        ]
+      },
+      "text": "This reunion was shot at the same restaurant. The jukebox plays You've Lost That Lovin' Feelin', and a radio briefly carries Moroder's Radar Radio.",
+      "category": "music",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Top Gun (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383638899",
+          "quote": "\"Radar Radio\" by Giorgio Moroder and Joe Pizzulo, briefly heard in the film's final scene playing on a radio before Maverick and Charlie are reunited while \"You've Lost That Lovin' Feelin'\" plays on the jukebox.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Top Gun",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388925686",
+          "quote": "The final scene, where \"You've Lost That Lovin' Feelin'\" can be heard on the restaurant's Wurlitzer jukebox, was also filmed at the restaurant.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dedication",
+      "start_ms": 6261006,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "but it's looking good so far.",
+        "cue_start_ms": 6261006,
+        "near": [
+          {
+            "text": "You know, on the first one, I crashed and burned.",
+            "cue_start_ms": 6244656
+          },
+          {
+            "text": "And the second?",
+            "cue_start_ms": 6250078
+          },
+          {
+            "text": "I don't know,",
+            "cue_start_ms": 6258587
+          }
+        ]
+      },
+      "text": "The closing credits end with a dedication to Art Scholl, the aerial cameraman killed during the shoot. Neither he nor his plane was ever found.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Art Scholl",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389155762",
+          "quote": "Top Gun in its last line of credit states \"This film is dedicated to the memory of Art Scholl.\"",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Art Scholl",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389155762",
+          "quote": "The exact cause of the crash was never determined. Neither the aircraft, nor Scholl's body, were ever recovered.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: Simpsons Roasting on an Open Fire",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1385510,
+    "release": "Simpsons - 1x01 - Simpsons Roasting Over An Open Fire-en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "no-opening",
+      "start_ms": 8591,
+      "duration_ms": 11900,
+      "anchor": {
+        "text": "Ooh! Careful, Homer!",
+        "cue_start_ms": 8591,
+        "near": [
+          {
+            "text": "There's no time. We're late.",
+            "cue_start_ms": 10593
+          }
+        ]
+      },
+      "text": "As the first episode to air, this has no title sequence at all. The opening was added in the next one, Bart the Genius, once Groening saw a long opening meant less animation to make.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "\"Simpsons Roasting on an Open Fire\", being the first to air, lacked the opening sequence which was later added in the second episode, \"Bart the Genius\", when Groening realized that a longer opening sequence resulted in less animation.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "body-stocking",
+      "start_ms": 93385,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "as Tawanga, the Santa Claus of the South Seas.",
+        "cue_start_ms": 93385,
+        "near": [
+          {
+            "text": "so children better behave when I'm nearby.",
+            "cue_start_ms": 84668
+          },
+          {
+            "text": "Now presenting Lisa Simpson...",
+            "cue_start_ms": 90090
+          },
+          {
+            "text": "Ooh, it's Lisa! That's ours.",
+            "cue_start_ms": 98765
+          },
+          {
+            "text": "Ah, the fourth grade will now favor us with a melody--",
+            "cue_start_ms": 114781
+          }
+        ]
+      },
+      "text": "Lisa looks bare from the waist down here. Director David Silverman said that was a mistake: she should be in a body stocking, but the Korean animators never colored it in.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "During Lisa's performance at the Christmas pageant, she appears to be naked from the waist down. According to David Silverman, this was an animation error, and she was intended to be wearing a body stocking, but the Korean animators never colored it in.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "batman-smells",
+      "start_ms": 134300,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "- Isn't Bart sweet, Homer?",
+        "cue_start_ms": 134300,
+        "near": [
+          {
+            "text": "Laughing all the way Ha ha ha",
+            "cue_start_ms": 129879
+          },
+          {
+            "text": "Bells on bobtail ring",
+            "cue_start_ms": 132090
+          },
+          {
+            "text": "He sings like an angel.",
+            "cue_start_ms": 137595
+          },
+          {
+            "text": "Oh, jingle bells Batman smells",
+            "cue_start_ms": 140890
+          }
+        ]
+      },
+      "text": "This episode often gets credit for inventing the playground parody of Jingle Bells heard here. Groening says that credit is wrong.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "Groening claims that this episode has been incorrectly credited with creating the \"alternate version\" of \"Jingle Bells\" that has become a well-known children's playground song.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pony",
+      "start_ms": 233692,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Oh, Lisa, you've asked for that for the last three years,",
+        "cue_start_ms": 233692,
+        "near": [
+          {
+            "text": "and his name ain't Santa.",
+            "cue_start_ms": 228269
+          },
+          {
+            "text": "Uh-- A pony?",
+            "cue_start_ms": 230271
+          },
+          {
+            "text": "and I keep telling you Santa can't fit a pony into his sleigh.",
+            "cue_start_ms": 237362
+          },
+          {
+            "text": "Can't you take a hint?",
+            "cue_start_ms": 240990
+          }
+        ]
+      },
+      "text": "Asked which plot points came from her own life, writer Mimi Pond named only one: the pony.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Jezebel (Fusion): Mimi Pond roasts 'Simpsons Roasting on an Open Fire,' the Simpsons premiere she wrote 25 years ago (2014)",
+          "url": "https://www.jezebel.com/mimi-pond-roasts-simpsons-roasting-on-an-open-fire-the-1793844532",
+          "quote": "FUSION: Are any plot points of “Simpsons Roasting on an Open Fire” derived from your personal life?\n\nMIMI POND: Just the pony.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flanders-design",
+      "start_ms": 314481,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Just hold your horses, son. Hey, Simpson!",
+        "cue_start_ms": 314481,
+        "near": [
+          {
+            "text": "Marge, turn on the juice!",
+            "cue_start_ms": 304763
+          },
+          {
+            "text": "- Nice try, Dad.",
+            "cue_start_ms": 312479
+          },
+          {
+            "text": "- What is it, Flanders? - Do you think this looks okay?",
+            "cue_start_ms": 316775
+          },
+          {
+            "text": "- Oh! - Oh, neato!",
+            "cue_start_ms": 324491
+          }
+        ]
+      },
+      "text": "This is Ned Flanders' first appearance. Rich Moore, who storyboarded the episode, designed him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "David Silverman directed this episode, while Rich Moore storyboarded it and designed Ned Flanders.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "laser-hint",
+      "start_ms": 456289,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "It's a simple routine involving lasers.",
+        "cue_start_ms": 456289,
+        "near": [
+          {
+            "text": "But, Mom, I thought you'd like it.",
+            "cue_start_ms": 447572
+          },
+          {
+            "text": "Yes, Mrs. Simpson, we can remove your son's tattoo.",
+            "cue_start_ms": 453370
+          },
+          {
+            "text": "- Cool! - However, it is rather expensive,",
+            "cue_start_ms": 458792
+          },
+          {
+            "text": "and we must insist on a cash payment up front.",
+            "cue_start_ms": 461086
+          }
+        ]
+      },
+      "text": "Guidebook authors Gary Russell and Gareth Roberts found this a very realistic first season. Only the tattoo-removing laser hinted at the wilder show to come.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "the realism of the first season is much apparent, with only the laser used to remove Bart's tattoo hinting at what the series will become.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "Gary Russell and Gareth Roberts, the authors of the book I Can't Believe It's a Bigger and Better Updated Unofficial Simpsons Guide",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pond-only",
+      "start_ms": 585085,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "I-- I wanna do the Christmas shopping this year.",
+        "cue_start_ms": 585085,
+        "near": [
+          {
+            "text": "Marge, um, let me be honest with you.",
+            "cue_start_ms": 573573
+          },
+          {
+            "text": "- Yes? - Well, I would--",
+            "cue_start_ms": 577202
+          },
+          {
+            "text": "Uh, sure, okay.",
+            "cue_start_ms": 587796
+          },
+          {
+            "text": "Marge, Marge. Hmm. Let'ssee.",
+            "cue_start_ms": 594302
+          }
+        ]
+      },
+      "text": "This is the only Simpsons episode Mimi Pond wrote. She says she wasn't invited onto the staff because they didn't want women on it at the time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Jezebel (Fusion): Mimi Pond roasts 'Simpsons Roasting on an Open Fire,' the Simpsons premiere she wrote 25 years ago (2014)",
+          "url": "https://www.jezebel.com/mimi-pond-roasts-simpsons-roasting-on-an-open-fire-the-1793844532",
+          "quote": "I wasn’t invited to be on staff at the Simpsons, because they didn’t want any women on staff at the time.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "Mimi Pond wrote the episode, the only one she wrote for the series",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "enchanted-evening",
+      "start_ms": 747080,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Homer, why are you seven hours late?",
+        "cue_start_ms": 747080,
+        "near": [
+          {
+            "text": "you just tell them Santa's vey busy this time of year,",
+            "cue_start_ms": 737487
+          },
+          {
+            "text": "- and you are one of his helpers. - Oh, I knew that one too!",
+            "cue_start_ms": 740365
+          },
+          {
+            "text": "Not a word, Marge. I'm heading straight for the tub.",
+            "cue_start_ms": 749666
+          },
+          {
+            "text": "But, Homer, my sisters are here.",
+            "cue_start_ms": 752585
+          }
+        ]
+      },
+      "text": "This wasn't meant to be the premiere. Some Enchanted Evening was, until its animation came back. Groening called watching it painful.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: The First Episode Of The Simpsons Was Almost Completely Different (2024)",
+          "url": "https://slashfilm.com/1623686/the-simpsons-first-episode-change",
+          "quote": "We watched the results of that first episode ... and it was painful. It was truly painful.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "/Film: The First Episode Of The Simpsons Was Almost Completely Different (2024)",
+          "url": "https://slashfilm.com/1623686/the-simpsons-first-episode-change",
+          "quote": "At the time, the plan was for an episode titled \"Some Enchanted Evening\" to serve as the premiere.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "meta-gag",
+      "start_ms": 986986,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "it's that miracles always happen to poor kids at Christmas.",
+        "cue_start_ms": 986986,
+        "near": [
+          {
+            "text": "This can be the miracle that saves the Simpsons' Christmas.",
+            "cue_start_ms": 981981
+          },
+          {
+            "text": "If TV has taught me anything,",
+            "cue_start_ms": 984984
+          },
+          {
+            "text": "It happened to Tiny Tim, it happened to Charlie Brown,",
+            "cue_start_ms": 990073
+          },
+          {
+            "text": "it happened to the Smurfs and it's gonna happen to us.",
+            "cue_start_ms": 993868
+          }
+        ]
+      },
+      "text": "Nathan Rabin of The A.V. Club called Bart's TV-miracle reasoning perhaps the show's first gag about itself and its own medium.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "The A.V. Club: The Simpsons (Classic): Simpsons Roasting on an Open Fire (2010)",
+          "url": "https://www.avclub.com/the-simpsons-classic-the-simpsons-roasting-on-an-op-1798165163",
+          "quote": "In perhaps the first meta-textual gag in the show’s history, Bart says that television has taught him that miracles always happen to poor children on Christmas",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "In a retrospective review in The A.V. Club in 2010, Nathan Rabin called the episode",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "omen-name",
+      "start_ms": 1067984,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "What a name! Santa's Little Helper!",
+        "cue_start_ms": 1067984,
+        "near": [
+          {
+            "text": "Once again, Sir Galahad has been replaced by Santa's Little Helper.",
+            "cue_start_ms": 1061895
+          },
+          {
+            "text": "Bart, did you hear that?",
+            "cue_start_ms": 1065982
+          },
+          {
+            "text": "- It's a sign! It's an omen! - It's a coincidence, Dad.",
+            "cue_start_ms": 1070070
+          },
+          {
+            "text": "- What are the odds on Santa's Little Helper? - Ninety-nine to one.",
+            "cue_start_ms": 1073907
+          }
+        ]
+      },
+      "text": "Al Jean said the dog's name was picked to be the omen that makes Homer bet on Christmas Eve. Nobody was thinking about the long term.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Santa's Little Helper",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387233817",
+          "quote": "we needed a name that would inspire Homer to bet on him, an omen, a Christmas name since he was betting on Christmas Eve. But, at that point, nobody was thinking long-term.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Santa's Little Helper",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387233817",
+          "quote": "according to writer Al Jean in the same TV Guide article",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "emmy-loss",
+      "start_ms": 1299507,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "And if he runs away, he'll be easy to catch.",
+        "cue_start_ms": 1299507,
+        "near": [
+          {
+            "text": "A dog! All right, Dad!",
+            "cue_start_ms": 1292500
+          },
+          {
+            "text": "- God bless him. - So love at first sight is possible.",
+            "cue_start_ms": 1295503
+          },
+          {
+            "text": "Oh, this is the best gift of all, Homer!",
+            "cue_start_ms": 1302093
+          },
+          {
+            "text": "- It is? - Yes. Something to share our love...",
+            "cue_start_ms": 1304387
+          }
+        ]
+      },
+      "text": "It got two Emmy nominations in 1990, but in the animated program category it lost to another Simpsons episode, Life on the Fast Lane.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "The episode was nominated for two Emmy Awards in 1990: \"Outstanding Animated Program\" and \"Outstanding Editing for a Miniseries or Special\".",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "This episode lost to fellow The Simpsons episode \"Life on the Fast Lane\".",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,725 @@
+{
+  "format": "factrack/0.2",
+  "title": "Frankenstein",
+  "ids": {
+    "imdb": "tt1312221"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9000000,
+    "release": "Frankenstein.2025.1080p.NF.WEB-DL.DDP5.1.H.264-EniaHD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "parking-lot-arctic",
+      "start_ms": 64333,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Can we talk?",
+        "cue_start_ms": 64333,
+        "near": [
+          {
+            "text": "Captain!",
+            "cue_start_ms": 61958
+          },
+          {
+            "text": "Hmm.",
+            "cue_start_ms": 69375
+          }
+        ]
+      },
+      "text": "The \"Farthest North\" is a parking lot at Netflix's Toronto studio. From the deck you could see downtown Toronto, which visual effects painted out.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "“Farthest North” is actually the parking lot of Netflix studio in Toronto.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "What you would see from the top of the ship deck would be downtown Toronto, so “Thank you, visual effects, for taking that out and extending our ice expanse!”",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gothic-church",
+      "start_ms": 585375,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Victor Frankenstein.",
+        "cue_start_ms": 585375,
+        "near": [
+          {
+            "text": "My name is Victor.",
+            "cue_start_ms": 582666
+          },
+          {
+            "text": "It was my father who gave me that name.",
+            "cue_start_ms": 588083
+          }
+        ]
+      },
+      "text": "Del Toro saw the 1931 Karloff film at seven and came out with a new calling. In his words, \"Gothic horror became my church.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "Guillermo del Toro became obsessed with Frankenstein at the age of seven, after seeing the 1931 Boris Karloff movie",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "“Gothic horror became my church,” Del Toro said in a statement",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "candlelight",
+      "start_ms": 928041,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Father. It's Mother.",
+        "cue_start_ms": 928041,
+        "near": [
+          {
+            "text": "Father!",
+            "cue_start_ms": 926625
+          }
+        ]
+      },
+      "text": "Del Toro and Laustsen wanted candles as nearly the only light, which fought the strong colors. Costume designer Kate Hawley's team worked to make fabrics read in it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "[cinematographer Dan Laustsen] and Guillermo wanted to use candlelight as basically the single light source.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "My team had to work hard to create color that would read well against it.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lecture-concert",
+      "start_ms": 1266541,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This… is life, gentlemen.",
+        "cue_start_ms": 1266541,
+        "near": [
+          {
+            "text": "Life.",
+            "cue_start_ms": 1264083
+          }
+        ]
+      },
+      "text": "Del Toro shot the lecture like a concert: \"Victor is like Mick Jagger or David Bowie to his students.\" It's the busiest camerawork in the film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/guillermo-del-toro-finds-beauty-grotesque-frankenstein",
+          "quote": "What I wanted to do was shoot it like a concert",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/guillermo-del-toro-finds-beauty-grotesque-frankenstein",
+          "quote": "Victor is like Mick Jagger or David Bowie to his students.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/guillermo-del-toro-finds-beauty-grotesque-frankenstein",
+          "quote": "It is the most active sequence in the film.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "evelyn-tables",
+      "start_ms": 1813416,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Of course. Acquired by Sir John Evelyn,",
+        "cue_start_ms": 1813416,
+        "near": [
+          {
+            "text": "Are you familiar with the Evelyn Tables?",
+            "cue_start_ms": 1811458
+          },
+          {
+            "text": "there are four planks, meticulous dissection,",
+            "cue_start_ms": 1816041
+          }
+        ]
+      },
+      "text": "Evelyn tables are real anatomical boards of human tissue. Deverell photographed the originals at the Hunterian Museum in London.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "We went to the Hunterian Museum",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "where I took a million pictures of real equipment and the real Evelyn tables [displaying human tissue]",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "water-tower",
+      "start_ms": 2241833,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "A few weeks later, I rode with William and Harlander",
+        "cue_start_ms": 2241833,
+        "near": [
+          {
+            "text": "to a lake near Vaduz across the channel.",
+            "cue_start_ms": 2244875
+          }
+        ]
+      },
+      "text": "It isn't a castle but an abandoned water tower. Del Toro wanted a grand municipal building that never went into service, perched on a cliff.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "It’s not a castle, actually; it’s an abandoned water tower. Guillermo wanted Victor to do his work in some great municipal building that had never become operational, and he wanted it on the edge of a cliff.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scarab",
+      "start_ms": 2597666,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My interest in science leans towards the smallest things.",
+        "cue_start_ms": 2597666,
+        "near": [
+          {
+            "text": "-Insects? -Mm.",
+            "cue_start_ms": 2595041
+          },
+          {
+            "text": "Moving with nature, perhaps the rhythms of God.",
+            "cue_start_ms": 2601208
+          }
+        ]
+      },
+      "text": "Elizabeth's scarab necklace is a real Tiffany piece from 1914. The script has her reading William Paley's Natural Theology, and Hawley says she couldn't have found a better match.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "Mia Goth as Elizabeth in the scarab necklace, designed by Meta Overbeck under the direction of Tiffany’s art director, Louis Comfort, in 1914.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "Guillermo had written, “Elizabeth's studies at the cafe, reading William Paley's Natural Theology.”",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "You couldn't find a better match.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "graftings",
+      "start_ms": 3140791,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Put that one in the cart.",
+        "cue_start_ms": 3140791,
+        "near": [
+          {
+            "text": "Look for a head that's intact.",
+            "cue_start_ms": 3137833
+          }
+        ]
+      },
+      "text": "The flaws are deliberate. Victor has never built a man before, so makeup designer Mike Hill gave him \"a few too many cuts, and a few too many graftings.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/11/a-newly-minted-man-how-mike-hill-brought-frankenstein-to-life-for-guillermo-del-toro/",
+          "quote": "Remember, Victor has never made a man before, so there are a lot of mistakes, a few too many cuts, and a few too many graftings.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lightning-key",
+      "start_ms": 3640000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No! Herr Harlander!",
+        "cue_start_ms": 3594208,
+        "near": [
+          {
+            "text": "Hold on, look at me!",
+            "cue_start_ms": 3589583
+          }
+        ]
+      },
+      "text": "In the lab, the lightning strikes are the only key light. Smoke gives way to steam, and each flash blows Victor out to white, then drops him back to silhouette.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+          "quote": "the lightning strikes are giving us the key lights",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+          "quote": "The beauty of it is that that’s the only key light we have in the scene.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+          "quote": "we’re changing from smoke to steam",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+          "quote": "When Victor looks up, for example, the lightning strike hits and he’s blown out (visually), and then he’s down to a silhouette again.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ten-hours",
+      "start_ms": 4044708,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And having reached the edge of the earth,",
+        "cue_start_ms": 4044708,
+        "near": [
+          {
+            "text": "I never considered what would come after creation.",
+            "cue_start_ms": 4041083
+          },
+          {
+            "text": "there was no horizon left.",
+            "cue_start_ms": 4048125
+          }
+        ]
+      },
+      "text": "Elordi wore 42 silicone appliances on his head and body. Makeup took ten hours a day from a midnight call, and Hill says he never complained once.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/11/a-newly-minted-man-how-mike-hill-brought-frankenstein-to-life-for-guillermo-del-toro/",
+          "quote": "We had 42 [silicone] appliances that we put on Jacob’s head and body. It took ten hours a day to do the makeup. Our call time to start work was midnight.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/11/a-newly-minted-man-how-mike-hill-brought-frankenstein-to-life-for-guillermo-del-toro/",
+          "quote": "And he never complained once.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cumberbatch",
+      "start_ms": 4653208,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Askew, like a figure peeking around a funhouse mirror.",
+        "cue_start_ms": 4653208,
+        "near": [
+          {
+            "text": "There's something so disquieting about that creature down there.",
+            "cue_start_ms": 4648583
+          },
+          {
+            "text": "But animated.",
+            "cue_start_ms": 4657208
+          }
+        ]
+      },
+      "text": "Another road not taken: in 2013 del Toro said publicly he'd like Benedict Cumberbatch as the Creature.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Frankenstein (2025 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389783298",
+          "quote": "In 2013, he expressed public interest in casting Benedict Cumberbatch for the role of the Creature.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-movies",
+      "start_ms": 5303875,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Then I will tell you mine.",
+        "cue_start_ms": 5303875,
+        "near": []
+      },
+      "text": "At one point this was going to be two films, one for Victor and one for the Creature. Instead it became one movie in two acts.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Entertainment Weekly",
+          "url": "https://www.aol.com/articles/guillermo-del-toro-frankenstein-scene-020140369.html",
+          "quote": "it was going to be two movies: one dedicated to Victor, and the other to the Creature; now it's one movie in two acts.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mill-house",
+      "start_ms": 5607083,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My wounds had healed.",
+        "cue_start_ms": 5607083,
+        "near": [
+          {
+            "text": "But I felt cold, so cold.",
+            "cue_start_ms": 5611916
+          }
+        ]
+      },
+      "text": "The Mill House was built on a stage months ahead and left standing through the winter, which gave it real weathering.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "that was all built on stage months before we shot it. The Mill House just sat there through the winter, which gave it a particular patina.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wolf-coats",
+      "start_ms": 6092708,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We'll go into the mountains,",
+        "cue_start_ms": 6092708,
+        "near": [
+          {
+            "text": "Then I'll take you, Alma and Anna-Maria into town.",
+            "cue_start_ms": 6089250
+          },
+          {
+            "text": "hunt the wolves and be back at the end of winter.",
+            "cue_start_ms": 6093958
+          }
+        ]
+      },
+      "text": "For the wolf attack, Hawley's team made several coats packed with meat so the wolves would go for them. The wrangler sent some back: \"they didn't like this one.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "there was one period where our lives were dominated by making coats for the wolves to attack",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "we had to build multiple coats with meat packs, which the wolves would respond to.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "No, they didn’t like this one.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ozymandias",
+      "start_ms": 6393000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"My name is Ozymandias, King of Kings.\"",
+        "cue_start_ms": 6393000,
+        "near": [
+          {
+            "text": "\"Look on my works, ye Mighty, and despair.\"",
+            "cue_start_ms": 6398333
+          }
+        ]
+      },
+      "text": "\"Ozymandias\" is by Percy Bysshe Shelley, Mary's future husband. It was published in January 1818, the same month as Frankenstein.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Ozymandias",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392325160",
+          "quote": "is a sonnet written by the English Romantic poet Percy Bysshe Shelley, first published in the 11 January 1818 issue of The Examiner of London.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Frankenstein",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390961247",
+          "quote": "particularly for her lover and future husband, Percy Bysshe Shelley",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Frankenstein",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390961247",
+          "quote": "the first edition was published anonymously in London on 1 January 1818",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-monster",
+      "start_ms": 6823916,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "A monster.",
+        "cue_start_ms": 6823916,
+        "near": [
+          {
+            "text": "I know what you are.",
+            "cue_start_ms": 6826708
+          }
+        ]
+      },
+      "text": "The crew insists on \"the creature, not the monster.\" And Frankenstein is the creator's name, not the creation's.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+          "quote": "the creature, not the monster",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+          "quote": "That’s the name of the creator, not the creation.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wedding-dress",
+      "start_ms": 7150458,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Only for the groom.",
+        "cue_start_ms": 7150458,
+        "near": [
+          {
+            "text": "I know it is bad luck to see the bride before the ceremony.",
+            "cue_start_ms": 7146375
+          },
+          {
+            "text": "Yes, that's right. Not for me.",
+            "cue_start_ms": 7153416
+          }
+        ]
+      },
+      "text": "Hawley's first, Victorian bridal design got a flat \"No\" from del Toro. The final dress has three layers, including a jacket based on Swiss German folk dress.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "I did draw one Victorian bride look, and Guillermo just went, “No.”",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "That dress is three layers. There are the ribbons, there's another little jacket that's based on Swiss German folk traditional dress",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "friedrich",
+      "start_ms": 7812958,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "past the mountains,",
+        "cue_start_ms": 7812958,
+        "near": [
+          {
+            "text": "You hunted me past the forests,",
+            "cue_start_ms": 7808041
+          },
+          {
+            "text": "past frozen horizons,",
+            "cue_start_ms": 7815541
+          }
+        ]
+      },
+      "text": "For the Arctic, del Toro's guide was the ice paintings of Caspar David Friedrich.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/guillermo-del-toro-finds-beauty-grotesque-frankenstein",
+          "quote": "Caspar David Frederick’s ice paintings are the guides for the ship.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "argued-shot",
+      "start_ms": 8434833,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What are your orders?",
+        "cue_start_ms": 8434833,
+        "near": [
+          {
+            "text": "Captain…",
+            "cue_start_ms": 8432708
+          },
+          {
+            "text": "Man the sails.",
+            "cue_start_ms": 8436291
+          }
+        ]
+      },
+      "text": "Del Toro had to fight his producing partner for this shot of the Creature pushing the ship free and looking at it for a moment: \"It's a liberation.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Entertainment Weekly",
+          "url": "https://www.aol.com/articles/guillermo-del-toro-frankenstein-scene-020140369.html",
+          "quote": "we were missing a shot that I had to argue with my producing partner",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Entertainment Weekly",
+          "url": "https://www.aol.com/articles/guillermo-del-toro-frankenstein-scene-020140369.html",
+          "quote": "Because you're pushing the ship and looking at it for a second, that gained a lot more weight, I thought. It's a liberation.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "riverbank-clay",
+      "start_ms": 8870000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Turn around.",
+        "cue_start_ms": 8437833,
+        "near": [
+          {
+            "text": "Man the sails.",
+            "cue_start_ms": 8436291
+          },
+          {
+            "text": "Do you want to tell the men?",
+            "cue_start_ms": 8438875
+          }
+        ]
+      },
+      "text": "Hill found his calling at five, digging clay from a riverbank in the pouring rain to sculpt Frankenstein, King Kong and dinosaurs.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/11/a-newly-minted-man-how-mike-hill-brought-frankenstein-to-life-for-guillermo-del-toro/",
+          "quote": "remembers finding his calling at the age of five",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/11/a-newly-minted-man-how-mike-hill-brought-frankenstein-to-life-for-guillermo-del-toro/",
+          "quote": "I’d walk to the river in the pouring rain with a little pail and a spade and I’d dig up the clay from deep in the riverbank",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/11/a-newly-minted-man-how-mike-hill-brought-frankenstein-to-life-for-guillermo-del-toro/",
+          "quote": "Then I’d sculpt Frankenstein, I’d sculpt King Kong, I’d sculpt a menagerie of dinosaurs.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

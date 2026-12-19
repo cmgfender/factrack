@@ -1,0 +1,4028 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Star Wars",
+  "ids": {
+    "imdb": "tt0076759"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7104140,
+    "release": "Star.Wars.Episode.4.A.New.Hope.1977.1080p.BrRip.x264.BOKUTOX.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "first-plate",
+    "robots-first",
+    "han-shot-first",
+    "bad-motivator",
+    "ford-carpenter",
+    "day-one-ends",
+    "jones-voice",
+    "first-line",
+    "mayhew-zoo",
+    "threepio-voice",
+    "cantina-places",
+    "chott",
+    "elstree",
+    "matmata",
+    "tozeur",
+    "dune-sea",
+    "human-jabba",
+    "stuka",
+    "threepio-suit",
+    "used-future",
+    "rogue-one",
+    "anchorhead",
+    "artoo-trouble",
+    "cantina-band",
+    "crawl",
+    "daniels-first-scene",
+    "greedo",
+    "ilm-crunch",
+    "interrogation",
+    "larry-cuba",
+    "lso-score",
+    "rubber-armour",
+    "taped-dogfights",
+    "ten-weeks",
+    "twin-sunset",
+    "union-rules",
+    "koo-stark",
+    "633-squadron",
+    "pg-rating",
+    "banthas",
+    "garbage-chute",
+    "hoedaack",
+    "baker",
+    "cushing",
+    "guinness-claim",
+    "guinness-diary",
+    "guinness-pay",
+    "mcquarrie-3po",
+    "wedge-credit",
+    "shepperton",
+    "tikal",
+    "broomstick",
+    "christian-trash",
+    "dykstraflex",
+    "force-of-others",
+    "jedi-bendu",
+    "kill-obiwan",
+    "logan-explosion",
+    "saber-hum",
+    "vader-mask",
+    "32-theaters",
+    "dam-busters",
+    "blaster-sound",
+    "bogart",
+    "chewie-suit",
+    "falcon-set",
+    "flying-roof",
+    "hamill-scar",
+    "hypertension",
+    "indiana",
+    "katz-huyck",
+    "kids-film",
+    "lighting-walls",
+    "mingo",
+    "scuba",
+    "starkiller",
+    "the-voice",
+    "wet-wookiee",
+    "ww2-footage",
+    "yogurt-blood",
+    "hagon",
+    "hamill-cast",
+    "sanjuro",
+    "baker-failure",
+    "fisher-roos",
+    "ford-guinness",
+    "foster-leia",
+    "han-auditions",
+    "john-wayne",
+    "mifune",
+    "prowse",
+    "afi-quote"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-04",
+      "runtime_ms": 7104140,
+      "notes": {
+        "32-theaters": 7021730,
+        "633-squadron": 6485480,
+        "afi-quote": 6052090,
+        "anchorhead": 932260,
+        "artoo-trouble": 595510,
+        "bad-motivator": 1139590,
+        "baker": 895100,
+        "baker-failure": 4977640,
+        "banthas": 1726640,
+        "blaster-sound": 6648850,
+        "bogart": 3667910,
+        "broomstick": 5414580,
+        "cantina-band": 2759760,
+        "cantina-places": 2560720,
+        "chewie-suit": 5178050,
+        "chott": 543250,
+        "christian-trash": 4758130,
+        "crawl": 167620,
+        "cushing": 2220970,
+        "dam-busters": 6022940,
+        "daniels-first-scene": 1064390,
+        "day-one-ends": 1622370,
+        "dune-sea": 1343050,
+        "dykstraflex": 3389180,
+        "elstree": 3930550,
+        "falcon-set": 3280360,
+        "first-line": 1031940,
+        "first-plate": 1580700,
+        "fisher-roos": 1294500,
+        "flying-roof": 2422920,
+        "force-of-others": 2080870,
+        "ford-carpenter": 2873490,
+        "ford-guinness": 1892100,
+        "foster-leia": 459250,
+        "garbage-chute": 4711500,
+        "greedo": 3010710,
+        "guinness-claim": 5632130,
+        "guinness-diary": 3741400,
+        "guinness-pay": 1836960,
+        "hagon": 6195730,
+        "hamill-cast": 6824240,
+        "hamill-scar": 5352470,
+        "han-auditions": 2902060,
+        "han-shot-first": 3067810,
+        "hoedaack": 3436970,
+        "human-jabba": 3169500,
+        "hypertension": 5800090,
+        "ilm-crunch": 3869070,
+        "indiana": 2988400,
+        "interrogation": 2476470,
+        "jedi-bendu": 1972010,
+        "john-wayne": 2663660,
+        "jones-voice": 365320,
+        "katz-huyck": 2930470,
+        "kids-film": 4402110,
+        "kill-obiwan": 5576030,
+        "koo-stark": 4567100,
+        "larry-cuba": 5977970,
+        "lighting-walls": 4150480,
+        "logan-explosion": 7047920,
+        "lso-score": 7095800,
+        "matmata": 1182970,
+        "mayhew-zoo": 3616610,
+        "mcquarrie-3po": 1227060,
+        "mifune": 1809850,
+        "mingo": 3137840,
+        "pg-rating": 341460,
+        "prowse": 496580,
+        "robots-first": 668540,
+        "rogue-one": 518220,
+        "rubber-armour": 4792790,
+        "saber-hum": 2018930,
+        "sanjuro": 4039700,
+        "scuba": 2291330,
+        "shepperton": 6157650,
+        "starkiller": 2155900,
+        "stuka": 5731060,
+        "taped-dogfights": 6360110,
+        "ten-weeks": 2738940,
+        "the-voice": 2628170,
+        "threepio-suit": 564980,
+        "threepio-voice": 297380,
+        "tikal": 5930260,
+        "tozeur": 2352720,
+        "twin-sunset": 1530030,
+        "union-rules": 4287910,
+        "used-future": 1203620,
+        "vader-mask": 2055340,
+        "wedge-credit": 6339080,
+        "wet-wookiee": 4893140,
+        "ww2-footage": 5659360,
+        "yogurt-blood": 2844340
+      },
+      "quiet": []
+    }
+  },
+  "notes": [
+    {
+      "id": "32-theaters",
+      "start_ms": 7021730,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You're all clear, kid. Now let's blow this thing and go home.",
+        "cue_start_ms": 7021730,
+        "near": [
+          {
+            "text": "I have you now.",
+            "cue_start_ms": 7006380
+          },
+          {
+            "text": "Look out.",
+            "cue_start_ms": 7014050
+          },
+          {
+            "text": "Stand by.",
+            "cue_start_ms": 7031400
+          },
+          {
+            "text": "Great shot, kid! That was one in a million!",
+            "cue_start_ms": 7047920
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "It started small: Star Wars opened on Wednesday, May 25, 1977, in just 32 theaters.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Star Wars debuted on Wednesday, May 25, 1977, in 32 theaters.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "633-squadron",
+      "start_ms": 6485480,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "You've got one on your tail.",
+        "cue_start_ms": 6485480,
+        "near": [
+          {
+            "text": "Enemy fighters coming your way.",
+            "cue_start_ms": 6476180
+          },
+          {
+            "text": "My scope's negative. I don't see anything.",
+            "cue_start_ms": 6478220
+          },
+          {
+            "text": "- You've picked one up. Watch it. - I can't see it.",
+            "cue_start_ms": 6494870
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Lucas also drew on 1964's 633 Squadron, a war film whose climax is a bomber run through narrow fjords.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Lucas used clips from both Dam Busters and 1964's 633 Squadron—another war film with a climactic bomber run through narrow fjords—to illustrate his vision for dogfights in Star Wars.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "afi-quote",
+      "start_ms": 6052090,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "They're not much bigger than two meters.",
+        "cue_start_ms": 6052090,
+        "near": [
+          {
+            "text": "The shaft is ray-shielded, so you'll have to use proton torpedoes.",
+            "cue_start_ms": 6042700
+          },
+          {
+            "text": "That's impossible, even for a computer.",
+            "cue_start_ms": 6045960
+          },
+          {
+            "text": "No, it's not. I used to bull's-eye womp rats in my T-16 back home.",
+            "cue_start_ms": 6048210
+          },
+          {
+            "text": "Orbiting the planet at maximum velocity.",
+            "cue_start_ms": 6066020
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "\"May the Force be with you\" ranks eighth on the American Film Institute's list of the greatest movie quotes.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "In addition, the quote \"May the Force be with you\" is ranked eighth on 100 Years ... 100 Movie Quotes",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Star Wars has also been recognized by the American Film Institute on several of its lists.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "anchorhead",
+      "start_ms": 932260,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Someone was in the pod. The tracks go off in this direction.",
+        "cue_start_ms": 932260,
+        "near": [
+          {
+            "text": "Look, sir. Droids.",
+            "cue_start_ms": 936470
+          },
+          {
+            "text": "We stopped.",
+            "cue_start_ms": 952820
+          },
+          {
+            "text": "Wake up. Wake up!",
+            "cue_start_ms": 954490
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The first cut introduced Luke much earlier, with his friends in Anchorhead watching the space battle overhead. The scenes were dropped as too much, too soon.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "The scenes depicted Luke's everyday life among his friends in the city of Anchorhead, and showed how their lives are affected by the space battle above the planet.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Hirsch said the scenes were removed because they presented too much information in the first few minutes of the film",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "artoo-trouble",
+      "start_ms": 595510,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "You'll be malfunctioning within a day, you nearsighted scrap pile.",
+        "cue_start_ms": 595510,
+        "near": [
+          {
+            "text": "I've just about had enough of you.",
+            "cue_start_ms": 590840
+          },
+          {
+            "text": "Go that way.",
+            "cue_start_ms": 594090
+          },
+          {
+            "text": "And don't let me catch you following me, begging for help...",
+            "cue_start_ms": 599050
+          },
+          {
+            "text": "because you won't get it.",
+            "cue_start_ms": 601180
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The droids were a nightmare in Tunisia. They crashed into each other, R2-D2's head fell off several times, and Kenny Baker struggled to hide his legs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: On This Day: Star Wars: A New Hope Began Filming 50 Years Ago (2026)",
+          "url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+          "quote": "Many repeatedly crashed into each other. R2-D2's head fell off multiple times. Actor Kenny Baker, performing inside Artoo, struggled to hide his legs while shaking the droid.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bad-motivator",
+      "start_ms": 1139590,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "This R2 unit has a bad motivator. Look.",
+        "cue_start_ms": 1139590,
+        "near": [
+          {
+            "text": "Come on, red. Let's go.",
+            "cue_start_ms": 1115990
+          },
+          {
+            "text": "- Uncle Owen. - Yeah?",
+            "cue_start_ms": 1137340
+          },
+          {
+            "text": "Hey, what are you trying to push on us?",
+            "cue_start_ms": 1142430
+          },
+          {
+            "text": "Excuse me, sir, but that R2 unit is in prime condition, a real bargain.",
+            "cue_start_ms": 1147850
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That \"bad motivator\" was improvised: the real droid's controls sat in its head, so the crew repainted another body, pulled it on piano wire and rigged the head to blow.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: On This Day: Star Wars: A New Hope Began Filming 50 Years Ago (2026)",
+          "url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+          "quote": "They quickly improvised, repainting another astromech body with the appropriate red trim, pulling it invisibly with piano wire, and rigging the head to blow.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "baker-failure",
+      "start_ms": 4977640,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "All this excitement has overrun the circuits in my counterpart here.",
+        "cue_start_ms": 4977640,
+        "near": [
+          {
+            "text": "Follow me.",
+            "cue_start_ms": 4956540
+          },
+          {
+            "text": "You stand guard.",
+            "cue_start_ms": 4961750
+          },
+          {
+            "text": "If you don't mind, I'd like to take him down to maintenance.",
+            "cue_start_ms": 4981020
+          },
+          {
+            "text": "All right.",
+            "cue_start_ms": 4984230
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Not everyone believed in it: the man inside the little astromech, Kenny Baker, later admitted he expected a flop.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Kenny Baker later confessed that he thought the film would be a failure.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Kenny Baker as Artoo Detoo (R2-D2): An astromech droid",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "baker",
+      "start_ms": 895100,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "R2-D2, it is you! It is you!",
+        "cue_start_ms": 895100
+      },
+      "lang": "en",
+      "text": "Kenny Baker, who works R2-D2 from inside, stood 3 feet 8 inches. Lucas offered him the part straight after meeting him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "At 3 feet 8 inches (1.12 m), Baker was offered the role of the diminutive R2-D2 immediately after meeting Lucas.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Kenny Baker and Peter Mayhew were cast largely due to their height.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "banthas",
+      "start_ms": 1726640,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Well, there are two Banthas down there, but I don't see any--",
+        "cue_start_ms": 1726640,
+        "near": [
+          {
+            "text": "Sandpeople. Or worse.",
+            "cue_start_ms": 1717210
+          },
+          {
+            "text": "Come on. Let's go have a look.",
+            "cue_start_ms": 1721260
+          },
+          {
+            "text": "Wait a second.",
+            "cue_start_ms": 1730480
+          },
+          {
+            "text": "They're Sandpeople, all right. I can see one of them now.",
+            "cue_start_ms": 1732350
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Banthas were played by elephants. Second unit manager David Lester had to help measure one, creeping around it with marked tape.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "Someone had to go measure the elephants that would go on to play the Banthas, Tatooine's larger-than-life creatures. Lester was roped into going on a measuring expedition with art director Leon Erickson.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "\"Had to be 75 or 100 feet each that he had diligently unrolled in his home and laid out on the floor and marked off every six inches.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blaster-sound",
+      "start_ms": 6648850,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "- It's no good. I can't maneuver. - Stay on target.",
+        "cue_start_ms": 6648850,
+        "near": [
+          {
+            "text": "I'll take them myself. Cover me.",
+            "cue_start_ms": 6630790
+          },
+          {
+            "text": "Yes, sir.",
+            "cue_start_ms": 6633050
+          },
+          {
+            "text": "- We're too close. - Stay on target.",
+            "cue_start_ms": 6651400
+          },
+          {
+            "text": "Loosen up!",
+            "cue_start_ms": 6655070
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Every blaster shot started as a twang: a taut steel cable getting hit, with the noise then reworked.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Blaster sounds were created by modifying the noise of a steel cable being struck while under tension.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bogart",
+      "start_ms": 3667910,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Hokey religions and ancient weapons are no match for a blaster at your side, kid.",
+        "cue_start_ms": 3667910,
+        "near": [
+          {
+            "text": "- You mean it controls your actions? - Partially.",
+            "cue_start_ms": 3658360
+          },
+          {
+            "text": "But it also obeys your commands.",
+            "cue_start_ms": 3660780
+          },
+          {
+            "text": "You don't believe in the Force, do you?",
+            "cue_start_ms": 3672840
+          },
+          {
+            "text": "Kid, I've flown from one side of this galaxy to the other.",
+            "cue_start_ms": 3675380
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Han was once a green-skinned alien. The second draft made him a human \"like Bogart\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Lucas changed Han Solo to a humanoid character \"like Bogart\".",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "The captured princess was named Leia, and the heroes are assisted by the green-skinned alien Han Solo.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "broomstick",
+      "start_ms": 5414580,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "I've been waiting for you, Obi-Wan. We meet again at last.",
+        "cue_start_ms": 5414580,
+        "near": [
+          {
+            "text": "Close the blast doors.",
+            "cue_start_ms": 5384710
+          },
+          {
+            "text": "Open the blast doors. Open the blast doors.",
+            "cue_start_ms": 5393760
+          },
+          {
+            "text": "The circle is now complete.",
+            "cue_start_ms": 5420120
+          },
+          {
+            "text": "When I left you, I was but the learner.",
+            "cue_start_ms": 5421920
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Fox executives who saw the dailies left gloomy. Without effects, a second unit manager recalled, it was \"Mark Hamill swinging a broomstick around.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "Lester didn't quite blame them for their reaction: \"You got to remember what the dailies looked like: Mark Hamill swinging a broomstick around.\"",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cantina-band",
+      "start_ms": 2759760,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "I'll have one of those.",
+        "cue_start_ms": 2759760,
+        "near": [
+          {
+            "text": "Your droids-- they'll have to wait outside. We don't want them here.",
+            "cue_start_ms": 2742530
+          },
+          {
+            "text": "Wait out by the speeder. We don't want any trouble.",
+            "cue_start_ms": 2745570
+          },
+          {
+            "text": "I heartily agree with you, sir.",
+            "cue_start_ms": 2748120
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The band are seven Bith, played by ILM staff including Phil Tippett and Rob Bottin, breathing through tiny air holes. Lucas suggested Sing, Sing, Sing.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: Much to Learn You Still Have: 9 Things You Might Not Know About the Aliens of Star Wars: A New Hope (2017)",
+          "url": "https://www.starwars.com/news/much-to-learn-you-still-have-9-things-you-might-not-know-about-the-aliens-of-star-wars-a-new-hope",
+          "quote": "If you don't already know, the band is made up of seven Bith...from the planet Bith.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "StarWars.com: Much to Learn You Still Have: 9 Things You Might Not Know About the Aliens of Star Wars: A New Hope (2017)",
+          "url": "https://www.starwars.com/news/much-to-learn-you-still-have-9-things-you-might-not-know-about-the-aliens-of-star-wars-a-new-hope",
+          "quote": "The cantina band members were portrayed by Phil Tippett, Jon Berg, Rob Bottin, and a few other ILM employees. George Lucas suggested the Benny Goodman tune \"Sing, Sing, Sing\" for the group to jam out to, and despite only having a small air hole to breathe from, they made it work.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cantina-places",
+      "start_ms": 2560720,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "You will never find a more wretched hive of scum and villainy.",
+        "cue_start_ms": 2560720,
+        "near": [
+          {
+            "text": "There's nothing for me here now.",
+            "cue_start_ms": 2537490
+          },
+          {
+            "text": "I want to learn the ways of the Force and become a Jedi like my father.",
+            "cue_start_ms": 2539580
+          },
+          {
+            "text": "Mos Eisley spaceport.",
+            "cue_start_ms": 2558300
+          },
+          {
+            "text": "We must be cautious.",
+            "cue_start_ms": 2566440
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The cantina was stitched from three places: an exterior in Ajim, Tunisia, interiors at Elstree in London, and alien close-ups in Hollywood.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "StarWars.com: 7 Things You Might Not Know About the Mos Eisley Cantina (2015)",
+          "url": "https://www.starwars.com/news/7-things-you-might-not-know-about-the-mos-eisley-cantina",
+          "quote": "A structure in Ajim, Tunisia, served as the exterior of the cantina, but interiors were filmed in two other places. Most of the interior action was filmed at Elstree Studios in London while several alien close-ups were filmed at Hollywood Center Studios.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "StarWars.com: 7 Things You Might Not Know About the Mos Eisley Cantina (2015)",
+          "url": "https://www.starwars.com/news/7-things-you-might-not-know-about-the-mos-eisley-cantina",
+          "quote": "The popular cantina in the most wretched hive of scum and villainy was assembled from a mixture of shots from three different locations.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chewie-suit",
+      "start_ms": 5178050,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Will somebody get this big walking carpet out of my way?",
+        "cue_start_ms": 5178050,
+        "near": [
+          {
+            "text": "I take orders from just one person-- me.",
+            "cue_start_ms": 5172670
+          },
+          {
+            "text": "It's a wonder you're still alive.",
+            "cue_start_ms": 5176050
+          },
+          {
+            "text": "No reward is worth this.",
+            "cue_start_ms": 5181340
+          },
+          {
+            "text": "Give me regular reports, please.",
+            "cue_start_ms": 5193860
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Nobody knew what Chewbacca should be. An early version looked like a monkey, so the crew settled on a hairy body suit like a giant wig.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "\"Chewbacca ended up looking a bit like a monkey, originally. From that, we decided the only thing we could do was get a body suit, knotted with hair like a gigantic wig",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "\"They left it really up to us. When it came to things like Chewbacca — what was Chewbacca? We didn't know what Chewbacca was, nor did they,\" recalls Tucker.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chott",
+      "start_ms": 543250,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "How did we get into this mess?",
+        "cue_start_ms": 543250,
+        "near": [
+          {
+            "text": "There'll be no one to stop us this time.",
+            "cue_start_ms": 524980
+          },
+          {
+            "text": "Yes, sir.",
+            "cue_start_ms": 527150
+          },
+          {
+            "text": "I really don't know how.",
+            "cue_start_ms": 545420
+          },
+          {
+            "text": "We seem to be made to suffer. It's our lot in life.",
+            "cue_start_ms": 548500
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Tatooine is mostly southern Tunisia, on the edge of the Sahara. Filming began at the Chott el Djerid salt flat in March 1976.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Kurtz researched various international desert locales for Tatooine, and ultimately decided on southern Tunisia on the edge of the Sahara. Principal photography began in Chott el Djerid in March 1976.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "christian-trash",
+      "start_ms": 4758130,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "What an incredible smell you've discovered.",
+        "cue_start_ms": 4758130,
+        "near": [
+          {
+            "text": "Either I'm gonna kill her, or I'm beginning to like her.",
+            "cue_start_ms": 4735230
+          },
+          {
+            "text": "The garbage chute was a really wonderful idea.",
+            "cue_start_ms": 4754580
+          },
+          {
+            "text": "Let's get out of here.",
+            "cue_start_ms": 4763130
+          },
+          {
+            "text": "- Get away from there. - No, wait.",
+            "cue_start_ms": 4765470
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The garbage was designed by Roger Christian, who made the trash look alien yet still recognizable as refuse.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: The Star Wars Episode IV Trash Compactor Scene Was Nastier In Real Life (2024)",
+          "url": "https://www.slashfilm.com/1668950/star-wars-episode-iv-trash-compactor-scene-nastier-real-life",
+          "quote": "The garbage room was designed and decorated by Oscar winner Roger Christian, and he did an exemplary job of making the trash look weirdly alien, yet still recognizable as refuse.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crawl",
+      "start_ms": 167620,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Did you hear that?",
+        "cue_start_ms": 167620,
+        "near": [
+          {
+            "text": "They shut down the main reactor. We'll be destroyed for sure.",
+            "cue_start_ms": 169710
+          },
+          {
+            "text": "This is madness.",
+            "cue_start_ms": 172580
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The opening crawl began as six paragraphs. After Brian De Palma called it too long, he and Jay Cocks helped Lucas cut it to four sentences.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Filmmaker Brian De Palma, who watched an unfinished cut of the film in early 1977, criticized the crawl for being too long and incomprehensible. De Palma and Jay Cocks helped Lucas edit the crawl down to four sentences.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "The film's opening crawl was originally six paragraphs of four sentences each",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cushing",
+      "start_ms": 2220970,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "Until this battle station is fully operational, we are vulnerable.",
+        "cue_start_ms": 2220970,
+        "near": [
+          {
+            "text": "You can get a transport there to Mos Eisley or wherever you're going.",
+            "cue_start_ms": 2205780
+          },
+          {
+            "text": "You must do what you feel is right, of course.",
+            "cue_start_ms": 2210410
+          },
+          {
+            "text": "The Rebel Alliance is too well equipped.",
+            "cue_start_ms": 2224680
+          },
+          {
+            "text": "They're more dangerous than you realize.",
+            "cue_start_ms": 2226930
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Peter Cushing was first considered for Obi-Wan, but Lucas thought his lean features suited Tarkin better.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Lucas considered Peter Cushing for the role, but decided the actor's lean features would be better suited for Tarkin.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Kurtz felt a strong character actor was required to convey the \"stability and gravitas\" of Obi-Wan.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dam-busters",
+      "start_ms": 6022940,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "The target area is only two meters wide.",
+        "cue_start_ms": 6022940,
+        "near": [
+          {
+            "text": "You're required to maneuver straight down this trench...",
+            "cue_start_ms": 6016220
+          },
+          {
+            "text": "and skim the surface to this point.",
+            "cue_start_ms": 6019470
+          },
+          {
+            "text": "It's a small thermal exhaust port right below the main port.",
+            "cue_start_ms": 6025730
+          },
+          {
+            "text": "The shaft leads directly to the reactor system.",
+            "cue_start_ms": 6030650
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The trench run echoes The Dam Busters, whose bombers fly along defended reservoirs to hit dams. Lucas used clips from it to show what he wanted.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "British bombers fly along heavily defended reservoirs and aim bouncing bombs at dams to cripple the heavy industry of Germany. Lucas used clips from both Dam Busters and 1964's 633 Squadron",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "daniels-first-scene",
+      "start_ms": 1064390,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "You. I suppose you're programmed for etiquette and protocol.",
+        "cue_start_ms": 1064390,
+        "near": [
+          {
+            "text": "Yeah, we'll take that red one.",
+            "cue_start_ms": 1058350
+          },
+          {
+            "text": "No, not that one.",
+            "cue_start_ms": 1060640
+          },
+          {
+            "text": "Protocol? It's my primary function, sir. I am well-versed in all the customs--",
+            "cue_start_ms": 1067440
+          },
+          {
+            "text": "- I have no need for a protocol droid. - Of course you haven't, sir.",
+            "cue_start_ms": 1071530
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This exchange was Anthony Daniels's first scene ever as Threepio, and he was in pain: no sleep, and a suit he'd only worn once.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: On This Day: Star Wars: A New Hope Began Filming 50 Years Ago (2026)",
+          "url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+          "quote": "Threepio's interaction with Owen was actor Anthony Daniels' first opportunity to play a scene. He was admittedly in a fair amount of physical pain that day. He hadn't slept the night before and had worn the complete Threepio costume only once during a brief test back in England.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "day-one-ends",
+      "start_ms": 1622370,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Boy, am I gonna get it.",
+        "cue_start_ms": 1622370,
+        "near": [
+          {
+            "text": "Luke, I'm shutting the power down.",
+            "cue_start_ms": 1617650
+          },
+          {
+            "text": "I'll be there in a few minutes.",
+            "cue_start_ms": 1619740
+          },
+          {
+            "text": "That little droid's gonna cause me a lot of trouble.",
+            "cue_start_ms": 1625000
+          },
+          {
+            "text": "He excels at that, sir.",
+            "cue_start_ms": 1627040
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "These lines closed the very first day of shooting, filmed after dusk as Luke searches for the runaway droid.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: On This Day: Star Wars: A New Hope Began Filming 50 Years Ago (2026)",
+          "url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+          "quote": "\"Boy, am I gonna get it,\" Luke says. \"You know, that little droid is going to cause me a lot of trouble,\" to which Threepio replies, \"Oh, he excels at that, sir.\"",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "StarWars.com: On This Day: Star Wars: A New Hope Began Filming 50 Years Ago (2026)",
+          "url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+          "quote": "The first day of shooting concluded after dusk with two set-ups for scene B29",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dune-sea",
+      "start_ms": 1343050,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "but old Ben lives out beyond the Dune Sea.",
+        "cue_start_ms": 1343050,
+        "near": [
+          {
+            "text": "I beg your pardon, sir, but do you know what he's talking about?",
+            "cue_start_ms": 1337040
+          },
+          {
+            "text": "I don't know anyone named Obi-Wan...",
+            "cue_start_ms": 1339790
+          },
+          {
+            "text": "He's kind of a strange old hermit.",
+            "cue_start_ms": 1345300
+          },
+          {
+            "text": "I wonder who she is.",
+            "cue_start_ms": 1348300
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "John Williams's \"Dune Sea of Tatooine\" cue was influenced by the music of the 1948 classic Bicycle Thieves.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "the \"Dune Sea of Tatooine\" was influenced by the music of the 1948 film Bicycle Thieves, scored by Alessandro Cicognini.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "After Williams convinced Lucas that an original score would be preferable, Lucas tasked him with creating it.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dykstraflex",
+      "start_ms": 3389180,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Here's where the fun begins.",
+        "cue_start_ms": 3389180,
+        "near": [
+          {
+            "text": "We'll be safe enough once we make the jump to hyperspace.",
+            "cue_start_ms": 3379710
+          },
+          {
+            "text": "Besides, I know a few maneuvers. We'll lose 'em.",
+            "cue_start_ms": 3383210
+          },
+          {
+            "text": "How long before you can jump to light speed?",
+            "cue_start_ms": 3391300
+          },
+          {
+            "text": "It'll take a few moments to get the coordinates from the navicomputer.",
+            "cue_start_ms": 3393180
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The space shots came from Industrial Light & Magic, founded by Lucas for this film. John Dykstra's motion-control camera faked scale with small models.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Most of the visual effects used pioneering digital motion control photography developed by John Dykstra and his team, which created the illusion of size by employing small models and slowly moving cameras.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "In 1975, Lucas founded the visual effects company Industrial Light & Magic (ILM) after discovering that Fox's visual effects department had been shut down.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "elstree",
+      "start_ms": 3930550,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Clear Bay 327.",
+        "cue_start_ms": 3930550,
+        "near": [
+          {
+            "text": "They're not gonna get me without a fight.",
+            "cue_start_ms": 3904320
+          },
+          {
+            "text": "You can't win, but there are alternatives to fighting.",
+            "cue_start_ms": 3910360
+          },
+          {
+            "text": "We are opening the magnetic field.",
+            "cue_start_ms": 3932800
+          },
+          {
+            "text": "To your stations. Come with me.",
+            "cue_start_ms": 3949780
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "John Barry built thirty sets at Elstree Studios, filling all nine of its sound stages.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Set construction later moved to Elstree Studios, where Barry created thirty sets. All nine sound stages at Elstree were needed to house the planets, starships, caves, control rooms, cantinas, and Death Star corridors.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "falcon-set",
+      "start_ms": 3280360,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "What a piece of junk.",
+        "cue_start_ms": 3280360,
+        "near": [
+          {
+            "text": "If the ship's as fast as he's boasting, we ought to do well.",
+            "cue_start_ms": 3252960
+          },
+          {
+            "text": "She'll make .5 past light speed.",
+            "cue_start_ms": 3282360
+          },
+          {
+            "text": "She may not look like much, but she's got it where it counts, kid.",
+            "cue_start_ms": 3284990
+          },
+          {
+            "text": "I've made a lot of special modifications myself.",
+            "cue_start_ms": 3287870
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Falcon was the hardest set to build. Roger Christian wanted a submarine feel and used cheap airplane scrap metal.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "According to Christian, the Millennium Falcon set was the most difficult to build. He wanted the interior of the ship to look like a submarine, and used inexpensive airplane scrap metal to achieve the desired effect.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-line",
+      "start_ms": 1031940,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "- Fine. Let's go. - Luke!",
+        "cue_start_ms": 1031940,
+        "near": [
+          {
+            "text": "Luke, tell your uncle if he gets a translator, be sure it speaks Bocce.",
+            "cue_start_ms": 1039540
+          },
+          {
+            "text": "Doesn't look like we have much choice, but I'll remind him.",
+            "cue_start_ms": 1044710
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This is where it all started. The Jawa sale was the first shot filmed, and Owen's \"Fine, let's go\" the first line recorded in a Star Wars production.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: On This Day: Star Wars: A New Hope Began Filming 50 Years Ago (2026)",
+          "url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+          "quote": "It was Brown, playing Uncle Owen, who spoke the first line of dialogue in a Star Wars production, a gruff and matter-of-fact, \"Alright, fine, let's go,\" in response to the eager Jawa merchant (Jack Purvis).",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "StarWars.com: On This Day: Star Wars: A New Hope Began Filming 50 Years Ago (2026)",
+          "url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+          "quote": "The first shot captured for The Star Wars was from Scene 26, when the Jawas present their batch of droids for sale to Owen Lars (Phil Brown)",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-plate",
+      "start_ms": 1580700,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "- What are you doing hiding back there? - It wasn't my fault, sir.",
+        "cue_start_ms": 1580700,
+        "near": [
+          {
+            "text": "Please don't deactivate me.",
+            "cue_start_ms": 1583950
+          },
+          {
+            "text": "I told him not to go, but he's faulty, malfunctioning.",
+            "cue_start_ms": 1585830
+          },
+          {
+            "text": "- Kept babbling on about his mission. - Oh, no.",
+            "cue_start_ms": 1588580
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The twin suns were matted in later. That note in the March 22 continuity report marks the first visual effects plate ever shot for Industrial Light & Magic.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: On This Day: Star Wars: A New Hope Began Filming 50 Years Ago (2026)",
+          "url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+          "quote": "This brief annotation signifies the first visual effects plate ever captured for a Star Wars production, and thus the first ever captured for Industrial Light & Magic",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "StarWars.com: On This Day: Star Wars: A New Hope Began Filming 50 Years Ago (2026)",
+          "url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+          "quote": "The March 22 continuity report for Scene 29's twin sunset also includes a note that \"there is a matte shot to go into this sequence",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fisher-roos",
+      "start_ms": 1294500,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Who is she? She's beautiful.",
+        "cue_start_ms": 1294500,
+        "near": [
+          {
+            "text": "He says it's nothing, sir, merely a malfunction.",
+            "cue_start_ms": 1289620
+          },
+          {
+            "text": "Old data. Pay it no mind.",
+            "cue_start_ms": 1292080
+          },
+          {
+            "text": "I'm afraid I'm not quite sure, sir.",
+            "cue_start_ms": 1296670
+          },
+          {
+            "text": "I think she was a passenger on our last voyage.",
+            "cue_start_ms": 1300130
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Lucas favoured Terri Nunn for Leia. Carrie Fisher got the part on the recommendation of her friend Fred Roos.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Although Lucas favoured Nunn, Fisher was ultimately cast on the recommendation of her friend Fred Roos, who worked uncredited on the film as a casting consultant.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Actresses who auditioned for Leia included Carrie Fisher, Jodie Foster, Amy Irving, Terri Nunn",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flying-roof",
+      "start_ms": 2422920,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Aunt Beru.",
+        "cue_start_ms": 2422920,
+        "near": [
+          {
+            "text": "Wait, Luke.",
+            "cue_start_ms": 2393470
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The day before shooting, the homestead's huge roof disc vanished. Desert wind had blown it hundreds of yards, like a Frisbee.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "\"We finally deduced it was lifted by the wind, like a Frisbee,\" said Dilley.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "\"We knew where it went because there was a line in the sand in the desert where it had gone hundreds of yards.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "force-of-others",
+      "start_ms": 2080870,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "The Force is what gives a Jedi his power.",
+        "cue_start_ms": 2080870,
+        "near": [
+          {
+            "text": "Vader was seduced by the dark side of the Force.",
+            "cue_start_ms": 2074150
+          },
+          {
+            "text": "The Force?",
+            "cue_start_ms": 2077990
+          },
+          {
+            "text": "It's an energy field created by all living things.",
+            "cue_start_ms": 2084000
+          },
+          {
+            "text": "It surrounds us and penetrates us.",
+            "cue_start_ms": 2086620
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Force was once \"The Force of Others\", split into a good Ashla and a bad Bogan. The fourth draft simplified it to \"the Force\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "This draft introduced a metaphysical energy field called \"The Force of Others\", made up of the good \"Ashla\" and the bad \"Bogan\"",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Lucas also simplified \"The Force of Others\" to \"the Force\" and removed the Kyber Crystal, making the concept more abstract overall.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ford-carpenter",
+      "start_ms": 2873490,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Han Solo. I'm captain of the Millennium Falcon.",
+        "cue_start_ms": 2873490,
+        "near": [
+          {
+            "text": "Chewbacca here is first mate on a ship that might suit us.",
+            "cue_start_ms": 2847630
+          },
+          {
+            "text": "I don't like the look of this.",
+            "cue_start_ms": 2856640
+          },
+          {
+            "text": "Chewie here tells me you're looking for passage to the Alderaan system.",
+            "cue_start_ms": 2877160
+          },
+          {
+            "text": "Yes, indeed, if it's a fast ship.",
+            "cue_start_ms": 2880460
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Harrison Ford was working as a carpenter, fixing a door at Lucas's office, when Fred Roos got him to read for Han.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Ford, then a carpenter, was hired by Roos to repair a door at the American Zoetrope office. When Lucas and Ford crossed paths, Roos convinced Lucas to let Ford read for Han during auditions for Luke and Leia.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ford-guinness",
+      "start_ms": 1892100,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "He's me.",
+        "cue_start_ms": 1892100,
+        "near": [
+          {
+            "text": "Not yet.",
+            "cue_start_ms": 1887720
+          },
+          {
+            "text": "- You know him? - Of course I know him.",
+            "cue_start_ms": 1889010
+          },
+          {
+            "text": "I haven't gone by the name of Obi-Wan...",
+            "cue_start_ms": 1896180
+          },
+          {
+            "text": "since, oh, before you were born.",
+            "cue_start_ms": 1899520
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Harrison Ford admired Guinness's preparation and kindness, saying he had a clear head about how to serve the story.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Ford admired Guinness' preparation, professionalism and kindness towards the other actors, recalling that Guinness had \"a very clear head about how to serve the story\".",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "foster-leia",
+      "start_ms": 459250,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "Darth Vader. Only you could be so bold.",
+        "cue_start_ms": 459250,
+        "near": [
+          {
+            "text": "That's funny. The damage doesn't look as bad from out here.",
+            "cue_start_ms": 432640
+          },
+          {
+            "text": "Are you sure this thing is safe?",
+            "cue_start_ms": 438310
+          },
+          {
+            "text": "The Imperial Senate will not sit still for this. When they hear you've attacked a diplomatic--",
+            "cue_start_ms": 461830
+          },
+          {
+            "text": "Don't act so surprised, Your Highness.",
+            "cue_start_ms": 465540
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jodie Foster says Leia was hers for the taking, but a contract with Disney kept her from accepting.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Foster stated she was offered the role but turned it down because she was under contract with Disney.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Actresses who auditioned for Leia included Carrie Fisher, Jodie Foster, Amy Irving",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "garbage-chute",
+      "start_ms": 4711500,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "Into the garbage chute, flyboy.",
+        "cue_start_ms": 4711500,
+        "near": [
+          {
+            "text": "He's the brains, sweetheart.",
+            "cue_start_ms": 4700820
+          },
+          {
+            "text": "Well, I didn't--",
+            "cue_start_ms": 4702950
+          },
+          {
+            "text": "- What the hell are you doing? - Somebody has to save our skins.",
+            "cue_start_ms": 4705830
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Carrie Fisher said she liked jumping down the garbage chute, which was basically a slide, but hated the wet suit.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: The Star Wars Episode IV Trash Compactor Scene Was Nastier In Real Life (2024)",
+          "url": "https://www.slashfilm.com/1668950/star-wars-episode-iv-trash-compactor-scene-nastier-real-life",
+          "quote": "\"I liked jumping through the garbage chute,\" she said, \"but I didn't like wearing the wet suit.\"",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "/Film: The Star Wars Episode IV Trash Compactor Scene Was Nastier In Real Life (2024)",
+          "url": "https://www.slashfilm.com/1668950/star-wars-episode-iv-trash-compactor-scene-nastier-real-life",
+          "quote": "In J.W. Rinzler's history book \"The Making of Star Wars,\" Carrie Fisher also complained about slopping around in water for two days of shooting.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "greedo",
+      "start_ms": 3010710,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Jabba's put a price on your head so large",
+        "cue_start_ms": 3010710,
+        "near": [
+          {
+            "text": "It's too late.",
+            "cue_start_ms": 3006210
+          },
+          {
+            "text": "You should have paid him when you had the chance.",
+            "cue_start_ms": 3008210
+          },
+          {
+            "text": "every bounty hunter in the galaxy will be looking for you...",
+            "cue_start_ms": 3012930
+          },
+          {
+            "text": "I'm lucky I found you first.",
+            "cue_start_ms": 3017300
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Greedo began as a background extra, so his original mask couldn't move at all. This bit was filmed apart from the main bar footage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: 7 Things You Might Not Know About the Mos Eisley Cantina (2015)",
+          "url": "https://www.starwars.com/news/7-things-you-might-not-know-about-the-mos-eisley-cantina",
+          "quote": "Stuart Freeborn designed Greedo, but the mask initially didn't have any mechanisms to move the ears and mouth because they thought the alien would be a background character.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "StarWars.com: 7 Things You Might Not Know About the Mos Eisley Cantina (2015)",
+          "url": "https://www.starwars.com/news/7-things-you-might-not-know-about-the-mos-eisley-cantina",
+          "quote": "then the Greedo and Han Solo scene was shot separately at a completely different time and place from the main cantina action.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "guinness-claim",
+      "start_ms": 5632130,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "I can't believe he's gone.",
+        "cue_start_ms": 5632130,
+        "near": [
+          {
+            "text": "We're coming up on their sentry ships.",
+            "cue_start_ms": 5617530
+          },
+          {
+            "text": "Hold them off. Angle the deflector shields while I charge up the main guns.",
+            "cue_start_ms": 5619530
+          },
+          {
+            "text": "There wasn't anything you could have done.",
+            "cue_start_ms": 5637720
+          },
+          {
+            "text": "Come on, buddy. We're not out of this yet.",
+            "cue_start_ms": 5640340
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Guinness told a different story. In 1999 he claimed he persuaded Lucas to kill Obi-Wan because he disliked the \"awful\" dialogue.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "In 1999, Guinness claimed that he persuaded Lucas to kill Obi-Wan as he disliked the \"awful\" dialogue.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "guinness-diary",
+      "start_ms": 3741400,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "In my experience, there's no such thing as luck.",
+        "cue_start_ms": 3741400,
+        "near": [
+          {
+            "text": "You see? You can do it.",
+            "cue_start_ms": 3737400
+          },
+          {
+            "text": "I call it luck.",
+            "cue_start_ms": 3739650
+          },
+          {
+            "text": "Good against remotes is one thing.",
+            "cue_start_ms": 3744110
+          },
+          {
+            "text": "Good against the living, that's something else.",
+            "cue_start_ms": 3746450
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Guinness was less than enchanted. In April 1976 he wrote in his diary that he regretted taking the film and found the dialogue lamentable.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "In April 1976, Guinness wrote in his diary \"...I regret having embarked on the film. ...the dialogue, which is lamentable, keeps being changed and only slightly improved.\"",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "guinness-pay",
+      "start_ms": 1836960,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "Ben? Ben Kenobi?",
+        "cue_start_ms": 1836960,
+        "near": [
+          {
+            "text": "Rest easy, son. You've had a busy day.",
+            "cue_start_ms": 1827360
+          },
+          {
+            "text": "You're fortunate to be all in one piece.",
+            "cue_start_ms": 1830740
+          },
+          {
+            "text": "Boy, am I glad to see you.",
+            "cue_start_ms": 1839250
+          },
+          {
+            "text": "The Jundland Wastes are not to be traveled lightly.",
+            "cue_start_ms": 1841340
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Alec Guinness took 2.25% of the backend grosses on top of his salary, worth an estimated $2.88 million by 1980.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "On top of his salary, Guinness received 2.25% of the film's backend grosses, which earned him an estimated $2.88 million by 1980",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "English actor Alec Guinness accepted the role of Obi-Wan, although he disliked the film's dialogue.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hagon",
+      "start_ms": 6195730,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "- Biggs! - I don't believe it. How are ya?",
+        "cue_start_ms": 6195730,
+        "near": [
+          {
+            "text": "Open main launch tubes.",
+            "cue_start_ms": 6188980
+          },
+          {
+            "text": "Main launch tubes opening, sir.",
+            "cue_start_ms": 6191980
+          },
+          {
+            "text": "- Coming up? - I'll be up there with you.",
+            "cue_start_ms": 6199030
+          },
+          {
+            "text": "- Have I got stories to tell you. - Skywalker.",
+            "cue_start_ms": 6201200
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Biggs actor Garrick Hagon told his famous co-star they had worked together when he was a child. The reply: \"That's a long time ago\", then silence.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "\"I didn't really have a lot to do with him, I just sat beside him in awe, but I told him I'd worked with him once before as a child, and I expected that to maybe start off a conversation but he just said, 'That's a long time ago,' and that was pretty much the end of that conversation",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "Garrick Hagon, who played Luke's childhood friend and later fellow Rebel pilot Biggs Darklighter",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hamill-cast",
+      "start_ms": 6824240,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "It'll be just like Beggars Canyon back home.",
+        "cue_start_ms": 6824240,
+        "near": [
+          {
+            "text": "Right with you, boss.",
+            "cue_start_ms": 6819650
+          },
+          {
+            "text": "At that speed, will you be able to pull out in time?",
+            "cue_start_ms": 6821860
+          },
+          {
+            "text": "We'll stay back far enough to cover you.",
+            "cue_start_ms": 6833580
+          },
+          {
+            "text": "My scope shows the tower, but I can't see the exhaust port.",
+            "cue_start_ms": 6835910
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Other contenders for Luke included Robby Benson, William Katt, Kurt Russell, Will Seltzer and Charles Martin Smith. Mark Hamill beat them all.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Mark Hamill was cast as Luke Skywalker over Robby Benson, William Katt, Kurt Russell, Will Seltzer and Charles Martin Smith.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hamill-scar",
+      "start_ms": 5352470,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "For luck.",
+        "cue_start_ms": 5352470,
+        "near": [
+          {
+            "text": "We think they may be splitting up. They may be on Level 5 and 6 now, sir.",
+            "cue_start_ms": 5360150
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Mark Hamill's face was visibly scarred in a car accident during the production, which limited reshoots of Luke.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Another obstacle arose when Hamill's face became visibly scarred in a car accident, which restricted re-shoots featuring Luke.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "han-auditions",
+      "start_ms": 2902060,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "She's fast enough for you, old man.",
+        "cue_start_ms": 2902060,
+        "near": [
+          {
+            "text": "Not the local bulk cruisers, mind you.",
+            "cue_start_ms": 2896020
+          },
+          {
+            "text": "I'm talking about the big Corellian ships now.",
+            "cue_start_ms": 2898100
+          },
+          {
+            "text": "- What's the cargo? - Only passengers--",
+            "cue_start_ms": 2905150
+          },
+          {
+            "text": "myself, the boy, two droids...",
+            "cue_start_ms": 2908150
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Actors who auditioned for Han included Kurt Russell, Sylvester Stallone and Christopher Walken.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Actors who auditioned for Han Solo include Perry King (who later played Han in the 1981 radio series), Kurt Russell, Sylvester Stallone, and Christopher Walken.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "han-shot-first",
+      "start_ms": 3067810,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "Sorry about the mess.",
+        "cue_start_ms": 3067810,
+        "near": [
+          {
+            "text": "I've been looking forward to this for a long time.",
+            "cue_start_ms": 3048500
+          },
+          {
+            "text": "I'll bet you have.",
+            "cue_start_ms": 3052420
+          },
+          {
+            "text": "Her resistance to the mind probe is considerable.",
+            "cue_start_ms": 3078820
+          },
+          {
+            "text": "It'll be some time before we can extract any information from her.",
+            "cue_start_ms": 3081950
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In the 1997 Special Edition, Greedo was edited to shoot at Han, sparking the fan slogan \"Han shot first\".",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "A particularly controversial change where Greedo was edited to shoot at Han Solo inspired the saying \"Han shot first\".",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "For its 20th anniversary in 1997, Star Wars and its two sequels were digitally remastered—with updated effects and re-edited scenes—and re-released to theaters as \"Special Editions\".",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hoedaack",
+      "start_ms": 3436970,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Governor Tarkin. I should have expected to find you holding Vader's leash.",
+        "cue_start_ms": 3436970,
+        "near": [
+          {
+            "text": "Go strap yourselves in. I'm gonna make the jump to light speed.",
+            "cue_start_ms": 3409700
+          },
+          {
+            "text": "We've entered the Alderaan system.",
+            "cue_start_ms": 3433640
+          },
+          {
+            "text": "I recognized your foul stench when I was brought on board.",
+            "cue_start_ms": 3441020
+          },
+          {
+            "text": "Charming to the last.",
+            "cue_start_ms": 3446320
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Tarkin began life in the second draft as Governor Hoedaack.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Lucas removed the Emperor and introduced Governor Hoedaack (later renamed Tarkin).",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "human-jabba",
+      "start_ms": 3169500,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "I've been waitin' for you.",
+        "cue_start_ms": 3169500,
+        "near": [
+          {
+            "text": "Solo, come out of there, Solo!",
+            "cue_start_ms": 3161740
+          },
+          {
+            "text": "Right here, Jabba.",
+            "cue_start_ms": 3166290
+          },
+          {
+            "text": "Have you now.",
+            "cue_start_ms": 3171460
+          },
+          {
+            "text": "You didn't think I was gonna run, did you?",
+            "cue_start_ms": 3174210
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Declan Mulholland played a human Jabba in this cut scene, which was put back into the film for its 1997 re-release.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "A scene between Han Solo and a human Jabba the Hutt (Declan Mulholland) was filmed but cut because camera problems left Lucas dissatisfied with the result.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "StarWars.com: Much to Learn You Still Have: 9 Things You Might Not Know About the Aliens of Star Wars: A New Hope (2017)",
+          "url": "https://www.starwars.com/news/much-to-learn-you-still-have-9-things-you-might-not-know-about-the-aliens-of-star-wars-a-new-hope",
+          "quote": "the scene featuring Jabba and Han -- restored in the 1997 Special Edition, but not included in the original theatrical cut",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hypertension",
+      "start_ms": 5800090,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Not a bad bit of rescuing, huh?",
+        "cue_start_ms": 5800090,
+        "near": [
+          {
+            "text": "I'm taking an awful risk, Vader.",
+            "cue_start_ms": 5795500
+          },
+          {
+            "text": "This had better work.",
+            "cue_start_ms": 5797960
+          },
+          {
+            "text": "You know, sometimes I amaze even myself.",
+            "cue_start_ms": 5802920
+          },
+          {
+            "text": "That doesn't sound too hard.",
+            "cue_start_ms": 5806090
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The pressure took a toll on Lucas, who was diagnosed with hypertension and exhaustion during production and told to cut his stress.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "At one point, the project became so demanding that Lucas was diagnosed with hypertension and exhaustion and was warned to reduce his stress level.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ilm-crunch",
+      "start_ms": 3869070,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "That's no moon.",
+        "cue_start_ms": 3869070,
+        "near": [
+          {
+            "text": "He's heading for that small moon.",
+            "cue_start_ms": 3863030
+          },
+          {
+            "text": "I can get him before he gets there. He's almost in range.",
+            "cue_start_ms": 3865030
+          },
+          {
+            "text": "- It's a space station. - It's too big to be a space station.",
+            "cue_start_ms": 3871330
+          },
+          {
+            "text": "I have a very bad feeling about this.",
+            "cue_start_ms": 3878000
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "ILM burned half its budget on four shots Lucas rejected, then had to finish a year's work in six months.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "The company had spent half its budget on four shots that Lucas deemed unacceptable. With hundreds of shots remaining, ILM was forced to finish a year's work in six months.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "indiana",
+      "start_ms": 2988400,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "This could really save my neck. Get back to the ship, get it ready.",
+        "cue_start_ms": 2988400,
+        "near": [
+          {
+            "text": "All right. We'll check it out.",
+            "cue_start_ms": 2970840
+          },
+          {
+            "text": "17,000. Those guys must really be desperate.",
+            "cue_start_ms": 2984860
+          },
+          {
+            "text": "- You'll have to sell your speeder. - That's okay.",
+            "cue_start_ms": 2992950
+          },
+          {
+            "text": "I'm never coming back to this planet again.",
+            "cue_start_ms": 2995070
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chewbacca as Han's co-pilot was inspired by Lucas's Alaskan Malamute, Indiana, who rode in his car's passenger seat.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Chewbacca became Han's co-pilot; this decision was inspired by Lucas' Alaskan Malamute dog, Indiana, who often sat in the passenger seat of his car while he was driving.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "interrogation",
+      "start_ms": 2476470,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Now, Your Highness, we will discuss the location of your hidden rebel base.",
+        "cue_start_ms": 2476470
+      },
+      "lang": "en",
+      "text": "Leia's interrogation happens off screen here. The 1981 NPR radio drama adaptation expanded it.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "A radio drama adaptation of Star Wars was broadcast on the American National Public Radio (NPR) network in 1981.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "It also included an expanded version of Vader's interrogation of Leia.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jedi-bendu",
+      "start_ms": 1972010,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "I was once a Jedi knight, the same as your father.",
+        "cue_start_ms": 1972010,
+        "near": [
+          {
+            "text": "Thought he should have stayed here and not gotten involved.",
+            "cue_start_ms": 1965750
+          },
+          {
+            "text": "- You fought in the Clone Wars? - Yes.",
+            "cue_start_ms": 1969590
+          },
+          {
+            "text": "I wish I'd known him.",
+            "cue_start_ms": 1978220
+          },
+          {
+            "text": "He was the best starpilot in the galaxy...",
+            "cue_start_ms": 1980060
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Jedi started out in Lucas's drafts as the \"Jedi-Bendu\", a dying order of galactic guardians, later shortened to Jedi.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "By May 1974, he had expanded the original treatment into a first draft, which established the Jedi-Bendu (later shortened to Jedi) as a moribund group of galactic guardians who had been decimated by their sinister enemies, the Sith.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "john-wayne",
+      "start_ms": 2663660,
+      "duration_ms": 6600,
+      "anchor": {
+        "text": "The Force can have a strong influence on the weak-minded.",
+        "cue_start_ms": 2663660,
+        "near": [
+          {
+            "text": "Go on, go on.",
+            "cue_start_ms": 2657030
+          },
+          {
+            "text": "I can't understand how we got by those troops. I thought we were dead.",
+            "cue_start_ms": 2660320
+          },
+          {
+            "text": "You really think we're gonna find a pilot here to take us to Alderaan?",
+            "cue_start_ms": 2671380
+          },
+          {
+            "text": "Most of the best freighter pilots are to be found here.",
+            "cue_start_ms": 2674420
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Garindan, the hooded Imperial spy in town, is voiced with modified archival recordings of John Wayne.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Modified archival audio recordings of John Wayne were used for the voice of Garindan, an Imperial spy.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jones-voice",
+      "start_ms": 365320,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Commander, tear this ship apart until you've found those plans!",
+        "cue_start_ms": 365320,
+        "near": [
+          {
+            "text": "This is a consular ship. We're on a diplomatic mission.",
+            "cue_start_ms": 353180
+          },
+          {
+            "text": "If this is a consular ship, where is the ambassador?",
+            "cue_start_ms": 357270
+          },
+          {
+            "text": "And bring me the passengers! I want them alive!",
+            "cue_start_ms": 368950
+          },
+          {
+            "text": "There's one. Set for stun.",
+            "cue_start_ms": 384380
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Vader's voice, James Earl Jones, recorded all his lines in one day and went uncredited, calling his work merely \"special effects\".",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Jones recorded all his lines for the film in a single day, and elected to go uncredited because he considered his performance merely \"special effects\".",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Roos successfully advocated for James Earl Jones to voice Vader",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "katz-huyck",
+      "start_ms": 2930470,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "10,000, all in advance.",
+        "cue_start_ms": 2930470,
+        "near": [
+          {
+            "text": "Well, that's the real trick, isn't it?",
+            "cue_start_ms": 2923880
+          },
+          {
+            "text": "And it's gonna cost you something extra.",
+            "cue_start_ms": 2926710
+          },
+          {
+            "text": "10,000?",
+            "cue_start_ms": 2933970
+          },
+          {
+            "text": "We could almost buy our own ship for that.",
+            "cue_start_ms": 2936560
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Han's wisecracks got help: Lucas's friends Gloria Katz and Willard Huyck punched up the dialogue on the final draft, especially Han's lines.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "For the fourth draft, Lucas' friends Gloria Katz and Willard Huyck helped revise the dialogue to make it wittier, particularly Han Solo's lines.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kids-film",
+      "start_ms": 4402110,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "I can't see a thing in this helmet.",
+        "cue_start_ms": 4402110
+      },
+      "lang": "en",
+      "text": "Much of the British crew thought they were making a children's film, and the actors sometimes didn't take it seriously.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Most of the British crew considered Star Wars a children's film, and the actors sometimes did not take the project seriously.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kill-obiwan",
+      "start_ms": 5576030,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Run, Luke, run.",
+        "cue_start_ms": 5576030,
+        "near": [
+          {
+            "text": "- Luke, it's too late! - Blast the door, kid!",
+            "cue_start_ms": 5563270
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Obi-Wan's death was a late change, made while filming in Tunisia to underline the Death Star's danger. Lucas said the character had little left to do after the duel.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "While in Tunisia, Lucas changed the script to kill off Obi-Wan during the fight with Vader. Lucas said he added the death of a main character to emphasize the danger of the Death Star; Obi-Wan was chosen because he served little narrative purpose after his duel with Vader.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "koo-stark",
+      "start_ms": 4567100,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "Aren't you a little short for a stormtrooper?",
+        "cue_start_ms": 4567100,
+        "near": [
+          {
+            "text": "Who is this? What's your operating number?",
+            "cue_start_ms": 4545000
+          },
+          {
+            "text": "Boring conversation anyway. Luke, we're gonna have company!",
+            "cue_start_ms": 4550000
+          },
+          {
+            "text": "Oh, the uniform.",
+            "cue_start_ms": 4571020
+          },
+          {
+            "text": "I'm Luke Skywalker. I'm here to rescue you.",
+            "cue_start_ms": 4573940
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Koo Stark was allegedly considered for Leia, but played Luke's friend Camie instead, a part cut from the film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Koo Stark was allegedly considered for Leia, but was instead cast as Luke's friend Camie Marstrap, a character that was eventually cut from the film.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "larry-cuba",
+      "start_ms": 5977970,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "The battle station is heavily shielded...",
+        "cue_start_ms": 5977970,
+        "near": [
+          {
+            "text": "The rebel base is on a moon on the far side.",
+            "cue_start_ms": 5964540
+          },
+          {
+            "text": "We are preparing to orbit the planet.",
+            "cue_start_ms": 5966960
+          },
+          {
+            "text": "and carries a firepower greater than half the starfleet.",
+            "cue_start_ms": 5980140
+          },
+          {
+            "text": "Its defenses are designed around a direct large-scale assault.",
+            "cue_start_ms": 5984310
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Death Star plans animation, by programmer Larry Cuba, is the only digital computer animation in the original film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "The animation of the Death Star plans shown at the base were created by the computer programmer Larry Cuba, using the GRASS programming language. It is the only digital computer animation utilized in the original version of Star Wars.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lighting-walls",
+      "start_ms": 4150480,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Plug in. He should be able to interpret the entire imperial network.",
+        "cue_start_ms": 4150480,
+        "near": [
+          {
+            "text": "Bring 'em on. I prefer a straight fight to sneakin' around.",
+            "cue_start_ms": 4145220
+          },
+          {
+            "text": "We've found the computer outlet, sir.",
+            "cue_start_ms": 4148600
+          },
+          {
+            "text": "He's found the controls to the power beam that's holding the ship here.",
+            "cue_start_ms": 4164700
+          },
+          {
+            "text": "He'll try to make the precise location appear on the monitor.",
+            "cue_start_ms": 4168290
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "These sets couldn't be lit the usual way, so Gilbert Taylor broke open walls, ceilings and floors to hide quartz lamps inside.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "According to Taylor, it was impossible to light the Elstree sets in the conventional way. He was forced to break open the walls, ceilings and floors, placing quartz lamps inside the openings he created.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "logan-explosion",
+      "start_ms": 7047920,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Great shot, kid! That was one in a million!",
+        "cue_start_ms": 7047920,
+        "near": [
+          {
+            "text": "You're all clear, kid. Now let's blow this thing and go home.",
+            "cue_start_ms": 7021730
+          },
+          {
+            "text": "Stand by.",
+            "cue_start_ms": 7031400
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Death Star blast was miniature bombs of black powder, gasoline, titanium chips and napalm, shot by Bruce Logan with a camera pointed upward.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "To simulate an explosion in outer space, Logan pointed a high-speed camera upward at a series of miniature bombs composed of black powder, gasoline, titanium chips and napalm.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "The explosion of the Death Star was created by the visual effects artist Bruce Logan and the pyrotechnics expert Joe Viskocil.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lso-score",
+      "start_ms": 7095800,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- We'll get to work on him right away. - You must repair him.",
+        "cue_start_ms": 7095800,
+        "near": [
+          {
+            "text": "Oh, no.",
+            "cue_start_ms": 7088330
+          },
+          {
+            "text": "Oh, my. R2, can you hear me?",
+            "cue_start_ms": 7089710
+          },
+          {
+            "text": "Say something. You can repair him, can't you?",
+            "cue_start_ms": 7092840
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "John Williams recorded the score with the London Symphony Orchestra over 12 days in March 1977. In 2005 the AFI named it the best film score of all time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Over a period of 12 days in March 1977, Williams and the London Symphony Orchestra recorded the Star Wars score.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "In 2005, the American Film Institute chose the Star Wars soundtrack as the best film score of all time.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "matmata",
+      "start_ms": 1182970,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Thank the maker. This oil bath is going to feel so good.",
+        "cue_start_ms": 1182970,
+        "near": [
+          {
+            "text": "Don't you forget this.",
+            "cue_start_ms": 1171960
+          },
+          {
+            "text": "Why I should stick my neck out for you is quite beyond my capacity.",
+            "cue_start_ms": 1173290
+          },
+          {
+            "text": "I've got such a bad case of dust contamination, I can barely move.",
+            "cue_start_ms": 1187720
+          },
+          {
+            "text": "It just isn't fair.",
+            "cue_start_ms": 1191400
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Luke's home scenes come from a real hotel: the Hotel Sidi Driss in Matmata.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "The scenes of Luke's Tatooine home were filmed at the Hotel Sidi Driss in Matmata.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mayhew-zoo",
+      "start_ms": 3616610,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Let him have it. It's not wise to upset a Wookiee.",
+        "cue_start_ms": 3616610,
+        "near": [
+          {
+            "text": "Now be careful, R2.",
+            "cue_start_ms": 3602560
+          },
+          {
+            "text": "He made a fair move. Screaming about it can't help you.",
+            "cue_start_ms": 3613940
+          },
+          {
+            "text": "But, sir, nobody worries about upsetting a droid.",
+            "cue_start_ms": 3618860
+          },
+          {
+            "text": "That's 'cause a droid don't pull people's arms out of their sockets when they lose.",
+            "cue_start_ms": 3621330
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Peter Mayhew, 7 feet 3, first auditioned for Vader. He based Chewbacca's mannerisms on gorillas and bears he watched at zoos.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Mayhew initially auditioned for Vader, but was quickly cast as Chewbacca when Lucas and Kurtz saw his 7-foot-3-inch (2.21 m) stature. Mayhew modeled his performance on the mannerisms of gorillas and bears he observed in public zoos.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mcquarrie-3po",
+      "start_ms": 1227060,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "And I am C-3PO, human-cyborg relations.",
+        "cue_start_ms": 1227060,
+        "near": [
+          {
+            "text": "Just Luke.",
+            "cue_start_ms": 1224930
+          },
+          {
+            "text": "And this is my counterpart, R2-D2.",
+            "cue_start_ms": 1230310
+          },
+          {
+            "text": "You got a lot of carbon scoring here. Looks like you boys have seen a lot of action.",
+            "cue_start_ms": 1235770
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Anthony Daniels went after the part after seeing Ralph McQuarrie's first painting, struck by how vulnerable the droid's face looked.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Anthony Daniels sought the role of C-3PO after he saw McQuarrie's first concept painting and was struck by the vulnerability in the droid's face.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "McQuarrie's first Star Wars painting, submitted the day after Lucas completed his second draft script, depicted C-3PO and R2-D2 lost on a desert planet.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mifune",
+      "start_ms": 1809850,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Hello there.",
+        "cue_start_ms": 1809850,
+        "near": [
+          {
+            "text": "Come here, my little friend. Don't be afraid.",
+            "cue_start_ms": 1813430
+          },
+          {
+            "text": "Don't worry. He'll be all right.",
+            "cue_start_ms": 1819440
+          },
+          {
+            "text": "Rest easy, son. You've had a busy day.",
+            "cue_start_ms": 1827360
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Japanese star Toshiro Mifune was considered for this role. His daughter said he turned down both Obi-Wan and Vader.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "In 2015, Mifune's daughter stated her father turned down the roles of Obi-Wan and Vader over concerns that poor special effects would cheapen the image of samurai.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "He also considered Japanese actor Toshiro Mifune, known for starring in many of Kurosawa's samurai films.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mingo",
+      "start_ms": 3137840,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Look at this. Ever since the XP-38 came out, they just aren't in demand.",
+        "cue_start_ms": 3137840,
+        "near": [
+          {
+            "text": "You watch your language.",
+            "cue_start_ms": 3130830
+          },
+          {
+            "text": "All right. Give it to me. I'll take it.",
+            "cue_start_ms": 3134460
+          },
+          {
+            "text": "It'll be enough.",
+            "cue_start_ms": 3141510
+          },
+          {
+            "text": "Solo, come out of there, Solo!",
+            "cue_start_ms": 3161740
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Spot the walrus-like alien called \"Mingo\" on set as Luke sells his speeder. Marvel's comic later used him as a stand-in for Jabba.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: Much to Learn You Still Have: 9 Things You Might Not Know About the Aliens of Star Wars: A New Hope (2017)",
+          "url": "https://www.starwars.com/news/much-to-learn-you-still-have-9-things-you-might-not-know-about-the-aliens-of-star-wars-a-new-hope",
+          "quote": "During shooting he was called \"Mingo,\" and you can see him super-briefly onscreen when Luke sells his speeder.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "StarWars.com: Much to Learn You Still Have: 9 Things You Might Not Know About the Aliens of Star Wars: A New Hope (2017)",
+          "url": "https://www.starwars.com/news/much-to-learn-you-still-have-9-things-you-might-not-know-about-the-aliens-of-star-wars-a-new-hope",
+          "quote": "A humanoid creature resembling a walrus (not to be confused with Walrus Man, Ponda Baba) that we had actually already seen in A New Hope.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "parsecs",
+      "start_ms": 2888470,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "It's the ship that made the Kessel run in less than 12 parsecs.",
+        "cue_start_ms": 2888470,
+        "near": [
+          {
+            "text": "Fast ship? You've never heard of the Millennium Falcon?",
+            "cue_start_ms": 2882880
+          },
+          {
+            "text": "I've outrun imperial starships.",
+            "cue_start_ms": 2893640
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "A parsec measures distance, not time, so Han's boast about the Kessel Run says nothing about how fast the Falcon is.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "CinemaBlend: 32 Major Movie Mistakes We're Still Thinking About Years Later",
+          "url": "https://www.cinemablend.com/movies/major-movie-mistakes-were-still-thinking-about-years-later",
+          "quote": "Unfortunately for Han, parsecs are a measure of distance, so it tells Obi-Wan nothing about how fast the Millennium Falcon is.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pg-rating",
+      "start_ms": 341460,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "The Death Star plans are not in the main computer.",
+        "cue_start_ms": 341460,
+        "near": [
+          {
+            "text": "We'll be sent to the Kessel spice mines or smashed into who knows what.",
+            "cue_start_ms": 322190
+          },
+          {
+            "text": "Wait a minute. Where are you going?",
+            "cue_start_ms": 326860
+          },
+          {
+            "text": "Where are those transmissions you intercepted?",
+            "cue_start_ms": 345170
+          },
+          {
+            "text": "What have you done with those plans?",
+            "cue_start_ms": 347300
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The ratings board was split between G and PG. Fox asked for the stricter PG after a five-year-old at a preview was upset by Vader choking this rebel captain.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "When Star Wars was submitted to the Motion Picture Association of America's rating board, the votes for the rating were evenly split between G and PG.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Lippincott supported Fox's position after witnessing a five-year-old at a preview screening become upset by a scene in which Darth Vader chokes a rebel captain.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prowse",
+      "start_ms": 496580,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "I have traced the rebel spies to her.",
+        "cue_start_ms": 496580,
+        "near": [
+          {
+            "text": "Holding her is dangerous.",
+            "cue_start_ms": 491360
+          },
+          {
+            "text": "If word of this gets out, it could generate sympathy for the rebellion in the senate.",
+            "cue_start_ms": 492950
+          },
+          {
+            "text": "Now she is my only link to finding their secret base.",
+            "cue_start_ms": 499040
+          },
+          {
+            "text": "She'll die before she'll tell you anything.",
+            "cue_start_ms": 501830
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Inside the suit is bodybuilder David Prowse. Offered Chewbacca, he chose Vader, but his West Country accent kept his voice out of the film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Bodybuilder David Prowse was originally offered the role of Chewbacca but turned it down in favor of playing Darth Vader, because he felt villains are more memorable than heroes. He assumed his voice would be used in the film, but Lucas felt Prowse's West Country English accent was inappropriate for Vader.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "robots-first",
+      "start_ms": 668540,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "A transport. I'm saved.",
+        "cue_start_ms": 668540,
+        "near": [
+          {
+            "text": "He tricked me into going this way...",
+            "cue_start_ms": 658860
+          },
+          {
+            "text": "but he'll do no better.",
+            "cue_start_ms": 661160
+          },
+          {
+            "text": "Over here!",
+            "cue_start_ms": 671380
+          },
+          {
+            "text": "Hey! Hey!",
+            "cue_start_ms": 673210
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Starting the film with two robots was deliberate. Lucas thought making the first thirty minutes mainly about robots was a \"bold idea\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Lucas also wanted to shift the narrative focus to C-3PO and R2-D2 at the beginning of the film. He felt that having the first thirty minutes of the film be mainly about robots was a \"bold idea\".",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rogue-one",
+      "start_ms": 518220,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "She must have hidden the plans in the escape pod.",
+        "cue_start_ms": 518220,
+        "near": [
+          {
+            "text": "and no transmissions were made.",
+            "cue_start_ms": 512380
+          },
+          {
+            "text": "An escape pod was jettisoned during the fighting, but no life-forms were aboard.",
+            "cue_start_ms": 513930
+          },
+          {
+            "text": "Send a detachment down to retrieve them. See to it personally, Commander.",
+            "cue_start_ms": 521310
+          },
+          {
+            "text": "There'll be no one to stop us this time.",
+            "cue_start_ms": 524980
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "How the rebels got these plans is the story of the 2016 film Rogue One, which ends exactly where this film begins.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "In 2016, Disney released the standalone film Rogue One, which depicts the successful rebel attempt to steal the Death Star plans. It serves as a direct prequel to Star Wars, ending where Star Wars begins.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rubber-armour",
+      "start_ms": 4792790,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "It's worse.",
+        "cue_start_ms": 4792790,
+        "near": [
+          {
+            "text": "It's not gonna take 'em long to figure out what happened to us.",
+            "cue_start_ms": 4783900
+          },
+          {
+            "text": "It could be worse.",
+            "cue_start_ms": 4786950
+          },
+          {
+            "text": "- There's something alive in here. - That's your imagination.",
+            "cue_start_ms": 4794160
+          },
+          {
+            "text": "Something just moved past my leg.",
+            "cue_start_ms": 4798170
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hamill's stormtrooper armour was rubber, so he had to strip and be blown dry whenever he got too wet: \"You'd get rashes in places you never thought possible.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: The Star Wars Episode IV Trash Compactor Scene Was Nastier In Real Life (2024)",
+          "url": "https://www.slashfilm.com/1668950/star-wars-episode-iv-trash-compactor-scene-nastier-real-life",
+          "quote": "\"Every time I got wet or, more specifically, too wet, I'd have to get out of this wet rubber outfit to get blown dry. [...] It was uncomfortable. You'd get rashes in places you never thought possible.\"",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "/Film: The Star Wars Episode IV Trash Compactor Scene Was Nastier In Real Life (2024)",
+          "url": "https://www.slashfilm.com/1668950/star-wars-episode-iv-trash-compactor-scene-nastier-real-life",
+          "quote": "Archived by Yahoo! in 2015, Mark Hamill was quoted in 1997 about how damp and horrible it was.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "saber-hum",
+      "start_ms": 2018930,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "- What is it? - Your father's lightsaber.",
+        "cue_start_ms": 2018930,
+        "near": [
+          {
+            "text": "Sir, if you'll not be needing me, I'll close down for a while.",
+            "cue_start_ms": 2011630
+          },
+          {
+            "text": "Sure. Go ahead.",
+            "cue_start_ms": 2014680
+          },
+          {
+            "text": "This is the weapon of a Jedi knight.",
+            "cue_start_ms": 2023100
+          },
+          {
+            "text": "Not as clumsy or random as a blaster.",
+            "cue_start_ms": 2025810
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The lightsaber hum is movie-projector motors mixed with interference from a TV set, found by accident by sound designer Ben Burtt.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Lightsaber sound effects were a combination of the hum of movie projector motors and interference caused by a television set on a shieldless microphone. Burtt discovered the interference sound accidentally",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Sound designer Ben Burtt created a library of sounds that Lucas referred to as an \"organic soundtrack\".",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sanjuro",
+      "start_ms": 4039700,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "Boy, it's lucky you have these compartments.",
+        "cue_start_ms": 4039700,
+        "near": [
+          {
+            "text": "Get me a scanning crew in here. I want every part of this ship checked.",
+            "cue_start_ms": 4016430
+          },
+          {
+            "text": "There's no one here.",
+            "cue_start_ms": 4028820
+          },
+          {
+            "text": "I use them for smuggling. I never thought I'd be smuggling myself in 'em.",
+            "cue_start_ms": 4041910
+          },
+          {
+            "text": "This is ridiculous.",
+            "cue_start_ms": 4045120
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hiding under the Falcon's floor may come from Kurosawa's Sanjuro, according to The Telegraph's Tim Robey.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Tim Robey of The Telegraph has suggested that the Mos Eisley cantina brawl was influenced by Kurosawa's Yojimbo (1961), and that the scene in which Luke and his friends hide under the floor of the Millennium Falcon was derived from that film's sequel, Sanjuro (1962).",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scuba",
+      "start_ms": 2291330,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Don't be too proud of this technological terror you've constructed.",
+        "cue_start_ms": 2291330,
+        "near": [
+          {
+            "text": "This station is now the ultimate power in the universe.",
+            "cue_start_ms": 2285200
+          },
+          {
+            "text": "I suggest we use it.",
+            "cue_start_ms": 2289580
+          },
+          {
+            "text": "The ability to destroy a planet is insignificant...",
+            "cue_start_ms": 2295670
+          },
+          {
+            "text": "next to the power of the Force.",
+            "cue_start_ms": 2299170
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That breathing sound is Ben Burtt, recorded through a scuba regulator.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "He achieved Vader's breathing noise by breathing through the mask of a scuba regulator.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Sound designer Ben Burtt created a library of sounds",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shepperton",
+      "start_ms": 6157650,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "All pilots to your stations.",
+        "cue_start_ms": 6157650,
+        "near": [
+          {
+            "text": "What are you looking at? I know what I'm doing.",
+            "cue_start_ms": 6150020
+          },
+          {
+            "text": "- What's wrong? - It's Han.",
+            "cue_start_ms": 6169040
+          },
+          {
+            "text": "I don't know. I really thought he'd change his mind.",
+            "cue_start_ms": 6171380
+          },
+          {
+            "text": "He's got to follow his own path. No one can choose it for him.",
+            "cue_start_ms": 6173960
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The rebel hangar was too big for Elstree. It was built at nearby Shepperton Studios, then home to Europe's largest sound stage.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "The rebel hangar was so massive it had to be built at nearby Shepperton Studios, which contained Europe's largest sound stage at the time.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "starkiller",
+      "start_ms": 2155900,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "You must learn the ways of the Force if you're to come with me to Alderaan.",
+        "cue_start_ms": 2155900,
+        "near": [
+          {
+            "text": "You must see this droid safely delivered to him on Alderaan.",
+            "cue_start_ms": 2131340
+          },
+          {
+            "text": "This is our most desperate hour.",
+            "cue_start_ms": 2135340
+          },
+          {
+            "text": "I'm not going to Alderaan.",
+            "cue_start_ms": 2161620
+          },
+          {
+            "text": "I've gotta get home. It's late. I'm in for it as it is.",
+            "cue_start_ms": 2163580
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "During production, Luke was still Luke Starkiller. Lucas changed the surname to Skywalker partway through filming.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "During production, Lucas changed Luke's surname from Starkiller to Skywalker, and changed the title back to The Star Wars, and then finally to Star Wars.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stormtrooper-head-bump",
+      "start_ms": 4937270,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "Where could he be?",
+        "cue_start_ms": 4937270,
+        "near": [
+          {
+            "text": "3PO! Come in, 3PO!",
+            "cue_start_ms": 4931390
+          },
+          {
+            "text": "Take over. See to him.",
+            "cue_start_ms": 4943520
+          },
+          {
+            "text": "They're madmen. They're heading for the prison level.",
+            "cue_start_ms": 4952110
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Watch the stormtroopers storming in here: one cracks his helmet on the door frame. Actor Laurie Goode said it happened on about the fourth take and he never expected it to be kept.",
+      "category": "revealing-mistake",
+      "sources": [
+        {
+          "name": "NZ Herald: The Stormtrooper who banged his head in Star Wars explains what happened",
+          "url": "https://www.nzherald.co.nz/entertainment/the-stormtrooper-who-banged-his-head-in-star-wars-explains-what-happened/CWPIT253ZBYSEFFGSCXGMKJISE/",
+          "quote": "On about the fourth take, as I shuffled along, I felt my stomach rumbling, and 'bang,' I hit my head!",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "CinemaBlend: 32 Major Movie Mistakes We're Still Thinking About Years Later",
+          "url": "https://www.cinemablend.com/movies/major-movie-mistakes-were-still-thinking-about-years-later",
+          "quote": "It's so funny that later versions of the movie added in a sound effect to draw attention to the mistake.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "stuka",
+      "start_ms": 5731060,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Got him. I got him!",
+        "cue_start_ms": 5731060,
+        "near": [
+          {
+            "text": "- We've lost the lateral controls. - Don't worry. She'll hold together.",
+            "cue_start_ms": 5701570
+          },
+          {
+            "text": "Hear me, baby? Hold together.",
+            "cue_start_ms": 5706910
+          },
+          {
+            "text": "Great, kid. Don't get cocky.",
+            "cue_start_ms": 5732730
+          },
+          {
+            "text": "There's still two more.",
+            "cue_start_ms": 5736320
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "When a sound engineer joined, two old airplane shots were still in the reels, so the space battle would suddenly cut to a German Stuka.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "\"When I was hired, there were still two airplane shots left in the reels. It was funny to be engrossed in this high-tech space battle and then suddenly cut to a German Stuka diving toward Poland during the Blitzkreig,\" recalls sound effects engineer Richard L. Anderson.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "taped-dogfights",
+      "start_ms": 6360110,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "Look at the size of that thing.",
+        "cue_start_ms": 6360110,
+        "near": [
+          {
+            "text": "We're passing through the magnetic field.",
+            "cue_start_ms": 6350680
+          },
+          {
+            "text": "Hold tight. Switch your deflectors on.",
+            "cue_start_ms": 6352760
+          },
+          {
+            "text": "Double front.",
+            "cue_start_ms": 6355640
+          },
+          {
+            "text": "Cut the chatter, Red Two. Accelerate to attack speed.",
+            "cue_start_ms": 6361980
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Lucas had taped many of these dogfight clips off television in late 1973, while he was still writing the film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "To inspire the visual effects team, Lucas spliced together clips of kinetic aerial dogfights from old war films; he had taped many of these clips from television in late 1973 whilst writing Star Wars.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ten-weeks",
+      "start_ms": 2738940,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "- Hey. We don't serve their kind here. - What?",
+        "cue_start_ms": 2738940,
+        "near": [
+          {
+            "text": "Your droids-- they'll have to wait outside. We don't want them here.",
+            "cue_start_ms": 2742530
+          },
+          {
+            "text": "Wait out by the speeder. We don't want any trouble.",
+            "cue_start_ms": 2745570
+          },
+          {
+            "text": "I heartily agree with you, sir.",
+            "cue_start_ms": 2748120
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The makeup crew had 10 weeks to make as many cantina aliens as they could, and still couldn't finish, so Rick Baker's team added more as inserts.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: 7 Things You Might Not Know About the Mos Eisley Cantina (2015)",
+          "url": "https://www.starwars.com/news/7-things-you-might-not-know-about-the-mos-eisley-cantina",
+          "quote": "Makeup effects artist Nick Maley told me in an interview that they had 10 weeks to make as many creatures as they could for the cantina scene. The crew in the shop worked late each day but still didn't have time to finish it all. Other effects guys such as Rick Baker had to make more creatures as inserts.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "the-voice",
+      "start_ms": 2628170,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "He can go about his business.",
+        "cue_start_ms": 2628170,
+        "near": [
+          {
+            "text": "- You can go about your business. - Move along.",
+            "cue_start_ms": 2630630
+          },
+          {
+            "text": "Move along. Move along.",
+            "cue_start_ms": 2633960
+          },
+          {
+            "text": "I can't abide those Jawas. Disgusting creatures.",
+            "cue_start_ms": 2652860
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jedi mind tricks have been compared to \"The Voice\", the Bene Gesserit's mind control in Frank Herbert's Dune.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Jedi mind tricks in Star Wars have been compared to \"The Voice\", a mind-controlling ability used by the Bene Gesserit in Herbert's novels.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Star Wars has been compared to Frank Herbert's Dune novel series.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "threepio-suit",
+      "start_ms": 564980,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "What a desolate place this is.",
+        "cue_start_ms": 564980,
+        "near": [
+          {
+            "text": "I really don't know how.",
+            "cue_start_ms": 545420
+          },
+          {
+            "text": "We seem to be made to suffer. It's our lot in life.",
+            "cue_start_ms": 548500
+          },
+          {
+            "text": "I've got to rest before I fall apart. My joints are almost frozen.",
+            "cue_start_ms": 554340
+          },
+          {
+            "text": "Where do you think you're going?",
+            "cue_start_ms": 571320
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The suit really hurt. Its left leg shattered and injured Daniels's foot, and he ended his first day covered in scratches.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "The left leg of Daniels' C-3PO costume shattered, injuring his foot. At the end of his first day of filming in March, Daniels was covered in scars and scratches from the costume; this was the first and only time he wore the costume for an entire day.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "threepio-voice",
+      "start_ms": 297380,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "R2-D2, where are you?",
+        "cue_start_ms": 297380,
+        "near": [
+          {
+            "text": "At last. Where have you been?",
+            "cue_start_ms": 316440
+          },
+          {
+            "text": "They're heading in this direction. What are we going to do?",
+            "cue_start_ms": 318980
+          },
+          {
+            "text": "We'll be sent to the Kessel spice mines or smashed into who knows what.",
+            "cue_start_ms": 322190
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Anthony Daniels was hired only for C-3PO's body. Lucas wanted a used-car-salesman voice, tried about two dozen Americans, then kept Daniels.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Daniels was initially cast only for C-3PO's physical performance, as Lucas envisioned the droid speaking like an American \"used-car dealer\" rather than a \"prissy English butler\". Lucas auditioned around two dozen American actors during post-production, but none of their voices fit with Daniels' body language",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tikal",
+      "start_ms": 5930260,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "You're safe. When we heard about Alderaan, we feared the worst.",
+        "cue_start_ms": 5930260,
+        "near": [
+          {
+            "text": "We have no time for sorrows, Commander.",
+            "cue_start_ms": 5933550
+          },
+          {
+            "text": "You must use the information in this R2 unit to help plan the attack.",
+            "cue_start_ms": 5935560
+          },
+          {
+            "text": "It's our only hope.",
+            "cue_start_ms": 5938640
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The rebel base was shot among the Mayan temples of Tikal, Guatemala, after Lucas spotted the site on a travel agency poster.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "While visiting an English travel agency, Lucas saw a poster depicting Tikal, Guatemala, and decided to use the location for the moon Yavin 4. The scenes of the rebel base on Yavin were filmed in the local Mayan temples.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tozeur",
+      "start_ms": 2352720,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "It looks like the Sandpeople did this. There's gaffi sticks, Bantha tracks.",
+        "cue_start_ms": 2352720,
+        "near": [
+          {
+            "text": "by the time this station is operational.",
+            "cue_start_ms": 2338830
+          },
+          {
+            "text": "We will then crush the rebellion with one swift stroke.",
+            "cue_start_ms": 2341590
+          },
+          {
+            "text": "I've just never heard of them hitting anything this big before.",
+            "cue_start_ms": 2356390
+          },
+          {
+            "text": "They didn't, but we are meant to think they did.",
+            "cue_start_ms": 2358810
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Beyond the natural landscapes, a construction crew spent eight weeks in nearby Tozeur building extra Tatooine locations.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Meanwhile, a construction crew in nearby Tozeur spent eight weeks creating additional Tatooine locations.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "twin-sunset",
+      "start_ms": 1530030,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "That's what I'm afraid of.",
+        "cue_start_ms": 1530030,
+        "near": [
+          {
+            "text": "It means so much to him.",
+            "cue_start_ms": 1518470
+          },
+          {
+            "text": "I'll make it up to him next year. I promise.",
+            "cue_start_ms": 1521180
+          },
+          {
+            "text": "Luke's just not a farmer, Owen. He has too much of his father in him.",
+            "cue_start_ms": 1525310
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The famous twin sunset wasn't caught on day one. The weather didn't cooperate, and the scene was only completed a week later.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: On This Day: Star Wars: A New Hope Began Filming 50 Years Ago (2026)",
+          "url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+          "quote": "Ultimately, none of the March 22 sunset takes were used in the film. According to J.W. Rinzler in his seminal book, The Making of Star Wars, the weather was uncooperative. Scene 29 wasn't completed until a week later.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "union-rules",
+      "start_ms": 4287910,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "- But they're gonna kill her. - Better her than me.",
+        "cue_start_ms": 4287910,
+        "near": [
+          {
+            "text": "- I'm not going anywhere. - They're gonna execute her.",
+            "cue_start_ms": 4278520
+          },
+          {
+            "text": "You said you didn't want to just wait to be captured. Now you want to stay?",
+            "cue_start_ms": 4281070
+          },
+          {
+            "text": "Marching into the detention area is not what I had in mind.",
+            "cue_start_ms": 4284740
+          },
+          {
+            "text": "She's rich.",
+            "cue_start_ms": 4298460
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "British union rules ended filming at 5:30 pm. Lucas could ask for 15 more minutes mid-shot, but the crew usually voted him down.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "British union rules required that filming finish by 5:30 pm, unless Lucas was in the middle of a shot, in which case the crew could vote on whether to continue an extra 15 minutes. Lucas' request to continue was usually voted down.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "used-future",
+      "start_ms": 1203620,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "I don't think so, sir.",
+        "cue_start_ms": 1203620,
+        "near": [
+          {
+            "text": "No, not unless you can alter time, speed up the harvest...",
+            "cue_start_ms": 1198570
+          },
+          {
+            "text": "or teleport me off this rock.",
+            "cue_start_ms": 1201860
+          },
+          {
+            "text": "I'm only a droid and not very knowledgeable about such things.",
+            "cue_start_ms": 1205280
+          },
+          {
+            "text": "Not on this planet, anyway.",
+            "cue_start_ms": 1208410
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Notice how worn everything looks. Lucas wanted things \"real and used\", with Tatooine and the rebels aged and dirty next to the Empire's sleek designs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "In this \"used future\" aesthetic, all devices, ships, and buildings related to Tatooine and the rebels look aged and dirty, and the rebel ships look cobbled together in contrast to the Empire's sleeker designs.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Christian remembers that Lucas did not want anything in Star Wars to stand out, and wanted everything to look \"real and used\".",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vader-mask",
+      "start_ms": 2055340,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "A young Jedi named Darth Vader...",
+        "cue_start_ms": 2055340,
+        "near": [
+          {
+            "text": "before the Empire.",
+            "cue_start_ms": 2046210
+          },
+          {
+            "text": "How did my father die?",
+            "cue_start_ms": 2050920
+          },
+          {
+            "text": "who was a pupil of mine until he turned to evil...",
+            "cue_start_ms": 2057970
+          },
+          {
+            "text": "helped the Empire hunt down and destroy the Jedi knights.",
+            "cue_start_ms": 2061310
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Vader's mask began in a Ralph McQuarrie painting where he briefly wore a breathing mask in space. Lucas loved it and kept it on him for the whole film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "McQuarrie also depicted a scene from the second draft where Vader briefly wears a breathing mask while exposed to the vacuum of space; Lucas was enthused by the image, and by the fourth draft, Vader wore his mask throughout the entirety of the film.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wedge-credit",
+      "start_ms": 6339080,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "- Red Two standing by. - Red 11 standing by.",
+        "cue_start_ms": 6339080,
+        "near": [
+          {
+            "text": "- Red Seven standing by. - Red Three standing by.",
+            "cue_start_ms": 6333910
+          },
+          {
+            "text": "- Red Six standing by. - Red Nine standing by.",
+            "cue_start_ms": 6336250
+          },
+          {
+            "text": "Red Five standing by.",
+            "cue_start_ms": 6341210
+          },
+          {
+            "text": "Lock S-foils in attack position.",
+            "cue_start_ms": 6344510
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Red Two is Wedge, played by Denis Lawson, though the credits spell him \"Dennis\". Red Leader's Drewe Henley was credited as \"Hemley\".",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Wars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389184660",
+          "quote": "Rebel pilots are played by Drewe Henley (Red Leader, mistakenly credited as Drewe Hemley), Denis Lawson (Red Two/Wedge, credited as Dennis Lawson)",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wet-wookiee",
+      "start_ms": 4893140,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "I got a bad feeling about this.",
+        "cue_start_ms": 4893140,
+        "near": [
+          {
+            "text": "- What happened? - I don't know.",
+            "cue_start_ms": 4882210
+          },
+          {
+            "text": "It just let go of me and disappeared.",
+            "cue_start_ms": 4884300
+          },
+          {
+            "text": "- The walls are moving! - Try and brace it with something.",
+            "cue_start_ms": 4901270
+          },
+          {
+            "text": "Help me.",
+            "cue_start_ms": 4913410
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Peter Mayhew had it worst: the waist-deep water was dirty, and his fur soaked up the smell for the rest of the shoot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: The Star Wars Episode IV Trash Compactor Scene Was Nastier In Real Life (2024)",
+          "url": "https://www.slashfilm.com/1668950/star-wars-episode-iv-trash-compactor-scene-nastier-real-life",
+          "quote": "Peter Mayhew reportedly had the most difficult time getting in the water, as his costume was thick and furry and wouldn't dry easily. Additionally, the odor of the water soaked into the fur, and it smelled bad for the remainder of the shoot.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ww2-footage",
+      "start_ms": 5659360,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "You in, kid? Okay, stay sharp.",
+        "cue_start_ms": 5659360,
+        "near": [
+          {
+            "text": "I can't believe he's gone.",
+            "cue_start_ms": 5632130
+          },
+          {
+            "text": "There wasn't anything you could have done.",
+            "cue_start_ms": 5637720
+          },
+          {
+            "text": "Come on, buddy. We're not out of this yet.",
+            "cue_start_ms": 5640340
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "To plan this fight, Lucas cut together World War II dogfight footage and hand-colored the black-and-white frames to mark rebel or Imperial fighters.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: 'Star Wars': Unsung Heroes Finally Share Their Stories (2017)",
+          "url": "https://www.hollywoodreporter.com/heat-vision/star-wars-unsung-heroes-finally-share-stories-1005330",
+          "quote": "There was no way to properly storyboard the film's signature battle, so Lucas spliced together aerial warfare footage from World War II movies. Because these films were in black and white, he manually colored in the cells to denote whether it was a Rebel pilot or Imperial fighter.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "yogurt-blood",
+      "start_ms": 2844340,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "I'm all right.",
+        "cue_start_ms": 2844340,
+        "near": [
+          {
+            "text": "Come, let me get you something.",
+            "cue_start_ms": 2815520
+          },
+          {
+            "text": "Chewbacca here is first mate on a ship that might suit us.",
+            "cue_start_ms": 2847630
+          },
+          {
+            "text": "I don't like the look of this.",
+            "cue_start_ms": 2856640
+          },
+          {
+            "text": "Han Solo. I'm captain of the Millennium Falcon.",
+            "cue_start_ms": 2873490
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The blood on the severed arm is raspberry yogurt and red paint. The arm was rigged to twitch on the floor, but producer Gary Kurtz vetoed it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: 7 Things You Might Not Know About the Mos Eisley Cantina (2015)",
+          "url": "https://www.starwars.com/news/7-things-you-might-not-know-about-the-mos-eisley-cantina",
+          "quote": "It was made from raspberry yogurt and red tempera paint. Lorne Peterson rigged the arm so it would twitch on the floor, but Gary Kurtz nixed that idea.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "format": "factrack/0.2",
+  "title": "South Park: Le Petit Tourette",
+  "ids": {
+    "imdb": "tt0121955"
+  },
+  "episode": {
+    "season": 11,
+    "episode": 8
+  },
+  "reference": {
+    "runtime_ms": 1303908,
+    "release": "South Park S11E08 DVDRip-FoV"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "title-meaning",
+      "start_ms": 68937,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "He can't control what he says. - Oh...",
+        "cue_start_ms": 68937,
+        "near": [
+          {
+            "text": "Ma'am, is that your son over there?",
+            "cue_start_ms": 60697
+          },
+          {
+            "text": "Shit! Dumb shit!",
+            "cue_start_ms": 72147
+          },
+          {
+            "text": "All right, Thomas. Maybe we should go?",
+            "cue_start_ms": 74395
+          },
+          {
+            "text": "All right Mom. Bitch! Ass, bitch!",
+            "cue_start_ms": 76424
+          }
+        ]
+      },
+      "text": "The French title means \"The Little Tourette\". It plays on Le Petit Soldat, Jean-Luc Godard's 1963 film.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Le Petit Tourette",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386063181",
+          "quote": "\"Le Petit Tourette\" (French pronunciation: [lə pə.ti tuʁɛt]; meaning \"The Little Tourette\")",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: Le Petit Tourette",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386063181",
+          "quote": "The episode's title is a play on the title of Jean-Luc Godard's 1963 film Le Petit Soldat.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bank-episode",
+      "start_ms": 802301,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "We are here today to congratulate a brave little boy.",
+        "cue_start_ms": 802301,
+        "near": [
+          {
+            "text": "What did you say? - Nothing...",
+            "cue_start_ms": 788231
+          },
+          {
+            "text": "You aren't gonna get away with this, you stupid asshole!",
+            "cue_start_ms": 791694
+          },
+          {
+            "text": "That was weird.",
+            "cue_start_ms": 796473
+          },
+          {
+            "text": "Tonight, Eric Cartman will go on television",
+            "cue_start_ms": 806211
+          }
+        ]
+      },
+      "text": "This wasn't planned as a premiere: it was a \"bank\" episode, made mostly in advance so the team could take a few days off later.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Le Petit Tourette",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386063181",
+          "quote": "It was not designed as the season premiere, but rather as a \"bank\" episode, produced mostly prior to the run to allow the team a few days off later on in it.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

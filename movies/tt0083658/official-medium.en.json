@@ -1,0 +1,670 @@
+{
+  "format": "factrack/0.2",
+  "title": "Blade Runner",
+  "ids": {
+    "imdb": "tt0083658"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6735150,
+    "edition": "Final Cut",
+    "release": "Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng"
+  },
+  "editions": [
+    {
+      "edition": "Theatrical Cut",
+      "runtime_ms": 6751434,
+      "map": [
+        [
+          0,
+          428761,
+          958
+        ],
+        [
+          428761,
+          472659,
+          924
+        ],
+        [
+          472659,
+          2534226,
+          25703
+        ],
+        [
+          2545394,
+          2859739,
+          14535
+        ],
+        [
+          2876579,
+          2924800,
+          -2305
+        ],
+        [
+          2950216,
+          5519937,
+          -27721
+        ],
+        [
+          5532859,
+          6008396,
+          -40643
+        ],
+        [
+          6013540,
+          6223285,
+          -45787
+        ],
+        [
+          6223285,
+          6737150,
+          -35033
+        ]
+      ]
+    },
+    {
+      "edition": "Director's Cut",
+      "runtime_ms": 6737580,
+      "map": [
+        [
+          0,
+          472659,
+          13676
+        ],
+        [
+          472659,
+          2584234,
+          39323
+        ],
+        [
+          2592424,
+          2859816,
+          31133
+        ],
+        [
+          2876502,
+          2924800,
+          14447
+        ],
+        [
+          2948364,
+          6013262,
+          -9117
+        ],
+        [
+          6013262,
+          6223285,
+          -9374
+        ],
+        [
+          6223285,
+          6737150,
+          2422
+        ]
+      ]
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "hades",
+      "start_ms": 272856,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Next subject: Kowalski, Leon.",
+        "cue_start_ms": 272856,
+        "near": [
+          {
+            "text": "Engineer, waste disposal.",
+            "cue_start_ms": 276026
+          },
+          {
+            "text": "File section: New employee, six days.",
+            "cue_start_ms": 278194
+          },
+          {
+            "text": "Calling Mr. Webber ...",
+            "cue_start_ms": 282282
+          }
+        ]
+      },
+      "text": "The script calls the opening skyline 'Hades.' The director says he drew on the steel mills and chemical plant he walked past as an art student in Hartlepool.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "BFI: Blade Runner: anatomy of a classic",
+          "url": "https://www.bfi.org.uk/features/blade-runner-anatomy-classic",
+          "quote": "In the script, the location of the opening aerial panorama is listed as “Hades”, hinting that the lost souls in this story may already be dead and stranded in purgatory.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wired: Q&A: Ridley Scott Has Finally Created the Blade Runner He Always Imagined (2007)",
+          "url": "https://www.wired.com/2007/09/ff-bladerunner/",
+          "quote": "I went to art school in west Hartlepool in the north of England, alongside the Durham steel mills and the Imperial Chemical Industries plant.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "theatrical-vo",
+      "start_ms": 657323,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Now on glide path. Mark course.",
+        "cue_start_ms": 657323,
+        "near": [
+          {
+            "text": "Final descent.",
+            "cue_start_ms": 655030
+          },
+          {
+            "text": "Over the landing threshold.",
+            "cue_start_ms": 660452
+          },
+          {
+            "text": "Hiya, Deck.",
+            "cue_start_ms": 681181
+          }
+        ]
+      },
+      "text": "Only in the 1982 theatrical versions does Deckard narrate the story. Ford objected strongly to being brought back by the backers to record the voice-over.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Versions of Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388275948",
+          "quote": "The 1982 American theatrical released by the studio included the \"happy ending\" as well as the addition of Harrison Ford's voiceover.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "TCM: Blade Runner (1982)",
+          "url": "https://www.tcm.com/articles/afi-top-100/021386/blade-runner-1982",
+          "quote": "Scott had no control over this, and Harrison Ford, who plays Deckard, strongly objected to being called back by the film’s backers to record the narration.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tyrell-office",
+      "start_ms": 1097472,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Mr. Deckard, Dr. Eldon Tyrell.",
+        "cue_start_ms": 1097472,
+        "near": [
+          {
+            "text": "Fluctuation of the pupil.",
+            "cue_start_ms": 1085669
+          },
+          {
+            "text": "Involuntary dilation of the iris.",
+            "cue_start_ms": 1089881
+          },
+          {
+            "text": "We call it Voight-Kampff for short.",
+            "cue_start_ms": 1094344
+          },
+          {
+            "text": "Demonstrate it.",
+            "cue_start_ms": 1100517
+          }
+        ]
+      },
+      "text": "Tyrell's office was a set about 60 by 30 feet. The sunrise in the windows is a front-projected still of Doug Trumbull's model city.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Blade Runner: Cronenweth's Photography (1982)",
+          "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+          "quote": "It was very large — approximately 60 feet long by 30 feet wide-with three huge windows along one side and structural ceiling supports rising from a shiny black marble floor.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Blade Runner: Cronenweth's Photography (1982)",
+          "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+          "quote": "Outside the windows, we had a front-projection screen upon which was projected an 8″ by 10″ plate of the futuristic city at sunrise that [visual effects supervisor] Doug Trumbull created.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blake",
+      "start_ms": 1646771,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Fiery the angels fell.",
+        "cue_start_ms": 1646771,
+        "near": [
+          {
+            "text": "Deep thunder rolled around their shores.",
+            "cue_start_ms": 1650275
+          },
+          {
+            "text": "Burning with the fires of Orc.",
+            "cue_start_ms": 1653862
+          },
+          {
+            "text": "You not come here! Illegal!",
+            "cue_start_ms": 1660076
+          }
+        ]
+      },
+      "text": "Batty's first words here are a deliberate misquote of William Blake, casting him as the fallen angel of Milton's Paradise Lost.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "BFI: Blade Runner: anatomy of a classic",
+          "url": "https://www.bfi.org.uk/features/blade-runner-anatomy-classic",
+          "quote": "The film first presents Batty (Rutger Hauer) as a Luciferian fallen angel straight out of Milton’s Paradise Lost, drawing the parallel himself by mischievously misquoting William Blake",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "unicorn",
+      "start_ms": 2056931,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "I'll get you a drink.",
+        "cue_start_ms": 2056931,
+        "near": [
+          {
+            "text": "No, really. I'm sorry.",
+            "cue_start_ms": 2035326
+          },
+          {
+            "text": "I'll get a glass.",
+            "cue_start_ms": 2059309
+          }
+        ]
+      },
+      "text": "Only in the Director's Cut and Final Cut: the unicorn daydream at the piano. It was shot for this film by Brian Tufano's second unit, not lifted from Scott's Legend.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389554438",
+          "quote": "It is often falsely claimed that the unicorn sequence was an outtake from Ridley Scott's follow-up film Legend which also features unicorns, but it was in fact shot for Blade Runner as \"additional photography\" by second unit cinematographer Brian Tufano.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389554438",
+          "quote": "Ridley Scott's Director's Cut (1992, 116 minutes) had significant changes from the theatrical version including the removal of Deckard's voice-over, the re-insertion of a sequence in which Deckard dreams of a unicorn",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mead-60",
+      "start_ms": 2396604,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "No housing shortage around here.",
+        "cue_start_ms": 2396604,
+        "near": [
+          {
+            "text": "Do you live in this building all by yourself?",
+            "cue_start_ms": 2390473
+          },
+          {
+            "text": "Yeah, I live here pretty much alone right now.",
+            "cue_start_ms": 2392684
+          },
+          {
+            "text": "Plenty of room for everybody.",
+            "cue_start_ms": 2401151
+          },
+          {
+            "text": "Watch out for the water.",
+            "cue_start_ms": 2412787
+          }
+        ]
+      },
+      "text": "In the designers' back story for the city, respectable people live no lower than 60 floors up, and street level is just an access corridor.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Discussing the Set Design of Blade Runner (1982)",
+          "url": "https://theasc.com/article/blade-runner-set-design/",
+          "quote": "Then you start to build an entire elevated network of connections because decent people don’t live below 60 stories above the ground. So the street level becomes an access corridor and really nothing more.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "neon",
+      "start_ms": 2920837,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Down in Fourth Sector, Chinatown.",
+        "cue_start_ms": 2920837,
+        "near": [
+          {
+            "text": "How many?",
+            "cue_start_ms": 2915290
+          },
+          {
+            "text": "- Very few. - How few?",
+            "cue_start_ms": 2916666
+          },
+          {
+            "text": "- Look, my friend -- - Taffey Lewis'.",
+            "cue_start_ms": 2919002
+          }
+        ]
+      },
+      "text": "The street's glow comes from dozens of neon signs, some rented from the set of One From The Heart. At one point a seven-man crew did nothing but tend them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Blade Runner: Cronenweth's Photography (1982)",
+          "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+          "quote": "The character and consequently the lighting of the New York Street was achieved through the use of dozens of neon signs. We rented a number of them from One From The Heart.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Blade Runner: Cronenweth's Photography (1982)",
+          "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+          "quote": "At one point we had a seven-man crew doing nothing but overseeing the neon signs.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kibbee",
+      "start_ms": 3576326,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Move on. Move on.",
+        "cue_start_ms": 3576326,
+        "near": [
+          {
+            "text": "A minute.",
+            "cue_start_ms": 3590715
+          },
+          {
+            "text": "Yeah, what do you want?",
+            "cue_start_ms": 3594469
+          }
+        ]
+      },
+      "text": "Only in the theatrical versions: the narration lines were written by an uncredited Roland Kibbee. Earlier tries by Fancher, Peoples and Darryl Ponicsan were rejected.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389554438",
+          "quote": "The narration monologs were written by an uncredited Roland Kibbee. Previous rejected iterations were written by Hampton Fancher, David Peoples and Darryl Ponicsan.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scott-file",
+      "start_ms": 4047297,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "did you ever take that test yourself?",
+        "cue_start_ms": 4047297,
+        "near": [
+          {
+            "text": "didn't look at them.",
+            "cue_start_ms": 4039622
+          },
+          {
+            "text": "You know, that Voight-Kampff test of yours ...",
+            "cue_start_ms": 4043793
+          }
+        ]
+      },
+      "text": "Scott reads Gaff's parting origami unicorn as a message to Deckard, who never told anyone his unicorn dream: 'I've read your file.'",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wired: Q&A: Ridley Scott Has Finally Created the Blade Runner He Always Imagined (2007)",
+          "url": "https://www.wired.com/2007/09/ff-bladerunner/",
+          "quote": "Now, the unicorn in Deckard's daydream tells me that Deckard wouldn't normally talk about such a thing to anyone. If Gaff knew about that, it's Gaff's message to say, \"I've read your file, mate.\"",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wired: Q&A: Ridley Scott Has Finally Created the Blade Runner He Always Imagined (2007)",
+          "url": "https://www.wired.com/2007/09/ff-bladerunner/",
+          "quote": "Gaff, at the very end, leaves an origami, which is a piece of silver paper you might find in a cigarette packet, and it's a unicorn.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chess",
+      "start_ms": 4729562,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "I've only beaten him once in chess. He's a genius.",
+        "cue_start_ms": 4729562,
+        "near": [
+          {
+            "text": "- Is he good? - Who?",
+            "cue_start_ms": 4722806
+          },
+          {
+            "text": "- Your opponent. - Oh, Dr. Tyrell?",
+            "cue_start_ms": 4726226
+          },
+          {
+            "text": "He designed you.",
+            "cue_start_ms": 4735318
+          },
+          {
+            "text": "Maybe he could help.",
+            "cue_start_ms": 4738738
+          }
+        ]
+      },
+      "text": "Fans say the chess game between Sebastian and Tyrell follows the 'Immortal Game' of 1851. Scott said any likeness was a coincidence.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389554438",
+          "quote": "Although Scott said any similarity was merely coincidental, fans claimed that the chess game between Sebastian and Tyrell was based on the Immortal Game of 1851.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bradbury",
+      "start_ms": 5255255,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Address: Bradbury Apartments, Ninth Sector, NF46751.",
+        "cue_start_ms": 5255255,
+        "near": [
+          {
+            "text": "Body identified with Tyrell is a 25-year-old male Caucasian.",
+            "cue_start_ms": 5247664
+          },
+          {
+            "text": "Name: Sebastian, J.F. Sebastian.",
+            "cue_start_ms": 5252335
+          },
+          {
+            "text": "I want you to go down there and --",
+            "cue_start_ms": 5260593
+          },
+          {
+            "text": "This sector's closed to ground traffic. What're you doing here?",
+            "cue_start_ms": 5265849
+          }
+        ]
+      },
+      "text": "Sebastian's home is the real Bradbury Building, designed by George Wyman in 1893. It also hosts the film's final showdown.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "American Cinematographer: Blade Runner: Cronenweth's Photography (1982)",
+          "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+          "quote": "The Bradbury Building, designed by George Wyman in 1893, is used for the final showdown, as well as for a scene in which Sebastian takes Pris to his apartment.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "san-diego",
+      "start_ms": 5796087,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "I'm right here' but you've gotta shoot straight.",
+        "cue_start_ms": 5796087,
+        "near": [
+          {
+            "text": "This is for Zhora.",
+            "cue_start_ms": 5782157
+          },
+          {
+            "text": "This is for Pris.",
+            "cue_start_ms": 5785577
+          },
+          {
+            "text": "Straight doesn't seem to be good enough!",
+            "cue_start_ms": 5800550
+          },
+          {
+            "text": "Now it's my turn.",
+            "cue_start_ms": 5803178
+          }
+        ]
+      },
+      "text": "Only in a 1982 sneak preview in San Diego, shown once: a shot of Deckard reloading his gun after Batty breaks his fingers. No later version has it.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Versions of Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388275948",
+          "quote": "The scenes were not part of the Final Cut version (2007) and include a scene introducing Batty in a VidPhon booth, a shot of Deckard reloading his gun after Batty broke his fingers and a scene where Deckard and Rachael ride into the sunset.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Versions of Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388275948",
+          "quote": "A San Diego sneak preview shown only once in May 1982.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rooftop-set",
+      "start_ms": 6116533,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "That was irrational of you.",
+        "cue_start_ms": 6116533,
+        "near": [
+          {
+            "text": "That hurt.",
+            "cue_start_ms": 6111194
+          },
+          {
+            "text": "Not to mention ...",
+            "cue_start_ms": 6120745
+          },
+          {
+            "text": "Where are you going?",
+            "cue_start_ms": 6128920
+          }
+        ]
+      },
+      "text": "The rooftops were planned for real downtown buildings but built on Warner's backlot instead, as movable units about 30 feet tall.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Blade Runner: Cronenweth's Photography (1982)",
+          "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+          "quote": "We decided to film the sequence on Warner’s backlot. This required building a couple of movable rooftop units approximately 30 feet high.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Blade Runner: Cronenweth's Photography (1982)",
+          "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+          "quote": "“The rooftop sequence at the end of the picture was originally planned to be photographed on real rooftops in downtown Los Angeles,” says Cronenweth.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "endings",
+      "start_ms": 6668209,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "Do you love me?",
+        "cue_start_ms": 6668209,
+        "near": [
+          {
+            "text": "I love you.",
+            "cue_start_ms": 6671129
+          },
+          {
+            "text": "Do you trust me?",
+            "cue_start_ms": 6673757
+          },
+          {
+            "text": "I trust you.",
+            "cue_start_ms": 6676843
+          }
+        ]
+      },
+      "text": "Only in the original theatrical versions do Deckard and Rachael drive off into sunlit country, over aerial shots by Stanley Kubrick. Later cuts end as the lift doors close.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389554438",
+          "quote": "The extended end scene in the original theatrical release shows Rachael and Deckard traveling into daylight with pastoral aerial shots filmed by director Stanley Kubrick.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Versions of Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388275948",
+          "quote": "In this version the film ends when the elevator doors close as Deckard and Rachael leave.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

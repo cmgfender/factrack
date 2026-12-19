@@ -1,0 +1,260 @@
+{
+  "format": "factrack/0.2",
+  "title": "From Russia with Love",
+  "ids": {
+    "imdb": "tt0057076"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6900000,
+    "release": "From.Russia.With.Love.1963.1080p.BluRay.x265-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "spassky",
+      "start_ms": 380000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My congratulations, sir. A brilliant coup.",
+        "cue_start_ms": 467744,
+        "near": [
+          {
+            "text": "Siamese fighting fish. Fascinating creatures.",
+            "cue_start_ms": 494518
+          }
+        ]
+      },
+      "text": "Kronsteen's winning game is real: a replay of Boris Spassky beating David Bronstein in 1960.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Kronsteen wins the game with a reenactment of Boris Spassky's victory over David Bronstein in 1960.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cipher-clerk",
+      "start_ms": 1210601,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "But not a Russian cipher clerk with a file photo of a British agent!",
+        "cue_start_ms": 1210601,
+        "near": [
+          {
+            "text": "Of course, girls do fall in love with pictures of film stars.",
+            "cue_start_ms": 1206013
+          }
+        ]
+      },
+      "text": "The novel came out of real Cold War jitters: the Berlin spy tunnel had been exposed by the Soviets in April 1956.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (novel)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385182652",
+          "quote": "A joint British and American operation to tap into landline communication of the Soviet Army headquarters in Berlin using a tunnel into the Soviet-occupied zone had been publicly uncovered by the Soviets in April 1956.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cistern-justinian",
+      "start_ms": 2088041,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Emperor Constantine built it as a reservoir... 1,600 years ago.",
+        "cue_start_ms": 2088041,
+        "near": [
+          {
+            "text": "Quite a place you've got here.",
+            "cue_start_ms": 2085872
+          }
+        ]
+      },
+      "text": "Kerim's history is off. The Basilica Cistern was built in the 6th century under Emperor Justinian I, not Constantine.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Basilica Cistern",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1365846547",
+          "quote": "was built in the 6th century during the reign of Byzantine emperor Justinian I",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Basilica Cistern",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1365846547",
+          "quote": "The Basilica Cistern, or Cisterna Basilica",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "call-me-bwana",
+      "start_ms": 3030583,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "She has a lovely mouth, that Anita.",
+        "cue_start_ms": 3030583,
+        "near": [
+          {
+            "text": "- Do you notice anything? - Not yet.",
+            "cue_start_ms": 3027497
+          }
+        ]
+      },
+      "text": "A plug: Krilencu dies inside a billboard for Call Me Bwana, Eon's Bob Hope comedy with Anita Ekberg. Syd Cain added it.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "Cain also later added a promotion to another movie Eon was producing, making Krilencu's death happen inside a billboard for Call Me Bwana.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Call Me Bwana",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390417905",
+          "quote": "Hope's co-stars include Edie Adams and Anita Ekberg playing secret agents.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "karp",
+      "start_ms": 4069757,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. and Mrs. David Somerset.",
+        "cue_start_ms": 4069757,
+        "near": [
+          {
+            "text": "I have rarely seen a handsomer couple.",
+            "cue_start_ms": 4067088
+          }
+        ]
+      },
+      "text": "A real case is buried in this plot: in 1950 US naval attaché Eugene Karp died after boarding the same famous train in Budapest, with Soviet killers already aboard.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (novel)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385182652",
+          "quote": "He also knew of the story of Eugene Karp and his journey on the Orient Express",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: From Russia with Love (novel)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385182652",
+          "quote": "Soviet assassins were already on the train.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: From Russia with Love (novel)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385182652",
+          "quote": "in February 1950, took the Orient Express from Budapest to Paris",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nash-actor",
+      "start_ms": 4928930,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Nash, Captain Nash. - Bond, travelling as Somerset.",
+        "cue_start_ms": 4928930,
+        "near": [
+          {
+            "text": "My card.",
+            "cue_start_ms": 4932975
+          }
+        ]
+      },
+      "text": "The real Captain Nash, killed off-screen, is played by the film's production manager, William Hill.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "the film's production manager William Hill as Captain Nash",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fight-three-weeks",
+      "start_ms": 5690000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Keep them there.",
+        "cue_start_ms": 5620405,
+        "near": [
+          {
+            "text": "You won't be needing this...",
+            "cue_start_ms": 5770128
+          }
+        ]
+      },
+      "text": "The fight took three weeks to film and was violent enough to worry some on the crew. Shaw and Connery did most of it themselves.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "The scene took three weeks to film and was violent enough to worry some on the production. Robert Shaw and Connery did most of the stunts themselves.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jfk-last",
+      "start_ms": 6885000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- What is it? - I'll show you.",
+        "cue_start_ms": 6797500,
+        "near": [
+          {
+            "text": "He was right, you know.",
+            "cue_start_ms": 6795289
+          }
+        ]
+      },
+      "text": "On 20 November 1963, this was the last film President Kennedy watched at the White House before his assassination.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: From Russia with Love (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388964680",
+          "quote": "On 20 November 1963, From Russia with Love was the last film President Kennedy saw at the White House before his assassination.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

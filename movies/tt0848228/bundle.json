@@ -1,0 +1,2485 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Avengers",
+  "ids": {
+    "imdb": "tt0848228"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8148148,
+    "release": "The.Avengers.2012.2160p.10bit.HDR.BluRay.8CH.x265.HEVC-PSA-eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "two-hulks",
+    "r-rating",
+    "hud-eggs",
+    "east-9th",
+    "alt-opening",
+    "metlife",
+    "mushroom-tunnels",
+    "plum-brook",
+    "hulk-widow",
+    "not-soldiers",
+    "puny-god",
+    "stark-brags",
+    "3d-test",
+    "aspect-ratio",
+    "cell-echo",
+    "council-ominous",
+    "desert-runway",
+    "digital-manhattan",
+    "eagle-bridge",
+    "four-pages",
+    "hawkeye-backstory",
+    "not-kree",
+    "renner-neck",
+    "thin-man",
+    "widow-first-draft",
+    "stan-lee",
+    "crowd-stands",
+    "drapes",
+    "foxing",
+    "reflection-panels",
+    "loki-one-on-one",
+    "recast",
+    "stuttgart-cleveland",
+    "brothers",
+    "feige-coulson",
+    "galaga",
+    "hill-roll",
+    "shawarma",
+    "blue-eyes",
+    "chitauri-gold",
+    "coulson-crush",
+    "crib",
+    "end-titles",
+    "goddard-abyss",
+    "hiddleston-wired",
+    "mewling-quim",
+    "oner",
+    "rocket-pack",
+    "rubber-sceptre",
+    "shawarma-scene",
+    "steve-romm",
+    "strings-cut",
+    "thanos-choice",
+    "true-lies-jet",
+    "ultimates",
+    "vulcan-chess",
+    "war-films",
+    "flying-monkeys",
+    "misunderstood",
+    "stanton"
+  ],
+  "notes": [
+    {
+      "id": "3d-test",
+      "start_ms": 177427,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Talk to me, Doctor.",
+        "cue_start_ms": 177427,
+        "near": [
+          {
+            "text": "Every piece of Phase 2 on a truck and gone.",
+            "cue_start_ms": 169169
+          },
+          {
+            "text": "Yes, sir.",
+            "cue_start_ms": 171421
+          },
+          {
+            "text": "With me.",
+            "cue_start_ms": 173257
+          },
+          {
+            "text": "Is there anything we know for certain?",
+            "cue_start_ms": 182015
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon tested 3D cameras while shooting the end-credits tag of Thor; rigging trouble cost three and a half hours, so he shot this film in 2D.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: /Film Visits The Set Of 'The Avengers': Over 60 Things We Learned (2012)",
+          "url": "https://slashfilm.com/60-learned-set-the-avengers",
+          "quote": "Whedon shot the end of the credits tag sequence in Thor using the RED camera in 3D camera rigs. They lost three and a half hours due to 3D camera rigging issues, which led to Whedon's decision to shoot the movie in 2D.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alt-opening",
+      "start_ms": 143685,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "How long to get everyone out?",
+        "cue_start_ms": 143685,
+        "near": [
+          {
+            "text": "Where are the energy levels now?",
+            "cue_start_ms": 140057
+          },
+          {
+            "text": "Climbing. When Selvig couldn't shut it down, we ordered evac.",
+            "cue_start_ms": 141308
+          },
+          {
+            "text": "Campus should be clear in the next half-hour.",
+            "cue_start_ms": 145103
+          },
+          {
+            "text": "Do better.",
+            "cue_start_ms": 146647
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon cut an alternate opening; he said the movie was three hours long and audiences did not respond to it as well as he thought DVD viewers would.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "GamesRadar+: Joss Whedon talks Avengers deleted scenes (2012)",
+          "url": "https://www.gamesradar.com/joss-whedon-talks-avengers-deleted-scenes",
+          "quote": "\"Two factors,\" begins the director. \"One: the movie was three hours long. Two: audiences didn’t respond to it as well in the movie as I think they would as a DVD extra.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "aspect-ratio",
+      "start_ms": 6658408,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "So, this all seems horrible.",
+        "cue_start_ms": 6658408,
+        "near": [
+          {
+            "text": "and that's what we need.",
+            "cue_start_ms": 6645187
+          },
+          {
+            "text": "Without him, these things could run wild.",
+            "cue_start_ms": 6646313
+          },
+          {
+            "text": "We got Stark up top. He's going to need us to...",
+            "cue_start_ms": 6648106
+          },
+          {
+            "text": "I've seen worse.",
+            "cue_start_ms": 6662496
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Seamus McGarvey shot in 1.85:1, unusual for an epic, to fit everyone from the Hulk to the much smaller Black Widow in frame.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "Shooting 1.85:1 is kind of unusual for an epic film like this, but we needed the height in the screen to be able to frame in all the characters like Hulk, Captain America and Black Widow, who is much smaller.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "Cinematographer Seamus McGarvey explained that he chose a 1.85:1 aspect ratio to accommodate the varying heights of the main characters.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blue-eyes",
+      "start_ms": 402319,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "This doesn't have to get any messier.",
+        "cue_start_ms": 402319,
+        "near": [
+          {
+            "text": "Please don't.",
+            "cue_start_ms": 397648
+          },
+          {
+            "text": "I still need that.",
+            "cue_start_ms": 400817
+          },
+          {
+            "text": "Of course it does.",
+            "cue_start_ms": 403987
+          },
+          {
+            "text": "I've come too far for anything else.",
+            "cue_start_ms": 405322
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The blue glow in Hawkeye's and Selvig's eyes was added very late in post-production, to make it clearer that they are under Loki's influence.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Hawkeye’s blue “possessed eyes” were added in post very late in the game, to make it more obvious that he and Eric Selvig were under Loki’s influence.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brothers",
+      "start_ms": 2717259,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Did you mourn?",
+        "cue_start_ms": 2717259,
+        "near": [
+          {
+            "text": "to your precious Earth?",
+            "cue_start_ms": 2709001
+          },
+          {
+            "text": "I thought you dead.",
+            "cue_start_ms": 2714339
+          },
+          {
+            "text": "We all did. Our father...",
+            "cue_start_ms": 2719303
+          },
+          {
+            "text": "Your father.",
+            "cue_start_ms": 2721430
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hemsworth told Whedon he had already played Thor's relationship with his father and wanted to explore the brothers, hence this mountaintop talk.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Chris Hemsworth told Whedon that he had already played through Thor’s relationship with his father, and wanted to spend The Avengers dealing with the brother dynamic, hence their chat on the mountain top.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cell-echo",
+      "start_ms": 3082958,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "it's 30,000 feet straight down in a steel trap.",
+        "cue_start_ms": 3082958,
+        "near": [
+          {
+            "text": "if you try to escape,",
+            "cue_start_ms": 3068151
+          },
+          {
+            "text": "if you so much as scratch that glass,",
+            "cue_start_ms": 3071071
+          },
+          {
+            "text": "You get how that works?",
+            "cue_start_ms": 3087462
+          },
+          {
+            "text": "Ant, boot.",
+            "cue_start_ms": 3091633
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This cell, built for the Hulk, weighed a full 18 tons, and anyone standing in its center made a horrible echo that turned recording sound into a nightmare.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Hulk’s containment cell weighed a full 18 tons. If an actor stood an the center of it, it made a horrible echo, making sound a nightmare.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chitauri-gold",
+      "start_ms": 6289373,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Sir, we have more incoming.",
+        "cue_start_ms": 6289373,
+        "near": [
+          {
+            "text": "What? Did you stop for drive-through?",
+            "cue_start_ms": 6267142
+          },
+          {
+            "text": "Swing up Park. I'm going to lay them out for you.",
+            "cue_start_ms": 6269228
+          },
+          {
+            "text": "Fine. Let's keep them occupied.",
+            "cue_start_ms": 6290832
+          },
+          {
+            "text": "Nat? - I see him.",
+            "cue_start_ms": 6299466
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Early Chitauri designs were very gold and very bright and just weren't working, so they were weathered down to fit the world better.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network: Victoria Alonso and Jeff White Talk 'The Avengers' (2012)",
+          "url": "https://www.awn.com/vfxworld/victoria-alonso-and-jeff-white-talk-avengers",
+          "quote": "With the Chitauri, early versions were very gold, very bright. It just wasn’t working. We went back to the drawing board and really weathered them down and created more character in them, which I think really helped them fit in the world better.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "coulson-crush",
+      "start_ms": 1692276,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "You were the world's first superhero.",
+        "cue_start_ms": 1692276,
+        "near": [
+          {
+            "text": "So, this Dr Banner was trying to replicate the serum they used on me?",
+            "cue_start_ms": 1686645
+          },
+          {
+            "text": "A lot of people were.",
+            "cue_start_ms": 1690524
+          },
+          {
+            "text": "Banner thought gamma radiation might hold the key to unlocking",
+            "cue_start_ms": 1694611
+          },
+          {
+            "text": "Erskine's original formula.",
+            "cue_start_ms": 1697489
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon felt his script's humor was a desert of dry wit, so he added Coulson's crush on Captain America to give the film another kind of comedy.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "After writing the script, Whedon realized that all the humor was too witty, “a desert of dry wit.” He found that adding Coulson’s crush on Captain America lent the film another dimension of humor that it was lacking.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "council-ominous",
+      "start_ms": 1161620,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "This is out of line, Director.",
+        "cue_start_ms": 1161620,
+        "near": [
+          {
+            "text": "Stand down.",
+            "cue_start_ms": 1152528
+          },
+          {
+            "text": "We're good here.",
+            "cue_start_ms": 1154530
+          },
+          {
+            "text": "You're dealing with forces you can't control.",
+            "cue_start_ms": 1164373
+          },
+          {
+            "text": "You ever been in a war, Councilman? In a firefight?",
+            "cue_start_ms": 1167251
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon first wrote the World Council as nice, realistic people doing their best; after filming, it was clear they needed to be more ominous.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Originally, Whedon wanted the evil World Council to be more realistic, nice people who were really just doing what they thought was best to keep the world safe. It became clear after filming those scenes (you can see deleted examples of this on the Blu-Ray) that they needed to be more ominous to service the plot",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crib",
+      "start_ms": 1073991,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "Well, I don't every time get what I want.",
+        "cue_start_ms": 1073991,
+        "near": [
+          {
+            "text": "You've been more than a year without an incident.",
+            "cue_start_ms": 1067317
+          },
+          {
+            "text": "I don't think you want to break that streak.",
+            "cue_start_ms": 1069152
+          },
+          {
+            "text": "Doctor, we're facing a potential global catastrophe.",
+            "cue_start_ms": 1077661
+          },
+          {
+            "text": "Well, those I actively try to avoid.",
+            "cue_start_ms": 1080706
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The crib Ruffalo rocks while saying this line was not in the script; it was just set dressing, and Whedon was delighted Ruffalo used it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "The line in his scene with Black Widow, “Well, I don’t all the time get what I want,” did not call for the crib that Ruffalo rocked as he spoke. It just happened to be there as set dressing. Whedon noticed it, and was super pleased that Ruffalo agreed used it, giving the line more weight.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crowd-stands",
+      "start_ms": 2483275,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "and saw a man standing above everybody else,",
+        "cue_start_ms": 2483275,
+        "near": [
+          {
+            "text": "Let him be an example.",
+            "cue_start_ms": 2472264
+          },
+          {
+            "text": "You know, the last time I was in Germany,",
+            "cue_start_ms": 2480522
+          },
+          {
+            "text": "we ended up disagreeing.",
+            "cue_start_ms": 2486695
+          },
+          {
+            "text": "The soldier.",
+            "cue_start_ms": 2488363
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon had some of the kneeling crowd stand up as Cap approaches; otherwise his line about a man standing above everyone would not play, since Cap would be too.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Whedon realized that he had to have some of the kneeling crowd get to their feet around Cap as he approached Loki before their fight, otherwise his line about seeing “someone standing above everyone else” last time he was in Germany wouldn’t play correctly because he was also standing above everyone.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "desert-runway",
+      "start_ms": 1919336,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "Stow the captain's gear.",
+        "cue_start_ms": 1919336,
+        "near": [
+          {
+            "text": "Yes, sir.",
+            "cue_start_ms": 1920504
+          },
+          {
+            "text": "Agent Romanoff, Captain Rogers.",
+            "cue_start_ms": 1923048
+          },
+          {
+            "text": "Ma'am. - Hi.",
+            "cue_start_ms": 1926385
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Helicarrier deck was really a runway in a baking desert; the wind blowing across it was added in post.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "The tarmac on the helicarrier was actually a runway in the desert that was baking – the wind effects were added in post.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "digital-manhattan",
+      "start_ms": 6399274,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Stark, are you seeing this?",
+        "cue_start_ms": 6399274,
+        "near": [
+          {
+            "text": "Seeing. Still working on believing.",
+            "cue_start_ms": 6401652
+          },
+          {
+            "text": "Where's Banner? Has he shown up yet?",
+            "cue_start_ms": 6404112
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Most of this New York is digital: an area about ten city blocks by four was recreated, since helicopters can't fly lower than 500ft above New York rooftops.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "The vast majority of the New York of Avengers is digital. About ten city blocks by about four blocks was digitally re-created.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "in New York you are not allowed to take your helicopter lower than 500ft above the tops of the buildings, so we knew right away that there was going to be a lot of building reconstruction",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "drapes",
+      "start_ms": 2844428,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Shakespeare in the Park?",
+        "cue_start_ms": 2844428,
+        "near": [
+          {
+            "text": "Then don't take my stuff.",
+            "cue_start_ms": 2838547
+          },
+          {
+            "text": "You have no idea what you're dealing with.",
+            "cue_start_ms": 2840215
+          },
+          {
+            "text": "Doth Mother know you wear-eth her drapes?",
+            "cue_start_ms": 2846889
+          },
+          {
+            "text": "This is beyond you, metal man.",
+            "cue_start_ms": 2850434
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon gave Downey the Shakespeare in the Park line on the day of filming; Downey then improvised the drapes joke.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "“Shakespeare in the park” was a line that Whedon threw to Downey on the day of filming. Downey then ad-libbed “Doth mother know you weareth her drapes?”",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eagle-bridge",
+      "start_ms": 2111320,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Doctor, thank you for coming.",
+        "cue_start_ms": 2111320,
+        "near": [
+          {
+            "text": "Reflection panels engaged.",
+            "cue_start_ms": 2095971
+          },
+          {
+            "text": "Thanks for asking nicely.",
+            "cue_start_ms": 2114823
+          },
+          {
+            "text": "So, how long am I staying?",
+            "cue_start_ms": 2116867
+          },
+          {
+            "text": "Once we get our hands on the Tesseract,",
+            "cue_start_ms": 2119703
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The bridge set is laid out like an eagle, with the computer stations as its wings, and it held 75 costumed extras.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "The helicarrier bridge is actually set up like an eagle, with the computer stations mimicking wings.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "/Film: /Film Visits The Set Of 'The Avengers': Over 60 Things We Learned (2012)",
+          "url": "https://slashfilm.com/60-learned-set-the-avengers",
+          "quote": "They fit 75 costumed extras on the bridge.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "east-9th",
+      "start_ms": 6600475,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "What the hell was step two?",
+        "cue_start_ms": 6600475,
+        "near": [
+          {
+            "text": "Lead the people down and away from the streets.",
+            "cue_start_ms": 6583584
+          },
+          {
+            "text": "We're going to set up a perimeter all the way down to 39th Street.",
+            "cue_start_ms": 6585794
+          },
+          {
+            "text": "Well, we got its attention.",
+            "cue_start_ms": 6598765
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Much of this street fighting was filmed in Cleveland over four weeks, with the city's East 9th Street standing in for 42nd Street.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "Production shifted to Cleveland, Ohio in August 2011, where filming spanned four weeks. The city's East 9th Street was selected as a stand-in for New York City's 42nd Street, serving as the backdrop for climactic battle scenes.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "end-titles",
+      "start_ms": 7942484,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Because we'll need them to.",
+        "cue_start_ms": 7942484,
+        "near": [
+          {
+            "text": "Are you really sure about that?",
+            "cue_start_ms": 7935727
+          },
+          {
+            "text": "I am.",
+            "cue_start_ms": 7937312
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The end titles travel in macro through the heroes' battle-scarred costumes; Cap's bloodied, torn shoulder in the concepts is what caught Whedon's eye.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "A key part of the titles that had caught Joss Whedon’s eye in the concepts was Captain America’s shoulder. “It had blood on it, tears, dirt and detail and spoke to him on that stakes mentality,”",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "a sequence that traverses through the battle-scared costumes of the film’s heroes in super macro.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "feige-coulson",
+      "start_ms": 5367117,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "I guess he never did get you to sign them.",
+        "cue_start_ms": 5367117,
+        "near": [
+          {
+            "text": "They called it.",
+            "cue_start_ms": 5344219
+          },
+          {
+            "text": "These were in Phil Coulson's jacket.",
+            "cue_start_ms": 5362112
+          },
+          {
+            "text": "We're dead in the air up here.",
+            "cue_start_ms": 5372915
+          },
+          {
+            "text": "Our communications, the location of the Cube,",
+            "cue_start_ms": 5374708
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Kevin Feige decided Coulson would die. Whedon agreed: you can't kill any of the Avengers, and it let him use the word avenge without it being meaningless.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "/Film: Agent Coulson's Death In The Avengers Came From Marvel's Highest Levels (2025)",
+          "url": "https://www.slashfilm.com/1996570/agent-coulson-avengers-death-marvel-kevin-feige-decision",
+          "quote": "writer/director Joss Whedon revealed that the decision to kill Coulson off came from Kevin Feige, President of Marvel Studios.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "/Film: Agent Coulson's Death In The Avengers Came From Marvel's Highest Levels (2025)",
+          "url": "https://www.slashfilm.com/1996570/agent-coulson-avengers-death-marvel-kevin-feige-decision",
+          "quote": "Because, first of all, you can't kill any of the Avengers, and you need some stakes — it's a very safe movie if you don't pull the rug out from under them. Second of all, I was able to use the word 'avenge' without it being meaningless.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flying-monkeys",
+      "start_ms": 3349433,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "I understood that reference.",
+        "cue_start_ms": 3349433,
+        "near": [
+          {
+            "text": "Monkeys? I do not understand.",
+            "cue_start_ms": 3343760
+          },
+          {
+            "text": "I do.",
+            "cue_start_ms": 3345512
+          },
+          {
+            "text": "Shall we play, Doctor?",
+            "cue_start_ms": 3352227
+          },
+          {
+            "text": "This way, sir.",
+            "cue_start_ms": 3353770
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chris Evans worried the flying monkeys line would make Cap seem lame, then loved the reaction it got in theaters.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Chris Evans was worried that the “flying monkeys” line would make Cap seem lame. Of course, he ended up loving the reaction the line got in theaters.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "four-pages",
+      "start_ms": 6754963,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Call it, Captain.",
+        "cue_start_ms": 6754963,
+        "near": [
+          {
+            "text": "Send the rest.",
+            "cue_start_ms": 6745287
+          },
+          {
+            "text": "All right, listen up.",
+            "cue_start_ms": 6756298
+          },
+          {
+            "text": "Until we can close that portal, our priority is containment.",
+            "cue_start_ms": 6757633
+          },
+          {
+            "text": "Barton, I want you on that roof.",
+            "cue_start_ms": 6760511
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "For the reunion of the team at the climax, Joss wrote four pages of dialogue options for the cast; it ended up as four lines in the finished movie.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: /Film Visits The Set Of 'The Avengers': Over 60 Things We Learned (2012)",
+          "url": "https://slashfilm.com/60-learned-set-the-avengers",
+          "quote": "Joss wrote four pages of dialogue options for the cast to say in an important scene where The Avengers reunite at the climax of the story. The result ended up being four lines in the finished movie.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "foxing",
+      "start_ms": 2222848,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Slight foxing around the edges, but...",
+        "cue_start_ms": 2222848,
+        "near": [
+          {
+            "text": "It took me a couple of years to collect them all.",
+            "cue_start_ms": 2216758
+          },
+          {
+            "text": "Near mint.",
+            "cue_start_ms": 2221597
+          },
+          {
+            "text": "We got a hit. A 67% match.",
+            "cue_start_ms": 2224433
+          },
+          {
+            "text": "Wait. Cross match, 79%.",
+            "cue_start_ms": 2227227
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The slight foxing line came from Whedon, a collector of old books, who loved making Coulson that hardcore a collector and fan.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "The “slight foxing around the edges” line is all Whedon – he’s a collector of old books among other things, and it tickled him to make Coulson that hardcore of a collector and fan.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "galaga",
+      "start_ms": 3258509,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "That man is playing Galaga.",
+        "cue_start_ms": 3258509,
+        "near": [
+          {
+            "text": "and stay open as long, as Loki wants.",
+            "cue_start_ms": 3251627
+          },
+          {
+            "text": "Raise the mizzenmast. Jib the topsails.",
+            "cue_start_ms": 3254796
+          },
+          {
+            "text": "He thought we wouldn't notice, but we did.",
+            "cue_start_ms": 3260969
+          },
+          {
+            "text": "How does Fury even see these?",
+            "cue_start_ms": 3266141
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Galaga player wasn't part of the scripted joke; it was added to his screen in post because the actor, Warren Kole, looked shifty.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "The man actually playing Galaga on his SHIELD computer was not part of the original joke in the script – they added it to the screen in post production when they noticed that actor looked shifty.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "Warren Kole has a brief role as a S.H.I.E.L.D. bridge tech who is caught playing Galaga.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goddard-abyss",
+      "start_ms": 462880,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Like the pharaohs of old.",
+        "cue_start_ms": 462880,
+        "near": [
+          {
+            "text": "and drop a hundred feet of rock on us.",
+            "cue_start_ms": 458542
+          },
+          {
+            "text": "He means to bury us.",
+            "cue_start_ms": 461628
+          },
+          {
+            "text": "He's right. The portal is collapsing in on itself.",
+            "cue_start_ms": 464256
+          },
+          {
+            "text": "We've got maybe two minutes before this goes critical.",
+            "cue_start_ms": 466466
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon feared Loki was too sympathetic to carry the film until Drew Goddard noted that Loki fell into an abyss at the end of Thor, which would mess him up.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "He was concerned because Loki’s character was so sympathetic in Thor, and worried that Loki couldn’t carry the film as its main villain. Then he talked to Drew Goddard, who pointed out that Loki had fallen into an abyss at the end of Thor and come out the other side, which was bound to mess him up a little.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Whedon first saw Tom Hiddleston in Othello",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hawkeye-backstory",
+      "start_ms": 219303,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Up in his nest, as usual.",
+        "cue_start_ms": 219303,
+        "near": [
+          {
+            "text": "Where's Agent Barton?",
+            "cue_start_ms": 215132
+          },
+          {
+            "text": "The Hawk?",
+            "cue_start_ms": 216675
+          },
+          {
+            "text": "Agent Barton, report.",
+            "cue_start_ms": 222806
+          },
+          {
+            "text": "I gave you this detail",
+            "cue_start_ms": 225475
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In the original script Hawkeye was on the team from the beginning; with no time for his backstory, the brainwashing plot was created to give Renner something to play.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "In the original script, there was a beautiful backstory for Hawkeye and he was on the team from the beginning. Unfortunately, their simply wasn’t enough time to put it into the story, so the brainwashing plotline was created to give Renner something interesting to play with the character.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hiddleston-wired",
+      "start_ms": 5057099,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Do you want to find out?",
+        "cue_start_ms": 5057099,
+        "near": [
+          {
+            "text": "You like this?",
+            "cue_start_ms": 5047089
+          },
+          {
+            "text": "We started working on the prototype after you sent the Destroyer.",
+            "cue_start_ms": 5049591
+          },
+          {
+            "text": "Even I don't know what it does.",
+            "cue_start_ms": 5054054
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hiddleston was wired up and pulled into the wall for this blast; the broken, scorched wall and signs behind him are a matte painting.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "The destroyed walls, scorch marks and all the signs are actually a matte painting. Tom Hiddleston was wired up and pulled towards the surface of the wall.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hill-roll",
+      "start_ms": 500083,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Barton has turned.",
+        "cue_start_ms": 500083,
+        "near": [
+          {
+            "text": "Who's that? - They didn't tell me.",
+            "cue_start_ms": 490866
+          },
+          {
+            "text": "Do you CODY?",
+            "cue_start_ms": 497748
+          },
+          {
+            "text": "They have the Tesseract! Shut them down!",
+            "cue_start_ms": 514097
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Cobie Smulders did Maria Hill's duck and roll during Loki's escape with the Tesseract herself.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Cobie Smulders (Agent Maria Hill) is a very physical actor – the duck and roll she performs when Loki escapes with the tesseract is all her.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hud-eggs",
+      "start_ms": 6128003,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "And there's one other person you pissed off.",
+        "cue_start_ms": 6128003,
+        "near": [
+          {
+            "text": "His name was Phil.",
+            "cue_start_ms": 6131840
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Mark VII HUD hides designers' Easter eggs: J4YS3 sits next to the Black Widow and Pepper pop-ups, and Stephen Lawes puts A-113 in his screens.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "I tend to put J4YS3 in all my screens. That’s in the Mark VII HUD next to Black Widow and Pepper’s pop-up window. Stephen Lawes puts A-113 in all of his screens he’s done",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hulk-widow",
+      "start_ms": 4451660,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "You got to fight it. This is just what Loki wants.",
+        "cue_start_ms": 4451660,
+        "near": [
+          {
+            "text": "Engine three. I'll meet you there.",
+            "cue_start_ms": 4435811
+          },
+          {
+            "text": "We're going to be okay. Listen to me.",
+            "cue_start_ms": 4456415
+          },
+          {
+            "text": "Are you hurt?",
+            "cue_start_ms": 4457666
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Hulk's first change happens near Black Widow because it had to be around someone he didn't like, so the audience would believe he might hurt them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "The reason behind having Hulk go after Black Widow in his first transformation was that it had to happen around someone he didn’t like, so the audience believed he might hurt them.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "loki-one-on-one",
+      "start_ms": 3820279,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "But you figured I'd come.",
+        "cue_start_ms": 3820279,
+        "near": [
+          {
+            "text": "Then why do I feel like he's the only person on this boat",
+            "cue_start_ms": 3800425
+          },
+          {
+            "text": "that wants to be here?",
+            "cue_start_ms": 3802845
+          },
+          {
+            "text": "There's not many people who can sneak up on me.",
+            "cue_start_ms": 3817025
+          },
+          {
+            "text": "After whatever tortures Fury can concoct,",
+            "cue_start_ms": 3825033
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hiddleston said Loki has a key scene alone with nearly every Avenger, working on each one separately so he can break up the group.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "/Film: /Film Visits The Set Of 'The Avengers': Over 60 Things We Learned (2012)",
+          "url": "https://slashfilm.com/60-learned-set-the-avengers",
+          "quote": "Hiddleston revealed that Loki has a key scene with nearly every member of The Avengers alone.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "/Film: /Film Visits The Set Of 'The Avengers': Over 60 Things We Learned (2012)",
+          "url": "https://slashfilm.com/60-learned-set-the-avengers",
+          "quote": "Loki is trying to manipulate the situation by going to each of the characters separately and play good cop/bad cop so that he can disassemble the group.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "metlife",
+      "start_ms": 1430973,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Light her up.",
+        "cue_start_ms": 1430973,
+        "near": [
+          {
+            "text": "and it actually works.",
+            "cue_start_ms": 1427845
+          },
+          {
+            "text": "I assume.",
+            "cue_start_ms": 1429429
+          },
+          {
+            "text": "How does it look?",
+            "cue_start_ms": 1437813
+          },
+          {
+            "text": "Like Christmas, but with more me.",
+            "cue_start_ms": 1438981
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Stark Tower stands where the real MetLife Building is, right behind Grand Central; the MetLife Building was the location used for Stark's apartment.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "/Film: /Film Visits The Set Of 'The Avengers': Over 60 Things We Learned (2012)",
+          "url": "https://slashfilm.com/60-learned-set-the-avengers",
+          "quote": "Stark Tower, a central location in this film, is a skyscraper right behind grand central station in NYC. It is where the MET Life building stands.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "it is taken from the location in NY used as Stark’s apartment, the MetLife building in Manhattan.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mewling-quim",
+      "start_ms": 3997623,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "This is my bargain, you mewling quim.",
+        "cue_start_ms": 3997623,
+        "near": [
+          {
+            "text": "And then he'll wake just long enough to see his good work",
+            "cue_start_ms": 3990741
+          },
+          {
+            "text": "and when he screams, I'll split his skull.",
+            "cue_start_ms": 3993952
+          },
+          {
+            "text": "You're a monster.",
+            "cue_start_ms": 4002211
+          },
+          {
+            "text": "Oh, no.",
+            "cue_start_ms": 4006048
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon felt Elizabethan language suited Loki, and this insult is the moment his uglier side shows and Widow gets the drop on him.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Whedon felt that the Elizabethan language was appropriate to the character. He also pointed out that Asgard was not an entirely unsexist place, so it made sense that Loki might not have the most evolved opinions on women. He felt the line did its job because it’s at that moment, when Loki shows that uglier part of himself, that Widow gets the drop on him.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "misunderstood",
+      "start_ms": 3625000,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "I guess we'll find out.",
+        "cue_start_ms": 3625000,
+        "near": [
+          {
+            "text": "That's nice.",
+            "cue_start_ms": 3617743
+          },
+          {
+            "text": "It's a nice sentiment. Saved it for what?",
+            "cue_start_ms": 3619953
+          },
+          {
+            "text": "You may not enjoy that.",
+            "cue_start_ms": 3628670
+          },
+          {
+            "text": "And you just might.",
+            "cue_start_ms": 3630464
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ruffalo drew on The Incredible Hulk TV series, which he watched with his son, who told him: Poppa, he's so misunderstood.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Animation World Network: Getting Animated Over 'The Avengers' (2012)",
+          "url": "https://www.awn.com/vfxworld/getting-animated-over-avengers",
+          "quote": "Ruffalo took inspiration from The Incredible Hulk TV series, which he watched with his son. \"Poppa, he's so misunderstood,\" Ruffalo's son observed.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mushroom-tunnels",
+      "start_ms": 553637,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Okay, let's go. No, leave it. Go!",
+        "cue_start_ms": 553637,
+        "near": [
+          {
+            "text": "We're clear upstairs, sir. You need to go.",
+            "cue_start_ms": 572322
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This tunnel chase was shot at Creekside Mushroom Farms in Worthington, Pennsylvania, in 150 miles of abandoned limestone tunnels 300 feet underground.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "a chase sequence was shot in Worthington, Pennsylvania, at Creekside Mushroom Farms, which provided 150 miles of abandoned limestone tunnels 300 feet below the ground for filming.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "The tunnels used in the first chase scene (Loki leaving with the tesseract) were tunnels used to grow mushrooms, of all things.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-kree",
+      "start_ms": 1803929,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Glorious, not lengthy.",
+        "cue_start_ms": 1803929,
+        "near": [
+          {
+            "text": "I will lead them in the glorious battle.",
+            "cue_start_ms": 1796672
+          },
+          {
+            "text": "Against the meagre might of Earth?",
+            "cue_start_ms": 1800634
+          },
+          {
+            "text": "If your force is as formidable as you claim.",
+            "cue_start_ms": 1806974
+          },
+          {
+            "text": "You question us?",
+            "cue_start_ms": 1811019
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Loki's army is not the Kree or Skrulls: Whedon said those Marvel mainstays have backstories too big for a film that already had seven movie stars.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "GamesRadar+: Joss Whedon discusses The Avengers (2012)",
+          "url": "https://www.gamesradar.com/joss-whedon-discusses-the-avengers",
+          "quote": "“It is not the Kree or the Skrulls,” he said. “Those two aliens are Marvel mainstays and have enormous backstories. They have a big life of their own that just could not be contained in a film where I already had seven movie stars",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "GamesRadar+: Joss Whedon discusses The Avengers (2012)",
+          "url": "https://www.gamesradar.com/joss-whedon-discusses-the-avengers",
+          "quote": "Whedon went on to talk a little more about Loki’s army, taking the opportunity to put rumours of the Skrulls to bed once and for all.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-soldiers",
+      "start_ms": 5756798,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "We are not soldiers.",
+        "cue_start_ms": 5756798,
+        "near": [
+          {
+            "text": "Right, I've heard that before.",
+            "cue_start_ms": 5753003
+          },
+          {
+            "text": "Is this the first time you lost a soldier?",
+            "cue_start_ms": 5755297
+          },
+          {
+            "text": "I'm not marching to Fury's fife.",
+            "cue_start_ms": 5763138
+          },
+          {
+            "text": "Neither am I.",
+            "cue_start_ms": 5765015
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This line was first meant to be shouted at Cap. Downey felt shouting was wrong, and Whedon realized the anger wasn't earned once a nasty remark about Howard Stark was cut.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "There was a nasty remark involving Howard Stark (Tony’s dad) that was cut after their capture of Loki in Germany, and originally Tony’s line “We are not soldiers,” was meant to be shouted at Cap. Downey told Whedon that it really didn’t feel right to shout, and Whedon realized that the moment of anger hadn’t been earned without those cut scenes",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oner",
+      "start_ms": 6992201,
+      "duration_ms": 11700,
+      "anchor": {
+        "text": "Okay, turn, turn.",
+        "cue_start_ms": 6992201,
+        "near": [
+          {
+            "text": "Yeah. It's gonna be fun.",
+            "cue_start_ms": 6962671
+          },
+          {
+            "text": "Less!Less!",
+            "cue_start_ms": 6994203
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The coming long shot that links the heroes, from Widow on an alien craft to Iron Man, Cap, Hawkeye, the Hulk and Thor, was combined from separate elements into one continuous shot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "starting on Black Widow riding an alien craft, following Iron Man down to help Captain America, then traveling to Hawkeye who shoots an arrow which takes us to the Hulk and Thor.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "Once the elements were filmed, we were tasked with combining them into one continuous shot.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "plum-brook",
+      "start_ms": 87254,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "the evacuation order has been confirmed.",
+        "cue_start_ms": 87254,
+        "near": [
+          {
+            "text": "The universe, yours.",
+            "cue_start_ms": 62604
+          },
+          {
+            "text": "And the humans, what can they do but burn?",
+            "cue_start_ms": 65899
+          },
+          {
+            "text": "All personnel,",
+            "cue_start_ms": 86003
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This S.H.I.E.L.D. research base is a real NASA site: the Space Power Facility at Plum Brook Station near Sandusky, Ohio.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "The NASA Plum Brook Station near Sandusky, Ohio, specifically its Space Power Facility, doubled as a S.H.I.E.L.D. research facility.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "puny-god",
+      "start_ms": 7229771,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Puny god.",
+        "cue_start_ms": 7229771,
+        "near": [
+          {
+            "text": "You are, all of you, beneath me!",
+            "cue_start_ms": 7213255
+          },
+          {
+            "text": "I am a god, you dull creature.",
+            "cue_start_ms": 7215799
+          },
+          {
+            "text": "And I will not be bullied by...",
+            "cue_start_ms": 7218719
+          },
+          {
+            "text": "The sceptre...",
+            "cue_start_ms": 7240032
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ruffalo voiced the Hulk's only line, Puny god, himself; other Hulk sounds mixed his voice with Lou Ferrigno's. The shot of him slamming Loki is a hybrid effects shot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "To produce the Hulk's voice, Ruffalo's voice was combined with those of Lou Ferrigno and others; however, Ruffalo provided the Hulk's sole speaking line (\"Puny god.\") himself.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "One example of a hybrid shot is the gag doll “puny god” shot where the Hulk slams around Loki in Tony Stark’s apartment.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "r-rating",
+      "start_ms": 5194653,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "So, that's what it does.",
+        "cue_start_ms": 5194653,
+        "near": [
+          {
+            "text": "Where is my disadvantage?",
+            "cue_start_ms": 5181598
+          },
+          {
+            "text": "You lack conviction.",
+            "cue_start_ms": 5183892
+          },
+          {
+            "text": "I don't think I'm...",
+            "cue_start_ms": 5186687
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Coulson's death scene first earned the film an R rating from the ratings board, and it was edited to secure a PG-13.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "When The Avengers was initially submitted to the Motion Picture Association of America's rating board, the film received an R rating due to Phil Coulson's death scene. The scene was subsequently edited to secure a PG-13 rating.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "recast",
+      "start_ms": 996205,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "you picked a hell of a place to settle.",
+        "cue_start_ms": 996205,
+        "near": [
+          {
+            "text": "You know, for a man",
+            "cue_start_ms": 993285
+          },
+          {
+            "text": "who's supposed to be avoiding stress",
+            "cue_start_ms": 994661
+          },
+          {
+            "text": "Avoiding stress isn't the secret.",
+            "cue_start_ms": 1001210
+          },
+          {
+            "text": "Then what is it? Yoga?",
+            "cue_start_ms": 1003629
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "For the whole first week of shooting, Mark Ruffalo told Whedon every day that it was not too late to recast him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Mark Ruffalo told Whedon every day for the first week of shooting that it wasn’t too late to recast him. (“Bless him,” Whedon said fondly.)",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "reflection-panels",
+      "start_ms": 2077953,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Engage retro-reflection panels.",
+        "cue_start_ms": 2077953,
+        "near": [
+          {
+            "text": "S.H.l.E.L.D. Emergency Protocol 193.6 in effect.",
+            "cue_start_ms": 2068944
+          },
+          {
+            "text": "We are at level, sir. - Good.",
+            "cue_start_ms": 2073824
+          },
+          {
+            "text": "Let's vanish.",
+            "cue_start_ms": 2076785
+          },
+          {
+            "text": "Reflection panels engaged.",
+            "cue_start_ms": 2095971
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The filmmakers considered hiding the Helicarrier in a bank of clouds, but kept the reflection panels, which Whedon called a Brosnan-era Bond choice.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "They considered having the helicarrier create a bank of clouds to hover on rather than using the reflection panels to go invisible, but it was assumed that the carrier moving would then be harder to buy. In the end, they stuck with the panels, which Whedon referred to as a Brosnan-era Bond choice.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "renner-neck",
+      "start_ms": 4947531,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Stark, we 're losing altitude.",
+        "cue_start_ms": 4947531,
+        "near": [
+          {
+            "text": "Does anybody copy?",
+            "cue_start_ms": 4936311
+          },
+          {
+            "text": "This is Agent Romanoff.",
+            "cue_start_ms": 4939481
+          },
+          {
+            "text": "Yeah, I noticed.",
+            "cue_start_ms": 4948949
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Renner threw his neck out on set before this fight, so his co-star rearranged her schedule to finish it with him instead of with stunt doubles.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Renner threw his neck out while they were filming the big fight scene between Hawkeye and Black Widow (not while filming the fight, just randomly on set). Scarlett Johannson rearranged her schedule so that she could finish filming the fight with him, instead of both of them fighting with the stunt doubles.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rocket-pack",
+      "start_ms": 6090299,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Jarvis, anytime now.",
+        "cue_start_ms": 6090299,
+        "near": [
+          {
+            "text": "This usually works.",
+            "cue_start_ms": 6082583
+          },
+          {
+            "text": "Well, performance issues, it's not uncommon.",
+            "cue_start_ms": 6083750
+          },
+          {
+            "text": "One out of five...",
+            "cue_start_ms": 6086920
+          },
+          {
+            "text": "You will all fall before me.",
+            "cue_start_ms": 6094970
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Mark VII's biggest change is a rocket pack, chosen by Joss so Iron Man could strike different poses without his hands always providing thrust.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network: Getting Animated Over 'The Avengers' (2012)",
+          "url": "https://www.awn.com/vfxworld/getting-animated-over-avengers",
+          "quote": "We're back to a round RT on his chest but the biggest change was giving him a rocket pack. That was a conscious decision by Joss to give Iron Man different poses and not have his hand always as part of the thrust component.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Animation World Network: Getting Animated Over 'The Avengers' (2012)",
+          "url": "https://www.awn.com/vfxworld/getting-animated-over-avengers",
+          "quote": "As for Iron Man tweaks, ILM introduced the Mark VII suit.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rubber-sceptre",
+      "start_ms": 2550926,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Make your move, Reindeer Games.",
+        "cue_start_ms": 2550926,
+        "near": [
+          {
+            "text": "The guy's all over the place.",
+            "cue_start_ms": 2526902
+          },
+          {
+            "text": "Agent Romanoff. You miss me?",
+            "cue_start_ms": 2531823
+          },
+          {
+            "text": "Good move.",
+            "cue_start_ms": 2561270
+          },
+          {
+            "text": "Mr Stark.",
+            "cue_start_ms": 2563981
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Loki's sceptre on set was a rubber stunt version for safety, so the effects team replaced it in every fight scene and added its blue glow.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: VFX roll call for The Avengers (2012)",
+          "url": "https://www.fxguide.com/?p=31955",
+          "quote": "We knew we’d put a blue glow into the sceptre Loki carries, but we didn’t anticipate they’d have a stunt sceptre on set for safety reasons. So we ended up replacing that in every fight scene since it was a rubber blade and put the blue glows.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shawarma-scene",
+      "start_ms": 8144770,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "is to court death.",
+        "cue_start_ms": 8144770,
+        "near": [
+          {
+            "text": "They stand.",
+            "cue_start_ms": 8125334
+          },
+          {
+            "text": "They are unruly, and therefore cannot be ruled.",
+            "cue_start_ms": 8128337
+          },
+          {
+            "text": "To challenge them",
+            "cue_start_ms": 8141767
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The shawarma scene after the credits was shot the day after the premiere, with Evans in a prosthetic jaw to hide his beard. It echoes a quiet night after filming Angel.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "an extra scene featuring the Avengers enjoying shawarma was filmed on April 12, 2012, a day after the world premiere. Evans wore a prosthetic jaw during the scene to conceal the beard he had grown.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "Whedon explained that the inspiration for the shawarma scene came from the aftermath of filming a scene in the Angel episode \"A Hole in the World\"",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shawarma",
+      "start_ms": 7732024,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Have you ever tried shawarma?",
+        "cue_start_ms": 7732024,
+        "near": [
+          {
+            "text": "All right, yay!",
+            "cue_start_ms": 7724516
+          },
+          {
+            "text": "Hurray. Good job, guys.",
+            "cue_start_ms": 7725934
+          },
+          {
+            "text": "Let's just not come in tomorrow. Let's just take a day.",
+            "cue_start_ms": 7728061
+          },
+          {
+            "text": "There's a shawarma joint about two blocks from here.",
+            "cue_start_ms": 7734109
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "When Downey asked for more material after his character's revival, Whedon gave him a few options; Downey picked shawarma and ran with it.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "the shawarma aside came up when he asked Whedon for more material following his revival. The director gave him a few options, shawarma among them, which Downey then took and ran with to its glorious conclusion.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stan-lee",
+      "start_ms": 7812020,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Superheroes in New York? Give me a break.",
+        "cue_start_ms": 7812020,
+        "near": [
+          {
+            "text": "I don't exactly feel safer with those things out there.",
+            "cue_start_ms": 7806223
+          },
+          {
+            "text": "It just seems that there's a lot they're not telling us.",
+            "cue_start_ms": 7808851
+          },
+          {
+            "text": "These so-called \"heroes\"",
+            "cue_start_ms": 7815566
+          },
+          {
+            "text": "have to be held responsible",
+            "cue_start_ms": 7817609
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The man interviewed in this news report is Avengers co-creator Stan Lee. Whedon promised a side of Stan Lee you haven't seen before.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "Avengers co-creator Stan Lee makes a cameo appearance in a news report.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "/Film: /Film Visits The Set Of 'The Avengers': Over 60 Things We Learned (2012)",
+          "url": "https://slashfilm.com/60-learned-set-the-avengers",
+          "quote": "Whedon on Stan Lee's cameo: \"You're going to see a side of Stan Lee you haven't seen before.\"",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stanton",
+      "start_ms": 5486236,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "You fell out of the sky.",
+        "cue_start_ms": 5486236,
+        "near": [
+          {
+            "text": "it's an old-fashioned notion.",
+            "cue_start_ms": 5463297
+          },
+          {
+            "text": "Did I hurt anybody?",
+            "cue_start_ms": 5502794
+          },
+          {
+            "text": "There's nobody around here to get hurt.",
+            "cue_start_ms": 5504379
+          },
+          {
+            "text": "You did scare the hell out of some pigeons, though.",
+            "cue_start_ms": 5507549
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Harry Dean Stanton's security guard cameo came about by chance: one of the crew was making a documentary about him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Harry Dean Stanton’s cameo (Whedon refers to Stanton’s character as Hulk’s “Spirit Guide”) was entirely by chance – one of the crew was doing a documentary on him, so they were able to get him in.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "Harry Dean Stanton cameos as a security guard",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stark-brags",
+      "start_ms": 5979188,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Actually, I'm planning to threaten you.",
+        "cue_start_ms": 5979188,
+        "near": [
+          {
+            "text": "Sir, the Mark 7 is not ready for deployment.",
+            "cue_start_ms": 5950951
+          },
+          {
+            "text": "Then skip the spinning rims. We're on the clock.",
+            "cue_start_ms": 5953161
+          },
+          {
+            "text": "Please tell me you're going to appeal to my humanity.",
+            "cue_start_ms": 5975184
+          },
+          {
+            "text": "You should have left your armour on for that.",
+            "cue_start_ms": 5981648
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The first version of this scene had Loki threaten Stark like all the others; it didn't work, so Whedon changed it to Tony bragging.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "The original scene between Stark and Loki was similar to all other scenes where Loki confronted the Avengers with threats. Whedon noticed that the scene didn’t work, and decided to change it to Tony bragging, which worked much better.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "steve-romm",
+      "start_ms": 4532741,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Is the sun coming up?",
+        "cue_start_ms": 4532741,
+        "near": [
+          {
+            "text": "Take us to the water! - We're flying blind.",
+            "cue_start_ms": 4528654
+          },
+          {
+            "text": "Navigation's recalibrating after the engine failure.",
+            "cue_start_ms": 4530656
+          },
+          {
+            "text": "Yes, sir. - Then put it on the left.",
+            "cue_start_ms": 4535285
+          },
+          {
+            "text": "Get us over water.",
+            "cue_start_ms": 4537579
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Hulk's body was modeled on Long Island bodybuilder and male stripper Steve Romm, while Ruffalo's face was the model for the Hulk's face.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "The 3D model used to create the Hulk's body was based on Long Island bodybuilder and male stripper Steve Romm, while Ruffalo's face served as the model for the Hulk's facial features.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "strings-cut",
+      "start_ms": 7631381,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Close it.",
+        "cue_start_ms": 7631381,
+        "near": [
+          {
+            "text": "Come on, Stark.",
+            "cue_start_ms": 7623165
+          },
+          {
+            "text": "Son of a gun.",
+            "cue_start_ms": 7652653
+          },
+          {
+            "text": "He's not slowing down.",
+            "cue_start_ms": 7658534
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon wasn't a fan of how the Chitauri just had their strings cut once the mothership blew up, but it was needed to end the battle.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Whedon himself wasn’t a fan of how the Chitauri basically “had their strings cut” once the mothership was blown up, but it had to be done to prevent the battle sequence from continuing.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stuttgart-cleveland",
+      "start_ms": 2394061,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Kneel before me.",
+        "cue_start_ms": 2394061,
+        "near": [
+          {
+            "text": "I said",
+            "cue_start_ms": 2399650
+          },
+          {
+            "text": "ls not this simpler?",
+            "cue_start_ms": 2414498
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This Stuttgart square is Cleveland: the southwest quadrant of the city's Public Square was transformed into Germany for filming.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "Additional scenes were shot at Public Square and the Detroit–Superior Bridge, with Public Square's southwest quadrant transformed into Stuttgart, Germany for filming.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Animation World Network: Getting Animated Over 'The Avengers' (2012)",
+          "url": "https://www.awn.com/vfxworld/getting-animated-over-avengers",
+          "quote": "the preceding Museum Square sequence (filmed in Cleveland but refashioned to look like Stuttgart)",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thanos-choice",
+      "start_ms": 8119995,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "They are not the cowering wretches we were promised.",
+        "cue_start_ms": 8119995,
+        "near": [
+          {
+            "text": "They stand.",
+            "cue_start_ms": 8125334
+          },
+          {
+            "text": "They are unruly, and therefore cannot be ruled.",
+            "cue_start_ms": 8128337
+          },
+          {
+            "text": "To challenge them",
+            "cue_start_ms": 8141767
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Putting Thanos in this scene was Whedon's own idea. He called Thanos the most powerful and fascinating Marvel villain, and in love with Death.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Avengers (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389452234",
+          "quote": "Whedon revealed that it was his decision to include Thanos in a post-credits scene, even though the character is not identified in the film. \"He for me is the most powerful and fascinating Marvel villain. He's the great grand daddy of the badasses and he's in love with Death",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thin-man",
+      "start_ms": 1487154,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "How does it feel to be a genius?",
+        "cue_start_ms": 1487154,
+        "near": [
+          {
+            "text": "Of course they are. I was directly involved.",
+            "cue_start_ms": 1483442
+          },
+          {
+            "text": "Which brings me to my next question.",
+            "cue_start_ms": 1485861
+          },
+          {
+            "text": "Well, I really wouldn't know, now would I?",
+            "cue_start_ms": 1489364
+          },
+          {
+            "text": "What do you mean? All this came from you.",
+            "cue_start_ms": 1491783
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Downey insisted Pepper Potts be in the film to show Tony growing, and worked on this scene with Whedon, who called it his chance to write 3 minutes of The Thin Man.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Downey was insistent that Pepper Potts be in the film, wanting to show Tony’s character progressing beyond what we had seen in the first two Iron Man movies. He worked closely with Joss to develop that scene and discuss how Tony and Pepper’s relationship would function. Whedon called the scene his chance to “write 3 minutes of The Thin Man.”",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "true-lies-jet",
+      "start_ms": 4825617,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Target angry, target angry!",
+        "cue_start_ms": 4825617,
+        "near": [
+          {
+            "text": "Target acquired.",
+            "cue_start_ms": 4807516
+          },
+          {
+            "text": "Target engaged.",
+            "cue_start_ms": 4813105
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon said the jet the Hulk tears into here was the same one used in True Lies.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "The jet that the Hulk tore up and crashed was the same one from the film True Lies.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-hulks",
+      "start_ms": 6700742,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "I'm always angry-",
+        "cue_start_ms": 6700742,
+        "near": [
+          {
+            "text": "Dr Banner.",
+            "cue_start_ms": 6691024
+          },
+          {
+            "text": "Now might be a really good time for you to get angry.",
+            "cue_start_ms": 6693861
+          },
+          {
+            "text": "That's my secret, Captain.",
+            "cue_start_ms": 6696530
+          },
+          {
+            "text": "Hold on!",
+            "cue_start_ms": 6713755
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The film shows two Hulks: the first, out of Banner's control, is vicious and brutal; this one, which he chooses to become, can help the team.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "The intention was to impart that there are two Hulks within Banner — the first one we see, when the change is out of his control, is vicious and brutal. The second Hulk, the one he chooses to become, is the Hulk who can help the team and catch his friends when they fall.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ultimates",
+      "start_ms": 2653779,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Another Asgardian?",
+        "cue_start_ms": 2653779,
+        "near": [
+          {
+            "text": "What are you doing?",
+            "cue_start_ms": 2637804
+          },
+          {
+            "text": "And now there's that guy.",
+            "cue_start_ms": 2652152
+          },
+          {
+            "text": "That guy's a friendly? - Doesn't matter.",
+            "cue_start_ms": 2655739
+          },
+          {
+            "text": "If he frees Loki or kills him, the Tesseract's lost.",
+            "cue_start_ms": 2657783
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon had handed Chris Hemsworth The Ultimates graphic novel on the set of Cabin in the Woods, before he was even involved in this film.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "/Film: /Film Visits The Set Of 'The Avengers': Over 60 Things We Learned (2012)",
+          "url": "https://slashfilm.com/60-learned-set-the-avengers",
+          "quote": "Joss Whedon gave Chris Hemsworth a graphic novel of The Ultimates (the modern graphic novel story of The Avengers) on the set of Cabin in the Woods before Whedon was even involved in the project",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "/Film: /Film Visits The Set Of 'The Avengers': Over 60 Things We Learned (2012)",
+          "url": "https://slashfilm.com/60-learned-set-the-avengers",
+          "quote": "The script was influenced by Civil War and the Ultimates comic book storylines.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vulcan-chess",
+      "start_ms": 4196572,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "I mean, what are we, a team?",
+        "cue_start_ms": 4196572,
+        "near": [
+          {
+            "text": "You speak of control, yet you court chaos.",
+            "cue_start_ms": 4192401
+          },
+          {
+            "text": "That's his M.O., isn't it?",
+            "cue_start_ms": 4194736
+          },
+          {
+            "text": "No, we're a chemical mixture that makes chaos.",
+            "cue_start_ms": 4197906
+          },
+          {
+            "text": "We're a time bomb.",
+            "cue_start_ms": 4201034
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon compared the job of fitting all these characters together in one script to playing Vulcan chess.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: /Film Visits The Set Of 'The Avengers': Over 60 Things We Learned (2012)",
+          "url": "https://slashfilm.com/60-learned-set-the-avengers",
+          "quote": "Whedon compares the complexity of the character integration in the script to Vulcan chess.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "war-films",
+      "start_ms": 7423757,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "Three minutes, max.",
+        "cue_start_ms": 7423757,
+        "near": [
+          {
+            "text": "You have a missile headed straight for the city.",
+            "cue_start_ms": 7419586
+          },
+          {
+            "text": "HOW long?",
+            "cue_start_ms": 7422256
+          },
+          {
+            "text": "The payload will wipe out Midtown.",
+            "cue_start_ms": 7425968
+          },
+          {
+            "text": "Jarvis, put everything we got into the thrusters.",
+            "cue_start_ms": 7427678
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon wrote this final battle with war films in mind more than superhero films, to move between so many characters; each hero's moments were typically kept in the cut.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "When writing the final battle scenes, Whedon kept war films more in mind than previous superhero films, a tack that he thought was necessary when having to move between so many characters. Moments showing each character doing their thing were typically never cut in the Chitauri battle",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "widow-first-draft",
+      "start_ms": 732274,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "This is not how I wanted this evening to go.",
+        "cue_start_ms": 732274,
+        "near": [
+          {
+            "text": "I know how you wanted this evening to go.",
+            "cue_start_ms": 735861
+          },
+          {
+            "text": "Believe me",
+            "cue_start_ms": 737738
+          },
+          {
+            "text": "this is better.",
+            "cue_start_ms": 738947
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Whedon, who studied Russian in school, said Black Widow's interrogation was the only scene that stayed exactly as written in his first draft.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Reactor (Tor.com): Secrets Revealed in Joss Whedon's Avengers DVD Commentary (2012)",
+          "url": "https://reactormag.com/secrets-revealed-in-joss-whedons-avengers-dvd-commnetary/",
+          "quote": "Whedon studied Russian lit and language in school, so the first scene with Black Widow was a lot of fun for him to write. Interestingly, it was the only scene that stayed exactly how he had written it in his first draft.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

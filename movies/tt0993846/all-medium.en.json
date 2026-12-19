@@ -1,0 +1,811 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Wolf of Wall Street",
+  "ids": {
+    "imdb": "tt0993846"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10790000,
+    "release": "The.Wolf.of.Wall.Street.2013.1080p.BluRay.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "chanel-yacht",
+      "start_ms": 159947,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and a 170-foot yacht.",
+        "cue_start_ms": 159947,
+        "near": [
+          {
+            "text": "two vacation homes,",
+            "cue_start_ms": 158613
+          },
+          {
+            "text": "Anchors aweigh.",
+            "cue_start_ms": 163284
+          }
+        ]
+      },
+      "text": "That yacht was real, and it had a past: it was originally built in 1961 for Coco Chanel.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Jordan Belfort",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389580129",
+          "quote": "Belfort was the final owner of the luxury yacht Nadine, which was originally built for French fashion designer and businesswoman Coco Chanel in 1961.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "teresa-denise",
+      "start_ms": 566812,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Her name is Teresa. She cuts hair.",
+        "cue_start_ms": 566812,
+        "near": [
+          {
+            "text": "I'm married. I have a wife.",
+            "cue_start_ms": 565144
+          },
+          {
+            "text": "- Congratulations. - Thank you.",
+            "cue_start_ms": 568981
+          }
+        ]
+      },
+      "text": "Teresa, played by Cristin Milioti, is based on Belfort's first wife, Denise Lombardo.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "Belfort's first wife, Denise Lombardo, is renamed Teresa Petrillo",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Cristin Milioti",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390769527",
+          "quote": "Milioti portrayed Jordan Belfort's first wife, Teresa Petrillo",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rothschild-timeline",
+      "start_ms": 941061,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Within a month, L.F. Rothschild,",
+        "cue_start_ms": 941061,
+        "near": [
+          {
+            "text": "My first shitty day as a broker.",
+            "cue_start_ms": 938517
+          },
+          {
+            "text": "an institution since 1899, closed its doors.",
+            "cue_start_ms": 943522
+          }
+        ]
+      },
+      "text": "The film speeds this up. L.F. Rothschild was bought in February 1988 and its holding company filed for bankruptcy in July 1989.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: L.F. Rothschild",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390735731",
+          "quote": "was acquired by Kansas-based Franklin Savings Association in February 1988",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: L.F. Rothschild",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390735731",
+          "quote": "L. F. Rothschild Holdings Inc. filed for Chapter 11 bankruptcy protection in July 1989",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hill-60000",
+      "start_ms": 1325529,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You know, actually, I see that car around.",
+        "cue_start_ms": 1325529,
+        "near": [
+          {
+            "text": "- Nice to meet you. - How you doing?",
+            "cue_start_ms": 1324152
+          },
+          {
+            "text": "- I see it around a lot. - Oh, yeah, where?",
+            "cue_start_ms": 1327405
+          }
+        ]
+      },
+      "text": "Jonah Hill took the SAG minimum, $60,000, to play Donnie. DiCaprio, also a producer, got $10 million. Hill earned an Oscar nomination.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "Jonah Hill revealed in an interview with Howard Stern that he had made only $60,000 on the film",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "while DiCaprio (who also produced) received $10 million",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Jonah Hill",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390132418",
+          "quote": "received his second Academy Award nomination for his work on the latter",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bayside-italian-ice",
+      "start_ms": 1688600,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "he'd become the Quaalude king of Bayside.",
+        "cue_start_ms": 1688600,
+        "near": [
+          {
+            "text": "He was already making so much money selling Quaaludes,",
+            "cue_start_ms": 1685972
+          },
+          {
+            "text": "Getting any pussy with that thing or what?",
+            "cue_start_ms": 1691136
+          }
+        ]
+      },
+      "text": "Belfort really grew up in Bayside. Before college, he and a childhood friend made $20,000 selling Italian ice out of coolers at Jones Beach.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Jordan Belfort",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389580129",
+          "quote": "Belfort was raised in Bayside, Queens.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Jordan Belfort",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389580129",
+          "quote": "Belfort and his close childhood friend Elliot Loewenstern earned $20,000 selling scooped Italian ice from styrofoam coolers to people at Jones Beach",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prieto-swift",
+      "start_ms": 2160237,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And welcome to Stratton Oakmont.",
+        "cue_start_ms": 2160237,
+        "near": [
+          {
+            "text": "with an exact confirmation, Kevin.",
+            "cue_start_ms": 2158778
+          },
+          {
+            "text": "Thanks, man. I'm gonna have a beer.",
+            "cue_start_ms": 2162907
+          }
+        ]
+      },
+      "text": "This was Rodrigo Prieto's first film as Scorsese's cinematographer. Taylor Swift's video for \"The Man\", which he shot, references it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Rodrigo Prieto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377157452",
+          "quote": "Prieto has formed an artistic collaboration with Martin Scorsese on his films The Wolf of Wall Street, Silence, The Irishman, and Killers of the Flower Moon.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Rodrigo Prieto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377157452",
+          "quote": "\"The Man\", which references one of his previous films The Wolf of Wall Street",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vitamin-d-cocaine",
+      "start_ms": 2515050,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "with equal parts cocaine, testosterone, and body fluids.",
+        "cue_start_ms": 2515050,
+        "near": [
+          {
+            "text": "A greed-fest,",
+            "cue_start_ms": 2513757
+          },
+          {
+            "text": "Yes.",
+            "cue_start_ms": 2519388
+          }
+        ]
+      },
+      "text": "The fake cocaine was vitamin D powder. Jonah Hill snorted so much of it that he was hospitalized with bronchitis.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "Vitamin D powder was used as the fake substance for cocaine in the film; Hill was hospitalized with bronchitis due to snorting large quantities during filming.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "swearing-record",
+      "start_ms": 3015592,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Go party your fucking cocks off.",
+        "cue_start_ms": 3015592,
+        "near": [
+          {
+            "text": "But who the fuck wanted to live there?",
+            "cue_start_ms": 3012506
+          },
+          {
+            "text": "We are about to become fucking legends",
+            "cue_start_ms": 3021264
+          }
+        ]
+      },
+      "text": "The film set a Guinness World Record for swearing: \"fuck\" 569 times, about 2.81 profanities a minute, beating Casino's 422.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "The film set a Guinness World Record for the most instances of swearing in a motion picture. It uses the word \"fuck\" 569 times",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "averaging 2.81 profanities per minute",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "Casino (1995), which had respectively 300 and 422 uses of the word",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "robbie-wilde",
+      "start_ms": 3577445,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Naomi and I got along. I mean, we...",
+        "cue_start_ms": 3577445,
+        "near": [
+          {
+            "text": "And it wasn't just about the sex, either.",
+            "cue_start_ms": 3574609
+          },
+          {
+            "text": "We had similar interests and shit.",
+            "cue_start_ms": 3579489
+          }
+        ]
+      },
+      "text": "Olivia Wilde auditioned for Naomi but was judged \"too old\", though DiCaprio was a decade older. The role became Margot Robbie's breakthrough.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "Olivia Wilde auditioned for the role of Naomi, but she was rejected as she was deemed \"too old\" for the role despite DiCaprio being a decade older; the role eventually went to Margot Robbie.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Margot Robbie",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388191286",
+          "quote": "landing her breakthrough role in Martin Scorsese's crime comedy film The Wolf of Wall Street",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-bachelor-party",
+      "start_ms": 4049625,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I held my bachelor party at the Mirage in Las Vegas.",
+        "cue_start_ms": 4049625,
+        "near": [
+          {
+            "text": "- Are you sure? - Yeah.",
+            "cue_start_ms": 4037446
+          },
+          {
+            "text": "The flight there alone was a bacchanal.",
+            "cue_start_ms": 4053295
+          }
+        ]
+      },
+      "text": "Belfort reportedly flew 100 staff and 100 sex workers to Las Vegas for the real bachelor party, ahead of a £600,000 Caribbean wedding.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Nadine Macaluso",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381749804",
+          "quote": "Belfort reportedly flew 100 staff and 100 sex workers to Las Vegas for a bachelor party before their £600,000 Caribbean wedding.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "digital-nights",
+      "start_ms": 4404313,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "at 3:00 in the morning on their stupid helicopter",
+        "cue_start_ms": 4404313,
+        "near": [
+          {
+            "text": "Who is the one who flew in here",
+            "cue_start_ms": 4402311
+          },
+          {
+            "text": "and woke up Skylar? That was you.",
+            "cue_start_ms": 4407274
+          }
+        ]
+      },
+      "text": "Most of the film was shot on film stock. Night scenes and green-screen shots were shot digitally on the Arri Alexa.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "eventually the majority of the film was shot on film stock, while scenes that used green screen effects or low light (mainly the nighttime scenes) were shot with the digital Arri Alexa camera system",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "madden-trunk",
+      "start_ms": 4800166,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Get the shoes. Show them the shoes.",
+        "cue_start_ms": 4800166,
+        "near": [
+          {
+            "text": "Your name is on the box.",
+            "cue_start_ms": 4798665
+          },
+          {
+            "text": "- Show them the shoes. - Okay. Yeah.",
+            "cue_start_ms": 4801793
+          }
+        ]
+      },
+      "text": "The real Steve Madden started his company in 1990 with $1,100, selling shoes out of the trunk of his car.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Steve Madden",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389628369",
+          "quote": "he started Steve Madden, Ltd. with $1,100 in 1990 by selling shoes out of the trunk of his car",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "denham-coleman",
+      "start_ms": 5236310,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "His name is Denham.",
+        "cue_start_ms": 5236310,
+        "near": [
+          {
+            "text": "- You fucking kidding me? - Listen to me.",
+            "cue_start_ms": 5234392
+          },
+          {
+            "text": "He's an agent with the New York office.",
+            "cue_start_ms": 5237687
+          }
+        ]
+      },
+      "text": "Agent Patrick Denham, played by Kyle Chandler, stands in for the real FBI agent Gregory Coleman.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "Kyle Chandler as FBI special agent Patrick Denham portraying Gregory Coleman",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "indicted-1999",
+      "start_ms": 5565389,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, you're investigating me.",
+        "cue_start_ms": 5565389,
+        "near": [
+          {
+            "text": "Who the fuck you been talking to?",
+            "cue_start_ms": 5564105
+          },
+          {
+            "text": "I hear things.",
+            "cue_start_ms": 5566515
+          }
+        ]
+      },
+      "text": "The real investigation ended with Belfort and Porush indicted in 1999 for securities fraud and money laundering. Both pleaded guilty.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Stratton Oakmont",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390631756",
+          "quote": "In 1999, Belfort and Porush were indicted for securities fraud and money laundering. They pleaded guilty",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "aunts-name",
+      "start_ms": 6330403,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Thank God Aunt Emma didn't need too much convincing.",
+        "cue_start_ms": 6330403,
+        "near": [
+          {
+            "text": "Jordan, come in.",
+            "cue_start_ms": 6328610
+          },
+          {
+            "text": "Turned out the British weren't too different from the Swiss.",
+            "cue_start_ms": 6333573
+          }
+        ]
+      },
+      "text": "Real: Belfort tried to launder millions through a Swiss bank account using the name of his wife's aunt.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Nadine Macaluso",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381749804",
+          "quote": "attempted to launder millions of dollars through a Swiss bank account using the name of Macaluso's aunt",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lemmon-1978",
+      "start_ms": 6904102,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "the Lemmon 714 was the Holy Grail.",
+        "cue_start_ms": 6904102,
+        "near": [
+          {
+            "text": "When it comes to Quaaludes,",
+            "cue_start_ms": 6902308
+          },
+          {
+            "text": "- Can you believe it? - Oh, my God.",
+            "cue_start_ms": 6907313
+          }
+        ]
+      },
+      "text": "Lemmon only bought the rights to make Quaalude in 1978. The drug was discontinued in the US in 1985.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Methaqualone",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385795914",
+          "quote": "In 1978, Rorer sold the rights to manufacture Quaalude to the Lemmon Company of Sellersville, Pennsylvania.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Methaqualone",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385795914",
+          "quote": "before the drug was discontinued in the United States in 1985",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dicaprio-globe",
+      "start_ms": 7228008,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fuck. The kid makes it look so goddamn easy.",
+        "cue_start_ms": 7228008,
+        "near": [
+          {
+            "text": "Yes. I can crawl. I can crawl like Skylar.",
+            "cue_start_ms": 7192640
+          },
+          {
+            "text": "Think, you motherfucker, think.",
+            "cue_start_ms": 7238018
+          }
+        ]
+      },
+      "text": "DiCaprio won the Golden Globe for Best Actor in a Musical or Comedy for this role, and was nominated for the Best Actor Oscar.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Jordan Belfort",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389580129",
+          "quote": "Belfort was portrayed by Leonardo DiCaprio, who won the Golden Globe Award for Best Actor – Motion Picture Musical or Comedy and was nominated for an Academy Award for Best Actor for his performance.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lavigne-choking",
+      "start_ms": 7548495,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, my God, I think he's choking, Jordan. Do something.",
+        "cue_start_ms": 7548495,
+        "near": [
+          {
+            "text": "I can't help him. Oh, my God. Jordan.",
+            "cue_start_ms": 7545117
+          },
+          {
+            "text": "- Oh, God. - Baby, I got you.",
+            "cue_start_ms": 7551123
+          }
+        ]
+      },
+      "text": "In the book, Belfort gave mouth-to-mouth to Donna Karan Jeanswear CEO Elliot Lavigne to save him from choking. The film gives the moment to Donnie.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "Former Donna Karan Jeanswear CEO Elliot Lavigne does not appear in the film, but an incident recounted in the book, in which Belfort gives Lavigne mouth-to-mouth resuscitation to save him from choking to death, is similar to a scene in the film involving Donnie.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kimmie-kurtzuba",
+      "start_ms": 7937717,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All of you know Kimmie Belzer, right?",
+        "cue_start_ms": 7937717,
+        "near": [
+          {
+            "text": "Stratton Oakmont is America.",
+            "cue_start_ms": 7931169
+          },
+          {
+            "text": "Yes, we do.",
+            "cue_start_ms": 7939469
+          }
+        ]
+      },
+      "text": "Kimmie, Stratton's only female broker, is Stephanie Kurtzuba. She later played De Niro's wife in Scorsese's The Irishman.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Stephanie Kurtzuba",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1372447913",
+          "quote": "she played Kimmie Belzer, a single mom hired by Jordan Belfort (Leonardo DiCaprio) and the only female stockbroker at the company",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Stephanie Kurtzuba",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1372447913",
+          "quote": "she portrays Irene, the wife of De Niro's character",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sardinia-sinking",
+      "start_ms": 8745149,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The waves are 20 feet high and building.",
+        "cue_start_ms": 8745149,
+        "near": [
+          {
+            "text": "Gale warning. Gale warning.",
+            "cue_start_ms": 8742939
+          },
+          {
+            "text": "Turn around, let's go the other fucking way.",
+            "cue_start_ms": 8747985
+          }
+        ]
+      },
+      "text": "The Nadine really sank, in June 1996 off Sardinia. Belfort admitted he insisted on sailing out in high winds against his captain's advice.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Jordan Belfort",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389580129",
+          "quote": "In June 1996, the yacht sank off the east coast of Sardinia",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Jordan Belfort",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389580129",
+          "quote": "Belfort said that he insisted on sailing out in high winds against the advice of his captain",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-wire",
+      "start_ms": 9378782,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and he also agrees to wear a wire.",
+        "cue_start_ms": 9378782,
+        "near": [
+          {
+            "text": "of all the co-conspirators spanning the last seven years,",
+            "cue_start_ms": 9376363
+          },
+          {
+            "text": "Wait...",
+            "cue_start_ms": 9380868
+          }
+        ]
+      },
+      "text": "Belfort really did turn FBI informant. He wore a wire and testified against many of his partners and employees.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Jordan Belfort",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389580129",
+          "quote": "becoming an informant for the FBI and wearing a covert listening device (\"wire\"), he gave testimony against numerous partners and subordinates in his fraud scheme",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nadine-today",
+      "start_ms": 9733845,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My lawyer said that you're going to prison for 20 years, Jordan.",
+        "cue_start_ms": 9733845,
+        "near": [
+          {
+            "text": "You know what my lawyer said?",
+            "cue_start_ms": 9732302
+          },
+          {
+            "text": "Twenty fucking years. You're never gonna see the kids again.",
+            "cue_start_ms": 9737432
+          }
+        ]
+      },
+      "text": "Nadine Macaluso later became a psychotherapist. In 2022 she said the film's portrayal of the marriage was accurate.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Nadine Macaluso",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381749804",
+          "quote": "is a British-born American psychotherapist",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "On September 28, 2022, Nadine Macaluso, Belfort's ex-wife on whom the character Naomi was based, said that the depiction of Belfort and their relationship was accurate",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "belfort-cameo",
+      "start_ms": 10286606,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to give a warm Auckland, New Zealand welcome",
+        "cue_start_ms": 10286606,
+        "near": [
+          {
+            "text": "So I want you right now",
+            "cue_start_ms": 10284812
+          },
+          {
+            "text": "for my good friend",
+            "cue_start_ms": 10289817
+          }
+        ]
+      },
+      "text": "The host introducing Jordan is the real Jordan Belfort, in a cameo.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390441801",
+          "quote": "the real Jordan Belfort as the Auckland Straight Line host at the end of the film",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

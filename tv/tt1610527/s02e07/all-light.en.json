@@ -1,0 +1,101 @@
+{
+  "format": "factrack/0.2",
+  "title": "Workaholics: Teenage Mutant Ninja Roommates",
+  "ids": {
+    "imdb": "tt1610527"
+  },
+  "episode": {
+    "season": 2,
+    "episode": 7
+  },
+  "reference": {
+    "runtime_ms": 1266335,
+    "release": "Workaholics.S02E07.1080p.BluRay.x264-YELLOWBiRD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "montez",
+      "start_ms": 138430,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Are you looking for Mr. Walker's pool party?",
+        "cue_start_ms": 138430,
+        "near": [
+          {
+            "text": "Oh, wait. I forgot the beer.",
+            "cue_start_ms": 135302
+          },
+          {
+            "text": "Oh! Hey, buddy.",
+            "cue_start_ms": 136470
+          },
+          {
+            "text": "Yeah. - Yeah, we're just going up.",
+            "cue_start_ms": 140766
+          },
+          {
+            "text": "It's gonna be next door in our community pool.",
+            "cue_start_ms": 142267
+          }
+        ]
+      },
+      "text": "The host is Montez, played by Erik Griffin. He was a recurring player in season 1 and joined the main \"also starring\" cast from season 2 on.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Workaholics",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387262215",
+          "quote": "Erik Griffin as Montez Walker (also starring seasons 2–7; recurring season 1)",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bon-jovi",
+      "start_ms": 922296,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Jill Bon Jovi.",
+        "cue_start_ms": 922296,
+        "near": [
+          {
+            "text": "Black. - Black.",
+            "cue_start_ms": 917291
+          },
+          {
+            "text": "Hey, guys. It's me.",
+            "cue_start_ms": 919377
+          },
+          {
+            "text": "Livin' on a prayer that you guys",
+            "cue_start_ms": 923464
+          },
+          {
+            "text": "are still alive and well.",
+            "cue_start_ms": 925299
+          }
+        ]
+      },
+      "text": "Jillian is riffing on Bon Jovi's \"Livin' on a Prayer\". Released in late 1986, it was the band's second No. 1 in a row on the Billboard Hot 100.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Livin' on a Prayer",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384756786",
+          "quote": "Written by Jon Bon Jovi, Richie Sambora and Desmond Child, the single, released in late 1986, performed strongly on both rock and pop radio and its music video was given heavy rotation at MTV, giving the band their first song to reach No. 1 on the Billboard Mainstream Rock chart and their second consecutive No. 1 Billboard Hot 100 hit.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

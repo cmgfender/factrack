@@ -1,0 +1,58 @@
+{
+  "format": "factrack/0.2",
+  "title": "Game of Thrones: The Iron Throne",
+  "ids": {
+    "imdb": "tt0944947"
+  },
+  "episode": {
+    "season": 8,
+    "episode": 6
+  },
+  "reference": {
+    "runtime_ms": 4543775,
+    "release": "Game.of.Thrones.S08E06.1080p.AMZN.WEB-DL.DDP5.1.H.264-GoT"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "water-bottles",
+      "start_ms": 2913733,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "We represent all the great houses,",
+        "cue_start_ms": 2913733,
+        "near": [
+          {
+            "text": "Why just us?",
+            "cue_start_ms": 2904899
+          },
+          {
+            "text": "but whomever we choose,",
+            "cue_start_ms": 2916149
+          },
+          {
+            "text": "they won't just rule over lords and ladies.",
+            "cue_start_ms": 2917525
+          }
+        ]
+      },
+      "text": "Weeks after the coffee cup, two plastic water bottles slipped into this scene, sitting behind the feet of Sam and Davos.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia: The Iron Throne (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387955210",
+          "quote": "In the same scene, two plastic water bottles were spotted by the audience behind John Bradley and Liam Cunningham's feet.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "format": "factrack/0.2",
+  "title": "X-Men",
+  "ids": {
+    "imdb": "tt0120903"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5684930,
+    "release": "X-Men.2000.REMASTERED.PROPER.1080p.BluRay.x265-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "auschwitz-opening",
+      "start_ms": 26444,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Mutation‒ it is the key to our evolution.",
+        "cue_start_ms": 26444,
+        "near": [
+          {
+            "text": "It has enabled us to evolve from a single-celled organism...",
+            "cue_start_ms": 29780
+          },
+          {
+            "text": "into the dominant species on the planet.",
+            "cue_start_ms": 33034
+          },
+          {
+            "text": "This process is slow, normally taking thousands and thousands of years.",
+            "cue_start_ms": 35578
+          }
+        ]
+      },
+      "text": "This Auschwitz prologue was written by Christopher McQuarrie, and Toronto's old Gooderham and Worts Distillery stood in for 1940s Poland.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Den of Geek: How The First X-Men Movie Changed The Superhero Genre (David Hayter interview, 2020)",
+          "url": "https://www.denofgeek.com/movies/how-the-first-x-men-movie-changed-the-superhero-genre",
+          "quote": "The film opens with a scene written by Christopher McQuarrie in which Magneto as a young boy is separated from his parents at Auschwitz",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Exclaim!: 15 Filming Locations From the 'X-Men' Movies You Can Visit in Canada (2016)",
+          "url": "https://exclaim.ca/film/article/15_filming_locations_from_the_x-men_movies_you_can_visit_in_canada",
+          "quote": "To recreate the look of industrial, 1940s Poland, the crew headed southwest of Toronto's city centre to The Gooderham and Worts Distillery.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "buza-beast",
+      "start_ms": 589923,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "This is Laughlin City.",
+        "cue_start_ms": 589923,
+        "near": [
+          {
+            "text": "This is it.",
+            "cue_start_ms": 575409
+          },
+          {
+            "text": "Where are we?",
+            "cue_start_ms": 584835
+          },
+          {
+            "text": "I thought you said you were gonna take me as far as Laughlin City.",
+            "cue_start_ms": 586837
+          }
+        ]
+      },
+      "text": "Listen for a familiar voice: the trucker is George Buza, who played Beast on the 1992 animated X-Men show.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: X-Men (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388487441",
+          "quote": "George Buza, the voice of Beast in X-Men: The Animated Series (1992–1997), as a truck driver.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mount-logan",
+      "start_ms": 1073782,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "My name's Logan.",
+        "cue_start_ms": 1073782,
+        "near": [
+          {
+            "text": "Every time.",
+            "cue_start_ms": 1056389
+          },
+          {
+            "text": "So, what kind of a name is Rogue?",
+            "cue_start_ms": 1061436
+          },
+          {
+            "text": "You know, you should wear your seat belt.",
+            "cue_start_ms": 1081790
+          },
+          {
+            "text": "Look, kid. I don't need advice on auto safety from‒",
+            "cue_start_ms": 1084667
+          }
+        ]
+      },
+      "text": "Claremont named him after Canada's Mount Logan, liking the idea of the tallest mountain naming the shortest character.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Wolverine (character)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389870272",
+          "quote": "Wolverine's name was revealed as \"Logan\" in X-Men #103 (February 1977); Claremont drew inspiration from Canada's Mount Logan, liking \"the idea [of] the tallest mountain being the name of the shortest character\".",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stewart-conspiracy",
+      "start_ms": 1523481,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "I'm Charles Xavier. Would you like some breakfast?",
+        "cue_start_ms": 1523481,
+        "near": [
+          {
+            "text": "That'll be all.",
+            "cue_start_ms": 1505588
+          },
+          {
+            "text": "Bye, Professor. Bye, Kitty.",
+            "cue_start_ms": 1513971
+          },
+          {
+            "text": "Where am I? - Westchester, New York.",
+            "cue_start_ms": 1525775
+          },
+          {
+            "text": "You were attacked. My people brought you here for medical attention.",
+            "cue_start_ms": 1530112
+          }
+        ]
+      },
+      "text": "Singer first pitched Xavier to Patrick Stewart on the set of Conspiracy Theory. Stewart said no at first, since he didn't know who Xavier was.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: X-Men (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388487441",
+          "quote": "Patrick Stewart was first approached by Singer to play Xavier on the set of Conspiracy Theory (1997), which was directed by X-Men executive producer Richard Donner. Stewart initially turned down the role as he didn't know who Xavier was",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "adamantium-gloves",
+      "start_ms": 1969385,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "The metal is an alloy called adamantium.",
+        "cue_start_ms": 1969385,
+        "near": [
+          {
+            "text": "So, couldn't wait to get my shirt off again, huh?",
+            "cue_start_ms": 1948197
+          },
+          {
+            "text": "Supposedly indestructible. It's been surgically grafted to his entire skeleton.",
+            "cue_start_ms": 1972096
+          },
+          {
+            "text": "How could he have survived a procedure like that?",
+            "cue_start_ms": 1977893
+          },
+          {
+            "text": "His mutation. He has uncharted regenerative capability,",
+            "cue_start_ms": 1981355
+          }
+        ]
+      },
+      "text": "In Len Wein's first idea, the adamantium claws were not in his body at all but part of his gloves.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Wolverine (character)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389870272",
+          "quote": "In Wein's original conception, Wolverine was a young adult, and his claws were retractable and part of his gloves, with both made of adamantium.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fever-stock",
+      "start_ms": 2300173,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "stay away from my girl.",
+        "cue_start_ms": 2300173,
+        "near": [
+          {
+            "text": "Yeah, it must just burn you up that a boy like me saved your life, huh?",
+            "cue_start_ms": 2289955
+          },
+          {
+            "text": "You ought to be careful. I might not be there next time.",
+            "cue_start_ms": 2294376
+          },
+          {
+            "text": "Oh, and, Logan,",
+            "cue_start_ms": 2296962
+          }
+        ]
+      },
+      "text": "Logan's lab nightmare was shot on Kodak 5285 reversal stock, cross-processed, and overexposed about a stop so he looks hot and feverish.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Unusual Suspects (Newton Thomas Sigel on X-Men, July 2000)",
+          "url": "http://web.archive.org/web/2005id_/http://www.theasc.com/magazine/july00/suspense/pg3.htm",
+          "quote": "The cinematographer wanted Wolverine to appear hot and feverish in the sequence, so he overexposed by about a stop, bringing out hot highlights along the character’s body.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "American Cinematographer: Unusual Suspects (Newton Thomas Sigel on X-Men, July 2000)",
+          "url": "http://web.archive.org/web/2005id_/http://www.theasc.com/magazine/july00/suspense/pg3.htm",
+          "quote": "Toward that end, Sigel shot the scene with Kodak’s 5285, a reversal stock he actually had a hand in bringing to the market.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stan-lee-hotdog",
+      "start_ms": 2631212,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Is that a mutant?",
+        "cue_start_ms": 2631212,
+        "near": [
+          {
+            "text": "Tommy, let it go! Tommy, please let it go!",
+            "cue_start_ms": 2610400
+          },
+          {
+            "text": "I'm telling Mommy.",
+            "cue_start_ms": 2614904
+          },
+          {
+            "text": "...of this week's U.N. summit.",
+            "cue_start_ms": 2639054
+          },
+          {
+            "text": "With the leaders of over 200 nations attending,",
+            "cue_start_ms": 2641056
+          }
+        ]
+      },
+      "text": "Davison wore only a glued-on codpiece here, among 500 extras, and Stan Lee's hot dog vendor had a cruder line that was cut: 'you look like you could use a wiener!'",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Inverse: How X-Men melted Senator Kelly (Bruce Davison and Michael Fink interview, 2020)",
+          "url": "https://www.inverse.com/entertainment/x-men-senator-kelly-dissolve-melt-scene",
+          "quote": "“I was coming out of the water. He was a hot dog vendor, and I had a codpiece glued on. I was naked with 500 extras all around,” Davison says. “As I walked past the hotdog stand, he says, ‘Ay Senator, you look like you could use a wiener!’",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: List of cameo appearances by Stan Lee",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388645646",
+          "quote": "In X-Men (2000), Lee appears as a hot dog stand vendor on the beach when Robert Kelly emerges naked onshore after escaping from Magneto.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chabon-jubilee",
+      "start_ms": 3112068,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Come on. I'll take care of you.",
+        "cue_start_ms": 3112068,
+        "near": [
+          {
+            "text": "So, what do you say?",
+            "cue_start_ms": 3104519
+          },
+          {
+            "text": "Give these geeks one more shot?",
+            "cue_start_ms": 3107188
+          },
+          {
+            "text": "You promise? - Yeah.",
+            "cue_start_ms": 3116656
+          },
+          {
+            "text": "Yeah, I promise.",
+            "cue_start_ms": 3119700
+          }
+        ]
+      },
+      "text": "Michael Chabon's 1996 pitch also centered on Wolverine and a teen girl, Jubilee, and held the villains back until a second film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: X-Men (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388487441",
+          "quote": "Michael Chabon had pitched a six-page treatment to Fox in 1996, which focused heavily on character development between Wolverine and Jubilee. Under Chabon's plan, the villains would not have been introduced until the second film.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "davison-veins",
+      "start_ms": 3672878,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "The machine emits radiation that triggers mutation in ordinary human beings.",
+        "cue_start_ms": 3672878,
+        "near": [
+          {
+            "text": "Welcome to the future,",
+            "cue_start_ms": 3661659
+          },
+          {
+            "text": "But the mutation is unnatural.",
+            "cue_start_ms": 3677091
+          },
+          {
+            "text": "Kelly's body is rejecting it. His cells began...",
+            "cue_start_ms": 3679259
+          },
+          {
+            "text": "to break down almost immediately.",
+            "cue_start_ms": 3681970
+          }
+        ]
+      },
+      "text": "For Kelly's death Davison spent around 10 hours in makeup, painted with veins and covered in goop, in a chilly Toronto winter. Then he had to do it all again.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Inverse: How X-Men melted Senator Kelly (Bruce Davison and Michael Fink interview, 2020)",
+          "url": "https://www.inverse.com/entertainment/x-men-senator-kelly-dissolve-melt-scene",
+          "quote": "The scene was shot in Toronto, during what Davison recalls as the particularly chilly winter of 1999-2000. The actor estimates he spent around 10 hours in the makeup chair, getting painted with an intricate labyrinth of veins across his face and torso. Then came the slime and goop.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Inverse: How X-Men melted Senator Kelly (Bruce Davison and Michael Fink interview, 2020)",
+          "url": "https://www.inverse.com/entertainment/x-men-senator-kelly-dissolve-melt-scene",
+          "quote": "Something had gone awry, and Senator Kelly had to be dissolved again.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "liberty-burlington",
+      "start_ms": 4306344,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "The torch.",
+        "cue_start_ms": 4306344,
+        "near": [
+          {
+            "text": "Sorry. - You call that a landing?",
+            "cue_start_ms": 4291079
+          },
+          {
+            "text": "...within a mile of the proceedings.",
+            "cue_start_ms": 4316313
+          },
+          {
+            "text": "The first dignitaries started to arrive about an hour ago,",
+            "cue_start_ms": 4318648
+          },
+          {
+            "text": "greeted with a sort of garden-party atmosphere,",
+            "cue_start_ms": 4321484
+          }
+        ]
+      },
+      "text": "Liberty Island's grounds are really Spencer Smith Park in Burlington.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: X-Men (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388487441",
+          "quote": "Spencer Smith Park was used for Liberty Island.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Exclaim!: 15 Filming Locations From the 'X-Men' Movies You Can Visit in Canada (2016)",
+          "url": "https://exclaim.ca/film/article/15_filming_locations_from_the_x-men_movies_you_can_visit_in_canada",
+          "quote": "(Burlington, ON's Spencer Smith Park acts as a substitute for Liberty Island)",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prove-it",
+      "start_ms": 4672877,
+      "duration_ms": 6600,
+      "anchor": {
+        "text": "Prove it. - You're a dick.",
+        "cue_start_ms": 4672877,
+        "near": [
+          {
+            "text": "You're not part of the group.",
+            "cue_start_ms": 4647310
+          },
+          {
+            "text": "Hey, hey, it's me.",
+            "cue_start_ms": 4670792
+          },
+          {
+            "text": "Everybody get out of here.",
+            "cue_start_ms": 4700571
+          }
+        ]
+      },
+      "text": "Joss Whedon's rewrite left only two dialogue exchanges in the finished film, and this is one of them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The A.V. Club: Joss Whedon interview (2001)",
+          "url": "https://avclub.com/joss-whedon-1798208181",
+          "quote": "JW: \"'It's me.' 'Prove it.' 'You're a dick.'\" Hey, it got a laugh.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: X-Men (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388487441",
+          "quote": "the finished film contained only two dialogue exchanges that Whedon had contributed.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ellis-school",
+      "start_ms": 5070149,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Thanks. Don't mention it.",
+        "cue_start_ms": 5070149,
+        "near": [
+          {
+            "text": "Scott, when I tell you, open your eyes. No.",
+            "cue_start_ms": 5044457
+          },
+          {
+            "text": "Trust me. - You drop something?",
+            "cue_start_ms": 5046959
+          },
+          {
+            "text": "We gotta get her out of there. Cyclops, can you hit it?",
+            "cue_start_ms": 5072443
+          },
+          {
+            "text": "The rings are too fast. I'll kill her. - Just shoot it.",
+            "cue_start_ms": 5076530
+          }
+        ]
+      },
+      "text": "The Ellis Island summit was really an old school building in Toronto, with some 500 extras playing the world leaders.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "American Cinematographer: Unusual Suspects (Newton Thomas Sigel on X-Men, July 2000)",
+          "url": "http://web.archive.org/web/2005id_/http://www.theasc.com/magazine/july00/suspense/pg3.htm",
+          "quote": "Standing in for Ellis Island during the shoot was an old school building in Toronto, and some 500 extras portrayed the world leaders.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "woody-allen-cut",
+      "start_ms": 5604182,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "Doesn't it ever wake you in the middle of the night?",
+        "cue_start_ms": 5604182,
+        "near": [
+          {
+            "text": "The feeling that someday they will pass that foolish law...",
+            "cue_start_ms": 5606810
+          },
+          {
+            "text": "or one just like it and come for you...",
+            "cue_start_ms": 5609730
+          },
+          {
+            "text": "and your children?",
+            "cue_start_ms": 5614151
+          }
+        ]
+      },
+      "text": "The first cut ran about two hours and 10 minutes and was so talky the team nicknamed it 'Woody Allen's X-Men'.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Den of Geek: How The First X-Men Movie Changed The Superhero Genre (David Hayter interview, 2020)",
+          "url": "https://www.denofgeek.com/movies/how-the-first-x-men-movie-changed-the-superhero-genre",
+          "quote": "the first cut of the movie was like two hours and 10 minutes long, and we called it, “Woody Allen’s X-Men” because it was just all talk and there wasn’t enough action to sustain the film.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}
