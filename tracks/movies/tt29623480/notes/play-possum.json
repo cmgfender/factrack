@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "play-possum",
+  "start_ms": 1061180,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Bartlett!",
+    "cue_start_ms": 1061180,
+    "near": [
+      {
+        "text": "Try being pretty with my tail jammed in your eye.",
+        "cue_start_ms": 1057135
+      },
+      {
+        "text": "Stop jamming your tail in your sister's eye.",
+        "cue_start_ms": 1062843
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Real opossums play dead when terrified: they go limp, their heart rate halves and their breathing becomes almost undetectable.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Virginia opossum",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392112319",
+      "quote": "the Virginia opossum is noted for feigning death in response to extreme fear",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Virginia opossum",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392112319",
+      "quote": "Heart rate drops by half, and breathing rate is so slow and shallow it is hardly detectable.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
