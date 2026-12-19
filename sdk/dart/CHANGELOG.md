@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Subtitles (SPEC 8.1 step 2, 3.4): control characters other than whitespace (NUL, escape codes, DEL, C1) are removed
+  from a note's text and the AI label before it is written, as a stray NUL can make a player read the whole file as
+  another encoding; the schemas now refuse them in note text. New vector `render/13-untrusted-control-characters`.
 - Subtitles (SPEC 2, 8.1, 6.7): Korean and emoji count as two columns, so a Korean note is wrapped to fit the screen;
   one very long word no longer squeezes the rest of a note into a narrow column (notes are re-wrapped no narrower
   than 21 columns); the "ⓘ" prefix is joined to the first word, so it never stands alone at the end of a line; and on

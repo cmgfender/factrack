@@ -1090,6 +1090,10 @@ String _clean(String t) => _trim(t.replaceAll(RegExp(r'\s+'), ' '));
 const _plainMap = {'<': '\u2039', '>': '\u203a', '{': '(', '}': ')'};
 String _plain(String t) => t.replaceAllMapped(RegExp(r'[<>{}]'), (m) => _plainMap[m[0]]!);
 
+/// Control characters that aren't whitespace: a stray NUL can make a player read the whole file as another encoding.
+final _controls = RegExp('[\u0000-\u0008\u000e-\u001f\u007f-\u009f]');
+String _noControls(String t) => t.replaceAll(_controls, '');
+
 // A line may not start with closing punctuation, or end with opening punctuation (kinsoku shori).
 final _noStart = '、。，．・：；？！ー）」』】〕〉》〙〗｝］〟’”ゝゞヽヾぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ'.runes.toSet();
 final _noEnd = '（「『【〔〈《〘〖｛［〝‘“'.runes.toSet();
@@ -1181,13 +1185,14 @@ List<List<dynamic>> _notePages(Json track, String prefix, [String label = unchec
     }
     final full = note['duration_ms'] as int;
     if (duration < (full < _cutShortMs ? full : _cutShortMs)) continue; // cut too short to read: the next note takes over
-    final body = _plain(_clean(note['text'] as String));
+    final body = _plain(_clean(_noControls(note['text'] as String)));
     final lead = _trim(prefix).isNotEmpty ? _clean(prefix) : '';
     // A prefix ending in a space stays with the first word (a no-break space, written as a space)
     final join = lead.isNotEmpty && body.isNotEmpty && RegExp(r'\s$').hasMatch(prefix) ? '\u00a0' : '';
     var text = '$lead$join$body';
     // SPEC 8.1 step 2: say it's unchecked AI, with no-break spaces so the label is never split across two lines
-    if (unchecked(note) && _trim(label).isNotEmpty) text = _trim('$text (${_plain(_clean(label)).replaceAll(' ', '\u00a0')})');
+    final kept = _plain(_clean(_noControls(label)));
+    if (unchecked(note) && kept.isNotEmpty) text = _trim('$text (${kept.replaceAll(' ', '\u00a0')})');
     final pl = pages(text);
     if (join.isNotEmpty) pl[0][0] = pl[0][0].replaceFirst('\u00a0', ' ');
     final sizes = [for (final p in pl) p.fold<int>(0, (n, l) => n + _cps(l))];

@@ -169,7 +169,7 @@ express. Readers follow 11.1, which is more forgiving.
 | `anchor` | yes | object | The dialogue line spoken at `start_ms`: `text` (non-empty) and `cue_start_ms` (when that line starts in the reference copy) |
 | `anchor.near` | no | array | Up to 4 nearby lines, `{"text", "cue_start_ms"}`, used when another release words the anchor line differently |
 | `lang` | yes | string | Language of `text` |
-| `text` | yes | string | 1 to 200 characters of plain text in the writer's own words (3.4). No line breaks, tabs, `<`, `>`, `{`, `}` or links (put those in `sources`) |
+| `text` | yes | string | 1 to 200 characters of plain text in the writer's own words (3.4). No line breaks, tabs or other control characters (U+0000–U+001F, U+007F–U+009F), `<`, `>`, `{`, `}` or links (put those in `sources`) |
 | `category` | no | string | One of the categories in 3.3. Absent means `other` |
 | `spoiler` | no | boolean | `true` if the note gives away something that happens later in the film or show (a twist, an ending, who survives). Absent means `false` |
 | `sources` | yes | array | At least one proof (3.4) |
@@ -697,12 +697,15 @@ then the rest. A server MAY also drop an own note (not an edit) that states the 
 A Renderer writes a track as SubRip text:
 
 1. Sort notes by `start_ms`, then `id`.
-2. Collapse and trim the note's `text`. Replace `<` by `‹` (U+2039), `>` by `›` (U+203A), `{` by `(` and `}` by `)`,
-   so a note can never restyle or move the subtitles. If the prefix (default `ⓘ `, U+24D8 U+0020) isn't empty after
+2. Remove the control characters that aren't whitespace (U+0000–U+0008, U+000E–U+001F, U+007F–U+009F) from the
+   note's `text` (a stray NUL can make a player read the whole file as another encoding), then collapse and trim it.
+   Replace `<` by `‹` (U+2039), `>` by `›` (U+203A), `{` by `(` and `}` by `)`, so a note can never restyle or move
+   the subtitles. If the prefix (default `ⓘ `, U+24D8 U+0020) isn't empty after
    trimming, the text is the prefix collapsed and trimmed, then a no-break space (U+00A0) if the prefix ended in
    whitespace and the text isn't empty, then the text. That no-break space keeps the prefix on its first word's line
    (step 3), so `ⓘ` never stands alone; it is written as a space (U+0020). For an unchecked AI note (5), append a space and
-   the label in parentheses, `(AI, not checked)`, with the same replacements and collapsed and trimmed, its spaces
+   the label in parentheses, `(AI, not checked)`, with the same removals and replacements and collapsed and trimmed (if
+   anything is left), its spaces
    written as no-break spaces (U+00A0) so a line never breaks inside it; then trim again. A Renderer **MAY** use the
    label translated into the track's language, and **MUST NOT** leave it out.
 3. **Wrap** greedily at 42 columns. Split the text at spaces into words. Within a word, a line may also break before
@@ -1153,4 +1156,5 @@ be the same copy, so a title's `reference.hash` lets an app playing that exact f
 **Video files.** Apps and Servers that scan folders read files with these extensions, in any letter case: `3gp`,
 `avi`, `divx`, `flv`, `iso`, `m2ts`, `m4v`, `mkv`, `mov`, `mp4`, `mpeg`, `mpg`, `mts`, `ogm`, `ogv`, `ts`, `vob`,
 `webm`, `wmv`. Files and folders whose names start with `.`, and folders named `extras`, `featurettes`, `behind the
-scenes`, `deleted scenes`, `trailers` or `samples`, are not titles.
+scenes`, `deleted scenes`, `trailers` or `samples`, are not titles. Nor are the files inside a DVD or Blu-ray
+folder (`VIDEO_TS`, `BDMV`): they are pieces of one disc.
