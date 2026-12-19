@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "alto-nido",
+  "start_ms": 1419960,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "-Where do you live? -Hollywood. Alto Nido Apartments.",
+    "cue_start_ms": 1419960,
+    "near": [
+      {
+        "text": "-Are you married, Mr... -Name is Gillis. Single.",
+        "cue_start_ms": 1416665
+      },
+      {
+        "text": "There's something wrong with your car, you said.",
+        "cue_start_ms": 1423506
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Alto Nido is real: an apartment block at 1851 Ivar Ave. in central Hollywood, often home to struggling writers.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Sunset Boulevard (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+      "quote": "a real apartment block in central Hollywood that was often home to struggling writers",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Sunset Boulevard (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+      "quote": "It is located at 1851 Ivar Ave.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

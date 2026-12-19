@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "rebel-house",
+  "start_ms": 782157,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "It was a great big white elephant of a place.",
+    "cue_start_ms": 782157,
+    "near": [
+      {
+        "text": "telling them where to pick up the jalopy.",
+        "cue_start_ms": 776526
+      },
+      {
+        "text": "The kind crazy movie people built in the crazy '20s.",
+        "cue_start_ms": 785702
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The same house turns up again in Rebel Without a Cause, before the Gettys tore it down for an office building.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Sunset Boulevard (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+      "quote": "The house was later featured in Nicholas Ray's Rebel Without a Cause (1955).",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Sunset Boulevard (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+      "quote": "It was demolished by the Gettys in 1957 to make way for the construction of an office building.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

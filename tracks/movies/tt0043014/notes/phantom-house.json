@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "phantom-house",
+  "start_ms": 716633,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I had landed myself in the driveway of some big mansion",
+    "cue_start_ms": 716633,
+    "near": [
+      {
+        "text": "that looked run-down and deserted.",
+        "cue_start_ms": 720011
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The mansion isn't on Sunset at all. It stood on Wilshire Boulevard, empty so long that it was nicknamed the \"Phantom House\".",
+  "category": "location",
+  "sources": [
+    {
+      "name": "TCM",
+      "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+      "quote": "Location scenes at Norma Desmond's mansion were shot not on Sunset Boulevard, but rather on Wilshire Boulevard.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Sunset Boulevard (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+      "quote": "which earned it the nickname \"Phantom House\"",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
