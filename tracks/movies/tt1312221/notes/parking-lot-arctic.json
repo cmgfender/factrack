@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "parking-lot-arctic",
+  "start_ms": 64333,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Can we talk?",
+    "cue_start_ms": 64333,
+    "near": [
+      {
+        "text": "Captain!",
+        "cue_start_ms": 61958
+      },
+      {
+        "text": "Hmm.",
+        "cue_start_ms": 69375
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The \"Farthest North\" is a parking lot at Netflix's Toronto studio. From the deck you could see downtown Toronto, which visual effects painted out.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Motion Picture Association",
+      "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+      "quote": "“Farthest North” is actually the parking lot of Netflix studio in Toronto.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Motion Picture Association",
+      "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+      "quote": "What you would see from the top of the ship deck would be downtown Toronto, so “Thank you, visual effects, for taking that out and extending our ice expanse!”",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

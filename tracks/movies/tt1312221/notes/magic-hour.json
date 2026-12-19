@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "magic-hour",
+  "start_ms": 3367916,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "A storm is coming!",
+    "cue_start_ms": 3367916,
+    "near": [
+      {
+        "text": "Herr Harlander!",
+        "cue_start_ms": 3365625
+      },
+      {
+        "text": "My cane.",
+        "cue_start_ms": 3371875
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The storm sequence starts as the sun sets into magic hour, then moves to the roof in the rain and lightning. Laustsen calls it \"kind of a headache\" at first.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "TheWrap",
+      "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+      "quote": "The scene starts as the sun is disappearing, becoming the magic hour, and they’re running to the rooftop in the rain and lightning.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "TheWrap",
+      "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+      "quote": "It was fantastic to do it, but very complicated and kind of a headache in the beginning.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
