@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "kelvin-name",
+  "start_ms": 82036,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "We sent you a transmission. Did you receive it?",
+    "cue_start_ms": 82036,
+    "near": [
+      {
+        "text": "USS Kelvin, go for Starfleet base. Starfleet Base.",
+        "cue_start_ms": 78906
+      },
+      {
+        "text": "Kelvin, can you double-check those readings?",
+        "cue_start_ms": 83997
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The USS Kelvin honours both J.J. Abrams' grandfather and the physicist and engineer Lord Kelvin.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Star Trek (2009 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+      "quote": "USS Kelvin, the ship Kirk's father serves on, is named after J.J. Abrams' grandfather, as well as the physicist and engineer Lord Kelvin (William Thomson).",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

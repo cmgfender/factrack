@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "narada-size",
+  "start_ms": 128000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Captain, are you seeing this?",
+    "cue_start_ms": 110290,
+    "near": [
+      {
+        "text": "You're 75000 kilometers from the Klingon border.",
+        "cue_start_ms": 108457
+      },
+      {
+        "text": "My God.",
+        "cue_start_ms": 114647
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Nero's mining ship, the Narada, was designed to be five miles long and several miles across.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Star Trek (2009 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+      "quote": "while the Romulan Narada is five miles long and several miles wide",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
