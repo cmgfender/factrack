@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "cloth-ghost",
+  "start_ms": 2227640,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "But this was real weird.",
+    "cue_start_ms": 2227640,
+    "near": [
+      {
+        "text": "And I gotta say, weird things happen to me a lot.",
+        "cue_start_ms": 2224303
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Animating on twos broke cloth simulation, so Imageworks added a ghost in-between frame that nobody animated and audiences never see, then removed it.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Cartoon Brew: 'If It's Not Broke, Break It': Sony Imageworks' Renegade Approach To 'Spider-Man: Into the Spider-Verse'",
+      "url": "https://www.cartoonbrew.com/feature-film/if-its-not-broke-break-it-sony-imageworks-renegade-approach-to-spider-man-into-the-spider-verse-167321.html",
+      "quote": "That meant, as far as Imageworks was concerned, a need to break the pipeline anywhere they could",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Cartoon Brew: 'If It's Not Broke, Break It': Sony Imageworks' Renegade Approach To 'Spider-Man: Into the Spider-Verse'",
+      "url": "https://www.cartoonbrew.com/feature-film/if-its-not-broke-break-it-sony-imageworks-renegade-approach-to-spider-man-into-the-spider-verse-167321.html",
+      "quote": "Cloth simulations on characters’ wardrobe proved particularly challenging when animation was done on 2s.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Cartoon Brew: 'If It's Not Broke, Break It': Sony Imageworks' Renegade Approach To 'Spider-Man: Into the Spider-Verse'",
+      "url": "https://www.cartoonbrew.com/feature-film/if-its-not-broke-break-it-sony-imageworks-renegade-approach-to-spider-man-into-the-spider-verse-167321.html",
+      "quote": "a ghost in-between frame that the audience never sees and animation never actually animated, but it allows the simulation to actually be continuous.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Cartoon Brew: 'If It's Not Broke, Break It': Sony Imageworks' Renegade Approach To 'Spider-Man: Into the Spider-Verse'",
+      "url": "https://www.cartoonbrew.com/feature-film/if-its-not-broke-break-it-sony-imageworks-renegade-approach-to-spider-man-into-the-spider-verse-167321.html",
+      "quote": "Software was written to allow those simulations to occur despite the non-continuous motion, and for the ghost frames to be removed.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
