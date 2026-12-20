@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "wires",
+  "start_ms": 3440000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "What is that? Is it a script?",
+    "cue_start_ms": 3547640,
+    "near": [
+      {
+        "text": "It's a play.",
+        "cue_start_ms": 3549520
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "They're hanging on wires against a green screen above a roofless set. Chazelle says this float is the film's only real effects-built sequence.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Yahoo Movies",
+      "url": "https://www.yahoo.com/movies/la-la-land-how-ryan-gosling-and-emma-stone-soared-among-the-stars-at-the-griffith-observatory-160926876.html",
+      "quote": "the actors were hoisted up on wires to a green screen positioned above the ceilingless set",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Inverse",
+      "url": "https://www.inverse.com/article/24970-damien-chazelle-interview-la-la-land-how-was-la-la-land-shot",
+      "quote": "There was never a situation, except with the outer space stuff, there was never a sequence that was kind of built through visual effects.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

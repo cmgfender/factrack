@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "phone-call",
+  "start_ms": 488240,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- What, Ruby? - Jessica's on the phone.",
+    "cue_start_ms": 488240,
+    "near": [
+      {
+        "text": "- I don't know, I guess I thought... - One second.",
+        "cue_start_ms": 483800
+      },
+      {
+        "text": "Um, tell her I'll call her back.",
+        "cue_start_ms": 490960
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This humiliation happened to Gosling: a casting director took a call about her lunch plans while he was doing a crying scene.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: La La Land",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+      "quote": "Gosling was performing a crying scene in an audition and the casting director took a phone call during it, talking about her lunch plans while he was emoting.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
