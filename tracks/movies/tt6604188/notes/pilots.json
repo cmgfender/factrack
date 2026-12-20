@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "pilots",
+  "start_ms": 5465543,
+  "duration_ms": 7100,
+  "anchor": {
+    "text": "Base, this is Raven-1.",
+    "cue_start_ms": 5465543,
+    "near": [
+      {
+        "text": "Enemy aircraft engaging. I'm defensive.",
+        "cue_start_ms": 5467003
+      },
+      {
+        "text": "Multiple bandits. Redirecting to primary target.",
+        "cue_start_ms": 5471924
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The composers are flying the jets. Those F-35 pilots are Trent Reznor and Atticus Ross of Nine Inch Nails.",
+  "category": "easter-egg",
+  "sources": [
+    {
+      "name": "Wikipedia: Tron: Ares",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392461060",
+      "quote": "Nine Inch Nails members Trent Reznor and Atticus Ross make cameo appearances as two F-35 pilots.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

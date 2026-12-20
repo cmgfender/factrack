@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "data",
+  "start_ms": 87600,
+  "duration_ms": 7500,
+  "anchor": {
+    "text": "Computer, freeze program.",
+    "cue_start_ms": 87600,
+    "near": [
+      {
+        "text": "What is this place?",
+        "cue_start_ms": 83040
+      },
+      {
+        "text": "Oh, you're still feverish.",
+        "cue_start_ms": 85040
+      },
+      {
+        "text": "Computer, end program.",
+        "cue_start_ms": 92240
+      },
+      {
+        "text": "Picard to Enterprise.",
+        "cue_start_ms": 99800
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Imagine Patrick Stewart trying to end a holodeck program as Data. That was the role he was first considered for.",
+  "category": "cast",
+  "sources": [
+    {
+      "name": "Wikipedia: Jean-Luc Picard",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387787658",
+      "quote": "Patrick Stewart, who had a background in live theater at the Royal Shakespeare Company, was initially considered for the role of Data.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

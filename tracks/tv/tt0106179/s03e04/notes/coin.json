@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "coin",
+  "start_ms": 1449880,
+  "duration_ms": 6200,
+  "anchor": {
+    "text": "He won the seat from somebody else by flippin' a coin for it.",
+    "cue_start_ms": 1449880,
+    "near": [
+      {
+        "text": "I'm not following.",
+        "cue_start_ms": 1441120
+      },
+      {
+        "text": "The Big Bopper was not supposed to be on the plane with Buddy Holly.",
+        "cue_start_ms": 1445680
+      },
+      {
+        "text": "- I'm still not following. - Imagine all the things that had to occur,.__",
+        "cue_start_ms": 1454200
+      },
+      {
+        "text": "_.not only in his life but in everybody else's,...",
+        "cue_start_ms": 1458560
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Valens won that coin toss. The Big Bopper traded seats with Jennings because he had the flu.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: The Day the Music Died",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392166216",
+      "quote": "On February 3, 1959, American rock and roll musicians Buddy Holly, Ritchie Valens, and \"The Big Bopper\" J. P. Richardson were killed in a plane crash near Clear Lake, Iowa, together with pilot Roger Peterson.",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "name": "Wikipedia: The Day the Music Died",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392166216",
+      "quote": "Richardson, suffering from the flu, swapped places with Jennings, taking his seat on the plane, while Allsup lost his seat to Valens on a coin toss.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

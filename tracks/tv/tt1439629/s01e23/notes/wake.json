@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "wake",
+  "start_ms": 180147,
+  "duration_ms": 7800,
+  "anchor": {
+    "text": "Hello?",
+    "cue_start_ms": 180147,
+    "near": [
+      {
+        "text": "What is going on?",
+        "cue_start_ms": 189924
+      },
+      {
+        "text": "The paintball game was starting,",
+        "cue_start_ms": 191725
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Jeff wakes up in the wrong movie. This deserted campus is Greendale’s version of the empty streets in 28 Days Later.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: Modern Warfare (Community)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382886777",
+      "quote": "The opening scene refers to 28 Days Later.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
