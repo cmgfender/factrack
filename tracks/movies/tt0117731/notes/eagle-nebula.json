@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "eagle-nebula",
+  "start_ms": 386000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "-Bizet? -Berlioz. What do you have?",
+    "cue_start_ms": 394519,
+    "near": [
+      {
+        "text": "We finished our first sensor sweep of the Neutral Zone.",
+        "cue_start_ms": 399024
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The nebula is modeled on the Eagle Nebula. ILM reused a particle renderer built for Twister to churn its gas.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Star Trek: First Contact",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391162708",
+      "quote": "was charged with creating the star cluster, modeled after the Eagle Nebula.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Star Trek: First Contact",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391162708",
+      "quote": "A particle render that ILM had devised for the earlier tornado film Twister was used to create a turbulent look within the nebula.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
