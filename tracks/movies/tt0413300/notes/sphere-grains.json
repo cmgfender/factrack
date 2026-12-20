@@ -1,0 +1,29 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sphere-grains",
+  "start_ms": 1780000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Yeah? - It's me.",
+    "cue_start_ms": 1821069,
+    "near": [
+      {
+        "text": "On! Hey.",
+        "cue_start_ms": 1823113
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Piles of grains were simulated as spheres: one sphere per grain, or one sphere standing in for a cluster of 10-50 grains, depending on the shot.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "AWN VFXWorld: Spider-Man 3: Breaking Down Sandman",
+      "url": "https://www.awn.com/vfxworld/spider-man-3-breaking-down-sandman",
+      "quote": "So the nice thing about that system was that it allowed us to simulate sand grains piling up, and what we'd do is have each sand grain represented by a single sphere. In the case of a very close-up shot or even a shot that might be a little wider, each sphere would represent a cluster of 10-50 sand grains.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

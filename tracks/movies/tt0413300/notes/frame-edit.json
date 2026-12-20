@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "frame-edit",
+  "start_ms": 5330000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Stings, doesn't it? - I protected you in high school.",
+    "cue_start_ms": 5322442,
+    "near": [
+      {
+        "text": "Now I'm gonna kick your little ass. - Ooh!",
+        "cue_start_ms": 5325153
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "With both fighters unmasked, faces were edited frame by frame: a couple of frames from one take, a couple from another, sometimes a few frames of a CG face between.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide: Spiderman, The Technical Web we Weave",
+      "url": "https://www.fxguide.com/fxfeatured/spiderman_-_the_technical_web_we_weave/",
+      "quote": "Spiderman 3 features a lot more sequences requiring face replacement both with spiderman and his nemesis Harry Osborn battling without any face masks",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "name": "fxguide: Spiderman, The Technical Web we Weave",
+      "url": "https://www.fxguide.com/fxfeatured/spiderman_-_the_technical_web_we_weave/",
+      "quote": "In order to use several different passes of facial performance for a particular shot we might use a couple of frames from one take then a couple of frames from another take and then in the middle we would throw in a couple of frames from the CG face.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

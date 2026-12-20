@@ -1,0 +1,45 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "maya-previs",
+  "start_ms": 1255000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Harry.",
+    "cue_start_ms": 1282490,
+    "near": [
+      {
+        "text": "Harry?",
+        "cue_start_ms": 1277026
+      },
+      {
+        "text": "Harry!",
+        "cue_start_ms": 1284950
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Previs for scenes like this moved into Maya, so the effects team could build on it instead of starting from scratch as before. The animation team stayed at about 20 animators.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide: Spiderman, The Technical Web we Weave",
+      "url": "https://www.fxguide.com/fxfeatured/spiderman_-_the_technical_web_we_weave/",
+      "quote": "For this latest incarnation, the effects team moved the pre-viz team onto Maya, gave them their own rigs and collaborated quite closely early on to roughly translate the storyboards into animatics.",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "name": "fxguide: Spiderman, The Technical Web we Weave",
+      "url": "https://www.fxguide.com/fxfeatured/spiderman_-_the_technical_web_we_weave/",
+      "quote": "The main bottleneck occurred due to the pre-viz team working in Lightwave and outputting their files as standard movie files which the effects team, working in Maya, would then need to build up from scratch.",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "name": "fxguide: Spiderman, The Technical Web we Weave",
+      "url": "https://www.fxguide.com/fxfeatured/spiderman_-_the_technical_web_we_weave/",
+      "quote": "the size of the animation team was kept to almost the same level as that of Spiderman 2 – around 20 animators.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
