@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "fireworks-dragon",
+  "start_ms": 5733000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Fred, I've been thinking exactly the same thing.",
+    "cue_start_ms": 5684710,
+    "near": [
+      {
+        "text": "...I've always felt our futures lay outside the world of academic achievement.",
+        "cue_start_ms": 5680873
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The fireworks dragon is a 3D model that MPC animated to emit and launch firework particles, each able to act as its own light.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Animation World Network",
+      "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+      "quote": "For the 'fireworks dragon', we animated a 3D geometry that was used to emit and launch firework particles.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Animation World Network",
+      "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+      "quote": "a shader that allowed each particle to act as an individual light source",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
