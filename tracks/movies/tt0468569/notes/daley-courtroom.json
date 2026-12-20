@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "daley-courtroom",
+  "start_ms": 868688,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "All rise. The Honorable Judge Freel presiding.",
+    "cue_start_ms": 868688,
+    "near": [
+      {
+        "text": "I don't. I make my own luck.",
+        "cue_start_ms": 864100
+      },
+      {
+        "text": "I thought the DA just played golf with the mayor.",
+        "cue_start_ms": 872900
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This courtroom is in Chicago's Daley Center, which also plays the outside of Wayne Enterprises.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: The Dark Knight",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391917754",
+      "quote": "The Dark Knight includes Chicago locations such as Lake Michigan",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "name": "Wikipedia: The Dark Knight",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391917754",
+      "quote": "Daley Center (Wayne Enterprises exteriors and a courtroom); The Berghoff restaurant (GCPD arresting mobsters)",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
