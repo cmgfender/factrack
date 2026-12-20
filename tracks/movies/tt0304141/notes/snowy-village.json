@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "snowy-village",
+  "start_ms": 3836820,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- We have a killer on the loose. - Sirius Black in Hogsmeade!",
+    "cue_start_ms": 3836820,
+    "near": [
+      {
+        "text": "...into my pub every other night! - We have...",
+        "cue_start_ms": 3832357
+      },
+      {
+        "text": "And what would bring him here?",
+        "cue_start_ms": 3840365
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Some of Hogsmeade is an MPC digital matte painting, and much of the snow is digitally enhanced.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Animation World Network",
+      "url": "https://www.awn.com/vfxworld/real-magic-harry-potter-and-prisoner-azkaban",
+      "quote": "a digital matte painting of Hogsmeade village, a photoreal bird, wand effects, digital snow enhancement",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "willow-rig",
+  "start_ms": 5334943,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Move!",
+    "cue_start_ms": 5334943,
+    "near": [
+      {
+        "text": "Come on!",
+        "cue_start_ms": 5331023
+      },
+      {
+        "text": "Duck!",
+        "cue_start_ms": 5340407
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Watson rode a swinging rig for this. Effects artists followed her movement and added the tree's limbs to match.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Animation World Network",
+      "url": "https://www.awn.com/vfxworld/real-magic-harry-potter-and-prisoner-azkaban",
+      "quote": "The physical effects team engineered Hermione onto a rig, which swung her around, and the digital team tracked her motion and built the swinging branches around her.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
