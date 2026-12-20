@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "stealth-raid",
+  "start_ms": 525640,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Find Batroc...",
+    "cue_start_ms": 525640,
+    "near": [
+      {
+        "text": "Hey!",
+        "cue_start_ms": 524280
+      },
+      {
+        "text": "If I don't hear anything in two minutes...",
+        "cue_start_ms": 526720
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Fights like this raid were rehearsed for months. Here the aim was stealth: Cap takes enemies down quietly so no alarm goes up.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Captain America: The Winter Soldier",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392252715",
+      "quote": "The fight scenes were staged for months",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Captain America: The Winter Soldier",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392252715",
+      "quote": "the raid on the S.H.I.E.L.D. vessel had stealthiness as the Captain knocked out enemies to avert detection",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
