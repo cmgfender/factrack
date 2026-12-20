@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "bacon",
+  "start_ms": 345200,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Can I ask what is the purpose of putting them back in, sir?",
+    "cue_start_ms": 345200,
+    "near": [
+      {
+        "text": "You really think that's where the liver goes, sir?",
+        "cue_start_ms": 341200
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Godwin's scarred face started from a Francis Bacon painting, whose distorted face was pinned in the team's production bible.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "TheWrap",
+      "url": "https://thewrap.com/poor-things-creative-team-design-interview",
+      "quote": "There was a picture of a Francis Bacon painting in our production bible,",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "TheWrap",
+      "url": "https://thewrap.com/poor-things-creative-team-design-interview",
+      "quote": "And that distorted face was a reference for Baxter.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

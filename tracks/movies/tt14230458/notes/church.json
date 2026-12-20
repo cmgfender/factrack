@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "church",
+  "start_ms": 7155367,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Do you refer to me, sir?",
+    "cue_start_ms": 7155367,
+    "near": [
+      {
+        "text": "You look well.",
+        "cue_start_ms": 7153158
+      },
+      {
+        "text": "A man doesn't normally introduce himself to his wife.",
+        "cue_start_ms": 7157492
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This London church is really on the outskirts of Budapest.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Poor Things (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391180178",
+      "quote": "Scenes set at a church in London were filmed at a church on the outskirts of Budapest.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
