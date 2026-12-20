@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "test-screening",
+  "start_ms": 8090000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "We should close his eyes.",
+    "cue_start_ms": 7888853,
+    "near": [
+      {
+        "text": "Don't you think?",
+        "cue_start_ms": 7891489
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "At a test screening in Chicago, viewers called the unfinished film \"amazing and dark\" and \"the most perfect Harry Potter film\".",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Harry Potter and the Deathly Hallows – Part 1",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392301722",
+      "quote": "attended a test screening for Deathly Hallows – Part 1 in Chicago.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: Harry Potter and the Deathly Hallows – Part 1",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392301722",
+      "quote": "The unfinished film gained rave reviews from test screeners, some of whom labelled it \"amazing and dark\" and \"the most perfect Harry Potter film\".",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
