@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "lake-leaves",
+  "start_ms": 5633308,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "The Beauxbatons champion, Miss Delacour...",
+    "cue_start_ms": 5633308,
+    "near": [
+      {
+        "text": "... has unfortunately been forced to retire...",
+        "cue_start_ms": 5635644
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Framestore's lake bed is all CG. Some shots have several thousand floating leaves, moved by code adapted from its hair system.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Animation World Network",
+      "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-2-wizard-competitions-deatheaters-and-voldemort",
+      "quote": "In some shots, we had several thousand leaves floating around.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Animation World Network",
+      "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-2-wizard-competitions-deatheaters-and-voldemort",
+      "quote": "we developed a new code, derived from our hair system, to control the movement of the leaves with currents and turbulences.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
