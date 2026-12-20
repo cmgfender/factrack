@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "loki-solvers",
+  "start_ms": 6908757,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Sub teams, two minutes!",
+    "cue_start_ms": 6908757,
+    "near": [
+      {
+        "text": "Let's get in there!",
+        "cue_start_ms": 6910425
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Water behaves differently as waves, wakes and foam, so the effects team wrote a set of solvers in its Loki system, one per state, with sharper detail around the boats.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "befores & afters: Why the CG water in The Way of Water looks so good",
+      "url": "https://beforesandafters.com/2022/12/21/why-the-cg-water-in-the-way-of-water-looks-so-good/",
+      "quote": "invested deeply into specific R&D on fluid solvers within their in-house simulation framework Loki",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "name": "befores & afters: Why the CG water in The Way of Water looks so good",
+      "url": "https://beforesandafters.com/2022/12/21/why-the-cg-water-in-the-way-of-water-looks-so-good/",
+      "quote": "What we realized is that water exists in all these different states, so we wrote a suite of solvers in Loki, each one tuned for the optimal state.",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "name": "befores & afters: Why the CG water in The Way of Water looks so good",
+      "url": "https://beforesandafters.com/2022/12/21/why-the-cg-water-in-the-way-of-water-looks-so-good/",
+      "quote": "when we had a bunch of boats in the water, we could do high-res solves over and around the boats and blend it into the bigger tank.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
