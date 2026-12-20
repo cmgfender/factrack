@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "rocks-chain",
+  "start_ms": 3500000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "And now our fourth and final contestant.",
+    "cue_start_ms": 3466099,
+    "near": [
+      {
+        "text": "... and so each one of them will proceed to the next task.",
+        "cue_start_ms": 3462012
+      },
+      {
+        "text": "Harry! Harry! Harry!",
+        "cue_start_ms": 3471146
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "ILM's physics simulations crack and tumble the rocks under the dragon's knuckles and snap its chain when it takes off.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Computer Graphics World",
+      "url": "https://www.cgw.com/Publications/CGW/2006/Volume-29-Issue-1-January-2006-/A-Draconian-Test.aspx",
+      "quote": "rigid-body simulations caused CG rocks to crack, tumble, and fall away when the dragon planted its knuckles on the ground.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Computer Graphics World",
+      "url": "https://www.cgw.com/Publications/CGW/2006/Volume-29-Issue-1-January-2006-/A-Draconian-Test.aspx",
+      "quote": "They also made the chain snap, fall, and hit the rocks when the dragon took flight",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

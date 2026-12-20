@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sirius-cameras",
+  "start_ms": 2541383,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Sirius.",
+    "cue_start_ms": 2541383,
+    "near": [
+      {
+        "text": "And make sure you're alone.",
+        "cue_start_ms": 2539422
+      },
+      {
+        "text": "P. S:",
+        "cue_start_ms": 2543051
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Buf filmed Gary Oldman with five synchronized cameras and used his tracked face to drive these CG logs.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Animation World Network",
+      "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-1-hogwarts-magic-spells-and-miscellaneous-wizardry",
+      "quote": "we filmed Gary performing the scene in front of five synchronized cameras positioned at 180° around him.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Animation World Network",
+      "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-1-hogwarts-magic-spells-and-miscellaneous-wizardry",
+      "quote": "We then tracked his facial movements with our proprietary motion capture software, and applied this data to our CG logs.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
