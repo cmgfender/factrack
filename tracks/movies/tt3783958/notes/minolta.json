@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "minolta",
+  "start_ms": 3380000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "What is that? Is it a script?",
+    "cue_start_ms": 3547640,
+    "near": [
+      {
+        "text": "It's a play.",
+        "cue_start_ms": 3549520
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The star projector is a 1950s Minolta found on eBay. It doesn't actually work; the stars are movie magic.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Yahoo Movies",
+      "url": "https://www.yahoo.com/movies/la-la-land-how-ryan-gosling-and-emma-stone-soared-among-the-stars-at-the-griffith-observatory-160926876.html",
+      "quote": "We found a vintage Minolta projector from the 1950s on eBay",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Yahoo Movies",
+      "url": "https://www.yahoo.com/movies/la-la-land-how-ryan-gosling-and-emma-stone-soared-among-the-stars-at-the-griffith-observatory-160926876.html",
+      "quote": "the Minolta's starry projections are all movie magic — the projector didn't actually work",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

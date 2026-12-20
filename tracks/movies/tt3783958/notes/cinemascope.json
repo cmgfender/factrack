@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "cinemascope",
+  "start_ms": 5000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "It's another hot, sunny day today here in Southern California.",
+    "cue_start_ms": 26320,
+    "near": [
+      {
+        "text": "Temperature is 84 for downtown Los Angeles,",
+        "cue_start_ms": 29040
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That vintage \"Presented in CinemaScope\" card is a wink: the film was shot in the old 2.55:1 shape, though not in true CinemaScope, which no longer exists.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Motion Picture Association",
+      "url": "https://www.motionpictures.org/?p=7408",
+      "quote": "a retro-looking PRESENTED IN CINEMASCOPE logo takes over the screen",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Wikipedia: La La Land",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+      "quote": "in CinemaScope's 2.55:1 aspect ratio, but not in true CinemaScope as that technology is no longer available",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
