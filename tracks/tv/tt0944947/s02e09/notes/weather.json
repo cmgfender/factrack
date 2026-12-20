@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "weather",
+  "start_ms": 2109765,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "The mud gate, go now!",
+    "cue_start_ms": 2109765,
+    "near": [
+      {
+        "text": "First and second squads, to the gate! To the mud gate!",
+        "cue_start_ms": 2111600
+      },
+      {
+        "text": "Any man dies with a clean sword,",
+        "cue_start_ms": 2114803
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Belfast supplied the wind and rain for free. The weather machines could stay off.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Game of Thrones: Blackwater",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1380244521",
+      "quote": "Marshall said that the battle's filming took place at a quarry near Belfast, Northern Ireland over the course of \"very cold, rainy, muddy nights\". Belfast's cold and wet climate was so harsh that weather machines were not needed to simulate the wind and rain, and Benioff insisted that the actors' exhaustion was not faked.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

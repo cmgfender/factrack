@@ -1,0 +1,55 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Rick and Morty: Pickle Rick",
+  "ids": {
+    "imdb": "tt2861424"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 3
+  },
+  "reference": {
+    "runtime_ms": 1397830,
+    "release": "Rick.and.Morty.S03E03.Pickle.Rick.1080p.Amazon.WEB-DL.DD+5.1.H.264-QOQ.en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "question",
+    "divorce",
+    "desert",
+    "roach",
+    "wong",
+    "rats",
+    "suit",
+    "footage",
+    "trejo",
+    "comic",
+    "gravity",
+    "therapy",
+    "commentary",
+    "win"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-20",
+      "runtime_ms": 1397830,
+      "notes": {
+        "comic": 965999,
+        "commentary": 1306506,
+        "desert": 280548,
+        "divorce": 161429,
+        "footage": 731765,
+        "gravity": 1149516,
+        "question": 24225,
+        "rats": 489356,
+        "roach": 359292,
+        "suit": 614815,
+        "therapy": 1212111,
+        "trejo": 805973,
+        "win": 1387754,
+        "wong": 405973
+      },
+      "quiet": []
+    }
+  }
+}

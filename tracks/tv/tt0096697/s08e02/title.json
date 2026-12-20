@@ -1,0 +1,55 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Simpsons: You Only Move Twice",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 8,
+    "episode": 2
+  },
+  "reference": {
+    "runtime_ms": 1365663,
+    "release": "The.Simpsons.S08E02.INTERNAL.DVDRip.XviD-TOPAZ"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "smithers",
+    "daniels",
+    "goodbyes",
+    "pets",
+    "scorpio",
+    "homer",
+    "website",
+    "hair",
+    "hammocks",
+    "bont",
+    "marge",
+    "spy",
+    "broncos",
+    "bassey"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-20",
+      "runtime_ms": 1365663,
+      "notes": {
+        "bassey": 1323689,
+        "bont": 1065330,
+        "broncos": 1306938,
+        "daniels": 194527,
+        "goodbyes": 277143,
+        "hair": 720586,
+        "hammocks": 875374,
+        "homer": 524290,
+        "marge": 1122955,
+        "pets": 327694,
+        "scorpio": 406539,
+        "smithers": 67867,
+        "spy": 1209308,
+        "website": 620519
+      },
+      "quiet": []
+    }
+  }
+}

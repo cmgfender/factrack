@@ -1,0 +1,62 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Buffy the Vampire Slayer: Hush",
+  "ids": {
+    "imdb": "tt0118276"
+  },
+  "episode": {
+    "season": 4,
+    "episode": 10
+  },
+  "reference": {
+    "runtime_ms": 2662625,
+    "release": "Buffy S04E10 Hush.DVDRip.HI.cc.en.20FOX"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "talk",
+    "nightmare",
+    "romance",
+    "rhyme",
+    "tara",
+    "silence",
+    "smile",
+    "faces",
+    "kiss",
+    "mime",
+    "slides",
+    "floating",
+    "daylight",
+    "vending",
+    "emmy"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-20",
+      "runtime_ms": 2662625,
+      "notes": {
+        "daylight": 2375206,
+        "emmy": 2595143,
+        "faces": 1189771,
+        "floating": 1938936,
+        "kiss": 1340105,
+        "mime": 1516965,
+        "nightmare": 140057,
+        "rhyme": 396213,
+        "romance": 244027,
+        "silence": 782532,
+        "slides": 1685901,
+        "smile": 1035034,
+        "talk": 2620,
+        "tara": 614631,
+        "vending": 2455887
+      },
+      "quiet": [
+        [
+          1941587,
+          2375206
+        ]
+      ]
+    }
+  }
+}

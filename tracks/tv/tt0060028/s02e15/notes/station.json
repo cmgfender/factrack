@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "station",
+  "start_ms": 10619,
+  "duration_ms": 8500,
+  "anchor": {
+    "text": "Deep Space Station K-7 now within sensor range, captain.",
+    "cue_start_ms": 10619,
+    "near": [
+      {
+        "text": "Mr. Chekov, this flight is supposed to provide experience and knowledge.",
+        "cue_start_ms": 14832
+      },
+      {
+        "text": "How close will we come to the Klingon outpost",
+        "cue_start_ms": 19461
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "K-7 started on an aerospace drawing board. Its design borrows from a real space station proposal Douglas Aircraft made in 1959.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: The Trouble with Tribbles",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391352417",
+      "quote": "The special effects design for the K-7 Space Station in the episode was based on actual 1959 design by Douglas Aircraft Corporation for the space station.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

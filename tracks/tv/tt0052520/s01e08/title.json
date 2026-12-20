@@ -1,0 +1,51 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Twilight Zone: Time Enough at Last",
+  "ids": {
+    "imdb": "tt0052520"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 8
+  },
+  "reference": {
+    "runtime_ms": 1405800,
+    "release": "Twilight.Zone.1959.01.08.Time.Enough.at.Last.DVD.PAL.24m14s21f.ENG.CB"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "magazine",
+    "dickens",
+    "glasses",
+    "voice",
+    "librarian",
+    "vault",
+    "lonely",
+    "director",
+    "favorites",
+    "stairs",
+    "film",
+    "burns"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-20",
+      "runtime_ms": 1405800,
+      "notes": {
+        "burns": 1368920,
+        "dickens": 68760,
+        "director": 1077480,
+        "favorites": 1171960,
+        "film": 1263880,
+        "glasses": 186000,
+        "librarian": 496520,
+        "lonely": 845560,
+        "magazine": 25240,
+        "stairs": 1227400,
+        "vault": 732520,
+        "voice": 316840
+      },
+      "quiet": []
+    }
+  }
+}

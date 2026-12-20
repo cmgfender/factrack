@@ -1,0 +1,51 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Simpsons: Cape Feare",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 5,
+    "episode": 2
+  },
+  "reference": {
+    "runtime_ms": 1313543,
+    "release": "The.Simpsons.S05E02.Cape.Feare.DVDRip.XviD-MATiCEK-English"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "couch",
+    "padding",
+    "fingers",
+    "mystery",
+    "theme",
+    "pitch",
+    "hats",
+    "rakes",
+    "rebound",
+    "mask",
+    "uniform",
+    "handoff"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-20",
+      "runtime_ms": 1313543,
+      "notes": {
+        "couch": 102533,
+        "fingers": 356119,
+        "handoff": 1281744,
+        "hats": 835498,
+        "mask": 1088785,
+        "mystery": 465028,
+        "padding": 191622,
+        "pitch": 771635,
+        "rakes": 950847,
+        "rebound": 1014911,
+        "theme": 567831,
+        "uniform": 1181911
+      },
+      "quiet": []
+    }
+  }
+}
