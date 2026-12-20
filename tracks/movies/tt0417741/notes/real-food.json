@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "real-food",
+  "start_ms": 3611168,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I'm counting on you, Ron. I have two Galleons on Gryffindor, yeah?",
+    "cue_start_ms": 3611168,
+    "near": [
+      {
+        "text": "- Nice hat! - Ron, you're a loser.",
+        "cue_start_ms": 3608561
+      },
+      {
+        "text": "- Looking good, Ron. - Loser!",
+        "cue_start_ms": 3614400
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "All the food in the Great Hall is real, since the cast eat it. Health and Safety rules meant it had to be swapped every few hours.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Rotten Tomatoes",
+      "url": "https://editorial.rottentomatoes.com/article/rt-visits-the-set-of-harry-potter-and-the-halfblood-prince",
+      "quote": "Every foodstuff we see is real, we’re told, because the actors and extras will have to eat it.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Rotten Tomatoes",
+      "url": "https://editorial.rottentomatoes.com/article/rt-visits-the-set-of-harry-potter-and-the-halfblood-prince",
+      "quote": "Health and Safety says it has to be replaced every few hours if it’s being eaten.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
