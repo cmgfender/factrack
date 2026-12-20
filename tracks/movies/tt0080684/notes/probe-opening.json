@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "probe-opening",
+  "start_ms": 150000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Echo Three to Echo Seven.",
+    "cue_start_ms": 214257,
+    "near": [
+      {
+        "text": "(COMLINK BEEPS)",
+        "cue_start_ms": 212630
+      },
+      {
+        "text": "Han, old buddy, do you read me?",
+        "cue_start_ms": 216259
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The opening was long planned as Luke riding his tauntaun. In early 1980 Lucas swapped it for this Star Destroyer launching probes.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: The Empire Strikes Back",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392213522",
+      "quote": "In early 1980, Lucas changed the long-planned opening of Luke riding his tauntaun to a shot of the Star Destroyer launching probes.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
