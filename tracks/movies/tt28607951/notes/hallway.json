@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "hallway",
+  "start_ms": 100000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "No? You waiting for someone else?",
+    "cue_start_ms": 155447,
+    "near": [
+      {
+        "text": "Hi. I'm Ani.",
+        "cue_start_ms": 153320
+      },
+      {
+        "text": "All right. Are you sure?",
+        "cue_start_ms": 158909
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This slow-motion walk down the back hallway was a scouting find: the club really did lap dances just a few feet from that corridor.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Motion Picture Association",
+      "url": "https://www.motionpictures.org/2025/01/anora-cinematographer-drew-daniels-on-an-old-school-approach-to-modern-misguided-love/",
+      "quote": "The slow-motion tracking shot following the girls dancing is one of my favorites.",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Motion Picture Association",
+      "url": "https://www.motionpictures.org/2025/01/anora-cinematographer-drew-daniels-on-an-old-school-approach-to-modern-misguided-love/",
+      "quote": "we stumbled upon this hallway in the back where lap dances were performed just three feet away",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
