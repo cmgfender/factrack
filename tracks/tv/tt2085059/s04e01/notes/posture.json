@@ -1,0 +1,37 @@
+{
+  "id": "posture",
+  "start_ms": 3602240,
+  "duration_ms": 9100,
+  "anchor": {
+    "text": "[doorbell rings]",
+    "cue_start_ms": 3602240,
+    "near": [
+      {
+        "text": "-It's the door. -[Nanette] Oh, OK.",
+        "cue_start_ms": 3589720
+      },
+      {
+        "text": "-Pause game. -[whirring]",
+        "cue_start_ms": 3594200
+      },
+      {
+        "text": "-Dudani, pick me up. -You got it. Stand by.",
+        "cue_start_ms": 3609000
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Watch how real-world Nanette carries herself. Milioti made small changes to her posture and mannerisms to distinguish her from the copy.",
+  "category": "cast",
+  "sources": [
+    {
+      "name": "Wikipedia: USS Callister",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387427088",
+      "quote": "Milioti aimed to change her posture and mannerisms slightly between Nanette in the real world and the virtual world.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}
