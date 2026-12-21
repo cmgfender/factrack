@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "railway",
+  "start_ms": 1495148,
+  "duration_ms": 9400,
+  "anchor": {
+    "text": "- Do you hear that? - We must be getting close.",
+    "cue_start_ms": 1480148,
+    "near": [
+      {
+        "text": "All we need to do is catch up with the train.",
+        "cue_start_ms": 1474308
+      },
+      {
+        "text": "We can't be far behind.",
+        "cue_start_ms": 1476477
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Scotland’s Glenfinnan Viaduct became so famous as the Harry Potter bridge that transport police had to warn visitors to stay off the tracks.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Glenfinnan Viaduct",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391420339",
+      "quote": "The Glenfinnan Viaduct has attracted increased fame beyond Scotland as a filming location for the Harry Potter film series, featuring in four of the films. Thus, the viaduct is sometimes referred to as \"The Harry Potter Bridge\".",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Wikipedia: Glenfinnan Viaduct",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391420339",
+      "quote": "After its appearance in Harry Potter, British Transport Police had to warn fans not to walk on the viaduct after a handful of close calls between pedestrians and trains had occurred.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
