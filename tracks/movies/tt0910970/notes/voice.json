@@ -1,0 +1,37 @@
+{
+  "id": "voice",
+  "start_ms": 824884,
+  "duration_ms": 9100,
+  "anchor": {
+    "text": "(WALL-E SCREAMING)",
+    "cue_start_ms": 824884,
+    "near": [
+      {
+        "text": "(SHIP RUMBLING)",
+        "cue_start_ms": 813139
+      },
+      {
+        "text": "(WARBLING IN CONFUSION)",
+        "cue_start_ms": 814306
+      },
+      {
+        "text": "(ENGINES POWERING DOWN)",
+        "cue_start_ms": 832825
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "WALL-E gets around with help from eBay. Burtt spotted a hand-cranked generator in Island in the Sky and bought a matching one from 1950.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: WALL-E",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392127372",
+      "quote": "Burtt saw a hand-cranked electrical generator while watching Island in the Sky, and bought an identical, unpacked device from 1950 on eBay to use for WALL-E moving around.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}
