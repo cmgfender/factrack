@@ -47,6 +47,10 @@ If you run a server, you control its settings, library data, logs, saved facts a
 - Sign out of GitHub to remove the local vote-sharing token. Reactions and reports already posted remain on GitHub until removed there. Sign out on each connected device if you want to stop posting across devices.
 - Requests to external services you choose are subject to their own retention and deletion policies. Contact the provider or server operator for data they control.
 
+## Children
+
+Factrack is for a general audience and isn't directed at children under 13. If you think a child has sent us personal information, a parent or guardian can email [Help@charleschuckcharlie.com](mailto:Help@charleschuckcharlie.com) and we'll delete it.
+
 ## Support, privacy and reports
 
 For help, to report objectionable content privately or to ask about access or deletion, email [Help@charleschuckcharlie.com](mailto:Help@charleschuckcharlie.com). We use your email address and what you send to handle your request. Include only what’s needed. Never include passwords, API keys, pairing codes or private server addresses.
