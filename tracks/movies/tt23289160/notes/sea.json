@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sea",
+  "start_ms": 6377625,
+  "duration_ms": 9200,
+  "anchor": {
+    "text": "Maintain speed, some damage inevitable.",
+    "cue_start_ms": 6377625,
+    "near": [
+      {
+        "text": "Maintain course, Hibiki!",
+        "cue_start_ms": 6372834
+      },
+      {
+        "text": "Hibiki, maintain course!",
+        "cue_start_ms": 6375197
+      },
+      {
+        "text": "Hibiki closing in, 4 meters!",
+        "cue_start_ms": 6385275
+      },
+      {
+        "text": "- Brace for impact! - Brace for impact!",
+        "cue_start_ms": 6390580
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Yamazaki estimates the water work generated more than a petabyte of data. The toughest part was Godzilla thrashing around on the surface.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "'Godzilla Minus One' VFX: Redesigning an Iconic Monster for New Era",
+      "url": "https://www.indiewire.com/features/craft/godzilla-minus-one-vfx-redesign-takashi-yamazaki-1234944878/",
+      "quote": "“The water simulation at the end was extremely difficult,” Yamazaki offered, “especially when Godzilla went berserk, moving around, performing a lot of action on the surface of the water. It put a huge strain on all of our rendering engines, so we created so much data in the process that when we added it all up it was easily over a petabyte.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

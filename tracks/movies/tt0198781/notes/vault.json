@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "vault",
+  "start_ms": 4095210,
+  "duration_ms": 8600,
+  "anchor": {
+    "text": "Don't look down!",
+    "cue_start_ms": 4095210,
+    "near": [
+      {
+        "text": "-Whoa. -Oh, boy.",
+        "cue_start_ms": 4082820
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Sets like this door vault took serious computing power. Pixar had 3,500 processors at work on this movie. Toy Story had just 200.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Monsters, Inc.",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392582170",
+      "quote": "The complexity of the shots in the film, including elaborate sets such as the door vault, required more computing power to render than any of Pixar's earlier efforts combined.",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Wikipedia: Monsters, Inc.",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392582170",
+      "quote": "The render farm in place for Monsters, Inc. was made up of 3500 Sun Microsystems processors, compared with 1,400 for Toy Story 2 and only 200 for Toy Story, both built on Sun's own RISC-based SPARC processor architecture.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
