@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "threshold",
+  "start_ms": 1798563,
+  "duration_ms": 9000,
+  "anchor": {
+    "text": "If it drops below 50, it blows up.",
+    "cue_start_ms": 1798563,
+    "near": [
+      {
+        "text": "There's a bomb on a bus.",
+        "cue_start_ms": 1791689
+      },
+      {
+        "text": "Once the bus goes 50 miles an hour, the bomb is armed.",
+        "cue_start_ms": 1793892
+      },
+      {
+        "text": "What do you do? What do you do!",
+        "cue_start_ms": 1802867
+      },
+      {
+        "text": "I'd wanna know what bus it was.",
+        "cue_start_ms": 1806337
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Annie would have had a much easier drive in Yost’s first conception. The bomb could tolerate 20 mph until a friend talked him up to 50.",
+  "category": "adaptation",
+  "sources": [
+    {
+      "name": "Wikipedia: Speed (1994 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390923602",
+      "quote": "He initially envisioned a bomb that would detonate if the bus dropped below 20 mph, but a friend suggested raising the speed limit to 50 mph.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

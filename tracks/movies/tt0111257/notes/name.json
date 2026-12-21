@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "name",
+  "start_ms": 123468,
+  "duration_ms": 8800,
+  "anchor": {
+    "text": "Hey, this area's restricted.",
+    "cue_start_ms": 235468,
+    "near": [
+      {
+        "text": "Oh, hi. Yeah, I know. They called me down here.",
+        "cue_start_ms": 237570
+      },
+      {
+        "text": "Some of this wiring got screwed up.",
+        "cue_start_ms": 240173
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The script was called Minimum Speed. Graham Yost decided “minimum” was a poor way to sell a thriller and chopped the title in half.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Speed (1994 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390923602",
+      "quote": "Originally titled Minimum Speed, Yost renamed it Speed to avoid negative connotations associated with \"minimum\".",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
