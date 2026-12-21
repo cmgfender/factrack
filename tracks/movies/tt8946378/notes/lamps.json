@@ -1,0 +1,41 @@
+{
+  "id": "lamps",
+  "start_ms": 1121396,
+  "duration_ms": 9600,
+  "anchor": {
+    "text": "Bells ringing?",
+    "cue_start_ms": 1121396,
+    "near": [
+      {
+        "text": "Harlan shouted the phrase...",
+        "cue_start_ms": 1110720
+      },
+      {
+        "text": "You tell her or I will!",
+        "cue_start_ms": 1112654
+      },
+      {
+        "text": "That's none of your business.",
+        "cue_start_ms": 1131573
+      },
+      {
+        "text": "You stay out of my marriage.",
+        "cue_start_ms": 1133009
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "As daylight shifted outside, the crew measured its colour with a spectrometer. Steve Yedlin wrote software to make the lights inside follow it.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Steve Yedlin ASC / Knives Out - British Cinematographer",
+      "url": "https://britishcinematographer.co.uk/steve-yedlin-asc-knives-out/",
+      "quote": "He was able to match the various fixtures to the natural, and ever-changing, window light by measuring the window light's chromaticity with a spectrometer and employing self-developed software that could calculate the requisite RGBWW blends to match the target color with the custom fixtures.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}

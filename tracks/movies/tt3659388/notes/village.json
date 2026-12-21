@@ -1,0 +1,33 @@
+{
+  "id": "village",
+  "start_ms": 801716,
+  "duration_ms": 7200,
+  "anchor": {
+    "text": "Hello, this is Mark Watney, astronaut.",
+    "cue_start_ms": 956716,
+    "near": [
+      {
+        "text": "I'm entering this log for the record...",
+        "cue_start_ms": 961513
+      },
+      {
+        "text": "in case I don't make it.",
+        "cue_start_ms": 964741
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Inside the Hab we’re in Hungarian wine country. Korda Studios is in the village of Etyek, west of Budapest.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: The Martian (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+      "quote": "Korda Studios, a location 26 kilometres (16 mi) west of Budapest, Hungary, in the wine-making village of Etyek, was chosen for filming interior scenes of The Martian. It had one of the largest sound stages in the world.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}

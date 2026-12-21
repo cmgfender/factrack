@@ -1,0 +1,41 @@
+{
+  "id": "slingshot",
+  "start_ms": 5087666,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "What good is a flyby if we can't get Watney off the surface?",
+    "cue_start_ms": 5087666,
+    "near": [
+      {
+        "text": "...pick up whatever provisions we need and now we're accelerating towards Mars.",
+        "cue_start_ms": 5075130
+      },
+      {
+        "text": "Now, we're going too fast at this point to fall into orbit but... we can do a flyby.",
+        "cue_start_ms": 5083171
+      },
+      {
+        "text": "Watney would intercept using the MAV.",
+        "cue_start_ms": 5090827
+      },
+      {
+        "text": "And then we just head home.",
+        "cue_start_ms": 5098218
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "A gravity assist would have been high on NASA’s list from the beginning. Robotic explorers have used it and the Apollo programme had it as a fallback.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: The Martian (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+      "quote": "The plot key to the eventual rescue plan is gravity assist, a well-known practice that has been used on a number of robotic planetary exploration missions and served as a backup strategy on crewed Apollo missions. It would have been one of the first approaches that everyone within NASA would have considered.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}

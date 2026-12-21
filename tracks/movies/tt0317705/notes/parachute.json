@@ -1,0 +1,37 @@
+{
+  "id": "parachute",
+  "start_ms": 4250627,
+  "duration_ms": 8700,
+  "anchor": {
+    "text": "We're not gonna panic, we're not... Look out!",
+    "cue_start_ms": 4241627,
+    "near": [
+      {
+        "text": "- Mom! - Everybody calm down.",
+        "cue_start_ms": 4236422
+      },
+      {
+        "text": "I'll tell you what we're not gonna do.",
+        "cue_start_ms": 4239558
+      },
+      {
+        "text": "- Oh, my God! Who's idea was this? - What are we gonna do?",
+        "cue_start_ms": 4255474
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Helen’s parachute trick uses a flat version of her body shaped like a gingerbread man. It moves in sync with her regular skeleton.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Elastigirl",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388590260",
+      "quote": "To create the effect of Helen transforming into a parachute, the team adapted the curve deformer to use flat, surface-based geometry. They developed a flattened gingerbread man-like version of her body that moved in sync with her standard skeleton, which allowed them to venture beyond simple linear stretches and transitions into broader, more malleable shapes.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}

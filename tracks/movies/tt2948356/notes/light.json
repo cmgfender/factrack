@@ -1,0 +1,43 @@
+{
+  "id": "light",
+  "start_ms": 5344880,
+  "duration_ms": 8900,
+  "anchor": {
+    "text": "Run.",
+    "cue_start_ms": 5344880,
+    "near": [
+      {
+        "text": "I'll go ahead and I'll take that case now.",
+        "cue_start_ms": 5333320
+      },
+      {
+        "text": "You know what? I think Nick and I will just take this to the ZPD.",
+        "cue_start_ms": 5335320
+      },
+      {
+        "text": "I got you! Come here, come here.",
+        "cue_start_ms": 5357240
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Disney adapted the lighting software from Big Hero 6 for this cast. It had to follow light rays all the way through thick animal fur.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Fur technology makes Zootopia's bunnies believable",
+      "url": "https://www.engadget.com/2016/03/04/fur-technology-makes-zootopias-bunnies-believable/",
+      "quote": "Disney's secret animation weapon is the Hyperion rendering system.",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Fur technology makes Zootopia's bunnies believable",
+      "url": "https://www.engadget.com/2016/03/04/fur-technology-makes-zootopias-bunnies-believable/",
+      "quote": "Disney first introduced the renderer with Big Hero 6 (2014). But with Zootopia, the engineers had to add a new fur paradigm to the existing software. So the renderer also followed the rays as they moved through dense animal fur.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}
