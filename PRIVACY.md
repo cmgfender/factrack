@@ -1,96 +1,54 @@
 # Factrack privacy policy
 
-_Last updated: 8 December 2026_
+Updated December 21, 2026
 
-This policy covers the Factrack app for Apple TV and iPhone and the open-source Factrack server and libraries.
+This policy covers Factrack for Apple TV and iPhone, its optional Live Activity service, and the open-source server and libraries. Features vary by version. You can use Factrack without creating a Factrack account. The apps have no advertising or advertising tracking. We don’t sell personal data.
 
-## The short version
+## Your library and playback
 
-Factrack does not collect, sell or share any data about you. There are no accounts, no analytics, no ads and no
-tracking.
+You choose your media source. Plex, Jellyfin, Emby or your own Factrack server receives requests to sign in, browse and play media. The service can see what you request and play. See [Plex’s privacy policy](https://www.plex.tv/about/privacy-legal/) if you use Plex. The app stores the media sign-in token in the device Keychain. Connecting a different media source replaces the previous sign-in.
 
-## Where your media is
+When you pair an iPhone with your Factrack server, the phone supplies its device name and saves a pairing token in the Keychain. Your server can tell the app which title and player are active and the playback position.
 
-The app plays your videos from one place at a time: Plex, or (experimental) Jellyfin, Emby or media folders shared
-by your own Factrack server. Choosing a new place replaces the old one, and its sign-in is removed.
+The apps save preferences and cache library and fact information on your device. Apple TV uses this information for Home, badges and Top Shelf. Watch Anything can remember your place. Preferences and recent votes, including the text of the facts you rate, can sync between your devices through iCloud.
 
-## What stays on your Apple TV or iPhone
+## Following on iPhone
 
-- **Your media sign-in.** For Plex, Plex gives the app a sign-in token. For Jellyfin or Emby, you sign in with Quick
-  Connect or your user name and password; the app keeps only the token the server gives back, never your password.
-  The token and your server's address are kept in the device's Keychain only (not iCloud) and are only ever sent
-  to the place they came from.
-- **Your settings,** such as note size and corner, which notes you see, and your Factrack server's address. They are
-  saved on your Apple TV. If you turn on "This Apple TV" facts, your choice of AI service and model and your yes to
-  what is sent are also kept in your iCloud, so your other Apple TVs use the same settings.
-- **Your votes.** Your 👍 and 👎 are kept on the device, so a fact you hid stays hidden.
-- **A list of which of your titles have notes,** so the Home screen row, badges and Top Shelf show quickly, and
-  copies of the latest notes lists, so notes show even when a source is slow. They stay on your Apple TV.
+You can enter a playback time manually. If you choose to listen, on-device speech recognition matches dialogue to your place in a title. Listening stops when the app goes into the background. Factrack doesn’t save or upload microphone audio or recognized words. If you scan the clock on your TV, the image is processed on your iPhone and isn’t saved or uploaded.
 
-## On iPhone
+## Live facts on the Lock Screen
 
-- **The microphone, only when you sync by hand.** If you tap Listen, or type the time from your player, the app
-  listens to the dialogue while it is open to find where you are in the title. The words are worked out on the iPhone
-  by Apple's on-device speech recognition and compared with lines in that title's facts. No audio or words are
-  recorded, kept or sent anywhere. Listening stops once your place is found, when you tap Stop listening, or when the
-  app closes. Typing the time and tapping a line work without the microphone.
-- **Live Activities.** The fact on screen and the countdown to the next one show on your Lock Screen and in the
-  Dynamic Island. They are made on the iPhone; you can turn them off in the app's Settings.
-- **Pairing with your Factrack server.** The iPhone sends your server its device name and gets a token back, kept in
-  the iPhone's Keychain. You can unpair in the app, or remove the phone in the server's Settings.
+This feature is optional. The in-app timeline works without it. Anyone who sees your Lock Screen may see the title and facts. A private collection selected in Watch Anything requires a separate choice for that title.
 
-## Who the app talks to
+To deliver facts while the phone is locked, your iPhone sends selected fact text and identifiers, playback times, temporary session keys and an Apple Live Activity push token to Factrack’s delivery service on Cloudflare. The text can reveal what you’re watching. Your video, audio, library password, media server address and media sign-in token are not part of the schedule.
 
-- **Your media server,** to sign you in, show your libraries and play your media: Plex (plex.tv and your Plex
-  servers), your Jellyfin or Emby server, or your Factrack server for media folders. Like any player app, your media
-  server sees what you browse and play. Plex's privacy policy applies to Plex:
-  https://www.plex.tv/about/privacy-legal/
-- **Your own Factrack server,** if you add one. It runs on your own hardware; nothing it holds is sent to us.
-- **The Factrack Community notes repository on GitHub,** to download notes. Like any website, GitHub sees the
-  request's network address. GitHub's privacy statement applies:
-  https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
-- **Wikipedia and Wikidata,** to find a title's article and show the proof behind a fact. Like any website, they
-  see the request's network address. If you turn on "Search the web too" for facts made on your Apple TV, the app
-  also reads up to five public web pages about the title. Nothing about you is sent to them.
-- **The AI service you pick, only if you turn on "This Apple TV" facts.** That writes notes on your Apple TV using
-  your own Claude (Anthropic), Gemini (Google) or OpenAI account and API key. To write notes, the app sends that
-  service the title, public Wikipedia and web text about it, and the subtitles of the file you chose. That service's
-  own privacy policy applies. Nothing is sent to an AI service unless you add a key, tick the box agreeing to what is
-  sent, and ask for notes. We never see your key or what is sent.
-- **Your iCloud, only if you use "This Apple TV" facts.** Your API key is kept in your iCloud Keychain, and the notes
-  you make are kept in your own private iCloud database so they show on your other Apple TVs and your iPhone. Only you can read
-  them; we cannot.
-- **GitHub, only if you sign in to send your votes.** Your 👍 and 👎 are then posted as public reactions, under your
-  GitHub account, on the community notes repository. The sign-in token is kept in the device's Keychain. Signing out
-  removes it; reactions already posted stay public on GitHub until you remove them there.
-- **Apple,** for your Factrack subscription and free trial. Apple handles the payment; we never see your payment
-  details or Apple Account.
+For Apple TV timing, iCloud shares temporary matching information between your devices. Apple TV sends playback position, speed and playback changes to the service. A compatible paired server can also provide timing. In manual mode, the phone supplies it. Cloudflare processes network addresses for traffic limits. Apple Push Notification service delivers updates.
 
-## Removing your data
+The connection check expires after 30 seconds. Each activated schedule lasts at most eight hours. The service requests removal of active session data when playback ends, when you turn off live facts or when the schedule expires. Lost connectivity and retries can delay cleanup. The active schedule limit does not mean every backup disappears within eight hours. Cloudflare’s storage can retain recovery history for up to 30 days. See [Cloudflare’s recovery documentation](https://developers.cloudflare.com/durable-objects/api/sqlite-storage-api/), [Cloudflare’s privacy policy](https://www.cloudflare.com/privacypolicy/) and [Apple’s privacy policy](https://www.apple.com/legal/privacy/).
 
-Everything Factrack keeps is on your Apple TV or iPhone, or in your own iCloud, so you are in control of it:
+Turn off **Live facts on the Lock Screen** in Factrack’s iPhone Settings to stop new schedules, end the card and request removal of the current session. If your phone can’t reach the service, expiry still applies.
 
-- **Sign out** (Settings › Your media) removes your Plex, Jellyfin or Emby sign-in, your media server's address, the
-  saved list of your titles and the Top Shelf from this Apple TV. To end the sign-in on the server's side too, remove the
-  device in your Plex, Jellyfin or Emby settings.
-- **Forget My Key** (Settings › Where facts come from › This Apple TV) deletes your AI key from your iCloud Keychain
-  and withdraws your yes to sending data to the AI service. You can say yes again at any time.
-- **Sign out of GitHub** (Settings › Votes) removes the token. **Unpair** removes your Factrack server from the iPhone.
-- Deleting the app removes everything stored on that device, and a fresh install starts signed out. To remove the
-  factracks you made from your iCloud, use iCloud storage settings on any of your Apple devices.
-- We hold no copy of any of this, so there is nothing for us to delete. If you have a question, ask us at the link
-  below.
+## Fact sources, reactions and purchases
 
-## Notes you share
+- The app downloads facts from the community on GitHub or other collections you select. The host receives the requested path and network address. A request can identify a title. Opening a source takes you to that site.
+- The apps can contact Wikipedia and Wikidata to find references. Optional web research can request other public pages about a title.
+- If you set up fact generation on Apple TV, choose a provider and approve what is sent first. The app tests your key with that provider. For generation, the provider can receive the title, reference material and subtitles from the selected file. Optional web research can include additional articles. Anthropic, Google or OpenAI handles those requests under its own terms. Your key is stored in iCloud Keychain. Generated facts are stored in your private iCloud database. Your provider, model and permission settings can sync through iCloud.
+- Signing in to share votes on GitHub is optional. Past and future eligible community votes can appear as public reactions under your GitHub name. Opening a prefilled GitHub form can send the title, episode or fact identifier to GitHub before you post. Contributions and reports you submit through GitHub are public. Community notes are licensed under CC BY-SA 4.0. See [GitHub’s privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- Apple handles purchases. Factrack checks purchase status to provide access. The app doesn’t receive your payment card details.
 
-If you contribute a trivia note, you do it through GitHub, in public, under your GitHub account. Shared notes are
-licensed CC BY-SA 4.0.
+## Your own Factrack server
 
-## Children
+If you run a server, you control its settings, library data, logs, saved facts and backups. The server may write subtitle files alongside your media. Its connections depend on what you configure. For example, enabling file matching with OpenSubtitles can send a file hash and size. A provider you choose for generating facts can receive title information, source material and subtitle text. Check that provider’s privacy policy. If someone else runs the server, ask them about access, retention and deletion.
 
-Factrack collects no personal information from anyone, including children.
+## Your choices
 
-## Changes and contact
+- Sign out of your media source to remove its sign-in from the app. You can also revoke access with the media provider. Unpair a phone in the app or remove it from your server’s settings.
+- Choose **Forget My Key** on Apple TV to remove the provider key and withdraw permission for new requests. This does not erase facts you already made. Manage your saved iCloud data in your Apple Account settings.
+- Sign out of GitHub to remove the local vote-sharing token. Reactions and reports already posted remain on GitHub until removed there. Sign out on each connected device if you want to stop posting across devices.
+- Requests to external services you choose are subject to their own retention and deletion policies. Contact the provider or server operator for data they control.
 
-If this policy changes, the new version will be posted here with a new date. Questions:
-https://github.com/cmgfender/factrack/discussions
+## Support, privacy and reports
+
+For help, to report objectionable content privately or to ask about access or deletion, email [Help@charleschuckcharlie.com](mailto:Help@charleschuckcharlie.com). We use your email address and what you send to handle your request. Include only what’s needed. Never include passwords, API keys, pairing codes or private server addresses.
+
+[Factrack support](https://charleschuckcharlie.com/factrack/support) and other studio web pages have separate [website privacy information](https://charleschuckcharlie.com/privacy). Changes to this policy will appear here with a new date.
