@@ -1,0 +1,45 @@
+{
+  "id": "snake",
+  "start_ms": 4772457,
+  "duration_ms": 9000,
+  "anchor": {
+    "text": "Well, not that this isn't fun, but I'm gonna go look around.",
+    "cue_start_ms": 4772457,
+    "near": [
+      {
+        "text": "What do you think is going on here? You think we're on vacation?",
+        "cue_start_ms": 4777496
+      },
+      {
+        "text": "Mom and Dad's lives could be in jeopardy.",
+        "cue_start_ms": 4781433
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Hidden under Helen’s usual animation controls is a second set called the snake. Animators could switch to it to bend her around things.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Elastigirl",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388590260",
+      "quote": "To achieve this, Therrell created two different rigs: the first was a standard rig, traditionally articulated using Pixar's proprietary animation software; the second was a \"snake\" rig that used the curve deformer on a duplicate of her geometry.",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Wikipedia: Elastigirl",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388590260",
+      "quote": "By layering the snake rig on top of the standard rig, they were able to control a nearly identical version of Helen's body that remains hidden from audiences.",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Wikipedia: Elastigirl",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388590260",
+      "quote": "Animators would animate Helen like any other human character, switching to a different rig when they needed her to stretch, and using control points along the curve to achieve various effects, such as constraining objects and wrapping her arms around telephone poles.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "thanksgiving",
+  "start_ms": 1474783,
+  "duration_ms": 9000,
+  "anchor": {
+    "text": "...Monday, Happy Days",
+    "cue_start_ms": 1474783,
+    "near": [
+      {
+        "text": "Tuesday, Wednesday, Happy Days",
+        "cue_start_ms": 1477143
+      },
+      {
+        "text": "Thursday, Friday, Happy Days",
+        "cue_start_ms": 1479606
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Watney has a holiday to thank for his farm. Most of the food was too processed to plant, but NASA had packed potatoes for Thanksgiving.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "The science behind ‘The Martian’ movie gets a NASA ‘thumbs up’ | Fox News",
+      "url": "https://www.foxnews.com/science/the-science-behind-the-martian-movie-gets-a-nasa-thumbs-up/",
+      "quote": "Most of the processed food left behind on Mars when the team took off wasn't anything that could be used for growing crops. But, since Thanksgiving was going to happen during the mission, NASA had included a package of potatoes, which Watney is able to cut up, plant and water.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "clouds",
+  "start_ms": 2844753,
+  "duration_ms": 8600,
+  "anchor": {
+    "text": "Currently 78 degrees in Nomanisan. Perfect weather for flying.",
+    "cue_start_ms": 2844753,
+    "near": [
+      {
+        "text": "Would you care for more mimosa?",
+        "cue_start_ms": 2836845
+      },
+      {
+        "text": "- Don't mind if I do. Thanks. - You're welcome.",
+        "cue_start_ms": 2840148
+      },
+      {
+        "text": "Please fasten your seat belt. We're beginning our descent.",
+        "cue_start_ms": 2855463
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Take a look at the clouds. The effects crew tried volumetric rendering for the first time, giving the clouds depth of their own.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: The Incredibles",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392418675",
+      "quote": "Additionally, the effects team improved their modeling of clouds, using volumetric rendering for the first time.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}

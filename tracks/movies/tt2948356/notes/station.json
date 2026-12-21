@@ -1,0 +1,39 @@
+{
+  "id": "station",
+  "start_ms": 751440,
+  "duration_ms": 8700,
+  "anchor": {
+    "text": "Try everything",
+    "cue_start_ms": 751440,
+    "near": [
+      {
+        "text": "I'm Gazelle. Welcome to Zootopia.",
+        "cue_start_ms": 762160
+      },
+      {
+        "text": "Welcome to the Grand Pangolin Arms.",
+        "cue_start_ms": 766080
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Check the platform for doors scaled to the passengers, right down to mouse size. Even the station timetable got a pair of antlers.",
+  "category": "easter-egg",
+  "sources": [
+    {
+      "name": "Fur technology makes Zootopia's bunnies believable",
+      "url": "https://www.engadget.com/2016/03/04/fur-technology-makes-zootopias-bunnies-believable/",
+      "quote": "When a train pulls up at a crowded stop, tall mammals step off the train through high doors and tiny commuters scurry through little mouse doors.",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Disney’s ‘Zootopia’: Making A Movie That’s Never Been Seen “Be-Fur”",
+      "url": "http://www.geeksofdoom.com/2015/12/01/disney-zootopia-look-making-movie",
+      "quote": "For example, the train stations of Zootopia would have different aspects to them, like antlers on top of the train schedule board.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}

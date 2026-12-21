@@ -1,0 +1,41 @@
+{
+  "id": "drag",
+  "start_ms": 7081519,
+  "duration_ms": 8800,
+  "anchor": {
+    "text": "Intercept velocity will be 11 meters per second.",
+    "cue_start_ms": 7081519,
+    "near": [
+      {
+        "text": "It seems there's some sort of problem with the transmission.",
+        "cue_start_ms": 7070095
+      },
+      {
+        "text": "I have interval pings.",
+        "cue_start_ms": 7079738
+      },
+      {
+        "text": "I can make that work.",
+        "cue_start_ms": 7083585
+      },
+      {
+        "text": "Distance at intercept will be...",
+        "cue_start_ms": 7086154
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That little speed shortfall has an explanation in the book. The canvas tears on the way up and the extra drag costs Watney altitude.",
+  "category": "adaptation",
+  "sources": [
+    {
+      "name": "The Martian (Weir novel) - Wikipedia",
+      "url": "http://lumiere.obs.coe.int/web/film_info/?id=63472",
+      "quote": "After takeoff, the canvas tears, creating extra drag and leaving the MAV too low for the rendezvous.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "format": "factrack-note/0.2"
+}
