@@ -53,6 +53,6 @@ Factrack is for a general audience and isn't directed at children under 13. If y
 
 ## Support, privacy and reports
 
-For help, to report objectionable content privately or to ask about access or deletion, email [Help@charleschuckcharlie.com](mailto:Help@charleschuckcharlie.com). We use your email address and what you send to handle your request. Include only what’s needed. Never include passwords, API keys, pairing codes or private server addresses.
+For help, to report objectionable content privately or to ask about access or deletion, email [Help@charleschuckcharlie.com](mailto:Help@charleschuckcharlie.com). We use your email address and what you send to handle your request. We delete support emails within 90 days, or sooner if you ask. Include only what’s needed. Never include passwords, API keys, pairing codes or private server addresses.
 
 [Factrack support](https://charleschuckcharlie.com/factrack/support) and other studio web pages have separate [website privacy information](https://charleschuckcharlie.com/privacy). Changes to this policy will appear here with a new date.
