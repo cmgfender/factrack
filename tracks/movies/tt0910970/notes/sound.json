@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sound",
+  "start_ms": 4047203,
+  "duration_ms": 8800,
+  "anchor": {
+    "text": "- You know what? I should do it myself. - Captain.",
+    "cue_start_ms": 4047203,
+    "near": [
+      {
+        "text": "Auto, EVE found the plant. Fire up the holo-detector.",
+        "cue_start_ms": 4041464
+      },
+      {
+        "text": "Not necessary, Captain. You may give it to me.",
+        "cue_start_ms": 4044367
+      },
+      {
+        "text": "Sir, I insist you give me the plant.",
+        "cue_start_ms": 4051907
+      },
+      {
+        "text": "- Auto, get out of my way. - We cannot go home.",
+        "cue_start_ms": 4055211
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "AUTO’s voice uses MacInTalk. Little clockwork sounds suggest that even when the autopilot is silent, calculations are ticking away.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: WALL-E",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392127372",
+      "quote": "MacInTalk was used because Stanton \"wanted Auto to be the epitome of a robot, cold, zeros & ones, calculating, and soulless [and] Stephen Hawking's kind of voice I thought was perfect.\" Additional sounds for the character were meant to give him a clockwork feel, to show he is always thinking and calculating.",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

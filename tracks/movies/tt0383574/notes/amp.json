@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "amp",
+  "start_ms": 7239400,
+  "duration_ms": 9000,
+  "anchor": {
+    "text": "- There's only six kegs of powder! - Then load the rum.",
+    "cue_start_ms": 7239400,
+    "near": [
+      {
+        "text": "We are short-stocked on gunpowder! Six barrels!",
+        "cue_start_ms": 7232360
+      },
+      {
+        "text": "Aye, the rum too!",
+        "cue_start_ms": 7251360
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That electric guitar sound is the orchestra. Hans Zimmer says they ran the players’ sound through a guitar amp and back into the room.",
+  "category": "music",
+  "sources": [
+    {
+      "name": "Wikipedia: Pirates of the Caribbean: Dead Man's Chest (soundtrack)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379523923",
+      "quote": "The score was composed and arranged by Hans Zimmer in 2006. Zimmer has noted that no electric guitars were used in the score: Actually, it's not an electric guitar. You know what it is? It's the orchestra put through a guitar amp and piped back into the room. As soon as they finished playing, we plugged them into a guitar amp!",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
