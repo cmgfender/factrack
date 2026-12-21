@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "airport",
+  "start_ms": 637333,
+  "duration_ms": 8000,
+  "anchor": {
+    "text": "Thank you. Thank you very much.",
+    "cue_start_ms": 637333,
+    "near": [
+      {
+        "text": "- Here he is. Good morning, Keegan. - Morning.",
+        "cue_start_ms": 632041
+      },
+      {
+        "text": "Your timing is perfect.",
+        "cue_start_ms": 640666
+      },
+      {
+        "text": "[Sarkowski] Good morning, Day Shift TSOs.",
+        "cue_start_ms": 643166
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Only the control tower and Theme Building exteriors are really LAX. Inside, you’re in a retired terminal in New Orleans.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Carry-On",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392078033",
+      "quote": "While the film is primarily set at Los Angeles International Airport, the only scene to be filmed in LAX were the exteriors of the theme building and the control tower; all terminal and concourse sequences as well as restricted area scenes were filmed at the decommissioned terminal of Louis Armstrong New Orleans International Airport.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
