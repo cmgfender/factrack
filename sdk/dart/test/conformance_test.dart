@@ -168,4 +168,63 @@ void main() {
       expect(pickSession(c['sessions'] as List, c['player'] as String?), c['expected']);
     }
   });
+
+  // tests/vectors/fit.json gives the dialogue as cues, so that cues no parser writes are covered too. A cue this
+  // library's Cue type can't hold (not an object, a time that isn't a whole number) is left out here.
+  final fit = load(File('${vec.path}/fit.json')) as Map<String, dynamic>;
+  List<Cue>? cuesOf(dynamic list) => list is! List
+      ? null
+      : [
+          for (final c in list)
+            if (c is Map && c['start_ms'] is int && c['end_ms'] is int && c['text'] is String)
+              Cue(c['start_ms'] as int, c['end_ms'] as int, c['text'] as String,
+                  c['lines'] is List ? (c['lines'] as List).cast<String>() : const [])
+        ];
+  dynamic cueJson(Cue c, Map like) =>
+      {'start_ms': c.startMs, 'end_ms': c.endMs, 'text': c.text, if (like.containsKey('lines')) 'lines': c.lines};
+  for (final c in (fit['sync'] as List).cast<Map<String, dynamic>>()) {
+    test('fit sync ${c['name']}', () {
+      final got = sync(c['track'] as Map<String, dynamic>, cuesOf(c['cues']));
+      expect(canon(got.stats), canon(c['expected']['stats']));
+      expect(canon(got.track), canon(c['expected']['track']));
+    });
+  }
+  test('fit: merging two and several bundles', () {
+    for (final c in (fit['merge_bundles'] as List).cast<Map<String, dynamic>>()) {
+      final got = mergeBundles(c['own'] as Map<String, dynamic>?, c['community'] as Map<String, dynamic>?, cuesOf(c['cues']));
+      expect(canon(got), canon(c['expected']), reason: c['name'] as String);
+    }
+    for (final c in (fit['merge_all'] as List).cast<Map<String, dynamic>>()) {
+      final got = mergeAll((c['bundles'] as List).cast<Map<String, dynamic>?>(), cuesOf(c['cues']));
+      expect(canon(got), canon(c['expected']), reason: c['name'] as String);
+    }
+  });
+  test('fit: fittingCues keeps playable dialogue in time order', () {
+    for (final c in (fit['fitting_cues'] as List).cast<Map<String, dynamic>>()) {
+      final want = c['expected'] as List;
+      final got = fittingCues(cuesOf(c['cues']));
+      expect(got.length, want.length, reason: c['name'] as String);
+      for (var i = 0; i < got.length; i++) {
+        expect(canon(cueJson(got[i], want[i] as Map)), canon(want[i]), reason: c['name'] as String);
+      }
+    }
+  });
+  test("fit: dialogue + trivia skips cues that can't be shown", () {
+    for (final c in (fit['combined'] as List).cast<Map<String, dynamic>>()) {
+      expect(toCombinedSrt(c['track'] as Map<String, dynamic>, cuesOf(c['cues'])!), c['expected_srt'], reason: c['name'] as String);
+    }
+  });
+  test('fit: a session keeps only playable cues', () {
+    for (final c in (fit['session'] as List).cast<Map<String, dynamic>>()) {
+      final s = Session(c['track'] as Map<String, dynamic>);
+      final states = [
+        {'track': s.track, 'fitted': s.fitted, 'stats': s.stats}
+      ];
+      for (final feed in c['feeds'] as List) {
+        s.addCues(cuesOf(feed)!);
+        states.add({'track': jsonDecode(jsonEncode(s.track)), 'fitted': s.fitted, 'stats': s.stats});
+      }
+      expect(canon(states), canon(c['expected']), reason: c['name'] as String);
+    }
+  });
 }

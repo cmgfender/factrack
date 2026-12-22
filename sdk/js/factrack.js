@@ -415,16 +415,155 @@ function match(text, expected, groups) {
   return [];                                // not found at all
 }
 
+// A time a cue or an anchor line can carry: a whole number from 0 up, small enough to scale exactly in every client.
+const cueTime = v => isInt(v, 0) && v <= Number.MAX_SAFE_INTEGER;
+
 function anchors(note) {
   // Read tolerantly (SPEC 11.1): an anchor that isn't an object, a line whose text isn't a string or whose time
   // isn't a whole number from 0 up, is simply not a line to look for.
   const a = obj(note.anchor);
-  const out = [[typeof a.text === "string" ? a.text : "", isInt(a.cue_start_ms, 0) ? a.cue_start_ms : note.start_ms]];
+  const out = [[typeof a.text === "string" ? a.text : "", cueTime(a.cue_start_ms) ? a.cue_start_ms : note.start_ms]];
   for (const x of Array.isArray(a.near) ? a.near : []) {
-    if (x && typeof x === "object" && typeof x.text === "string" && isInt(x.cue_start_ms, 0)
+    if (x && typeof x === "object" && !Array.isArray(x) && typeof x.text === "string" && cueTime(x.cue_start_ms)
       && normalize(x.text).length >= NEAR_MIN_WORDS) out.push([x.text, x.cue_start_ms]);
   }
   return out.filter(([t]) => t);
+}
+
+// The first cue that starts at `ms` or later (the cues are in time order).
+function firstFrom(cues, ms) {
+  let lo = 0, hi = cues.length;
+  while (lo < hi) { const mid = (lo + hi) >> 1; if (cues[mid].start_ms < ms) lo = mid + 1; else hi = mid; }
+  return lo;
+}
+
+// Resolve competing fragments only if they form one complete, consecutive line in the whole film.
+function oneSplitLine(text, cues, singles) {
+  const words = normalize(text);
+  if (words.length < 6 || new Set(words).size < 4) return null;
+  const hits = [];
+  for (const [start, line] of singles) {
+    if (similar(text, line)) { hits.push(start); if (hits.length > 3) return null; }
+  }
+  if (!hits.length || new Set(hits).size !== hits.length) return null;
+  hits.sort((x, y) => x - y);
+  const i = firstFrom(cues, hits[0]);
+  let runs;
+  if (hits.length === 1) runs = [cues.slice(Math.max(0, i - 1), i + 1), cues.slice(i, i + 2)];  // a one- or two-word fragment is no match by itself
+  else {
+    const run = cues.slice(i, i + hits.length);
+    if (run.length !== hits.length || run.some((c, k) => c.start_ms !== hits[k])) return null;
+    runs = [run];
+  }
+  const complete = [];
+  for (const run of runs) {
+    if (!run.length || run[run.length - 1].start_ms - run[0].start_ms > WRONG_LINE_MS) continue;
+    let joined = true;
+    for (let k = 0; k + 1 < run.length; k++) {
+      const gap = run[k + 1].start_ms - run[k].end_ms;
+      if (!(gap >= 0 && gap <= JOIN_GAP_MS)) joined = false;
+    }
+    if (!joined) continue;
+    const fragments = run.map(c => normalize(c.text));
+    if (new Set(fragments.map(f => f.join(" "))).size > 1 && fragments.flat().join(" ") === words.join(" ")) complete.push(run[0].start_ms);
+  }
+  return complete.length === 1 ? complete[0] : null;
+}
+
+// What Python's str.strip() calls blank, so every client drops the same cues.
+const BLANK = /^[\t-\r\x1c-\x1f \x85\xa0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]*$/;
+const cueOk = c => !!c && typeof c === "object" && !Array.isArray(c) && typeof c.text === "string" && !BLANK.test(c.text)
+  && cueTime(c.start_ms) && cueTime(c.end_ms) && c.end_ms > c.start_ms;
+
+/** The cues a fit reads: playable dialogue only, in stable time order. Parser output stays in file order. */
+export function fittingCues(cues) {
+  return (Array.isArray(cues) ? cues : []).filter(cueOk).map((c, i) => [c, i])
+    .sort((x, y) => x[0].start_ms - y[0].start_ms || x[1] - y[1]).map(([c]) => c);
+}
+
+const CUE_TOLERANCE_MS = 150, MAX_LEAD_MS = 1000, MAX_STARTS_PER_REF = 8;
+
+// From sorted [offset, reference time] votes, the subtitle lead-in most references share: [shift, Map ref -> offset].
+function clockAlignment(speed, votes) {
+  if (!votes.length) return [0, new Map()];
+  // Slide a 300 ms window over the offsets, counting each reference once. Prefer the tighter group on a tie.
+  const counts = new Map();
+  let left = 0, best = [0, 0], center = 0;
+  for (const [delta, ref] of votes) {
+    counts.set(ref, (counts.get(ref) || 0) + 1);
+    while (delta - votes[left][0] > 2 * CUE_TOLERANCE_MS) {
+      const old = votes[left][1];
+      if (counts.get(old) === 1) counts.delete(old); else counts.set(old, counts.get(old) - 1);
+      left++;
+    }
+    const low = votes[left][0];
+    const rank = [counts.size, -(delta - low)];
+    if (rank[0] > best[0] || (rank[0] === best[0] && rank[1] > best[1])) { best = rank; center = Math.floor((low + delta) / 2); }
+  }
+  const nearest = target => {
+    const hits = new Map();
+    for (const [delta, ref] of votes) {
+      const d = Math.abs(delta - target), h = hits.get(ref);
+      if (d <= CUE_TOLERANCE_MS && (!h || d < h[0] || (d === h[0] && delta < h[1]))) hits.set(ref, [d, delta]);
+    }
+    return hits;
+  };
+  // Match again around the median so closely spaced lines keep their own cues. If two references claim one cue,
+  // give it to the closest one.
+  const rough = [...nearest(center).values()].map(h => h[1]).sort((x, y) => x - y);
+  const shift = rough[rough.length >> 1];
+  const aligned = new Map();
+  for (const [ref, [distance, delta]] of nearest(shift)) {
+    const at = Math.trunc(ref * speed) + delta, h = aligned.get(at);
+    if (!h || distance < h[0] || (distance === h[0] && (ref < h[1] || (ref === h[1] && delta < h[2])))) aligned.set(at, [distance, ref, delta]);
+  }
+  return [shift, new Map([...aligned.values()].map(([, ref, delta]) => [ref, delta]))];
+}
+
+// Translated dialogue can keep the same cue boundaries. Require a clear, widely supported clock before changing
+// speed or applying a small offset. Never infer speed from end credits. Null, or [speed, shift, agreed, count].
+function timingFit(notes, cues) {
+  const as = notes.map(n => obj(n.anchor));
+  const refs = new Set();
+  for (const a of as) for (const line of [a, ...(Array.isArray(a.near) ? a.near : [])]) {
+    if (line && typeof line === "object" && !Array.isArray(line) && cueTime(line.cue_start_ms)) refs.add(line.cue_start_ms);
+  }
+  const starts = [...new Set(cues.map(c => c.start_ms))].sort((x, y) => x - y);
+  if (refs.size < 8 || starts.length < 8) return null;
+  const lower = v => { let lo = 0, hi = starts.length; while (lo < hi) { const m = (lo + hi) >> 1; if (starts[m] < v) lo = m + 1; else hi = m; } return lo; };
+  const upper = v => { let lo = 0, hi = starts.length; while (lo < hi) { const m = (lo + hi) >> 1; if (starts[m] <= v) lo = m + 1; else hi = m; } return lo; };
+  const score = speed => {
+    // The nearest cue before correcting the lead-in may belong to a different line. Consider all plausible
+    // starts, but bound the work for unusually dense feeds.
+    const votes = [];
+    for (const ref of refs) {
+      const base = Math.trunc(ref * speed);
+      const lo = lower(base - MAX_LEAD_MS), hi = upper(base + MAX_LEAD_MS);
+      if (hi - lo <= MAX_STARTS_PER_REF) for (let k = lo; k < hi; k++) votes.push([starts[k] - base, ref]);
+    }
+    votes.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
+    const [shift, agreed] = clockAlignment(speed, votes);
+    const [, rival] = clockAlignment(speed, votes.filter(([d]) => Math.abs(d - shift) > CUE_TOLERANCE_MS));
+    return [agreed.size, speed, shift, agreed, rival.size];
+  };
+  const rows = SPEEDS.map(score).map((r, k) => [r, k]).sort((x, y) => y[0][0] - x[0][0] || x[1] - y[1]).map(([r]) => r);
+  const [count, speed, shift, agreed, rival] = rows[0];
+  if (count < 8 || count * 4 < refs.size * 3 || count < 2 * Math.max(rival, rows[1][0])) return null;
+  const primary = [...new Set(as.map(a => a.cue_start_ms).filter(cueTime))].sort((x, y) => x - y);
+  const spread = primary.filter(ref => agreed.has(ref));
+  if (spread.length < 3 || spread.length * 4 < primary.length * 3) return null;
+  const span = spread[spread.length - 1] - spread[0];
+  if (span < 120000) return null;
+  if (span * 5 < (primary[primary.length - 1] - primary[0]) * 4) return null;  // a partial feed or a changed cut cannot establish the missing end
+  // One chance match at the far end of an edit can pass the span test. Check at least half the primary lines in
+  // each outer quarter when there are enough to tell a changed scene from one missing line.
+  const quarter = Math.floor((primary.length + 3) / 4);
+  if (quarter >= 3) {
+    for (const edge of [primary.slice(0, quarter), primary.slice(-quarter)]) {
+      if (edge.filter(ref => agreed.has(ref)).length * 2 < quarter) return null;
+    }
+  }
+  return [speed, shift, agreed, count];
 }
 
 /**
@@ -432,16 +571,16 @@ function anchors(note) {
  * Returns { track, stats }. Notes whose scene may be missing from this copy are hidden, never shown on the
  * wrong scene. The input is not modified.
  */
-const cueOk = c => !!c && typeof c === "object" && typeof c.text === "string" && isInt(c.start_ms, 0) && isInt(c.end_ms, 0);
-
 export function sync(track, cues) {
   const out = clone(track);
   const notes = (Array.isArray(out.notes) ? out.notes : []).filter(usable).sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
-  cues = (Array.isArray(cues) ? cues : []).filter(cueOk);  // null, or cues that aren't cues, fit nothing
+  cues = fittingCues(cues);  // null, or cues that aren't cues, fit nothing
   const groups = candidates(cues);
   const found = new Map();
   const absent = new Set();  // notes with near lines, none of which this copy has: their scene was cut
   const byNear = new Set();  // notes matched by one of their near lines rather than their anchor
+  const shortHits = new Set();  // notes matched only by a line of one or two words
+  const ambiguous = new Map();  // note index -> its lines this copy says in several places, before any match
   let last = 0;  // the latest match's offset (copy time minus reference time), in note order
   notes.forEach((n, i) => {
     const lines = anchors(n);  // the anchor line, then the lines around it
@@ -454,10 +593,19 @@ export function sync(track, cues) {
       none = 0;
       for (let j = 0; j < lines.length; j++) {
         const [text, refMs] = lines[j];
-        if (shift === null && normalize(text).length < ANYWHERE_MIN_WORDS) { none++; continue; }
-        const at = match(text, shift === null ? null : refMs + shift, groups);
+        const words = normalize(text).length;
+        if (shift === null && words < ANYWHERE_MIN_WORDS) { none++; continue; }
+        let at = match(text, shift === null ? null : refMs + shift, groups);
+        // With just one fact, a small fragment of a nearby sentence has no independent evidence. Require most of
+        // that line or an exact split.
+        if (at && at.length && notes.length === 1 && (j > 0 || !hasAnchor) && words >= 6) {
+          const line = cues[firstFrom(cues, at[0])].text;
+          if (similar(text, line) && 3 * normalize(line).length <= 2 * words) at = null;
+        }
+        if (at === null && !found.size) { if (!ambiguous.has(i)) ambiguous.set(i, []); ambiguous.get(i).push([text, refMs]); }
         if (at && at.length) {
           found.set(i, [refMs, at[0]]);
+          if (words < ANYWHERE_MIN_WORDS) shortHits.add(i);
           last = at[0] - refMs;
           if (j > 0 || !hasAnchor) byNear.add(i);
           break;
@@ -468,25 +616,45 @@ export function sync(track, cues) {
     }
     if (lines.length > 1 && !found.has(i) && none === lines.length) absent.add(i);
   });
-  const idx = [...found.keys()].sort((a, b) => a - b);
+  // Speed: the candidate under which neighbouring matched lines jump least often (a jump is an added or cut
+  // scene), then with the smallest overall spread. Without text matches, use only corroborated cue timings.
+  const fit = k => {
+    const offs = [...found.keys()].sort((a, b) => a - b).map(i => found.get(i)[1] - Math.trunc(found.get(i)[0] * SPEEDS[k]));
+    let jumps = 0;
+    for (let j = 0; j + 1 < offs.length; j++) if (Math.abs(offs[j] - offs[j + 1]) > AGREE_MS) jumps++;
+    return [jumps, Math.max(...offs) - Math.min(...offs), k];
+  };
+  // A translation may preserve a name or number but none of the surrounding dialogue. A couple of isolated hits
+  // cannot prove that nearly every other scene was cut.
+  const few = found.size <= 2 && found.size * 4 <= notes.length;
+  // A third isolated name is no stronger than the first two. When only short phrases survived translation, check
+  // the subtitle clock before guessing a cut.
+  const onlyShort = found.size > 0 && shortHits.size === found.size;
+  const uncertain = new Set([...shortHits, ...absent]);
+  let timing = cues.length && (few || uncertain.size) ? timingFit(notes, cues) : null;
+  if (found.size && timing) {
+    // Mixed-language copies can retain entire lines as well as names. Require every long line to agree. With
+    // substantial text evidence, also require a distinct aligned subtitle for each uncertain scene.
+    const [scale, lead, aligned] = timing;
+    const conflicts = [...found].filter(([, [ref, at]]) => Math.abs(at - Math.trunc(ref * scale) - lead) > AGREE_MS).map(([i]) => i);
+    const verified = [...uncertain].every(i => { const ref = obj(notes[i].anchor).cue_start_ms; return cueTime(ref) && aligned.has(ref); });
+    if (conflicts.some(i => !shortHits.has(i)) || (!few && (!(absent.size || conflicts.length) || !verified))) timing = null;
+  }
+  if (found.size && timing) found.clear();
+  else if (onlyShort && absent.size * 2 >= notes.length) {
+    // Preserve a consistent group of short lines on a real alternate cut. Otherwise unrelated names can hide the
+    // rest of a partial translation.
+    if (found.size < 3 || Math.min(...SPEEDS.map((_, k) => fit(k)[1])) > AGREE_MS) found.clear();
+  }
   let speed = 1.0;
-  if (idx.length) {
+  if (found.size) {
     let bestKey = null;
     SPEEDS.forEach((sp, k) => {
-      const offs = idx.map(i => found.get(i)[1] - Math.trunc(found.get(i)[0] * sp));
-      let jumps = 0;
-      for (let j = 0; j + 1 < offs.length; j++) if (Math.abs(offs[j] - offs[j + 1]) > AGREE_MS) jumps++;
-      const key = [jumps, Math.max(...offs) - Math.min(...offs), k];
-      if (!bestKey || key[0] < bestKey[0] || (key[0] === bestKey[0] && (key[1] < bestKey[1] || (key[1] === bestKey[1] && key[2] < bestKey[2])))) {
-        bestKey = key; speed = sp;
-      }
+      const key = fit(k);
+      if (!bestKey || key[0] < bestKey[0] || (key[0] === bestKey[0] && key[1] < bestKey[1])) { bestKey = key; speed = sp; }
     });
-  } else {
-    let ref = obj(track.reference).runtime_ms || track.reference_runtime_ms;
-    if (typeof ref !== "number") ref = null;  // a runtime that isn't a number says nothing about the speed
-    const ratio = ref && cues.length ? cues[cues.length - 1].end_ms / ref : 1.0;
-    speed = SPEEDS.find(sp => Math.abs(ratio - sp) <= 0.01) ?? 1.0;
-  }
+  } else if (timing) speed = timing[0];
+  const idx = [...found.keys()].sort((a, b) => a - b);
   const all = new Map(idx.map(i => [i, found.get(i)[1] - Math.trunc(found.get(i)[0] * speed)]));
   // A match far from both neighbours, while they (nearly) agree with each other, found the wrong copy of a line:
   // drop it, and the note borrows its neighbours' shift instead. Releases drift, so the neighbours may be a couple
@@ -507,22 +675,38 @@ export function sync(track, cues) {
     if (Math.abs(o - p) > gap && Math.abs(o - q) > gap) wrong.add(oi);
   }
   const offsets = new Map([...all].filter(([i]) => !wrong.has(i)));
+  const matched = [...offsets.keys()];  // in note order
   const vals = [...offsets.values()];
   const uniform = vals.length > 0 && Math.max(...vals) - Math.min(...vals) <= AGREE_MS;
+  // Last resort for an otherwise unverified clock. Never override a good match, infer a speed or lend this shift
+  // to an unrelated scene.
+  if (!found.size && !timing) {
+    for (const [i, lines] of ambiguous) {
+      const shifts = [];
+      for (const [text, ref] of lines) {
+        const at = oneSplitLine(text, cues, groups[0]);
+        if (at !== null && Math.abs(at - ref) <= WINDOW_MS) shifts.push(at - ref);
+      }
+      if (shifts.length && Math.max(...shifts) - Math.min(...shifts) <= AGREE_MS && notes[i].start_ms + shifts[0] >= 0) offsets.set(i, shifts[0]);
+    }
+  }
   const kept = [], hidden = [];
   notes.forEach((n, i) => {
     let shift, method;
     if (offsets.has(i)) { shift = offsets.get(i); method = "anchor"; }
-    else if (offsets.size && absent.has(i)) { hidden.push(n.id); return; }  // the scenes around it, not a word of it
-    else if (offsets.size) {
-      const keys = [...offsets.keys()];
-      const before = keys.filter(j => j < i).pop();
-      const after = keys.find(j => j > i);
+    else if (matched.length && absent.has(i)) { hidden.push(n.id); return; }  // the scenes around it, not a word of it
+    else if (matched.length) {
+      const before = matched.filter(j => j < i).pop();
+      const after = matched.find(j => j > i);
       const sides = [before, after].filter(j => j !== undefined).map(j => offsets.get(j));
       if (sides.length === 2 && Math.abs(sides[0] - sides[1]) <= AGREE_MS) shift = Math.floor((sides[0] + sides[1]) / 2);
       else if (sides.length === 1 && uniform) shift = sides[0];
-      else { hidden.push(n.id); return; }
+      else { hidden.push(n.id); return; }  // the shift changes around this note: a scene was added or cut here
       method = "neighbour";
+    } else if (timing) {
+      const ref = obj(n.anchor).cue_start_ms;
+      shift = isInt(ref, 0) && timing[2].has(ref) ? timing[2].get(ref) : timing[1];
+      method = "timing";
     } else { shift = 0; method = "scaled"; }
     n.start_ms = Math.max(0, Math.trunc(n.start_ms * speed) + shift);
     n.duration_ms = Math.max(1, Math.trunc(n.duration_ms * speed));
@@ -531,10 +715,11 @@ export function sync(track, cues) {
   });
   out.notes = kept;
   if (cues.length) {
-    out.reference = Object.assign({}, obj(out.reference), { runtime_ms: cues[cues.length - 1].end_ms });
+    out.reference = Object.assign({}, obj(out.reference), { runtime_ms: cues.reduce((m, c) => Math.max(m, c.end_ms), 0) });
     delete out.editions;  // its maps start from the reference's clock, which these times no longer are on
   }
   const stats = { notes: kept.length, anchored: offsets.size, hidden, speed: Math.round(speed * 10000) / 10000 };
+  if (timing) stats.timing_matches = timing[3];
   return { track: out, stats };
 }
 
@@ -657,16 +842,22 @@ export function mergeBundles(own, community, cues) {
     if (usable(n) && !have.has(n.id) && !extra.some(e => e.id === n.id)) extra.push(clone(n));
   }
   if (extra.length && runtimeOf(own) !== runtimeOf(community)) {
-    if (!cues || !cues.length) extra = [];
+    if (!Array.isArray(cues) || !cues.some(cueOk)) extra = [];
     else {
-      const before = Object.fromEntries(extra.map(n => [n.id, n.start_ms]));
-      const fitted = sync({ ...community, notes: extra }, cues).track;
+      const before = new Map(extra.map(n => [n.id, n.start_ms]));
+      const { track: fitted, stats } = sync({ ...community, notes: extra }, cues);
+      // Another fit reads these anchors. Move every line onto the same clock as the note, including when matching
+      // words (rather than timestamps) identified the speed.
+      const scale = SPEEDS.reduce((best, sp) => (Math.abs(sp - stats.speed) < Math.abs(best - stats.speed) ? sp : best));
       extra = fitted.notes.map(n => {
         delete n.sync;
-        const moved = n.start_ms - before[n.id];
+        const moved = n.start_ms - Math.trunc(before.get(n.id) * scale);
         const a = n.anchor && typeof n.anchor === "object" && !Array.isArray(n.anchor) ? n.anchor : {};
         for (const line of [a, ...(Array.isArray(a.near) ? a.near : [])]) {
-          if (line && typeof line === "object" && Number.isInteger(line.cue_start_ms)) line.cue_start_ms = Math.max(0, line.cue_start_ms + moved);
+          if (line && typeof line === "object" && !Array.isArray(line) && isInt(line.cue_start_ms, -(2 ** 53))) {
+            const at = line.cue_start_ms;
+            line.cue_start_ms = Math.max(0, (scale !== 1 && cueTime(at) ? Math.trunc(at * scale) : at) + moved);
+          }
         }
         return n;
       });
@@ -686,7 +877,7 @@ export function mergeBundles(own, community, cues) {
 export function mergeAll(bundles, cues) {
   bundles = bundles.filter(b => b);
   if (!bundles.length) return null;
-  cues = (Array.isArray(cues) ? cues : []).filter(cueOk);
+  cues = fittingCues(cues);
   if (bundles.every(b => runtimeOf(b) === runtimeOf(bundles[0])) || !cues.length) {
     let merged = clone(bundles[0]);
     for (const b of bundles.slice(1)) merged = mergeBundles(merged, b, cues);
@@ -694,7 +885,7 @@ export function mergeAll(bundles, cues) {
   }
   let merged = {};
   for (const [k, v] of Object.entries(bundles[0])) if (!["notes", "official", "rejected", "editions"].includes(k)) merged[k] = clone(v);
-  Object.assign(merged, { notes: [], official: [], reference: { ...obj(bundles[0].reference), runtime_ms: cues[cues.length - 1].end_ms } });
+  Object.assign(merged, { notes: [], official: [], reference: { ...obj(bundles[0].reference), runtime_ms: cues.reduce((m, c) => Math.max(m, c.end_ms), 0) } });
   for (const b of bundles) merged = mergeBundles(merged, b, cues);
   return merged.notes.length ? merged : clone(bundles[0]);
 }
@@ -920,7 +1111,7 @@ export function toVtt(track, { prefix = DEFAULT_PREFIX, top = false, uncheckedLa
 /** One track with the copy's dialogue (from parseSrt) and the trivia together, never overlapping. */
 export function toCombinedSrt(track, dialogue, { prefix = DEFAULT_PREFIX, italic = true, uncheckedLabel = UNCHECKED_LABEL } = {}) {
   const events = notePages(track, prefix, uncheckedLabel).map(([s, e, lines]) => [s, e, "t", lines]);
-  for (const c of dialogue) if (c.end_ms > c.start_ms) events.push([c.start_ms, c.end_ms, "d", c.lines && c.lines.length ? c.lines : [c.text]]);
+  for (const c of Array.isArray(dialogue) ? dialogue : []) if (cueOk(c)) events.push([c.start_ms, c.end_ms, "d", c.lines && c.lines.length ? c.lines : [c.text]]);
   const cuts = [...new Set(events.flatMap(([s, e]) => [s, e]))].sort((a, b) => a - b);
   const slices = [];
   for (let k = 0; k + 1 < cuts.length; k++) {
@@ -975,6 +1166,7 @@ export class Session {
 
   addCues(cues) {
     for (const c of cues) {  // HLS repeats a cue in every segment it spans
+      if (!cueOk(c)) continue;  // pre-roll can be wholly clipped to zero by a timestamp map
       const k = JSON.stringify([c.start_ms, c.end_ms, c.text]);
       if (!this._seen.has(k)) { this._seen.add(k); this.cues.push(c); }
     }

@@ -62,7 +62,10 @@ export function ranked(bundle: Bundle, set: NoteSet): BundleNote[];
 export function notesAt(track: Track | null | undefined, ms: number): Note[];
 export function normalize(text: string): string[];
 export function similar(a: string, b: string): boolean;
-export function sync(track: Track, cues: Cue[]): { track: Track; stats: { notes: number; anchored: number; hidden: string[]; speed: number } };
+/** The cues a fit reads: playable dialogue only (text, whole times from 0, end after start), in time order. */
+export function fittingCues(cues: Cue[] | null | undefined): Cue[];
+/** `timing_matches` is there when the fit went by cue timings alone (translated subtitles): how many lines agreed. */
+export function sync(track: Track, cues: Cue[]): { track: Track; stats: { notes: number; anchored: number; hidden: string[]; speed: number; timing_matches?: number } };
 export const CUT_SLACK_BEFORE_MS: number;
 export const CUT_SLACK_AFTER_MS: number;
 /** The words that name a cut: "Director's Cut" and "Directors cut" both give {"director"}. */

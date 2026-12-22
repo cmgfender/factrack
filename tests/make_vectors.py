@@ -5,6 +5,7 @@ Run only when the spec changes on purpose; then every library (Python, JavaScrip
 files. Render vectors are hand-checked and are not regenerated here.
 """
 
+import copy
 import json
 import sys
 from pathlib import Path
@@ -762,8 +763,35 @@ def cut_cases():
     return out
 
 
+def fit_cases(path):
+    """tests/vectors/fit.json: fitting cases with the dialogue given as cues, not text, so that cues no parser
+    writes (blank, backwards, out of order, not cues at all) are covered. The inputs are kept; the expected
+    results are worked out again from the reference library."""
+    v = json.loads(path.read_text(encoding="utf-8"))
+    for c in v["sync"]:
+        track, stats = fk.sync(c["track"], c["cues"])
+        c["expected"] = {"track": track, "stats": stats}
+    for c in v["merge_bundles"]:
+        c["expected"] = fk.merge_bundles(c["own"], c["community"], c["cues"])
+    for c in v["merge_all"]:
+        c["expected"] = fk.merge_all(c["bundles"], c["cues"])
+    for c in v["fitting_cues"]:
+        c["expected"] = fk.fitting_cues(c["cues"])
+    for c in v["combined"]:
+        c["expected_srt"] = fk.to_combined_srt(c["track"], c["cues"])
+    for c in v["session"]:
+        s = fk.Session(c["track"])
+        c["expected"] = [{"track": s.track, "fitted": s.fitted, "stats": s.stats}]
+        for feed in c["feeds"]:
+            s.add_cues(feed)
+            c["expected"].append({"track": copy.deepcopy(s.track), "fitted": s.fitted, "stats": s.stats})
+    return v
+
+
 def main():
     vdir = ROOT / "tests" / "vectors"
+    (vdir / "fit.json").write_text(json.dumps(fit_cases(vdir / "fit.json"), ensure_ascii=False,
+                                              separators=(",", ":")) + "\n", encoding="utf-8")
     (vdir / "compile-categories.json").unlink(missing_ok=True)  # renamed: it holds every picking option now
     (vdir / "compile-options.json").write_text(json.dumps(option_cases(), indent=2, ensure_ascii=False) + "\n",
                                                   encoding="utf-8")

@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Fitting (SPEC 6.3, 6.4, 7): the fitter is now the one factrack-server has shipped since 0.4.13, so an app and a
+  server place every note on the same millisecond. Subtitles in another language that keep the original cue times
+  are fitted by those times (method `timing`, with `timing_matches` in the report); a line split over two or three
+  cues can still place a note when nothing else matched; a couple of matched names no longer hide the rest of a
+  translated copy; the speed is never guessed from how long the copy runs; a single note isn't placed by a fragment
+  of a nearby sentence; and only playable cues are read (text, whole times from 0 to 2^53 − 1, end after start), in
+  time order. Merging moves a fitted note's anchor lines onto the copy's clock at the fitted speed. New: `fittingCues()`; `sync` and `mergeAll` take the dialogue as it comes.
+  New vector file `fit.json` (235 cases, dialogue given as cues).
+- Parsing: a subtitle time with an absurd hours figure (thousands of digits) is skipped instead of throwing.
 - Subtitles (SPEC 8.1 step 2, 3.4): control characters other than whitespace (NUL, escape codes, DEL, C1) are removed
   from a note's text and the AI label before it is written, as a stray NUL can make a player read the whole file as
   another encoding; the schemas now refuse them in note text. New vector `render/13-untrusted-control-characters`.
