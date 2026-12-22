@@ -5,7 +5,9 @@ Run only when the spec changes on purpose; then every library (Python, JavaScrip
 files. Render vectors are hand-checked and are not regenerated here.
 """
 
+import copy
 import json
+import random
 import sys
 from pathlib import Path
 
@@ -104,7 +106,8 @@ SYNC = {
         5: "Mine was the father who built this tower, 1898.", 4: "You hear that? The foghorn is off again."}),
     "02-scene-added": copy_lines(insert_at=6, insert_ms=45000),
     "03-pal-speedup": copy_lines(scale=0.96),
-    "04-no-matches": [(s, e, "Bonjour tout le monde, ceci est une autre langue.") for s, e, _ in copy_lines(3000)],
+    "04-no-matches": [(s, e, "Bonjour tout le monde, ceci est une autre langue.") for s, e, _ in (
+        (s + 7 * k * k * 100, e + 7 * k * k * 100, t) for k, (s, e, t) in enumerate(copy_lines(3000)))],
     # A copy missing its last scene: every other note agrees on one shift, but not a word of n11's scene is
     # there, so n11 is hidden instead of borrowing that shift.
     "07-last-scene-cut": copy_lines(12000)[:10],
@@ -762,8 +765,99 @@ def cut_cases():
     return out
 
 
+def timing_cases():
+    """Copies that used to be placed wrongly: a whole film's dialogue, invented, with a note every few minutes."""
+    rng = random.Random(1222)
+    words = ("harbor lantern gravel copper willow engine marble thunder velvet cabin orchard signal timber window "
+             "ferry castle barrel candle meadow anchor saddle pepper mirror tunnel").split()
+    lines, at = [], 30_000
+    while at < 6_000_000:
+        lines.append((at, " ".join(w + str(rng.randrange(40)) for w in rng.sample(words, 5))))
+        at += rng.randrange(2600, 9000, 10)
+    notes = []
+    for k in range(12):
+        i = 20 + k * ((len(lines) - 40) // 11)
+        notes.append({"id": f"t{k:02}", "text": "A note.", "start_ms": lines[i][0], "duration_ms": 6000,
+                      "anchor": {"text": lines[i][1], "cue_start_ms": lines[i][0],
+                                 "near": [{"text": lines[j][1], "cue_start_ms": lines[j][0]} for j in (i - 1, i + 1)]}})
+    span = lines[-1][0] + 2000
+    track = {"notes": notes, "reference": {"runtime_ms": span, "edition": "Extended Cut"},
+             "editions": [{"edition": "Theatrical Cut", "runtime_ms": 4_500_000,
+                           "map": [[0, 2_000_000, 0], [3_500_000, span, -1_500_000]]}]}
+
+    def cues(f=lambda t: t, text=lambda t, x: x, keep=lambda t: True):
+        return [{"start_ms": int(f(t)), "end_ms": int(f(t)) + 1900, "text": text(t, x)} for t, x in lines if keep(t)]
+
+    def other(t, x):
+        return "wort " + str(t // 10)
+
+    def case(name, c, **copy_is):
+        return dict({"name": name, "track": track, "cues": c}, **copy_is)
+    pal = 24000 / 25025
+    lone, last = notes[4]["anchor"], notes[10]
+    twice = [d for c in cues(lambda t: t + 5000) for d in (c, dict(c, start_ms=c["start_ms"] + 40, end_ms=c["end_ms"] + 40))]
+    dubbed = {n["anchor"]["cue_start_ms"] for n in notes[5:6]} | {x["cue_start_ms"] for x in notes[5]["anchor"]["near"]}
+    film = cues(lambda t: t * 1.13 + 777, other)
+    film[len(film) // 2]["text"] = lone["text"]
+    forced = [c for c in cues(lambda t: t + 5000) if c["start_ms"] % 41 == 0][:20]
+    forced[3]["text"] = lone["text"]
+    early = cues(lambda t: t + 5000, keep=lambda t: t < 3_000_000)
+    early[60]["text"] = last["anchor"]["text"]
+    return [
+        case("every-cue-twice", twice),
+        case("line-over-two-cues", [d for c in cues(lambda t: t + 5000) for d in (
+            dict(c, end_ms=c["start_ms"] + 900, text=" ".join(c["text"].split()[:3])),
+            dict(c, start_ms=c["start_ms"] + 950, text=" ".join(c["text"].split()[2:])))]),
+        case("translated-12s-later", cues(lambda t: t + 12_000, other)),
+        case("translated-pal-6s-later", cues(lambda t: t * pal + 6000, other)),
+        case("translated-one-line-disagrees", cues(lambda t: t + 12_000, lambda t, x: other(t, x) if t != lines[400][0]
+                                                   else lone["text"])),
+        case("translated-90s-later-is-too-far", cues(lambda t: t + 90_000, other)),
+        case("another-film-shares-one-line", film),
+        case("forced-subtitles", forced),
+        case("foreign-lines-left-untranslated", cues(lambda t: t + 5000, lambda t, x: "[speaking Elvish]" if t in dubbed else x)),
+        case("late-line-heard-early-in-a-stream", early),
+        case("scene-gone-from-a-long-cut", cues(lambda t: t if t < 2_000_000 else t - 1_500_000,
+                                                keep=lambda t: not 2_000_000 <= t < 3_500_000)),
+        case("translated-cut-by-name", cues(lambda t: t if t < 2_000_000 else t - 1_500_000, other,
+                                            lambda t: not 2_000_000 <= t < 3_500_000), edition="Theatrical"),
+        case("translated-cut-by-running-time", cues(lambda t: t if t < 2_000_000 else t - 1_500_000, other,
+                                                    lambda t: not 2_000_000 <= t < 3_500_000), duration_ms=4_700_000),
+        case("dialogue-beats-the-cut-name", cues(lambda t: t + 5000), edition="Theatrical"),
+    ]
+
+
+def fit_cases(path):
+    """tests/vectors/fit.json: fitting cases with the dialogue given as cues, not text, so that cues no parser
+    writes (blank, backwards, out of order, not cues at all) are covered. The inputs are kept; the expected
+    results are worked out again from the reference library."""
+    v = json.loads(path.read_text(encoding="utf-8"))
+    ours = timing_cases()
+    v["sync"] = [c for c in v["sync"] if c["name"] not in {o["name"] for o in ours}] + ours
+    for c in v["sync"]:
+        track, stats = fk.sync(c["track"], c["cues"], c.get("edition"), c.get("duration_ms"))
+        c["expected"] = {"track": track, "stats": stats}
+    for c in v["merge_bundles"]:
+        c["expected"] = fk.merge_bundles(c["own"], c["community"], c["cues"])
+    for c in v["merge_all"]:
+        c["expected"] = fk.merge_all(c["bundles"], c["cues"])
+    for c in v["fitting_cues"]:
+        c["expected"] = fk.fitting_cues(c["cues"])
+    for c in v["combined"]:
+        c["expected_srt"] = fk.to_combined_srt(c["track"], c["cues"])
+    for c in v["session"]:
+        s = fk.Session(c["track"])
+        c["expected"] = [{"track": s.track, "fitted": s.fitted, "stats": s.stats}]
+        for feed in c["feeds"]:
+            s.add_cues(feed)
+            c["expected"].append({"track": copy.deepcopy(s.track), "fitted": s.fitted, "stats": s.stats})
+    return v
+
+
 def main():
     vdir = ROOT / "tests" / "vectors"
+    (vdir / "fit.json").write_text(json.dumps(fit_cases(vdir / "fit.json"), ensure_ascii=False,
+                                              separators=(",", ":")) + "\n", encoding="utf-8")
     (vdir / "compile-categories.json").unlink(missing_ok=True)  # renamed: it holds every picking option now
     (vdir / "compile-options.json").write_text(json.dumps(option_cases(), indent=2, ensure_ascii=False) + "\n",
                                                   encoding="utf-8")

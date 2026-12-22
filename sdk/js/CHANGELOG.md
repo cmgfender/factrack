@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+- Fitting (SPEC 6.3, 6.4, 7): the fitter is now the one factrack-server has shipped since 0.4.13, so an app and a
+  server place every note on the same millisecond. Subtitles in another language that keep the original cue times
+  are fitted by those times (method `timing`, with `timing_matches` in the report); a line split over two or three
+  cues can still place a note when nothing else matched; a couple of matched names no longer hide the rest of a
+  translated copy; the speed is never guessed from how long the copy runs; a single note isn't placed by a fragment
+  of a nearby sentence; and only playable cues are read (text, whole times from 0 to 2^53 − 1, end after start), in
+  time order. Merging moves a fitted note's anchor lines onto the copy's clock at the fitted speed. New: `fittingCues()`.
+  New vector file `fit.json` (249 cases, dialogue given as cues).
+- Fitting (SPEC 6.2, 6.3, 6.7), found by timing every community title against 25 kinds of altered copy: a file with
+  every cue twice, or a line split over two cues, no longer leaves its notes at the reference's times; subtitles in
+  another language are fitted when the copy starts up to a minute earlier or later, not just a second; one or two lines
+  shared by chance (another film's subtitles) or a forced subtitle file no longer hide nearly every note; a scene whose
+  foreign lines the subtitles leave untranslated keeps its notes; while dialogue streams in, a late note is no longer
+  shown early because its line also turns up near the start; and when the dialogue says nothing about the timing, the
+  copy's cut name or running time is used. `sync` takes an optional `{ edition, durationMs }`. Fitting is also
+  much faster: a film in another language took seconds, and now takes well under one.
+- Parsing: a subtitle time with an absurd hours figure (thousands of digits) is skipped instead of reading as Infinity.
 - Subtitles (SPEC 8.1 step 2, 3.4): control characters other than whitespace (NUL, escape codes, DEL, C1) are removed
   from a note's text and the AI label before it is written, as a stray NUL can make a player read the whole file as
   another encoding; the schemas now refuse them in note text. New vector `render/13-untrusted-control-characters`.

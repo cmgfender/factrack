@@ -23,6 +23,7 @@ import re
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import Counter
 
 __all__ = [
     "DIST", "LEVELS", "SETS", "CATEGORIES", "CATEGORY_GROUPS", "expand_categories", "SOURCES", "COMMUNITY_REPO", "title_path", "contribute_url", "fetch_index", "fetch_ratings", "rate_url", "fetch_bundle", "fetch_track", "compile_track",
@@ -220,7 +221,7 @@ def fetch_track(imdb: str, season: int | None = None, episode: int | None = None
     track = _from(source, server, f"{path}?set={set}&level={level}&lang={lang}{_pick_query(categories, spoilers)}",
                   lambda: _community(path, f"{set}-{level}.{lang}.json", base, extra, cues, pick))
     if track is not None and cues:
-        return sync(track, cues)[0]
+        return sync(track, cues, edition, duration_ms)[0]
     if track is not None and (edition or duration_ms):
         return to_cut(track, edition, duration_ms)[0]
     return track
@@ -430,10 +431,17 @@ def normalize(text: str) -> list[str]:
     return list(_words(text))
 
 
-@functools.lru_cache(maxsize=1 << 16)
+_ASCII_WORD = re.compile("[a-z0-9]+")
+
+
+# Enough for a long film's single lines and pairs without retaining many previous films.
+@functools.lru_cache(maxsize=1 << 14)
 def _words(text: str) -> tuple[str, ...]:
     # Fitting compares each note's lines with every dialogue line near it, so the same line is read many times.
-    s = text.lower().translate(_FOLD)
+    s = text.lower()
+    if s.isascii():
+        return tuple(_ASCII_WORD.findall(s))
+    s = s.translate(_FOLD)
     return tuple("".join((f" {ch} " if is_wide(ch) else ch) if ch.isalnum() else " " for ch in s).split())
 
 
@@ -471,13 +479,55 @@ WRONG_LINE_MS = 10_000  # a match this far off from both (agreeing) neighbours f
 WRONG_RATIO = 4  # ... or, when the neighbours drift apart, this many times further off than they are from each other
 NEAR_MIN_WORDS = 2  # a one-word near line is never tried
 ANYWHERE_MIN_WORDS = 3  # a line looked for in the whole copy needs this many words
+ENOUGH_NOTES = 8  # with this many notes to go by, one or two matches among many absences are chance
+LONG_ODDS = 20  # a clock with this many times more subtitles behind it outweighs a line that disagrees
 
 
-def _candidates(cues: list[dict]) -> list[list[tuple[int, str]]]:
+class _Lines:
+    """Narrow the search without changing similar(). Build the pair index only if single cues fail."""
+    def __init__(self, lines):
+        self.lines = lines
+        self.by_word = None
+
+    def candidates(self, text):
+        query = _words(text)
+        if not query:
+            return
+        if len(self.lines) < 32 or len(self.lines) > 20000:
+            yield from self.lines
+            return
+        if self.by_word is None:
+            self.by_word = {}
+            self.short = {}
+            for i, (_, line) in enumerate(self.lines):
+                words = _words(line)
+                if len(words) < 3:
+                    self.short.setdefault(words, []).append(i)
+                else:
+                    # Keep repeated occurrences. Even "no no no" can be an exact match.
+                    for word in words:
+                        self.by_word.setdefault(word, []).append(i)
+        if len(query) < 3:
+            # One or two words can match only a whole, identical normalized line.
+            for i in self.short.get(query, ()):
+                yield self.lines[i]
+            return
+        # For two lines of at least three words, every similarity rule requires at least
+        # three shared occurrences. This is an upper bound. similar() still decides.
+        counts = {}
+        for word in set(query):
+            for i in self.by_word.get(word, ()):
+                count = counts.get(i, 0) + 1
+                counts[i] = count
+                if count == 3:
+                    yield self.lines[i]
+
+
+def _candidates(cues: list[dict]) -> list[_Lines]:
     singles = [(c["start_ms"], c["text"]) for c in cues]
     pairs = [(a["start_ms"], a["text"] + " " + b["text"]) for a, b in zip(cues, cues[1:])
              if b["start_ms"] - a["end_ms"] <= JOIN_GAP_MS]
-    return [singles, pairs]
+    return [_Lines(singles), _Lines(pairs)]
 
 
 def _match(text: str, expected: int | None, groups) -> tuple[str, int | None]:
@@ -485,16 +535,62 @@ def _match(text: str, expected: int | None, groups) -> tuple[str, int | None]:
     then joined pairs.
 
     Returns ("one", start) for exactly one place, ("many", None) when the line is said in several places (a
-    repeated line like "Zihuatanejo." can't pin a moment), or ("none", None).
+    repeated line like "Zihuatanejo." can't pin a moment), or ("none", None). Cues that all start within
+    AGREE_MS are one place, the first of them: a line split over two cues, or a file that has every cue twice.
     """
     for group in groups:
-        hits = {start for start, line in group
-                if (expected is None or abs(start - expected) <= WINDOW_MS) and similar(text, line)}
-        if len(hits) == 1:
-            return "one", hits.pop()
-        if hits:
-            return "many", None
+        first = last = None
+        for start, line in group.candidates(text):
+            if expected is not None and abs(start - expected) > WINDOW_MS:
+                continue
+            if similar(text, line):
+                first = start if first is None else min(first, start)
+                last = start if last is None else max(last, start)
+                if last - first > AGREE_MS:
+                    return "many", None
+        if first is not None:
+            return "one", first
     return "none", None
+
+
+def _one_split_line(text: str, cues: list[dict], singles: _Lines) -> int | None:
+    """Resolve competing fragments only if they form one complete, consecutive line in the whole movie."""
+    words = _words(text)
+    if len(words) < 6 or len(set(words)) < 4:
+        return None
+    hits = []
+    for start, line in singles.candidates(text):
+        if similar(text, line):
+            hits.append(start)
+            if len(hits) > 3:
+                return None
+    if not hits or len(set(hits)) != len(hits):
+        return None
+    hits.sort()
+    i = bisect.bisect_left(cues, hits[0], key=lambda c: c["start_ms"])
+    if len(hits) == 1:
+        # A one- or two-word fragment does not count as a match by itself.
+        runs = [cues[max(0, i - 1):i + 1], cues[i:i + 2]]
+    else:
+        run = cues[i:i + len(hits)]
+        if [c["start_ms"] for c in run] != hits:
+            return None
+        runs = [run]
+    complete = []
+    for run in runs:
+        if run[-1]["start_ms"] - run[0]["start_ms"] > WRONG_LINE_MS:
+            continue
+        if any(not 0 <= b["start_ms"] - a["end_ms"] <= JOIN_GAP_MS for a, b in zip(run, run[1:])):
+            continue
+        fragments = [_words(c["text"]) for c in run]
+        if len(set(fragments)) > 1 and tuple(w for part in fragments for w in part) == words:
+            complete.append(run[0]["start_ms"])
+    return complete[0] if len(complete) == 1 else None
+
+
+def _cue_time(value):
+    # Stay in the range where a timestamp can be scaled exactly across clients.
+    return _int(value, 0) and value <= 2**53 - 1
 
 
 def _anchors(note: dict) -> list[tuple[str, int]]:
@@ -502,11 +598,11 @@ def _anchors(note: dict) -> list[tuple[str, int]]:
     # isn't a whole number from 0 up, is simply not a line to look for.
     a = _dict(note.get("anchor"))
     text = a.get("text") if isinstance(a.get("text"), str) else ""
-    out = [(text, a["cue_start_ms"] if _int(a.get("cue_start_ms"), 0) else note["start_ms"])]
+    out = [(text, a["cue_start_ms"] if _cue_time(a.get("cue_start_ms")) else note["start_ms"])]
     # A one-word near line ("No!", "Ryan.") is said all through a film and can only match exactly, so
     # finding it once nearby proves nothing: it is skipped.
     out += [(x["text"], x["cue_start_ms"]) for x in _list(a.get("near"))
-            if isinstance(x, dict) and isinstance(x.get("text"), str) and _int(x.get("cue_start_ms"), 0)
+            if isinstance(x, dict) and isinstance(x.get("text"), str) and _cue_time(x.get("cue_start_ms"))
             and len(_words(x["text"])) >= NEAR_MIN_WORDS]
     return [(t, ms) for t, ms in out if t]
 
@@ -515,23 +611,168 @@ SPEEDS = (1.0, 24000 / 25025, 25025 / 24000)  # same speed; film shown at PAL 25
 
 
 def _cue_ok(c) -> bool:
-    return (isinstance(c, dict) and isinstance(c.get("text"), str) and _int(c.get("start_ms"), 0)
-            and _int(c.get("end_ms"), 0))
+    return (isinstance(c, dict) and isinstance(c.get("text"), str) and bool(c["text"].strip())
+            and _cue_time(c.get("start_ms")) and _cue_time(c.get("end_ms")) and c["end_ms"] > c["start_ms"])
 
 
-def sync(track: dict, cues: list[dict]) -> tuple[dict, dict]:
+def fitting_cues(cues: list[dict] | None) -> list[dict]:
+    """Keep parser output in file order. Fit only playable dialogue, in stable time order."""
+    return sorted((c for c in cues or () if _cue_ok(c)), key=lambda c: c["start_ms"])
+
+
+_CUE_TOLERANCE_MS = 150
+_MAX_LEAD_MS = 1000
+_WIDE_LEAD_MS = 60_000  # a release may open with other logos: look this far when the words say next to nothing
+_MAX_STARTS_PER_REF = 8
+
+
+def _clock_alignment(speed, votes):
+    """Use sorted (offset, reference time) votes to find a common subtitle lead-in."""
+    if not votes:
+        return 0, {}
+
+    # Slide a 300 ms window over the offsets, counting each reference once.
+    # Prefer the tighter group on a tie.
+    counts = Counter()
+    left = 0
+    best = (0, 0)
+    for delta, ref in votes:
+        counts[ref] += 1
+        while delta - votes[left][0] > 2 * _CUE_TOLERANCE_MS:
+            old = votes[left][1]
+            counts[old] -= 1
+            if not counts[old]:
+                del counts[old]
+            left += 1
+        low = votes[left][0]
+        rank = (len(counts), -(delta - low))
+        if rank > best:
+            best = rank
+            center = (low + delta) // 2
+
+    def nearest(target):
+        hits = {}
+        lo = bisect.bisect_left(votes, (target - _CUE_TOLERANCE_MS,))
+        hi = bisect.bisect_left(votes, (target + _CUE_TOLERANCE_MS + 1,))
+        for delta, ref in votes[lo:hi]:
+            choice = (abs(delta - target), delta)
+            if ref not in hits or choice < hits[ref]:
+                hits[ref] = choice
+        return hits
+
+    # Match again around the median so closely spaced lines keep their own cues.
+    # If two references claim one cue, give it to the closest one.
+    rough = nearest(center)
+    shift = sorted(d for _, d in rough.values())[len(rough) // 2]
+    aligned = {}
+    for ref, (distance, delta) in nearest(shift).items():
+        at = int(ref * speed) + delta
+        choice = (distance, ref, delta)
+        if at not in aligned or choice < aligned[at]:
+            aligned[at] = choice
+    return shift, {ref: delta for _, ref, delta in aligned.values()}
+
+
+def _timing_fit(notes, cues, max_lead=_MAX_LEAD_MS):
+    """Translated dialogue can keep the same cue boundaries. Require a clear, widely supported
+    clock before changing speed or applying a small offset. Never infer speed from end credits."""
+    anchors = [_dict(n.get("anchor")) for n in notes]
+    refs = {line["cue_start_ms"] for a in anchors for line in [a, *_list(a.get("near"))]
+            if isinstance(line, dict) and _cue_time(line.get("cue_start_ms"))}
+    starts = sorted({c["start_ms"] for c in cues if c["text"].strip()})
+    if len(refs) < 8 or len(starts) < 8:
+        return None
+
+    def score(speed):
+        # The nearest cue before correcting the lead-in may belong to a different line.
+        # Consider all plausible starts, but bound the work for unusually dense feeds.
+        votes = []
+        for ref in refs:
+            base = int(ref * speed)
+            lo = bisect.bisect_left(starts, base - max_lead)
+            hi = bisect.bisect_right(starts, base + max_lead)
+            if hi - lo <= _MAX_STARTS_PER_REF * (max_lead // _MAX_LEAD_MS):
+                votes.extend((at - base, ref) for at in starts[lo:hi])
+        votes.sort()
+
+        shift, agreed = _clock_alignment(speed, votes)
+        other = [(d, ref) for d, ref in votes if abs(d - shift) > _CUE_TOLERANCE_MS]
+        _, rival = _clock_alignment(speed, other)
+        return len(agreed), speed, shift, agreed, len(rival)
+
+    best, runner_up, _ = sorted((score(speed) for speed in SPEEDS), key=lambda row: -row[0])
+    count, speed, shift, agreed, rival = best
+    if count < 8 or count * 4 < len(refs) * 3 or count < 2 * max(rival, runner_up[0]):
+        return None
+    primary = {a["cue_start_ms"] for a in anchors if _cue_time(a.get("cue_start_ms"))}
+    spread = primary.intersection(agreed)
+    if len(spread) < 3 or len(spread) * 4 < len(primary) * 3 or max(spread) - min(spread) < 120_000:
+        return None
+    if (max(spread) - min(spread)) * 5 < (max(primary) - min(primary)) * 4:
+        return None  # a partial subtitle feed or a changed cut cannot establish the missing end
+    # One chance match at the far end of an edit can pass the span test.
+    # Check at least half the primary lines in each outer quarter when there
+    # are enough to distinguish a changed scene from one missing line.
+    ordered = sorted(primary)
+    quarter = (len(ordered) + 3) // 4
+    if quarter >= 3:
+        for edge in (ordered[:quarter], ordered[-quarter:]):
+            if sum(ref in agreed for ref in edge) * 2 < quarter:
+                return None
+    return speed, shift, agreed, count
+
+
+def _nothing_cut(i, matched, offsets) -> bool:
+    """Do the two matches before note i and the two after it share one shift? Then no time was lost between them:
+    the scene is there and only its words are missing (a foreign language the subtitles leave untranslated)."""
+    k = bisect.bisect_left(matched, i)
+    near = [offsets[j] for j in matched[max(0, k - 2):k + 2]]
+    return 2 <= k <= len(matched) - 2 and max(near) - min(near) <= AGREE_MS
+
+
+def _strays(found, anywhere) -> set[int]:
+    """Matches found only by looking through the whole copy that the matches around them don't bear out: a line
+    said again elsewhere, or (while a stream arrives) an early copy of a line whose own scene is still to come."""
+    order = sorted(found)
+    usual = [i for i in order if i not in anywhere]
+    out = set()
+    for k, i in enumerate(order):
+        if i not in anywhere or len(order) < 2:
+            continue
+        ref, at = found[i]
+        # The next match on either side that isn't this same line has to run at about the same offset
+        sides = [next((found[j] for j in side if found[j] != found[i]), None)
+                 for side in (reversed(order[:k]), order[k + 1:])]
+        if not any(abs((at - int(ref * sp)) - (a - int(r * sp))) <= WRONG_LINE_MS
+                   for r, a in filter(None, sides) for sp in SPEEDS):
+            out.add(i)
+            continue
+        # and most of the three ordinary matches on each side have to come in the same order in both
+        p = bisect.bisect_left(usual, i)
+        near = [found[j] for j in usual[max(0, p - 3):p + 3]]
+        if 2 * sum((r - ref) * (a - at) < 0 and abs(a - at) > WRONG_LINE_MS for r, a in near) > len(near):
+            out.add(i)
+    return out
+
+
+def sync(track: dict, cues: list[dict], edition: str | None = None,
+         duration_ms: int | None = None) -> tuple[dict, dict]:
     """Fit a compiled track to this copy using its own dialogue subtitles (from parse_srt).
 
     Returns (fitted track, stats). Notes whose scene may be missing from this copy are hidden, never
-    shown on the wrong scene. The input is not modified.
+    shown on the wrong scene. When the dialogue says nothing (another language, say), a cut named by `edition` or
+    picked out by `duration_ms` still moves the notes, as to_cut does. The input is not modified.
     """
     out = copy.deepcopy(track)
     notes = sorted((n for n in _list(out.get("notes")) if usable(n)), key=lambda n: (n["start_ms"], n["id"]))
-    cues = [c for c in cues or [] if _cue_ok(c)]  # None, or cues that aren't cues, fit nothing
+    cues = fitting_cues(cues)
     groups = _candidates(cues)
     found: dict[int, tuple[int, int]] = {}  # note index -> (anchor time in the reference, time in this copy)
     absent: set[int] = set()  # notes with near lines, none of which this copy has: their scene was cut
     by_near: set[int] = set()  # notes matched by one of their near lines rather than their anchor
+    short_hits = set()
+    anywhere: set[int] = set()  # notes matched only by looking through the whole copy
+    ambiguous = {}
     last = 0  # the latest match's offset (copy time minus reference time), in note order
     for i, n in enumerate(notes):
         a_text = _dict(n.get("anchor")).get("text")
@@ -547,9 +788,22 @@ def sync(track: dict, cues: list[dict]) -> tuple[dict, dict]:
                     kinds.append("none")
                     continue
                 kind, at = _match(text, None if shift is None else ref_ms + shift, groups)
+                # With just one fact, a small fragment of a nearby sentence has no
+                # independent evidence. Require most of that line or an exact split.
+                if kind == "one" and len(notes) == 1 and (j > 0 or not has_anchor) and len(_words(text)) >= 6:
+                    pos = bisect.bisect_left(cues, at, key=lambda c: c["start_ms"])
+                    line = cues[pos]["text"]
+                    if similar(text, line) and 3 * len(_words(line)) <= 2 * len(_words(text)):
+                        kind, at = "many", None
+                if kind == "many" and not found:
+                    ambiguous.setdefault(i, []).append((text, ref_ms))
                 kinds.append(kind)
                 if kind == "one":
                     found[i] = (ref_ms, at)
+                    if shift is None:
+                        anywhere.add(i)
+                    if len(_words(text)) < ANYWHERE_MIN_WORDS:
+                        short_hits.add(i)
                     last = at - ref_ms
                     if j > 0 or not has_anchor:
                         by_near.add(i)
@@ -560,19 +814,61 @@ def sync(track: dict, cues: list[dict]) -> tuple[dict, dict]:
             absent.add(i)
 
     # Speed: the candidate under which neighbouring matched lines jump least often (a jump is an added or
-    # cut scene), then with the smallest overall spread. Without matches, the runtimes decide.
+    # cut scene), then with the smallest overall spread. Without text matches, use only corroborated cue timings.
     def fit(speed):
         offs = [found[i][1] - int(found[i][0] * speed) for i in sorted(found)]
         jumps = sum(abs(a - b) > AGREE_MS for a, b in zip(offs, offs[1:]))
         return (jumps, max(offs) - min(offs), SPEEDS.index(speed))
-    if found:
-        speed = min(SPEEDS, key=fit)
-    else:
-        ref = _runtime(track) or track.get("reference_runtime_ms")
-        if isinstance(ref, bool) or not isinstance(ref, (int, float)):
-            ref = None  # a runtime that isn't a number says nothing about the speed
-        ratio = cues[-1]["end_ms"] / ref if (ref and cues) else 1.0
-        speed = next((sp for sp in SPEEDS if abs(ratio - sp) <= 0.01), 1.0)
+    strays = _strays(found, anywhere)
+    found = {i: hit for i, hit in found.items() if i not in strays}
+    short_hits -= strays
+    # A translation may preserve a name or number but none of the surrounding dialogue.
+    # A couple of isolated hits cannot prove that nearly every other scene was cut.
+    few = len(found) <= 2 and len(found) * 4 <= len(notes)
+    # A third isolated name is no stronger than the first two. When only short
+    # phrases survived translation, check the subtitle clock before guessing a cut.
+    only_short = bool(found) and len(short_hits) == len(found)
+    uncertain = short_hits | absent
+    timing = _timing_fit(notes, cues) if cues and (few or uncertain) else None
+    if cues and few and not timing:
+        timing = _timing_fit(notes, cues, _WIDE_LEAD_MS)
+    if found and timing:
+        # Mixed-language copies can retain entire lines as well as names. Require
+        # every long line to agree, unless there are only one or two and the clock has
+        # LONG_ODDS times as many subtitles behind it. With substantial text evidence, also require
+        # a distinct aligned subtitle for each uncertain scene before trusting it.
+        scale, lead, aligned, _ = timing
+        conflicts = {i for i, (ref, at) in found.items() if abs(at - int(ref * scale) - lead) > AGREE_MS}
+        refs = [_dict(notes[i].get("anchor")).get("cue_start_ms") for i in uncertain]
+        verified = all(_cue_time(ref) and ref in aligned for ref in refs)
+        against = len(conflicts - short_hits)
+        if against and (not few or against * LONG_ODDS > timing[3]):
+            timing = None
+        elif not few and (not (absent or conflicts) or not verified):
+            timing = None
+    if found and timing:
+        found.clear()
+    elif only_short and len(absent) * 2 >= len(notes):
+        # Preserve a consistent group of short lines on a real alternate cut.
+        # Otherwise unrelated names can hide the rest of a partial translation.
+        if len(found) < 3 or min(fit(sp)[1] for sp in SPEEDS) > AGREE_MS:
+            found.clear()
+    if found and not timing:
+        # Only the notes these cues reach say anything: a stream has the rest still to come.
+        end = max(c["end_ms"] for c in cues)
+        reached = {i for i, n in enumerate(notes) if n["start_ms"] <= end}
+        if len(reached) >= ENOUGH_NOTES:
+            # Another film's subtitles, or a translation, share a line or two by chance.
+            if len(found) <= 2 and len(found) * 4 <= len(reached) and len(absent & reached) * 2 >= len(reached):
+                found.clear()
+            # Fewer cues than the track has lines there: forced subtitles, or signs. A line they
+            # lack says nothing about the scene, and one or two they have are too few to go by.
+            refs = {ms for n in notes for _, ms in _anchors(n) if cues[0]["start_ms"] <= ms <= end}
+            if len(cues) < len(refs):
+                absent.clear()
+                if len(found) <= 2:
+                    found.clear()
+    speed = min(SPEEDS, key=fit) if found else timing[0] if timing else 1.0
 
     offsets = {i: at - int(ref * speed) for i, (ref, at) in found.items()}
     # A match that disagrees with both neighbours, while they agree with each other, found the wrong copy
@@ -594,11 +890,27 @@ def sync(track: dict, cues: list[dict]) -> tuple[dict, dict]:
     offsets = {i: o for i, o in offsets.items() if i not in wrong}
     matched = sorted(offsets)
     uniform = bool(matched) and max(offsets.values()) - min(offsets.values()) <= AGREE_MS
+    # Last resort for an otherwise unverified clock. Never override a good match,
+    # infer a speed or lend this shift to an unrelated scene.
+    if not found and not timing:
+        for i, lines in ambiguous.items():
+            shifts = []
+            for text, ref in lines:
+                at = _one_split_line(text, cues, groups[0])
+                if at is not None and abs(at - ref) <= WINDOW_MS:
+                    shifts.append(at - ref)
+            if shifts and max(shifts) - min(shifts) <= AGREE_MS and notes[i]["start_ms"] + shifts[0] >= 0:
+                offsets[i] = shifts[0]
+    if cues and not offsets and not timing:
+        cut = pick_cut(track, edition, duration_ms)
+        if cut and cut["map"] is not None:
+            return to_cut(track, edition, duration_ms)
     kept, hidden = [], []
     for i, n in enumerate(notes):
         if i in offsets:
             shift, method = offsets[i], "anchor"
-        elif matched and i in absent:  # the copy has the scenes around it, but not a word of this one
+        elif matched and i in absent and not _nothing_cut(i, matched, offsets):
+            # the copy has the scenes around it, but not a word of this one
             hidden.append(n["id"])
             continue
         elif matched:
@@ -613,6 +925,12 @@ def sync(track: dict, cues: list[dict]) -> tuple[dict, dict]:
                 hidden.append(n["id"])
                 continue
             method = "neighbour"
+        elif timing:
+            _, shift, agreed, _ = timing
+            ref = _dict(n.get("anchor")).get("cue_start_ms")
+            if _int(ref, 0):
+                shift = agreed.get(ref, shift)
+            method = "timing"
         else:
             shift, method = 0, "scaled"
         n["start_ms"] = max(0, int(n["start_ms"] * speed) + shift)
@@ -621,9 +939,12 @@ def sync(track: dict, cues: list[dict]) -> tuple[dict, dict]:
         kept.append(n)
     out["notes"] = kept
     if cues:
-        out["reference"] = dict(_dict(out.get("reference")), runtime_ms=cues[-1]["end_ms"])
+        out["reference"] = dict(_dict(out.get("reference")), runtime_ms=max(c["end_ms"] for c in cues))
         out.pop("editions", None)  # its maps start from the reference's clock, which these times no longer are on
-    return out, {"notes": len(kept), "anchored": len(offsets), "hidden": hidden, "speed": round(speed, 4)}
+    stats = {"notes": len(kept), "anchored": len(offsets), "hidden": hidden, "speed": round(speed, 4)}
+    if timing:
+        stats["timing_matches"] = timing[3]
+    return out, stats
 
 
 # ---------------------------------------------------------------- other cuts, without dialogue (SPEC 6.7)
@@ -748,20 +1069,24 @@ def merge_bundles(own: dict | None, community: dict | None, cues: list[dict] | N
             seen.add(n["id"])
     runtime = _runtime
     if extra and runtime(own) != runtime(community):
-        if not cues:
+        if not any(_cue_ok(c) for c in cues or ()):
             extra = []
         else:
             before = {n["id"]: n["start_ms"] for n in extra}
-            fitted, _ = sync(dict(community, notes=extra), cues)
+            fitted, stats = sync(dict(community, notes=extra), cues)
+            # Another fit reads these anchors. Move every line onto the same clock as the
+            # note, including when matching words (rather than timestamps) identified the speed.
+            scale = min(SPEEDS, key=lambda sp: abs(sp - stats["speed"]))
             extra = []
             for n in fitted["notes"]:
                 n.pop("sync", None)
-                moved = n["start_ms"] - before[n["id"]]
+                moved = n["start_ms"] - int(before[n["id"]] * scale)
                 a = n.get("anchor") if isinstance(n.get("anchor"), dict) else {}
                 near = a.get("near") if isinstance(a.get("near"), list) else []
                 for line in [a, *near]:
                     if isinstance(line, dict) and _int(line.get("cue_start_ms"), -2**53):
-                        line["cue_start_ms"] = max(0, line["cue_start_ms"] + moved)
+                        at = line["cue_start_ms"]
+                        line["cue_start_ms"] = max(0, (int(at * scale) if scale != 1 and _cue_time(at) else at) + moved)
                 extra.append(n)
     out["notes"] = _list(out.get("notes")) + extra
     ids = {n["id"] for n in out["notes"] if usable(n)}
@@ -786,14 +1111,15 @@ def merge_all(bundles: list, cues: list[dict] | None = None) -> dict | None:
     if not bundles:
         return None
     runtime = _runtime
-    cues = [c for c in cues or [] if _cue_ok(c)]
+    cues = fitting_cues(cues)
     if all(runtime(b) == runtime(bundles[0]) for b in bundles) or not cues:
         merged = copy.deepcopy(bundles[0])
         for b in bundles[1:]:
             merged = merge_bundles(merged, b, cues)
         return merged
     base = {k: copy.deepcopy(v) for k, v in bundles[0].items() if k not in ("notes", "official", "rejected", "editions")}
-    base.update(notes=[], official=[], reference=dict(_dict(bundles[0].get("reference")), runtime_ms=cues[-1]["end_ms"]))
+    base.update(notes=[], official=[], reference=dict(_dict(bundles[0].get("reference")),
+                                                      runtime_ms=max(c["end_ms"] for c in cues)))
     merged = base
     for b in bundles:
         merged = merge_bundles(merged, b, cues)
@@ -897,8 +1223,8 @@ def parse_srt(text: str, ts_zero: int = TS_ZERO) -> list[dict]:
         if t is None:
             continue
         times = [_TIME.search(x) for x in lines[t].split("-->", 1)]
-        if not all(times):
-            continue
+        if not all(times) or any(len(m[1] or "") > 6 for m in times):
+            continue  # not a time, or an hours figure no video has (and longer than a number may be read)
         start, end = (((int(m[1] or 0) * 60 + int(m[2])) * 60 + int(m[3])) * 1000 + int(m[4].ljust(3, "0"))
                       for m in times)
         body = [_TAGS.sub("", ln) for ln in lines[t + 1:]]
@@ -1094,7 +1420,7 @@ class Session:
                  duration_ms: int | None = None):
         self.unfitted = track
         self.ts_zero = ts_zero
-        self.edition, self.duration_ms = edition, duration_ms  # the copy's cut, used until dialogue arrives
+        self.edition, self.duration_ms = edition, duration_ms  # the copy's cut, used until its dialogue says more
         self._refetch = refetch
         self.cues: list[dict] = []
         self._fit()
@@ -1106,6 +1432,8 @@ class Session:
     def add_cues(self, cues: list[dict]) -> "Session":
         seen = {(c["start_ms"], c["end_ms"], c["text"]) for c in self.cues}
         for c in cues:  # HLS repeats a cue in every segment it spans
+            if not _cue_ok(c):
+                continue  # pre-roll can be wholly clipped to zero by a timestamp map
             k = (c["start_ms"], c["end_ms"], c["text"])
             if k not in seen:
                 seen.add(k)
@@ -1133,7 +1461,7 @@ class Session:
                 shown = to_cut(shown, self.edition, self.duration_ms)[0]
             self.track, self.fitted, self.stats = copy.deepcopy(shown), False, None
             return
-        track, self.stats = sync(self.unfitted, self.cues)
+        track, self.stats = sync(self.unfitted, self.cues, self.edition, self.duration_ms)
         end = max(c["end_ms"] for c in self.cues)
         track["notes"] = [n for n in track["notes"] if n["start_ms"] <= end]
         self.track, self.fitted = track, True
@@ -1173,13 +1501,24 @@ def to_combined_srt(track: dict, dialogue: list[dict], prefix: str = DEFAULT_PRE
     """One track with the copy's dialogue (from parse_srt) and the trivia together, never overlapping."""
     events = [(s, e, "t", lines) for s, e, lines in _note_pages(track, prefix, unchecked_label)]
     events += [(c["start_ms"], c["end_ms"], "d", c.get("lines") or [c["text"]]) for c in dialogue or []
-               if _cue_ok(c) and c["end_ms"] > c["start_ms"]]
-    cuts = sorted({t for s, e, _, _ in events for t in (s, e)})
+               if _cue_ok(c)]
+    # Visit each boundary once. Keep the original file order when dialogue overlaps,
+    # even for cues supplied out of time order. An end at t precedes a start at t.
+    edges = sorted((t, opening, i) for i, (s, e, _, _) in enumerate(events) if s < e
+                   for t, opening in ((s, True), (e, False)))
+    visible = set()
     slices: list[list] = []
-    for a, b in zip(cuts, cuts[1:]):
-        active = [ev for ev in events if ev[0] <= a and ev[1] >= b]
-        if not active:
+    for j, (a, opening, i) in enumerate(edges):
+        if opening:
+            visible.add(i)
+        else:
+            visible.discard(i)
+        if not visible or j + 1 == len(edges):
             continue
+        b = edges[j + 1][0]
+        if b == a:
+            continue
+        active = [events[k] for k in sorted(visible)]
         t_lines = [x for ev in active if ev[2] == "t" for x in ev[3]]
         d_lines = [x for ev in active if ev[2] == "d" for x in ev[3]]
         if italic:

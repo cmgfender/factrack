@@ -34,6 +34,33 @@ def test_sync_vectors(vec):
     assert track == v["expected"]["track"] and stats == v["expected"]["stats"]
 
 
+FIT = json.loads((VEC / "fit.json").read_text(encoding="utf-8"))
+
+
+@pytest.mark.parametrize("c", FIT["sync"], ids=lambda c: c["name"])
+def test_fit_sync_vectors(c):
+    track, stats = fk.sync(c["track"], c["cues"], c.get("edition"), c.get("duration_ms"))
+    assert stats == c["expected"]["stats"] and track == c["expected"]["track"]
+
+
+def test_fit_merge_cue_combined_and_session_vectors():
+    for c in FIT["merge_bundles"]:
+        assert fk.merge_bundles(c["own"], c["community"], c["cues"]) == c["expected"], c["name"]
+    for c in FIT["merge_all"]:
+        assert fk.merge_all(c["bundles"], c["cues"]) == c["expected"], c["name"]
+    for c in FIT["fitting_cues"]:
+        assert fk.fitting_cues(c["cues"]) == c["expected"], c["name"]
+    for c in FIT["combined"]:
+        assert fk.to_combined_srt(c["track"], c["cues"]) == c["expected_srt"], c["name"]
+    for c in FIT["session"]:
+        s = fk.Session(c["track"])
+        states = [{"track": s.track, "fitted": s.fitted, "stats": s.stats}]
+        for feed in c["feeds"]:
+            s.add_cues(feed)
+            states.append({"track": s.track, "fitted": s.fitted, "stats": s.stats})
+        assert states == c["expected"], c["name"]
+
+
 def test_an_unranked_title_shows_every_note_rather_than_none():
     exp = json.loads((VEC / "compile" / "02-empty-master.json").read_text(encoding="utf-8"))["expected"]
     assert exp["official-heavy.en"]["selection"]["set"] == "all" and len(exp["official-heavy.en"]["notes"]) == 2

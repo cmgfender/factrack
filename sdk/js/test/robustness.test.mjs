@@ -40,3 +40,8 @@ test("fitting ignores missing or broken dialogue", () => {
     assert.equal(track.notes[0].start_ms, 1000);
   }
 });
+
+test("a timestamp with an absurd hours figure is skipped, as in every SDK", () => {
+  const bad = "1\n" + "9".repeat(5000) + ":00:01,000 --> 00:00:02,000\nnever\n\n2\n00:00:03,000 --> 00:00:04,000\nkept\n";
+  assert.deepEqual(parseSrt(bad).map(c => c.text), ["kept"]);
+});

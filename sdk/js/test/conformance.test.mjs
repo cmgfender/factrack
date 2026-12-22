@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { compileTrack, parseSrt, sync, toCut, Session, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt, toVtt, identify, hashParts, HASH_CHUNK } from "../factrack.js";
+import { fittingCues, compileTrack, parseSrt, sync, toCut, Session, toSrt, contributeParams, contributeUrl, mergeAll, mergeBundles, toCombinedSrt, toVtt, identify, hashParts, HASH_CHUNK } from "../factrack.js";
 
 const VEC = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "tests", "vectors");
 const files = (sub, ext) => readdirSync(join(VEC, sub)).filter(f => f.endsWith(ext)).sort().map(f => join(VEC, sub, f));
@@ -112,4 +112,34 @@ test("Follower and pickSession follow playback exactly like the reference", asyn
     }
   }
   for (const c of v.pick) assert.deepEqual(pickSession(c.sessions, c.player), c.expected);
+});
+
+// tests/vectors/fit.json gives the dialogue as cues, so that cues no parser writes are covered too.
+const fit = json(join(VEC, "fit.json"));
+for (const c of fit.sync) {
+  test(`fit sync ${c.name}`, () => {
+    const got = sync(c.track, c.cues, { edition: c.edition, durationMs: c.duration_ms });
+    assert.deepEqual(got.stats, c.expected.stats);
+    assert.deepEqual(got.track, c.expected.track);
+  });
+}
+for (const c of fit.merge_bundles) {
+  test(`fit mergeBundles ${c.name}`, () => assert.deepEqual(mergeBundles(c.own, c.community, c.cues), c.expected));
+}
+for (const c of fit.merge_all) {
+  test(`fit mergeAll ${c.name}`, () => assert.deepEqual(mergeAll(c.bundles, c.cues), c.expected));
+}
+test("fit: fittingCues keeps playable dialogue in time order", () => {
+  for (const c of fit.fitting_cues) assert.deepEqual(fittingCues(c.cues), c.expected, c.name);
+});
+test("fit: dialogue + trivia skips cues that can't be shown", () => {
+  for (const c of fit.combined) assert.equal(toCombinedSrt(c.track, c.cues), c.expected_srt, c.name);
+});
+test("fit: a session keeps only playable cues", () => {
+  for (const c of fit.session) {
+    const s = new Session(c.track);
+    const states = [{ track: s.track, fitted: s.fitted, stats: s.stats }];
+    for (const feed of c.feeds) { s.addCues(feed); states.push({ track: structuredClone(s.track), fitted: s.fitted, stats: s.stats }); }
+    assert.deepEqual(states, c.expected, c.name);
+  }
 });
