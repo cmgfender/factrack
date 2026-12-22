@@ -38,11 +38,13 @@
     "inferno",
     "up",
     "slinky",
-    "duet"
+    "duet",
+    "totoro",
+    "dump"
   ],
   "checks": {
     "timing": {
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "runtime_ms": 5627587,
       "notes": {
         "alcatraz": 2873051,
@@ -52,6 +54,7 @@
         "bonnie": 2094686,
         "chimp": 3380108,
         "duet": 5624165,
+        "dump": 4664427,
         "elevator": 1555203,
         "fur": 1310491,
         "inferno": 4834842,
@@ -69,10 +72,16 @@
         "spanish": 4075103,
         "taiwan": 2592843,
         "telephone": 3332841,
+        "totoro": 2078186,
         "up": 5043884,
         "vcr": 2986296
       },
-      "quiet": []
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952423437,
+        "release": "Toy Story.3.[2010].R1.DVDRIP.XVID.[Eng]-DUQA.srt"
+      }
     }
   }
 }

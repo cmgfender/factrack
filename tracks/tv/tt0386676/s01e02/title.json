@@ -1,0 +1,48 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Office: Diversity Day",
+  "ids": {
+    "imdb": "tt0386676"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 2
+  },
+  "reference": {
+    "runtime_ms": 1272503,
+    "release": "The.Office.US.S01E02.1080p.WEB-DL.DD5.1.H.264-XEON.en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "kelly",
+    "toby",
+    "master",
+    "myspace",
+    "original",
+    "dwight",
+    "shoulder",
+    "trainer"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1272503,
+      "notes": {
+        "dwight": 930695,
+        "kelly": 1117947,
+        "master": 451148,
+        "myspace": 673537,
+        "original": 46978,
+        "shoulder": 1249142,
+        "toby": 722086,
+        "trainer": 242707
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955486435,
+        "release": "The.Office.US.S01E02.1080p.WEB-DL.DD5.1.H.264-XEON.en.srt"
+      }
+    }
+  }
+}

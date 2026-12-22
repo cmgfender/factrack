@@ -1,0 +1,42 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Breaking Bad: Crawl Space",
+  "ids": {
+    "imdb": "tt0903747"
+  },
+  "episode": {
+    "season": 4,
+    "episode": 11
+  },
+  "reference": {
+    "runtime_ms": 2738037,
+    "release": "Breaking.Bad.S04E11.720p.WEB-DL.ReEnc-Max"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "frame",
+    "blueprints",
+    "card",
+    "hector",
+    "store"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 2738037,
+      "notes": {
+        "blueprints": 1951579,
+        "card": 2477404,
+        "frame": 2729679,
+        "hector": 1216190,
+        "store": 2497544
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953668276,
+        "release": "Breaking.Bad.S04E11.720p.WEB-DL.ReEnc-Max.srt"
+      }
+    }
+  }
+}

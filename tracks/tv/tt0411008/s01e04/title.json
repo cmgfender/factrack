@@ -1,0 +1,52 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Lost: Walkabout",
+  "ids": {
+    "imdb": "tt0411008"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 4
+  },
+  "reference": {
+    "runtime_ms": 2493300,
+    "release": "Lost.S01E04.Walkabout.Bluray.720p.x264.AC3-CMCT"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "suit",
+    "boars",
+    "palette",
+    "machine",
+    "tree",
+    "agency",
+    "view",
+    "files",
+    "godfather",
+    "history"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 2493300,
+      "notes": {
+        "agency": 2356700,
+        "boars": 219300,
+        "files": 572600,
+        "godfather": 1615400,
+        "history": 879100,
+        "machine": 2431200,
+        "palette": 1230600,
+        "suit": 2180400,
+        "tree": 1731000,
+        "view": 507700
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952763321,
+        "release": "Lost.S01E04.Walkabout.Bluray.720p.x264.AC3-CMCT.srt"
+      }
+    }
+  }
+}

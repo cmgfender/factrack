@@ -1,0 +1,32 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Crouching Tiger, Hidden Dragon",
+  "ids": {
+    "imdb": "tt0190332"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 7200000,
+    "release": "Crouching.Tiger,.Hidden.Dragon.(2000).1080p.Blu-ray.H264.PSYCHD.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "branches"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6848934,
+      "notes": {
+        "branches": 5783464
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955768374,
+        "release": "Crouching.Tiger,.Hidden.Dragon.(2000).1080p.Blu-ray.H264.PSYCHD.eng.srt"
+      }
+    }
+  }
+}

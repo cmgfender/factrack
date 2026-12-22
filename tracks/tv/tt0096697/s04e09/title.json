@@ -1,0 +1,56 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Simpsons: Mr. Plow",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 4,
+    "episode": 9
+  },
+  "reference": {
+    "runtime_ms": 1382464,
+    "release": "The.Simpsons.S04E09.Mr.Plow.FULLSCREEN.MULTI.720p.DSNP.WEB-DL.AAC2.0.x264-AndreMor"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "west",
+    "dial",
+    "globe",
+    "circus",
+    "potion",
+    "lenny",
+    "phone",
+    "melt",
+    "drain",
+    "cronkite",
+    "sonny",
+    "spanish"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1382464,
+      "notes": {
+        "circus": 95925,
+        "cronkite": 1134131,
+        "dial": 1219550,
+        "drain": 600722,
+        "globe": 1010418,
+        "lenny": 782320,
+        "melt": 1266889,
+        "phone": 967381,
+        "potion": 886006,
+        "sonny": 663743,
+        "spanish": 1102057,
+        "west": 311515
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1961951169,
+        "release": "The.Simpsons.S04E09.Mr.Plow.FULLSCREEN.MULTI.720p.DSNP.WEB-DL.AAC2.0.x264-AndreMor.srt"
+      }
+    }
+  }
+}

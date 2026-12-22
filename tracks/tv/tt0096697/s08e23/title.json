@@ -1,0 +1,50 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Simpsons: Homer's Enemy",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 8,
+    "episode": 23
+  },
+  "reference": {
+    "runtime_ms": 1361626,
+    "release": "The.Simpsons.S08E23.DVDRip.XviD-TOPAZ"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "takes",
+    "experiment",
+    "lisa",
+    "program",
+    "design",
+    "defense",
+    "factory",
+    "cage",
+    "macy"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1361626,
+      "notes": {
+        "cage": 164728,
+        "defense": 957353,
+        "design": 37535,
+        "experiment": 438835,
+        "factory": 260990,
+        "lisa": 673570,
+        "macy": 294357,
+        "program": 1293457,
+        "takes": 1216513
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952233062,
+        "release": "The.Simpsons.S08E23.DVDRip.XviD-TOPAZ.srt"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Batman",
+  "ids": {
+    "imdb": "tt0096895"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 7560000,
+    "release": "Batman.1989.720p.BluRay.x264-SiNNERS.ENG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "prince",
+    "impala",
+    "staircase"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 7309097,
+      "notes": {
+        "impala": 4053065,
+        "prince": 3710344,
+        "staircase": 6518416
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952002160,
+        "release": "Batman.1989.720p.BluRay.x264-SiNNERS.ENG.srt"
+      }
+    }
+  }
+}

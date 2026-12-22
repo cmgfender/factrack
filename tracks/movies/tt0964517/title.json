@@ -1,0 +1,32 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Fighter",
+  "ids": {
+    "imdb": "tt0964517"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 6960000,
+    "release": "The Fighter"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "hbo"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6679083,
+      "notes": {
+        "hbo": 6090776
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952722339,
+        "release": "The Fighter.srt"
+      }
+    }
+  }
+}

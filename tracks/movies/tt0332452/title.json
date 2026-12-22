@@ -1,0 +1,37 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Troy",
+  "ids": {
+    "imdb": "tt0332452"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "director's cut",
+    "runtime_ms": 11760000,
+    "release": "Troy.DC.2004.1080p.BluRay.x264-TiMELORDS.ENG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "tendon"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 11105712,
+      "notes": {
+        "tendon": 10788600
+      },
+      "quiet": [
+        [
+          9896086,
+          10248647
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952184190,
+        "release": "Troy.DC.2004.1080p.BluRay.x264-TiMELORDS.ENG.srt"
+      }
+    }
+  }
+}

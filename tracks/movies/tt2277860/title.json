@@ -1,0 +1,39 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Finding Dory",
+  "ids": {
+    "imdb": "tt2277860"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 5820000,
+    "release": "Finding.Dory.2016.720p.BluRay.X264-AMIABLE-HI"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "arms",
+    "choice"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5770352,
+      "notes": {
+        "arms": 1355564,
+        "choice": 5036113
+      },
+      "quiet": [
+        [
+          5379461,
+          5703448
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955355323,
+        "release": "Finding.Dory.2016.720p.BluRay.X264-AMIABLE-HI.srt"
+      }
+    }
+  }
+}

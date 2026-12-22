@@ -1,0 +1,54 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "John Wick: Chapter 4",
+  "ids": {
+    "imdb": "tt10366206"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10143745,
+    "release": "John.Wick.Chapter.4.2023.1080p.WEB-DL.DDP5.1.Atmos.H.264 (SDH)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "overhead",
+    "grave",
+    "count",
+    "koji",
+    "killa",
+    "thanks",
+    "watch",
+    "airport",
+    "cathedral",
+    "akira"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 10143745,
+      "notes": {
+        "airport": 7079240,
+        "akira": 1259523,
+        "cathedral": 76775,
+        "count": 7795139,
+        "grave": 9480879,
+        "killa": 4352150,
+        "koji": 1726490,
+        "overhead": 7760139,
+        "thanks": 8321817,
+        "watch": 834478
+      },
+      "quiet": [
+        [
+          9636270,
+          10109142
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1958111270,
+        "release": "John.Wick.Chapter.4.2023.1080p.WEB-DL.DDP5.1.Atmos.H.264 (SDH).srt"
+      }
+    }
+  }
+}
