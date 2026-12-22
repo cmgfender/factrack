@@ -1,24 +1,42 @@
 {
   "format": "factrack-note/0.2",
   "id": "the-sledding-hill-is-really-peak",
-  "start_ms": 2943000,
-  "duration_ms": 6000,
+  "start_ms": 2934000,
+  "duration_ms": 8000,
   "anchor": {
-    "text": "- Has anyone ever used it on a sled? - Not that I know of, Russ.",
-    "cue_start_ms": 2943000
+    "text": "This is a new silicon-based kitchen lubricant my company's working on.",
+    "cue_start_ms": 2931765,
+    "near": [
+      {
+        "text": "Get me somebody. Anybody.",
+        "cue_start_ms": 2912663
+      },
+      {
+        "text": "And get me somebody while I wait.",
+        "cue_start_ms": 2917042
+      },
+      {
+        "text": "It creates a surface 500 times more slippery than any cooking oil.",
+        "cue_start_ms": 2937312
+      },
+      {
+        "text": "We're gonna fly down the hill with this stuff.",
+        "cue_start_ms": 2941233
+      }
+    ]
   },
   "lang": "en",
-  "text": "The sledding hill is really Peak 8 at Breckenridge Ski Area in Colorado.",
+  "text": "The Griswolds have a ski resort for a sledding hill. Clark’s launch site was Peak 8 at Breckenridge in Colorado.",
   "category": "location",
   "sources": [
     {
-      "name": "GoBreck: National Lampoon's Christmas Vacation in Breckenridge",
-      "url": "https://gobreck.com/seasons/winter/national-lampoons-christmas-in-breckenridge/",
-      "quote": "The sledding scene was filmed at the Breckenridge Ski Area on Peak 8.",
-      "retrieved": "2026-12-02"
+      "name": "iHeart · This Classic Holiday Movie Was Filmed in Colorado",
+      "url": "https://iheart.com/content/2020-11-25-this-classic-holiday-movie-was-filmed-in-colorado",
+      "quote": "The classic sledding scene was filmed at the Breckenridge Ski Area on Peak 8.",
+      "retrieved": "2026-12-22"
     }
   ],
   "origin": "ai",
-  "reviewed": false,
+  "reviewed": true,
   "author": "cmgfender"
 }

@@ -1,24 +1,48 @@
 {
   "format": "factrack-note/0.2",
   "id": "warner-bros-wanted-it-out-by",
-  "start_ms": 240000,
-  "duration_ms": 7934,
+  "start_ms": 227000,
+  "duration_ms": 9100,
   "anchor": {
-    "text": "What we're looking for today is the Griswold family Christmas tree.",
-    "cue_start_ms": 240000
+    "text": "Sure, Russ. We're kicking off our fun, old-fashioned family Christmas...",
+    "cue_start_ms": 217804,
+    "near": [
+      {
+        "text": "Take it, Russ.",
+        "cue_start_ms": 210630
+      },
+      {
+        "text": "Dad, can you explain again what we're doing?",
+        "cue_start_ms": 214968
+      },
+      {
+        "text": "...by heading out into the country in the old front-wheel drive sleigh...",
+        "cue_start_ms": 221641
+      },
+      {
+        "text": "...to embrace the majesty of the winter landscape...",
+        "cue_start_ms": 225353
+      }
+    ]
   },
   "lang": "en",
-  "text": "Warner Bros. wanted it out by Christmas, so shooting began only three days after John Hughes's team wrapped Uncle Buck.",
+  "text": "The gap between Uncle Buck and the Griswolds was barely a long weekend. Producer Tom Jacobson had just three days between shoots.",
   "category": "production",
   "sources": [
     {
-      "name": "Rolling Stone: Xmas or Bust, the Untold Story of National Lampoon's Christmas Vacation",
+      "name": "Rolling Stone · producer Tom Jacobson",
       "url": "https://www.rollingstone.com/feature/xmas-or-bust-the-untold-story-of-national-lampoons-christmas-vacation-173969/",
-      "quote": "Warner Brothers wanted Christmas Vacation in time for Christmas, so we started shooting it three days after we wrapped Buck.",
-      "retrieved": "2026-12-02"
+      "quote": "Tom Jacobson (Producer): I was a partner with John at the time, producing movies like Ferris Bueller’s Day Off and Uncle Buck with him.",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "Rolling Stone · producer Tom Jacobson",
+      "url": "https://www.rollingstone.com/feature/xmas-or-bust-the-untold-story-of-national-lampoons-christmas-vacation-173969/",
+      "quote": "Jacobson: John was shooting Uncle Buck at the time [in 1989]. We overlapped prep, but Warner Brothers wanted Christmas Vacation in time for Christmas, so we started shooting it three days after we wrapped Buck.",
+      "retrieved": "2026-12-22"
     }
   ],
   "origin": "ai",
-  "reviewed": false,
+  "reviewed": true,
   "author": "cmgfender"
 }
