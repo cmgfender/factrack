@@ -540,13 +540,14 @@ words and, with *shared* the size of the multiset intersection of their words, e
 **Finding a line.** To find a line expected at time T: look among the cues whose start is within 900,000 ms of T
 (`|start − T| ≤ 900000`) for those that say the same thing. If that finds none, do the same among **joined pairs**:
 each two consecutive cues where the second starts at most 1,500 ms after the first ends, with text `first + " " +
-second` and the first's start. The result is **one** (every hit has the same start: that start), **many** (hits at
-different starts), or **none**. To find a line **anywhere**, do the same without the time limit.
+second` and the first's start. The result is **one** (the latest hit starts at most 1,500 ms after the earliest: the
+earliest's start), **many** (hits further apart), or **none**. To find a line **anywhere**, do the same without the
+time limit.
 
 ### 6.3 Steps
 
 Constants: AGREE = 1,500, WRONG = 10,000, RATIO = 4, SPEEDS = (1, 24000/25025, 25025/24000), TOLERANCE = 150,
-LEAD = 1,000, DENSE = 8.
+LEAD = 1,000, WIDE = 60,000, DENSE = 8, ENOUGH = 8, ODDS = 20.
 
 **Cues a fit reads.** Only *playable* cues: the text is not blank (it has a character other than U+0009 to U+000D,
 U+001C to U+0020, U+0085, U+00A0, U+1680, U+2000 to U+200A, U+2028, U+2029, U+202F, U+205F and U+3000), start and
@@ -557,31 +558,46 @@ millisecond in every language.
 1. **Match.** Sort the notes by `start_ms`, then `id`. For each note, try its lines in order: the anchor
    (`anchor.text` at `anchor.cue_start_ms`, or at `start_ms` if that is absent), then each `near` line that has both
    members and at least 2 words (6.2). Lines with empty text are skipped. Read tolerantly (11.1): a line counts only
-   when its text is a string and its time a line time (an anchor with a string text and no such time is looked
-   for at `start_ms`), and notes that aren't usable (4) are left out of the fit. The first line found **one** gives the note
+   when its text is a string and its time a line time (an anchor with a string text and no such time is looked for at
+   `start_ms`), and notes that aren't usable (4) are left out of the fit. The first line found **one** gives the note
    its match: the pair (that line's reference time, the copy time found). The match is **by a near line** when that
    line is not the anchor (or the anchor's text is empty). Each line is first looked for at its reference time. If
    every line of the note found **none**, try them all again at reference time + L, where L is the latest match so
-   far's `copy − reference` (skip this pass while L is 0, including before any match), and then **anywhere**,
-   where a line of fewer than 3 words counts as **none** without being looked for. Stop at the first pass in which
-   a line was found **one** or **many**. A note that tried two or more lines and found **none** for every one in
-   every pass is **absent**. (A cut that lost more than 15 minutes, like a theatrical cut of a long director's cut,
-   is still found this way.) A match made by a line of fewer than 3 words is a **short** match. Two more rules
-   apply while matching. *One note alone:* when the track has exactly one usable note, a line of 6 or more words
-   that is found **one** at a start T, and that is not the anchor (or the anchor's text is empty), counts as
-   **many** instead when the first cue starting at T says the same thing and has at most two thirds as many words
-   (`3 × cue words ≤ 2 × line words`): a fragment of a nearby sentence proves nothing by itself. *Split
-   candidates:* each time a line is found **many** while no note has matched yet, the line and its reference time
-   are remembered for that note (step 5).
+   far's `copy − reference` (skip this pass while L is 0, including before any match), and then **anywhere**, where a
+   line of fewer than 3 words counts as **none** without being looked for. Stop at the first pass in which a line was
+   found **one** or **many**. A note that tried two or more lines and found **none** for every one in every pass is
+   **absent**. (A cut that lost more than 15 minutes, like a theatrical cut of a long director's cut, is still found
+   this way.) A match made by a line of fewer than 3 words is a **short** match. Two more rules apply while matching.
+   *One note alone:* when the track has exactly one usable note, a line of 6 or more words that is found **one** at a
+   start T, and that is not the anchor (or the anchor's text is empty), counts as **many** instead when the first cue
+   starting at T says the same thing and has at most two thirds as many words (`3 × cue words ≤ 2 × line words`): a
+   fragment of a nearby sentence proves nothing by itself. *Split candidates:* each time a line is found **many**
+   while no note has matched yet, the line and its reference time are remembered for that note (step 5).
+
+   *Strays.* Once every note has been tried, look at each match found by looking **anywhere**, unless it is the only
+   match. It is a stray when neither of its neighbours bears it out: its neighbours are the nearest match before it
+   and after it, in note order, that isn't the same pair, and one bears it out when at some speed in SPEEDS the two
+   offsets (step 3) differ by at most WRONG. It is also a stray when, of the up to three matches before it and up to
+   three after it that weren't found by looking anywhere, more than half are out of order with it: earlier than it in
+   the reference and later in the copy, or the reverse, with copy times more than WRONG apart. Decide every one
+   first, then drop the strays' matches; those notes are now unmatched (and not absent).
 2. **Timing.** Subtitles in another language rarely share a line with the track, but often keep the cue times. Let
-   *few* be true when at most 2 notes matched and `matched × 4 ≤ notes`, and let the *uncertain* notes be those
-   with a short match plus the absent ones. If there are cues and either *few* is true or a note is uncertain, look
-   for a **clock** (below). When there is a clock and some note matched, a match *conflicts* when `|copy −
-   floor(ref × clock speed) − clock shift| > AGREE`; the clock is dropped if a conflicting match is not short, or
-   if *few* is false and either no note is absent and no match conflicts, or some uncertain note's
-   `anchor.cue_start_ms` is not a line time the clock agreed. If a clock is left, every match is discarded and the
-   fit goes by the clock. Otherwise, if every match is short and `absent × 2 ≥ notes`, every match is discarded
-   unless there are at least 3 and, at some speed, their spread (step 3) is at most AGREE.
+   *few* be true when at most 2 notes matched and `matched × 4 ≤ notes`, and let the *uncertain* notes be those with a
+   short match plus the absent ones. If there are cues and either *few* is true or a note is uncertain, look for a
+   **clock** (below), and when *few* is true and there is none, for one again with LEAD = WIDE. When there is a clock
+   and some note matched, a match *conflicts* when `|copy − floor(ref × clock speed) − clock shift| > AGREE`; the
+   clock is dropped if matches that are not short conflict and either *few* is false or `their number × ODDS > the
+   clock's count`, or if *few* is false and either no note is absent and no match conflicts, or some uncertain note's
+   `anchor.cue_start_ms` is not a line time the clock agreed. If a clock is left, every match is discarded and the fit
+   goes by the clock. Otherwise, if every match is short and `absent × 2 ≥ notes`, every match is discarded unless
+   there are at least 3 and, at some speed, their spread (step 3) is at most AGREE.
+
+   *Too little to go by.* If any match is left and there is no clock, let the notes *reached* be those whose
+   `start_ms` is at most the latest cue end. When at least ENOUGH notes are reached: if at most 2 notes are matched,
+   `matched × 4 ≤ reached` and `reached and absent × 2 ≥ reached`, every match is discarded (another film's
+   subtitles share a line or two by chance); then, if there are fewer cues than distinct times among the notes' lines
+   (those step 1 tries) from the first cue's start to the latest cue end, the cues are only part of the dialogue
+   (forced subtitles, say): no note is absent, and if at most 2 are matched, every match is discarded.
 3. **Speed.** If any note is still matched, for each speed S compute each matched note's offset `copy − floor(ref ×
    S)`, in note order; count *jumps* (consecutive offsets differing by more than AGREE) and the *spread* (largest
    offset minus smallest). Use the speed with the fewest jumps, then the smallest spread, then the earliest in
@@ -593,28 +609,35 @@ millisecond in every language.
    also checked as M with P and Q the second and third, and the last, if matched by a near line, as M with P and Q
    the third-last and second-last. Decide every check first, then remove all wrong matches; those notes are now
    unmatched (and not absent).
-5. **Split lines.** Only when no match is left after step 2 and there is no clock: for each note with split candidates, take
-   each candidate's **split start** (below) that exists and lies within 900,000 ms of its reference time, as the
-   shift `split start − reference time`. If the note has at least one such shift, the largest and smallest differ
-   by at most AGREE, and `start_ms + the first shift ≥ 0`, the note's shift is the first one (method `anchor`, and
-   it counts as matched in the report). It lends its shift to no other note: the rest are handled as if no note
-   matched.
-6. **Shift.** A matched note's shift is its offset. If no note was matched after step 4: with a clock, a note's
-   shift is the offset the clock agreed for its `anchor.cue_start_ms` when that is an integer ≥ 0 it agreed,
-   else the clock's shift (method `timing`); without one it is 0 (method `scaled`). Otherwise, an absent note is **hidden**; for any other unmatched note take the nearest matched note
-   before it and after it: if both exist and their offsets differ by at most AGREE, the shift is `floor((before +
-   after) ÷ 2)`; if only one exists and all matched offsets lie within AGREE of each other (largest − smallest ≤
-   AGREE), the shift is that one's offset; otherwise the note is **hidden** (method `neighbour` when not hidden).
-7. **Move.** Each note that isn't hidden gets `start_ms = max(0, floor(start_ms × speed) + shift)` and
-   `sync: {"method": "anchor" | "neighbour" | "timing" | "scaled"}`, and `duration_ms = max(1, floor(duration_ms × speed))`
-   (a copy played faster shows each note for less time). The fitted track keeps note order,
-   leaves hidden notes out, and, if there were cues, sets `reference.runtime_ms` to the latest cue end and
-   leaves out `editions` (their maps start from the reference's clock, which the times are no longer on).
+5. **Split lines.** Only when no match is left after step 2 and there is no clock: for each note with split
+   candidates, take each candidate's **split start** (below) that exists and lies within 900,000 ms of its reference
+   time, as the shift `split start − reference time`. If the note has at least one such shift, the largest and
+   smallest differ by at most AGREE, and `start_ms + the first shift ≥ 0`, the note's shift is the first one (method
+   `anchor`, and it counts as matched in the report). It lends its shift to no other note: the rest are handled as if
+   no note matched.
+6. **Shift.** A matched note's shift is its offset. If no note was matched after step 4: with a clock, a note's shift
+   is the offset the clock agreed for its `anchor.cue_start_ms` when that is an integer ≥ 0 it agreed, else the
+   clock's shift (method `timing`); without one it is 0 (method `scaled`). Otherwise, an absent note is **hidden**,
+   unless at least two matched notes come before it and two after it and the offsets of the nearest two on each side
+   all lie within AGREE of each other (nothing was cut there: only the words are missing). For any other unmatched
+   note take the nearest matched note before it and after it: if both exist and their offsets differ by at most AGREE,
+   the shift is `floor((before + after) ÷ 2)`; if only one exists and all matched offsets lie within AGREE of each
+   other (largest − smallest ≤ AGREE), the shift is that one's offset; otherwise the note is **hidden** (method
+   `neighbour` when not hidden).
+7. **Move.** Each note that isn't hidden gets `start_ms = max(0, floor(start_ms × speed) + shift)` and `sync:
+   {"method": "anchor" | "neighbour" | "timing" | "scaled"}`, and `duration_ms = max(1, floor(duration_ms × speed))`
+   (a copy played faster shows each note for less time). The fitted track keeps note order, leaves hidden notes out,
+   and, if there were cues, sets `reference.runtime_ms` to the latest cue end and leaves out `editions` (their maps
+   start from the reference's clock, which the times are no longer on).
 
-**Clock.** The *references* are the distinct line times among every note's `anchor.cue_start_ms` and its `near`
-lines' `cue_start_ms` (whatever their text); the *starts* are the distinct cue starts. With fewer than 8 of either
-there is no clock. For each speed S, each reference R with `base = floor(R × S)` casts one *vote* `(start − base,
-R)` for every start within LEAD of `base`, unless more than DENSE starts are that close (then none). Sort the votes
+When there are cues but, after step 5, no note is matched and there is no clock, the dialogue says nothing about the
+timing. If the app knows the copy's cut name or running time and 6.7 picks a cut other than the reference, the result is
+6.7's instead.
+
+**Clock.** The *references* are the distinct line times among every note's `anchor.cue_start_ms` and its `near` lines'
+`cue_start_ms` (whatever their text); the *starts* are the distinct cue starts. With fewer than 8 of either there is
+no clock. For each speed S, each reference R with `base = floor(R × S)` casts one *vote* `(start − base, R)` for every
+start within LEAD of `base`, unless more than `DENSE × LEAD ÷ 1,000` starts are that close (then none). Sort the votes
 by offset, then R, and **align** them:
 
 - For each vote in order, its *window* is that vote and the ones before it whose offset is at most `2 × TOLERANCE`
@@ -653,7 +676,7 @@ complete run; with none or two, there is none.
 
 Alongside the fitted track a Fitter reports `{"notes": shown, "anchored": matched after step 3, "hidden": [ids, in
 note order], "speed": the speed rounded to 4 decimal places}`, with `"timing_matches"`: the clock's count, when the
-fit ended with a clock (6.3 step 2).
+fit ended with a clock (6.3 step 2). When 6.7 placed the notes instead, the report is 6.7's.
 
 ### 6.5 Live dialogue
 
@@ -663,8 +686,8 @@ ahead of playback. A Fitter that offers a **session** fits as the pieces arrive:
 1. It starts from a track (3.5) and no cues. With no cues, what it shows is that track as it is, *not fitted*; or,
    when the app gave the copy's cut name or running time, the track moved to that cut (6.7).
 2. Each piece is parsed (6.1, HLS segments included) and its playable cues (6.3) added to those so far, except a cue
-   with the same start, end and text as one it already has (a cue spanning two segments is sent in both). The cues are kept sorted
-   by start, then end, in arrival order where both tie.
+   with the same start, end and text as one it already has (a cue spanning two segments is sent in both). The cues are
+   kept sorted by start, then end, in arrival order where both tie.
 3. After each piece it fits the whole track to all the cues so far (6.3) and reports as in 6.4. What it shows is the
    fitted track without the notes whose fitted `start_ms` is after the end of the latest-ending cue so far: their
    dialogue hasn't arrived yet, and they come back in a later fit.
@@ -682,15 +705,15 @@ seek.
 ### 6.6 Notes on behaviour *(informative)*
 
 A repeated short line ("Zihuatanejo.") is never trusted, because it is found in several places. A one-word near line
-("No!") is never tried: it is said all through a film, and finding it once nearby proves nothing. Releases drift
-by a second or two between neighbouring lines, so neighbours don't have to agree exactly for step 3 to catch a
-wrong match: a match minutes away from two neighbours a couple of seconds apart is still wrong. A note's own anchor
-line, found at either end of the matches, is trusted, because a copy may add or cut a scene right after it. A note whose lines
-appear nowhere in a copy that otherwise matches belongs to a scene that copy doesn't have. A copy that lost a long
-stretch (a theatrical cut can be 40 minutes shorter than a director's cut) still finds its later lines, first at the
-offset the copy has been running at and then anywhere in it; short lines aren't looked for anywhere, because they
-recur. Files are never changed:
-only what is shown moves.
+("No!") is never tried: it is said all through a film, and finding it once nearby proves nothing. Releases drift by a
+second or two between neighbouring lines, so neighbours don't have to agree exactly for step 3 to catch a wrong match:
+a match minutes away from two neighbours a couple of seconds apart is still wrong. A note's own anchor line, found at
+either end of the matches, is trusted, because a copy may add or cut a scene right after it. A note whose lines appear
+nowhere in a copy that otherwise matches belongs to a scene that copy doesn't have, unless the copy runs on unchanged
+from before it to after it: then the subtitles only left the lines out, as they do with a foreign language nobody
+translates. A copy that lost a long stretch (a theatrical cut can be 40 minutes shorter than a director's cut) still
+finds its later lines, first at the offset the copy has been running at and then anywhere in it; short lines aren't
+looked for anywhere, because they recur. Files are never changed: only what is shown moves.
 
 ### 6.7 Other cuts without dialogue
 
@@ -711,14 +734,16 @@ A Fitter then moves the track to that cut:
 4. **Move.** If no cut was found, or it is the reference, the track is returned as it is. Otherwise each usable note
    (4) whose `start_ms` is in a range of the cut's map is moved; the others are **hidden**. The note's *scene* ends at
    its range's `to_ms`, or, while the next range of the map starts there with the same `shift_ms` (the cut carries
-   straight on), at that range's `to_ms`. With *room* = scene end − `start_ms`: if room is less than 2,000 ms (or
-   the note's own `duration_ms`, if that is shorter) the note is hidden, as the scene changes before it could be read;
-   otherwise it gets `start_ms + shift_ms`, `duration_ms` no longer than room, and `sync: {"method": "edition"}`. The result keeps every member except `editions`, which it leaves out; its `reference`
-   is `{"runtime_ms": R, "edition": the cut's name}`; its notes are those kept, sorted by `start_ms`, then `id`.
+   straight on), at that range's `to_ms`. With *room* = scene end − `start_ms`: if room is less than 2,000 ms (or the
+   note's own `duration_ms`, if that is shorter) the note is hidden, as the scene changes before it could be read;
+   otherwise it gets `start_ms + shift_ms`, `duration_ms` no longer than room, and `sync: {"method": "edition"}`. The
+   result keeps every member except `editions`, which it leaves out; its `reference` is `{"runtime_ms": R, "edition":
+   the cut's name}`; its notes are those kept, sorted by `start_ms`, then `id`.
 
 It reports as 6.4, with `anchored` 0, `speed` 1 and `edition`: the cut's name, or null when no cut was found
 (`notes` then counts the usable notes, and `hidden` is empty). With dialogue, a Fitter fits (6.3) and doesn't use
-`editions`: the copy's own lines are better evidence than its name or length.
+`editions`, because the copy's own lines are better evidence than its name or length, unless that dialogue says
+nothing about the timing (the end of 6.3).
 
 ## 7. Merging sources
 

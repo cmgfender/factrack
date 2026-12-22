@@ -118,7 +118,7 @@ test("Follower and pickSession follow playback exactly like the reference", asyn
 const fit = json(join(VEC, "fit.json"));
 for (const c of fit.sync) {
   test(`fit sync ${c.name}`, () => {
-    const got = sync(c.track, c.cues);
+    const got = sync(c.track, c.cues, { edition: c.edition, durationMs: c.duration_ms });
     assert.deepEqual(got.stats, c.expected.stats);
     assert.deepEqual(got.track, c.expected.track);
   });

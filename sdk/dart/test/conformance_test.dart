@@ -184,7 +184,8 @@ void main() {
       {'start_ms': c.startMs, 'end_ms': c.endMs, 'text': c.text, if (like.containsKey('lines')) 'lines': c.lines};
   for (final c in (fit['sync'] as List).cast<Map<String, dynamic>>()) {
     test('fit sync ${c['name']}', () {
-      final got = sync(c['track'] as Map<String, dynamic>, cuesOf(c['cues']));
+      final got = sync(c['track'] as Map<String, dynamic>, cuesOf(c['cues']),
+          edition: c['edition'] as String?, durationMs: c['duration_ms'] as int?);
       expect(canon(got.stats), canon(c['expected']['stats']));
       expect(canon(got.track), canon(c['expected']['track']));
     });

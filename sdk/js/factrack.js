@@ -257,7 +257,7 @@ export async function fetchTrack(imdb, { season, episode, set = "official", leve
   if (categories.length || spoilers === false) Object.assign(pick, { categories, spoilers: spoilers !== false });
   const track = await fromSource(source, server, `${path}?set=${set}&level=${level}&lang=${lang}${pickQuery(categories, spoilers !== false)}`,
     () => community(path, `${set}-${level}.${lang}.json`, base, extra, cues, pick, fetch), fetch);
-  if (track !== null && cues && cues.length) return sync(track, cues).track;
+  if (track !== null && cues && cues.length) return sync(track, cues, { edition, durationMs }).track;
   if (track !== null && (edition || durationMs)) return toCut(track, { edition, durationMs }).track;
   return track;
 }
@@ -368,8 +368,9 @@ export function normalize(text) {
 }
 
 /** Do two subtitle lines say the same thing? Tolerates splits, small rewordings and punctuation. */
-export function similar(a, b) {
-  const wa = normalize(a), wb = normalize(b);
+export function similar(a, b) { return similarWords(normalize(a), normalize(b)); }
+
+function similarWords(wa, wb) {
   if (!wa.length || !wb.length) return false;
   if (wa.join(" ") === wb.join(" ")) return true;
   const [short, long] = wa.length <= wb.length ? [wa, wb] : [wb, wa];
@@ -389,30 +390,70 @@ const ANYWHERE_MIN_WORDS = 3;  // a line looked for in the whole copy needs this
 const AGREE_MS = 1500, WINDOW_MS = 15 * 60000, JOIN_GAP_MS = 1500, WRONG_LINE_MS = 10000;
 const WRONG_RATIO = 4;     // a match this many times further from both neighbours than they are from each other is wrong
 const NEAR_MIN_WORDS = 2;  // a one-word near line ("No!") is said all through a film: never tried
+const ENOUGH_NOTES = 8;    // with this many notes to go by, one or two matches among many absences are chance
+const LONG_ODDS = 20;      // a clock with this many times more subtitles behind it outweighs a line that disagrees
 export const SPEEDS = [1.0, 24000 / 25025, 25025 / 24000];
 
-function candidates(cues) {
-  const singles = cues.map(c => [c.start_ms, c.text]);
-  const pairs = [];
-  for (let i = 0; i + 1 < cues.length; i++) {
-    if (cues[i + 1].start_ms - cues[i].end_ms <= JOIN_GAP_MS) pairs.push([cues[i].start_ms, cues[i].text + " " + cues[i + 1].text]);
+// The copy's lines as [start, words], indexed by word: every line is read once, and a line is compared only with
+// those that could say the same thing (two lines of 3 words or more need at least 3 in common, shorter ones have to
+// be the same). Comparing every line with every cue took seconds on a film in another language.
+class Lines {
+  constructor(lines) { this.source = lines; this.index = null; }
+
+  // Every [start, words] that says the same thing as `words`, in no set order.
+  *saying(words) {
+    if (!words.length) return;
+    if (!this.index) {
+      this.lines = this.source().map(([start, text]) => [start, normalize(text)]);
+      this.index = new Map();  // word -> line numbers, once per time it's said; a whole short line -> line numbers
+      const add = (key, i) => { const at = this.index.get(key); if (at) at.push(i); else this.index.set(key, [i]); };
+      this.lines.forEach(([, line], i) => {
+        if (line.length < 3) add(" " + line.join(" "), i);
+        else for (const w of line) add(w, i);
+      });
+    }
+    if (words.length < 3) {
+      for (const i of this.index.get(" " + words.join(" ")) || []) yield this.lines[i];
+      return;
+    }
+    const counts = new Map();
+    for (const w of new Set(words)) {
+      for (const i of this.index.get(w) || []) {
+        const n = (counts.get(i) || 0) + 1;
+        counts.set(i, n);
+        if (n === 3 && similarWords(words, this.lines[i][1])) yield this.lines[i];
+      }
+    }
   }
-  return [singles, pairs];
+}
+
+function candidates(cues) {
+  return [new Lines(() => cues.map(c => [c.start_ms, c.text])), new Lines(() => {
+    const pairs = [];
+    for (let i = 0; i + 1 < cues.length; i++) {
+      if (cues[i + 1].start_ms - cues[i].end_ms <= JOIN_GAP_MS) pairs.push([cues[i].start_ms, cues[i].text + " " + cues[i + 1].text]);
+    }
+    return pairs;
+  })];
 }
 
 // Where this copy says `text` within 15 minutes of `expected` (anywhere when null): [start] for exactly one place,
 // null for several (a repeated line like "Zihuatanejo." can't pin a moment), [] for none. Single cues first, then
-// joined pairs.
+// joined pairs. Cues that all start within AGREE_MS are one place, the first of them: a line split over two cues, or
+// a file that has every cue twice.
 function match(text, expected, groups) {
+  const words = normalize(text);
   for (const group of groups) {
-    const hits = new Set();
-    for (const [start, line] of group) {
-      if ((expected === null || Math.abs(start - expected) <= WINDOW_MS) && similar(text, line)) hits.add(start);
+    let first = null, last = null;
+    for (const [start] of group.saying(words)) {
+      if (expected !== null && Math.abs(start - expected) > WINDOW_MS) continue;
+      first = first === null ? start : Math.min(first, start);
+      last = last === null ? start : Math.max(last, start);
+      if (last - first > AGREE_MS) return null;  // found in several places: ambiguous
     }
-    if (hits.size === 1) return [...hits];  // found once: a match
-    if (hits.size) return null;             // found several times: ambiguous
+    if (first !== null) return [first];          // found in one place: a match
   }
-  return [];                                // not found at all
+  return [];                                     // not found at all
 }
 
 // A time a cue or an anchor line can carry: a whole number from 0 up, small enough to scale exactly in every client.
@@ -442,9 +483,7 @@ function oneSplitLine(text, cues, singles) {
   const words = normalize(text);
   if (words.length < 6 || new Set(words).size < 4) return null;
   const hits = [];
-  for (const [start, line] of singles) {
-    if (similar(text, line)) { hits.push(start); if (hits.length > 3) return null; }
-  }
+  for (const [start] of singles.saying(words)) { hits.push(start); if (hits.length > 3) return null; }
   if (!hits.length || new Set(hits).size !== hits.length) return null;
   hits.sort((x, y) => x - y);
   const i = firstFrom(cues, hits[0]);
@@ -482,6 +521,14 @@ export function fittingCues(cues) {
 }
 
 const CUE_TOLERANCE_MS = 150, MAX_LEAD_MS = 1000, MAX_STARTS_PER_REF = 8;
+const WIDE_LEAD_MS = 60000;  // a release may open with other logos: look this far when the words say next to nothing
+
+// The first of the sorted votes whose offset is `delta` or more.
+function firstVote(votes, delta) {
+  let lo = 0, hi = votes.length;
+  while (lo < hi) { const mid = (lo + hi) >> 1; if (votes[mid][0] < delta) lo = mid + 1; else hi = mid; }
+  return lo;
+}
 
 // From sorted [offset, reference time] votes, the subtitle lead-in most references share: [shift, Map ref -> offset].
 function clockAlignment(speed, votes) {
@@ -502,9 +549,11 @@ function clockAlignment(speed, votes) {
   }
   const nearest = target => {
     const hits = new Map();
-    for (const [delta, ref] of votes) {
+    const end = firstVote(votes, target + CUE_TOLERANCE_MS + 1);
+    for (let k = firstVote(votes, target - CUE_TOLERANCE_MS); k < end; k++) {
+      const [delta, ref] = votes[k];
       const d = Math.abs(delta - target), h = hits.get(ref);
-      if (d <= CUE_TOLERANCE_MS && (!h || d < h[0] || (d === h[0] && delta < h[1]))) hits.set(ref, [d, delta]);
+      if (!h || d < h[0] || (d === h[0] && delta < h[1])) hits.set(ref, [d, delta]);
     }
     return hits;
   };
@@ -522,7 +571,7 @@ function clockAlignment(speed, votes) {
 
 // Translated dialogue can keep the same cue boundaries. Require a clear, widely supported clock before changing
 // speed or applying a small offset. Never infer speed from end credits. Null, or [speed, shift, agreed, count].
-function timingFit(notes, cues) {
+function timingFit(notes, cues, maxLead = MAX_LEAD_MS) {
   const as = notes.map(n => obj(n.anchor));
   const refs = new Set();
   for (const a of as) for (const line of [a, ...(Array.isArray(a.near) ? a.near : [])]) {
@@ -538,8 +587,8 @@ function timingFit(notes, cues) {
     const votes = [];
     for (const ref of refs) {
       const base = Math.trunc(ref * speed);
-      const lo = lower(base - MAX_LEAD_MS), hi = upper(base + MAX_LEAD_MS);
-      if (hi - lo <= MAX_STARTS_PER_REF) for (let k = lo; k < hi; k++) votes.push([starts[k] - base, ref]);
+      const lo = lower(base - maxLead), hi = upper(base + maxLead);
+      if (hi - lo <= MAX_STARTS_PER_REF * (maxLead / MAX_LEAD_MS)) for (let k = lo; k < hi; k++) votes.push([starts[k] - base, ref]);
     }
     votes.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
     const [shift, agreed] = clockAlignment(speed, votes);
@@ -566,12 +615,48 @@ function timingFit(notes, cues) {
   return [speed, shift, agreed, count];
 }
 
+// Do the two matches before note i and the two after it share one shift? Then no time was lost between them: the
+// scene is there and only its words are missing (a foreign language the subtitles leave untranslated).
+function nothingCut(i, matched, offsets) {
+  const k = matched.filter(j => j < i).length;
+  if (k < 2 || k > matched.length - 2) return false;
+  const near = matched.slice(k - 2, k + 2).map(j => offsets.get(j));
+  return Math.max(...near) - Math.min(...near) <= AGREE_MS;
+}
+
+// Matches found only by looking through the whole copy that the matches around them don't bear out: a line said
+// again elsewhere, or (while a stream arrives) an early copy of a line whose own scene is still to come.
+function strays(found, anywhere) {
+  const order = [...found.keys()].sort((a, b) => a - b);
+  const usual = order.filter(i => !anywhere.has(i));
+  const out = new Set();
+  if (order.length < 2) return out;
+  order.forEach((i, k) => {
+    if (!anywhere.has(i)) return;
+    const [ref, at] = found.get(i);
+    // The next match on either side that isn't this same line has to run at about the same offset
+    const other = j => { const [r, a] = found.get(j); return r !== ref || a !== at; };
+    const sides = [order.slice(0, k).reverse().find(other), order.slice(k + 1).find(other)].filter(j => j !== undefined);
+    if (!sides.some(j => SPEEDS.some(sp => {
+      const [r, a] = found.get(j);
+      return Math.abs((at - Math.trunc(ref * sp)) - (a - Math.trunc(r * sp))) <= WRONG_LINE_MS;
+    }))) { out.add(i); return; }
+    // and most of the three ordinary matches on each side have to come in the same order in both
+    const p = usual.filter(j => j < i).length;
+    const near = usual.slice(Math.max(0, p - 3), p + 3).map(j => found.get(j));
+    const crossed = near.filter(([r, a]) => Math.abs(a - at) > WRONG_LINE_MS && Math.sign(r - ref) * Math.sign(a - at) < 0);
+    if (2 * crossed.length > near.length) out.add(i);
+  });
+  return out;
+}
+
 /**
  * Fit a compiled track to this copy using its own dialogue subtitles (from parseSrt).
  * Returns { track, stats }. Notes whose scene may be missing from this copy are hidden, never shown on the
- * wrong scene. The input is not modified.
+ * wrong scene. When the dialogue says nothing (another language, say), a cut named by `edition` or picked out by
+ * `durationMs` still moves the notes, as toCut does. The input is not modified.
  */
-export function sync(track, cues) {
+export function sync(track, cues, { edition = null, durationMs = null } = {}) {
   const out = clone(track);
   const notes = (Array.isArray(out.notes) ? out.notes : []).filter(usable).sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
   cues = fittingCues(cues);  // null, or cues that aren't cues, fit nothing
@@ -580,6 +665,7 @@ export function sync(track, cues) {
   const absent = new Set();  // notes with near lines, none of which this copy has: their scene was cut
   const byNear = new Set();  // notes matched by one of their near lines rather than their anchor
   const shortHits = new Set();  // notes matched only by a line of one or two words
+  const anywhere = new Set();   // notes matched only by looking through the whole copy
   const ambiguous = new Map();  // note index -> its lines this copy says in several places, before any match
   let last = 0;  // the latest match's offset (copy time minus reference time), in note order
   notes.forEach((n, i) => {
@@ -605,6 +691,7 @@ export function sync(track, cues) {
         if (at === null && !found.size) { if (!ambiguous.has(i)) ambiguous.set(i, []); ambiguous.get(i).push([text, refMs]); }
         if (at && at.length) {
           found.set(i, [refMs, at[0]]);
+          if (shift === null) anywhere.add(i);
           if (words < ANYWHERE_MIN_WORDS) shortHits.add(i);
           last = at[0] - refMs;
           if (j > 0 || !hasAnchor) byNear.add(i);
@@ -624,6 +711,7 @@ export function sync(track, cues) {
     for (let j = 0; j + 1 < offs.length; j++) if (Math.abs(offs[j] - offs[j + 1]) > AGREE_MS) jumps++;
     return [jumps, Math.max(...offs) - Math.min(...offs), k];
   };
+  for (const i of strays(found, anywhere)) { found.delete(i); shortHits.delete(i); }
   // A translation may preserve a name or number but none of the surrounding dialogue. A couple of isolated hits
   // cannot prove that nearly every other scene was cut.
   const few = found.size <= 2 && found.size * 4 <= notes.length;
@@ -632,19 +720,35 @@ export function sync(track, cues) {
   const onlyShort = found.size > 0 && shortHits.size === found.size;
   const uncertain = new Set([...shortHits, ...absent]);
   let timing = cues.length && (few || uncertain.size) ? timingFit(notes, cues) : null;
+  if (cues.length && few && !timing) timing = timingFit(notes, cues, WIDE_LEAD_MS);
   if (found.size && timing) {
-    // Mixed-language copies can retain entire lines as well as names. Require every long line to agree. With
-    // substantial text evidence, also require a distinct aligned subtitle for each uncertain scene.
+    // Mixed-language copies can retain entire lines as well as names. Require every long line to agree,
+    // unless there are only one or two and the clock has LONG_ODDS times as many subtitles behind it. With substantial text evidence, also require a distinct aligned subtitle for each uncertain scene.
     const [scale, lead, aligned] = timing;
     const conflicts = [...found].filter(([, [ref, at]]) => Math.abs(at - Math.trunc(ref * scale) - lead) > AGREE_MS).map(([i]) => i);
     const verified = [...uncertain].every(i => { const ref = obj(notes[i].anchor).cue_start_ms; return cueTime(ref) && aligned.has(ref); });
-    if (conflicts.some(i => !shortHits.has(i)) || (!few && (!(absent.size || conflicts.length) || !verified))) timing = null;
+    const against = conflicts.filter(i => !shortHits.has(i)).length;
+    if ((against && (!few || against * LONG_ODDS > timing[3])) || (!few && (!(absent.size || conflicts.length) || !verified))) timing = null;
   }
   if (found.size && timing) found.clear();
   else if (onlyShort && absent.size * 2 >= notes.length) {
     // Preserve a consistent group of short lines on a real alternate cut. Otherwise unrelated names can hide the
     // rest of a partial translation.
     if (found.size < 3 || Math.min(...SPEEDS.map((_, k) => fit(k)[1])) > AGREE_MS) found.clear();
+  }
+  if (found.size && !timing) {
+    // Only the notes these cues reach say anything: a stream has the rest still to come.
+    const end = cues.reduce((m, c) => Math.max(m, c.end_ms), 0);
+    const reached = notes.filter(n => n.start_ms <= end).length;  // the notes are in time order
+    if (reached >= ENOUGH_NOTES) {
+      // Another film's subtitles, or a translation, share a line or two by chance.
+      const missing = [...absent].filter(i => i < reached).length;
+      if (found.size <= 2 && found.size * 4 <= reached && missing * 2 >= reached) found.clear();
+      // Fewer cues than the track has lines there: forced subtitles, or signs. A line they lack says nothing about
+      // the scene, and one or two they have are too few to go by.
+      const refs = new Set(notes.flatMap(anchors).map(([, ms]) => ms).filter(ms => ms >= cues[0].start_ms && ms <= end));
+      if (cues.length < refs.size) { absent.clear(); if (found.size <= 2) found.clear(); }
+    }
   }
   let speed = 1.0;
   if (found.size) {
@@ -690,11 +794,15 @@ export function sync(track, cues) {
       if (shifts.length && Math.max(...shifts) - Math.min(...shifts) <= AGREE_MS && notes[i].start_ms + shifts[0] >= 0) offsets.set(i, shifts[0]);
     }
   }
+  if (cues.length && !offsets.size && !timing) {
+    const cut = pickCut(track, { edition, durationMs });
+    if (cut && cut.map) return toCut(track, { edition, durationMs });
+  }
   const kept = [], hidden = [];
   notes.forEach((n, i) => {
     let shift, method;
     if (offsets.has(i)) { shift = offsets.get(i); method = "anchor"; }
-    else if (matched.length && absent.has(i)) { hidden.push(n.id); return; }  // the scenes around it, not a word of it
+    else if (matched.length && absent.has(i) && !nothingCut(i, matched, offsets)) { hidden.push(n.id); return; }  // the scenes around it, not a word of it
     else if (matched.length) {
       const before = matched.filter(j => j < i).pop();
       const after = matched.find(j => j > i);
@@ -1153,7 +1261,7 @@ export class NoteTimeline {
 export class Session {
   constructor(track, { tsZero = TS_ZERO, refetch = null, edition = null, durationMs = null } = {}) {
     this.unfitted = track;
-    this.edition = edition; this.durationMs = durationMs;  // the copy's cut, used until dialogue arrives
+    this.edition = edition; this.durationMs = durationMs;  // the copy's cut, used until its dialogue says more
     this.tsZero = tsZero;
     this._refetch = refetch;
     this.cues = [];
@@ -1199,7 +1307,7 @@ export class Session {
       this.stats = null;
       return;
     }
-    const { track, stats } = sync(this.unfitted, this.cues);
+    const { track, stats } = sync(this.unfitted, this.cues, { edition: this.edition, durationMs: this.durationMs });
     const end = Math.max(...this.cues.map(c => c.end_ms));
     track.notes = track.notes.filter(n => n.start_ms <= end);
     this.track = track; this.fitted = true; this.stats = stats;

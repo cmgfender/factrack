@@ -9,7 +9,14 @@
   translated copy; the speed is never guessed from how long the copy runs; a single note isn't placed by a fragment
   of a nearby sentence; and only playable cues are read (text, whole times from 0 to 2^53 − 1, end after start), in
   time order. Merging moves a fitted note's anchor lines onto the copy's clock at the fitted speed. New: `fitting_cues()`.
-  New vector file `fit.json` (235 cases, dialogue given as cues).
+  New vector file `fit.json` (249 cases, dialogue given as cues).
+- Fitting (SPEC 6.2, 6.3, 6.7), found by timing every community title against 25 kinds of altered copy: a file with
+  every cue twice, or a line split over two cues, no longer leaves its notes at the reference's times; subtitles in
+  another language are fitted when the copy starts up to a minute earlier or later, not just a second; one or two lines
+  shared by chance (another film's subtitles) or a forced subtitle file no longer hide nearly every note; a scene whose
+  foreign lines the subtitles leave untranslated keeps its notes; while dialogue streams in, a late note is no longer
+  shown early because its line also turns up near the start; and when the dialogue says nothing about the timing, the
+  copy's cut name or running time is used. `sync` takes optional `edition` and `duration_ms`.
 - Parsing: a subtitle time with an absurd hours figure (thousands of digits) is skipped instead of raising.
 - Subtitles (SPEC 8.1 step 2, 3.4): control characters other than whitespace (NUL, escape codes, DEL, C1) are removed
   from a note's text and the AI label before it is written, as a stray NUL can make a player read the whole file as

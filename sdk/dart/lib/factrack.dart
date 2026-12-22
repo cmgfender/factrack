@@ -339,7 +339,7 @@ Future<Json?> fetchTrack(String imdb,
   };
   final track = await _fromSource(source, server, '$path?set=$set&level=$level&lang=$lang${_pickQuery(pick)}',
       () => _community(path, '$set-$level.$lang.json', base, extra, cues, pick, client), client);
-  if (track != null && cues != null && cues.isNotEmpty) return sync(track, cues).track;
+  if (track != null && cues != null && cues.isNotEmpty) return sync(track, cues, edition: edition, durationMs: durationMs).track;
   if (track != null && ((edition ?? '').isNotEmpty || (durationMs ?? 0) != 0)) {
     return toCut(track, edition: edition, durationMs: durationMs).track;
   }
@@ -527,8 +527,9 @@ List<String> normalize(String text) {
 }
 
 /// Do two subtitle lines say the same thing? Tolerates splits, small rewordings and punctuation.
-bool similar(String a, String b) {
-  final wa = normalize(a), wb = normalize(b);
+bool similar(String a, String b) => _similarWords(normalize(a), normalize(b));
+
+bool _similarWords(List<String> wa, List<String> wb) {
   if (wa.isEmpty || wb.isEmpty) return false;
   if (wa.join(' ') == wb.join(' ')) return true;
   final short = wa.length <= wb.length ? wa : wb, long = wa.length <= wb.length ? wb : wa;
@@ -555,7 +556,51 @@ const _agreeMs = 1500, _windowMs = 15 * 60000, _joinGapMs = 1500, _wrongLineMs =
 const _wrongRatio = 4; // a match this many times further from both neighbours than they are from each other is wrong
 const _anywhereMinWords = 3; // a line looked for in the whole copy needs this many words
 const _nearMinWords = 2; // a one-word near line ("No!") is said all through a film: never tried
+const _enoughNotes = 8; // with this many notes to go by, one or two matches among many absences are chance
+const _longOdds = 20; // a clock with this many times more subtitles behind it outweighs a line that disagrees
 const speeds = [1.0, 24000 / 25025, 25025 / 24000];
+
+/// The copy's lines, indexed by word: every line is read once, and a line is compared only with those that could say
+/// the same thing (two lines of 3 words or more need at least 3 in common, shorter ones have to be the same).
+/// Comparing every line with every cue took seconds on a film in another language.
+class _Lines {
+  final Iterable<MapEntry<int, String>> Function() _source;
+  late final List<MapEntry<int, List<String>>> _lines = [
+    for (final l in _source()) MapEntry(l.key, normalize(l.value))
+  ];
+
+  /// word -> line numbers, once per time it's said; a whole short line -> line numbers
+  late final Map<String, List<int>> _index = () {
+    final out = <String, List<int>>{};
+    for (var i = 0; i < _lines.length; i++) {
+      final line = _lines[i].value;
+      for (final key in line.length < 3 ? [' ${line.join(' ')}'] : line) {
+        (out[key] ??= []).add(i);
+      }
+    }
+    return out;
+  }();
+
+  _Lines(this._source);
+
+  /// The start of every line that says the same thing as [words], in no set order.
+  Iterable<int> saying(List<String> words) sync* {
+    if (words.isEmpty) return;
+    if (words.length < 3) {
+      for (final i in _index[' ${words.join(' ')}'] ?? const <int>[]) {
+        yield _lines[i].key;
+      }
+      return;
+    }
+    final counts = <int, int>{};
+    for (final w in words.toSet()) {
+      for (final i in _index[w] ?? const <int>[]) {
+        final n = counts[i] = (counts[i] ?? 0) + 1;
+        if (n == 3 && _similarWords(words, _lines[i].value)) yield _lines[i].key;
+      }
+    }
+  }
+}
 
 class Cue {
   final int startMs, endMs;
@@ -575,15 +620,19 @@ class SyncResult {
 const _ambiguous = -1; // the line was found several times
 
 /// The one start time where the copy says [text], [_ambiguous], or null when it isn't there at all.
-/// A null [expected] looks anywhere in the copy.
-int? _match(String text, int? expected, List<List<MapEntry<int, String>>> groups) {
+/// A null [expected] looks anywhere in the copy. Cues that all start within [_agreeMs] are one place, the first of
+/// them: a line split over two cues, or a file that has every cue twice.
+int? _match(String text, int? expected, List<_Lines> groups) {
+  final words = normalize(text);
   for (final group in groups) {
-    final hits = <int>{};
-    for (final c in group) {
-      if ((expected == null || (c.key - expected).abs() <= _windowMs) && similar(text, c.value)) hits.add(c.key);
+    int? first, last;
+    for (final start in group.saying(words)) {
+      if (expected != null && (start - expected).abs() > _windowMs) continue;
+      first = first == null ? start : min(first, start);
+      last = last == null ? start : max(last, start);
+      if (last - first > _agreeMs) return _ambiguous;
     }
-    if (hits.length == 1) return hits.first;
-    if (hits.isNotEmpty) return _ambiguous;
+    if (first != null) return first;
   }
   return null;
 }
@@ -623,15 +672,13 @@ int _firstFrom(List<Cue> cues, int ms) {
 }
 
 /// Resolve competing fragments only if they form one complete, consecutive line in the whole film.
-int? _oneSplitLine(String text, List<Cue> cues, List<MapEntry<int, String>> singles) {
+int? _oneSplitLine(String text, List<Cue> cues, _Lines singles) {
   final words = normalize(text);
   if (words.length < 6 || words.toSet().length < 4) return null;
   final hits = <int>[];
-  for (final c in singles) {
-    if (similar(text, c.value)) {
-      hits.add(c.key);
-      if (hits.length > 3) return null;
-    }
+  for (final start in singles.saying(words)) {
+    hits.add(start);
+    if (hits.length > 3) return null;
   }
   if (hits.isEmpty || hits.toSet().length != hits.length) return null;
   hits.sort();
@@ -679,6 +726,7 @@ List<Cue> fittingCues(List<Cue>? cues) {
 }
 
 const _cueToleranceMs = 150, _maxLeadMs = 1000, _maxStartsPerRef = 8;
+const _wideLeadMs = 60000; // a release may open with other logos: look this far when the words say next to nothing
 
 class _Clock {
   final int shift;
@@ -691,6 +739,20 @@ class _Timing {
   final int shift, count;
   final Map<int, int> agreed;
   const _Timing(this.speed, this.shift, this.agreed, this.count);
+}
+
+/// The first of the sorted votes whose offset is [delta] or more.
+int _firstVote(List<List<int>> votes, int delta) {
+  var lo = 0, hi = votes.length;
+  while (lo < hi) {
+    final mid = (lo + hi) >> 1;
+    if (votes[mid][0] < delta) {
+      lo = mid + 1;
+    } else {
+      hi = mid;
+    }
+  }
+  return lo;
 }
 
 /// From sorted (offset, reference time) votes, the subtitle lead-in most references share.
@@ -721,9 +783,11 @@ _Clock _clockAlignment(double speed, List<List<int>> votes) {
   }
   Map<int, List<int>> nearest(int target) {
     final hits = <int, List<int>>{};
-    for (final v in votes) {
+    final end = _firstVote(votes, target + _cueToleranceMs + 1);
+    for (var k = _firstVote(votes, target - _cueToleranceMs); k < end; k++) {
+      final v = votes[k];
       final d = (v[0] - target).abs(), h = hits[v[1]];
-      if (d <= _cueToleranceMs && (h == null || d < h[0] || (d == h[0] && v[0] < h[1]))) hits[v[1]] = [d, v[0]];
+      if (h == null || d < h[0] || (d == h[0] && v[0] < h[1])) hits[v[1]] = [d, v[0]];
     }
     return hits;
   }
@@ -745,7 +809,7 @@ _Clock _clockAlignment(double speed, List<List<int>> votes) {
 
 /// Translated dialogue can keep the same cue boundaries. Require a clear, widely supported clock before changing
 /// speed or applying a small offset. Never infer speed from end credits.
-_Timing? _timingFit(List<Json> notes, List<Cue> cues) {
+_Timing? _timingFit(List<Json> notes, List<Cue> cues, [int maxLead = _maxLeadMs]) {
   final anchors = [for (final n in notes) _obj(n['anchor'])];
   final refs = <int>{};
   for (final a in anchors) {
@@ -776,8 +840,8 @@ _Timing? _timingFit(List<Json> notes, List<Cue> cues) {
     final votes = <List<int>>[];
     for (final ref in refs) {
       final base = (ref * speed).truncate();
-      final lo = bound(base - _maxLeadMs, false), hi = bound(base + _maxLeadMs, true);
-      if (hi - lo <= _maxStartsPerRef) {
+      final lo = bound(base - maxLead, false), hi = bound(base + maxLead, true);
+      if (hi - lo <= _maxStartsPerRef * (maxLead ~/ _maxLeadMs)) {
         for (var j = lo; j < hi; j++) {
           votes.add([starts[j] - base, ref]);
         }
@@ -814,9 +878,49 @@ _Timing? _timingFit(List<Json> notes, List<Cue> cues) {
   return _Timing(speeds[rows[0][1] as int], clock.shift, agreed, count);
 }
 
+/// Do the two matches before note [i] and the two after it share one shift? Then no time was lost between them: the
+/// scene is there and only its words are missing (a foreign language the subtitles leave untranslated).
+bool _nothingCut(int i, List<int> matched, Map<int, int> offsets) {
+  final k = matched.where((j) => j < i).length;
+  if (k < 2 || k > matched.length - 2) return false;
+  final near = [for (final j in matched.sublist(k - 2, k + 2)) offsets[j]!];
+  return near.reduce(max) - near.reduce(min) <= _agreeMs;
+}
+
+/// Matches found only by looking through the whole copy that the matches around them don't bear out: a line said
+/// again elsewhere, or (while a stream arrives) an early copy of a line whose own scene is still to come.
+Set<int> _strays(Map<int, List<int>> found, Set<int> anywhere) {
+  final order = found.keys.toList()..sort();
+  final usual = [for (final i in order) if (!anywhere.contains(i)) i];
+  final out = <int>{};
+  if (order.length < 2) return out;
+  for (var k = 0; k < order.length; k++) {
+    final i = order[k];
+    if (!anywhere.contains(i)) continue;
+    final ref = found[i]![0], at = found[i]![1];
+    // The next match on either side that isn't this same line has to run at about the same offset
+    bool other(int j) => found[j]![0] != ref || found[j]![1] != at;
+    final sides = [...order.sublist(0, k).reversed.where(other).take(1), ...order.sublist(k + 1).where(other).take(1)];
+    if (!sides.any((j) => speeds.any((sp) =>
+        ((at - (ref * sp).truncate()) - (found[j]![1] - (found[j]![0] * sp).truncate())).abs() <= _wrongLineMs))) {
+      out.add(i);
+      continue;
+    }
+    // and most of the three ordinary matches on each side have to come in the same order in both
+    final p = usual.where((j) => j < i).length;
+    final near = usual.sublist(max(0, p - 3), min(usual.length, p + 3));
+    final crossed = near.where((j) =>
+        (found[j]![1] - at).abs() > _wrongLineMs && (found[j]![0] - ref).sign * (found[j]![1] - at).sign < 0);
+    if (2 * crossed.length > near.length) out.add(i);
+  }
+  return out;
+}
+
 /// Fit a compiled track to this copy using its own dialogue subtitles (from [parseSrt]).
-/// Notes whose scene may be missing from this copy are hidden, never shown on the wrong scene.
-SyncResult sync(Json track, List<Cue>? dialogue) {
+/// Notes whose scene may be missing from this copy are hidden, never shown on the wrong scene. When the dialogue says
+/// nothing (another language, say), a cut named by [edition] or picked out by [durationMs] still moves the notes, as
+/// [toCut] does.
+SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? durationMs}) {
   final out = _clone(track);
   final notes = [
     for (final n in out['notes'] is List ? out['notes'] as List : const [])
@@ -826,16 +930,18 @@ SyncResult sync(Json track, List<Cue>? dialogue) {
       return d != 0 ? d : _cmpStr(a['id'] as String, b['id'] as String);
     });
   final cues = fittingCues(dialogue);
-  final singles = [for (final c in cues) MapEntry(c.startMs, c.text)];
-  final pairs = [
-    for (var i = 0; i + 1 < cues.length; i++)
-      if (cues[i + 1].startMs - cues[i].endMs <= _joinGapMs) MapEntry(cues[i].startMs, '${cues[i].text} ${cues[i + 1].text}')
-  ];
+  final singles = _Lines(() => [for (final c in cues) MapEntry(c.startMs, c.text)]);
+  final pairs = _Lines(() => [
+        for (var i = 0; i + 1 < cues.length; i++)
+          if (cues[i + 1].startMs - cues[i].endMs <= _joinGapMs)
+            MapEntry(cues[i].startMs, '${cues[i].text} ${cues[i + 1].text}')
+      ]);
   final groups = [singles, pairs];
   final found = <int, List<int>>{};
   final absent = <int>{}; // notes with near lines, none of which this copy has: their scene was cut
   final byNear = <int>{}; // notes matched by one of their near lines rather than their anchor
   final shortHits = <int>{}; // notes matched only by a line of one or two words
+  final anywhere = <int>{}; // notes matched only by looking through the whole copy
   final ambiguous = <int, List<MapEntry<String, int>>>{}; // a note's lines this copy says in several places
   var last = 0; // the latest match's offset (copy time minus reference time), in note order
   for (var i = 0; i < notes.length; i++) {
@@ -865,6 +971,7 @@ SyncResult sync(Json track, List<Cue>? dialogue) {
         if (at == _ambiguous && found.isEmpty) (ambiguous[i] ??= []).add(a);
         if (at != null && at != _ambiguous) {
           found[i] = [a.value, at];
+          if (shift == null) anywhere.add(i);
           if (words < _anywhereMinWords) shortHits.add(i);
           last = at - a.value;
           if (j > 0 || !hasAnchor) byNear.add(i);
@@ -888,6 +995,10 @@ SyncResult sync(Json track, List<Cue>? dialogue) {
     return [jumps, offs.reduce(max) - offs.reduce(min), k];
   }
 
+  for (final i in _strays(found, anywhere)) {
+    found.remove(i);
+    shortHits.remove(i);
+  }
   // A translation may preserve a name or number but none of the surrounding dialogue. A couple of isolated hits
   // cannot prove that nearly every other scene was cut.
   final few = found.length <= 2 && found.length * 4 <= notes.length;
@@ -896,9 +1007,10 @@ SyncResult sync(Json track, List<Cue>? dialogue) {
   final onlyShort = found.isNotEmpty && shortHits.length == found.length;
   final uncertain = {...shortHits, ...absent};
   var timing = cues.isNotEmpty && (few || uncertain.isNotEmpty) ? _timingFit(notes, cues) : null;
+  if (cues.isNotEmpty && few && timing == null) timing = _timingFit(notes, cues, _wideLeadMs);
   if (found.isNotEmpty && timing != null) {
-    // Mixed-language copies can retain entire lines as well as names. Require every long line to agree. With
-    // substantial text evidence, also require a distinct aligned subtitle for each uncertain scene.
+    // Mixed-language copies can retain entire lines as well as names. Require every long line to agree,
+    // unless there are only one or two and the clock has _longOdds times as many subtitles behind it. With substantial text evidence, also require a distinct aligned subtitle for each uncertain scene.
     final t = timing;
     final conflicts = {
       for (final e in found.entries)
@@ -908,7 +1020,8 @@ SyncResult sync(Json track, List<Cue>? dialogue) {
       final ref = _obj(notes[i]['anchor'])['cue_start_ms'];
       return _cueTime(ref) && t.agreed.containsKey(ref);
     });
-    if (conflicts.any((i) => !shortHits.contains(i)) ||
+    final against = conflicts.where((i) => !shortHits.contains(i)).length;
+    if ((against > 0 && (!few || against * _longOdds > t.count)) ||
         (!few && (!(absent.isNotEmpty || conflicts.isNotEmpty) || !verified))) {
       timing = null;
     }
@@ -919,6 +1032,27 @@ SyncResult sync(Json track, List<Cue>? dialogue) {
     // Preserve a consistent group of short lines on a real alternate cut. Otherwise unrelated names can hide the
     // rest of a partial translation.
     if (found.length < 3 || [for (var k = 0; k < speeds.length; k++) fit(k)[1]].reduce(min) > _agreeMs) found.clear();
+  }
+  if (found.isNotEmpty && timing == null) {
+    // Only the notes these cues reach say anything: a stream has the rest still to come.
+    final end = cues.map((c) => c.endMs).reduce(max);
+    final reached = notes.where((n) => (n['start_ms'] as int) <= end).length; // the notes are in time order
+    if (reached >= _enoughNotes) {
+      // Another film's subtitles, or a translation, share a line or two by chance.
+      final missing = absent.where((i) => i < reached).length;
+      if (found.length <= 2 && found.length * 4 <= reached && missing * 2 >= reached) found.clear();
+      // Fewer cues than the track has lines there: forced subtitles, or signs. A line they lack says nothing about
+      // the scene, and one or two they have are too few to go by.
+      final refs = {
+        for (final n in notes)
+          for (final a in _anchors(n))
+            if (a.value >= cues.first.startMs && a.value <= end) a.value
+      };
+      if (cues.length < refs.length) {
+        absent.clear();
+        if (found.length <= 2) found.clear();
+      }
+    }
   }
   final idx = found.keys.toList()..sort();
   var speed = 1.0;
@@ -971,6 +1105,11 @@ SyncResult sync(Json track, List<Cue>? dialogue) {
       }
     });
   }
+  if (cues.isNotEmpty && offsets.isEmpty && timing == null) {
+    if (pickCut(track, edition: edition, durationMs: durationMs)?.map != null) {
+      return toCut(track, edition: edition, durationMs: durationMs);
+    }
+  }
   final kept = <Json>[], hidden = <String>[];
   for (var i = 0; i < notes.length; i++) {
     final n = notes[i];
@@ -979,7 +1118,7 @@ SyncResult sync(Json track, List<Cue>? dialogue) {
     if (offsets.containsKey(i)) {
       shift = offsets[i]!;
       method = 'anchor';
-    } else if (kept0.isNotEmpty && absent.contains(i)) {
+    } else if (kept0.isNotEmpty && absent.contains(i) && !_nothingCut(i, kept0, offsets)) {
       hidden.add(n['id'] as String); // the scenes around it, but not a word of this one
       continue;
     } else if (kept0.isNotEmpty) {
@@ -1579,7 +1718,7 @@ class Session {
   bool fitted = false;
   Json? stats;
 
-  /// The copy's cut, used until dialogue arrives (SPEC 6.7).
+  /// The copy's cut, used until its dialogue says more (SPEC 6.7).
   final String? edition;
   final int? durationMs;
 
@@ -1633,7 +1772,7 @@ class Session {
       stats = null;
       return;
     }
-    final r = sync(u, cues);
+    final r = sync(u, cues, edition: edition, durationMs: durationMs);
     final end = cues.map((c) => c.endMs).reduce(max);
     final out = r.track;
     out['notes'] = (out['notes'] as List).where((n) => (n as Map)['start_ms'] as int <= end).toList();
