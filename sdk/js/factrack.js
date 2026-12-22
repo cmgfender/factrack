@@ -762,6 +762,7 @@ export function parseSrt(text, { tsZero = TS_ZERO } = {}) {
     const i = lines[t].indexOf("-->");
     const times = [lines[t].slice(0, i), lines[t].slice(i + 3)].map(x => x.match(TIME));
     if (!times[0] || !times[1]) continue;
+    if (times.some(m => (m[1] || "").length > 6)) continue;  // an hours figure no video has: skipped, as in every SDK
     const [start, end] = times.map(m => ((+(m[1] || 0) * 60 + +m[2]) * 60 + +m[3]) * 1000 + +m[4].padEnd(3, "0"));
     const body = lines.slice(t + 1).map(l => { l = l.replace(TAGS, ""); return (vtt ? l.replace(ENTITY, entity) : l).trim(); }).filter(Boolean);
     if (body.length) cues.push({ start_ms: Math.max(0, start + shift), end_ms: Math.max(0, end + shift), text: body.join(" "), lines: body });

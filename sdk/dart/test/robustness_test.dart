@@ -30,5 +30,8 @@ void main() {
     for (final t in ['', 'WEBVTT\n', '\u0000 -->']) {
       expect(parseSrt(t), isA<List<Cue>>());
     }
+    // An hours figure too long for an int is skipped, not thrown; the next cue is still read.
+    final absurd = '1\n${'9' * 5000}:00:01,000 --> 00:00:02,000\nnever\n\n2\n00:00:03,000 --> 00:00:04,000\nkept\n';
+    expect(parseSrt(absurd).length, 1);
   });
 }

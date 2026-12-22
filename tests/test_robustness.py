@@ -68,3 +68,10 @@ def test_fitting_a_huge_or_repetitive_subtitle_file_stays_quick():
     assert time.monotonic() - started < 10  # was about 30 s
     assert stats["anchored"] == 0  # a line said everywhere pins no moment
     assert fk.normalize("Ça va, Zoë?") == ["ca", "va", "zoe"] and fk.normalize("你好") == ["你", "好"]
+
+
+def test_a_timestamp_with_an_absurd_hours_figure_is_skipped_not_an_error():
+    # Python refuses to read a number over 4,300 digits: one such line used to raise instead of being skipped.
+    bad = "1\n" + "9" * 5000 + ":00:01,000 --> 00:00:02,000\nnever\n\n2\n00:00:03,000 --> 00:00:04,000\nkept\n"
+    assert [c["text"] for c in fk.parse_srt(bad)] == ["kept"]
+    assert fk.parse_srt("1\n999999:00:01,000 --> 999999:00:02,000\nlong film\n")[0]["start_ms"] == 3_599_996_401_000

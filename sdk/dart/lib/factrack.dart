@@ -1049,6 +1049,8 @@ List<Cue> parseSrt(String text, {int tsZero = defaultTsZero}) {
     final i = lines[t].indexOf('-->');
     final ms = [lines[t].substring(0, i), lines[t].substring(i + 3)].map((x) => _time.firstMatch(x)).toList();
     if (ms[0] == null || ms[1] == null) continue;
+    // An hours figure no video has: longer than an int can hold, it would throw instead of being skipped.
+    if (ms.any((m) => (m![1] ?? '').length > 6)) continue;
     final body = lines.sublist(t + 1).map((l) {
       final x = l.replaceAll(_tags, '');
       return _trim(vtt ? _decode(x) : x);
