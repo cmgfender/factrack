@@ -1,0 +1,37 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Seinfeld: The Parking Garage",
+  "ids": {
+    "imdb": "tt0098904"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 6
+  },
+  "reference": {
+    "runtime_ms": 1299875,
+    "release": "Seinfeld.S03E06.The.Parking.Garage.AMZN.WEB-DL.1080p.AC-3.H265-d3g"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1299875,
+      "notes": {
+        "apartment": 52700,
+        "box": 146008,
+        "ground": 1019642,
+        "ignition": 1263742,
+        "lip": 1238575,
+        "mirrors": 303175
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1956242267,
+        "release": "Seinfeld.S03E06.The.Parking.Garage.AMZN.WEB-DL.1080p.AC-3.H265-d3g.srt"
+      }
+    }
+  }
+}
