@@ -1,12 +1,21 @@
 {
   "format": "factrack-note/0.2",
   "id": "jump",
-  "start_ms": 5023902,
+  "start_ms": 5032902,
   "duration_ms": 9100,
   "anchor": {
     "text": "Take that, you friggin' psycho!",
     "cue_start_ms": 5023902,
-    "near": []
+    "near": [
+      {
+        "text": "[engine roars]",
+        "cue_start_ms": 5029282
+      },
+      {
+        "text": "[engine revving]",
+        "cue_start_ms": 5034538
+      }
+    ]
   },
   "lang": "en",
   "text": "Four working Batmobiles shared the job. One wore narrow tires for drifting and another had extra spring in the suspension to land jumps.",
