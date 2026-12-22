@@ -1,0 +1,36 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Black Christmas",
+  "ids": {
+    "imdb": "tt0454082"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5528487,
+    "release": "UNRATED.DVDRip.XviD-DiAMOND"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "return"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5528487,
+      "notes": {
+        "return": 432011
+      },
+      "quiet": [
+        [
+          5099016,
+          5525984
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951648814,
+        "release": "Black.Christmas.UNRATED.DVDRip.XviD-DiAMOND.Eng.srt"
+      }
+    }
+  }
+}

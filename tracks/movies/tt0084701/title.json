@@ -1,0 +1,36 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Snowman",
+  "ids": {
+    "imdb": "tt0084701"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 1149560,
+    "release": "The Snowman (1982) UK DVD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "air"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1149560,
+      "notes": {
+        "air": 967900
+      },
+      "quiet": [
+        [
+          69120,
+          963900
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1957940719,
+        "release": "The Snowman (1982) UK DVD.srt"
+      }
+    }
+  }
+}

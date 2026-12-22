@@ -50,12 +50,13 @@
     "wonderful-life-clip",
     "cates-chemistry",
     "goldsmith-cameo",
-    "welker-stripe"
+    "welker-stripe",
+    "mirrors"
   ],
   "checks": {
     "timing": {
-      "checked": "2026-12-04",
-      "runtime_ms": 6369820,
+      "checked": "2026-12-22",
+      "runtime_ms": 6177413,
       "notes": {
         "axton-narrator": 23273,
         "balloons": 1553635,
@@ -81,6 +82,7 @@
         "keye-luke": 256214,
         "mandel-voice": 1265597,
         "mccain-plates": 3454284,
+        "mirrors": 3526980,
         "mogwai-word": 224849,
         "monkey": 2923337,
         "mushroom": 556222,
@@ -98,7 +100,12 @@
         "welker-stripe": 3156903,
         "wonderful-life-clip": 974890
       },
-      "quiet": []
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 117521,
+        "release": "Gremlins.Eng(23.976fps).srt"
+      }
     }
   }
 }

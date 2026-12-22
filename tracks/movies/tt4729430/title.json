@@ -68,11 +68,12 @@
     "monologue",
     "schwartzman-improv",
     "grinch",
-    "variety"
+    "variety",
+    "head-turn"
   ],
   "checks": {
     "timing": {
-      "checked": "2026-12-04",
+      "checked": "2026-12-22",
       "runtime_ms": 5565825,
       "notes": {
         "antithesis": 292666,
@@ -94,6 +95,7 @@
         "flying-sleigh": 3156958,
         "free-notes": 4802625,
         "grinch": 3350291,
+        "head-turn": 248500,
         "invisible": 3712041,
         "jones-lines": 711458,
         "klas-tool": 1138958,
@@ -134,7 +136,12 @@
         "wrap-party": 5123166,
         "your-santa": 5299416
       },
-      "quiet": []
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1956548952,
+        "release": "Klaus.2019.1080p.NF.WEB-DL.DDP5.1.Atmos.H264-CMRG.srt"
+      }
     }
   }
 }

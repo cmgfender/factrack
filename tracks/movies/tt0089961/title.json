@@ -1,0 +1,35 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Santa Claus: The Movie",
+  "ids": {
+    "imdb": "tt0089961"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6497302,
+    "release": "Santa.Claus.1985.720p.BluRay.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "patch",
+    "elder",
+    "villain"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6497302,
+      "notes": {
+        "elder": 1675276,
+        "patch": 661911,
+        "villain": 3784873
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1954565655,
+        "release": "Santa.Claus.1985.720p.BluRay.x264.YIFY-eng.srt"
+      }
+    }
+  }
+}

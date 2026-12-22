@@ -1,0 +1,37 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Apartment",
+  "ids": {
+    "imdb": "tt0053604"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7487354,
+    "release": "The.Apartment.1960.1080p.BluRay.x264-AMIABLE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "desks",
+    "strainer",
+    "borrowed",
+    "thrift"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 7487354,
+      "notes": {
+        "borrowed": 231306,
+        "desks": 127667,
+        "strainer": 6408191,
+        "thrift": 203283
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955634387,
+        "release": "The Apartment (1960) 1080p BluRay.en.srt"
+      }
+    }
+  }
+}

@@ -46,11 +46,12 @@
     "choir-tape",
     "invited",
     "born-to-play",
-    "oscar"
+    "oscar",
+    "teaser"
   ],
   "checks": {
     "timing": {
-      "checked": "2026-12-04",
+      "checked": "2026-12-22",
       "runtime_ms": 5857032,
       "notes": {
         "backstory": 1483492,
@@ -83,6 +84,7 @@
         "six-dogs": 713389,
         "styrofoam": 140691,
         "tambor": 2119336,
+        "teaser": 33496,
         "torture-training": 1969520,
         "vfx": 4688656,
         "where-are-you": 1085928,
@@ -90,7 +92,12 @@
         "young-grinch": 1589223,
         "young-martha": 1731323
       },
-      "quiet": []
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1954550758,
+        "release": "How.the.Grinch.Stole.Christmas.2000.720p.BrRip.x264.BOKUTOX.YIFY.srt"
+      }
     }
   }
 }

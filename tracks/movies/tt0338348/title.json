@@ -50,22 +50,24 @@
     "usc-dream",
     "sabara-dub",
     "cinemascore",
-    "lifeless"
+    "lifeless",
+    "childhood"
   ],
   "checks": {
     "timing": {
-      "checked": "2026-12-04",
+      "checked": "2026-12-22",
       "runtime_ms": 5462206,
       "notes": {
         "72-cameras": 2347429,
         "bedtime-book": 47089,
-        "believe": 5455534,
+        "believe": 5453740,
         "billion": 1755337,
         "burbank": 3857187,
         "caribou-voice": 2024314,
         "chicken-wire": 1053344,
+        "childhood": 2656229,
         "cinemascore": 5207870,
-        "ebert-creepy": 4304592,
+        "ebert-creepy": 2566937,
         "every-role": 510427,
         "expanded-roles": 639055,
         "grand-rapids": 3376415,
@@ -82,7 +84,7 @@
         "no-animation": 1640472,
         "no-mocap-crew": 1977809,
         "padded": 3566146,
-        "pere-marquette": 435227,
+        "pere-marquette": 447271,
         "pullman": 2851724,
         "reiner": 197698,
         "sabara-dub": 169253,
@@ -98,7 +100,12 @@
         "warner-deal": 3024313,
         "wheels": 2191398
       },
-      "quiet": []
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1954837084,
+        "release": "The Polar Express 2004 1080p Bluray x264 AAC - Ozlem.srt"
+      }
     }
   }
 }

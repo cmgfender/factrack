@@ -1,0 +1,31 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "The Preacher's Wife",
+  "ids": {
+    "imdb": "tt0117372"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7408157,
+    "release": "The.Preachers.Wife.1996.720p.BluRay.x264-Japhson"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "pulpit"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 7408157,
+      "notes": {
+        "pulpit": 270036
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953174319,
+        "release": "japhson-tpw-720p.En.srt"
+      }
+    }
+  }
+}

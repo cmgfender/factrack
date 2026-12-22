@@ -11,6 +11,7 @@
   },
   "license": "CC-BY-SA-4.0",
   "official": [
+    "beaker",
     "caine-sings",
     "juhl-narrator",
     "opening-sixth",
@@ -50,13 +51,15 @@
     "goelz-go-on",
     "bean-turkey",
     "straight-man",
-    "kehr-lighting"
+    "kehr-lighting",
+    "overwhelmed"
   ],
   "checks": {
     "timing": {
-      "checked": "2026-12-04",
+      "checked": "2026-12-22",
       "runtime_ms": 5019947,
       "notes": {
+        "beaker": 744614,
         "bean-turkey": 4379477,
         "braun-eponine": 2589901,
         "caine-rsc": 325563,
@@ -82,6 +85,7 @@
         "not-funny-enough": 589394,
         "opening-sixth": 4479634,
         "other-scrooges": 359828,
+        "overwhelmed": 2614607,
         "piggy-household": 3211140,
         "pin-drop": 4098581,
         "reluctant-director": 515656,
@@ -98,7 +102,12 @@
         "williams-rainbow": 1037406,
         "williams-sober": 4573110
       },
-      "quiet": []
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953985563,
+        "release": "The.Muppet.Christmas.Carol.1992.720p.HDTV.x264YIFY.srt"
+      }
     }
   }
 }

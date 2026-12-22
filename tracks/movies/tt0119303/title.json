@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Home Alone 3",
+  "ids": {
+    "imdb": "tt0119303"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5785360,
+    "release": "Home.Alone.3[1997]DvDrip[Eng]-Toxic3"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "terminal",
+    "fuller"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5785360,
+      "notes": {
+        "fuller": 599160,
+        "terminal": 230920
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951728767,
+        "release": "Home.Alone.3[1997]DvDrip[Eng]-Toxic3.srt"
+      }
+    }
+  }
+}
