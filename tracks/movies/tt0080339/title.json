@@ -1,0 +1,55 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Airplane!",
+  "ids": {
+    "imdb": "tt0080339"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5246783,
+    "release": "Airplane.1980.Bluray.english-sdh"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5246783,
+      "notes": {
+        "airport": 207954,
+        "color": 829405,
+        "curb": 159240,
+        "dinner": 2487900,
+        "elaine": 1070317,
+        "flower": 481062,
+        "general": 2146852,
+        "graves": 1626915,
+        "jet": 4913738,
+        "letterman": 279025,
+        "machine": 3000202,
+        "merman": 1799838,
+        "nun": 1861690,
+        "passenger": 729475,
+        "rights": 1309554,
+        "rumack": 2234396,
+        "score": 4405899,
+        "sport": 1570482,
+        "stack": 3388258,
+        "taxi": 229098,
+        "translate": 3625953,
+        "zipper": 4222384
+      },
+      "quiet": [
+        [
+          4910113,
+          5242863
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953149651,
+        "release": "Airplane.1980.Bluray.english-sdh.srt"
+      }
+    }
+  }
+}
