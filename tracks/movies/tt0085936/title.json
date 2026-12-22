@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Mickey's Christmas Carol",
+  "ids": {
+    "imdb": "tt0085936"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 1506647,
+    "release": "Mickeys.Christmas.Carol.1983.720p.BluRay.x264-ROVERS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "duck",
+    "donald"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1506647,
+      "notes": {
+        "donald": 249880,
+        "duck": 162240
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953768986,
+        "release": "Mickeys.Christmas.Carol.1983.1080p.BluRay.x264-ROVERS.srt"
+      }
+    }
+  }
+}

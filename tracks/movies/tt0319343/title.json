@@ -11,6 +11,7 @@
   },
   "license": "CC-BY-SA-4.0",
   "official": [
+    "seam",
     "carrey-farley-1993",
     "central-park-hospital",
     "lincoln-tunnel-fender-benders",
@@ -45,6 +46,59 @@
     "smiling-improv-cast",
     "wanda-nametag",
     "ferrell-no-sequel",
-    "test-screenings"
-  ]
+    "test-screenings",
+    "slugger"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5719139,
+      "notes": {
+        "anchorman-waited": 4270757,
+        "budget-33-million": 2446876,
+        "burp-dubbed": 2715433,
+        "caan-godfather-theme": 3042282,
+        "caan-why-elf": 1405846,
+        "carrey-farley-1993": 47845,
+        "central-park-hospital": 4609114,
+        "christmas-spirit-late": 4870298,
+        "darby-ogill": 684039,
+        "darker-script": 367852,
+        "deschanel-singing-added": 1991540,
+        "dinklage-played-it-straight": 3828319,
+        "ferrell-mckay-rewrite": 1116604,
+        "ferrell-no-sequel": 5402076,
+        "forced-perspective-desk": 568177,
+        "freddy-vs-jason-neighbors": 4754388,
+        "gimbels-not-macys": 3318479,
+        "holmes-first-choice": 1805264,
+        "lincoln-tunnel-fender-benders": 2608632,
+        "macys-wanted-real-santa": 2239146,
+        "matrix-same-day": 5055509,
+        "newhart-ice-rink": 390640,
+        "no-cgi-but-snow": 1033757,
+        "rankin-bass-world": 79994,
+        "richter-vs-sedaris": 3674653,
+        "santa-scream-improvised": 1674336,
+        "santaland-singing-improvised": 1742703,
+        "seam": 601570,
+        "sedaris-crumpet": 3510029,
+        "shandling-declined": 1379087,
+        "shot-in-winter": 3172005,
+        "slugger": 445957,
+        "smiling-improv-cast": 1506008,
+        "soundtrack-gold": 5144762,
+        "sugar-sick": 2654160,
+        "test-screenings": 2842789,
+        "wanda-nametag": 1785210,
+        "zwigoff-bad-santa": 890987
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951987957,
+        "release": "Elf.2003.BDRE.720p.x264.AC3-SiLUHD.ENG.srt"
+      }
+    }
+  }
 }

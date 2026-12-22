@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Bridget Jones's Diary",
+  "ids": {
+    "imdb": "tt0243155"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5469104,
+    "release": "Bridget.Jones's.Diary.2001.720p.BluRay.DTS.x264-CtrlHD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "picador",
+    "shazzer"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5469104,
+      "notes": {
+        "picador": 450506,
+        "shazzer": 605600
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953003742,
+        "release": "Bridget.Jones's.Diary.2001.720p.BluRay.DTS.x264-CtrlHD.eng.srt"
+      }
+    }
+  }
+}

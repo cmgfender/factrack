@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Happiest Season",
+  "ids": {
+    "imdb": "tt8522006"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6103120,
+    "release": "Happiest.Season.2020.720p.WEB.H264-NAISU"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "parents",
+    "season"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6103120,
+      "notes": {
+        "parents": 720900,
+        "season": 5733950
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1957006638,
+        "release": "Happiest.Season.2020.720p.WEB.H264-NAISU-HI.srt"
+      }
+    }
+  }
+}

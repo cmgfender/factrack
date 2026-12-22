@@ -1,0 +1,36 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "A Very Harold & Kumar 3D Christmas",
+  "ids": {
+    "imdb": "tt1268799"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5376604,
+    "release": "720p.BluRay.x264-SPARKS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "liaison"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5376604,
+      "notes": {
+        "liaison": 97328
+      },
+      "quiet": [
+        [
+          4873940,
+          5374602
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953013116,
+        "release": "A.Very.Harold.And.Kumar.Christmas.2011.720p.BluRay.x264-SPARKS.Hi.srt"
+      }
+    }
+  }
+}

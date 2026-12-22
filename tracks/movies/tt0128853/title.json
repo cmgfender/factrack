@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "You've Got Mail",
+  "ids": {
+    "imdb": "tt0128853"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7160777,
+    "release": "Youve.Got.Mail.1998.720.BluRay.DD5.1.x264-EbP"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "vacation",
+    "training"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 7160777,
+      "notes": {
+        "training": 1443355,
+        "vacation": 816814
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952975807,
+        "release": "Youve.Got.Mail.1998.720.BluRay.DD5.1.x264-EbP.Eng.srt"
+      }
+    }
+  }
+}

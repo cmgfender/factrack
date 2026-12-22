@@ -1,0 +1,31 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Prancer",
+  "ids": {
+    "imdb": "tt0098115"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6189647,
+    "release": "Prancer.1989.1080p.BluRay.x264-SADPANDA"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "boo"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6189647,
+      "notes": {
+        "boo": 1024063
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955755270,
+        "release": "Prancer.1989.1080p.BluRay.x264-SADPANDA.srt"
+      }
+    }
+  }
+}

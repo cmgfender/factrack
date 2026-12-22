@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Black Christmas",
+  "ids": {
+    "imdb": "tt0071222"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5739370,
+    "release": "Black.Christmas.1974.1080p.Bluray.AVC.Remux"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "chair",
+    "shock"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5739370,
+      "notes": {
+        "chair": 418670,
+        "shock": 722100
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955743500,
+        "release": "Black.Christmas.1974.1080p.Bluray.AVC.Remux.srt"
+      }
+    }
+  }
+}

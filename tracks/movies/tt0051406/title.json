@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Bell, Book and Candle",
+  "ids": {
+    "imdb": "tt0051406"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6091177,
+    "release": "Bell Book And Candle 1958.1080p.BluRay.x264.DTS-KESH"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "trial",
+    "cat"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6091177,
+      "notes": {
+        "cat": 1782485,
+        "trial": 148480
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1954753366,
+        "release": "Bell Book And Candle 1958.1080p.BluRay.x264.DTS-KESH.EN.srt"
+      }
+    }
+  }
+}

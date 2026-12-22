@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Red One",
+  "ids": {
+    "imdb": "tt14948432"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7362625,
+    "release": "Red.One.2024.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "bigscreen",
+    "game"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 7362625,
+      "notes": {
+        "bigscreen": 714166,
+        "game": 4599875
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1961462757,
+        "release": "Red.One.2024.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX-HI.srt"
+      }
+    }
+  }
+}

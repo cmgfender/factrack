@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Little Women",
+  "ids": {
+    "imdb": "tt0110367"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6873827,
+    "release": "Little.Women.1994.1080p.BluRay.H264.AAC.5.1"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "names",
+    "tub"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6873827,
+      "notes": {
+        "names": 329160,
+        "tub": 2180384
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1956809578,
+        "release": "Little.Women.1994.1080p.BluRay.H264.AAC.5.1.en.srt"
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "A Charlie Brown Christmas",
+  "ids": {
+    "imdb": "tt0059026"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 1524422,
+    "release": "1080p.BluRay.x264-CiNEFiLE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "sally",
+    "spotlight",
+    "canned",
+    "fir",
+    "syndicate"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1524422,
+      "notes": {
+        "canned": 86732,
+        "fir": 1017956,
+        "sally": 468115,
+        "spotlight": 1236466,
+        "syndicate": 929702
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952205457,
+        "release": "A.Charlie.Brown.Christmas.1965.1080p.BluRay.x264-CiNEFiLE.ENG_HI.srt"
+      }
+    }
+  }
+}

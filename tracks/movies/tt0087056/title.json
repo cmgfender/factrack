@@ -1,0 +1,31 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "A Christmas Carol",
+  "ids": {
+    "imdb": "tt0087056"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6062475,
+    "release": "A.Christmas.Carol.1984.1080p.BluRay.REMUX.AVC.DTS-HD.MA.5.1-EPSiLON"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "grave"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6062475,
+      "notes": {
+        "grave": 5044704
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955772686,
+        "release": "A.Christmas.Carol.1984.1080p.BluRay.REMUX.AVC.DTS-HD.MA.5.1-EPSiLON_track3_eng.srt"
+      }
+    }
+  }
+}

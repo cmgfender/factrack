@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Serendipity",
+  "ids": {
+    "imdb": "tt0240890"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5436054,
+    "release": "Serendipity.2001.720p.BluRay.x264.DTS-WiKi"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "chase",
+    "reprise"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5436054,
+      "notes": {
+        "chase": 2281110,
+        "reprise": 5109684
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953098328,
+        "release": "Serendipity.2001.720p.BluRay.x264.DTS-WiKi.eng.srt"
+      }
+    }
+  }
+}

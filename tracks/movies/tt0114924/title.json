@@ -1,0 +1,43 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "While You Were Sleeping",
+  "ids": {
+    "imdb": "tt0114924"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6190880,
+    "release": "While.You.Were.Sleeping.1995.720p.BluRay.X264-AMIABLE.eng.srt"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "train",
+    "coat",
+    "squirrels",
+    "jello",
+    "flip",
+    "asleep",
+    "fall"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6190880,
+      "notes": {
+        "asleep": 1065180,
+        "coat": 272910,
+        "fall": 3100010,
+        "flip": 678340,
+        "jello": 4199360,
+        "squirrels": 4944200,
+        "train": 589210
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1954767556,
+        "release": "While.You.Were.Sleeping.1995.720p.BluRay.X264-AMIABLE.eng.srt"
+      }
+    }
+  }
+}

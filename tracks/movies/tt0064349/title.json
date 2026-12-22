@@ -1,0 +1,33 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Frosty the Snowman",
+  "ids": {
+    "imdb": "tt0064349"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 1503360,
+    "release": "Frosty.the.Snowman.1969.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "cards",
+    "karen"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1503360,
+      "notes": {
+        "cards": 162020,
+        "karen": 244320
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1957059482,
+        "release": "Frosty.the.Snowman.1969.1080p.BluRay.H264.AAC-RARBG.srt"
+      }
+    }
+  }
+}
