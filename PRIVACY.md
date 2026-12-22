@@ -36,6 +36,12 @@ Turn off **Live facts on the Lock Screen** in Factrack’s iPhone Settings to st
 - Signing in to share votes on GitHub is optional. Past and future eligible community votes can appear as public reactions under your GitHub name. Opening a prefilled GitHub form can send the title, episode or fact identifier to GitHub before you post. Contributions and reports you submit through GitHub are public. Community notes are licensed under CC BY-SA 4.0. See [GitHub’s privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 - Apple handles purchases. Factrack checks purchase status to provide access. The app doesn’t receive your payment card details.
 
+## Service providers
+
+Cloudflare and Apple process data for us to deliver Live facts. We only use providers for this whose terms require them to protect personal data at least as well as this policy and Apple’s App Review Guidelines require. Our email provider handles the messages you send to support.
+
+Services you choose yourself, such as your media server, GitHub or an AI provider, handle data under their own terms. If you use a free Gemini key, Google can use what is sent to improve its products, and people may review it. See [Google’s Gemini API terms](https://ai.google.dev/gemini-api/terms).
+
 ## Your own Factrack server
 
 If you run a server, you control its settings, library data, logs, saved facts and backups. The server may write subtitle files alongside your media. Its connections depend on what you configure. For example, enabling file matching with OpenSubtitles can send a file hash and size. A provider you choose for generating facts can receive title information, source material and subtitle text. Check that provider’s privacy policy. If someone else runs the server, ask them about access, retention and deletion.
