@@ -11,5 +11,22 @@
     "release": "Despicable.Me.1080p.Bluray.x264-CBGB.mkv"
   },
   "license": "CC-BY-SA-4.0",
-  "official": []
+  "official": [
+    "edge"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5437063,
+      "notes": {
+        "edge": 262136
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952661962,
+        "release": "Despicable.Me.1080p.Bluray.x264-CBGB.mkv.srt"
+      }
+    }
+  }
 }

@@ -11,5 +11,22 @@
     "release": "Ice.Age.2002.720p.BluRay.x264-REVEiLLE"
   },
   "license": "CC-BY-SA-4.0",
-  "official": []
+  "official": [
+    "acorn"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 4408893,
+      "notes": {
+        "acorn": 66467
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951889546,
+        "release": "Ice.Age.2002.720p.BluRay.x264-REVEiLLE.srt"
+      }
+    }
+  }
 }

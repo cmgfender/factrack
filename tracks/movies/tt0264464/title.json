@@ -11,5 +11,24 @@
     "release": "Catch.Me.If.You.Can[ENG][Tushar]"
   },
   "license": "CC-BY-SA-4.0",
-  "official": []
+  "official": [
+    "custody",
+    "quebec"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 8440915,
+      "notes": {
+        "custody": 7028187,
+        "quebec": 6747066
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951722870,
+        "release": "Catch.Me.If.You.Can[ENG][Tushar].srt"
+      }
+    }
+  }
 }

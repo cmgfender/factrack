@@ -11,5 +11,27 @@
     "release": "The.Incredibles.2.2018.720p.WEB-DL.X264.AC3-EVO"
   },
   "license": "CC-BY-SA-4.0",
-  "official": []
+  "official": [
+    "rebuild"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6943853,
+      "notes": {
+        "rebuild": 426001
+      },
+      "quiet": [
+        [
+          6452926,
+          6807349
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1956094757,
+        "release": "The.Incredibles.2.2018.720p.WEB-DL.X264.AC3-EVO.srt"
+      }
+    }
+  }
 }

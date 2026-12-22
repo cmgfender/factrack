@@ -11,5 +11,22 @@
     "release": "The.Curious.Case.Of.Benjamin.Button.2008.1080p.BluRay.DTS.x264-HDME.ENG"
   },
   "license": "CC-BY-SA-4.0",
-  "official": []
+  "official": [
+    "station"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 9527000,
+      "notes": {
+        "station": 161610
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952180964,
+        "release": "The.Curious.Case.Of.Benjamin.Button.2008.1080p.BluRay.DTS.x264-HDME.ENG.srt"
+      }
+    }
+  }
 }

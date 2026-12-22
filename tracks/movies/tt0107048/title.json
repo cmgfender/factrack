@@ -50,17 +50,19 @@
     "lexicon",
     "ramis-cameo",
     "shannon-apology",
-    "tobolowsky"
+    "tobolowsky",
+    "cafe"
   ],
   "checks": {
     "timing": {
-      "checked": "2026-12-04",
+      "checked": "2026-12-22",
       "runtime_ms": 5876042,
       "notes": {
         "a-god": 3984655,
         "auction": 5578416,
         "books": 4640144,
         "bowling": 1833212,
+        "cafe": 2205668,
         "calendar": 119832,
         "clothes-vote": 5779867,
         "cold": 970141,
@@ -98,7 +100,12 @@
         "train": 1976397,
         "woodstock": 396025
       },
-      "quiet": []
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951902883,
+        "release": "Groundhog Day (1993).srt"
+      }
     }
   }
 }

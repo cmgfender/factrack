@@ -11,5 +11,24 @@
     "release": "Pacific.Rim.2013.720p.BluRay.x264.YIFY"
   },
   "license": "CC-BY-SA-4.0",
-  "official": []
+  "official": [
+    "office",
+    "wave"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 7695687,
+      "notes": {
+        "office": 5085327,
+        "wave": 535000
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953744200,
+        "release": "Pacific.Rim.2013.720p.BluRay.x264.YIFY.srt"
+      }
+    }
+  }
 }

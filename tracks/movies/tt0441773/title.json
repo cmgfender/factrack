@@ -11,5 +11,22 @@
     "release": "arw-kfp.dvdrip.xvid"
   },
   "license": "CC-BY-SA-4.0",
-  "official": []
+  "official": [
+    "shadows"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5135994,
+      "notes": {
+        "shadows": 39205
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951958016,
+        "release": "arw-kfp.dvdrip.xvid.srt"
+      }
+    }
+  }
 }
