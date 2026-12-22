@@ -1,24 +1,42 @@
 {
   "format": "factrack-note/0.2",
   "id": "the-runin-with-the-logging-truck",
-  "start_ms": 380000,
-  "duration_ms": 6134,
+  "start_ms": 381000,
+  "duration_ms": 7800,
   "anchor": {
-    "text": "- Thank God, we're all right! - Clark, we're stuck under a truck!",
-    "cue_start_ms": 380000
+    "text": "For chrissake, I didn't do this on purpose!",
+    "cue_start_ms": 386806,
+    "near": [
+      {
+        "text": "I'll get around this egg timer.",
+        "cue_start_ms": 359862
+      },
+      {
+        "text": "- Thank God, we're all right! - Clark, we're stuck under a truck!",
+        "cue_start_ms": 378673
+      },
+      {
+        "text": "CLARK: Do you think I don't know that? AUDREY: Come on, guys, don't fight.",
+        "cue_start_ms": 382927
+      },
+      {
+        "text": "Our Father, who art in heaven, hallowed be thy name.",
+        "cue_start_ms": 392895
+      }
+    ]
   },
   "lang": "en",
-  "text": "The run-in with the logging truck was filmed on Colorado's Highway 9, north of Silverthorne.",
+  "text": "The Griswolds’ run-in with the logging truck took place on Colorado’s Highway 9, just north of Silverthorne.",
   "category": "location",
   "sources": [
     {
-      "name": "iHeart: This Classic Holiday Movie Was Filmed In Colorado",
+      "name": "iHeart · This Classic Holiday Movie Was Filmed in Colorado",
       "url": "https://iheart.com/content/2020-11-25-this-classic-holiday-movie-was-filmed-in-colorado",
       "quote": "The opening scene with the logging truck was shot on Highway 9, north of Silverthorne.",
-      "retrieved": "2026-12-02"
+      "retrieved": "2026-12-22"
     }
   ],
   "origin": "ai",
-  "reviewed": false,
+  "reviewed": true,
   "author": "cmgfender"
 }
