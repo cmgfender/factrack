@@ -10,5 +10,74 @@
     "release": "The Thing (1982) (2160p BluRay x265 10bit HDR Tigole)"
   },
   "license": "CC-BY-SA-4.0",
-  "official": ["chariots", "reused-camp", "superstition", "lovecraft", "bottin-shapes", "cromemco", "david-hand", "head-fireball", "operating-table", "whitlock-matte", "clennon-palmer", "hiv", "blair-thing-cost", "centrifuge", "explosives", "jed-stare", "thirty-seven", "crew-photo", "barbeau-chess", "childs-casting", "jed-wolf", "russell-last", "never-again", "frozen-lenses", "glacier-set", "mine-road", "alt-ending", "bennings-ice", "eye-light", "fire-light", "fuchs-alt", "lancaster-test", "monologue", "jb-scotch", "morricone-bfi", "registry", "tagline", "pro-human", "anamorphic", "bennings-reshoot", "blue-runway", "chest-chomp", "china-hats", "dog-puppet", "macready-script", "ploog-boards", "stella-needles", "kidding", "warlock-blair", "fired"]
+  "official": ["chariots", "reused-camp", "superstition", "lovecraft", "bottin-shapes", "cromemco", "david-hand", "head-fireball", "operating-table", "whitlock-matte", "clennon-palmer", "hiv", "blair-thing-cost", "centrifuge", "explosives", "jed-stare", "thirty-seven", "crew-photo", "barbeau-chess", "childs-casting", "jed-wolf", "russell-last", "never-again", "frozen-lenses", "glacier-set", "mine-road", "alt-ending", "bennings-ice", "eye-light", "fire-light", "fuchs-alt", "lancaster-test", "monologue", "jb-scotch", "morricone-bfi", "registry", "tagline", "pro-human", "anamorphic", "bennings-reshoot", "blue-runway", "chest-chomp", "china-hats", "dog-puppet", "macready-script", "ploog-boards", "stella-needles", "kidding", "warlock-blair", "fired"],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6084828,
+      "notes": {
+        "alt-ending": 6033068,
+        "anamorphic": 3386091,
+        "barbeau-chess": 316816,
+        "bennings-ice": 2832538,
+        "bennings-reshoot": 2872327,
+        "blair-thing-cost": 5804006,
+        "blue-runway": 2666372,
+        "bottin-shapes": 1312144,
+        "centrifuge": 4979599,
+        "chariots": 2436058,
+        "chest-chomp": 4494156,
+        "childs-casting": 3640178,
+        "china-hats": 1475515,
+        "clennon-palmer": 711794,
+        "crew-photo": 2192398,
+        "cromemco": 2491405,
+        "david-hand": 628753,
+        "dog-puppet": 1642265,
+        "explosives": 5671499,
+        "eye-light": 6002121,
+        "fire-light": 1845385,
+        "fired": 5185638,
+        "frozen-lenses": 4325112,
+        "fuchs-alt": 4125412,
+        "glacier-set": 1030863,
+        "head-fireball": 4579533,
+        "hiv": 3466421,
+        "jb-scotch": 6055841,
+        "jed-stare": 1608982,
+        "jed-wolf": 411536,
+        "kidding": 4642429,
+        "lancaster-test": 4664910,
+        "lovecraft": 4054675,
+        "macready-script": 345845,
+        "mine-road": 2260549,
+        "monologue": 3789786,
+        "morricone-bfi": 5438891,
+        "never-again": 3862483,
+        "operating-table": 1519559,
+        "ploog-boards": 1204369,
+        "pro-human": 2057180,
+        "registry": 6083202,
+        "reused-camp": 1158949,
+        "russell-last": 794418,
+        "stella-needles": 4817103,
+        "superstition": 877167,
+        "tagline": 3218882,
+        "thirty-seven": 4290494,
+        "warlock-blair": 3144850,
+        "whitlock-matte": 2360483
+      },
+      "quiet": [
+        [
+          0,
+          316816
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1957995952,
+        "release": "The Thing (1982) (2160p BluRay x265 10bit HDR Tigole).srt"
+      }
+    }
+  }
 }

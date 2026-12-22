@@ -13,5 +13,20 @@
   "license": "CC-BY-SA-4.0",
   "official": [
     "larger"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 10441430,
+      "notes": {
+        "larger": 2462168
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955220096,
+        "release": "The.Sound.of.Music.1965.720p.BRrip.x264.YIFY.srt"
+      }
+    }
+  }
 }

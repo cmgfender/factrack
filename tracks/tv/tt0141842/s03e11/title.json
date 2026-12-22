@@ -13,5 +13,34 @@
     "release": "The.Sopranos.S03E11.1080p.BluRay.x265-RARBG-en"
   },
   "license": "CC-BY-SA-4.0",
-  "official": ["pinelands-size", "footprints", "mayonnaise", "harriman", "buscemi-debut", "decorator-line", "prop-steak", "snowflakes", "london-broil", "van-patten-dream", "imperioli-sirico", "ketchup-ispy", "russian-payoff", "valery-planted", "manicure"]
+  "official": ["pinelands-size", "footprints", "mayonnaise", "harriman", "buscemi-debut", "decorator-line", "prop-steak", "snowflakes", "london-broil", "van-patten-dream", "imperioli-sirico", "ketchup-ispy", "russian-payoff", "valery-planted", "manicure"],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 3491330,
+      "notes": {
+        "buscemi-debut": 166375,
+        "decorator-line": 1708663,
+        "footprints": 1438646,
+        "harriman": 1337086,
+        "imperioli-sirico": 2862485,
+        "ketchup-ispy": 2032239,
+        "london-broil": 850683,
+        "manicure": 307390,
+        "mayonnaise": 3377249,
+        "pinelands-size": 886260,
+        "prop-steak": 2490029,
+        "russian-payoff": 3332538,
+        "snowflakes": 1144101,
+        "valery-planted": 548173,
+        "van-patten-dream": 1203994
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1954852063,
+        "release": "The.Sopranos.S03E11.1080p.5.1Ch.BluRay.ReEnc-DeeJayAhmed.srt"
+      }
+    }
+  }
 }

@@ -13,5 +13,25 @@
     "release": "30.Rock.S02E09.1080p.BluRay.x264-BORDURE"
   },
   "license": "CC-BY-SA-4.0",
-  "official": []
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1310267,
+      "notes": {
+        "episode-209": 43335,
+        "human-table": 248457,
+        "ratings": 1269143,
+        "scram-bracelet": 279154,
+        "stritch-emmy": 106440,
+        "tv-guide-lame": 907198
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1960797130,
+        "release": "30.Rock.S02E09.1080p.BluRay.x264-BORDURE.srt"
+      }
+    }
+  }
 }

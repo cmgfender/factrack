@@ -14,5 +14,26 @@
   "official": [
     "baltians",
     "ramp"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5883277,
+      "notes": {
+        "baltians": 4028757,
+        "ramp": 681066
+      },
+      "quiet": [
+        [
+          5411759,
+          5875346
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1954799115,
+        "release": "Men.In.Black.1997.720p.BluRay.x264.YIFY.srt"
+      }
+    }
+  }
 }

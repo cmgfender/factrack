@@ -13,5 +13,20 @@
   "license": "CC-BY-SA-4.0",
   "official": [
     "campuses"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6622730,
+      "notes": {
+        "campuses": 410620
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952185900,
+        "release": "Grease.srt"
+      }
+    }
+  }
 }
