@@ -13,5 +13,25 @@
   "license": "CC-BY-SA-4.0",
   "official": [
     "joints"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5941604,
+      "notes": {
+        "joints": 171130
+      },
+      "quiet": [
+        [
+          5576614,
+          5877248
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1954281853,
+        "release": "The.Lego.Movie.2014.720p.BluRay.x264.YIFY.srt"
+      }
+    }
+  }
 }

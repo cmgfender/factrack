@@ -124,11 +124,11 @@
   ],
   "checks": {
     "timing": {
-      "checked": "2026-12-04",
+      "checked": "2026-12-22",
       "runtime_ms": 8040044,
       "notes": {
         "47th": 2368501,
-        "afi-quote": 6057786,
+        "afi-quote": 6063239,
         "american-music": 6876558,
         "apple": 6124561,
         "astronaut": 4780936,
@@ -178,6 +178,7 @@
         "hunting-island": 3026446,
         "ilm-presidents": 1799311,
         "imagine": 4509376,
+        "jfk-two-suits": 1817454,
         "jfk-voice": 1830467,
         "jim-hanks": 1024167,
         "lbj": 3781278,
@@ -238,7 +239,12 @@
         "woods-bridge": 6914429,
         "wright-baby": 2227361
       },
-      "quiet": []
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953171518,
+        "release": "Forrest.Gump.1994.720p.BrRip.x264.YIFY.srt.srt"
+      }
     }
   }
 }

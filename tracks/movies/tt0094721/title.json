@@ -13,5 +13,20 @@
   "license": "CC-BY-SA-4.0",
   "official": [
     "carpet"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5505427,
+      "notes": {
+        "carpet": 3195808
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952184071,
+        "release": "Beetlejuice.1988.1080p.BluRay.DTS.x264-FoRM.ENG.srt"
+      }
+    }
+  }
 }
