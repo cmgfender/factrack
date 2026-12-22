@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "distance",
+  "start_ms": 4808880,
+  "duration_ms": 9800,
+  "anchor": {
+    "text": "This is Canal Street.",
+    "cue_start_ms": 4807880,
+    "near": [
+      {
+        "text": "Next stop is Rector Street.",
+        "cue_start_ms": 4815480
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The edit skips about 80 blocks between the fountain and the station. They go from Lincoln Center to the World Trade Center transit hub.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "John Wick: Chapter 2 | Film Locations",
+      "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+      "quote": "It's quickly back to the real Manhattan as Wick fends off an attack by Cassian in the plaza of the Lincoln Center, Columbus Avenue at West 65th Street, with both of them firing crazily through the waters of its famous Revson Fountain, before they scuttle down into the nearest subway. Well, not the nearest but the most photogenic – about 80 blocks south.",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "name": "John Wick: Chapter 2 | Film Locations",
+      "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+      "quote": "They end up in glossy white spaces of the grandly named World Trade Center Transportation Hub, 70 Vesey Street, replacing the old World Trade Center PATH station, which had only just opened when the film was shot.",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
