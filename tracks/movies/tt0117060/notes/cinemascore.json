@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "cinemascore",
+  "start_ms": 6251996,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "The pilot was killed, but no one on the train was hurt.",
+    "cue_start_ms": 6251996,
+    "near": [
+      {
+        "text": "and collided with a high-speed train on its way from London to Paris.",
+        "cue_start_ms": 6247408
+      },
+      {
+        "text": "Authorities have attributed the accident to instrument failure.",
+        "cue_start_ms": 6256000
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Audiences gave it a B+ CinemaScore.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Mission: Impossible (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392862150",
+      "quote": "Audiences polled by CinemaScore gave the film an average grade of \"B+\" on an A+ to F scale.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
