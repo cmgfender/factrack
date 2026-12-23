@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "yard",
+  "start_ms": 1475975,
+  "duration_ms": 12100,
+  "anchor": {
+    "text": "- Who saw me go outside? I'm just curious. - That's not the point, Bob.",
+    "cue_start_ms": 1475975,
+    "near": [
+      {
+        "text": "- I need some fresh air. I can't breathe. - Stay inside the fucking house.",
+        "cue_start_ms": 1472805
+      },
+      {
+        "text": "- It doesn't matter who saw you go out. - Did you see me?",
+        "cue_start_ms": 1478978
+      },
+      {
+        "text": "- No. - I did, okay? I saw you.",
+        "cue_start_ms": 1481397
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Going outside was less risky for some of the real houseguests. Mark Lijek remembers walking freely in the Sheardowns’ courtyard garden between books and games of Scrabble.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+      "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+      "quote": "\"However, it's not true we could never go outside. John Sheardown's house had an interior courtyard with a garden and we could walk there freely. \"But it is true we had little to do except read books and play Scrabble.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

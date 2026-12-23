@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "greeting",
+  "start_ms": 1264496,
+  "duration_ms": 9200,
+  "anchor": {
+    "text": "- Hi, doggy. - You're my favorite customer.",
+    "cue_start_ms": 1264496,
+    "near": [
+      {
+        "text": "Oh, hi, Johnny. I didn't know it was you.",
+        "cue_start_ms": 1255821
+      },
+      {
+        "text": "- Here you go. - That's me. How much is it?",
+        "cue_start_ms": 1258423
+      },
+      {
+        "text": "- It'll be $18. - Here you go. Keep the change.",
+        "cue_start_ms": 1261860
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The flower shop gives even the dog a Johnny greeting. Listen for how many conversations he opens with a variation of “Oh, hi!”",
+  "category": "quote",
+  "sources": [
+    {
+      "name": "Wikipedia • The Room",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392846877",
+      "quote": "Much of the dialogue is repetitive, especially Johnny's. His speech contains several catchphrases: he begins almost every conversation with \"Oh, hi!\" or \"Oh, hi [name of character]!\".",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • The Room",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392846877",
+      "quote": "To dismissively end conversations, many characters use the phrase \"Don't worry about it\", and almost every male character discusses Lisa's physical attractiveness (including an unnamed character whose only line is \"Lisa looks hot tonight\").",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

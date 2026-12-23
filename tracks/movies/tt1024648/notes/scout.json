@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "scout",
+  "start_ms": 4300671,
+  "duration_ms": 10400,
+  "anchor": {
+    "text": "He wants the photograph you took.",
+    "cue_start_ms": 4298753,
+    "near": [
+      {
+        "text": "He says he did not give you permission to take a photograph of his store.",
+        "cue_start_ms": 4303925
+      },
+      {
+        "text": "That's okay. You can tell him he can have it.",
+        "cue_start_ms": 4307345
+      },
+      {
+        "text": "Please, please, just take the photograph.",
+        "cue_start_ms": 4311307
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Mark Lijek remembers the exact opposite cover story for this location scout. The group would say the ambassador had warned them off the streets.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+      "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+      "quote": "There is a sequence in the film where the six go on a location scout in Tehran to create the impression they are movie people. According to Mark, the scene is total fiction. \"We could never have done that. Our story was to be that the Canadian ambassador had strongly advised us not to scout for locations because of instability on the streets.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

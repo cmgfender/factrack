@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "test",
+  "start_ms": 1750778,
+  "duration_ms": 9000,
+  "anchor": {
+    "text": "She was running a test dive down off Norfolk.",
+    "cue_start_ms": 1748778,
+    "near": [
+      {
+        "text": "You guys don't know? No. No.",
+        "cue_start_ms": 1743506
+      },
+      {
+        "text": "Shaft seal failed.",
+        "cue_start_ms": 1752849
+      },
+      {
+        "text": "She sunk to 400 feet.",
+        "cue_start_ms": 1755418
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Mazzola has the right submarine and the wrong disaster. S-26 sank in a collision with patrol craft PC-460 in January 1942.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • U-571 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385779168",
+      "quote": "Mazzola mentions that S-26 sank in a test dive. The real S-26 did not sink in a test dive, instead sinking in a collision with a patrol combatant, PC-460, in January 1942.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

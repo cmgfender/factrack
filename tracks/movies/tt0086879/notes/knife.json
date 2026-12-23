@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "knife",
+  "start_ms": 51830,
+  "duration_ms": 10400,
+  "anchor": {
+    "text": "I confess, I killed you!",
+    "cue_start_ms": 43830,
+    "near": [
+      {
+        "text": "Sì, I killed you, Mozart.",
+        "cue_start_ms": 47959
+      },
+      {
+        "text": "Forgive me, Mozart!",
+        "cue_start_ms": 59138
+      },
+      {
+        "text": "Signore Salieri, open the door, be good now!",
+        "cue_start_ms": 64059
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The opening draws on a rumor spread by Beethoven’s nephew Karl. Reports put a minor wound to Salieri’s neck after his admission to the hospital.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Amadeus: the fart jokes can't conceal how laughably wrong this is | Period and historical films | The Guardian",
+      "url": "https://www.theguardian.com/film/2009/oct/22/amadeus-reel-history",
+      "quote": "Salieri (F Murray Abraham) opens the film by cutting his own throat. This is based on a rumour spread by Ludwig van Beethoven's nephew, Karl, but there is no evidence for it – meaning Amadeus gets its first inaccuracy in before the opening credits. Salieri did reportedly sustain a minor knife wound to his neck after being committed to Vienna's general hospital on suffering a breakdown in 1823.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

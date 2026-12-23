@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "power",
+  "start_ms": 8274682,
+  "duration_ms": 11000,
+  "anchor": {
+    "text": "- We're goin' back and do it ourselves. - Just don't. Wait one minute.",
+    "cue_start_ms": 8276518,
+    "near": [
+      {
+        "text": "Something's not right. Too much time has gone by.",
+        "cue_start_ms": 8266758
+      },
+      {
+        "text": "Zero barrier's about to be breached. One minute.",
+        "cue_start_ms": 8271346
+      },
+      {
+        "text": "Harry, come on. Press that button.",
+        "cue_start_ms": 8273682
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Physicists ran the numbers for this rescue. They estimated the blast would need a billion times the energy of the largest nuclear explosion ever recorded.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Armageddon (1998 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+      "quote": "The infeasibility of the H-bomb approach was published by four physics postdocs in 2011 and then reported by The Daily Telegraph in 2012: A mathematical analysis of the situation found that for Willis's approach to be effective, he would need to be in possession of an H-bomb a billion times stronger than the Soviet Union's \"Big Ivan\", the biggest ever detonated on Earth.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Armageddon (1998 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+      "quote": "Using estimates of the asteroid's size, density, speed and distance from Earth based on information in the film, the postgraduate students from Leicester University found that to split the asteroid in two, with both pieces clearing Earth, would require 800 trillion terajoules of energy.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

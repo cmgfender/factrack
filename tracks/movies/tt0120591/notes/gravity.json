@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "gravity",
+  "start_ms": 2681427,
+  "duration_ms": 9500,
+  "anchor": {
+    "text": "First team that hits 800 feet wins.",
+    "cue_start_ms": 2677466,
+    "near": [
+      {
+        "text": "Now this rock is big, dense. It's got some gravity. You can walk around,",
+        "cue_start_ms": 2680427
+      },
+      {
+        "text": "but use your thrusters so you can work easier.",
+        "cue_start_ms": 2684306
+      },
+      {
+        "text": "Okay, Mr. Truman, let's say that we actually do land on this.",
+        "cue_start_ms": 2687184
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Roger Ebert took issue with this briefing. Even a rock the size of Texas would have a weak gravitational pull compared with Earth.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Armageddon movie review & film summary",
+      "url": "https://www.rogerebert.com/reviews/armageddon-1998",
+      "quote": "Texas is a big state, but as a celestial object, it wouldn’t be able to generate much gravity. Yet when the astronauts get to the asteroid, they walk around on it as if the gravity is the same as on Earth.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

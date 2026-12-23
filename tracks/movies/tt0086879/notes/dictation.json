@@ -1,0 +1,49 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "dictation",
+  "start_ms": 9609223,
+  "duration_ms": 9900,
+  "anchor": {
+    "text": "Trumpets in D, tonic and dominant, first and third beats.",
+    "cue_start_ms": 9607223,
+    "near": [
+      {
+        "text": "Trumpets and timpani. Trumpets in D. Listen.",
+        "cue_start_ms": 9600675
+      },
+      {
+        "text": "- I don't understand! - Listen!",
+        "cue_start_ms": 9604553
+      },
+      {
+        "text": "It goes with the harmony!",
+        "cue_start_ms": 9612688
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Salieri never helped write these notes. Mozart’s pupil Franz Süssmayr was with him on his last night and eventually finished the Requiem.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Amadeus: the fart jokes can't conceal how laughably wrong this is | Period and historical films | The Guardian",
+      "url": "https://www.theguardian.com/film/2009/oct/22/amadeus-reel-history",
+      "quote": "Salieri did not, as the film suggests, assist in writing it, though Franz Xaver Süssmayr did.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Amadeus: Strange but True | An Historian Goes to the Movies",
+      "url": "https://aelarsen.wordpress.com/2015/06/14/amadeus-strange-but-true/",
+      "quote": "So she passed the manuscript to Franz Süssmayr, who was Mozart’s pupil and assistant but whom Mozart had considerable disdain for. Süssmayr, however, had been with Mozart on his last night, and so might have had known something of Mozart’s intentions for the incomplete portions of the work",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Amadeus: Strange but True | An Historian Goes to the Movies",
+      "url": "https://aelarsen.wordpress.com/2015/06/14/amadeus-strange-but-true/",
+      "quote": "It was Süssmayr who completed the Requiem, although some scholars have detected the hand of other composers in sections of it.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

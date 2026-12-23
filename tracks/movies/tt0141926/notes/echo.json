@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "echo",
+  "start_ms": 4753143,
+  "duration_ms": 11300,
+  "anchor": {
+    "text": "There's no way we make it to Allied air cover creepin' along on one shaft.",
+    "cue_start_ms": 4743067,
+    "near": [
+      {
+        "text": "[Tank On Intercom] The German must have sabotaged it.",
+        "cue_start_ms": 4735693
+      },
+      {
+        "text": "[Sonar Screeches]",
+        "cue_start_ms": 4752143
+      },
+      {
+        "text": "[Screeches Continue At Intervals]",
+        "cue_start_ms": 4758849
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That sonar cue is for our ears. The German listening gear sounded more complex, while advanced British ASDIC used frequencies above the range of human hearing.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • U-571 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385779168",
+      "quote": "As in most films, the audible sonar \"ping\" is not accurate, and is introduced for the audience's benefit. The sound of WW2 German Gruppenhorchgerät system was more complex, whilst the more advanced ASDIC system used by the British Navy used frequencies outside the range of human hearing.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ireland",
+  "start_ms": 6400387,
+  "duration_ms": 8700,
+  "anchor": {
+    "text": "Let's abandon ship.",
+    "cue_start_ms": 6398387,
+    "near": [
+      {
+        "text": "[Submarine Rumbling]",
+        "cue_start_ms": 6379969
+      },
+      {
+        "text": "We can't keep her afloat much longer, sir.",
+        "cue_start_ms": 6386642
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Nobody captured the real U-571. An Australian flying boat called “D for Dog” sank it west of Ireland in January 1944.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • U-571 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385779168",
+      "quote": "The actual U-571, captained by Oberleutnant zur See Gustav Lüssow, was never involved in any such events, was not captured, and was in fact lost with all hands on 28 January 1944, west of Ireland. She was hit by depth charges, dropped from a Short Sunderland Mk III flying boat, EK577, callsign \"D for Dog\", belonging to No.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • U-571 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385779168",
+      "quote": "461 Squadron, Royal Australian Air Force (RAAF) and based at RAF Pembroke Dock in Wales.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "calendar",
+  "start_ms": 1476572,
+  "duration_ms": 10100,
+  "anchor": {
+    "text": "- A typewriter? - An Enigma code machine.",
+    "cue_start_ms": 1475572,
+    "near": [
+      {
+        "text": "On board that U-boat is this.",
+        "cue_start_ms": 1468765
+      },
+      {
+        "text": "It allows the German navy to communicate with its submarines in secret,",
+        "cue_start_ms": 1479242
+      },
+      {
+        "text": "and our inability to decipher their messages is costing us this war.",
+        "cue_start_ms": 1483079
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That typewriter would hardly have been a novelty back at headquarters. By the spring of 1942 the Allies already had several Enigma machines.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "U-571: You give historical films a bad name | Period and historical films | The Guardian",
+      "url": "https://www.theguardian.com/film/2009/feb/25/u-571-reel-history",
+      "quote": "It's spring 1942, and an American submarine is making its way through the Atlantic.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "U-571: You give historical films a bad name | Period and historical films | The Guardian",
+      "url": "https://www.theguardian.com/film/2009/feb/25/u-571-reel-history",
+      "quote": "Second, by 1942, allied intelligence already had several Enigma machines.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

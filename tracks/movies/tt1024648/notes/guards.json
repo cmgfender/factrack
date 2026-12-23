@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "guards",
+  "start_ms": 5509335,
+  "duration_ms": 10600,
+  "anchor": {
+    "text": "We're together, yes. The six of us, we're from Canada.",
+    "cue_start_ms": 5507335,
+    "near": [
+      {
+        "text": "Purser's telling Swissair they're not on the plane.",
+        "cue_start_ms": 5512549
+      },
+      {
+        "text": "They should have boarded already.",
+        "cue_start_ms": 5514801
+      },
+      {
+        "text": "Still no answer in L.A.",
+        "cue_start_ms": 5516469
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Mark Lijek says the immigration officers barely looked at them. The group had arrived deliberately early, when few Revolutionary Guards were around.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Argo (2012 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+      "quote": "The film portrays a tense situation when the crew tries to board the plane, and their identities are nearly discovered. No such confrontation with security officials took place at the departure gate.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+      "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+      "quote": "\"Fortunately for us, there were very few Revolutionary Guards about. It's why we turned up for a flight at 5.30 in the morning; even they weren't zealous enough to be there that early. \"The truth is the immigration officers barely looked at us and we were processed out in the regular way.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}
