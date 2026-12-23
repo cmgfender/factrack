@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "slow-gunfire",
+  "start_ms": 6316436,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- I lost them. They're inside the portal. - What about the grid?",
+    "cue_start_ms": 6316436,
+    "near": [
+      {
+        "text": "Call Neo now.",
+        "cue_start_ms": 6310639
+      },
+      {
+        "text": "Everything is operational. The emergency system is rerouting power.",
+        "cue_start_ms": 6323402
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "For slow-motion gunfire, sounds that would come after a shot come before it, to make time feel stretched.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Mix",
+      "url": "https://www.mixonline.com/sfp/matrix-reloaded-369031",
+      "quote": "because it’s in slowmotion, sounds that would normally come after the shot come before it.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
