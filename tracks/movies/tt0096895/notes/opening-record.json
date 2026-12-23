@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "opening-record",
+  "start_ms": 7330000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I thought champagne would be in order, ma'am.",
+    "cue_start_ms": 7286279,
+    "near": [
+      {
+        "text": "He gave us a signal.",
+        "cue_start_ms": 7248825
+      },
+      {
+        "text": "Hi, Alfred.",
+        "cue_start_ms": 7289365
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Batman opened to a record $40.49 million and was the fastest film to reach $100 million, in 11 days.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Batman (1989 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+      "quote": "$40.49 million in 2,194 theaters during its opening weekend. This broke the opening weekend records",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Batman (1989 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+      "quote": "became the fastest film to earn $100 million, reaching it in 11 days",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
