@@ -14,5 +14,28 @@
   "official": [
     "balcony",
     "tours"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 7808381,
+      "notes": {
+        "address": 7737851,
+        "arnold": 564115,
+        "balcony": 2535921,
+        "doctors": 5157729,
+        "format": 89621,
+        "meeting": 2964252,
+        "protest": 1194694,
+        "rewrite": 1884830,
+        "tours": 4126679
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1954833358,
+        "release": "The.Rock.1996.720p.BrRip.x264.YIFY.srt"
+      }
+    }
+  }
 }

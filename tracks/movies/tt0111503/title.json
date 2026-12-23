@@ -14,5 +14,25 @@
   "official": [
     "horse",
     "limo"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 8231433,
+      "notes": {
+        "ballroom": 8172661,
+        "estate": 513880,
+        "horse": 2371236,
+        "hotel": 2229764,
+        "limo": 7076481,
+        "rails": 6801710
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951883920,
+        "release": "True.Lies.1994.DTH.x264-CHD.srt"
+      }
+    }
+  }
 }

@@ -13,5 +13,28 @@
   "license": "CC-BY-SA-4.0",
   "official": [
     "runway"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 8242953,
+      "notes": {
+        "faces": 3187687,
+        "fleet": 5421628,
+        "runway": 5062439,
+        "traffic": 5179344
+      },
+      "quiet": [
+        [
+          7609653,
+          8202746
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951976247,
+        "release": "The.Matrix.Reloaded.2003.720p.HDDVD.DTS.x264-ESiR.ENG.srt"
+      }
+    }
+  }
 }
