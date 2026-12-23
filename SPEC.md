@@ -1227,8 +1227,23 @@ or TVDB number of at most 12 digits. Among several tags, the first of each kind 
 **Episodes.** A file is an episode when its name holds `S01E02` (also `s1e2`, `S01.E02`, `S01 E02`, `S01_E02`, `S01-E02`)
 or `1x02`, with no letter or digit just before, or its folder is a season folder (`Season 1`, `Series 1`, `Staffel 1`,
 `Saison 1`, `Temporada 1`, `S1` or `Specials`), or its `.nfo` says so. A file holding several episodes
-(`S04E01E02`) is matched to the first. An episode with no season or episode number (a date-based show) has no key:
-an app says it couldn't tell which episode it is, as for any title it can't match.
+(`S04E01E02`) is matched to the first.
+
+A file is also an episode, of a show that isn't numbered by season, when its name holds neither of those and holds:
+
+- **a date**, `2024-03-05`: a year from 1880 to 2099, a month from 01 to 12 and a day from 01 to 31, with the same
+  one of ` `, `.`, `_` or `-` between them, no letter or digit either side, and some text before it (in a season
+  folder, none is needed). The first such date counts. Its season and episode are null;
+- or **a number with no season**, `Show - 012`: the first place where ` - ` is followed by 2 to 4 digits and optionally `v` and a
+  digit, and then the end of the name, a `(` or `[`, or another ` - `. The number isn't a year from 1880 to 2099, no
+  year (as below) follows it, and there is text before it besides `[group]` tags at the start of the name. Because
+  sequels are numbered the same way (`Star Wars - 04 - A New Hope`), one more sign of a show is needed: the number
+  has 3 or more digits, the name starts with a `[group]` tag, the file is in a season folder, or the show's folder
+  has a `tvshow.nfo`. Its episode is that number and its season is null, whatever a season folder says: the number
+  may count from the show's first episode.
+
+An episode with no season or no episode number has no key: an app says it couldn't tell which episode it is, as for
+any title it can't match, and **MUST NOT** guess a season.
 
 **Title and year for a search.** In a name with no spaces, `.` and `_` count as spaces; otherwise only `_` does. Tags
 are removed first. The year is the last four-digit number from 1880 to 2099 that has no digit either side, isn't
@@ -1238,7 +1253,7 @@ the text before the first release word (`1080p`, `BluRay`, `WEBRip`, `x265`, `RE
 first the end, then the start, except a bracket that pairs with one left in the title: `The Office (US)`,
 `(500) Days of Summer` and `[REC]` keep theirs.
 A movie whose file name gives no year or no title uses its folder's name instead. An episode uses the text before
-`S01E02`, else the show's folder.
+`S01E02`, the date or the number (without `[group]` tags at its start, for a number), else the show's folder.
 
 The result is `{"kind", "key", "ids", "title", "year", "season", "episode", "by"}`, with `by` the step that gave the
 key: `tag`, `nfo`, or `name` when there is none yet.

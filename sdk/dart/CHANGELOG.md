@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Finding the title (SPEC Appendix D): a file named by date (`The Daily Show - 2024-03-05.mkv`) or by a number with
+  no season (`[Group] One Piece - 1071.mkv`) is now an episode of its show, with no key, where it was a film to search
+  for by the show's name. A bare number needs one more sign of a show (3 digits, a `[group]` tag, a season folder or
+  a `tvshow.nfo`), so numbered sequels stay films. 19 new cases in `identify.json`; one old case changes its title.
 - Fitting (SPEC 6.3, 6.4, 7): the fitter is now the one factrack-server has shipped since 0.4.13, so an app and a
   server place every note on the same millisecond. Subtitles in another language that keep the original cue times
   are fitted by those times (method `timing`, with `timing_matches` in the report); a line split over two or three
