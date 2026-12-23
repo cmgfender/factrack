@@ -1331,6 +1331,10 @@ const TAG = /[\[{](imdb|tmdb|tvdb)(?:id)?[-=](tt\d{7,9}|\d{1,12})[\]}]/gi;
 const BARE_IMDB = /(?<![a-z0-9])(tt\d{7,9})(?![a-z0-9])/i;
 const SXXEXX = /(?<![a-z0-9])s(\d{1,3})[ ._-]?e(\d{1,4})/i;
 const NXNN = /(?<![a-z0-9])(\d{1,2})x(\d{2,3})(?![a-z0-9])/i;
+const DATED = /(?<![a-z0-9])(?:18[89][0-9]|19[0-9][0-9]|20[0-9][0-9])([ ._-])(?:0[1-9]|1[0-2])\1(?:0[1-9]|[12][0-9]|3[01])(?![a-z0-9])/gi;
+const NUMBERED = /[ ]-[ ]([0-9]{2,4})(?:v[0-9])?(?=$| *[\[(]| +- )/i;
+const YEAR_ONLY = /^(?:18[89][0-9]|19[0-9][0-9]|20[0-9][0-9])$/;
+const GROUP = /^(?:\s*\[[^\]]*\])+/;
 const SEASON_DIR = /^(?:(?:season|series|staffel|saison|temporada)[ ._-]*\d{1,4}|specials|s\d{1,3})$/i;
 const YEAR = /(?<![0-9])(18[89][0-9]|19[0-9][0-9]|20[0-9][0-9])(?![0-9]|x[0-9])/gi;
 const RELEASE = /(?<![a-z0-9])(2160p|1080p|1080i|720p|576p|480p|4k|uhd|bluray|blu-ray|bdrip|brrip|bdremux|web-dl|webdl|webrip|hdtv|dvdrip|dvd|remux|x264|x265|h264|h265|h\.264|h\.265|hevc|avc|hdr|hdr10|dv|proper|repack|extended|unrated|imax)(?![a-z0-9])/i;
@@ -1402,8 +1406,8 @@ export function identify(path, { nfo = null, showNfo = null } = {}) {
   const parts = (path || "").split(/[\\/]/).filter(Boolean);
   const stem = (parts.length ? parts[parts.length - 1] : "").replace(EXT, "");
   const folders = parts.slice(0, -1).reverse();
-  const m = SXXEXX.exec(stem) || NXNN.exec(stem);
-  let season = null, episode = null;
+  let m = SXXEXX.exec(stem) || NXNN.exec(stem);
+  let season = null, episode = null, numbered = false;
   const epNfo = !!nfo && EPISODE_NFO.test(nfo);
   if (m) { season = Number(m[1]); episode = Number(m[2]); }
   else if (epNfo) {
@@ -1411,6 +1415,20 @@ export function identify(path, { nfo = null, showNfo = null } = {}) {
     season = s ? Number(s[1]) : null; episode = e ? Number(e[1]) : null;
   }
   const inSeason = folders.length > 0 && SEASON_DIR.test(tidy(folders[0]));
+  if (!m) { // a show named by date, or by a number with no season: an episode, though which one isn't known
+    for (const d of stem.matchAll(DATED)) {
+      if (inSeason || tidy(cleanName(stem.slice(0, d.index)))) { m = d; break; }
+    }
+    if (!m) {
+      const n = NUMBERED.exec(stem);
+      if (n && !YEAR_ONLY.test(n[1]) && ![...stem.slice(n.index + n[0].length).matchAll(YEAR)].length
+          && tidy(cleanName(stem.slice(0, n.index).replace(GROUP, "")))
+          && (n[1].length > 2 || inSeason || showNfo || GROUP.test(stem))) {
+        m = n; numbered = true;
+        if (season === null && episode === null) episode = Number(n[1]);
+      }
+    }
+  }
   const kind = m || inSeason || epNfo ? "episode" : "movie";
   let ids = {}, by = "name", title, year, key;
   if (kind === "movie") {
@@ -1426,7 +1444,7 @@ export function identify(path, { nfo = null, showNfo = null } = {}) {
     const showDir = inSeason && folders.length > 1 ? folders[1] : folders.length && !inSeason ? folders[0] : "";
     for (const text of folders.slice(0, 2)) { ids = tagIds(text); if (hasKeys(ids)) break; }
     if (hasKeys(ids)) by = "tag"; else { ids = nfoIds(showNfo); by = hasKeys(ids) ? "nfo" : "name"; }
-    const before = m ? tidy(cleanName(stem.slice(0, m.index))) : "";
+    const before = m ? tidy(cleanName(numbered ? stem.slice(0, m.index).replace(GROUP, "") : stem.slice(0, m.index))) : "";
     [title, year] = before ? titleYear(before) : ["", null];
     if (!title && showDir) [title, year] = titleYear(showDir);
     const show = ids.imdb || (ids.tmdb ? `tmdb-${ids.tmdb}` : null) || (ids.tvdb ? `tvdb-${ids.tvdb}` : null);

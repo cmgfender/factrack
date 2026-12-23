@@ -1844,6 +1844,12 @@ final _tag = RegExp(r'[\[{](imdb|tmdb|tvdb)(?:id)?[-=](tt\d{7,9}|\d{1,12})[\]}]'
 final _bareImdb = RegExp(r'(?<![a-z0-9])(tt\d{7,9})(?![a-z0-9])', caseSensitive: false);
 final _sxxexx = RegExp(r'(?<![a-z0-9])s(\d{1,3})[ ._-]?e(\d{1,4})', caseSensitive: false);
 final _nxnn = RegExp(r'(?<![a-z0-9])(\d{1,2})x(\d{2,3})(?![a-z0-9])', caseSensitive: false);
+final _dated = RegExp(
+    r'(?<![a-z0-9])(?:18[89][0-9]|19[0-9][0-9]|20[0-9][0-9])([ ._-])(?:0[1-9]|1[0-2])\1(?:0[1-9]|[12][0-9]|3[01])(?![a-z0-9])',
+    caseSensitive: false);
+final _numbered = RegExp(r' - ([0-9]{2,4})(?:v[0-9])?(?=$| *[\[(]| +- )', caseSensitive: false);
+final _yearOnly = RegExp(r'^(?:18[89][0-9]|19[0-9][0-9]|20[0-9][0-9])$');
+final _group = RegExp(r'^(?:\s*\[[^\]]*\])+');
 final _seasonDir =
     RegExp(r'^(?:(?:season|series|staffel|saison|temporada)[ ._-]*\d{1,4}|specials|s\d{1,3})$', caseSensitive: false);
 final _year = RegExp(r'(?<![0-9])(18[89][0-9]|19[0-9][0-9]|20[0-9][0-9])(?![0-9]|x[0-9])', caseSensitive: false);
@@ -1949,8 +1955,9 @@ Map<String, dynamic> identify(String path, {String? nfo, String? showNfo}) {
   final parts = path.split(RegExp(r'[\\/]')).where((p) => p.isNotEmpty).toList();
   final stem = (parts.isEmpty ? '' : parts.last).replaceAll(_ext, '');
   final folders = parts.isEmpty ? <String>[] : parts.sublist(0, parts.length - 1).reversed.toList();
-  final m = _sxxexx.firstMatch(stem) ?? _nxnn.firstMatch(stem);
+  RegExpMatch? m = _sxxexx.firstMatch(stem) ?? _nxnn.firstMatch(stem);
   int? season, episode;
+  var numbered = false;
   final epNfo = nfo != null && _episodeNfo.hasMatch(nfo);
   if (m != null) {
     season = int.parse(m.group(1)!);
@@ -1961,6 +1968,27 @@ Map<String, dynamic> identify(String path, {String? nfo, String? showNfo}) {
     episode = e == null ? null : int.parse(e.group(1)!);
   }
   final inSeason = folders.isNotEmpty && _seasonDir.hasMatch(_tidy(folders[0]));
+  if (m == null) {
+    // a show named by date, or by a number with no season: an episode, though which one isn't known
+    for (final d in _dated.allMatches(stem)) {
+      if (inSeason || _tidy(_cleanName(stem.substring(0, d.start))).isNotEmpty) {
+        m = d;
+        break;
+      }
+    }
+    if (m == null) {
+      final n = _numbered.firstMatch(stem);
+      if (n != null &&
+          !_yearOnly.hasMatch(n.group(1)!) &&
+          !_year.hasMatch(stem.substring(n.end)) &&
+          _tidy(_cleanName(stem.substring(0, n.start).replaceFirst(_group, ''))).isNotEmpty &&
+          (n.group(1)!.length > 2 || inSeason || (showNfo != null && showNfo.isNotEmpty) || _group.hasMatch(stem))) {
+        m = n;
+        numbered = true;
+        if (season == null && episode == null) episode = int.parse(n.group(1)!);
+      }
+    }
+  }
   final kind = m != null || inSeason || epNfo ? 'episode' : 'movie';
   var ids = <String, dynamic>{};
   var by = 'name';
@@ -1996,7 +2024,9 @@ Map<String, dynamic> identify(String path, {String? nfo, String? showNfo}) {
       ids = _nfoIds(showNfo);
       by = ids.isNotEmpty ? 'nfo' : 'name';
     }
-    final before = m != null ? _tidy(_cleanName(stem.substring(0, m.start))) : '';
+    final before = m != null
+        ? _tidy(_cleanName(numbered ? stem.substring(0, m.start).replaceFirst(_group, '') : stem.substring(0, m.start)))
+        : '';
     (title, year) = before.isNotEmpty ? _titleYear(before) : ('', null);
     if (title.isEmpty && showDir.isNotEmpty) (title, year) = _titleYear(showDir);
     final show = ids['imdb'] as String? ??
