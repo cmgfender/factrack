@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "lets-play",
+  "start_ms": 141004,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "That line is not in the script. Why did you add it?",
+    "cue_start_ms": 141004,
+    "near": [
+      {
+        "text": "- Help me... - What are you doing? Daniel...",
+        "cue_start_ms": 138201
+      },
+      {
+        "text": "- I wanted to comment on the situation. - What situation?",
+        "cue_start_ms": 144007
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Fitting line. Williams told his director he'd give \"three or four scripted takes, and then let's play\".",
+  "category": "production",
+  "sources": [
+    {
+      "name": "People via Yahoo",
+      "url": "https://ca.news.yahoo.com/mrs-doubtfire-director-says-filled-162610040.html",
+      "quote": "I'll give you three or four scripted takes, and then let's play",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
