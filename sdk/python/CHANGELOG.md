@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.2
 
 - Finding the title (SPEC Appendix D): a file named by date (`The Daily Show - 2024-03-05.mkv`) or by a number with
   no season (`[Group] One Piece - 1071.mkv`) is now an episode of its show, with no key, where it was a film to search
