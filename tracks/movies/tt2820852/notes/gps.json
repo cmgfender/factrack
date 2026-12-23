@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "gps",
+  "start_ms": 2679440,
+  "duration_ms": 9200,
+  "anchor": {
+    "text": "The chute is guided by GPS!",
+    "cue_start_ms": 2677440,
+    "near": [
+      {
+        "text": "we holding it down from up here!",
+        "cue_start_ms": 2674560
+      },
+      {
+        "text": "You're running out of time!",
+        "cue_start_ms": 2676000
+      },
+      {
+        "text": "You don't have to do anything!",
+        "cue_start_ms": 2680080
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The GPS line checks out. The cars left the planes at 12,000 feet with GPS-equipped parachutes that opened at about 5,000 feet.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia • Furious 7",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389940612",
+      "quote": "There were two airplanes, flying at a height of 12,000 feet, each dropping two cars apiece. BRS parachutes enabled with GPS were secured to each of the cars before dropping off the C-130 plane. At about 5,000 feet, the parachutes deployed.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

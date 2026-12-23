@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "city",
+  "start_ms": 6800460,
+  "duration_ms": 10400,
+  "anchor": {
+    "text": "Merry Christmas!",
+    "cue_start_ms": 6802962,
+    "near": [
+      {
+        "text": "(thumping and fluttering)",
+        "cue_start_ms": 6796456
+      },
+      {
+        "text": "(clattering slows)",
+        "cue_start_ms": 6797957
+      },
+      {
+        "text": "How is it that we're always talking on Christmas, Carl?",
+        "cue_start_ms": 6804464
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Right country, wrong city and year. The movie has Frank caught in Montrichard in 1967. His arrest in France was in Montpellier in September 1969.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Catch Me If You Can",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+      "quote": "In 1967, Carl tracks Frank down in his mother's hometown of Montrichard, France, and convinces him to surrender to the French police.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Frank Abagnale",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390447086",
+      "quote": "Two weeks after a Louisiana bench warrant was issued, Abagnale was arrested in Montpellier, France, in September 1969, after stealing an automobile and defrauding two families in Klippan, Sweden.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

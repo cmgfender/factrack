@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "payroll",
+  "start_ms": 5293452,
+  "duration_ms": 9600,
+  "anchor": {
+    "text": "How did you cheat on the bar exam in Louisiana?",
+    "cue_start_ms": 5291452,
+    "near": [
+      {
+        "text": "Hey, Frank...",
+        "cue_start_ms": 5287949
+      },
+      {
+        "text": "Someone else took the test for you, didn't they?",
+        "cue_start_ms": 5296457
+      },
+      {
+        "text": "It's a simple question.",
+        "cue_start_ms": 5303965
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Louisiana checked the bar exam records for Frank’s name and his aliases. No sign of him there, or on the attorney general’s payroll.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Frank Abagnale",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390447086",
+      "quote": "No record has been found of Abagnale ever being a member of the Louisiana Bar. In 1978, the Louisiana State Bar Association reviewed all bar exam records and concluded Abagnale had never taken the exam under his name or any alias; the state attorney general's office examined payroll records for the period Abagnale claimed to have worked there and found no trace of him.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

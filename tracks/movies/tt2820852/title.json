@@ -1,0 +1,39 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Furious 7",
+  "ids": {
+    "imdb": "tt2820852"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7882410,
+    "release": "Furious.Seven.2015.EXTENDED.720p.BluRay.x264-SPARKS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 7882410,
+      "notes": {
+        "bus": 3214240,
+        "damage": 3526480,
+        "doubles": 6548960,
+        "family": 7764160,
+        "gps": 2679440,
+        "landing": 2782000,
+        "lykan": 4477240,
+        "rehearsals": 2589720,
+        "rooftop": 7110680,
+        "towers": 4842800,
+        "twins": 537400
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1954825006,
+        "release": "Furious.Seven.2015.EXTENDED.720p.BluRay.x264-SPARKS.srt"
+      }
+    }
+  }
+}
