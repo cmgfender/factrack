@@ -1,0 +1,42 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Misery",
+  "ids": {
+    "imdb": "tt0100157"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6410653,
+    "release": "Misery.1990.1080p.BluRay.x264-CiNEFiLE.ENG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 6410653,
+      "notes": {
+        "barn": 6166869,
+        "binding": 2551797,
+        "cars": 2108773,
+        "fan": 426050,
+        "fire": 5985812,
+        "hammer": 4963042,
+        "law": 5639384,
+        "napkin": 129711,
+        "trapped": 296545
+      },
+      "quiet": [
+        [
+          2963335,
+          3289912
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952180319,
+        "release": "Misery.1990.1080p.BluRay.x264-CiNEFiLE.ENG.srt"
+      }
+    }
+  }
+}

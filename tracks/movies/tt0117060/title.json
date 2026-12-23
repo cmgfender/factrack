@@ -14,5 +14,22 @@
   "official": [
     "wind",
     "change"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 6350936,
+      "notes": {
+        "change": 4111771,
+        "route": 5559018,
+        "wind": 6005240
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952864876,
+        "release": "Mission Impossible 1 1996.eng.srt"
+      }
+    }
+  }
 }

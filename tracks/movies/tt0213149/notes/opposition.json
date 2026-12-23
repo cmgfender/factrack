@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "opposition",
+  "start_ms": 7799009,
+  "duration_ms": 8600,
+  "anchor": {
+    "text": "We'd have to get them within a few hundred miles of Japan.",
+    "cue_start_ms": 7798009,
+    "near": [
+      {
+        "text": "Navy's planes are small.",
+        "cue_start_ms": 7794589
+      },
+      {
+        "text": "They carry light loads and have a short range.",
+        "cue_start_ms": 7796048
+      },
+      {
+        "text": "we'll have no shield against invasion.",
+        "cue_start_ms": 7804509
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The scene reverses the positions of Admiral Nimitz and General Marshall. Both men actually supported striking Japan.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Pearl Harbor (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392650672",
+      "quote": "The scene following the attack on Pearl Harbor, where President Roosevelt demands an immediate retaliatory strike on the soil of Japan, did not happen as portrayed in the film. Admiral Chester Nimitz and General George Marshall are seen denying the possibility of an aerial attack on Japan, but in real life they actually advocated such a strike.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

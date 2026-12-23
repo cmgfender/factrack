@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "case",
+  "start_ms": 6297280,
+  "duration_ms": 8600,
+  "anchor": {
+    "text": "where they've just begun hearing a divorce action.",
+    "cue_start_ms": 6291080,
+    "near": [
+      {
+        "text": "I want you to go next door to Judge Hoffman's Court,",
+        "cue_start_ms": 6288200
+      },
+      {
+        "text": "I want you to bring that jury in here and take this jury to his court.",
+        "cue_start_ms": 6294280
+      },
+      {
+        "text": "- Are those instructions clear? - Yes, sir, they're clear.",
+        "cue_start_ms": 6301040
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The tax trial gives Ness credit for a case built by a separate federal team. His brewery raids served as diversions.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+      "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+      "quote": "What brought Capone down in the end was not any of his more dramatic crimes, but income tax evasion. The film acknowledges this by putting a geeky looking accountant on Ness's team and giving him a great big gun. Funnily enough, this is not entirely the way it worked. Ness had nothing to do with the federal tax investigation: his raids on breweries were intended as diversions.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • The Untouchables (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+      "quote": "In reality, Ness' unit had very little to do with Capone's final tax evasion conviction, which was orchestrated by U.S. Attorney George E. Q. Johnson and IRS Agent Frank J. Wilson, who inspired the character of Oscar Wallace (Charles Martin Smith) but was never part of the Untouchables.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "venom",
+  "start_ms": 6039659,
+  "duration_ms": 11100,
+  "anchor": {
+    "text": "Venom's my weakness.",
+    "cue_start_ms": 6039659,
+    "near": [
+      {
+        "text": "Game over.",
+        "cue_start_ms": 6020765
+      },
+      {
+        "text": "I don't think so.",
+        "cue_start_ms": 6033069
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "There are more than a thousand black mambas in that den. To stop the writhing bodies tangling up the animation, the artists broke them into smaller groups.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Jumanji: A Whole New Game - fxguide",
+      "url": "https://www.fxguide.com/fxfeatured/jumanji-a-whole-new-game/",
+      "quote": "The most significant challenge was how to rig and animate a den of more than one thousand Black Mambas. Winter comments “we knew we couldn’t keyframe animate that many snakes, and our crowd tools weren’t created for the unique challenges of dealing with entangled creatures with a snake’s anatomy.”  The team’s solution was to divide the den into smaller groups.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Jumanji: A Whole New Game - fxguide",
+      "url": "https://www.fxguide.com/fxfeatured/jumanji-a-whole-new-game/",
+      "quote": "MPC’s animators were then able to use keyframe animation to create the complex motion and interaction of the snakes within each pod, which was then fed into a crowd system to add variation and higher level swarm behavior.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

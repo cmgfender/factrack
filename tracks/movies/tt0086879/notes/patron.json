@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "patron",
+  "start_ms": 7390978,
+  "duration_ms": 8700,
+  "anchor": {
+    "text": "A man who deserved a Requiem Mass and never got one.",
+    "cue_start_ms": 7387978,
+    "near": [
+      {
+        "text": "What dead?",
+        "cue_start_ms": 7383307
+      },
+      {
+        "text": "Who is dead?",
+        "cue_start_ms": 7385684
+      },
+      {
+        "text": "- Who are you? - I am only a messenger.",
+        "cue_start_ms": 7392858
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The secret commission was real. The patron behind the Requiem was Count Franz von Walsegg, who was mourning his wife.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Amadeus (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+      "quote": "Mozart was indeed commissioned to compose a Requiem Mass by an anonymous benefactor. In reality, the patron turned out to be Count Franz von Walsegg, who was grieving after the death of his wife.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Amadeus: the fart jokes can't conceal how laughably wrong this is | Period and historical films | The Guardian",
+      "url": "https://www.theguardian.com/film/2009/oct/22/amadeus-reel-history",
+      "quote": "He doesn't, but he does try to freak Mozart out by dressing up as his dead father and commissioning the Requiem. The Requiem was really commissioned by Count Walsegg-Stuppach, who did try to keep it a secret, though Mozart almost certainly knew his identity.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

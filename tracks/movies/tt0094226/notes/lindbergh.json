@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "lindbergh",
+  "start_ms": 3909360,
+  "duration_ms": 9400,
+  "anchor": {
+    "text": "Take a day off. Get out of the city for a while.",
+    "cue_start_ms": 3917360,
+    "near": [
+      {
+        "text": "Sometimes it's better not to get involved.",
+        "cue_start_ms": 3911440
+      },
+      {
+        "text": "You know what I mean?",
+        "cue_start_ms": 3921080
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The investigator behind Wallace lived through the Capone case. Frank Wilson went on to help investigate the Lindbergh kidnapping.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • The Untouchables (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+      "quote": "The character of the IRS agent Oscar Wallace was partially based on Frank J. Wilson, the IRS criminal investigator who spent years keeping tabs on Capone's financial dealings before laying charges. Unlike Wallace, Wilson was not killed during the investigation, and was later involved in the Lindbergh kidnapping case.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ocean",
+  "start_ms": 4011468,
+  "duration_ms": 9600,
+  "anchor": {
+    "text": "[Tyler] Shit! That's a Nazi destroyer.",
+    "cue_start_ms": 4010468,
+    "near": [
+      {
+        "text": "Mr. Tyler, I see a mast on the horizon!",
+        "cue_start_ms": 4003328
+      },
+      {
+        "text": "That plane must have been runnin' a recon screen for it.",
+        "cue_start_ms": 4013605
+      },
+      {
+        "text": "Clear the bridge! Chief, secure the diesel and dive the ship!",
+        "cue_start_ms": 4017642
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "A German destroyer this far out in the Atlantic would have been an unusual sight. They generally stayed close to the European coast.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • U-571 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385779168",
+      "quote": "The Kriegsmarine destroyers rarely ventured out into the open Atlantic Ocean, but usually stayed in European coastal waters.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

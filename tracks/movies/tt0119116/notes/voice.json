@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "voice",
+  "start_ms": 5256700,
+  "duration_ms": 8700,
+  "anchor": {
+    "text": "Show time.",
+    "cue_start_ms": 5244700,
+    "near": [
+      {
+        "text": "Commercial! Commercial!",
+        "cue_start_ms": 5223900
+      },
+      {
+        "text": "Break for 30 seconds.",
+        "cue_start_ms": 5226500
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The diva splits the job. You’re watching French actress Maïwenn and hearing Albanian soprano Inva Mula sing Donizetti.",
+  "category": "cast",
+  "sources": [
+    {
+      "name": "Wikipedia • The Fifth Element",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391056409",
+      "quote": "The Diva Dance opera performance used music from Gaetano Donizetti's Lucia di Lammermoor: \"Il dolce suono\", the mad scene of Act III, Scene 2.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • The Fifth Element",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391056409",
+      "quote": "It was sung by Albanian soprano Inva Mula. The role of Plavalaguna was played by French actress Maïwenn Le Besco.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "reid",
+  "start_ms": 4413115,
+  "duration_ms": 9400,
+  "anchor": {
+    "text": "Get out of this car. You're fired.",
+    "cue_start_ms": 4412115,
+    "near": [
+      {
+        "text": "- Get out. Out now! - What the hell?",
+        "cue_start_ms": 4410479
+      },
+      {
+        "text": "What're you talking about, fired?",
+        "cue_start_ms": 4413517
+      },
+      {
+        "text": "I said get out.",
+        "cue_start_ms": 4414584
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real John Reid had a much calmer exit. He and Queen agreed to part company in 1978, without a blowup over Freddie going solo.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Bohemian Rhapsody (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390417884",
+      "quote": "Reid was not fired as Queen's manager after an argument with Mercury over his solo career as portrayed in the film. The band and Reid parted amicably in 1978 by mutual agreement and for different reasons.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

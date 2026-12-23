@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "wobble",
+  "start_ms": 120000,
+  "duration_ms": 8900,
+  "anchor": {
+    "text": "Traffic has been halted as police search for survivors.",
+    "cue_start_ms": 180894,
+    "near": [
+      {
+        "text": "The police are continuing with the investigation...",
+        "cue_start_ms": 175785
+      },
+      {
+        "text": "... into the cause of the Millennium Bridge disaster.",
+        "cue_start_ms": 178704
+      },
+      {
+        "text": "The surrounding area remains closed.",
+        "cue_start_ms": 184751
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "It didn’t take Death Eaters to make the Millennium Bridge wobble. Pedestrians got it swaying on opening day in June 2000.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Harry Potter And The Half-Blood Prince | Film Locations",
+      "url": "https://www.movie-locations.com/movies/h/Harry-Potter-6.php",
+      "quote": "Bent on attacking the capital, the Death Eaters destroy the Millennium Bridge, the Thames crossing which links the City to Tate Modern and Shakespeare’s Globe on the South Bank.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Millennium Bridge, London",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1375207606",
+      "quote": "Construction began in 1998, and it initially opened on 10 June 2000. Londoners nicknamed it the \"Wobbly Bridge\" and even the \"Wibbly Wobbly\" after pedestrians experienced an alarming swaying motion on its opening day.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

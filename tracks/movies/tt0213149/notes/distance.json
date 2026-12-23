@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "distance",
+  "start_ms": 9113900,
+  "duration_ms": 9400,
+  "anchor": {
+    "text": "- Jesus! - What do you want to do?",
+    "cue_start_ms": 9114530,
+    "near": [
+      {
+        "text": "Japs one mile away. They reported our position.",
+        "cue_start_ms": 9106650
+      },
+      {
+        "text": "Supposed to launch 400 miles away. How far are we?",
+        "cue_start_ms": 9109900
+      },
+      {
+        "text": "624 miles.",
+        "cue_start_ms": 9112900
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The lookout has too much company. A single Japanese patrol boat forced the real raid to start early, roughly 650 miles offshore.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Pearl Harbor (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392650672",
+      "quote": "In the film, Jimmy Doolittle and the rest of the Doolittle raiders had to launch from USS Hornet 624 miles off the Japanese coast and after being spotted by a few Japanese patrol boats. In actuality, the Doolittle raiders had to launch 650 miles off the Japanese coast and after being spotted by only one Japanese patrol boat.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

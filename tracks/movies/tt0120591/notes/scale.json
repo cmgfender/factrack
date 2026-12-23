@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "scale",
+  "start_ms": 662451,
+  "duration_ms": 9100,
+  "anchor": {
+    "text": "- It's the size of Texas, Mr. President. - Y-Yes, sir.",
+    "cue_start_ms": 660451,
+    "near": [
+      {
+        "text": "How big are we talking?",
+        "cue_start_ms": 655905
+      },
+      {
+        "text": "Sir, our best estimate is 97.6 billion...",
+        "cue_start_ms": 658407
+      },
+      {
+        "text": "Dan, we didn't see this thing coming?",
+        "cue_start_ms": 663537
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Compare Texas with 1999 JM8, among the largest known potentially hazardous asteroids. It measures about 7 kilometers across.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Armageddon (1998 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+      "quote": "Additionally, the largest known potentially hazardous asteroid (PHA) is (53319) 1999 JM8, which is only 7 kilometres (4.3 mi) in diameter, while the asteroid in the movie is described as being \"the size of Texas\".",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

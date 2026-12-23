@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "rooftop",
+  "start_ms": 6059880,
+  "duration_ms": 8800,
+  "anchor": {
+    "text": "Don't just stand there! Harass me!",
+    "cue_start_ms": 6059880,
+    "near": [
+      {
+        "text": "What are you waitin' for?",
+        "cue_start_ms": 6056680
+      },
+      {
+        "text": "Don't push me.",
+        "cue_start_ms": 6066600
+      },
+      {
+        "text": "- They're gonna burn you, buddy. - Yeah?",
+        "cue_start_ms": 6071520
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The chase is fiction. Neither the shootout in the courthouse nor the pursuit onto the roof was part of the Capone trial.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+      "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+      "quote": "Even in the completely inaccurate pivotal courtroom scene, in which Ness is shown spearheading the case against Capone, the director inserts a completely inaccurate rooftop chase.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • The Untouchables (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+      "quote": "The raid at the Canada–United States border never happened, and neither did the courthouse or railway station shootouts.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

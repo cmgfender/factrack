@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "backup",
+  "start_ms": 1245021,
+  "duration_ms": 10500,
+  "anchor": {
+    "text": "Jack Swigert has been out of the loop for weeks.",
+    "cue_start_ms": 1244021,
+    "near": [
+      {
+        "text": "That's a lousy time for a fever.",
+        "cue_start_ms": 1242019
+      },
+      {
+        "text": "He's fully qualified to fly this mission.",
+        "cue_start_ms": 1246857
+      },
+      {
+        "text": "He's a fine pilot, but when was the last time he was in a simulator?",
+        "cue_start_ms": 1249126
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Backup lunar module pilot Charlie Duke disputed the idea of an unprepared Swigert. As a test pilot, Swigert had helped develop the command module.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Apollo 13 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+      "quote": "Charles Duke, says the film portrayed Swigert as unprepared for the flight but that it was untrue, and that Swigert was very familiar with the Command Module, as he had been involved with its development during his time as an engineering test pilot at North American Aviation, prior to becoming an astronaut.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

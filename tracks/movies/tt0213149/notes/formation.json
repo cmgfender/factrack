@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "formation",
+  "start_ms": 9423180,
+  "duration_ms": 10400,
+  "anchor": {
+    "text": "Approaching targets for bombing raid!",
+    "cue_start_ms": 9435180,
+    "near": [
+      {
+        "text": "Get ready, suckers!",
+        "cue_start_ms": 9425630
+      },
+      {
+        "text": "Open bomb bay doors.",
+        "cue_start_ms": 9436890
+      },
+      {
+        "text": "Ripley, you gota target in sight?",
+        "cue_start_ms": 9439770
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That tidy bomber formation never flew over Japan. Getting the planes off the deck took an hour, and the crews made their own way to the targets.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Pearl Harbor (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392650672",
+      "quote": "The film shows all the bombers arriving in formation over Japan, omitting the fact that at least one bomber jettisoned its bombs over the ocean due to mechanical problems and thus did not participate in the raid. It actually took one hour to launch the 16 planes, each setting out on its own course, and at no time did the planes fly together.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

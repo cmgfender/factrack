@@ -14,5 +14,26 @@
   "official": [
     "piano",
     "trunk"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 5758362,
+      "notes": {
+        "dental": 1586865,
+        "piano": 3756956,
+        "producer": 121851,
+        "rewrite": 1690781,
+        "trunk": 3302305,
+        "vows": 2226111,
+        "zap": 2996204
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952175741,
+        "release": "The Hangover [2009] DDC XVID - STG.srt"
+      }
+    }
+  }
 }

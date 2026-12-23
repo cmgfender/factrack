@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "tubes",
+  "start_ms": 3200894,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "All right, belay that. Wentz, stay where you are!",
+    "cue_start_ms": 3203665,
+    "near": [
+      {
+        "text": "We got four fish. Tubes are flooded, but I can't open the doors until I'm equalized.",
+        "cue_start_ms": 3194088
+      },
+      {
+        "text": "Enemy submarine close aboard. Torpedo in the water. Torpedo in the water!",
+        "cue_start_ms": 3199894
+      },
+      {
+        "text": "Hirsch, hotfoot it to the torpedo room!",
+        "cue_start_ms": 3205867
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Where did that torpedo come from? Germany’s Type XIV supply subs, nicknamed milk cows, carried antiaircraft guns but had no torpedo tubes.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • U-571 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385779168",
+      "quote": "German Type XIV supply U-boats or Milchkühe (\"milk cows\") did not have torpedo tubes or deck guns, being armed only with anti-aircraft guns for defense, and therefore could not have attacked other vessels.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "U-571: You give historical films a bad name | Period and historical films | The Guardian",
+      "url": "https://www.theguardian.com/film/2009/feb/25/u-571-reel-history",
+      "quote": "Posing as a German supply crew, the American sailors plan to board the U-571 and steal its Enigma.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

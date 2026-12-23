@@ -15,5 +15,29 @@
     "class",
     "comet",
     "redub"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 8037969,
+      "notes": {
+        "backup": 1245021,
+        "blame": 5202859,
+        "call": 7757696,
+        "class": 1953305,
+        "comet": 2456568,
+        "houston": 3055920,
+        "options": 4623161,
+        "redub": 2719317,
+        "shepard": 619478,
+        "valves": 3415959
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 105103,
+        "release": "apollo_13_eng.srt"
+      }
+    }
+  }
 }

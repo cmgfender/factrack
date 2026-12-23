@@ -13,5 +13,27 @@
   "license": "CC-BY-SA-4.0",
   "official": [
     "letters"
-  ]
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 7277300,
+      "notes": {
+        "corner": 1961200,
+        "dress": 1642000,
+        "inspection": 4914800,
+        "letters": 2464700,
+        "replica": 5166900,
+        "rhod": 4278300,
+        "skyline": 1226200,
+        "voice": 5256700
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951963277,
+        "release": "The.Fifth.Element.1997.REMASTERED.EDiTiON.1080p.BluRay.x264-WPi.srt"
+      }
+    }
+  }
 }

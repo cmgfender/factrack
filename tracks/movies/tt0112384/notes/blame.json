@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "blame",
+  "start_ms": 5202859,
+  "duration_ms": 9300,
+  "anchor": {
+    "text": "They asked me to stir the tanks, and l stirred the tanks!",
+    "cue_start_ms": 5202859,
+    "near": [
+      {
+        "text": "-Don't tell me how to fly the damn C.M.! -You don't know, do you?",
+        "cue_start_ms": 5199288
+      },
+      {
+        "text": "They brought me in to do a job!",
+        "cue_start_ms": 5201357
+      },
+      {
+        "text": "- Stop kicking yourself in the ass. - This is not my fault!",
+        "cue_start_ms": 5205394
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Fred Haise said he and Swigert never had this argument. Neither could have predicted what a routine stir of the tanks would do.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Apollo 13 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+      "quote": "The film depicts Swigert and Haise arguing about who was at fault. In the television show The Real Story: Apollo 13, broadcast on the Smithsonian Channel, Haise states that no such argument took place and that there was no way anyone could have foreseen that stirring the tank would cause problems.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

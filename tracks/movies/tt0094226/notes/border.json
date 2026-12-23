@@ -1,0 +1,49 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "border",
+  "start_ms": 3075000,
+  "duration_ms": 9900,
+  "anchor": {
+    "text": "What the hell! You got to die of somethin'.",
+    "cue_start_ms": 3068000,
+    "near": [
+      {
+        "text": "Malone, you and I will take the men...",
+        "cue_start_ms": 3054560
+      },
+      {
+        "text": "Get over here! Leave the stuff in the cars!",
+        "cue_start_ms": 3060320
+      },
+      {
+        "text": "Move, move!",
+        "cue_start_ms": 3077000
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The river and the bridge are real, but the raid is fiction. The Untouchables never mounted this horseback ambush at the Canadian border.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • The Untouchables (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+      "quote": "Wunderwald suggested the Hardy Bridge, which crosses the Missouri River near the small town of Cascade, southwest of Great Falls.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • The Untouchables (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+      "quote": "The raid at the Canada–United States border never happened, and neither did the courthouse or railway station shootouts.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+      "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+      "quote": "The parasol scene is partially based on one Ness raid but is an entirely fact-free zone, as are the later sequences showing a horseback raid in Montana and a shootout at a station.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

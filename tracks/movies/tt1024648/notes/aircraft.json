@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "aircraft",
+  "start_ms": 6027926,
+  "duration_ms": 9400,
+  "anchor": {
+    "text": "Ladies and gentlemen, from the flight deck, we are number two for takeoff.",
+    "cue_start_ms": 6014926,
+    "near": [
+      {
+        "text": "Swissair 363, clearance for taxi?",
+        "cue_start_ms": 5998910
+      },
+      {
+        "text": "Swissair 363, you are number two for departure.",
+        "cue_start_ms": 6004081
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That Swissair 747-300 wouldn’t enter service until 1983. The real escape plane was a DC-8 with a remarkably fitting name, Aargau.",
+  "category": "anachronism",
+  "sources": [
+    {
+      "name": "Wikipedia • Argo (2012 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+      "quote": "The Swissair flight that took Mendez and the hostage group out of Tehran is shown operated with a Boeing 747 -300, a type which entered service in 1983, and is painted in a livery that Swissair introduced in 1980. In real life, the group departed Iran on a Swissair Douglas DC-8 coincidentally named \"Aargau\".",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

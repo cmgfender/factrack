@@ -1,0 +1,52 @@
+{
+  "format": "factrack-title/0.2",
+  "title": "Apocalypto",
+  "ids": {
+    "imdb": "tt0472043"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7744500,
+    "release": "Apocalypto.2006.Bluray.1080p.DTS.PROPER.x264-CtrlHD.ENG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 7744500,
+      "notes": {
+        "beginning": 7730890,
+        "elite": 4563050,
+        "fall": 6538330,
+        "mural": 4147130,
+        "pyramid": 3982370,
+        "tapir": 277640,
+        "targets": 5098920
+      },
+      "quiet": [
+        [
+          4108390,
+          4409200
+        ],
+        [
+          5370790,
+          5720880
+        ],
+        [
+          6889000,
+          7218540
+        ],
+        [
+          7326810,
+          7713670
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952181006,
+        "release": "Apocalypto.2006.Bluray.1080p.DTS.PROPER.x264-CtrlHD.ENG.srt"
+      }
+    }
+  }
+}
