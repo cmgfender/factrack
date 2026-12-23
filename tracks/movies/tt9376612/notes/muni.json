@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "muni",
+  "start_ms": 1232482,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "What signal?",
+    "cue_start_ms": 1232482,
+    "near": [
+      {
+        "text": "On my signal, make a hard right.",
+        "cue_start_ms": 1230272
+      },
+      {
+        "text": "Everybody to the front now!",
+        "cue_start_ms": 1262971
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "It's meant to be a San Francisco Muni bus, but Muni didn't want its name on a bus that crashes.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia • Shang-Chi and the Legend of the Ten Rings",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389986928",
+      "quote": "The bus is meant to be a Muni bus but different branding was used due to that company not wanting to be associated with a crashing bus.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

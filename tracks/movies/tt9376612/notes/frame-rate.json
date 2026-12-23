@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "frame-rate",
+  "start_ms": 1169878,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Go, you freak!",
+    "cue_start_ms": 1169878,
+    "near": [
+      {
+        "text": "Every time I've tried to drive a bus, I get yelled at.",
+        "cue_start_ms": 1147523
+      },
+      {
+        "text": "Open the door, please!",
+        "cue_start_ms": 1223390
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Filmed at 48 frames per second, then converted to 24; the slow-motion moments ran at 250 on a Phantom camera.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia • Shang-Chi and the Legend of the Ten Rings",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389986928",
+      "quote": "The entire sequence was shot in 48 fps to help with tracking and making adjustments, and was then converted back to 24 fps.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Shang-Chi and the Legend of the Ten Rings",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389986928",
+      "quote": "The shots in slow-motion were shot at 250 fps using a Phantom Camera.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
