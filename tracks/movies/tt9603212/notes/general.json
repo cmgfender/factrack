@@ -1,27 +1,31 @@
 {
   "format": "factrack-note/0.2",
   "id": "general",
-  "start_ms": 8630820,
-  "duration_ms": 8700,
+  "start_ms": 8648270,
+  "duration_ms": 10000,
   "anchor": {
-    "text": "You're gonna have to jump. What, jump?",
-    "cue_start_ms": 8668820,
+    "text": "-You're gonna have to jump. -What, jump?",
+    "cue_start_ms": 8686270,
     "near": [
       {
+        "text": "Grace!",
+        "cue_start_ms": 8638931
+      },
+      {
         "text": "Just jump! Go, go, go!",
-        "cue_start_ms": 8671289
+        "cue_start_ms": 8688605
       }
     ]
   },
   "lang": "en",
   "text": "That train wreck has a silent ancestor. The bridge disaster was conceived as a nod to the climax of The General, released in 1926.",
-  "category": "reference",
+  "category": "production",
   "sources": [
     {
       "name": "Wikipedia: Mission: Impossible – Dead Reckoning Part One",
       "url": "https://en.wikipedia.org/w/index.php?oldid=1389833307",
       "quote": "On April 20, 2021, filming commenced in the small village of Levisham, North Yorkshire, at North Yorkshire Moors Railway, for a sequence set in the Alps in Austria with a train going 60 miles (97 km) an hour toward a bridge being blown up, as a reference to the climactic train wreck scene in the silent film The General (1926).",
-      "retrieved": "2026-12-21"
+      "retrieved": "2026-12-23"
     }
   ],
   "origin": "ai",

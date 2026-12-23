@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "quarry",
+  "start_ms": 8231022,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Mr. Kittridge?",
+    "cue_start_ms": 8231022,
+    "near": [
+      {
+        "text": "There was a man.",
+        "cue_start_ms": 8136178
+      },
+      {
+        "text": "Sir, what are you doing here?",
+        "cue_start_ms": 8237696
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The crash was filmed in a disused quarry in the Peak District, with track and part of a bridge built over the cliff edge.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Mission: Impossible – Dead Reckoning Part One",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389833307",
+      "quote": "on a constructed set in a disused quarry in the Peak District National Park in Stoney Middleton, England, with a railway line and part of a bridge over the cliff edge.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
