@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sherway",
+  "start_ms": 2976950,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Ma'am, do you have this in the next size up?",
+    "cue_start_ms": 2976950,
+    "near": [
+      {
+        "text": "Yeah, everyone in Africa can read Swedish.",
+        "cue_start_ms": 2973750
+      },
+      {
+        "text": "Sorry. We only carry sizes 1, 3 and 5.",
+        "cue_start_ms": 2979220
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The mall is Sherway Gardens, in Toronto.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Mean Girls",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392608983",
+      "quote": "Landmarks include the University of Toronto's Convocation Hall and Sherway Gardens, Toronto.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
