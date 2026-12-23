@@ -1,23 +1,19 @@
 {
   "format": "factrack-note/0.2",
   "id": "parley",
-  "start_ms": 4554829,
-  "duration_ms": 12000,
+  "start_ms": 4578615,
+  "duration_ms": 10000,
   "anchor": {
     "text": "Ruff, Tuff! Watch your backs!",
-    "cue_start_ms": 4553829,
+    "cue_start_ms": 4577615,
     "near": [
       {
+        "text": "No, me!",
+        "cue_start_ms": 4569107
+      },
+      {
         "text": "Move, Fishlegs!",
-        "cue_start_ms": 4556232
-      },
-      {
-        "text": "Look at us! We're on a dragon. We're on dragons! All of us!",
-        "cue_start_ms": 4558567
-      },
-      {
-        "text": "Up! Let's move it!",
-        "cue_start_ms": 4564106
+        "cue_start_ms": 4580034
       }
     ]
   },
@@ -39,5 +35,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }
