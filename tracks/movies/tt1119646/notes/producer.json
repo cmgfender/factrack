@@ -1,23 +1,19 @@
 {
   "format": "factrack-note/0.2",
   "id": "producer",
-  "start_ms": 121851,
-  "duration_ms": 10600,
+  "start_ms": 123546,
+  "duration_ms": 10000,
   "anchor": {
-    "text": "What?/ We can't find Doug.",
-    "cue_start_ms": 122345,
+    "text": "- What? - We can't find Doug.",
+    "cue_start_ms": 124040,
     "near": [
       {
-        "text": "Things got out of control and, uh...",
-        "cue_start_ms": 116018
+        "text": "...and we lost Doug.",
+        "cue_start_ms": 122372
       },
       {
-        "text": "We lost Doug.",
-        "cue_start_ms": 120851
-      },
-      {
-        "text": "What are you saying, Phil? We're getting married in 5 hours.",
-        "cue_start_ms": 125384
+        "text": "What are you saying, Phil? We're getting married in five hours.",
+        "cue_start_ms": 126960
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }
