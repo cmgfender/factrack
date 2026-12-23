@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "shepard",
+  "start_ms": 619478,
+  "duration_ms": 10600,
+  "anchor": {
+    "text": "Al Shepard's ear infection has flared up...",
+    "cue_start_ms": 618478,
+    "near": [
+      {
+        "text": "Maybe, say... the moon.",
+        "cue_start_ms": 612872
+      },
+      {
+        "text": "and we've all been bumped up to the prime crew of Apollo 13.",
+        "cue_start_ms": 621514
+      },
+      {
+        "text": "Straight to the head of the line and the Fra Mauro highlands.",
+        "cue_start_ms": 625785
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Shepard’s “ear infection” was actually Ménière’s disease, already treated surgically. NASA wanted to give him more time to train for a lunar flight.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Apollo 13 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+      "quote": "In the film, Lovell tells his wife he was given command of Apollo 13 instead of 14 because the original commander, Alan Shepard's, \"ear infection is flaring up again\"; in fact, Shepard had no \"ear infection\", but had been grounded since 1963 by Ménière's disease.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Apollo 13 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+      "quote": "This was surgically corrected four years later, and he was returned to flight duty in May 1969, but Manned Spacecraft Center management felt he needed more training time for a lunar mission.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

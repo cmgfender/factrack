@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "valves",
+  "start_ms": 3415959,
+  "duration_ms": 9900,
+  "anchor": {
+    "text": "Shutting down the fuel cells? Did l hear you right?",
+    "cue_start_ms": 3415959,
+    "near": [
+      {
+        "text": "Closing down the react valves for fuel cells shut down?",
+        "cue_start_ms": 3411789
+      },
+      {
+        "text": "Yeah, they heard me right.",
+        "cue_start_ms": 3419730
+      },
+      {
+        "text": "Tell them we think that's the only way they can stop the leak.",
+        "cue_start_ms": 3422633
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Houston never had to give this order. Haise found the fuel cells had already died when damage to the oxygen system cut off their supply.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Apollo 13 (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+      "quote": "The film depicts Sy Liebergot suggesting that the oxygen leak was in one or two of Odyssey's fuel cells, and the order to shut them down passed up to the crew, forcing abortion of the lunar landing mission. In reality, Mission Control did not order the shutdown; Haise found the cells were already dead, because of starvation due to the damage to the oxygen system.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false
+}

@@ -1,0 +1,44 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "hike",
+  "start_ms": 10406980,
+  "duration_ms": 11000,
+  "anchor": {
+    "text": "♪ Climb every mountain ♪",
+    "cue_start_ms": 10406980,
+    "near": [
+      {
+        "text": "♪ Every day of your life ♪",
+        "cue_start_ms": 10396219
+      },
+      {
+        "text": "♪ For as long as you live ♪",
+        "cue_start_ms": 10399598
+      },
+      {
+        "text": "♪ Ford every stream ♪",
+        "cue_start_ms": 10412027
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The mountains give away the direction of this hike. These slopes are near Berchtesgaden in Germany, with Switzerland over two hundred miles from Salzburg.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • The Sound of Music (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+      "quote": "In the film, the von Trapp family hikes over the Alps from Austria to Switzerland to escape the Nazis, which would not have been possible; Salzburg is over two hundred miles from Switzerland.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • The Sound of Music (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+      "quote": "The von Trapp villa, however, was only a few kilometers from the Austria–Germany border, and the final scene shows the family hiking on the Obersalzberg near the German town of Berchtesgaden, within sight of Adolf Hitler's Kehlsteinhaus Eagle's Nest retreat.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": false,
+  "spoiler": true
+}
