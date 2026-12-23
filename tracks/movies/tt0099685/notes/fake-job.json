@@ -2,15 +2,11 @@
   "format": "factrack-note/0.2",
   "id": "fake-job",
   "start_ms": 5280825,
-  "duration_ms": 9700,
+  "duration_ms": 10000,
   "anchor": {
     "text": "You know you're out early because I got you a job.",
     "cue_start_ms": 5280825,
     "near": [
-      {
-        "text": "who was sneaking behind his back, selling junk.",
-        "cue_start_ms": 5275945
-      },
       {
         "text": "I don't need that. That won't happen to me, understand?",
         "cue_start_ms": 5278197
@@ -18,10 +14,6 @@
       {
         "text": "I don't need this heat, you understand that?",
         "cue_start_ms": 5283119
-      },
-      {
-        "text": "You see anybody fucking around with this shit you're gonna tell me, right?",
-        "cue_start_ms": 5285288
       }
     ]
   },
@@ -30,10 +22,10 @@
   "category": "history",
   "sources": [
     {
-      "name": "Wikipedia: Paul Vario",
+      "name": "Wikipedia • Paul Vario",
       "url": "https://en.wikipedia.org/w/index.php?oldid=1382515363",
       "quote": "Now a government witness, Hill testified that Vario had arranged a fictitious restaurant job for Hill so that Hill could be released from federal prison.",
-      "retrieved": "2026-12-05"
+      "retrieved": "2026-12-23"
     }
   ],
   "origin": "ai",
