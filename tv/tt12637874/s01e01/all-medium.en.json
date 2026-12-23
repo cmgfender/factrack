@@ -1,0 +1,397 @@
+{
+  "format": "factrack/0.2",
+  "title": "Fallout: The End",
+  "ids": {
+    "imdb": "tt12637874"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 4440000,
+    "release": "Fallout.2024.S01E01.The.End.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "orange-sky",
+      "start_ms": 24000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...negotiations were scheduled to continue today",
+        "cue_start_ms": 56125,
+        "near": [
+          {
+            "text": "as the White House had no comment about the President's whereabouts.",
+            "cue_start_ms": 58833
+          }
+        ]
+      },
+      "text": "The opening song is Nat King Cole's Orange Colored Sky, cut with Stan Kenton's orchestra in 1950. It spent 13 weeks on the Billboard chart and peaked at number 11.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Orange Colored Sky",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390616568",
+          "quote": "The best-known version of the song was recorded by Nat King Cole (with Stan Kenton's orchestra) on August 16, 1950",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Orange Colored Sky",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390616568",
+          "quote": "It first reached the Billboard Best Seller chart on September 22, 1950, and lasted 13 weeks on the chart, peaking at number 11.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dryburgh",
+      "start_ms": 373000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No room. Back off.",
+        "cue_start_ms": 373000,
+        "near": [
+          {
+            "text": "Let us in with you.",
+            "cue_start_ms": 371666
+          }
+        ]
+      },
+      "text": "The episode was shot by Stuart Dryburgh, Oscar-nominated for photographing The Piano.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The End (Fallout)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1371744197",
+          "quote": "Cinematography byStuart Dryburgh",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Stuart Dryburgh",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388623000",
+          "quote": "He was nominated for the Academy Award for Best Cinematography for his work on the 1993 romance film, The Piano",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vault-tec-122",
+      "start_ms": 682250,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, I'd never stepped foot outside Vault 31.",
+        "cue_start_ms": 682250,
+        "near": [
+          {
+            "text": "When did it go away?",
+            "cue_start_ms": 685458
+          }
+        ]
+      },
+      "text": "In Fallout lore Vault-Tec built 122 Vaults. Only 17 were control Vaults that worked as advertised; most hid experiments on their residents.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Vault-Tec",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388073947",
+          "quote": "In total, Vault-Tec created 122 vaults, 17 of which were \"control vaults,\" or vaults not made for human experimenting purposes and transparently operated as advertised.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Vault-Tec",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388073947",
+          "quote": "Within most of these Overseer-governed vaults, Vault-Tec carried out human experiments on its residents without their consent or knowledge",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "year-2296",
+      "start_ms": 1007916,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "After 200 years...",
+        "cue_start_ms": 1007916,
+        "near": [
+          {
+            "text": "...we don't know much about what's up there.",
+            "cue_start_ms": 1010708
+          }
+        ]
+      },
+      "text": "It is now 2296, 219 years after the bombs. That's further into the future than any Fallout game has gone.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Fallout (American TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390976847",
+          "quote": "219 years later in 2296, a young woman, Lucy, leaves her home in Vault 33",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Fallout (American TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390976847",
+          "quote": "The series' 2296 setting is the furthest in the future that the Fallout franchise has occurred.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eat-the-frog",
+      "start_ms": 1410291,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...this was the best day of my life.",
+        "cue_start_ms": 1410291,
+        "near": [
+          {
+            "text": "Just so you know...",
+            "cue_start_ms": 1406875
+          }
+        ]
+      },
+      "text": "This was one of Purnell's first days on set. Nolan filmed the whole sequence in one day; she called it a chance to \"eat the frog and get it out of the way.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TV Guide",
+          "url": "https://www.tvguide.com/news/fallout-boss-and-cast-break-down-episode-1-wedding-day/",
+          "quote": "It was also one of the first days of shooting for Purnell.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TV Guide",
+          "url": "https://www.tvguide.com/news/fallout-boss-and-cast-break-down-episode-1-wedding-day/",
+          "quote": "[Nolan] does this thing where he likes to throw you in the deep end, and we [filmed] it all in one day",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TV Guide",
+          "url": "https://www.tvguide.com/news/fallout-boss-and-cast-break-down-episode-1-wedding-day/",
+          "quote": "But how great to just eat the frog and get it out of the way?",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shovel",
+      "start_ms": 1870916,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Everyone knows who I am.",
+        "cue_start_ms": 1870916,
+        "near": [
+          {
+            "text": "I think I know who you are.",
+            "cue_start_ms": 1868916
+          },
+          {
+            "text": "But do they know who they are?",
+            "cue_start_ms": 1876666
+          }
+        ]
+      },
+      "text": "MacLachlan loved Hank's part of the fight: he got to swing a shovel \"in the most unusual way,\" and drown a man in a barrel of pickles.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TV Guide",
+          "url": "https://www.tvguide.com/news/fallout-boss-and-cast-break-down-episode-1-wedding-day/",
+          "quote": "I had a lot of fun with my little sequence because I got to wield a shovel in the most unusual way.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TV Guide",
+          "url": "https://www.tvguide.com/news/fallout-boss-and-cast-break-down-episode-1-wedding-day/",
+          "quote": "And there was also a barrel full of pickles that was part of the story that I got a good kick out of.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shippey",
+      "start_ms": 2206666,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What kind of model is that? It's the T-60.",
+        "cue_start_ms": 2206666,
+        "near": [
+          {
+            "text": "Imagine getting to put on one of those every day.",
+            "cue_start_ms": 2209791
+          }
+        ]
+      },
+      "text": "That power armor is a practical costume worn by stuntman Adam Shippey. Nolan says 99% of what you see is really Adam, and he keeps one in his garage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/fallout-tv-show-interview-todd-howard-batman/",
+          "quote": "the Brotherhood's Power Armour was a practical costume, worn by stunt performer Adam Shippey",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/fallout-tv-show-interview-todd-howard-batman/",
+          "quote": "99% of what you're seeing is Adam walking around in that suit",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/fallout-tv-show-interview-todd-howard-batman/",
+          "quote": "who currently has a suit of Power Armour sitting in his garage",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "uggams",
+      "start_ms": 2588875,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well said, Betty.",
+        "cue_start_ms": 2588875,
+        "near": [
+          {
+            "text": "That means not opening any of our doors.",
+            "cue_start_ms": 2586000
+          },
+          {
+            "text": "Yes, thank you, Betty.",
+            "cue_start_ms": 2590041
+          }
+        ]
+      },
+      "text": "Betty is Leslie Uggams: Tony winner for Hallelujah, Baby!, Kizzy in Roots and Blind Al in the Deadpool films.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Leslie Uggams",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390454596",
+          "quote": "for her role in the Broadway musical Hallelujah, Baby!, winning a Theatre World Award in 1967 and the Tony Award for Best Actress in a Musical in 1968",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Leslie Uggams",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390454596",
+          "quote": "Uggams gained wider recognition for portraying Kizzy Reynolds in the television miniseries Roots (1977)",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Leslie Uggams",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390454596",
+          "quote": "Later in her career, Uggams received renewed notice with appearances as Blind Al in the superhero films Deadpool (2016), Deadpool 2 (2018), and Deadpool & Wolverine (2024).",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "namibia",
+      "start_ms": 2930000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Okey dokey.",
+        "cue_start_ms": 2986583,
+        "near": []
+      },
+      "text": "Wasteland scenes were filmed in Namibia: at Kolmanskop, a diamond-rush ghost town, and on the Skeleton Coast, where desert sands meet the sea.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Fallout (American TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390976847",
+          "quote": "Wasteland scenes were additionally filmed in Kolmanskop, a former mining operation-turned-ghost town, as well as on Namibia's infamous Skeleton Coast.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Fallout (American TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390976847",
+          "quote": "The desolate location is where desert sands meet the sea",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Kolmanskop",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390057300",
+          "quote": "Realizing the area was rich in diamonds, German miners settled",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rapaport",
+      "start_ms": 3265791,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Then you will be Knight Titus'",
+        "cue_start_ms": 3265791,
+        "near": []
+      },
+      "text": "Knight Titus is played by Michael Rapaport.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Fallout (American TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390976847",
+          "quote": "Michael Rapaport as Knight Titus, whom Maximus initially serves and later impersonates",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prosthetic",
+      "start_ms": 3700000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Whoa, whoa.",
+        "cue_start_ms": 3664125,
+        "near": []
+      },
+      "text": "The Ghoul's face took an hour and 45 minutes of prosthetics every morning. Goggins wanted audiences drawn to it, not repulsed, even to find him sexy.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/fallout-tv-show-interview-todd-howard-batman/",
+          "quote": "Goggins spent an hour and 45 minutes having a deceptively thin prosthetic headpiece applied every morning",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/fallout-tv-show-interview-todd-howard-batman/",
+          "quote": "we wanted the audience to not be repulsed by the visual of The Ghoul; but, rather, to lean into it",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

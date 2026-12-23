@@ -1,0 +1,734 @@
+{
+  "format": "factrack/0.2",
+  "title": "Interstellar",
+  "ids": {
+    "imdb": "tt0816692"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9822529,
+    "release": "Interstellar.2014.720p.BluRay.x264.YIFY-en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "real-corn",
+      "start_ms": 293610,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "He should've planted corn like the rest of us.",
+        "cue_start_ms": 293610,
+        "near": [
+          {
+            "text": "MAN: They're saying it's the last harvest for okra.",
+            "cue_start_ms": 287237
+          },
+          {
+            "text": "Now, be nice to that Miss Hanley. She's single.",
+            "cue_start_ms": 296505
+          },
+          {
+            "text": "What's that supposed to mean?",
+            "cue_start_ms": 299382
+          },
+          {
+            "text": "Repopulating the earth. Start pulling your weight, young man.",
+            "cue_start_ms": 301051
+          }
+        ]
+      },
+      "text": "The corn is real: production designer Nathan Crowley planted 500 acres of it in Alberta, later destroyed in the dust storm scenes.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Interstellar (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+          "quote": "For a cornfield scene, production designer Nathan Crowley planted 500 acres (200 ha) of corn that would be destroyed in an apocalyptic dust storm scene",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Interstellar (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+          "quote": "It began on August 6, 2013, in the province of Alberta, Canada.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "man-of-steel-farm",
+      "start_ms": 812562,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Coop, those combines you rebuilt went haywire.",
+        "cue_start_ms": 812562,
+        "near": [
+          {
+            "text": "- What? - MAN [OVER RADIO]: Cooper.",
+            "cue_start_ms": 808141
+          },
+          {
+            "text": "This is Cooper. Go.",
+            "cue_start_ms": 811227
+          },
+          {
+            "text": "Just reset the controllers.",
+            "cue_start_ms": 815565
+          },
+          {
+            "text": "I did that. Now you should come take a look.",
+            "cue_start_ms": 818067
+          }
+        ]
+      },
+      "text": "The Midwest farm setting was inspired by Clark Kent's upbringing in Man of Steel.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Interstellar (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+          "quote": "Clark Kent's upbringing in Man of Steel (2013) was the inspiration for the farm setting in the Midwest.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tars-design",
+      "start_ms": 1488570,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "- MAN'S VOICE: Don't be afraid. - Aah!",
+        "cue_start_ms": 1488570,
+        "near": [
+          {
+            "text": "COOPER: Don't shoot! I'm not armed. My daughter's in the car.",
+            "cue_start_ms": 1479937
+          },
+          {
+            "text": "MAN'S VOICE: How did you find this place?",
+            "cue_start_ms": 1503544
+          },
+          {
+            "text": "You had the coordinates for this facility marked on your map. Where did you get them?",
+            "cue_start_ms": 1507965
+          }
+        ]
+      },
+      "text": "Nolan didn't want humanlike robots. TARS is a 1.5 m block built on a math-based design of segments that can unfold like fingers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Interstellar (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+          "quote": "Nolan wanted to avoid making the robots anthropomorphic and chose a 1.5 m (4.9 ft) quadrilateral design.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Interstellar (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+          "quote": "So you can unfold a finger, essentially, but it's all proportional.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "contact-wormhole",
+      "start_ms": 1919000,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "- Is that a Wormhole? - It appeared 48 years ago.",
+        "cue_start_ms": 1919000,
+        "near": [
+          {
+            "text": "Out near Saturn...",
+            "cue_start_ms": 1912619
+          },
+          {
+            "text": "a disturbance of space-time.",
+            "cue_start_ms": 1914788
+          },
+          {
+            "text": "- And it leads where? - Another galaxy.",
+            "cue_start_ms": 1922587
+          },
+          {
+            "text": "A wormhole's not a naturally occurring phenomenon.",
+            "cue_start_ms": 1928427
+          }
+        ]
+      },
+      "text": "Thorne had already given wormholes to fiction: in 1983 he suggested one to Carl Sagan for the story that became Contact.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wired: Wrinkles in Spacetime: The Warped Astrophysics of Interstellar (2014)",
+          "url": "https://www.wired.com/2014/10/astrophysics-interstellar-black-hole/",
+          "quote": "Back in 1983, when Sagan needed a plausible solution to this problem for the story that would become the movie Contact, Thorne suggested the wormhole",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "zimmer-fable",
+      "start_ms": 2387802,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "we're gonna compare.",
+        "cue_start_ms": 2387802,
+        "near": [
+          {
+            "text": "near a black hole...",
+            "cue_start_ms": 2376165
+          },
+          {
+            "text": "time's gonna change for me. It's gonna run more slowly.",
+            "cue_start_ms": 2378751
+          },
+          {
+            "text": "- MURPH: Time will run differently for us? - Yeah.",
+            "cue_start_ms": 2389387
+          },
+          {
+            "text": "By the time I get back, we might even be the same age, you and me.",
+            "cue_start_ms": 2393099
+          }
+        ]
+      },
+      "text": "Zimmer got no script. Nolan gave him one page about a father leaving his child, with two lines of dialogue: 'I'll come back' and 'When?'",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Interstellar (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1371007119",
+          "quote": "Without revealing the plot of Interstellar, Nolan wrote a short story for Zimmer about a father leaving a child to complete an important job. The story contained two sentences of dialogue: \"I'll come back,\" and \"When?\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dylan-thomas",
+      "start_ms": 2984031,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "Old age should burn and rave at close of day",
+        "cue_start_ms": 2984031,
+        "near": [
+          {
+            "text": "A little older, a little wiser, but happy to see you.",
+            "cue_start_ms": 2973554
+          },
+          {
+            "text": "Though wise men at their end Know dark is right",
+            "cue_start_ms": 2995284
+          },
+          {
+            "text": "Because their words had forked No lightning they",
+            "cue_start_ms": 2999413
+          }
+        ]
+      },
+      "text": "Brand is quoting Welsh poet Dylan Thomas, a villanelle written in 1947. It recurs throughout the film.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Do not go gentle into that good night",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389243426",
+          "quote": "\"Do not go gentle into that good night\" is a poem in the form of a villanelle by Welsh poet Dylan Thomas (1914–1953), and is one of his best-known works. Though first published in the journal Botteghe Oscure in 1951, Thomas wrote the poem in 1947",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spherical-wormhole",
+      "start_ms": 3507170,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "So a Wormhole bends space like this, so you can take a shortcut through...",
+        "cue_start_ms": 3507170,
+        "near": [
+          {
+            "text": "So they say you want to go from here to there.",
+            "cue_start_ms": 3500288
+          },
+          {
+            "text": "- But it's too far, right? - Mm-hm.",
+            "cue_start_ms": 3504459
+          },
+          {
+            "text": "a higher dimension.",
+            "cue_start_ms": 3512300
+          },
+          {
+            "text": "Okay, so...",
+            "cue_start_ms": 3514052
+          }
+        ]
+      },
+      "text": "Rendered straight from physics equations, the wormhole came out as a sphere, 'like a crystal ball reflecting the universe', not a flat hole.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wired: Wrinkles in Spacetime: The Warped Astrophysics of Interstellar (2014)",
+          "url": "https://www.wired.com/2014/10/astrophysics-interstellar-black-hole/",
+          "quote": "Franklin's team wrote new rendering software based on these equations and spun up a wormhole. The result was extraordinary. It was like a crystal ball reflecting the universe, a spherical hole in spacetime.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-doppler",
+      "start_ms": 3947694,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "A literal heart of darkness.",
+        "cue_start_ms": 3947694,
+        "near": [
+          {
+            "text": "- You don't say much, do you? - TARS talks plenty for both of us.",
+            "cue_start_ms": 3928466
+          },
+          {
+            "text": "- Romilly, are you reading these forces? - ROMILLY: It's unbelievable.",
+            "cue_start_ms": 3941521
+          },
+          {
+            "text": "If we could just see the collapsed star inside...",
+            "cue_start_ms": 3953992
+          },
+          {
+            "text": "the singularity, yeah, we'd solve gravity.",
+            "cue_start_ms": 3956870
+          }
+        ]
+      },
+      "text": "A deliberate inaccuracy: a real disk would be blue and bright on one side, red and dim on the other. The filmmakers left the Doppler shift out as too confusing.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Air & Space/Smithsonian: Interstellar's Scientific Fact-Checker (2014)",
+          "url": "https://www.smithsonianmag.com/air-space-magazine/can-wormholes-180953314/",
+          "quote": "If you do it fully right, including the Doppler shifts, due to the motion of the accretion disk towards you on one side and away from you on the other, the side where the gas is moving towards you gets shifted to the blue in color and becomes far more intense in brightness.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Air & Space/Smithsonian: Interstellar's Scientific Fact-Checker (2014)",
+          "url": "https://www.smithsonianmag.com/air-space-magazine/can-wormholes-180953314/",
+          "quote": "So the bottom line was, leave out the Doppler shift so this accretion disk can be understandable",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thorne-rules",
+      "start_ms": 4511966,
+      "duration_ms": 11700,
+      "anchor": {
+        "text": "it can't run backwards. It just can't.",
+        "cue_start_ms": 4511966,
+        "near": [
+          {
+            "text": "Don't shake your head at me.",
+            "cue_start_ms": 4504583
+          },
+          {
+            "text": "Time is relative, okay?",
+            "cue_start_ms": 4506252
+          },
+          {
+            "text": "It can stretch and it can squeeze, but...",
+            "cue_start_ms": 4508421
+          },
+          {
+            "text": "The only thing that can move across dimensions, like time, is gravity.",
+            "cue_start_ms": 4514343
+          }
+        ]
+      },
+      "text": "Thorne set two rules: nothing could break established physics, and every wild idea had to come from science. He once spent two weeks talking Nolan out of faster-than-light travel.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Interstellar (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+          "quote": "First, that nothing would violate established physical laws. Second, that all the wild speculations ... would spring from science and not from the fertile mind of a screenwriter.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Interstellar (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+          "quote": "At one point, Thorne spent two weeks arguing Nolan out of having a character traveling faster than light before Nolan finally gave up.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brand-wrong-science",
+      "start_ms": 5191770,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "But when you're orbiting a black hole not enough can happen.",
+        "cue_start_ms": 5191770,
+        "near": [
+          {
+            "text": "Murphy's Law. Whatever can happen will happen.",
+            "cue_start_ms": 5186056
+          },
+          {
+            "text": "Accident is the first building block of evolution.",
+            "cue_start_ms": 5189267
+          },
+          {
+            "text": "It sucks in asteroids and comets, other events which would otherwise reach you.",
+            "cue_start_ms": 5194773
+          },
+          {
+            "text": "We need to go further afield.",
+            "cue_start_ms": 5199444
+          }
+        ]
+      },
+      "text": "Thorne says the science in this argument is wrong. Nolan knew, but kept it: her real reasons for choosing Edmunds matter to the story.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Air & Space/Smithsonian: Interstellar's Scientific Fact-Checker (2014)",
+          "url": "https://www.smithsonianmag.com/air-space-magazine/can-wormholes-180953314/",
+          "quote": "You say her scientific justification is wrong there, and that Christopher Nolan knew that but declined to change it. Anyway, her reasons for wanting to go to Edmunds' planet become a thematic element of the story.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Air & Space/Smithsonian: Interstellar's Scientific Fact-Checker (2014)",
+          "url": "https://www.smithsonianmag.com/air-space-magazine/can-wormholes-180953314/",
+          "quote": "there's a moment when Dr. Brand, the astronaut played by Anne Hathaway, argues for using the ship's limited fuel to investigate Edmunds' planet",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "frozen-clouds",
+      "start_ms": 5975761,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "The ammonia gives way to crystalline hydrocarbons and breathable air.",
+        "cue_start_ms": 5975761,
+        "near": [
+          {
+            "text": "but down at the surface, and there is a surface...",
+            "cue_start_ms": 5969213
+          },
+          {
+            "text": "the chlorine dissipates.",
+            "cue_start_ms": 5973968
+          },
+          {
+            "text": "To organics. Possibly even to life.",
+            "cue_start_ms": 5979974
+          },
+          {
+            "text": "We might be sharing this world.",
+            "cue_start_ms": 5984979
+          }
+        ]
+      },
+      "text": "Thorne called the frozen clouds the film's biggest artistic liberty: real ice couldn't hold up structures like that.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Interstellar (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+          "quote": "According to Thorne, the element that has the highest degree of artistic freedom is the clouds of ice on one of the planets they visit, which are structures that would go beyond the material strength that ice could support.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gentle-singularity",
+      "start_ms": 6400227,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "- It's what we call a gentle singularity. - Gentle?",
+        "cue_start_ms": 6400227,
+        "near": [
+          {
+            "text": "There's a chance for the people on Earth.",
+            "cue_start_ms": 6394430
+          },
+          {
+            "text": "- Talk to me. - Gargantua's an older spinning black hole.",
+            "cue_start_ms": 6397016
+          },
+          {
+            "text": "They're hardly gentle. But the tidal gravity is so quick that...",
+            "cue_start_ms": 6404273
+          },
+          {
+            "text": "something crossing the horizon fast might survive. A probe, say.",
+            "cue_start_ms": 6407902
+          }
+        ]
+      },
+      "text": "This one word, 'gentle', came from a long talk between Nolan and his science adviser about which of a black hole's three singularities Cooper should fall into.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Air & Space/Smithsonian: Interstellar's Scientific Fact-Checker (2014)",
+          "url": "https://www.smithsonianmag.com/air-space-magazine/can-wormholes-180953314/",
+          "quote": "This one word, \"gentle,\" in the movie—the foundation for that was a long discussion between me and Christopher Nolan, in which we discussed which singularity of the three Cooper should fall into",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "poem-father",
+      "start_ms": 7020347,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "MANN [PANTING]: Do not go gentle into that good night",
+        "cue_start_ms": 7020347,
+        "near": [
+          {
+            "text": "Did Professor Brand tell you that poem before you left?",
+            "cue_start_ms": 7013048
+          },
+          {
+            "text": "Do you remember?",
+            "cue_start_ms": 7016468
+          },
+          {
+            "text": "Old age should burn and rave At close of day",
+            "cue_start_ms": 7024935
+          },
+          {
+            "text": "Rage, rage against the dying of the light",
+            "cue_start_ms": 7031066
+          }
+        ]
+      },
+      "text": "Dylan Thomas's poem is often read as written for his dying father, who died just before Christmas 1952.",
+      "category": "reference",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Do not go gentle into that good night",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389243426",
+          "quote": "It has been suggested that the poem was written for Thomas's dying father, although he did not die until just before Christmas in 1952.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "temple-organ",
+      "start_ms": 7764006,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Initiating spin!",
+        "cue_start_ms": 7764006,
+        "near": [
+          {
+            "text": "TARS: I need three degrees starboard, Cooper.",
+            "cue_start_ms": 7756499
+          },
+          {
+            "text": "Ten feet out.",
+            "cue_start_ms": 7759168
+          },
+          {
+            "text": "TARS: Cooper, we are lined up.",
+            "cue_start_ms": 7761337
+          }
+        ]
+      },
+      "text": "The organ is the 1926 Harrison & Harrison at London's Temple Church. Zimmer said it reminded him of spaceship afterburners.",
+      "category": "music",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Interstellar (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1371007119",
+          "quote": "For the film's signature organ, Zimmer specifically requested that organist Roger Sayer, the music director of Temple Church in London, play the church's 1926 four-manual Harrison & Harrison organ. The physical appearance of the organ reminded Zimmer of spaceship afterburners",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "disk-discovery",
+      "start_ms": 8349925,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Gravitational pull. I'm losing control of the stick.",
+        "cue_start_ms": 8349925,
+        "near": [
+          {
+            "text": "The computers are going down. Agh.",
+            "cue_start_ms": 8335994
+          },
+          {
+            "text": "[ALARMS BEEPING]",
+            "cue_start_ms": 8338997
+          }
+        ]
+      },
+      "text": "The renders surprised even Thorne: the glowing disk appears above, below and in front of the black hole. He called it real data on how nature behaves.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wired: Wrinkles in Spacetime: The Warped Astrophysics of Interstellar (2014)",
+          "url": "https://www.wired.com/2014/10/astrophysics-interstellar-black-hole/",
+          "quote": "And the glowing accretion disk appeared above the black hole, below the black hole, and in front of it. \"I never expected that,\" Thorne says.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wired: Wrinkles in Spacetime: The Warped Astrophysics of Interstellar (2014)",
+          "url": "https://www.wired.com/2014/10/astrophysics-interstellar-black-hole/",
+          "quote": "\"This is our observational data,\" he says of the movie's visualizations. \"That's the way nature behaves. Period.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bill-irwin",
+      "start_ms": 9055630,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "We code the data into the movement of the second hand.",
+        "cue_start_ms": 9055630,
+        "near": [
+          {
+            "text": "That's it.",
+            "cue_start_ms": 9052001
+          },
+          {
+            "text": "TARS, translate the data into Morse and feed it to me.",
+            "cue_start_ms": 9062262
+          },
+          {
+            "text": "Translating data to Morse. Cooper, what if she never came back for it?",
+            "cue_start_ms": 9065640
+          },
+          {
+            "text": "She will. She will.",
+            "cue_start_ms": 9071604
+          }
+        ]
+      },
+      "text": "Bill Irwin both voiced TARS and physically puppeteered the robots, with his image digitally removed. He also operated CASE, voiced by Josh Stewart.",
+      "category": "cast",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Interstellar (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+          "quote": "Bill Irwin voiced and physically controlled both robots, with his image digitally removed, and Josh Stewart replaced his voicing for CASE.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oneill-cylinder",
+      "start_ms": 9368401,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "Currently orbiting Saturn.",
+        "cue_start_ms": 9368401,
+        "near": [
+          {
+            "text": "[GLASS SHATTERS AND KIDS CHEER]",
+            "cue_start_ms": 9356681
+          },
+          {
+            "text": "Where am I?",
+            "cue_start_ms": 9362436
+          },
+          {
+            "text": "Nice of you to name it after me.",
+            "cue_start_ms": 9376450
+          }
+        ]
+      },
+      "text": "The space habitat is an O'Neill cylinder, a design proposed by physicist Gerard K. O'Neill in 1976.",
+      "category": "reference",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Interstellar (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389180043",
+          "quote": "The human space habitats resemble O'Neill cylinders, a theoretical space habitat model proposed by physicist Gerard K. O'Neill in 1976.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "piano-ending",
+      "start_ms": 9765297,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "in a strange galaxy.",
+        "cue_start_ms": 9765297,
+        "near": [
+          {
+            "text": "Maybe right now she's settling in for the long nap...",
+            "cue_start_ms": 9778852
+          }
+        ]
+      },
+      "text": "Zimmer's very first piece, written in a single night after reading Nolan's one-page fable, is heard at the film's close.",
+      "category": "music",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Interstellar (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1371007119",
+          "quote": "In one night, Zimmer wrote a four-minute piano and organ piece that represented his idea of fatherhood.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Interstellar (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1371007119",
+          "quote": "Nolan reassured Zimmer that the piano piece provided \"the heart\" of the film. The piece can be heard at the conclusion of the film.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

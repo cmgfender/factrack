@@ -1,0 +1,82 @@
+{
+  "format": "factrack/0.2",
+  "title": "It's Always Sunny in Philadelphia",
+  "ids": {
+    "imdb": "tt0472954"
+  },
+  "episode": {
+    "season": 17,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1328257
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "this-crossover-started-at-the-75th",
+      "start_ms": 25094,
+      "duration_ms": 11067,
+      "anchor": {
+        "text": "Welcome to Abbott Elementary,",
+        "cue_start_ms": 25094
+      },
+      "text": "This crossover started at the 75th Emmys, where Rob McElhenney and Abbott creator Quinta Brunson began planning it. Disney CEO Bob Iger later gave it the green light.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: It's Always Sunny in Philadelphia season 17",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370546771",
+          "quote": "At the 75th Primetime Emmy Awards, series creator and showrunner Rob McElhenney and Quinta Brunson, the creator and star of the ABC sitcom Abbott Elementary, began developing a crossover between the two series, which was later approved by the Walt Disney Company CEO Bob Iger.",
+          "retrieved": "2026-12-03"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shot-on-abbott-set",
+      "start_ms": 937777,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "caramel macchiato for a Melissa.",
+        "cue_start_ms": 937777,
+        "near": [
+          {
+            "text": "- [bell rings] - Bye. See youse.",
+            "cue_start_ms": 933306
+          },
+          {
+            "text": "Knock, knock, knock. I've got a piping hot",
+            "cue_start_ms": 934640
+          },
+          {
+            "text": "That's me.",
+            "cue_start_ms": 940313
+          },
+          {
+            "text": "- Oh, there you are. - Thank you, Dennis.",
+            "cue_start_ms": 941914
+          }
+        ]
+      },
+      "text": "Filming of the whole season started here: this was the first of its episodes to go before cameras, on the elementary school's own set.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Abbott Elementary and It's Always Sunny in Philadelphia crossover",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387678516",
+          "quote": "The second part was the first episode in the seventeenth season of Always Sunny to be filmed; filming for the season wrapped in December 2024. It was directed by Todd Biermann and was also filmed on the set of Abbott.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

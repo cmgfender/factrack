@@ -1,0 +1,128 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: And Maggie Makes Three",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 6,
+    "episode": 13
+  },
+  "reference": {
+    "runtime_ms": 1354609,
+    "release": "The.Simpsons.S06E13.And.Maggie.Makes.Three.DVDRip.XviD-MEDiEVAL"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "knight",
+      "start_ms": 38134,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Don't have to yell, Michael. I'm all around you.",
+        "cue_start_ms": 39845,
+        "near": [
+          {
+            "text": "Faster, Knightboat. Gotta catch those starfish poachers.",
+            "cue_start_ms": 37134
+          },
+          {
+            "text": "Oh, no. They're headed for land.",
+            "cue_start_ms": 43223
+          },
+          {
+            "text": "- We'll never catch them now. - Incorrect. Look, a canal.",
+            "cue_start_ms": 49480
+          }
+        ]
+      },
+      "text": "The joke behind Knightboat is a change of vehicle. The Simpsons has taken Knight Rider out on the water.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • And Maggie Makes Three",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390027405",
+          "quote": "The family watches Knight Boat, a parody of Knight Rider.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pins",
+      "start_ms": 571667,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "...like where the pins go after they're knocked down.",
+        "cue_start_ms": 569667,
+        "near": [
+          {
+            "text": "Homer, did you polish your head in the Shine-O Ball-O?",
+            "cue_start_ms": 557571
+          },
+          {
+            "text": "- No. - Okay, then.",
+            "cue_start_ms": 562409
+          },
+          {
+            "text": "I slowly learned the intricate mysteries of the alley...",
+            "cue_start_ms": 566789
+          }
+        ]
+      },
+      "text": "The music powering the pin-setting machinery is Raymond Scott’s “Powerhouse.”",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • And Maggie Makes Three",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390027405",
+          "quote": "Raymond Scott's \"Powerhouse\" plays during the pin-setting scene.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "inspector",
+      "start_ms": 1112960,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "- I quit, and I came to get my job back. - Through there.",
+        "cue_start_ms": 1112960,
+        "near": [
+          {
+            "text": "Yes? Are you a new applicant?",
+            "cue_start_ms": 1110582
+          },
+          {
+            "text": "So come crawling back, eh?",
+            "cue_start_ms": 1125598
+          },
+          {
+            "text": "Seems like the classy thing to do would be not to call attention to it.",
+            "cue_start_ms": 1128726
+          }
+        ]
+      },
+      "text": "Homer’s job history has shifted too. In “Homer’s Odyssey” he becomes safety inspector when Maggie has already been born.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • And Maggie Makes Three",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390027405",
+          "quote": "Homer got his regular job as a safety inspector in the episode \" Homer's Odyssey \", when Maggie had already been born.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Friends: The One Where No One's Ready",
+  "ids": {
+    "imdb": "tt0108778"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 2
+  },
+  "reference": {
+    "runtime_ms": 1355019,
+    "release": "friends.s03e02.720p.bluray.x264-psychd"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "clock",
+    "bottle",
+    "costanza",
+    "shoulder",
+    "pause",
+    "commando",
+    "video",
+    "joey",
+    "sequel",
+    "vote"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-20",
+      "runtime_ms": 1355019,
+      "notes": {
+        "bottle": 180680,
+        "clock": 28695,
+        "commando": 694360,
+        "costanza": 312729,
+        "joey": 1046837,
+        "pause": 582707,
+        "sequel": 1169334,
+        "shoulder": 392809,
+        "video": 864280,
+        "vote": 1336918
+      },
+      "quiet": []
+    }
+  },
+  "notes": [
+    {
+      "id": "bottle",
+      "start_ms": 180680,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "- You're in my seat. - How is this your seat?",
+        "cue_start_ms": 180680,
+        "near": [
+          {
+            "text": "All right, I took the quiz, and it turns out I do put career before men.",
+            "cue_start_ms": 169878
+          },
+          {
+            "text": "I was sitting there.",
+            "cue_start_ms": 186686
+          },
+          {
+            "text": "But then you left.",
+            "cue_start_ms": 188104
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Producer Kevin Bright saw a way to put money aside for other episodes. Keep the action on a single set with the regular cast.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "Executive producer Kevin S. Bright conceived a bottle episode format for the series as a way of saving money for other episodes by using a single set and no guest stars.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "clock",
+      "start_ms": 28695,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "That was four minutes ago. We have to be out the door at 20 to 8.",
+        "cue_start_ms": 28695,
+        "near": [
+          {
+            "text": "I know, I did that two minutes ago.",
+            "cue_start_ms": 18226
+          },
+          {
+            "text": "- Why aren't you dressed? - We have a half-hour.",
+            "cue_start_ms": 26109
+          },
+          {
+            "text": "Relax, we'll be ready. It takes us two minutes to get dressed.",
+            "cue_start_ms": 32073
+          },
+          {
+            "text": "I'd feel better if you got dressed now.",
+            "cue_start_ms": 35827
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ross’s clock is running at the same speed as yours. This is the only Friends episode told in real time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "This is also the only episode of Friends to take place in \"real time\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "commando",
+      "start_ms": 694360,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "I'm not gonna go \"commando\" in another man's fatigues.",
+        "cue_start_ms": 694360,
+        "near": [
+          {
+            "text": "Then why do you have to wear underwear tonight?",
+            "cue_start_ms": 689730
+          },
+          {
+            "text": "It's a rented tux, okay?",
+            "cue_start_ms": 692358
+          },
+          {
+            "text": "Then somebody's gonna have to give somebody back his cushions.",
+            "cue_start_ms": 699990
+          },
+          {
+            "text": "Okay. You hide my clothes. I'm gonna do the exact opposite to you.",
+            "cue_start_ms": 704286
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Joey helped turn “going commando” into a catchphrase. American college students were already saying it in the early 1970s.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "Joey's use of the phrase \"going commando,\" which originated in the U.S. on college campuses in the early 1970s, became a popular catchphrase, especially with sports-related media.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "costanza",
+      "start_ms": 312729,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Is that message old or new?",
+        "cue_start_ms": 312729,
+        "near": [
+          {
+            "text": "Monica, it's Richard. Call me.",
+            "cue_start_ms": 306556
+          },
+          {
+            "text": "Old or new? Old or new?",
+            "cue_start_ms": 315732
+          },
+          {
+            "text": "It's definitely old. Didn't you hear the double beep?",
+            "cue_start_ms": 317608
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Entertainment Weekly spotted a little George Costanza in Monica’s answering machine trouble. The same review pointed to Seinfeld’s “The Chinese Restaurant.”",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "Entertainment Weekly notes that the episode \"owes a large stylistic debt to Seinfeld\", specifically citing the 1991 episode \"The Chinese Restaurant\" (which likewise plays out in real time). It rates the episode C and calls the answering machine gag \"derivative of George Costanza\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "joey",
+      "start_ms": 1046837,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "Could I be wearing any more clothes?",
+        "cue_start_ms": 1046837,
+        "near": [
+          {
+            "text": "That is so not the opposite of taking somebody's underwear!",
+            "cue_start_ms": 1041123
+          },
+          {
+            "text": "Look at me! I'm Chandler.",
+            "cue_start_ms": 1045085
+          },
+          {
+            "text": "Maybe if I wasn't going commando...",
+            "cue_start_ms": 1051383
+          },
+          {
+            "text": "It's hot with all this stuff on.",
+            "cue_start_ms": 1058807
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Who got Joey’s part in the “Moonlight” remake? Lil Rel Howery played him opposite Lakeith Stanfield’s Chandler.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "Part of this episode was recreated, line for line, in the video for \"Moonlight\", a song from 4:44 by Jay-Z, featuring an all-black cast.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "Jerrod Carmichael is Ross, Issa Rae is Rachel, Tiffany Haddish is Phoebe, Lakeith Stanfield is Chandler, Lil Rel Howery is Joey, and Tessa Thompson is Monica.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pause",
+      "start_ms": 582707,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Yeah, which we have to leave for in 12 minutes.",
+        "cue_start_ms": 582707,
+        "near": [
+          {
+            "text": "- Unless I wear it. - You don't know what you're wearing?",
+            "cue_start_ms": 577118
+          },
+          {
+            "text": "I'm just trying to look nice for your big night.",
+            "cue_start_ms": 579870
+          },
+          {
+            "text": "Come on, I'll just pick something out for you.",
+            "cue_start_ms": 585668
+          },
+          {
+            "text": "You'll notice that I'm fully dressed.",
+            "cue_start_ms": 588671
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ross is racing the clock, but filming actually stopped. The crew finished this episode only after LeBlanc recovered.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "Production on the episode was temporarily halted, and completed once LeBlanc recovered.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sequel",
+      "start_ms": 1169334,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "I'll get a cab. I want everyone downstairs in two minutes.",
+        "cue_start_ms": 1169334,
+        "near": [
+          {
+            "text": "Let's see what else he'll do!",
+            "cue_start_ms": 1162452
+          },
+          {
+            "text": "How about you get changed? Give him his underwear.",
+            "cue_start_ms": 1166290
+          },
+          {
+            "text": "Ross went to get a cab so we...",
+            "cue_start_ms": 1181430
+          },
+          {
+            "text": "What are you doing? No, Monica, no!",
+            "cue_start_ms": 1183307
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Keeping the gang together like this worked so well that Friends used the format every season afterward.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "The success of this episode led to the format being used at least once per season thereafter, with episodes including \"The One with Monica's Thunder\" and \"The One on the Last Night\" being based solely around the core cast of six.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shoulder",
+      "start_ms": 392809,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "- Fine, we'll both sit in the chair. - Fine with me.",
+        "cue_start_ms": 392809,
+        "near": [
+          {
+            "text": "Maybe he called to say you're obsessive and crazy?",
+            "cue_start_ms": 383633
+          },
+          {
+            "text": "- So should I call him back? - No!",
+            "cue_start_ms": 386094
+          },
+          {
+            "text": "I am so comfortable.",
+            "cue_start_ms": 399690
+          },
+          {
+            "text": "In fact, I think I might be a little too comfortable.",
+            "cue_start_ms": 404654
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "During a race for this chair, Matt LeBlanc landed upside down and dislocated his shoulder. The audience thought it was part of the bit.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "Matt LeBlanc dislocated his shoulder during one take of the stunt where Joey and Chandler race towards the chair, landing upside down as a result, with the audience assuming it was part of the act.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "video",
+      "start_ms": 864280,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Well, you know how it is. It's just that...",
+        "cue_start_ms": 864280,
+        "near": [
+          {
+            "text": "Yeah, we were a great couple.",
+            "cue_start_ms": 859441
+          },
+          {
+            "text": "I know, I really miss him.",
+            "cue_start_ms": 861819
+          },
+          {
+            "text": "You know what's weird?",
+            "cue_start_ms": 867116
+          },
+          {
+            "text": "Donald Duck never wore pants.",
+            "cue_start_ms": 870703
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jay-Z’s “Moonlight” video recreated part of this episode down to the outfits and camera angles. Whodini supplied the new theme song.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "Part of this episode was recreated, line for line, in the video for \"Moonlight\", a song from 4:44 by Jay-Z, featuring an all-black cast. The recreation is detailed - the setting, the shots and the costumes are the same - but the theme song is \"Friends\" by Whodini instead of \"I'll Be There for You\" by The Rembrandts.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vote",
+      "start_ms": 1336918,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You're kind of sitting in my seat.",
+        "cue_start_ms": 1336918,
+        "near": [
+          {
+            "text": "I was quite impressed with your paper on pre-Cretaceous fossils.",
+            "cue_start_ms": 1324948
+          },
+          {
+            "text": "Yes, it confirmed everything I'd written.",
+            "cue_start_ms": 1329911
+          },
+          {
+            "text": "What do you mean, your seat?",
+            "cue_start_ms": 1340088
+          },
+          {
+            "text": "- I mean, I was sitting there. - But you got up.",
+            "cue_start_ms": 1342299
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "When NBC asked viewers to pick their favorites in 2004, this episode finished third.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Friends: The One Where No One's Ready",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968711",
+          "quote": "Popular reaction is more positive; the episode appeared on one of the first region 1 \"best of\" DVD releases and it was voted the third most popular episode in an NBC poll in 2004.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

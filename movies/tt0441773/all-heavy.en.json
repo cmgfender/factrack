@@ -1,0 +1,58 @@
+{
+  "format": "factrack/0.2",
+  "title": "Kung Fu Panda",
+  "ids": {
+    "imdb": "tt0441773"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 5520000,
+    "release": "arw-kfp.dvdrip.xvid"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "shadows",
+      "start_ms": 39205,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "...whose kung fu skills were the stuff of legend.",
+        "cue_start_ms": 39205,
+        "near": [
+          {
+            "text": "Legend tells of a legendary warrior...",
+            "cue_start_ms": 35702
+          },
+          {
+            "text": "He traveled the land in search of worthy foes.",
+            "cue_start_ms": 43510
+          }
+        ]
+      },
+      "text": "Po dreams in a different medium. The artists drew this opening by hand to evoke Chinese shadow puppetry, then switched to computer animation.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Kung Fu Panda (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391932716",
+          "quote": "The hand-drawn animation sequence at the beginning of the film was made to resemble Chinese shadow puppetry.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Kung Fu Panda (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391932716",
+          "quote": "The rest of the film is modern computer animation, which uses bright, offbeat colors to evoke the natural landscape of China.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

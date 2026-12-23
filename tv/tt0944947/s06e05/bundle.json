@@ -1,0 +1,659 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Game of Thrones: The Door",
+  "ids": {
+    "imdb": "tt0944947"
+  },
+  "episode": {
+    "season": 6,
+    "episode": 5
+  },
+  "reference": {
+    "runtime_ms": 3327450,
+    "release": "Game.of.Thrones.S06E05.The.Door.2160p.TrueHD.Atmos.7.1.HEVC.REMUX-FraMeSToR-HI"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 3327450,
+      "notes": {
+        "band": 605814,
+        "bender": 124791,
+        "cold": 1454698,
+        "crane": 909324,
+        "door": 3225619,
+        "eyes": 2349643,
+        "greyscale": 1676088,
+        "hills": 2322643,
+        "kinvara": 1881461,
+        "leaf": 1016230,
+        "players": 677424,
+        "ranks": 2847855,
+        "sandford": 2760674,
+        "spiral": 1052174,
+        "votes": 1215838,
+        "walls": 2994531
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1957156440,
+        "release": "Game.of.Thrones.S06E05.The.Door.2160p.TrueHD.Atmos.7.1.HEVC.REMUX-FraMeSToR-HI.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "band",
+      "start_ms": 605814,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "There will not be a third.",
+        "cue_start_ms": 592510,
+        "near": [
+          {
+            "text": "One way or another, a face will be added to the hall.",
+            "cue_start_ms": 595012
+          },
+          {
+            "text": "(CROWD APPLAUDING)",
+            "cue_start_ms": 602186
+          },
+          {
+            "text": "(HORN BLOWING)",
+            "cue_start_ms": 604814
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Check the musicians in Braavos. The traveling players have an Icelandic band in their ranks, Of Monsters and Men.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "The Icelandic band Of Monsters and Men appeared in this episode in a cameo as stage musicians for the stage play.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bender",
+      "start_ms": 124791,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "For you, my lady.",
+        "cue_start_ms": 123791,
+        "near": [
+          {
+            "text": "(KNOCKING ON DOOR)",
+            "cue_start_ms": 117910
+          },
+          {
+            "text": "How far is Mole's Town?",
+            "cue_start_ms": 145063
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This was Jack Bender’s first Thrones episode. He’d passed before when he learned the job could swallow up to six months.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "\"The Door\" was directed by Jack Bender, a first time director for Game of Thrones. Bender had been previously approached to direct for the series, but declined due to the extensive time commitment involved in shooting, which Bender noted in an interview as having to commit to \"four-and-a-half to six months because of the enormity of the episodes.\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "cold",
+      "start_ms": 1454698,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "Let the sea wash your follies and your vanities away.",
+        "cue_start_ms": 1448698,
+        "near": [
+          {
+            "text": "\"We shall have no king but Euron Greyjoy.\"",
+            "cue_start_ms": 1443568
+          },
+          {
+            "text": "Let the old Euron drown.",
+            "cue_start_ms": 1452160
+          },
+          {
+            "text": "Let his lungs fill with seawater.",
+            "cue_start_ms": 1454037
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "After hours of repeated takes in freezing water, Pilou Asbæk spotted Gemma Whelan and Alfie Allen grinning on shore. All they had to do was run to a boat.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "Pilou Asbæk, who was cast to play Euron Greyjoy, spoke in an interview about the filming of the Kingsmoot saying \"We spent two days on the Kingsmoot itself, and then two days on the montage.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "The water was freezing cold. We shot the drowning many, many times. I remember looking down the shore, after I had been there for five or six hours, and I saw two smiling faces, in the form of Gemma Whelan and Alfie Allen.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "They were just smiling their asses off, because they weren't cold! They just had to run to the boat.\" In regards to stunts, Asbæk continued, \"I got a little bit of help, but not much.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "crane",
+      "start_ms": 909324,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "She's a good actress.",
+        "cue_start_ms": 907324,
+        "near": [
+          {
+            "text": "If a girl could use one of the faces from the hall...",
+            "cue_start_ms": 899024
+          },
+          {
+            "text": "A girl is not ready.",
+            "cue_start_ms": 902528
+          },
+          {
+            "text": "So a man has heard.",
+            "cue_start_ms": 909326
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The actress whose acting Arya admires is Essie Davis, playing Lady Crane.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "Kevin Eldon, who played the role of Eddard Stark, was also cast, and Essie Davis as the lead actress Lady Crane, among others.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "door",
+      "start_ms": 3225619,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "What's the matter?",
+        "cue_start_ms": 3246619,
+        "near": [
+          {
+            "text": "(DOOR BANGING)",
+            "cue_start_ms": 3230437
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Kristian Nairn really was holding that door shut. He estimates there were eight people pushing against him on the other side.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "In an interview with Kristian Nairn (Hodor), he described filming the scene, \"It was a really heavy day — you’ve got these 100-mile-per-hour winds being blown into your face with false snow. I was really holding the door — there were like eight people pushing from the other side and I was really holding them back. It’s definitely Method acting.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "eyes",
+      "start_ms": 2349643,
+      "duration_ms": 11400,
+      "anchor": {
+        "text": "(BREATHING HEAVILY) He saw me, the Night King!",
+        "cue_start_ms": 2352643,
+        "near": [
+          {
+            "text": "He knows you are here. He'll come for you.",
+            "cue_start_ms": 2364738
+          },
+          {
+            "text": "But he can't get in.",
+            "cue_start_ms": 2367449
+          },
+          {
+            "text": "He can now. His mark is on you.",
+            "cue_start_ms": 2369076
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Night King’s face starts with translucent rubber. Contacts couldn’t give his eyes that glow, so the effects team added it along with a layer of digital ice.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "In order to create the Night King, according to Barrie Gower, it is primarily practical prosthetic, but also incorporates some VFX to create a more icy look and feel, saying about the eyes, \"The effects department alters the eyes in post-production.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "They give them that blue-glowy hue to them, which we can't really achieve with contact lenses.\" In regards to the overall prosthetic, \"they've added this sort of icy layer over the top of him to create this — it's something incredibly difficult to achieve practically, prosthetics are cast in a translucent rubber, which can only give you so much of that icy quality, so visual effects help",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "augment it a little bit further to give it more dimension.\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "greyscale",
+      "start_ms": 1676088,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Is there a cure?",
+        "cue_start_ms": 1672088,
+        "near": [
+          {
+            "text": "How long does it take?",
+            "cue_start_ms": 1677302
+          },
+          {
+            "text": "But I've seen what happens when it goes far enough.",
+            "cue_start_ms": 1681806
+          },
+          {
+            "text": "I'll end things before that.",
+            "cue_start_ms": 1685560
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Greyscale scared Iain Glen too. After playing Jorah since the pilot, he said he spent much of his time on the show thinking “Please keep me alive!”",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "Iain Glen, who has portrayed Jorah Mormont since the beginning of the series, also spoke about his participation in the episode, with his farewell to Daenerys Targaryen, noting \"They've got a worried actor on their hands. For any actor on the show, most of the time we're just thinking, \"Please keep me alive!\" I've been very lucky to be a part of the show, right back to the pilot.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "But the greyscale has definitely got this actor worried, I'll be honest about that.\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "hills",
+      "start_ms": 2322643,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "(BREATHING HEAVILY) He saw me, the Night King!",
+        "cue_start_ms": 2352643,
+        "near": [
+          {
+            "text": "He knows you are here. He'll come for you.",
+            "cue_start_ms": 2364738
+          },
+          {
+            "text": "But he can't get in.",
+            "cue_start_ms": 2367449
+          },
+          {
+            "text": "He can now. His mark is on you.",
+            "cue_start_ms": 2369076
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look beyond the dead. The effects team joined a drone scan of a Northern Irish quarry to volcanic hills photographed in Iceland.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "Most of the exterior shots with the White Walkers and their army took place at Magheramorne, a small hamlet in County Antrim, Northern Ireland near where Castle Black is also filmed.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "The White Walker army was first shot in front of a green screen in Magheramorne quarry, and according to a piece in The Hollywood Reporter \"A scan was taken from a drone and used as the basis for a CG model of the location, which was augmented with VFX and joined with volcanic hills that were photographed in Iceland.\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "kinvara",
+      "start_ms": 1881461,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Who said anything about \"him\"?",
+        "cue_start_ms": 1870912,
+        "near": [
+          {
+            "text": "High Priestess of the Red Temple of Volantis,",
+            "cue_start_ms": 1878461
+          },
+          {
+            "text": "the Flame of Truth,",
+            "cue_start_ms": 1881923
+          },
+          {
+            "text": "the Light of Wisdom,",
+            "cue_start_ms": 1883216
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ania Bukstein first sent Thrones an audition tape when the show was casting season one. She finally steps into the story here as Kinvara.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "Israeli actress Ania Bukstein was also introduced in the series as the High Priestess Kinvara, who is brought to Meereen to spread propaganda about Daenerys Targaryen's supposed success at eliminating the problem with the Sons of the Harpy.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "Bukstein also stated that she had previously sent in an audition tape to the series when it was first casting its first season, saying, \"A few years ago, when they had only begun to cast the first season of Game of Thrones, I sent an audition tape.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "leaf",
+      "start_ms": 1016230,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "MAN: No! No! No!",
+        "cue_start_ms": 1021230,
+        "near": [
+          {
+            "text": "(ALL WHISPERING INDISTINCTLY)",
+            "cue_start_ms": 1003253
+          },
+          {
+            "text": "(TWIG SNAPS)",
+            "cue_start_ms": 1018310
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Kae Alexander put in a full workday before Leaf could even start filming. Getting into the head-to-toe prosthetics took 9 to 10 hours.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "The Children of the Forest are fully covered from head to toe, they're glued completely into these prosthetics all over their body.\" Kae Alexander, the actress who played Leaf stated that it took between 9 and 10 hours to get the full body prosthetic ready for filming, a process which Bender described as challenging.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "players",
+      "start_ms": 677424,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Ooh... What's happened here, then?",
+        "cue_start_ms": 670921,
+        "near": [
+          {
+            "text": "He brought you here, Ned Stark, 'cause you're the brightest fellow in the land.",
+            "cue_start_ms": 673424
+          },
+          {
+            "text": "You should be king of us all",
+            "cue_start_ms": 678053
+          },
+          {
+            "text": "and I should be your Hand.",
+            "cue_start_ms": 680055
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "There’s a new Ned Stark in town. Kevin Eldon plays the stage version, with Richard E. Grant as the troupe’s leader, Izembaro.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "In the Braavos scene, several actors were cast to portray actors participating in a play titled \"The Bloody Hand\" that re-created the history of the beginning of the series, from an altered point of view. One of the actors that was cast included Richard E. Grant, who portrayed the leader of the theatre troupe, Izembaro.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "Kevin Eldon, who played the role of Eddard Stark, was also cast, and Essie Davis as the lead actress Lady Crane, among others.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "ranks",
+      "start_ms": 2847855,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Watch yourself.",
+        "cue_start_ms": 2859441,
+        "near": [
+          {
+            "text": "MAN 1: Take him to the Vale.",
+            "cue_start_ms": 2852851
+          },
+          {
+            "text": "- MAN 2: Gods keep you on the King's Road. - WOMAN: Take it easy.",
+            "cue_start_ms": 2856855
+          },
+          {
+            "text": "Help me!",
+            "cue_start_ms": 2868533
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The army marching up the hills was built from scans of actors in costume and makeup. Variations on those scans filled out a force of 1,000.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "Crowd replication was used to create the 1,000-man army, with special effects supervisor Joe Bauer saying \"It's scans of those actors in the makeup and costumes, with variations we used to make a digital army that extends up onto the hills.\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "sandford",
+      "start_ms": 2760674,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Boiled? Fried up with some butter?",
+        "cue_start_ms": 2756338,
+        "near": [
+          {
+            "text": "Eat something that isn't moss.",
+            "cue_start_ms": 2749248
+          },
+          {
+            "text": "I want an egg. How do you like 'em?",
+            "cue_start_ms": 2753502
+          },
+          {
+            "text": "With a rasher of bacon and some blood sausage.",
+            "cue_start_ms": 2761301
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hodor owes a debt to Hot Fuzz. That film’s audition put Kristian Nairn on the radar of the Thrones casting director.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "Nairn, who was cast to play Hodor from previously knowing Game of Thrones' casting director from an audition he did for the film Hot Fuzz",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "spiral",
+      "start_ms": 1052174,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "You made the White Walkers.",
+        "cue_start_ms": 1049174,
+        "near": [
+          {
+            "text": "It was you.",
+            "cue_start_ms": 1047089
+          },
+          {
+            "text": "We were at war.",
+            "cue_start_ms": 1051385
+          },
+          {
+            "text": "We were being slaughtered.",
+            "cue_start_ms": 1053679
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Remember the spiral of dead horses north of the Wall? The Walkers borrowed that design from the ritual symbols of the Children of the Forest.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "The first time we saw that was one of the first scenes in the pilot, when Will the ranger sees the Wildling body parts in an odd pattern displayed by the White Walkers.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "We see it again north of the Wall with the dead horses displayed in a spiral pattern, and then you see it again here and see where these patterns come from, that they're ancient symbols of the Children of the Forest used in their rituals, and the Children of the Forest created the White Walkers.\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "votes",
+      "start_ms": 1215838,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "ALL: (CHANTING) Yara! Yara! Yara!",
+        "cue_start_ms": 1217467,
+        "near": [
+          {
+            "text": "We will find no better leader.",
+            "cue_start_ms": 1204371
+          },
+          {
+            "text": "This is our queen.",
+            "cue_start_ms": 1210794
+          },
+          {
+            "text": "MAN: I'm Euron Greyjoy.",
+            "cue_start_ms": 1221179
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Pilou Asbæk says the Kingsmoot took two days to shoot. The montage alone took just as long. The crew filmed it all in order.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "Pilou Asbæk, who was cast to play Euron Greyjoy, spoke in an interview about the filming of the Kingsmoot saying \"We spent two days on the Kingsmoot itself, and then two days on the montage. We shot it chronologically, which helped.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "walls",
+      "start_ms": 2994531,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "MEERA: Bran, we need Hodor.",
+        "cue_start_ms": 2985525,
+        "near": [
+          {
+            "text": "(LOUD THUD)",
+            "cue_start_ms": 2975891
+          },
+          {
+            "text": "(WHITE WALKER SNARLING)",
+            "cue_start_ms": 2977267
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Watch the edges of the cave. Director Jack Bender and the effects team put wights on the walls and ceiling to make the attack creepier.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Door (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364213579",
+          "quote": "With input from David Benioff and D. B. Weiss, Bender, as well as visual effects supervisor Joe Bauer, also incorporated a transposing of scenes with Wights also crawling on the ceiling and the walls, which Bender hoped would result in the scene being even more \"creepy.\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

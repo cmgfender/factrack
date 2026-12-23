@@ -1,0 +1,110 @@
+{
+  "format": "factrack/0.2",
+  "title": "Black Christmas",
+  "ids": {
+    "imdb": "tt0071222"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5739370,
+    "release": "Black.Christmas.1974.1080p.Bluray.AVC.Remux"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "chair",
+      "start_ms": 418670,
+      "duration_ms": 11400,
+      "anchor": {
+        "text": "Hey, quiet! It's him again! The moaner.",
+        "cue_start_ms": 411670,
+        "near": [
+          {
+            "text": "Okay, I'll come get it.",
+            "cue_start_ms": 393360
+          }
+        ]
+      },
+      "text": "One voice on those calls belongs to Nick Mancuso. For the audition Bob Clark had him sit facing away, so the director had to judge the voice without seeing the face.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Black Christmas (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392531869",
+          "quote": "Black Christmas is a 1974 Canadian Christmas horror film produced and directed by Bob Clark.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Black Christmas (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392531869",
+          "quote": "For the role of the film's antagonist, Italian-Canadian actor Nick Mancuso was cast as one of the main voices in the phone call sequences. When auditioning for the role, director Clark had Mancuso sit in a chair facing away from him, so as not to see the actor's face.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Black Christmas (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392531869",
+          "quote": "Clark then had Mancuso experiment with different voices in order to come up with one that was right for the character, with Clark later offering him the part.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shock",
+      "start_ms": 722100,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "Girls ...This is really beautiful.",
+        "cue_start_ms": 720100,
+        "near": [
+          {
+            "text": "Who is that?",
+            "cue_start_ms": 705710
+          },
+          {
+            "text": "Who is it?",
+            "cue_start_ms": 711800
+          },
+          {
+            "text": "It's really lovely.",
+            "cue_start_ms": 727820
+          },
+          {
+            "text": "I about to make use for this as a chastity belt.",
+            "cue_start_ms": 729250
+          }
+        ]
+      },
+      "text": "Clare’s shock was real. Lynne Griffin knew someone would jump out of the closet, but nobody had told her exactly when. It took only a couple of takes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Black Christmas (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392531869",
+          "quote": "Lynne Griffin as Clare Harrison",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Black Christmas (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392531869",
+          "quote": "Griffin's death scene, which was shot with a handheld camera in a real closet, was accomplished in only a couple of takes.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Black Christmas (1974 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392531869",
+          "quote": "According to Griffin, her character's surprise as the killer lunges from the closet was genuine as the actress later recalled: \"It was a total shock because I didn't really know when to expect him to jump out!\" Shots of Clare's corpse in the rocking chair required the actress to wear an actual plastic bag over her head for extended periods of time.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: Simpsons Roasting on an Open Fire",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1385510,
+    "release": "Simpsons - 1x01 - Simpsons Roasting Over An Open Fire-en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "body-stocking",
+      "start_ms": 93385,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "as Tawanga, the Santa Claus of the South Seas.",
+        "cue_start_ms": 93385,
+        "near": [
+          {
+            "text": "so children better behave when I'm nearby.",
+            "cue_start_ms": 84668
+          },
+          {
+            "text": "Now presenting Lisa Simpson...",
+            "cue_start_ms": 90090
+          },
+          {
+            "text": "Ooh, it's Lisa! That's ours.",
+            "cue_start_ms": 98765
+          },
+          {
+            "text": "Ah, the fourth grade will now favor us with a melody--",
+            "cue_start_ms": 114781
+          }
+        ]
+      },
+      "text": "Lisa looks bare from the waist down here. Director David Silverman said that was a mistake: she should be in a body stocking, but the Korean animators never colored it in.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "During Lisa's performance at the Christmas pageant, she appears to be naked from the waist down. According to David Silverman, this was an animation error, and she was intended to be wearing a body stocking, but the Korean animators never colored it in.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pond-only",
+      "start_ms": 585085,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "I-- I wanna do the Christmas shopping this year.",
+        "cue_start_ms": 585085,
+        "near": [
+          {
+            "text": "Marge, um, let me be honest with you.",
+            "cue_start_ms": 573573
+          },
+          {
+            "text": "- Yes? - Well, I would--",
+            "cue_start_ms": 577202
+          },
+          {
+            "text": "Uh, sure, okay.",
+            "cue_start_ms": 587796
+          },
+          {
+            "text": "Marge, Marge. Hmm. Let'ssee.",
+            "cue_start_ms": 594302
+          }
+        ]
+      },
+      "text": "This is the only Simpsons episode Mimi Pond wrote. She says she wasn't invited onto the staff because they didn't want women on it at the time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Jezebel (Fusion): Mimi Pond roasts 'Simpsons Roasting on an Open Fire,' the Simpsons premiere she wrote 25 years ago (2014)",
+          "url": "https://www.jezebel.com/mimi-pond-roasts-simpsons-roasting-on-an-open-fire-the-1793844532",
+          "quote": "I wasn’t invited to be on staff at the Simpsons, because they didn’t want any women on staff at the time.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Simpsons Roasting on an Open Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387439594",
+          "quote": "Mimi Pond wrote the episode, the only one she wrote for the series",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "omen-name",
+      "start_ms": 1067984,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "What a name! Santa's Little Helper!",
+        "cue_start_ms": 1067984,
+        "near": [
+          {
+            "text": "Once again, Sir Galahad has been replaced by Santa's Little Helper.",
+            "cue_start_ms": 1061895
+          },
+          {
+            "text": "Bart, did you hear that?",
+            "cue_start_ms": 1065982
+          },
+          {
+            "text": "- It's a sign! It's an omen! - It's a coincidence, Dad.",
+            "cue_start_ms": 1070070
+          },
+          {
+            "text": "- What are the odds on Santa's Little Helper? - Ninety-nine to one.",
+            "cue_start_ms": 1073907
+          }
+        ]
+      },
+      "text": "Al Jean said the dog's name was picked to be the omen that makes Homer bet on Christmas Eve. Nobody was thinking about the long term.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Santa's Little Helper",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387233817",
+          "quote": "we needed a name that would inspire Homer to bet on him, an omen, a Christmas name since he was betting on Christmas Eve. But, at that point, nobody was thinking long-term.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Santa's Little Helper",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387233817",
+          "quote": "according to writer Al Jean in the same TV Guide article",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

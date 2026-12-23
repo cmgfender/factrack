@@ -1,0 +1,607 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Rick and Morty: Pickle Rick",
+  "ids": {
+    "imdb": "tt2861424"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 3
+  },
+  "reference": {
+    "runtime_ms": 1397830,
+    "release": "Rick.and.Morty.S03E03.Pickle.Rick.1080p.Amazon.WEB-DL.DD+5.1.H.264-QOQ.en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "question",
+    "divorce",
+    "desert",
+    "roach",
+    "wong",
+    "rats",
+    "suit",
+    "footage",
+    "trejo",
+    "comic",
+    "gravity",
+    "therapy",
+    "commentary",
+    "win"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-20",
+      "runtime_ms": 1397830,
+      "notes": {
+        "comic": 965999,
+        "commentary": 1306506,
+        "desert": 280548,
+        "divorce": 161429,
+        "footage": 731765,
+        "gravity": 1149516,
+        "question": 24225,
+        "rats": 489356,
+        "roach": 359292,
+        "suit": 614815,
+        "therapy": 1212111,
+        "trejo": 805973,
+        "win": 1387754,
+        "wong": 405973
+      },
+      "quiet": []
+    }
+  },
+  "notes": [
+    {
+      "id": "comic",
+      "start_ms": 965999,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Take that money, give it to Jaguar's daughter",
+        "cue_start_ms": 965999,
+        "near": [
+          {
+            "text": "Shut up and call me a helicopter, you prick!",
+            "cue_start_ms": 962429
+          },
+          {
+            "text": "Do we have a deal?!",
+            "cue_start_ms": 964497
+          },
+          {
+            "text": "when you set her free.",
+            "cue_start_ms": 968001
+          },
+          {
+            "text": "Or I'll be visiting you.",
+            "cue_start_ms": 969002
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jaguar got a comic of his own. Rick and Morty Presents: Jaguar follows his family reunion.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "Rick and Morty Presents: Jaguar #1 follows the character Jaguar as he reunites with his family.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "commentary",
+      "start_ms": 1306506,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "Jesus Christ. Therapists, man.",
+        "cue_start_ms": 1306506,
+        "near": [
+          {
+            "text": "Oh, my God, yes! Dad, it's in my purse.",
+            "cue_start_ms": 1291524
+          },
+          {
+            "text": "Oh, I'm sorry. You must be in agony.",
+            "cue_start_ms": 1294026
+          },
+          {
+            "text": "Man, I missed having hands...",
+            "cue_start_ms": 1310076
+          },
+          {
+            "text": "and blood and a stomach.",
+            "cue_start_ms": 1312011
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Switch on the Blu-ray commentary and you’ll hear the Game of Thrones creators with Tyrion himself, Peter Dinklage.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "The episode commentary on the Blu-ray DVD was recorded by Game of Thrones creators David Benioff and D.B. Weiss, and Peter Dinklage, who played Tyrion Lannister in the series.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "desert",
+      "start_ms": 280548,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "This is how I'm gonna die.",
+        "cue_start_ms": 280548,
+        "near": [
+          {
+            "text": "This is the mega-genius equivalent",
+            "cue_start_ms": 272940
+          },
+          {
+            "text": "of dying on the toilet.",
+            "cue_start_ms": 274542
+          },
+          {
+            "text": "Oh, God, moisture.",
+            "cue_start_ms": 292192
+          },
+          {
+            "text": "Oh, God, the moisture... Dial it back, God.",
+            "cue_start_ms": 293827
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rick’s predicament owes something to a stranded RV. Breaking Bad’s “4 Days Out” gave the writers a model for a scientist stuck with very little.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "He said that the episode took inspiration from the Breaking Bad episode \"4 Days Out\", where Walter White's recreational vehicle breaks down in the desert while he is cooking crystal meth with Jesse Pinkman; rather than being able to trick or negotiate with anyone, White has to use his science knowledge to survive and restart the van.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "Harmon thought it was interesting to see Rick in a situation with limited resources.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "divorce",
+      "start_ms": 161429,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "to get out of family therapy.",
+        "cue_start_ms": 161429,
+        "near": [
+          {
+            "text": "Morty, turn me so we're making eye contact.",
+            "cue_start_ms": 154855
+          },
+          {
+            "text": "Morty, I assure you, I would never find a way",
+            "cue_start_ms": 157991
+          },
+          {
+            "text": "I hope my lack of fingers doesn't prevent",
+            "cue_start_ms": 163564
+          },
+          {
+            "text": "the perception of my air quotes.",
+            "cue_start_ms": 165399
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The writers needed a way to keep Beth and Jerry’s divorce in the story. That’s how family therapy got into the pickle adventure.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "The therapy subplot was introduced so that the episode would \"keep addressing the divorce story of the season\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "footage",
+      "start_ms": 731765,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "The Pickle Man, an old wives tale.",
+        "cue_start_ms": 731765,
+        "near": [
+          {
+            "text": "Uh, is this not a good time or...?",
+            "cue_start_ms": 726960
+          },
+          {
+            "text": "Some of my men are calling you \"Solen'ya\"...",
+            "cue_start_ms": 728762
+          },
+          {
+            "text": "He crawls from bowls of cold soup",
+            "cue_start_ms": 734802
+          },
+          {
+            "text": "to steal the dreams of wasteful children.",
+            "cue_start_ms": 736603
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Fans saw the rat fight at Comic-Con before the season aired. Some thought they’d just seen how Rick would break out of jail.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "At the 2016 San Diego Comic-Con, a rough cut animation of \"Pickle Rick\" was released, featuring him in the sewer attacking rats. As the second season of the show ended with Rick jailed, this led some fans to believe that this was how he would escape, leading to confusion when the third-season premiere was released on April 1, 2017, and showed Rick escaping in a very different way.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gravity",
+      "start_ms": 1149516,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "So I wouldn't have to come here.",
+        "cue_start_ms": 1149516,
+        "near": [
+          {
+            "text": "By changing you from a pickle to a human.",
+            "cue_start_ms": 1141908
+          },
+          {
+            "text": "Rick, why did you lie to your daughter?",
+            "cue_start_ms": 1146346
+          },
+          {
+            "text": "Why didn't you want to come here?",
+            "cue_start_ms": 1151150
+          },
+          {
+            "text": "Because I don't respect therapy, because I'm a scientist.",
+            "cue_start_ms": 1152585
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Writer Ryan Ridley points to a pair of survival movies among the references here, 127 Hours and Gravity.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "Writer Ryan Ridley said that the episode is \"not a spoof of anything in particular\", but it does make reference to the films 127 Hours (2010) and Gravity (2013).",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "question",
+      "start_ms": 24225,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Flip the pickle over.",
+        "cue_start_ms": 24225,
+        "near": [
+          {
+            "text": "On my work bench, Morty.",
+            "cue_start_ms": 21055
+          },
+          {
+            "text": "Are you invisible and you're gonna, like, fart on me?",
+            "cue_start_ms": 22456
+          },
+          {
+            "text": "What, I'm gonna touch it,",
+            "cue_start_ms": 25259
+          },
+          {
+            "text": "and you're gonna tell me it's an alien dick or something.",
+            "cue_start_ms": 26760
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Dan Harmon remembers the writers starting with the pickle. Only then did they have to figure out why Rick would do this to himself.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "Series creator Dan Harmon said that he thought the concept originated from a writer suggesting an episode beginning with Rick turning himself into a pickle. They discussed his motivation and thought that he would do it \"because he could\" and to prove something to himself.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rats",
+      "start_ms": 489356,
+      "duration_ms": 6600,
+      "anchor": {
+        "text": "Don't worry, he died doing what he loved, being a dumb fucking rat.",
+        "cue_start_ms": 489356,
+        "near": [
+          {
+            "text": "Come on, come on, come on! Fresh, fresh, fresh!",
+            "cue_start_ms": 485185
+          },
+          {
+            "text": "Whoa, whoa, whoa, was this your friend?",
+            "cue_start_ms": 487555
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The first rats were too cute. The designers took off fur, hunched their backs and gave them boils.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "Harmon commented that initial designs for the rats were \"too adorable\" considering that Rick murders many of them: Melton said that fur was removed, boils were added and their backs became more arched.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "roach",
+      "start_ms": 359292,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Yes!",
+        "cue_start_ms": 359292,
+        "near": [
+          {
+            "text": "How is this even family therapy",
+            "cue_start_ms": 361228
+          },
+          {
+            "text": "if Dad's not invited and Grandpa won't come?",
+            "cue_start_ms": 363464
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The script got unusually specific here. The writers spelled out for the animators just how Rick gets the cockroach moving.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "According to Harmon, the writers gave more detailed instructions to animators than for most episodes, in particular \"about the process of hacking the cockroach to give Rick mobility\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "suit",
+      "start_ms": 614815,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "You were special to rats. Now they're dead.",
+        "cue_start_ms": 614815,
+        "near": [
+          {
+            "text": "I never gave you a name like Scar or Stripe or Goliath.",
+            "cue_start_ms": 608976
+          },
+          {
+            "text": "That's because, to me, you aren't special.",
+            "cue_start_ms": 612680
+          },
+          {
+            "text": "I guess it was me you should have impressed.",
+            "cue_start_ms": 617117
+          },
+          {
+            "text": "God damn it, I love myself.",
+            "cue_start_ms": 619452
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Kendra Melton estimates they tried 100 versions of that rat suit. The winner still let the pickle stand out.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "Character designer Kendra Melton estimated that Pickle Rick's rat suit underwent 100 different design versions. Maximus Pauson, also a character designer, stated that the one used was chosen so it \"emphasized the pickle-ness\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "therapy",
+      "start_ms": 1212111,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "You are the master of your universe,",
+        "cue_start_ms": 1212111,
+        "near": [
+          {
+            "text": "You chose to come here, you chose to talk",
+            "cue_start_ms": 1205238
+          },
+          {
+            "text": "to belittle my vocation, just as you chose to become a pickle.",
+            "cue_start_ms": 1208275
+          },
+          {
+            "text": "and yet you are dripping with rat blood and feces.",
+            "cue_start_ms": 1214447
+          },
+          {
+            "text": "Your enormous mind literally vegetating by your own hand.",
+            "cue_start_ms": 1217250
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Harmon was in therapy while writing this. He says an earlier version of himself would have let Rick get the last word.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "During the writing process, Harmon was undergoing a divorce and had entered therapy, which influenced the episode: he said of the speech Dr. Wong gives to Rick, \"I don't know if I could've written that two years ago [...] I would've made sure Rick got the final word\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "trejo",
+      "start_ms": 805973,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Or you can kill a pickle for me and earn your freedom.",
+        "cue_start_ms": 805973,
+        "near": [
+          {
+            "text": "He's not the only one.",
+            "cue_start_ms": 791324
+          },
+          {
+            "text": "You can stay, dead to the world and die in this room.",
+            "cue_start_ms": 801969
+          },
+          {
+            "text": "There is no freedom while you're leader breathes.",
+            "cue_start_ms": 810043
+          },
+          {
+            "text": "Our country is a prison.",
+            "cue_start_ms": 814381
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The voice behind the man sent to take down a pickle belongs to Danny Trejo.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "The episode received positive reviews, with critics praising the animation and design of Pickle Rick, the fight scenes, the performance of guest actor Danny Trejo (as Jaguar), and the episode's ending.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "win",
+      "start_ms": 1387754,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Jaguar!",
+        "cue_start_ms": 1387754,
+        "near": [
+          {
+            "text": "Oh, geez, Rick, I-I-I don't want to die!",
+            "cue_start_ms": 1380379
+          },
+          {
+            "text": "And now for the E-splat!",
+            "cue_start_ms": 1382715
+          },
+          {
+            "text": "Who? Who was that, Rick?",
+            "cue_start_ms": 1392925
+          },
+          {
+            "text": "That, Morty, is why you don't go to therapy.",
+            "cue_start_ms": 1394827
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "A pickle earned Rick and Morty its first Emmy. This won Outstanding Animated Program in 2018.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "It won Rick and Morty the 2018 Primetime Emmy Award for Outstanding Animated Program, the show's first Emmy Award.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wong",
+      "start_ms": 405973,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "I was told there was a grandpa that might be joining us?",
+        "cue_start_ms": 405973,
+        "near": [
+          {
+            "text": "Say, where did my family get off to?",
+            "cue_start_ms": 395295
+          },
+          {
+            "text": "Smith family, I'm Dr. Wong.",
+            "cue_start_ms": 397898
+          },
+          {
+            "text": "He got wrapped up in an experiment.",
+            "cue_start_ms": 408842
+          },
+          {
+            "text": "He's a scientist.",
+            "cue_start_ms": 411244
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jessica Gao pictured an Asian actor as Dr. Wong. The role went to Susan Sarandon when the team learned she was available.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Rick and Morty: Pickle Rick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386306936",
+          "quote": "Gao intended Wong to be played by an Asian actor. Guest star Susan Sarandon was then discovered to be available and given the role of the therapist, whose name was left unchanged.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

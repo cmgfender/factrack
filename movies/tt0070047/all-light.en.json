@@ -1,0 +1,97 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Exorcist",
+  "ids": {
+    "imdb": "tt0070047"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "director's cut",
+    "runtime_ms": 7920000,
+    "release": "The.Exorcist.1973.720p.BrRip.x264.bitloks.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "porridge",
+      "start_ms": 5147584,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "... then you must know my mother's maiden name.",
+        "cue_start_ms": 5130584,
+        "near": [
+          {
+            "text": "I'll see that she gets it.",
+            "cue_start_ms": 5118864
+          },
+          {
+            "text": "If that's true...",
+            "cue_start_ms": 5126497
+          }
+        ]
+      },
+      "text": "In rehearsal, the porridge dyed to look like pea soup hit Jason Miller in the chest. When they rolled the camera, it hit his face. That disgust was real.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Exorcist",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392491968",
+          "quote": "The film stars Ellen Burstyn, Max von Sydow, Jason Miller, and Linda Blair, and follows the demonic possession of a young girl and the attempt to rescue her through an exorcism by two Catholic priests.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: The Exorcist",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392491968",
+          "quote": "Friedkin also told Miller that the vomit, porridge colored to resemble pea soup and pumped through a hidden tube, would hit him in the chest during the projectile vomiting scene, and rehearsed it that way. But when filmed, the soup hit his face, resulting in his disgusted reaction.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "breath",
+      "start_ms": 6457243,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "MERRIN: ... who gave to your holy apostles...",
+        "cue_start_ms": 6457243,
+        "near": [
+          {
+            "text": "Almighty Lord, word of God the Father, Jesus Christ...",
+            "cue_start_ms": 6449193
+          },
+          {
+            "text": "... God and Lord of all creation...",
+            "cue_start_ms": 6453406
+          },
+          {
+            "text": "... the power to tramp underfoot serpents and scorpions.",
+            "cue_start_ms": 6459120
+          },
+          {
+            "text": "... your unworthy servant...",
+            "cue_start_ms": 6464459
+          }
+        ]
+      },
+      "text": "The bedroom was refrigerated so you could see the actors’ breath. The lights warmed it back up so fast that the crew could only shoot for three minutes at a time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Exorcist",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392491968",
+          "quote": "Friedkin wanted the bedroom set to be cold enough to see the actors' breath, as described in the novel. A $50,000 ($291,000 in 2025) refrigeration system was installed to cool the set to −20 °F (−29 °C). Since the set lighting warmed the air, it remained cold enough to film for only three minutes at a time.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

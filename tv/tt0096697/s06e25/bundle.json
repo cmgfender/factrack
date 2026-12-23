@@ -1,0 +1,536 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Simpsons: Who Shot Mr. Burns? (Part One)",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 6,
+    "episode": 25
+  },
+  "reference": {
+    "runtime_ms": 1357695,
+    "release": "The.Simpsons.S06E25.Who.Shot.Mr.Burns_Part.1.DVDRip.XviD-MEDiEVAL"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1357695,
+      "notes": {
+        "barney": 1048352,
+        "chocolate": 491502,
+        "clocks": 48394,
+        "dallas": 116379,
+        "decoys": 1179566,
+        "dial": 1259220,
+        "diploma": 343270,
+        "drilling": 585514,
+        "guess": 1297265,
+        "gun": 975113,
+        "moe": 729950,
+        "pavement": 910801,
+        "tito": 315409
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952303410,
+        "release": "The.Simpsons.S06E25.Who.Shot.Mr.Burns_Part.1.DVDRip.XviD-MEDiEVAL.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "barney",
+      "start_ms": 1048352,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "- I lost my bar. - I lost his bar.",
+        "cue_start_ms": 1046352,
+        "near": [
+          {
+            "text": "You bastard.",
+            "cue_start_ms": 1044808
+          },
+          {
+            "text": "He robbed the school of music.",
+            "cue_start_ms": 1049229
+          },
+          {
+            "text": "- He robbed it of financial security. - He robbed the school of Tito.",
+            "cue_start_ms": 1051106
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Barney was the writers’ original pick for the shooter. They figured a prison sentence could give his drinking jokes a few years off.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The making of “Who Shot Mr. Burns?”",
+          "url": "https://www.avclub.com/the-making-of-who-shot-mr-burns-1798280487",
+          "quote": "When Oakley and Weinstein pitched the idea at a season-six story retreat, The Simpsons writing staff liked the concept—except for the proposed ending. The original plan was to make boozehound Barney Gumble the shooter. Oakley and Weinstein thought jokes about the town drunk had grown stale; if Barney did it, he’d go to jail and not reappear for a few years.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false,
+      "spoiler": true
+    },
+    {
+      "id": "chocolate",
+      "start_ms": 491502,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "That's little Maggie Simpson, the baby who found my teddy bear Bobo.",
+        "cue_start_ms": 488502,
+        "near": [
+          {
+            "text": "- Oh, look. There's a photo in here. - Oh, yes.",
+            "cue_start_ms": 485582
+          },
+          {
+            "text": "And there's that Simpson mutt, my former guard dog.",
+            "cue_start_ms": 493382
+          },
+          {
+            "text": "And that's Bart Simpson. He was my heir for a brief period, you know.",
+            "cue_start_ms": 498721
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The order in which Burns eats the chocolates matters. Watch which member of the family shows up first underneath them.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "The making of “Who Shot Mr. Burns?”",
+          "url": "https://www.avclub.com/the-making-of-who-shot-mr-burns-1798280487",
+          "quote": "Burns talks about stealing candy from a baby. The box of chocolates Homer sends Burns is lined with a Simpsons family photo, and as Burns and Smithers gorge on the candy, Maggie is the first Simpson the audience sees.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "clocks",
+      "start_ms": 48394,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Washbasin fresh. That funk must be coming from one of the classrooms.",
+        "cue_start_ms": 47394,
+        "near": [
+          {
+            "text": "Is there nothing so intoxicating as the school hallway at early morn?",
+            "cue_start_ms": 36342
+          },
+          {
+            "text": "The school normally doesn't smell so rank.",
+            "cue_start_ms": 42848
+          },
+          {
+            "text": "Poor fellow. Crushed by his own water bottle.",
+            "cue_start_ms": 56280
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Check the clocks around Springfield. Nearly all of them read three or nine. Keep the direction of those hands in mind.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "Almost every clock is set at three or nine o'clock. The point of the clocks was to teach the viewer to view the sundial at the end upside down.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "dallas",
+      "start_ms": 116379,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Now, before we adjourn, I have one last matter of utmost importance.",
+        "cue_start_ms": 115379,
+        "near": [
+          {
+            "text": "Ralph, remember the time you thought the...?",
+            "cue_start_ms": 108831
+          },
+          {
+            "text": "I need to send this parcel with the profit projections to Pete Porter in Pasadena.",
+            "cue_start_ms": 119967
+          },
+          {
+            "text": "And it absolutely, positively, has to be there overnight.",
+            "cue_start_ms": 123637
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Matt Groening’s pitch was practically a casting change. He popped into the writers’ office and proposed doing Dallas’s “Who shot J.R.?” with Mr. Burns.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "The making of “Who Shot Mr. Burns?”",
+          "url": "https://www.avclub.com/the-making-of-who-shot-mr-burns-1798280487",
+          "quote": "One day in the early 1990s, as Simpsons writers Bill Oakley and Josh Weinstein were working on a script in their office, Matt Groening appeared at the door and blurted out an idea. “We should do an episode like ‘Who shot J.R.?’” Weinstein remembers the creator of the show saying, “but with Mr. Burns.”",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "The making of “Who Shot Mr. Burns?”",
+          "url": "https://www.avclub.com/the-making-of-who-shot-mr-burns-1798280487",
+          "quote": "“Who Shot J.R.?”, the smash-hit whodunit that unfolded across the third and fourth seasons of primetime soap Dallas in 1980, provided the perfect template for The Simpsons.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "decoys",
+      "start_ms": 1179566,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Perpetual twilight. Bathed in the glow of Burns brand electricity.",
+        "cue_start_ms": 1177566,
+        "near": [
+          {
+            "text": "Sorry, I was in the can.",
+            "cue_start_ms": 1171810
+          },
+          {
+            "text": "Hello, lamppost. What you knowing?",
+            "cue_start_ms": 1183697
+          },
+          {
+            "text": "I've come to watch your power flowing.",
+            "cue_start_ms": 1186658
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "David Mirkin tried to fool his own crew. He recorded decoy endings with just Harry Shearer and even hoped to leak them to the press.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "Due to the amount of interest in the ending of this episode, David Mirkin wrote several \"terrible endings\" and, with just Harry Shearer, recorded several alternate endings. His original intention was to fool the production staff and also leak the endings to various media outlets, but, much to his surprise, he was unsuccessful.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "dial",
+      "start_ms": 1259220,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "Mr. Burns has been shot.",
+        "cue_start_ms": 1258220,
+        "near": [
+          {
+            "text": "Won't... dignify that... with a response.",
+            "cue_start_ms": 1250889
+          },
+          {
+            "text": "It's a mask.",
+            "cue_start_ms": 1263652
+          },
+          {
+            "text": "Oh, wait, it is Burns.",
+            "cue_start_ms": 1268782
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Burns’s arms point west and south. Try reading the sundial from where he’s lying. That W turns into an M.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "The making of “Who Shot Mr. Burns?”",
+          "url": "https://www.avclub.com/the-making-of-who-shot-mr-burns-1798280487",
+          "quote": "Burns is shot, he collapses on top of a sundial with his arms pointed West and South. This was by design. From Burns’s perspective, his arms correspond to “M” and “S” not “W” and “S.” Throughout the episode, in a sly attempt to get viewers to read the sundial upside down, certain clocks had been set either to 3 o’clock or 9 o’clock.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false,
+      "spoiler": true
+    },
+    {
+      "id": "diploma",
+      "start_ms": 343270,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Principal Skinner, this is your secretary. One last student to see you.",
+        "cue_start_ms": 340270,
+        "near": [
+          {
+            "text": "More rubber stamps.",
+            "cue_start_ms": 337726
+          },
+          {
+            "text": "That's odd. I don't have a secretary.",
+            "cue_start_ms": 343816
+          },
+          {
+            "text": "Or an intercom. But send them in.",
+            "cue_start_ms": 346360
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Skinner picked up a new initial for this mystery. A diploma in his office gives his name as W. Seymour Skinner.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "The making of “Who Shot Mr. Burns?”",
+          "url": "https://www.avclub.com/the-making-of-who-shot-mr-burns-1798280487",
+          "quote": "Working the initials in took a bit of ingenuity. A shot of Principal Skinner’s high school diploma reveals that all of a sudden his full name is W. Seymour Skinner.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "drilling",
+      "start_ms": 585514,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Oil ho!",
+        "cue_start_ms": 583514,
+        "near": [
+          {
+            "text": "Soon that mighty apparatus will burst forth with its precious fluid.",
+            "cue_start_ms": 574838
+          },
+          {
+            "text": "Almost sexual, isn't it, Smithers?",
+            "cue_start_ms": 578967
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Burns has a real drilling technique to thank for that gusher. Writer Jace Richdale suggested slant drilling to get at the school’s oil.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The making of “Who Shot Mr. Burns?”",
+          "url": "https://www.avclub.com/the-making-of-who-shot-mr-burns-1798280487",
+          "quote": "The plot of “Who Shot Mr. Burns?” begins with Groundskeeper Willie discovering an oil well underneath Springfield Elementary. Burns promptly bogarts the newly found reserve by employing slant drilling. (Mirkin says writer Jace Richdale suggested the real-life method.) “A non-profit organization with oil?” Mr.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "guess",
+      "start_ms": 1297265,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Yeah, I'll give it a shot. I mean, you know, it's my job, right?",
+        "cue_start_ms": 1293265,
+        "near": [
+          {
+            "text": "I don't think we'll ever know who did this. Everyone in town's a suspect.",
+            "cue_start_ms": 1272911
+          },
+          {
+            "text": "Well, I couldn't possibly solve this mystery.",
+            "cue_start_ms": 1285924
+          },
+          {
+            "text": "Can you?",
+            "cue_start_ms": 1288802
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The contest winner guessed wrong. Nobody who answered the callback got it right. The winner took cash over a chance to be drawn into the show.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "Two hundred people were chosen at random from all valid entrants to receive that call and offer a guess, and anyone who either responded incorrectly or failed to answer the call was disqualified. The intent was that a winner would be randomly chosen from all those who gave the correct answer, but none of the 200 call-back recipients did so.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "One recipient who had answered incorrectly was chosen at random as the contest winner; this individual, Fayla Gibson of Washington D.C., did not watch the show and opted to accept a cash prize in lieu of being animated.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "gun",
+      "start_ms": 975113,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "How can you have a house without a gun?",
+        "cue_start_ms": 974113,
+        "near": [
+          {
+            "text": "Guns are dangerous. And I won't have them in this house.",
+            "cue_start_ms": 970317
+          },
+          {
+            "text": "What if a bear came through the door?",
+            "cue_start_ms": 976490
+          },
+          {
+            "text": "I'm going to bury it in the yard where little hands can't get to it.",
+            "cue_start_ms": 979785
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Even Grampa’s gun gets in on the initials game. Smith & Wesson gives you S and W, the letters on Skinner’s diploma in reverse.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "Grampa's gun is a S mith & W esson .",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "The making of “Who Shot Mr. Burns?”",
+          "url": "https://www.avclub.com/the-making-of-who-shot-mr-burns-1798280487",
+          "quote": "Working the initials in took a bit of ingenuity. A shot of Principal Skinner’s high school diploma reveals that all of a sudden his full name is W. Seymour Skinner.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "moe",
+      "start_ms": 729950,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "Man alive! There are men alive in here.",
+        "cue_start_ms": 727950,
+        "near": [
+          {
+            "text": "Hey, if you guys are getting loaded off them fumes, I'll have to charge you.",
+            "cue_start_ms": 723988
+          },
+          {
+            "text": "I'm detecting over 20 different toxins in the air.",
+            "cue_start_ms": 730995
+          },
+          {
+            "text": "Everybody out. As long as Burns is pumping oil, this bar is closed.",
+            "cue_start_ms": 736375
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Moe needed a surname for this mystery. The writers went hunting in the S section of a phone book. Their pick, Szyslak, went on his liquor license.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "The making of “Who Shot Mr. Burns?”",
+          "url": "https://www.avclub.com/the-making-of-who-shot-mr-burns-1798280487",
+          "quote": "And until “Who Shot Mr. Burns?”, Moe didn’t even have a last name. Oakley and Weinstein had heard that Gilligan’s Island creator Sherwood Schwartz plucked the title character’s name from a Los Angeles phone book, and the writers did a similar thing for Springfield’s favorite surly barkeep, scanning the “S” section, settling on “Szyslak,” and displaying it on Moe’s liquor license in “Who Shot",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "The making of “Who Shot Mr. Burns?”",
+          "url": "https://www.avclub.com/the-making-of-who-shot-mr-burns-1798280487",
+          "quote": "Mr. Burns? (Part One).” When Mr.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pavement",
+      "start_ms": 910801,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "- Stop it. Stop it. Stop it! - Look out!",
+        "cue_start_ms": 912801,
+        "near": [
+          {
+            "text": "Who is that blubber-pot? Who is that bafflewit?",
+            "cue_start_ms": 906670
+          },
+          {
+            "text": "Lummox. Puddinghead. Mooncalf. Limpnoodle.",
+            "cue_start_ms": 909131
+          },
+          {
+            "text": "Goldbricker. Drizzlepuss...",
+            "cue_start_ms": 911300
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Freeze on Homer crossing the pavement. He briefly blocks just enough of the lettering to leave “NO” and an arrow pointing at himself.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "Just before entering Mr. Burns' office to spray paint his name, Homer passes in front of the words \"ONLY IN\" on the pavement (upside down from the viewer's perspective), and very briefly blocks all of the letters except \"NO\" and a small arrow pointing at him.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "tito",
+      "start_ms": 315409,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "- Tito Puente! - Tito Puente!",
+        "cue_start_ms": 312409,
+        "near": [
+          {
+            "text": "We've got a great instructor lined up.",
+            "cue_start_ms": 307821
+          },
+          {
+            "text": "He's ready to give up the professional mambo circuit...",
+            "cue_start_ms": 315829
+          },
+          {
+            "text": "...and settle into a nice teaching job.",
+            "cue_start_ms": 318791
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Matt Groening was the Tito Puente fan. The writers knew so little about their guest that they expected the drummer to sing.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "Tito Puente and his Latin jazz ensemble appear in the episode and sing the song \"Señor Burns\". Oakley and Weinstein were unfamiliar with Puente, but wrote him into the episode due to Groening being a fan of his. They figured he would sing the song, but after discovering that Puente was not a singer, but a drummer, the lyrics were instead sung by one of Puente's band members.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

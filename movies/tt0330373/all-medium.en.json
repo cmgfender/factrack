@@ -1,0 +1,789 @@
+{
+  "format": "factrack/0.2",
+  "title": "Harry Potter and the Goblet of Fire",
+  "ids": {
+    "imdb": "tt0330373"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9420000,
+    "release": "Harry.Potter.and.the.Goblet.of.Fire.2005.1080p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "seven-sisters",
+      "start_ms": 359242,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'll bet that cleared your sinuses, eh?",
+        "cue_start_ms": 359242,
+        "near": [
+          {
+            "text": "Let go, kids!",
+            "cue_start_ms": 343310
+          },
+          {
+            "text": "- What?! - Let go!",
+            "cue_start_ms": 344603
+          },
+          {
+            "text": "- Total shambles, as per usual. - Thanks.",
+            "cue_start_ms": 362871
+          }
+        ]
+      },
+      "text": "The Portkey landing was filmed at Seven Sisters Country Park in East Sussex, with the actors hung on Kirby wires.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "the cliff where the characters land with the Portkey was located in Seven Sisters Country Park in Seaford, East Sussex. Kirby wires were used to suspend the actors in the air during the landing scene.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ship-sails",
+      "start_ms": 964431,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, there's something you don't see every day.",
+        "cue_start_ms": 964431,
+        "near": []
+      },
+      "text": "The Durmstrang ship rising from the lake was one of ILM's hardest shots: CG water had to push CG sails, which had never been done. One artist spent five or six months on it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-1-hogwarts-magic-spells-and-miscellaneous-wizardry",
+          "quote": "it required a fluid simulation engine to run and interact with a cloth simulation engine, which had never been done before!",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-1-hogwarts-magic-spells-and-miscellaneous-wizardry",
+          "quote": "We had one person on it for five or six months, and up to 10 artists at the end.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-films",
+      "start_ms": 1338847,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Goblet of Fire.",
+        "cue_start_ms": 1338847,
+        "near": [
+          {
+            "text": "That's rubbish! You don't know what you're doing!",
+            "cue_start_ms": 1312946
+          },
+          {
+            "text": "- Silence! - They're not too happy about that, then.",
+            "cue_start_ms": 1315699
+          },
+          {
+            "text": "Anyone wishing to submit themselves to the tournament...",
+            "cue_start_ms": 1341850
+          }
+        ]
+      },
+      "text": "The 636-page book nearly became two films. Columbus suggested a split, but Warner Bros. wasn't interested, and Kloves never found a place to break it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "On adapting the 636-page book into a single feature-length film, Kloves commented, \"we always thought it would be two movies, but we could never figure out a way to break it in two.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "Columbus advised Heyman of splitting Goblet of Fire into two separate films due to its length, but Warner Bros. Pictures showed no interest in the idea.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "age-line-shot",
+      "start_ms": 1788046,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You see this? This is an Age Line.",
+        "cue_start_ms": 1788046,
+        "near": [
+          {
+            "text": "- Oh, yeah? - And why is that, Granger?",
+            "cue_start_ms": 1785377
+          },
+          {
+            "text": "Dumbledore drew it himself.",
+            "cue_start_ms": 1791174
+          }
+        ]
+      },
+      "text": "The twins getting thrown out of the Age Line was Rising Sun's master shot for the fire look, with around 40 fire elements in it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-2-wizard-competitions-deatheaters-and-voldemort",
+          "quote": "applied the different looks to a nominated master shot the one where the Weasley twins are thrown out of the Age Line. This shot contained around 40 different fire elements.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "angry-dumbledore",
+      "start_ms": 2121963,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Did you put your name in the Goblet of Fire?",
+        "cue_start_ms": 2121963,
+        "near": [
+          {
+            "text": "- Everything is a conspiracy theory! - I protest.",
+            "cue_start_ms": 2118460
+          },
+          {
+            "text": "- Harry. - I protest!",
+            "cue_start_ms": 2120629
+          },
+          {
+            "text": "- No, sir. - Did you ask one of the older students...",
+            "cue_start_ms": 2124007
+          }
+        ]
+      },
+      "text": "In the book Dumbledore asks this calmly. The film makes him angry and panicked enough to grab Harry and demand an answer.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "In the book, he asks calmly whereas in the film, he appears much angrier and panic stricken, to the point that he even manhandles Harry and demands an answer from him.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sirius-cameras",
+      "start_ms": 2541383,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sirius.",
+        "cue_start_ms": 2541383,
+        "near": [
+          {
+            "text": "And make sure you're alone.",
+            "cue_start_ms": 2539422
+          },
+          {
+            "text": "P. S:",
+            "cue_start_ms": 2543051
+          }
+        ]
+      },
+      "text": "Buf filmed Gary Oldman with five synchronized cameras and used his tracked face to drive these CG logs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-1-hogwarts-magic-spells-and-miscellaneous-wizardry",
+          "quote": "we filmed Gary performing the scene in front of five synchronized cameras positioned at 180° around him.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-1-hogwarts-magic-spells-and-miscellaneous-wizardry",
+          "quote": "We then tracked his facial movements with our proprietary motion capture software, and applied this data to our CG logs.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "horntail-animatronic",
+      "start_ms": 2921054,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Poor Ron nearly fainted just seeing him, you know.",
+        "cue_start_ms": 2924057
+      },
+      "text": "The Horntail in this scene is a 40-foot animatronic that really breathes fire, built by John Richardson and Nick Dudman. It later appeared at the film's premiere.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "One of the features of the premiere was an animatronic, fire-breathing Hungarian Horntail. The 40-foot-long dragon, used during the scene where Hagrid leads Harry into the forest at night before the first task, was designed and built by special effects supervisor John Richardson and creature effects/makeup supervisor Nick Dudman.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "quarry-set",
+      "start_ms": 3431606,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. Diggory, at the sound of the cannon, you may...",
+        "cue_start_ms": 3431606,
+        "near": [
+          {
+            "text": "Any questions?",
+            "cue_start_ms": 3426434
+          },
+          {
+            "text": "Very well. Good luck, champions.",
+            "cue_start_ms": 3428770
+          },
+          {
+            "text": "Diggory! Diggory! Diggory!",
+            "cue_start_ms": 3443076
+          }
+        ]
+      },
+      "text": "The rock quarry arena was built in two sections at Leavesden; Stuart Craig called it one of the biggest sets of the series. Steall Falls in Glen Nevis also features.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "The rock quarry set for the first task, where Harry faces off with the Hungarian Horntail, was built in two sections at Leavesden Studios. Craig called it \"one of the biggest sets we've ever built for any of the films.\"",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "the first task of the Triwizard Tournament was filmed at the Steall Falls in Glen Nevis and Black Rock Gorge",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dragon-team",
+      "start_ms": 3779121,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Yes, Harry! - Knew you wouldn't die. Lose a leg.",
+        "cue_start_ms": 3779121,
+        "near": [
+          {
+            "text": "- Or an arm. - Pack it in altogether?",
+            "cue_start_ms": 3781998
+          }
+        ]
+      },
+      "text": "ILM's dragon took at least 50 people more than a year. Shot work alone ran nine months.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Christian Science Monitor",
+          "url": "https://m.csmonitor.com/2005/1129/p18s02-hfes.html",
+          "quote": "The whole process involved at least 50 people for more than a year.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "The Christian Science Monitor",
+          "url": "https://m.csmonitor.com/2005/1129/p18s02-hfes.html",
+          "quote": "The shot production went on for another nine months",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "be-funny",
+      "start_ms": 4082507,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something's about to burst out of Eloise Midgen, but I don't think it's a swan.",
+        "cue_start_ms": 4082507,
+        "near": [
+          {
+            "text": "...Ionging to burst forth and take flight.",
+            "cue_start_ms": 4079963
+          },
+          {
+            "text": "Inside every boy, a lordly lion prepared to prance.",
+            "cue_start_ms": 4086678
+          }
+        ]
+      },
+      "text": "Warner boss Alan Horn's one request after Newell's thriller pitch: don't forget to be funny. Newell admits he hadn't seen it as a comedy at all.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Dark Horizons",
+          "url": "https://www.darkhorizons.com/?p=29050",
+          "quote": "you won’t forget to be funny will you, because that’s why we’re really interested in you",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Dark Horizons",
+          "url": "https://www.darkhorizons.com/?p=29050",
+          "quote": "And of course I hadn’t thought it was a comedy at all.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ice-hall",
+      "start_ms": 4589890,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "As for you, Mr. Weasley, you may proceed into the Great Hall with Miss Patil.",
+        "cue_start_ms": 4589890,
+        "near": [
+          {
+            "text": "- Surely I told you that. - No.",
+            "cue_start_ms": 4582924
+          },
+          {
+            "text": "Well, now you know.",
+            "cue_start_ms": 4586136
+          },
+          {
+            "text": "- Oh, there you are. - Come on, then.",
+            "cue_start_ms": 4593852
+          }
+        ]
+      },
+      "text": "The book calls the ball an ice palace, so Stephenie McMillan's team gave the Great Hall a ceiling of ice, silver walls, ice sculptures and frosted food. Temime made 300+ costumes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "As the novel described it as an ice palace, they decided to make \"the magic ceiling out of ice\", covering the walls in reflective silver",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "McMillan and fellow set decorator Lee Sandales also created \"magical ice sculptures, iced drinks and frosted food\".",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "For the Yule Ball, Temime created more than 300 costumes.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "yule-december",
+      "start_ms": 4922931,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- They get scary when they get older. - Ron, you spoiled everything!",
+        "cue_start_ms": 4922931,
+        "near": [
+          {
+            "text": "Never mind! Off to bed, both of you.",
+            "cue_start_ms": 4917592
+          },
+          {
+            "text": "What's this about?",
+            "cue_start_ms": 4927102
+          }
+        ]
+      },
+      "text": "The Yule Ball was shot in December 2004.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391718621",
+          "quote": "The Yule Ball scene was filmed in December 2004.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "egg-bubbles",
+      "start_ms": 5236411,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Kicked the habit. Myrtle, did you say, \"Try putting it in the water\"?",
+        "cue_start_ms": 5236411,
+        "near": [
+          {
+            "text": "Polyjuice Potion?",
+            "cue_start_ms": 5233867
+          }
+        ]
+      },
+      "text": "On set the egg was a real glass prop. Newell wanted it more ethereal, so Animal Logic added animated 3D glass bubbles.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-2-wizard-competitions-deatheaters-and-voldemort",
+          "quote": "On set, the egg was filmed as a practical glass prop, but director Mike Newell wanted it to look more ethereal than could be achieved in camera.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-2-wizard-competitions-deatheaters-and-voldemort",
+          "quote": "I animated 3D glass bubbles and lit them with a realistic glass shader.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dry-for-wet",
+      "start_ms": 5544219,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, my God. I've killed Harry Potter.",
+        "cue_start_ms": 5544219,
+        "near": [
+          {
+            "text": "After that, they'll be on their own. No magic will save them.",
+            "cue_start_ms": 5506723
+          },
+          {
+            "text": "You may begin at the sound of the cannon.",
+            "cue_start_ms": 5511144
+          },
+          {
+            "text": "- What's the matter with him? - I don't know, I can't see him.",
+            "cue_start_ms": 5539923
+          }
+        ]
+      },
+      "text": "The crew first tried \"dry for wet\", hanging actors in wind to fake water, but the hair didn't move convincingly. So they shot it for real underwater.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "the filmmakers tried a technique called dry for wet, where actors are suspended and wind is blown on them to simulate being underwater, but found \"the hair didn't undulate convincingly.\" The sequence was then filmed in a large underwater tank",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "choreographer",
+      "start_ms": 5920345,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Next to last. Fleur never got past the Grindylows.",
+        "cue_start_ms": 5920345,
+        "near": [
+          {
+            "text": "I finished last, Hermione.",
+            "cue_start_ms": 5917467
+          },
+          {
+            "text": "Krum! Krum! Krum!",
+            "cue_start_ms": 5924641
+          }
+        ]
+      },
+      "text": "For the grindylow swarms, Framestore wrote software called Choreographer to hand-animate huge numbers of them at once.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-2-wizard-competitions-deatheaters-and-voldemort",
+          "quote": "we developed a piece of software called Choreographer that allowed us to use hand animation while manipulating huge numbers of models.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "trials-merged",
+      "start_ms": 6323331,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Severus Snape was indeed a Death Eater and, prior to Lord Voldemort's downfall...",
+        "cue_start_ms": 6323331,
+        "near": [
+          {
+            "text": "No! Wait, please! Please, I have more! What about Snape? Severus Snape?",
+            "cue_start_ms": 6315282
+          },
+          {
+            "text": "As the council is aware, I've given evidence on this matter.",
+            "cue_start_ms": 6320162
+          },
+          {
+            "text": "...turned spy for us at great personal risk. - It's a lie!",
+            "cue_start_ms": 6327461
+          }
+        ]
+      },
+      "text": "Harry sees three separate Death Eater trials in the book's Pensieve. The film merges them into this one sequence.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "For example, the three Death Eater trials Harry witnesses in the Pensieve are merged into one sequence.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "maze-hedges",
+      "start_ms": 6724691,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "In the maze, you'll find no dragons or creatures of the deep.",
+        "cue_start_ms": 6724691,
+        "near": [
+          {
+            "text": "...he or she need only send up red sparks with their wands.",
+            "cue_start_ms": 6712804
+          },
+          {
+            "text": "Contestants! Gather around. Quickly!",
+            "cue_start_ms": 6717642
+          },
+          {
+            "text": "Instead, you'll face something even more challenging.",
+            "cue_start_ms": 6729196
+          }
+        ]
+      },
+      "text": "The maze's hedges were real, built 20 to 40 feet tall, then extended with CGI.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303448",
+          "quote": "hedge walls ranging from 20 to 40 feet (6–12 m) tall were constructed and enhanced with computer-generated imagery",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rebirth-layers",
+      "start_ms": 7287963,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Dark Lord shall rise...",
+        "cue_start_ms": 7287963,
+        "near": [
+          {
+            "text": "...again.",
+            "cue_start_ms": 7291675
+          },
+          {
+            "text": "And blood of the enemy...",
+            "cue_start_ms": 7269861
+          }
+        ]
+      },
+      "text": "MPC's wide shot of the rebirth stacked around 13 elements, each with five to 20 render layers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-2-wizard-competitions-deatheaters-and-voldemort",
+          "quote": "The wide shot of the transformation contained around 13 elements and each of them had between five and 20 layers.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-12a",
+      "start_ms": 7623715,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Crucio!",
+        "cue_start_ms": 7623715,
+        "near": [
+          {
+            "text": "- That's better. And now... - No.",
+            "cue_start_ms": 7618960
+          },
+          {
+            "text": "Crucio!",
+            "cue_start_ms": 7628053
+          }
+        ]
+      },
+      "text": "This was the first Potter film rated 12A in Britain. In the US it got a PG-13 for fantasy violence and frightening images.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391718621",
+          "quote": "Goblet of Fire was the first instalment in the series to be rated 12A by the BBFC",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391718621",
+          "quote": "it received a PG-13 rating from the MPAA for \"sequences of fantasy violence and frightening images\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "52-weeks",
+      "start_ms": 7945120,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Are you all right, Potter?",
+        "cue_start_ms": 7945120,
+        "near": [
+          {
+            "text": "Does it hurt? That?",
+            "cue_start_ms": 7947414
+          }
+        ]
+      },
+      "text": "The shoot ran 52 weeks and used 1.9 million feet of film. Editor Mick Audsley was on a 70-week schedule.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "CineMontage",
+          "url": "https://cinemontage.org/goblet-of-fire/",
+          "quote": "We had a very long shoot–52 weeks. That’s a 70-week schedule for me.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "CineMontage",
+          "url": "https://cinemontage.org/goblet-of-fire/",
+          "quote": "1.9 million feet of film was shot.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-galleons",
+      "start_ms": 8404621,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I put you in terrible danger this year, Harry. I'm sorry.",
+        "cue_start_ms": 8404621,
+        "near": []
+      },
+      "text": "Harry is never shown getting the 1,000-galleon prize, or giving it away as he does in the book.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391718621",
+          "quote": "Harry is never seen either receiving or giving away the 1,000 galleons in prize winnings.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "imax-record",
+      "start_ms": 8730000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Harry will, won't you? - Yeah. Every week.",
+        "cue_start_ms": 8581006,
+        "near": [
+          {
+            "text": "I won't. You know I won't.",
+            "cue_start_ms": 8577169
+          }
+        ]
+      },
+      "text": "IMAX screens alone took $20,033,758, a per-screen record for a remastered 2-D IMAX release.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Goblet of Fire (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391718621",
+          "quote": "In IMAX theatres only, the film grossed a total of US$20,033,758 worldwide for a cumulative per-screen average of $188,998 thus setting a new record and a new milestone for a digitally remastered 2-D IMAX release.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "miniatures",
+      "start_ms": 9240000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Harry will, won't you? - Yeah. Every week.",
+        "cue_start_ms": 8581006,
+        "near": [
+          {
+            "text": "I won't. You know I won't.",
+            "cue_start_ms": 8577169
+          }
+        ]
+      },
+      "text": "Cinesite built the miniatures. Harry's long pull-back to the owlery combined 10th, 12th and 24th scale models.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-1-hogwarts-magic-spells-and-miscellaneous-wizardry",
+          "quote": "Cinesite also produced the many miniature elements for the movie",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/harry-potter-and-goblet-fire-part-1-hogwarts-magic-spells-and-miscellaneous-wizardry",
+          "quote": "The shot combined motion control plates of 10th, 12th and 24th scale model elements",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

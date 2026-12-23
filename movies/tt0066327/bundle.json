@@ -1,0 +1,79 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Santa Claus Is Comin' to Town",
+  "ids": {
+    "imdb": "tt0066327"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 3027324,
+    "release": "Santa.Claus.Is.Comin'.to.Town.1970.1080p.BluRay.AC3.x264-Slappy"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "wood"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 3027324,
+      "notes": {
+        "wood": 43038
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1956170094,
+        "release": "Santa.Claus.Is.Comin'.to.Town.1970.1080p.BluRay.AC3.x264-Slappy.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "wood",
+      "start_ms": 43038,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My name's special delivery Kloogle...",
+        "cue_start_ms": 39038,
+        "near": [
+          {
+            "text": "Doggone thing always conks out when you...",
+            "cue_start_ms": 34033
+          },
+          {
+            "text": "Well, hello there!",
+            "cue_start_ms": 37036
+          },
+          {
+            "text": "Oh, I've got lots of letters for Santa today,",
+            "cue_start_ms": 43042
+          },
+          {
+            "text": "and every year, they're the same.",
+            "cue_start_ms": 46045
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That’s Fred Astaire narrating a world built of wood and plastic. The Japanese stop-motion process behind these characters was called Animagic.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Santa Claus Is Comin' to Town (TV special)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392305710",
+          "quote": "The film is narrated by Fred Astaire and stars the voices of Mickey Rooney, Keenan Wynn, Robie Lester, Joan Gardner and Paul Frees, as well as an assistant song performance by the Westminster Children's Choir.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Santa Claus Is Comin' to Town (TV special)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392305710",
+          "quote": "The special was created using Japanese stop-motion animation called \"Animagic\", in which all the characters are made of wood and plastic and animated via stop-motion photography.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

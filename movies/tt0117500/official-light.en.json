@@ -1,0 +1,87 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Rock",
+  "ids": {
+    "imdb": "tt0117500"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 8160000,
+    "release": "The.Rock.1996.720p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "balcony",
+      "start_ms": 2535921,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "- You hoist him in! - Yaah! Oh!",
+        "cue_start_ms": 2535921,
+        "near": [
+          {
+            "text": "-# Hold me like you'll never--# - Come on, have a scallop. Catch.",
+            "cue_start_ms": 2526328
+          },
+          {
+            "text": "Help! Help! Help!",
+            "cue_start_ms": 2539936
+          },
+          {
+            "text": "- Where's Mason? - Hang on!",
+            "cue_start_ms": 2541865
+          }
+        ]
+      },
+      "text": "The Fairmont in San Francisco kept getting calls from people who’d spotted a man dangling from a balcony. The film crew was shooting right there at the hotel.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Rock (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390420667",
+          "quote": "The scene in which FBI Director Womack is thrown off the balcony was filmed on location at the Fairmont Hotel in San Francisco. The filming led to numerous calls to the hotel by people who saw a man dangling from the balcony.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tours",
+      "start_ms": 4126679,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Ninety-seven paces to the shower room.",
+        "cue_start_ms": 4126679,
+        "near": [
+          {
+            "text": "West storm drain's clear.",
+            "cue_start_ms": 4119693
+          },
+          {
+            "text": "The Eagles are now at the access tunnel. They're right under the shower room.",
+            "cue_start_ms": 4134603
+          }
+        ]
+      },
+      "text": "Alcatraz stayed open for tours. The crew had to fit the prison shoot around the visitors.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Rock (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390420667",
+          "quote": "Most of The Rock was shot on location in the Alcatraz Prison on Alcatraz Island. As it is governed by the National Park Service, it was not possible to close Alcatraz, and much of the filming had to accommodate tour parties.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

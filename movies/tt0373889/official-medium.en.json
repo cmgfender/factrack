@@ -1,0 +1,641 @@
+{
+  "format": "factrack/0.2",
+  "title": "Harry Potter and the Order of the Phoenix",
+  "ids": {
+    "imdb": "tt0373889"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8280000,
+    "release": "Harry.Potter.and.the.Order.of.the.Phoenix.2007.1080p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "goldenberg",
+      "start_ms": 211386,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Dudley, run.",
+        "cue_start_ms": 211386,
+        "near": [
+          {
+            "text": "- I'm not doing anything. - We're getting out of here, Dudley.",
+            "cue_start_ms": 156372
+          },
+          {
+            "text": "Come on, Dudley, hurry up.",
+            "cue_start_ms": 159500
+          },
+          {
+            "text": "Expecto Patronum.",
+            "cue_start_ms": 249007
+          }
+        ]
+      },
+      "text": "With Steve Kloves busy, Michael Goldenberg wrote this one. He'd been considered for the first film; Kloves returned for the rest of the series.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Steve Kloves, the screenwriter of the first four Potter films, had other commitments. Michael Goldenberg, who was considered to pen the first film in the series, filled in and wrote the script. Kloves subsequently returned to write all remaining instalments of the series.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thames-flight",
+      "start_ms": 543595,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You haven't been. Not yet. Kingsley, you take point.",
+        "cue_start_ms": 543595,
+        "near": [
+          {
+            "text": "- What are you doing here? - Rescuing you, of course.",
+            "cue_start_ms": 534794
+          },
+          {
+            "text": "But where are we going? The letter said I've been expelled.",
+            "cue_start_ms": 540717
+          },
+          {
+            "text": "But the letter said...",
+            "cue_start_ms": 546181
+          }
+        ]
+      },
+      "text": "The Order's flight to Grimmauld Place follows the real River Thames, past landmarks like the London Eye, Big Ben and HMS Belfast.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "One of the locations in England is the River Thames, used for the flight of the Order of the Phoenix to Number Twelve",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "This sequence also includes such landmarks as the London Eye, Canary Wharf, Big Ben, Buckingham Palace, and HMS Belfast.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phone-box",
+      "start_ms": 1096774,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I've never used the visitors' entrance before. Should be fun.",
+        "cue_start_ms": 1096774,
+        "near": [
+          {
+            "text": "Ingenious, these Muggles.",
+            "cue_start_ms": 1073667
+          },
+          {
+            "text": "Here we are.",
+            "cue_start_ms": 1093145
+          },
+          {
+            "text": "Right. Good. I'll just get my Muggle money.",
+            "cue_start_ms": 1101946
+          }
+        ]
+      },
+      "text": "The visitors' entrance is a real red phone box near Scotland Yard.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "A red telephone booth near Scotland Yard was used as Harry and Arthur Weasley enter the Ministry",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kings-cross",
+      "start_ms": 1541554,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Padfoot. Are you barking mad?",
+        "cue_start_ms": 1541554,
+        "near": [
+          {
+            "text": "You'll blow the entire operation.",
+            "cue_start_ms": 1544807
+          }
+        ]
+      },
+      "text": "Platform nine and three-quarters is King's Cross station once more, as in the earlier films.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Filming at platform nine and three-quarters took place at King's Cross station, as it has in the past.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "exam-break",
+      "start_ms": 2198379,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...which, after all, is what school is all about.",
+        "cue_start_ms": 2198379,
+        "near": [
+          {
+            "text": "...that a theoretical knowledge will be sufficient...",
+            "cue_start_ms": 2193333
+          },
+          {
+            "text": "...to get you through your examinations...",
+            "cue_start_ms": 2196252
+          },
+          {
+            "text": "And how's theory supposed to prepare us for what's out there?",
+            "cue_start_ms": 2201007
+          }
+        ]
+      },
+      "text": "Real exams paused the shoot: filming took a two-month break from May 2006 so Radcliffe could sit his AS Levels and Watson her GCSEs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Filming was put on a two-month hiatus starting in May 2006 so Radcliffe could sit his A/S Levels and Watson could sit her GCSE exams.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "burnham-beeches",
+      "start_ms": 2594985,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- What are they? - They're called Thestrals.",
+        "cue_start_ms": 2594985,
+        "near": [
+          {
+            "text": "Unfortunately, all my shoes have mysteriously disappeared.",
+            "cue_start_ms": 2580971
+          },
+          {
+            "text": "I suspect Nargles are behind it.",
+            "cue_start_ms": 2585559
+          },
+          {
+            "text": "They're quite gentle, really, but people avoid them because they're a bit...",
+            "cue_start_ms": 2599281
+          }
+        ]
+      },
+      "text": "Hagrid introducing his class to Thestrals was shot at Burnham Beeches but cut. Yates's first cut ran three hours, 45 minutes too long.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Burnham Beeches was used for filming the scene where Hagrid introduces his fifth-year Care of magical creatures class to Thestrals",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "he had originally shot a three-hour cut of Order of the Phoenix. However, some material had to be cut out in the final edit, as the movie was 45 minutes too long.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thompson-fun",
+      "start_ms": 2923064,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's Professor Trelawney.",
+        "cue_start_ms": 2923064,
+        "near": [
+          {
+            "text": "Cho. What's going on?",
+            "cue_start_ms": 2920729
+          }
+        ]
+      },
+      "text": "Emma Thompson came back as Trelawney here and again in Deathly Hallows – Part 2. She has called working on the series \"great fun\".",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Emma Thompson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390365473",
+          "quote": "She later reprised the role in Order of the Phoenix (2007) and Deathly Hallows – Part 2 (2011), and has described her time working on the popular franchise as \"great fun\".",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dneg",
+      "start_ms": 3546523,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You're just flourishing your wand too much. Try it like this. Expelliarmus.",
+        "cue_start_ms": 3546523,
+        "near": [
+          {
+            "text": "It's brilliant. It's like Hogwarts wants us to fight back.",
+            "cue_start_ms": 3522416
+          },
+          {
+            "text": "I'm hopeless.",
+            "cue_start_ms": 3544980
+          },
+          {
+            "text": "Charming, Ronald. But, yes, that is the general idea.",
+            "cue_start_ms": 3517411
+          }
+        ]
+      },
+      "text": "The film has over 1,400 effects shots. Double Negative made more than 950, including the Room of Requirement, the forest, the Hall of Prophecies and the Death Chamber.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The film required over 1,400 visual effects shots, and the London-based company Double Negative created more than 950 of them.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Double Negative was largely responsible for sequences in the Room of Requirement, the Forbidden Forest, the Hall of Prophecies, and the Death Chamber.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leung-kiss",
+      "start_ms": 3992763,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, how was it?",
+        "cue_start_ms": 3992763,
+        "near": [
+          {
+            "text": "I'm sure Harry's kissing was more than satisfactory.",
+            "cue_start_ms": 4002148
+          },
+          {
+            "text": "I mean, she was sort of crying.",
+            "cue_start_ms": 3997893
+          }
+        ]
+      },
+      "text": "As Harry's first romance, Katie Leung's on-screen kiss with Daniel Radcliffe got heavy media coverage. She put off art college to make this film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Katie Leung",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390163098",
+          "quote": "As a result, Leung and co-star Daniel Radcliffe (Harry) shared an on-screen kiss that received much media coverage.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Katie Leung",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390163098",
+          "quote": "Leung delayed plans to go to art college and university to film Harry Potter and the Order of the Phoenix.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rowling-fax",
+      "start_ms": 4427157,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is the Black family tree.",
+        "cue_start_ms": 4427157,
+        "near": [
+          {
+            "text": "I offered it to Dumbledore as headquarters for the Order.",
+            "cue_start_ms": 4417522
+          },
+          {
+            "text": "About the only useful thing I've been able to do.",
+            "cue_start_ms": 4422486
+          },
+          {
+            "text": "My deranged cousin.",
+            "cue_start_ms": 4430452
+          }
+        ]
+      },
+      "text": "The Black family tapestry spans three walls. When the producers asked about each name and birth year, Rowling faxed them the entire family tree.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The set of Number Twelve, Grimmauld Place contains the Black family tapestry spread across three walls; when the producers told Rowling they wanted to visualise the details of each name and birth year, she faxed them a complete copy of the entire tree.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mccrory-bellatrix",
+      "start_ms": 4815631,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...cousin of escapee Bellatrix Lestrange.",
+        "cue_start_ms": 4815631,
+        "near": [
+          {
+            "text": "...by a man with personal experience in escaping from Azkaban...",
+            "cue_start_ms": 4805579
+          },
+          {
+            "text": "...notorious mass murderer Sirius Black...",
+            "cue_start_ms": 4809958
+          },
+          {
+            "text": "Dumbledore warned Fudge this could happen.",
+            "cue_start_ms": 4830312
+          }
+        ]
+      },
+      "text": "Helen McCrory was first cast as Bellatrix but withdrew when she became pregnant, as she couldn't do the Ministry battle scenes. She later played Narcissa Malfoy.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "On 2 February 2006, it was announced that McCrory had indeed been cast as Bellatrix. However, in April 2006 she revealed that she was three months pregnant and withdrew from the film because she would not have been able to perform the intense battle sequences in the Ministry of Magic",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "McCrory was subsequently cast as Narcissa Malfoy from Harry Potter and the Half-Blood Prince onwards.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "forest-set",
+      "start_ms": 5318635,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And they're dangerous at the best of times.",
+        "cue_start_ms": 5318635,
+        "near": [
+          {
+            "text": "I've never seen the centaurs so riled.",
+            "cue_start_ms": 5315799
+          },
+          {
+            "text": "The Ministry restricts their territory much more...",
+            "cue_start_ms": 5322138
+          }
+        ]
+      },
+      "text": "The forest is a stage set at Leavesden, big enough to get lost in. Its trees stopped at about 25 feet, so every look up into the canopy is a digital extension.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "The set was big enough that it was quite possible to lose your direction within all the enormous trees!",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "the trees topped out at about 25 feet",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "All up angles into the forest canopy required extensions.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phelps-table-read",
+      "start_ms": 5761246,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All right, professor!",
+        "cue_start_ms": 5761246,
+        "near": [
+          {
+            "text": "Here you go.",
+            "cue_start_ms": 5771673
+          }
+        ]
+      },
+      "text": "The Phelps twins were cast after about six auditions. Who played Fred and who played George was only settled at the first table reading.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: James and Oliver Phelps",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1357527336",
+          "quote": "After about six auditions, the twins were cast as Fred and George Weasley in the film Harry Potter and the Philosopher's Stone.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: James and Oliver Phelps",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1357527336",
+          "quote": "At the first table reading after being cast, James was given the role of Fred and Oliver was given the role of George.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "centaurs-cut",
+      "start_ms": 6142336,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You were trying to trick me.",
+        "cue_start_ms": 6142336,
+        "near": [
+          {
+            "text": "There isn't one, is there?",
+            "cue_start_ms": 6137290
+          }
+        ]
+      },
+      "text": "Framestore's centaurs once had a stampede and long dialogue scenes. Editing cut the stampede to three or four shots, and left them almost silent.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "Initially, the centaur sequences were much more developed, including an extensive stampede and long dialogue scenes.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "The stampede sequence was reduced down to three or four shots in the final cut",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "As for the dialog, the centaurs are now almost silent.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "veil-set",
+      "start_ms": 6767839,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Department of Mysteries. They got that bit right, didn't they?",
+        "cue_start_ms": 6767839,
+        "near": [
+          {
+            "text": "The voices.",
+            "cue_start_ms": 6777557
+          }
+        ]
+      },
+      "text": "The Death Chamber was only a partial set: walls and arch stopped at about 20 feet. The veil itself is a CG cloth simulation.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "Due to height limitations, the walls and arch topped off at approximately 20 feet, which necessitated digital set extensions on most of the shots.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "The Veil itself was created using a combination the Syflex cloth simulation plug-in for Maya",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "voldemort-nose",
+      "start_ms": 7260917,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You've lost, old man.",
+        "cue_start_ms": 7260917,
+        "near": []
+      },
+      "text": "Ralph Fiennes wore tracking markers so MPC could replace his nose. The digital patch ran from eyes to upper lip, about three inches wide.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "On set, Ralph had tracking markers on the face that we used to track on the CG nose.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "The digital appliance went from his eyes down to the upper lip and was about three inches wide.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hogwarts-model",
+      "start_ms": 7730000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "text": "Hogwarts' exteriors use the original 1:24 scale model, taken out of storage and amended. Cinesite also built a 1:16 scale Hogsmeade.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "the huge original 1:24 scale model was once again taken out of storage, and amended for the new production.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "built a 1:16 scale model of Hogsmead, the local town.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "imax-final-20",
+      "start_ms": 8180000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "text": "In IMAX, the whole film ran in 2D except the final 20 minutes, which were shown in 3D.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The IMAX release featured the full movie in 2D and the final 20 minutes of the film in 3D.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

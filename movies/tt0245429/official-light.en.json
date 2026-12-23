@@ -1,0 +1,60 @@
+{
+  "format": "factrack/0.2",
+  "title": "Spirited Away",
+  "ids": {
+    "imdb": "tt0245429"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 7500000,
+    "release": "Spirited.Away.2001.1080p.BluRay.X264-AMIABLE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "door",
+      "start_ms": 1051020,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Hold it.",
+        "cue_start_ms": 1063020,
+        "near": [
+          {
+            "text": "Don't breathe while we're on the bridge.",
+            "cue_start_ms": 1032198
+          },
+          {
+            "text": "I'm scared.",
+            "cue_start_ms": 1046879
+          },
+          {
+            "text": "Greetings, welcome.",
+            "cue_start_ms": 1053177
+          },
+          {
+            "text": "Take a deep breath.",
+            "cue_start_ms": 1060101
+          }
+        ]
+      },
+      "text": "Miyazaki used to wonder what was behind a little door beside a tub in his hometown bathhouse. One of the stories he made up about it grew into this place.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Spirited Away",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392639885",
+          "quote": "The three stories revolved around a bathhouse that was inspired by one in Miyazaki's hometown. He thought the bathhouse was a mysterious place, and there was a small door next to one of the bathtubs in the bath house. Miyazaki was always curious about what was behind it, and he made up several stories about it, one of which inspired the bathhouse setting of Spirited Away.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

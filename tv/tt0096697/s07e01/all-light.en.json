@@ -1,0 +1,99 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: Who Shot Mr. Burns? (Part Two)",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 7,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1398271,
+    "release": "The.Simpsons.S07E01.Who.Shot.Mr.Burns.2.720p.DSNP.WEB-DL.DDP5.1.H.264-MZABI"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "shower",
+      "start_ms": 57681,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "That's right.",
+        "cue_start_ms": 58641,
+        "near": [
+          {
+            "text": "Sir! You weren't shot.",
+            "cue_start_ms": 53011
+          },
+          {
+            "text": "undercover detectives on the hot rod circuit.",
+            "cue_start_ms": 62228
+          },
+          {
+            "text": "Now let's burn rubber, baby.",
+            "cue_start_ms": 64397
+          }
+        ]
+      },
+      "text": "Dallas got an entire season back by declaring it a dream. Smithers borrows that escape hatch for a few seconds.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "The opening, wherein Smithers realizes that he merely dreamed about shooting Mr. Burns, is a reference to the episode \"Blast from the Past\" from Dallas, in which the events of the entire ninth season were explained away as being merely a character's dream.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "red-room",
+      "start_ms": 832651,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "We're out of coffee.",
+        "cue_start_ms": 816690,
+        "near": [
+          {
+            "text": "We're still not close.",
+            "cue_start_ms": 808224
+          },
+          {
+            "text": "Boy! This is gonna be an all-night brainbuster.",
+            "cue_start_ms": 809850
+          },
+          {
+            "text": "Yep, better drink some coffee.",
+            "cue_start_ms": 813521
+          }
+        ]
+      },
+      "text": "Even the shadow moving across the curtain comes from Twin Peaks. Check Wiggum’s hair when he wakes up.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "Chief Wiggum's dream is a detailed reference to Dale Cooper's interaction with the Man from Another Place in Twin Peaks; the moving shadow in the middle of the curtain is also a reference to that series.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "Several other parts out of the segment are direct references to the dream, including a moving shadow on the curtain, and Wiggum's hair standing straight up after waking.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

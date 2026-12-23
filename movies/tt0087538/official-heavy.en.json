@@ -1,0 +1,64 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Karate Kid",
+  "ids": {
+    "imdb": "tt0087538"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 7560000,
+    "release": "The.Karate.Kid.1984.1080p.BluRay.x264-CiNEFiLE.ENG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "rocky",
+      "start_ms": 6579562,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Daniel, you're the best!",
+        "cue_start_ms": 6573562,
+        "near": [
+          {
+            "text": "Move back on your line.",
+            "cue_start_ms": 6567514
+          },
+          {
+            "text": "That's one point, round kick.",
+            "cue_start_ms": 6569975
+          }
+        ]
+      },
+      "text": "“You’re the Best” was written for Rocky III. Stallone picked “Eye of the Tiger” instead. Its band, Survivor, also got a song in The Karate Kid.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Karate Kid",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388605723",
+          "quote": "Of particular note is Joe Esposito's \"You're the Best\", featured during the tournament montage near the end of the first film.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: The Karate Kid",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388605723",
+          "quote": "Originally written for Rocky III (1982), \"You're the Best\" was rejected by Sylvester Stallone in favor of Survivor's hit song \"Eye of the Tiger\".",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: The Karate Kid",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388605723",
+          "quote": "Coincidentally, Survivor also performed the main theme (\"The Moment of Truth\" Music & Lyrics: Bill Conti, Dennis Lambert, Peter Beckett) for the movie.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

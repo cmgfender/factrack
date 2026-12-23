@@ -1,0 +1,43 @@
+{
+  "en": {
+    "tier": "gold",
+    "next": [
+      {
+        "need": "check",
+        "notes": [
+          "cowboy"
+        ]
+      },
+      {
+        "need": "coverage",
+        "window_ms": 180000,
+        "have": 0.77,
+        "want": 0.8,
+        "spoilers": false
+      },
+      {
+        "need": "gap",
+        "from_ms": 8028165,
+        "to_ms": 8580000,
+        "longest_ms": 480000,
+        "spoilers": false
+      },
+      {
+        "need": "facts",
+        "have": 52,
+        "want": 57
+      },
+      {
+        "need": "timing-runtime"
+      },
+      {
+        "need": "signoff"
+      },
+      {
+        "need": "people",
+        "have": 0,
+        "want": 10
+      }
+    ]
+  }
+}

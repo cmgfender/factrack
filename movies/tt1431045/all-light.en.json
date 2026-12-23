@@ -1,0 +1,258 @@
+{
+  "format": "factrack/0.2",
+  "title": "Deadpool",
+  "ids": {
+    "imdb": "tt1431045"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6480273,
+    "release": "Deadpool.2016.720p.BluRay.x264-SPARKS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "freeway-traffic",
+      "start_ms": 506474,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I've never said this, but don't swallow.",
+        "cue_start_ms": 506474,
+        "near": []
+      },
+      "text": "The CG traffic moves like the real thing: an effects supervisor filmed US-101 from the hills of Marin County, and the system was built from that reference.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX: DEADPOOL: Ryan Tudhope - Co-founder & VFX Supervisor - Atomic Fiction",
+          "url": "https://www.artofvfx.com/deadpool-ryan-tudhope-vfx-supervisor-atomic-fiction/",
+          "quote": "Mike Janov had climbed up on the hills overlooking US-101 near his home in Marin County, and filmed the traffic as reference.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "previs-mocap",
+      "start_ms": 1576944,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's like I made you in a computer.",
+        "cue_start_ms": 1576944,
+        "near": [
+          {
+            "text": "Jesus Christ.",
+            "cue_start_ms": 1575475
+          },
+          {
+            "text": "Mmm.",
+            "cue_start_ms": 1580514
+          }
+        ]
+      },
+      "text": "Before shooting, Blur motion-captured 80% of the action and cut an entirely CG version of those sequences to plan the shoot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX: DEADPOOL: Tim Miller, Pauline Duvall & Franck Balson - Blur Studio",
+          "url": "https://www.artofvfx.com/deadpool-tim-miller-pauline-duvall-franck-balson-blur-studio/",
+          "quote": "We shot motion capture for 80% of the action sequences and some important acting beats and created an entirely CG edit of those sequences.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "The Art of VFX: DEADPOOL: Tim Miller, Pauline Duvall & Franck Balson - Blur Studio",
+          "url": "https://www.artofvfx.com/deadpool-tim-miller-pauline-duvall-franck-balson-blur-studio/",
+          "quote": "Blur Studio’s main role on DEADPOOL was to support Tim Miller, the film’s director and Blur’s founder, from beginning to end.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "green-lantern",
+      "start_ms": 2483816,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "And please don't make the super-suit green.",
+        "cue_start_ms": 2483816,
+        "near": [
+          {
+            "text": "So I can do right by someone else.",
+            "cue_start_ms": 2479846
+          },
+          {
+            "text": "Of course.",
+            "cue_start_ms": 2481914
+          },
+          {
+            "text": "Or animated.",
+            "cue_start_ms": 2486853
+          },
+          {
+            "text": "Move it! Keep moving.",
+            "cue_start_ms": 2494861
+          }
+        ]
+      },
+      "text": "A dig at Reynolds' own Green Lantern (2011), whose flop had made Fox even warier of Deadpool. The film has several jokes at its expense.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Deadpool (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389436964",
+          "quote": "Reynolds took on Green Lantern after Fox had no intention on making the project. The film was released later in 2011 and was a critical and commercial disappointment. This tainted the Deadpool project.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Deadpool (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389436964",
+          "quote": "It also includes jokes at the expense of Green Lantern.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cg-penis",
+      "start_ms": 3382114,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "I didn't just get the cure to el cancer...",
+        "cue_start_ms": 3382114,
+        "near": [
+          {
+            "text": "I got the cure to el everything.",
+            "cue_start_ms": 3386752
+          },
+          {
+            "text": "But there was only one thing...",
+            "cue_start_ms": 3393025
+          },
+          {
+            "text": "that really mattered.",
+            "cue_start_ms": 3395260
+          }
+        ]
+      },
+      "text": "Rodeo FX added a CG penis to this naked scene in six shots. It was never a hero element and wasn't meant to be comedic.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: Deep inside Deadpool's deadliest effects (2016)",
+          "url": "https://www.fxguide.com/featured/deep-inside-deadpools-deadliest-effects/",
+          "quote": "Then we went into modeling, rigging, texturing and lighting, animating and comping. It was in six shots – it was never hero. It wasn’t meant to be comedic",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "milsap",
+      "start_ms": 4542406,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Hey, hey, careful with that, Ronnie Milsap!",
+        "cue_start_ms": 4542406,
+        "near": [
+          {
+            "text": "That's about 3,000 rounds.",
+            "cue_start_ms": 4537468
+          },
+          {
+            "text": "We all know what I can do with 12.",
+            "cue_start_ms": 4540037
+          },
+          {
+            "text": "We're downrange.",
+            "cue_start_ms": 4544575
+          },
+          {
+            "text": "I was gonna spend the night",
+            "cue_start_ms": 4547211
+          }
+        ]
+      },
+      "text": "The writers knew no kid today would catch this: Ronnie Milsap was a country singer of the 70s and 80s. They mixed old references with current ones.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Time: 'Deadpool' Writers: We're Unapologetic in How Raunchy It Is (2016)",
+          "url": "https://time.com/4215470/deadpool-writers-superhero-movie",
+          "quote": "And then the comedy—we can do everything from a reference to Ronnie Milsap, who was a country singer from the ‘70s and ‘80s that no kid would know today, to much more current stuff about James McAvoy and Patrick Stewart and the X-Men timeline.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ali-frazier",
+      "start_ms": 5330961,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Fine. Fists.",
+        "cue_start_ms": 5330961,
+        "near": [
+          {
+            "text": "Oh, sounds like your last Saturday night.",
+            "cue_start_ms": 5333363
+          }
+        ]
+      },
+      "text": "Skrein's model for this fight was Ali versus Frazier: Deadpool dances and talks trash, while the painless Ajax plows straight through like a juggernaut.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "GamesRadar: 10 things we learned from Ryan Reynolds and Tim Miller on the set of Deadpool (2015)",
+          "url": "https://www.gamesradar.com/deadpool-set-visit",
+          "quote": "So you have Muhammad Ali as the Deadpool character, hes dancing and hes talking trash, trying to get you to lose your form, and Frazier is just straight through a juggernaut.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shot-count",
+      "start_ms": 6100000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You're still here?",
+        "cue_start_ms": 6427790,
+        "near": [
+          {
+            "text": "It's over. Go home.",
+            "cue_start_ms": 6431960
+          }
+        ]
+      },
+      "text": "The film has almost 1,500 effects shots from 10 companies, and the team had to finish 800 of them in four weeks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX: DEADPOOL: Jonathan Rothbart - Production VFX Supervisor",
+          "url": "https://www.artofvfx.com/deadpool-jonathan-rothbart-production-vfx-supervisor/",
+          "quote": "We had almost 1,500 shots in the show with 10 vendors on board, so there was a ton to do every day.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "The Art of VFX: DEADPOOL: Jonathan Rothbart - Production VFX Supervisor",
+          "url": "https://www.artofvfx.com/deadpool-jonathan-rothbart-production-vfx-supervisor/",
+          "quote": "As it was, we ended up having to complete 800 shots in four weeks, which was a pretty daunting task.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

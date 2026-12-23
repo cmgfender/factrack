@@ -1,0 +1,381 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Signs",
+  "ids": {
+    "imdb": "tt0286106"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5967290,
+    "release": "Signs.2002.720p.BluRay.x264.DTS-HDChina.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "glass",
+    "dinner",
+    "counter",
+    "college",
+    "siege",
+    "age",
+    "graham",
+    "sofa",
+    "brother"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5967290,
+      "notes": {
+        "age": 239149,
+        "brother": 1610417,
+        "college": 273707,
+        "counter": 1446286,
+        "dinner": 4216517,
+        "glass": 728871,
+        "graham": 346287,
+        "siege": 4741471,
+        "sofa": 2512202
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953033296,
+        "release": "Signs.2002.720p.BluRay.x264.DTS-HDChina.eng.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "age",
+      "start_ms": 239149,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Are you in my dream, too?",
+        "cue_start_ms": 236149,
+        "near": [
+          {
+            "text": "Bo? Bo?",
+            "cue_start_ms": 231378
+          },
+          {
+            "text": "Bo, where's Morgan?",
+            "cue_start_ms": 232879
+          },
+          {
+            "text": "- This is not a dr... - Dad!",
+            "cue_start_ms": 238351
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Abigail Breslin and M. Night Shyamalan’s daughter were both five when he made Signs. The girls went trick-or-treating together.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "M. Night Shyamalan Talks ‘Signs,’ Twists, and Crop-Circle Tattoos - The Ringer",
+          "url": "https://www.theringer.com/movies/2020/7/30/21348462/m-night-shyamalan-signs-unbreakable-the-sixth-sense-interview",
+          "quote": "There’s literal things, like Abigail Breslin is 5 in that movie, and my daughter was 5. So they went trick-or-treating together.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brother",
+      "start_ms": 1610417,
+      "duration_ms": 11800,
+      "anchor": {
+        "text": "You didn't used to play baseball, did ya?",
+        "cue_start_ms": 1607417,
+        "near": [
+          {
+            "text": "You got a pamphlet or something I can read?",
+            "cue_start_ms": 1599176
+          },
+          {
+            "text": "Shit, I know you. You're Merrill Hess.",
+            "cue_start_ms": 1611855
+          },
+          {
+            "text": "I was there the day you hit that 507-footer",
+            "cue_start_ms": 1614558
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Mark Ruffalo was cast as Merrill alongside his You Can Count on Me co-star Rory Culkin. When Ruffalo needed surgery, Joaquin Phoenix stepped in a week before filming.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Signs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391463337",
+          "quote": "Night Shyamalan was a fan of the film You Can Count on Me and cast Rory Culkin and Mark Ruffalo. However, Ruffalo required surgery for a tumor behind his ear and was unable to work on the film, so a week before filming the role was recast with Joaquin Phoenix.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "college",
+      "start_ms": 273707,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "Did what, Morgan?",
+        "cue_start_ms": 260707,
+        "near": [
+          {
+            "text": "The dogs were barking... woke us up.",
+            "cue_start_ms": 250530
+          },
+          {
+            "text": "Are you hurt?",
+            "cue_start_ms": 255602
+          },
+          {
+            "text": "I think God did it.",
+            "cue_start_ms": 257437
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The farm is on a college campus. Delaware Valley University, an agricultural school, gave the production 40 acres to work with for the house and cornfield.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Signs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391463337",
+          "quote": "The scenes of the house and cornfield were shot inside the campus of Delaware Valley University, an agricultural college, where they had 40 acres (16 ha) of land to use.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "counter",
+      "start_ms": 1446286,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Be back for pizza in 15.",
+        "cue_start_ms": 1442286,
+        "near": [
+          {
+            "text": "It's just a bunch of crock.",
+            "cue_start_ms": 1448459
+          },
+          {
+            "text": "They're trying to sell sodas. It's plain and simple.",
+            "cue_start_ms": 1452296
+          },
+          {
+            "text": "Been watching these reports since morning.",
+            "cue_start_ms": 1456100
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The family’s errands take a little movie geography. The bookstore and pizza place are in Newtown, Pennsylvania, but the pharmacy is in Morrisville.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Signs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391463337",
+          "quote": "The scenes in the bookstore and the pizza shop were filmed in Newtown, Pennsylvania, and the pharmacy scene was shot in Morrisville, Pennsylvania.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dinner",
+      "start_ms": 4216517,
+      "duration_ms": 12100,
+      "anchor": {
+        "text": "How about you, Merrill?",
+        "cue_start_ms": 4211517,
+        "near": [
+          {
+            "text": "and mashed potatoes.",
+            "cue_start_ms": 4206546
+          },
+          {
+            "text": "Now we're talking.",
+            "cue_start_ms": 4209482
+          },
+          {
+            "text": "Chicken teriyaki.",
+            "cue_start_ms": 4216689
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The mood Shyamalan wanted for Signs came from watching a quiet couple eating at Denny’s. He called Disney to say he wanted to make something that would lift their spirits.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "M. Night Shyamalan Talks ‘Signs,’ Twists, and Crop-Circle Tattoos - The Ringer",
+          "url": "https://www.theringer.com/movies/2020/7/30/21348462/m-night-shyamalan-signs-unbreakable-the-sixth-sense-interview",
+          "quote": "I saw a couple that was quiet, and they were eating.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "M. Night Shyamalan Talks ‘Signs,’ Twists, and Crop-Circle Tattoos - The Ringer",
+          "url": "https://www.theringer.com/movies/2020/7/30/21348462/m-night-shyamalan-signs-unbreakable-the-sixth-sense-interview",
+          "quote": "But I was looking at those people in the Denny’s, and I knew they were coming to my movies, and I wanted to make them feel better. So I called Disney and I said, “I want to make a movie that is just joyous, and doesn’t have that lens of burden on it.” It can have a lot of conflict in it, but the voice, the angle, I wanted it to be inspired and childlike, almost. And so Signs was born that way.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "glass",
+      "start_ms": 728871,
+      "duration_ms": 12000,
+      "anchor": {
+        "text": "Can I have a glass of water?",
+        "cue_start_ms": 725871,
+        "near": [
+          {
+            "text": "There's a monster outside my room.",
+            "cue_start_ms": 723569
+          },
+          {
+            "text": "It tastes old.",
+            "cue_start_ms": 732311
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Shyamalan wrote the jump between the monster and the glass of water to capture how fast a child changes subjects. Only then did he start asking why she wanted the water.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "M. Night Shyamalan Talks ‘Signs,’ Twists, and Crop-Circle Tattoos - The Ringer",
+          "url": "https://www.theringer.com/movies/2020/7/30/21348462/m-night-shyamalan-signs-unbreakable-the-sixth-sense-interview",
+          "quote": "So when I drop something—like, a line comes out of Bo that says, “Can I have a glass of water? There’s a monster outside my room.” I wrote that line to talk about how children think so fast, right? They just … the next idea, the next idea—“Can I have a glass of water? There’s a monster outside my room.” Well, why does she want a glass of water? In a movie about everything having meaning,",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "M. Night Shyamalan Talks ‘Signs,’ Twists, and Crop-Circle Tattoos - The Ringer",
+          "url": "https://www.theringer.com/movies/2020/7/30/21348462/m-night-shyamalan-signs-unbreakable-the-sixth-sense-interview",
+          "quote": "what is that? So you keep thinking about it like that, and it unfolds and unfolds.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "graham",
+      "start_ms": 346287,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Look, Lee, I don't even care if it was him.",
+        "cue_start_ms": 341287,
+        "near": [
+          {
+            "text": "And you can just have a word with him,",
+            "cue_start_ms": 344324
+          },
+          {
+            "text": "and that'd be enough for me.",
+            "cue_start_ms": 346960
+          },
+          {
+            "text": "See, it was strange finding the crops that way.",
+            "cue_start_ms": 349029
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Shyamalan originally pictured an older Graham. He approached Paul Newman and Clint Eastwood before Mel Gibson took the part.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Signs (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391463337",
+          "quote": "The role of Graham was originally written to be an older man. Shyamalan approached Paul Newman for the role, but he declined due to lack of interest, and he also approached Clint Eastwood, who declined due to scheduling conflicts. Mel Gibson accepted the role after he read the script.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "siege",
+      "start_ms": 4741471,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "I'm already scared.",
+        "cue_start_ms": 4738471,
+        "near": [
+          {
+            "text": "Have we got anything to wedge against the door knob?",
+            "cue_start_ms": 4733666
+          },
+          {
+            "text": "They'll read our minds.",
+            "cue_start_ms": 4736002
+          },
+          {
+            "text": "You're scaring your sister.",
+            "cue_start_ms": 4737103
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The crop circle was only half the pitch. The other half was the end of the world seen from inside one house, the way Night of the Living Dead stages it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "M. Night Shyamalan Talks ‘Signs,’ Twists, and Crop-Circle Tattoos - The Ringer",
+          "url": "https://www.theringer.com/movies/2020/7/30/21348462/m-night-shyamalan-signs-unbreakable-the-sixth-sense-interview",
+          "quote": "I’m kind of imagining what my life is like, in a fictional way. … Signs came from two ideas: One was a family finds a crop circle in their backyard, and then a kind of end-of-the-world movie, à la Night of the Living Dead, where it’s from the perspective of a house.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sofa",
+      "start_ms": 2512202,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "when they experience something lucky.",
+        "cue_start_ms": 2513107,
+        "near": [
+          {
+            "text": "Give me some comfort.",
+            "cue_start_ms": 2502129
+          },
+          {
+            "text": "People break down into two groups",
+            "cue_start_ms": 2508202
+          },
+          {
+            "text": "Group number one sees it as more than luck,",
+            "cue_start_ms": 2516110
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Asked where he found the heart of Signs, Shyamalan pointed to the sofa. For him it was the question one brother asks the other about what he believes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "M. Night Shyamalan Talks ‘Signs,’ Twists, and Crop-Circle Tattoos - The Ringer",
+          "url": "https://www.theringer.com/movies/2020/7/30/21348462/m-night-shyamalan-signs-unbreakable-the-sixth-sense-interview",
+          "quote": "So there’ll be a bunch of ideas, but when I find what the movie’s actually about … you know, the sofa scene in Signs is what the movie is actually about, where he and his brother talk about, “What kind of person are you? Do you believe in things?",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

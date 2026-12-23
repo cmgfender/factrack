@@ -1,0 +1,93 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: Cape Feare",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 5,
+    "episode": 2
+  },
+  "reference": {
+    "runtime_ms": 1313543,
+    "release": "The.Simpsons.S05E02.Cape.Feare.DVDRip.XviD-MATiCEK-English"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "couch",
+      "start_ms": 102533,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "[ Announcer ] Ladies and gentlemen, it's Up Late With McBain.",
+        "cue_start_ms": 102533,
+        "near": [
+          {
+            "text": "I'm your announcer, Obergruppenfuehrer Wolfcastle.",
+            "cue_start_ms": 106303
+          },
+          {
+            "text": "And here's McBain!",
+            "cue_start_ms": 109540
+          }
+        ]
+      },
+      "text": "That extra-long couch gag you just saw first ran in the fourth season’s “Lisa’s First Word.”",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: Cape Feare",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370614923",
+          "quote": "The episode starts with a repeat of a couch gag that was first used in the season four episode \"Lisa's First Word\" (1992), which is considerably longer than the typical couch gag.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hats",
+      "start_ms": 835498,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "\"Three little maids from school are we \"",
+        "cue_start_ms": 835498,
+        "near": [
+          {
+            "text": "You guys at the bureau thought of everything.",
+            "cue_start_ms": 824854
+          },
+          {
+            "text": "Hey, look! The F.B.I. Light Opera Society Sings the Complete Gilbert and Sullivan.",
+            "cue_start_ms": 827190
+          },
+          {
+            "text": "\" Pert as a schoolgirl well can be \"",
+            "cue_start_ms": 837701
+          },
+          {
+            "text": "\" Filled to the brim with girlish glee three little girls from school \"",
+            "cue_start_ms": 839703
+          }
+        ]
+      },
+      "text": "Listen for The Mikado, but look at the hats. Homer and Bart are also doing a bit of I Love Lucy.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: Cape Feare",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370614923",
+          "quote": "While singing \"Three Little Maids From School Are We\" from The Mikado during the car trip to Terror Lake, Homer's and Bart's hats recall I Love Lucy.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

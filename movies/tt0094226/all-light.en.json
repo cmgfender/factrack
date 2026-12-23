@@ -1,0 +1,303 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Untouchables",
+  "ids": {
+    "imdb": "tt0094226"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6862236,
+    "release": "en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "hotel",
+      "start_ms": 208560,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "Well, I tell ya, it's touching. Like a lot of things in life,",
+        "cue_start_ms": 206560,
+        "near": [
+          {
+            "text": "you're not simply being appointed to that position.",
+            "cue_start_ms": 199320
+          },
+          {
+            "text": "we laugh because it's funny, and we laugh because it's true.",
+            "cue_start_ms": 211080
+          },
+          {
+            "text": "Some people say, reformers here say:",
+            "cue_start_ms": 215440
+          }
+        ]
+      },
+      "text": "Capone’s suite at the Lexington Hotel is the upper foyer of the Chicago Theatre. To get to the lobby downstairs you’d have to travel to Roosevelt University.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The Lexington Hotel, Capone's residence, had been closed since 1980, so the location was portrayed through three locations in the film: the exterior and lower lobby was filmed at Roosevelt University, while Capone's suite was the upper foyer of the Chicago Theatre.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "partner",
+      "start_ms": 1107800,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Here endeth the lesson.",
+        "cue_start_ms": 1112640,
+        "near": [
+          {
+            "text": "- Are you going home now? - I was about to.",
+            "cue_start_ms": 1094240
+          },
+          {
+            "text": "Well, then, you just fulfilled the first rule of law enforcement.",
+            "cue_start_ms": 1100040
+          },
+          {
+            "text": "Make sure when your shift is over you go home alive.",
+            "cue_start_ms": 1107800
+          }
+        ]
+      },
+      "text": "There was no Jimmy Malone on the real squad. Ness’s streetwise Irish partner was invented for the movie.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "Kevin Costner as Ness and Robert De Niro as Capone are both fine, but the highlight is Sean Connery as Ness's fictional partner, Jimmy Malone. He is supposed to be Chicago Irish, but what comes out when Sean Connery tries to do Chicago Irish is a sound never before heard on Planet Earth.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "Astonishingly, this performance won Connery an Oscar.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bat",
+      "start_ms": 2221560,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "If his team don't field... what is he?",
+        "cue_start_ms": 2226280,
+        "near": [
+          {
+            "text": "Part of a team.",
+            "cue_start_ms": 2204760
+          },
+          {
+            "text": "Looks, throws, catches, hustles. Part of one big team.",
+            "cue_start_ms": 2212880
+          },
+          {
+            "text": "You follow me?",
+            "cue_start_ms": 2232320
+          }
+        ]
+      },
+      "text": "The banquet is the stuff of legend. Historians doubt this dinner played out as shown, though Capone really did attack people with a baseball bat.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The scene where Capone beats a lieutenant (John Bracci) to death with a baseball bat is based on an urban legend, albeit one that historians doubt actually happened: after discovering that John Scalise, Albert Anselmi and Joseph Guinta were planning to betray him, Capone reportedly invited the trio to a dinner party and beat them to death.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "At a gala dinner for his associates, he delivers a long motivational speech with a baseball motif. To finish, he whips out an actual baseball bat and beats one of them to death at the table. No doubt everyone who works in the corporate world has fantasised about doing just such a thing during a team-building exercise. The scene, too, is fantasy, but not unjustified.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "In real life, Capone personally attacked people with a baseball bat on at least three occasions.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "border",
+      "start_ms": 3075000,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "What the hell! You got to die of somethin'.",
+        "cue_start_ms": 3068000,
+        "near": [
+          {
+            "text": "Malone, you and I will take the men...",
+            "cue_start_ms": 3054560
+          },
+          {
+            "text": "Get over here! Leave the stuff in the cars!",
+            "cue_start_ms": 3060320
+          },
+          {
+            "text": "Move, move!",
+            "cue_start_ms": 3077000
+          }
+        ]
+      },
+      "text": "The river and the bridge are real, but the raid is fiction. The Untouchables never mounted this horseback ambush at the Canadian border.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "Wunderwald suggested the Hardy Bridge, which crosses the Missouri River near the small town of Cascade, southwest of Great Falls.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The raid at the Canada–United States border never happened, and neither did the courthouse or railway station shootouts.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "The parasol scene is partially based on one Ness raid but is an entirely fact-free zone, as are the later sequences showing a horseback raid in Montana and a shootout at a station.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "lindbergh",
+      "start_ms": 3909360,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Take a day off. Get out of the city for a while.",
+        "cue_start_ms": 3917360,
+        "near": [
+          {
+            "text": "Sometimes it's better not to get involved.",
+            "cue_start_ms": 3911440
+          },
+          {
+            "text": "You know what I mean?",
+            "cue_start_ms": 3921080
+          }
+        ]
+      },
+      "text": "The investigator behind Wallace lived through the Capone case. Frank Wilson went on to help investigate the Lindbergh kidnapping.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The character of the IRS agent Oscar Wallace was partially based on Frank J. Wilson, the IRS criminal investigator who spent years keeping tabs on Capone's financial dealings before laying charges. Unlike Wallace, Wilson was not killed during the investigation, and was later involved in the Lindbergh kidnapping case.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "steps",
+      "start_ms": 5232840,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "Are you all right? Thank you.",
+        "cue_start_ms": 5237280,
+        "near": [
+          {
+            "text": "- Here, let me. Get your bags. - Oh, thank you so much. Thank you.",
+            "cue_start_ms": 5231840
+          },
+          {
+            "text": "You're such a gentleman. It's so kind of you to help me.",
+            "cue_start_ms": 5242320
+          },
+          {
+            "text": "I really wasn't sure if we'd make it or not.",
+            "cue_start_ms": 5245240
+          }
+        ]
+      },
+      "text": "These stairs were supposed to be in a hospital. De Palma moved his tribute to the Odessa Steps sequence in Battleship Potemkin to Chicago’s Union Station.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "For instance, the scene paying homage to the Potemkin Stairs from Battleship Potemkin (1925) was moved from a hospital to Chicago Union Station.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The railway station shoot-out is a homage to the Odessa Steps montage in Sergei Eisenstein's famous 1925 silent movie Battleship Potemkin, and it was parodied in the 1994 movie Naked Gun 33+1⁄3: The Final Insult as a dream sequence.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "rooftop",
+      "start_ms": 6059880,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Don't just stand there! Harass me!",
+        "cue_start_ms": 6059880,
+        "near": [
+          {
+            "text": "What are you waitin' for?",
+            "cue_start_ms": 6056680
+          },
+          {
+            "text": "Don't push me.",
+            "cue_start_ms": 6066600
+          },
+          {
+            "text": "- They're gonna burn you, buddy. - Yeah?",
+            "cue_start_ms": 6071520
+          }
+        ]
+      },
+      "text": "The chase is fiction. Neither the shootout in the courthouse nor the pursuit onto the roof was part of the Capone trial.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "Even in the completely inaccurate pivotal courtroom scene, in which Ness is shown spearheading the case against Capone, the director inserts a completely inaccurate rooftop chase.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The raid at the Canada–United States border never happened, and neither did the courthouse or railway station shootouts.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

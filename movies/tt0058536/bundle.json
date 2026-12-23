@@ -1,0 +1,211 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Rudolph the Red-Nosed Reindeer",
+  "ids": {
+    "imdb": "tt0058536"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 3088595,
+    "release": "DvDRiP.XviD-ExtraScene RG (697MB)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "misfits",
+    "holly",
+    "sam",
+    "world"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 3088595,
+      "notes": {
+        "holly": 2773594,
+        "misfits": 1339851,
+        "sam": 48177,
+        "world": 475402
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952321200,
+        "release": "Rudolph.The.Red.Nosed.Reindeer.1964.DvDRiP.XviD-ExtraScene RG.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "holly",
+      "start_ms": 2773594,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "It's the best time of the year",
+        "cue_start_ms": 2771594,
+        "near": [
+          {
+            "text": "I knew that nose wouId be usefuI someday.",
+            "cue_start_ms": 2758484
+          },
+          {
+            "text": "Have a hoIIy, joIIy Christmas",
+            "cue_start_ms": 2768926
+          },
+          {
+            "text": "I don't know if there'II be snow",
+            "cue_start_ms": 2774397
+          },
+          {
+            "text": "But have a cup of cheer",
+            "cue_start_ms": 2776832
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "If this sounds a little different from the song you hear on the radio, Burl Ives recorded “A Holly Jolly Christmas” again with a new arrangement for the single.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Rudolph the Red-Nosed Reindeer (TV special)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392317694",
+          "quote": "Ives re-recorded \"A Holly Jolly Christmas\", with different arrangements, for the song's 1964 single release.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "misfits",
+      "start_ms": 1339851,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "You wouIdn't mind my red nose?",
+        "cue_start_ms": 1319851,
+        "near": [
+          {
+            "text": "Hey, what do you say we both be independent together, huh?",
+            "cue_start_ms": 1314613
+          },
+          {
+            "text": "Not if you don't mind me being a dentist.",
+            "cue_start_ms": 1324455
+          },
+          {
+            "text": "It's a deaI.",
+            "cue_start_ms": 1328491
+          },
+          {
+            "text": "We're a coupIe of misfits",
+            "cue_start_ms": 1332327
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "A General Electric executive swapped this duet for “Fame and Fortune” in 1965. “We’re a Couple of Misfits” came back in 1998.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Rudolph the Red-Nosed Reindeer (TV special)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392317694",
+          "quote": "In 1965, an executive of the special's sponsor General Electric decided that \"We're a Couple of Misfits\" would be replaced by \"Fame and Fortune\". \"We're a Couple of Misfits\" was added back in 1998.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sam",
+      "start_ms": 48177,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Oh, excuse me. CaII me Sam.",
+        "cue_start_ms": 46177,
+        "near": [
+          {
+            "text": "The weather cIosed in, and, weII, you might not beIieve it,",
+            "cue_start_ms": 39138
+          },
+          {
+            "text": "but the worId aImost missed Christmas.",
+            "cue_start_ms": 42508
+          },
+          {
+            "text": "What's the matter?",
+            "cue_start_ms": 49079
+          },
+          {
+            "text": "Haven't you ever seen a taIking snowman before?",
+            "cue_start_ms": 50180
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Sam the Snowman already had a voice. Burl Ives took over from Larry D. Mann to please NBC and its sponsor, General Electric.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Rudolph the Red-Nosed Reindeer (TV special)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392317694",
+          "quote": "Sam the Snowman was originally voiced by Larry D. Mann, but it was later decided that Burl Ives would voice him. Ives was hired to appease NBC and its sponsor General Electric.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "world",
+      "start_ms": 475402,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "See, aII the toys Santa brings are made by these eIves.",
+        "cue_start_ms": 471402,
+        "near": [
+          {
+            "text": "and everybody is getting ready for that big, big sIeigh ride...",
+            "cue_start_ms": 462662
+          },
+          {
+            "text": "on the night of the 24th-- Christmas Eve!",
+            "cue_start_ms": 467399
+          },
+          {
+            "text": "Seems eIves have that certain knack for toy-making.",
+            "cue_start_ms": 476006
+          },
+          {
+            "text": "AII except for this one misfit.",
+            "cue_start_ms": 481010
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The North Pole was an international operation. Most of the voices were recorded in Toronto, the puppets moved in Tokyo and the score came from England.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Rudolph the Red-Nosed Reindeer (TV special)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392317694",
+          "quote": "Most of the characters were portrayed by Canadian actors recorded at RCA Studios at 225 Mutual Street in Toronto under the supervision of Bernard Cowan.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Rudolph the Red-Nosed Reindeer (TV special)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392317694",
+          "quote": "The company's trademark stop motion animation process, known as \"Animagic\", was filmed at MOM Productions in Tokyo with supervision by Tadahito Mochinaga and associate direction by Kizo Nagashima.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Rudolph the Red-Nosed Reindeer (TV special)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392317694",
+          "quote": "The music score was recorded in England.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

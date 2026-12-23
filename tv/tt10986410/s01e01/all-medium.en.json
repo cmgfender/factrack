@@ -1,0 +1,189 @@
+{
+  "format": "factrack/0.2",
+  "title": "Ted Lasso: Pilot",
+  "ids": {
+    "imdb": "tt10986410"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1860000,
+    "release": "Ted.Lasso.S01E01.Pilot.1080p.WEB.H264-OATH"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "wichita",
+      "start_ms": 197017,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Recently, it was Coach Lasso leading the Division II Wichita State Shockers",
+        "cue_start_ms": 197017,
+        "near": [
+          {
+            "text": "one Theodore \"Ted\" Lasso.",
+            "cue_start_ms": 194682
+          },
+          {
+            "text": "to their first ever national title in American football.",
+            "cue_start_ms": 201480
+          }
+        ]
+      },
+      "text": "Small problem with Ted's résumé: Wichita State hasn't had a football team since 1986, when the university dropped the program as too expensive.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Wichita State Shockers football",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1332322101",
+          "quote": "On December 2, 1986, Wichita State President Warren Armstrong announced that the university would no longer sponsor football due to the financial strain the program placed on the university.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rupert",
+      "start_ms": 657012,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's my ex-husband.",
+        "cue_start_ms": 657012,
+        "near": [
+          {
+            "text": "He looks like a good time.",
+            "cue_start_ms": 655469
+          },
+          {
+            "text": "Well, good times aren't always a good time, I've found.",
+            "cue_start_ms": 658305
+          }
+        ]
+      },
+      "text": "The ex-husband in the photo, Rupert Mannion, is played by Anthony Head. He's only on the wall for now, but Rupert turns up in person later on.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Ted Lasso",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391544259",
+          "quote": "Anthony Head as Rupert Mannion (season 3; recurring season 1; guest season 2), Rebecca's vindictive, philandering ex-husband",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "roy",
+      "start_ms": 1069710,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Ooh! Who is that? - Roy Kent.",
+        "cue_start_ms": 1069710,
+        "near": [
+          {
+            "text": "Eyes on the man you're marking! Come on!",
+            "cue_start_ms": 1067083
+          },
+          {
+            "text": "Team captain. Classic old-school box-to-box midfielder.",
+            "cue_start_ms": 1072088
+          }
+        ]
+      },
+      "text": "Brett Goldstein joined as a writer. Only after a video audition of Roy Kent scenes reached Bill Lawrence was he added to the cast.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Ted Lasso",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391544259",
+          "quote": "While Hunt and Sudeikis were part of both the cast and writing team from the start, Goldstein was initially a writer and story editor.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Ted Lasso",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391544259",
+          "quote": "It was only after a video audition of some Roy Kent scenes was sent to the showrunner, Bill Lawrence, that Goldstein was added to the cast.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "biz",
+      "start_ms": 1486871,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, I hope you never run into Biz Markie.",
+        "cue_start_ms": 1486871,
+        "near": [
+          {
+            "text": "I never know how to react when a grown man beatboxes in front of me.",
+            "cue_start_ms": 1483784
+          }
+        ]
+      },
+      "text": "Biz Markie, nicknamed the \"Clown Prince of Hip-Hop,\" was a beatboxing pioneer best known for his 1989 single \"Just a Friend.\"",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Biz Markie",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388698704",
+          "quote": "He was known for his comedic style and often called the \"Clown Prince of Hip-Hop\".",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Biz Markie",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388698704",
+          "quote": "Markie achieved mainstream success with his 1989 single \"Just a Friend\"",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Biz Markie",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388698704",
+          "quote": "Biz Markie, Pioneering Beatboxer And 'Just A Friend' Rapper",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "emmy",
+      "start_ms": 1815236,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Shoot. Now I can't sleep.",
+        "cue_start_ms": 1815236,
+        "near": []
+      },
+      "text": "Sudeikis sent this episode to Emmy voters and won Outstanding Lead Actor in a Comedy Series, the first Emmy of his career.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Ted Lasso)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387670600",
+          "quote": "Jason Sudeikis submitted this episode for consideration for his Primetime Emmy Award for Outstanding Lead Actor in a Comedy Series nomination at the 73rd Primetime Emmy Awards.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (Ted Lasso)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387670600",
+          "quote": "He would later win the award, earning his first Emmy win.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "format": "factrack/0.2",
+  "title": "Guardians of the Galaxy",
+  "ids": {
+    "imdb": "tt2015381"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7238649,
+    "release": "Guardians.of.the.Galaxy.2014.1080p.BluRay.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "walkman-cover",
+      "start_ms": 45010,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, Pete. Take these fool things off.",
+        "cue_start_ms": 45010,
+        "near": [
+          {
+            "text": "Your momma wants to speak with you.",
+            "cue_start_ms": 39572
+          }
+        ]
+      },
+      "text": "Gunn's treatment for Marvel had a cut-and-paste picture of an '80s-style Walkman with orange foam headphones on its cover, like the one Peter wears here.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: How Guardians of the Galaxy's Chris Pratt and Cast Saved James Gunn (2023)",
+          "url": "https://www.hollywoodreporter.com/feature/guardians-of-the-galaxy-chris-pratt-cast-saved-james-gunn-1235401687/",
+          "quote": "On the cover was a cut-and-paste picture of an ’80s-style Walkman with orange foam headphones, like the unit worn by Peter Quill in the films.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "The Hollywood Reporter: How Guardians of the Galaxy's Chris Pratt and Cast Saved James Gunn (2023)",
+          "url": "https://www.hollywoodreporter.com/feature/guardians-of-the-galaxy-chris-pratt-cast-saved-james-gunn-1235401687/",
+          "quote": "Marvel made a deal with Gunn to direct, and soon Feige held a treatment in his hands.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "morag-weather",
+      "start_ms": 600000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Bereet. - Bereet!",
+        "cue_start_ms": 675674,
+        "near": [
+          {
+            "text": "I...",
+            "cue_start_ms": 673705
+          },
+          {
+            "text": "Look, I'm gonna be totally honest with you. I forgot you're here.",
+            "cue_start_ms": 677642
+          }
+        ]
+      },
+      "text": "Morag's storm was partly real: geysers, rain and wind machines worked on set, then MPC enhanced them and added giant alien arches.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX: GUARDIANS OF THE GALAXY: Stephane Ceretti - Production VFX Supervisor",
+          "url": "https://www.artofvfx.com/guardians-of-the-galaxy-stephane-ceretti-production-vfx-supervisor/",
+          "quote": "We add practical geysers on set as well as rain and wind machine, but MPC enhanced these and extended all of the practical sets.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "The Art of VFX: GUARDIANS OF THE GALAXY: Stephane Ceretti - Production VFX Supervisor",
+          "url": "https://www.artofvfx.com/guardians-of-the-galaxy-stephane-ceretti-production-vfx-supervisor/",
+          "quote": "But we also came up with these extra gigantic arch structures that gave it a more alien look.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "groot-comics",
+      "start_ms": 987919,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "40,000 units? Groot, we're gonna be rich.",
+        "cue_start_ms": 987919,
+        "near": [
+          {
+            "text": "Looks like we got one.",
+            "cue_start_ms": 980311
+          },
+          {
+            "text": "Okay, humie, how bad does someone wanna find you?",
+            "cue_start_ms": 982447
+          },
+          {
+            "text": "Mr. Quill. - Broker.",
+            "cue_start_ms": 1006104
+          },
+          {
+            "text": "The Orb.",
+            "cue_start_ms": 1008773
+          }
+        ]
+      },
+      "text": "Groot debuted in Tales to Astonish #13 in 1960 as a tree-like invader out to capture humans for experiments, created by Stan Lee, Larry Lieber and Jack Kirby.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Groot",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389985323",
+          "quote": "Created by Stan Lee, Larry Lieber and Jack Kirby, the character first appeared in Tales to Astonish #13 (November 1960). An extraterrestrial, sentient tree-like creature, the original Groot first appeared as an invader that intended to capture humans for experimentation.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kyln-steel",
+      "start_ms": 1547878,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "You first! You first! - Murderer!",
+        "cue_start_ms": 1547878,
+        "near": [
+          {
+            "text": "You're scum! You're scum!",
+            "cue_start_ms": 1553884
+          },
+          {
+            "text": "It's like I said,",
+            "cue_start_ms": 1561092
+          }
+        ]
+      },
+      "text": "This prison was a real set: Gunn said it was built from 350,000 pounds of steel. The inmates' yellow uniforms carry barcodes showing how dangerous each prisoner is.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Guardians of the Galaxy (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454533",
+          "quote": "We have a prison that is 350,000 pounds of steel. Anybody who knows me knows I love the mix of practical and CGI effects",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "GamesRadar+: 20 Things We Learned On The Set Of Guardians Of The Galaxy",
+          "url": "https://www.gamesradar.com/20-things-we-learned-on-the-set-of-guardians-of-the-galaxy/",
+          "quote": "The inmates all dress in yellow, with a barcode system on their uniforms to indicate how transgressive and dangerous each prisoner is.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rocket-tactile",
+      "start_ms": 2042573,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "And to do that, I'm gonna need a few things.",
+        "cue_start_ms": 2042573,
+        "near": [
+          {
+            "text": "Let's head to the Kyln.",
+            "cue_start_ms": 2029126
+          },
+          {
+            "text": "If we're gonna get out of here, we're gonna need to get into that watchtower.",
+            "cue_start_ms": 2039369
+          },
+          {
+            "text": "The guards wear security bands to control their ins and outs. I need one.",
+            "cue_start_ms": 2045175
+          },
+          {
+            "text": "Leave it to me.",
+            "cue_start_ms": 2049880
+          }
+        ]
+      },
+      "text": "Real raccoons are very tactile, so the animators made Rocket play with something on the table whenever he talks about something.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: The VFX of Guardians of the Galaxy (2014)",
+          "url": "https://www.fxguide.com/?p=52127",
+          "quote": "When Rocket talks about something, he’s always playing with something on the table. That’s something we found out from racoons – they are very tactile so when they grab something they really play around with it",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vfx-2200",
+      "start_ms": 2561925,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Get them to the ship. I will be right back.",
+        "cue_start_ms": 2561925,
+        "near": [
+          {
+            "text": "- Put what back? - Here.",
+            "cue_start_ms": 2559222
+          },
+          {
+            "text": "- How are you gonna possibly... - Just keep the Milano close by.",
+            "cue_start_ms": 2563727
+          }
+        ]
+      },
+      "text": "Effects are almost everywhere: Ceretti counts 2200 effects shots in the film, out of 2400 cuts.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX: GUARDIANS OF THE GALAXY: Stephane Ceretti - Production VFX Supervisor",
+          "url": "https://www.artofvfx.com/guardians-of-the-galaxy-stephane-ceretti-production-vfx-supervisor/",
+          "quote": "2200 are in the film, out of the 2400 cuts in the movie.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "The Art of VFX: GUARDIANS OF THE GALAXY: Stephane Ceretti - Production VFX Supervisor",
+          "url": "https://www.artofvfx.com/guardians-of-the-galaxy-stephane-ceretti-production-vfx-supervisor/",
+          "quote": "Stephane Ceretti talked to us in details",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "knowhere",
+      "start_ms": 2932462,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "The severed head of an ancient celestial being.",
+        "cue_start_ms": 2932462,
+        "near": [
+          {
+            "text": "Heads up! We're inbound.",
+            "cue_start_ms": 2906335
+          },
+          {
+            "text": "Be wary headed in, rodent.",
+            "cue_start_ms": 2935832
+          },
+          {
+            "text": "There are no regulations whatsoever here.",
+            "cue_start_ms": 2938801
+          }
+        ]
+      },
+      "text": "Knowhere, a mining town in a celestial's skull, drew on favelas in Brazil and mining operations. One shot had almost 30,000 individual lights the camera could see.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: The VFX of Guardians of the Galaxy (2014)",
+          "url": "https://www.fxguide.com/?p=52127",
+          "quote": "Charlie Wood hired Kevin Jenkins from Framestore to design the look, and there was a lot of referencing of favelas in Brazil and mining operations.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "fxguide: The VFX of Guardians of the Galaxy (2014)",
+          "url": "https://www.fxguide.com/?p=52127",
+          "quote": "one shot had almost 30,000 individual lights in it that the camera could see at any one time.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "collector-bg",
+      "start_ms": 3339001,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "Taneleer Tivan, The Collector.",
+        "cue_start_ms": 3339001,
+        "near": [
+          {
+            "text": "of fauna, relics, and species of all manner.",
+            "cue_start_ms": 3328190
+          },
+          {
+            "text": "I present to you,",
+            "cue_start_ms": 3337299
+          },
+          {
+            "text": "Oh, my dear Gamora.",
+            "cue_start_ms": 3356452
+          },
+          {
+            "text": "How wonderful to meet in the flesh.",
+            "cue_start_ms": 3359388
+          }
+        ]
+      },
+      "text": "As the camera pushes in on the Collector, Howard the Duck turns to look at the group. Creatures from Gunn's Slither sit behind him, and a stunt man wears Dark Elf makeup.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Empire: James Gunn On Guardians Of The Galaxy's Secrets (2014)",
+          "url": "https://www.empireonline.com/movies/features/james-gunn-guardians-galaxy-secrets/",
+          "quote": "When we first see The Collector and we push in on him, you will see a certain duck named Howard that turns to look at the group. That’s one of my favourite little things in the background. There are the Slither creatures from my movie Slither behind The Collector",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Empire: James Gunn On Guardians Of The Galaxy's Secrets (2014)",
+          "url": "https://www.empireonline.com/movies/features/james-gunn-guardians-galaxy-secrets/",
+          "quote": "There’s a dark elf back there, played by Doug Jones, who is one of our stunt guys. He really had the Dark Elf make-up on.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pod-chase",
+      "start_ms": 3723376,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "The Stone is in the furthest pod.",
+        "cue_start_ms": 3723376,
+        "near": [
+          {
+            "text": "retrieve the Orb.",
+            "cue_start_ms": 3705225
+          },
+          {
+            "text": "Bring it down!",
+            "cue_start_ms": 3725979
+          }
+        ]
+      },
+      "text": "Proof previsualised this pod chase, plotting a path through Knowhere that never shows the same part of the set twice.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: The VFX of Guardians of the Galaxy (2014)",
+          "url": "https://www.fxguide.com/?p=52127",
+          "quote": "We worked with James to design a path of action through the Knowhere set, all the way through the set so we were never seeing the same part of the set twice.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "fxguide: The VFX of Guardians of the Galaxy (2014)",
+          "url": "https://www.fxguide.com/?p=52127",
+          "quote": "Proof previs’d the shots for the dynamic chase with its unique toon shader look.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thanos-reduced",
+      "start_ms": 4292611,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Thanos is the most powerful being in the universe.",
+        "cue_start_ms": 4292611,
+        "near": [
+          {
+            "text": "I would reconsider your current course.",
+            "cue_start_ms": 4286605
+          },
+          {
+            "text": "Master! You cannot!",
+            "cue_start_ms": 4290176
+          },
+          {
+            "text": "Not anymore.",
+            "cue_start_ms": 4295715
+          },
+          {
+            "text": "You call me \"boy!\"",
+            "cue_start_ms": 4320206
+          }
+        ]
+      },
+      "text": "Perlman's original script made Thanos the main villain. Whedon asked Gunn not to, and Gunn cut back Thanos's role.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Guardians of the Galaxy (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454533",
+          "quote": "Perlman's original script had Thanos as the main villain of the film, but Whedon asked Gunn if he could not have Thanos as the main antagonist and Gunn agreed, reducing Thanos' role in the plot.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sakaaran-badoon",
+      "start_ms": 4823542,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "I think of Sakaaran as paper people.",
+        "cue_start_ms": 4823542,
+        "near": [
+          {
+            "text": "Then, our craft and Yondu's will enter.",
+            "cue_start_ms": 4816501
+          },
+          {
+            "text": "Won't there be hundreds of Sakaaran soldiers inside?",
+            "cue_start_ms": 4820672
+          },
+          {
+            "text": "Once they know we're on board,",
+            "cue_start_ms": 4832217
+          },
+          {
+            "text": "Ronan will isolate himself behind impenetrable security doors on deck.",
+            "cue_start_ms": 4833752
+          }
+        ]
+      },
+      "text": "The Sakaarans replace the comics' Badoon as Ronan's mercenaries, because the Badoon film rights belonged to 20th Century Fox.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Guardians of the Galaxy (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454533",
+          "quote": "The film introduces the alien race Sakaaran, who act as Ronan's mercenaries, as a replacement to the Badoon, as the Badoon film rights belonged to 20th Century Fox.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mpc-857",
+      "start_ms": 5123608,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There are too many of them, Rocket!",
+        "cue_start_ms": 5123608,
+        "near": [
+          {
+            "text": "We'll never make it up there!",
+            "cue_start_ms": 5125777
+          }
+        ]
+      },
+      "text": "MPC handled most of this final battle: 490 of its 857 shots, plus 170 Groot shots and 180 Rocket shots.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX: GUARDIANS OF THE GALAXY: Nicolas Aithadi - VFX Supervisor - MPC",
+          "url": "https://www.artofvfx.com/guardians-of-the-galaxy-nicolas-aithadi-vfx-supervisor-mpc/",
+          "quote": "MPC worked on 857 shots including 170 Groot shots (we created Groot), 180 Rocket shots and 490 Final battle shots.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "imageworks-room",
+      "start_ms": 5533418,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You will never make it to Ronan.",
+        "cue_start_ms": 5533418,
+        "near": []
+      },
+      "text": "Sony Pictures Imageworks built this engine room and took care of the whole fight here.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX: GUARDIANS OF THE GALAXY: Stephane Ceretti - Production VFX Supervisor",
+          "url": "https://www.artofvfx.com/guardians-of-the-galaxy-stephane-ceretti-production-vfx-supervisor/",
+          "quote": "SPI created the environment for the Engine Room fight within the Dark Aster, and took care of the entire sequence",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "The Art of VFX: GUARDIANS OF THE GALAXY: Pete Travers - VFX Supervisor - Sony Pictures Imageworks",
+          "url": "https://www.artofvfx.com/guardians-of-the-galaxy-pete-travers-vfx-supervisor-sony-pictures-imageworks/",
+          "quote": "He joined Sony Pictures Imageworks 15 years ago",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "diesel-walker",
+      "start_ms": 5954372,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Why are you doing this?",
+        "cue_start_ms": 5954372,
+        "near": [
+          {
+            "text": "No, Groot!",
+            "cue_start_ms": 5949433
+          },
+          {
+            "text": "You'll die.",
+            "cue_start_ms": 5952336
+          }
+        ]
+      },
+      "text": "Diesel connected Groot to the death of his friend Paul Walker: playing a character who celebrates life was his first return to work after dealing with that death.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Guardians of the Galaxy (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454533",
+          "quote": "This was in December [2013], and the first time I came back to dealing with human beings after dealing with death, so playing a character who celebrates life in the way Groot does was very nice",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Guardians of the Galaxy (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454533",
+          "quote": "Diesel found an emotional note in his performance, invoking the death of his friend and Fast & Furious co-star Paul Walker",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dirty-dozen",
+      "start_ms": 6268519,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "We're the Guardians of the Galaxy.",
+        "cue_start_ms": 6268519,
+        "near": [
+          {
+            "text": "You're mortal!",
+            "cue_start_ms": 6262646
+          },
+          {
+            "text": "You said it yourself, bitch.",
+            "cue_start_ms": 6266216
+          }
+        ]
+      },
+      "text": "Gunn rewrote the script entirely because the earlier version didn't work for him, and he used the 1967 film The Dirty Dozen to explain his take to Marvel.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Guardians of the Galaxy (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389454533",
+          "quote": "Gunn was brought in in early 2012 to contribute to the script, eventually rewriting the script entirely because \"it didn't work\" for him; he would use the film The Dirty Dozen (1967) as a reference to convey his ideas of the film to Marvel.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "aint-no-mountain",
+      "start_ms": 6644561,
+      "duration_ms": 11300,
+      "anchor": {
+        "text": "Love, Mom.",
+        "cue_start_ms": 6644561,
+        "near": [
+          {
+            "text": "You are the light of my life.",
+            "cue_start_ms": 6634851
+          },
+          {
+            "text": "My precious son.",
+            "cue_start_ms": 6637687
+          },
+          {
+            "text": "My little Star-Lord.",
+            "cue_start_ms": 6640891
+          }
+        ]
+      },
+      "text": "Gunn got a lot of pressure not to use Ain't No Mountain because it has been used so much, but he says it's a love song that works as a message from a dead mother to her son.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Reactor: James Gunn Does a Live GotG Commentary",
+          "url": "https://reactormag.com/guardians-of-the-galaxy-director-commentary/",
+          "quote": "Gunn “got a lot of pressure not to use Ain’t No Mountain, because it’s been used a lot. But it’s hard to find a song that’s a love song that works as a message from a dead mother to her son.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "billboard",
+      "start_ms": 7000000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What do you let it lick you like that for?",
+        "cue_start_ms": 7226542,
+        "near": [
+          {
+            "text": "Gross.",
+            "cue_start_ms": 7230179
+          }
+        ]
+      },
+      "text": "Quill's mixtape album reached the top of the Billboard 200, the first soundtrack made entirely of previously released songs to do it.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Guardians of the Galaxy (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392263770",
+          "quote": "By August 2014, the album which mirrored Quill's mixtape had reached the top of the Billboard 200 chart, becoming the first soundtrack album in history consisting entirely of previously released songs to top the chart.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

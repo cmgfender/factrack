@@ -1,0 +1,377 @@
+{
+  "format": "factrack/0.2",
+  "title": "Apollo 13",
+  "ids": {
+    "imdb": "tt0112384"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 8400000,
+    "release": "apollo_13_eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "shepard",
+      "start_ms": 619478,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Al Shepard's ear infection has flared up...",
+        "cue_start_ms": 618478,
+        "near": [
+          {
+            "text": "Maybe, say... the moon.",
+            "cue_start_ms": 612872
+          },
+          {
+            "text": "and we've all been bumped up to the prime crew of Apollo 13.",
+            "cue_start_ms": 621514
+          },
+          {
+            "text": "Straight to the head of the line and the Fra Mauro highlands.",
+            "cue_start_ms": 625785
+          }
+        ]
+      },
+      "text": "Shepard’s “ear infection” was actually Ménière’s disease, already treated surgically. NASA wanted to give him more time to train for a lunar flight.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "In the film, Lovell tells his wife he was given command of Apollo 13 instead of 14 because the original commander, Alan Shepard's, \"ear infection is flaring up again\"; in fact, Shepard had no \"ear infection\", but had been grounded since 1963 by Ménière's disease.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "This was surgically corrected four years later, and he was returned to flight duty in May 1969, but Manned Spacecraft Center management felt he needed more training time for a lunar mission.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "backup",
+      "start_ms": 1245021,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "Jack Swigert has been out of the loop for weeks.",
+        "cue_start_ms": 1244021,
+        "near": [
+          {
+            "text": "That's a lousy time for a fever.",
+            "cue_start_ms": 1242019
+          },
+          {
+            "text": "He's fully qualified to fly this mission.",
+            "cue_start_ms": 1246857
+          },
+          {
+            "text": "He's a fine pilot, but when was the last time he was in a simulator?",
+            "cue_start_ms": 1249126
+          }
+        ]
+      },
+      "text": "Backup lunar module pilot Charlie Duke disputed the idea of an unprepared Swigert. As a test pilot, Swigert had helped develop the command module.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "Charles Duke, says the film portrayed Swigert as unprepared for the flight but that it was untrue, and that Swigert was very familiar with the Command Module, as he had been involved with its development during his time as an engineering test pilot at North American Aviation, prior to becoming an astronaut.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "class",
+      "start_ms": 1953305,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Apollo 13 flight controllers, listen up.",
+        "cue_start_ms": 1953305,
+        "near": [
+          {
+            "text": "Give me a go, no go for launch.",
+            "cue_start_ms": 1957176
+          },
+          {
+            "text": "- Booster. - Go. - RETRO.",
+            "cue_start_ms": 1959778
+          }
+        ]
+      },
+      "text": "The actors at the consoles went to flight controller school. An Apollo 13 flight director and a flight controller were their teachers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "In Los Angeles, Ed Harris and all the actors portraying flight controllers enrolled in a Flight Controller School led by Gerry Griffin, an Apollo 13 flight director, and flight controller Jerry Bostick. The actors studied audiotapes from the mission, reviewed hundreds of pages of NASA transcripts, and attended a crash course in physics.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "comet",
+      "start_ms": 2456568,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Okay, we're ready for C.S.M. separation.",
+        "cue_start_ms": 2456568,
+        "near": [
+          {
+            "text": "Odyssey, you're go for pyro arm and docking...",
+            "cue_start_ms": 2446691
+          },
+          {
+            "text": "and we recommend you secure cabin pressurization.",
+            "cue_start_ms": 2450495
+          },
+          {
+            "text": "Okay, S.M.R.C.S. isol valves are all gray.",
+            "cue_start_ms": 2461506
+          },
+          {
+            "text": "Okay, Swigert, command module pilot...",
+            "cue_start_ms": 2466211
+          }
+        ]
+      },
+      "text": "Steven Spielberg suggested using a NASA training plane for weightlessness. It took 612 maneuvers to give Ron Howard three hours and 54 minutes of filming time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "Howard went to great lengths to create a technically accurate movie, employing NASA's assistance in astronaut and flight-controller training for his cast and obtaining permission to film scenes aboard a reduced-gravity aircraft for realistic depiction of the weightlessness experienced by the astronauts in space.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "Howard anticipated difficulty in portraying weightlessness in a realistic manner. He discussed this with Steven Spielberg, who suggested filming aboard the KC-135 airplane, which can be flown in such a way as to create about 23 seconds of weightlessness, a method NASA has always used to train its astronauts for space flight.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "Howard obtained NASA's permission and assistance to obtain three hours and 54 minutes of filming time in 612 zero-g maneuvers.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "houston",
+      "start_ms": 3055920,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Houston, we have a problem. We have a main bus B undervolt.",
+        "cue_start_ms": 3055920,
+        "near": [
+          {
+            "text": "Uh, this is Houston. Say again please.",
+            "cue_start_ms": 3051783
+          },
+          {
+            "text": "- We've got a lot of thruster activity here. - What's with the computer now?",
+            "cue_start_ms": 3061092
+          },
+          {
+            "text": "lt just went off line. There's another master alarm.",
+            "cue_start_ms": 3064395
+          }
+        ]
+      },
+      "text": "Listen to the tense. On the actual radio link Swigert and Lovell both said “we’ve had a problem.” The movie puts it in the present.",
+      "category": "quote",
+      "sources": [
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "The dialogue between ground control and the astronauts was taken nearly verbatim from transcripts and recordings, with few exceptions. One of them is the tagline, \"Houston, we have a problem\". (This quote was voted #50 on the list \"AFI's 100 Years...",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "100 Movie Quotes\".) According to recorded audio of the air-to-ground communications, the actual words uttered by Swigert were \"Okay, Houston, we've had a problem here.\" Ground control responded by saying, \"This is Houston. Say again, please.\" Jim Lovell then repeated, \"Houston, we've had a problem.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "valves",
+      "start_ms": 3415959,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Shutting down the fuel cells? Did l hear you right?",
+        "cue_start_ms": 3415959,
+        "near": [
+          {
+            "text": "Closing down the react valves for fuel cells shut down?",
+            "cue_start_ms": 3411789
+          },
+          {
+            "text": "Yeah, they heard me right.",
+            "cue_start_ms": 3419730
+          },
+          {
+            "text": "Tell them we think that's the only way they can stop the leak.",
+            "cue_start_ms": 3422633
+          }
+        ]
+      },
+      "text": "Houston never had to give this order. Haise found the fuel cells had already died when damage to the oxygen system cut off their supply.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "The film depicts Sy Liebergot suggesting that the oxygen leak was in one or two of Odyssey's fuel cells, and the order to shut them down passed up to the crew, forcing abortion of the lunar landing mission. In reality, Mission Control did not order the shutdown; Haise found the cells were already dead, because of starvation due to the damage to the oxygen system.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "options",
+      "start_ms": 4623161,
+      "duration_ms": 12100,
+      "anchor": {
+        "text": "Failure is not an option.",
+        "cue_start_ms": 4623161,
+        "near": [
+          {
+            "text": "l want this mark all the way back to Earth with time to spare.",
+            "cue_start_ms": 4613317
+          },
+          {
+            "text": "We never lost an American in space.",
+            "cue_start_ms": 4618656
+          },
+          {
+            "text": "We're sure as hell not gonna lose one on my watch.",
+            "cue_start_ms": 4620658
+          }
+        ]
+      },
+      "text": "Gene Kranz never said that during the mission. Flight dynamics officer Jerry Bostick described the team’s attitude to the writers, who turned his answer into Kranz’s line.",
+      "category": "quote",
+      "sources": [
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "The tagline \"Failure is not an option,\" said in the film by Gene Kranz, also became very popular but was not taken from the historical transcripts. The following story, from an e-mail by Apollo 13 Flight Dynamics Officer Jerry Bostick, relates the origin of the phrase: As far as the expression \"Failure is not an option,\" you are correct that Kranz never used that term.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "In preparation for the movie, the script writers, Al Reinart and Bill Broyles, came down to Clear Lake to interview me on \"What are the people in Mission Control really like?\" One of their questions was \"Weren't there times when everybody, or at least a few people, just panicked?\" My answer was \"No, when bad things happened, we just calmly laid out all the options, and failure was not one of them.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "Only months later did I learn that when they got in their car to leave, he started screaming, \"That's it! That's the tag line for the whole movie, Failure is not an option. Now we just have to figure out who to have say it.\" Of course, they gave it to the Kranz character, and the rest is history.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "blame",
+      "start_ms": 5202859,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "They asked me to stir the tanks, and l stirred the tanks!",
+        "cue_start_ms": 5202859,
+        "near": [
+          {
+            "text": "-Don't tell me how to fly the damn C.M.! -You don't know, do you?",
+            "cue_start_ms": 5199288
+          },
+          {
+            "text": "They brought me in to do a job!",
+            "cue_start_ms": 5201357
+          },
+          {
+            "text": "- Stop kicking yourself in the ass. - This is not my fault!",
+            "cue_start_ms": 5205394
+          }
+        ]
+      },
+      "text": "Fred Haise said he and Swigert never had this argument. Neither could have predicted what a routine stir of the tanks would do.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "The film depicts Swigert and Haise arguing about who was at fault. In the television show The Real Story: Apollo 13, broadcast on the Smithsonian Channel, Haise states that no such argument took place and that there was no way anyone could have foreseen that stirring the tank would cause problems.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "call",
+      "start_ms": 7757696,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "lt's good to see you again.",
+        "cue_start_ms": 7757696,
+        "near": [
+          {
+            "text": "Hello, Houston, this is Odyssey.",
+            "cue_start_ms": 7755027
+          }
+        ]
+      },
+      "text": "The first answer after blackout came from Swigert. A recovery helicopter relayed the signal, and Joe Kerwin was the astronaut on the Houston end.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "In the film, Lovell says, \"Hello Houston... this is Odyssey... it's good to see you again.\" In the actual re-entry, the Command Module's transmission was finally received by a Sikorsky SH-3D Sea King recovery helicopter, which then relayed its communications to Mission Control.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "The CAPCOM astronaut Joe Kerwin (not Mattingly, who serves as CAPCOM in this scene in the film) then made a call to the spacecraft, saying, \"Odyssey, Houston standing by.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apollo 13 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392296823",
+          "quote": "Over.\" Swigert, not Lovell, replied \"Okay, Joe.\" Unlike in the film, this occurred well before the parachutes deployed, but it was visual confirmation of their deployment that triggered the celebrations depicted at Mission Control.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false,
+      "spoiler": true
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Mixed Nuts",
+  "ids": {
+    "imdb": "tt0110538"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5820182,
+    "release": "Mixed.Nuts.1994.WEBRip.x264-ION10"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "french"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5820182,
+      "notes": {
+        "french": 258688
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1956613981,
+        "release": "Mixed.Nuts.1994.WEBRip.x264-ION10.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "french",
+      "start_ms": 258688,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "You have reached the office of Lifesavers.",
+        "cue_start_ms": 254688,
+        "near": [
+          {
+            "text": "All lines are busy.",
+            "cue_start_ms": 257257
+          },
+          {
+            "text": "If you are truly on the verge of suicide and calling from a touch-tone phone, press one.",
+            "cue_start_ms": 259226
+          },
+          {
+            "text": "If you are merely depressed,",
+            "cue_start_ms": 264732
+          },
+          {
+            "text": "stay on the line. A friendly voice will be with you shortly.",
+            "cue_start_ms": 266767
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Nora and Delia Ephron borrowed the premise for this Christmas Eve comedy from a French film with a less festive title, Santa Claus Is a Stinker.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Mixed Nuts",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1379223278",
+          "quote": "Mixed Nuts is a 1994 American Christmas black comedy film directed by Nora Ephron, based on the 1982 French comedy film Le Père Noël est une ordure (Santa Claus is a Stinker).",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Mixed Nuts",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1379223278",
+          "quote": "Co-written by Ephron and her sister Delia, the film features an ensemble cast which includes Steve Martin, Madeline Kahn, Rita Wilson, Anthony LaPaglia, Garry Shandling, Rob Reiner, Juliette Lewis, Adam Sandler, and Liev Schreiber in his film debut.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

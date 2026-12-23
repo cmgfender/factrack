@@ -1,0 +1,508 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Simpsons: Mr. Plow",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 4,
+    "episode": 9
+  },
+  "reference": {
+    "runtime_ms": 1382464,
+    "release": "The.Simpsons.S04E09.Mr.Plow.FULLSCREEN.MULTI.720p.DSNP.WEB-DL.AAC2.0.x264-AndreMor"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "west",
+    "dial",
+    "globe",
+    "circus",
+    "potion",
+    "lenny",
+    "phone",
+    "melt",
+    "drain",
+    "cronkite",
+    "sonny",
+    "spanish"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1382464,
+      "notes": {
+        "circus": 95925,
+        "cronkite": 1134131,
+        "dial": 1219550,
+        "drain": 600722,
+        "globe": 1010418,
+        "lenny": 782320,
+        "melt": 1266889,
+        "phone": 967381,
+        "potion": 886006,
+        "sonny": 663743,
+        "spanish": 1102057,
+        "west": 311515
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1961951169,
+        "release": "The.Simpsons.S04E09.Mr.Plow.FULLSCREEN.MULTI.720p.DSNP.WEB-DL.AAC2.0.x264-AndreMor.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "circus",
+      "start_ms": 95925,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "we're not just for lepers anymore--",
+        "cue_start_ms": 85960,
+        "near": [
+          {
+            "text": "I'm your host, Troy McClure.",
+            "cue_start_ms": 91925
+          },
+          {
+            "text": "You may remember me from such films",
+            "cue_start_ms": 94886
+          },
+          {
+            "text": "and \"Dial \"M\" For Murderousness.\"",
+            "cue_start_ms": 100141
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Troy McClure’s celebrity circus had a real TV counterpart. CBS actually put stars in the ring every year for Circus of the Stars.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "The Carnival of the Stars show seen at the start of the episode is a parody of Circus of the Stars, an annual special that aired on CBS from 1976 to 1994, which featured celebrities performing circus acts. Troy McClure is broadcasting from Molokai, adding \"It's not just for lepers anymore!\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cronkite",
+      "start_ms": 1134131,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "was caught in a sudden avalanche",
+        "cue_start_ms": 1132131,
+        "near": [
+          {
+            "text": "to the Shelbyville Dance Theater,",
+            "cue_start_ms": 1130712
+          },
+          {
+            "text": "It was captured on film by a camera crew",
+            "cue_start_ms": 1135592
+          },
+          {
+            "text": "\"In Search of Bigfoot.\"",
+            "cue_start_ms": 1139221
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look at Kent’s glasses and his expression. The animators modeled this bulletin on Walter Cronkite reporting the assassination of President Kennedy.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "In the scene of Kent Brockman reporting Barney's accident, his attire (including glasses) and facial expressions are similar to Walter Cronkite's when reporting the Kennedy assassination.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dial",
+      "start_ms": 1219550,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "I'll be reunited with my loved ones--",
+        "cue_start_ms": 1226391,
+        "near": [
+          {
+            "text": "(sighing with relief)",
+            "cue_start_ms": 1218550
+          },
+          {
+            "text": "Ah, dying's not so bad.",
+            "cue_start_ms": 1223555
+          },
+          {
+            "text": "my dad, and that plant I never watered.",
+            "cue_start_ms": 1228685
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Giving the truck that last tiny nudge with the radio dial was Conan O’Brien’s idea. It came in late enough to require a rewrite after the animatic.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "The post-animatic rewrite was to include the joke in which Homer uses the radio dial to tip the precariously balanced plow back onto the road. This joke was pitched by Conan O'Brien, and the writers liked it so much that they added it to the episode.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "drain",
+      "start_ms": 600722,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "HOMER: Well, John Q. Driveway has our number.",
+        "cue_start_ms": 602351,
+        "near": [
+          {
+            "text": "Shut up, boy.",
+            "cue_start_ms": 591757
+          },
+          {
+            "text": "So remember...",
+            "cue_start_ms": 593759
+          },
+          {
+            "text": "Now we play the waiting game.",
+            "cue_start_ms": 604687
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Try singing Homer’s jingle with “Roto-Rooter” in place of “Mr. Plow.” The tune and the sales pitch come from a drain-cleaning ad.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "The lyrics and melody of the original Mr. Plow jingle, \"Call Mr. Plow, that's my name, that name again is Mr. Plow!\", are based on the Roto-Rooter jingle, \"Call Roto-Rooter, that's the name, and away go troubles down the drain.\" The revamped Mr.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "globe",
+      "start_ms": 1010418,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "Happens all the time.",
+        "cue_start_ms": 1002418,
+        "near": [
+          {
+            "text": "You know those radio ads where two people with",
+            "cue_start_ms": 994743
+          },
+          {
+            "text": "I invented those.",
+            "cue_start_ms": 999081
+          },
+          {
+            "text": "-(grunts) -Ow!",
+            "cue_start_ms": 1000124
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Homer’s new ad squeezes a lot into a few seconds. The clouds come from Koyaanisqatsi, the aria from Bellini’s Norma and the snow globe from Citizen Kane.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "The fast-moving clouds were taken from the documentary Koyaanisqatsi. The music in the commercial was a Russian recording of \"Casta Diva\" from Vincenzo Bellini's Norma.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "The shattered snowglobe is an allusion to Citizen Kane (1941).",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lenny",
+      "start_ms": 782320,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Barney, you stole my idea.",
+        "cue_start_ms": 782448,
+        "near": [
+          {
+            "text": "(gasps) What the--",
+            "cue_start_ms": 769852
+          },
+          {
+            "text": "Hiya, Homer.",
+            "cue_start_ms": 777693
+          },
+          {
+            "text": "Don't worry, Homer.",
+            "cue_start_ms": 785534
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The original Plow King was Lenny. The writers decided that turning him into Homer’s snowplow nemesis didn’t quite fit.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "Two more script changes that put extra pressure on the episode were a post-animatic rewrite and a complete character change. In the original script for the episode, Lenny was going to be Homer's rival, the Plow King. The idea was quickly dropped because it did not seem to fit in.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "melt",
+      "start_ms": 1266889,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "The snow's melted!",
+        "cue_start_ms": 1265889,
+        "near": [
+          {
+            "text": "We can go outside again!",
+            "cue_start_ms": 1268267
+          },
+          {
+            "text": "I don't like the looks of those teenagers.",
+            "cue_start_ms": 1272729
+          },
+          {
+            "text": "Could this record breaking heat wave",
+            "cue_start_ms": 1276566
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Those melting snowmen are doing the death scene of the Nazis who open the Ark in Raiders of the Lost Ark.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "The snowmen melting during the heatwave is a reference to the melting Nazis at the end of Raiders of the Lost Ark.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phone",
+      "start_ms": 967381,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Oh, what am I gonna do?",
+        "cue_start_ms": 966924,
+        "near": [
+          {
+            "text": "This is Tony Plow, you know--",
+            "cue_start_ms": 960209
+          },
+          {
+            "text": "one that's fresh and original.",
+            "cue_start_ms": 970260
+          },
+          {
+            "text": "I know. I'll do a rap.",
+            "cue_start_ms": 972012
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The network wanted that last line cut from the phone call. The writers won the argument by pointing out that nobody knew who “they” were.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "The Simpsons team encountered trouble with the network censors in the scene where Homer answers the phone and pretends to be Tony Dow from Leave It to Beaver. After a brief pause, Homer replies to an inquiry by the person on the phone with \"Yeah, they were gay.\" The censors refused to allow the line to be aired, fearing legal recourse for libel.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "The Simpsons crew protested, arguing that no one in particular was being implied, and that the \"they\" could be anybody. After numerous phone calls and arguments, the censors allowed the joke to air.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "potion",
+      "start_ms": 886006,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "if it'll get you off my back.",
+        "cue_start_ms": 882006,
+        "near": [
+          {
+            "text": "I dunno. The S.A.T.'s are tomorrow.",
+            "cue_start_ms": 874206
+          },
+          {
+            "text": "I've got two words for you:",
+            "cue_start_ms": 876041
+          },
+          {
+            "text": "All right, just one",
+            "cue_start_ms": 880379
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Watch what one sip does to Barney. The model for his transformation was the 1941 film Dr. Jekyll and Mr. Hyde.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "The scene of Barney's gradual descent into a drunk is a parody of the transformation sequence in Dr. Jekyll and Mr. Hyde (1941).",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sonny",
+      "start_ms": 663743,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Say your prayers, plow boy.",
+        "cue_start_ms": 660743,
+        "near": [
+          {
+            "text": "We won't miss a minute of school",
+            "cue_start_ms": 654779
+          },
+          {
+            "text": "Mr. Plow, for making it possible",
+            "cue_start_ms": 671712
+          },
+          {
+            "text": "without resorting to public transportation or car pooling",
+            "cue_start_ms": 676092
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Bart just got the part of Sonny Corleone. The snowball ambush restages the tollbooth shooting in The Godfather.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "The scene of Bart being pelted with snowballs is a reference to the Sonny Corleone tollbooth shooting scene in The Godfather (1972).",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spanish",
+      "start_ms": 1102057,
+      "duration_ms": 12500,
+      "anchor": {
+        "text": "Yeah, you do that.",
+        "cue_start_ms": 1103185,
+        "near": [
+          {
+            "text": "♪ Señor plow no es macho ♪",
+            "cue_start_ms": 1097179
+          },
+          {
+            "text": "♪ Es solamente un boracho... ♪",
+            "cue_start_ms": 1100057
+          },
+          {
+            "text": "Well, I guess you can plow my driveway",
+            "cue_start_ms": 1104853
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Linda Ronstadt had already made albums of Mexican music. Jon Vitti recorded her in San Francisco and called this Spanish snowplow jingle the most beautiful thing he’d ever heard.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "Linda Ronstadt was recorded in San Francisco. Vitti was tasked with recording Ronstadt, and enjoyed it immensely. He said the most beautiful thing he has ever heard is Ronstadt singing the Spanish Plow King jingle.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "Linda Ronstadt's desire to record a Spanish version of the Plow King jingle, along with her mariachi costume in Barney's commercial, are references to her recording several popular Spanish-language albums celebrating the music of Mexico, beginning with Canciones de Mi Padre.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "west",
+      "start_ms": 311515,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Dad, that's not the real Batman.",
+        "cue_start_ms": 311102,
+        "near": [
+          {
+            "text": "Adam west!",
+            "cue_start_ms": 307515
+          },
+          {
+            "text": "Hey, kids-- Batman!",
+            "cue_start_ms": 309142
+          },
+          {
+            "text": "Of course I'm Batman.",
+            "cue_start_ms": 313396
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Writer Jon Vitti put Adam West at the car show because he wanted to meet him. The other writers had grown up on Batman and saw no reason to object.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Mr. Plow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388131001",
+          "quote": "It was Vitti's idea to have Adam West at the car show, as he wanted to finally meet him. The other writers agreed because they were all big fans of Batman as children and also wanted to meet West.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,920 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Airplane!",
+  "ids": {
+    "imdb": "tt0080339"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5246783,
+    "release": "Airplane.1980.Bluray.english-sdh"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "translate",
+    "curb",
+    "jet",
+    "taxi",
+    "nun",
+    "dinner",
+    "general",
+    "score",
+    "rights",
+    "machine",
+    "zipper",
+    "merman",
+    "airport",
+    "color",
+    "rumack",
+    "sport",
+    "elaine",
+    "flower",
+    "graves",
+    "letterman",
+    "passenger",
+    "stack"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5246783,
+      "notes": {
+        "airport": 207954,
+        "color": 829405,
+        "curb": 159240,
+        "dinner": 2487900,
+        "elaine": 1070317,
+        "flower": 481062,
+        "general": 2146852,
+        "graves": 1626915,
+        "jet": 4913738,
+        "letterman": 279025,
+        "machine": 3000202,
+        "merman": 1799838,
+        "nun": 1861690,
+        "passenger": 729475,
+        "rights": 1309554,
+        "rumack": 2234396,
+        "score": 4405899,
+        "sport": 1570482,
+        "stack": 3388258,
+        "taxi": 229098,
+        "translate": 3625953,
+        "zipper": 4222384
+      },
+      "quiet": [
+        [
+          4910113,
+          5242863
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953149651,
+        "release": "Airplane.1980.Bluray.english-sdh.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "airport",
+      "start_ms": 207954,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "You want me to have an abortion.",
+        "cue_start_ms": 203954,
+        "near": [
+          {
+            "text": "We both know perfectly well what it is you're talking about.",
+            "cue_start_ms": 200993
+          },
+          {
+            "text": "MAN ON INTERCOM: It's really the only",
+            "cue_start_ms": 205915
+          },
+          {
+            "text": "Therapeutically, there's no danger involved.",
+            "cue_start_ms": 209335
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That turn the argument just took came straight out of Arthur Hailey’s novel Airport. The couple recording it got a kick out of the dialogue.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "ZAZ lifted some of their dialog directly from the 1968 novel Airport, written by Arthur Hailey who had also written Zero Hour!'s script. The lifted lines included ones about an unwanted pregnancy; David Zucker said the couple \"got a kick out of it\".",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "color",
+      "start_ms": 829405,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "CLARENCE: That's Clarence Oveur, over.",
+        "cue_start_ms": 821405,
+        "near": [
+          {
+            "text": "VICTOR: Tower radioed clearance, over.",
+            "cue_start_ms": 819361
+          },
+          {
+            "text": "- VICTOR: Roger. - ROGER: Huh?",
+            "cue_start_ms": 823573
+          },
+          {
+            "text": "- ROGER: Huh? - CLARENCE: Who?",
+            "cue_start_ms": 826451
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The directors wanted a prop plane in black and white. Paramount got a jet in color and the directors got their cast of straight-faced dramatic actors.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "Paramount insisted the film be shot in color rather than black-and-white as ZAZ wanted, and to be set aboard a jet airliner rather than propeller plane to better identify with modern filmgoers. In exchange, Paramount acquiesced to ZAZ's desire to cast serious actors for the film rather than comedy performers.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "curb",
+      "start_ms": 159240,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "There is never stopping in a white zone.",
+        "cue_start_ms": 153738,
+        "near": [
+          {
+            "text": "MAN ON INTERCOM: The red zone has always been for loading and unloading.",
+            "cue_start_ms": 150401
+          },
+          {
+            "text": "WOMAN ON INTERCOM: Don't tell me which zone is for stopping",
+            "cue_start_ms": 156240
+          },
+          {
+            "text": "MAN ON INTERCOM: Listen, Betty, don't start up with your white zone shit again.",
+            "cue_start_ms": 160536
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Professional voice actors couldn’t quite get the airport announcements right. Betty and Vernon are the real married couple who recorded them for LAX.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "For the \"red zone/white zone\" send-up of curbside terminal announcements in which public address announcers \"Betty\" and \"Vernon\" argue over the red and white zones, ZAZ went through the usual process of auditioning professional voice actors, but failed to find ones who could provide the desired authenticity.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "Instead, the filmmakers ultimately sought out and hired the real-life married couple who had recorded the announcement tapes which were then being used at Los Angeles International Airport.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dinner",
+      "start_ms": 2487900,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Every passenger on this plane who had fish for dinner",
+        "cue_start_ms": 2484900,
+        "near": [
+          {
+            "text": "All right. Now we know what we're up against.",
+            "cue_start_ms": 2481938
+          },
+          {
+            "text": "will become violently ill in the next half-hour.",
+            "cue_start_ms": 2487527
+          },
+          {
+            "text": "Just how serious is it, Doctor?",
+            "cue_start_ms": 2490906
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That poisoned meal and the need for a combat pilot are both in Zero Hour! In 1957, audiences were supposed to take all of it seriously.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Airplane! 40th Anniversary Essay - Why No One Knew Airplane Would Be One of the Best Comedies of All Time",
+          "url": "https://www.esquire.com/entertainment/movies/a33024479/airplane-1980-comedy-40th-anniversary-essay-history/",
+          "quote": "One of those movies was Zero Hour!, a preposterously straight-faced 1957 B-movie starring Dana Andrews and Sterling Hayden. The plot, such as it was, revolved around a commercial flight in which the plane’s pilots and passengers suffered food poisoning, forcing an ex-WWII fighter pilot to step into the cockpit and land the airliner in heavy fog.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "elaine",
+      "start_ms": 1070317,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "But suddenly, there she was.",
+        "cue_start_ms": 1067317,
+        "near": [
+          {
+            "text": "I didn't go there that night to fall in love.",
+            "cue_start_ms": 1063063
+          },
+          {
+            "text": "I was captivated, entranced. It hit me like a thunderbolt.",
+            "cue_start_ms": 1079037
+          },
+          {
+            "text": "I had to ask the guy next to me to pinch me",
+            "cue_start_ms": 1083041
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Sigourney Weaver and Shelley Long both tried out for Elaine. Julie Hagerty won the part and made her film debut here.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "How We Made: Airplane! | Airplane! | The Guardian",
+          "url": "https://www.theguardian.com/film/2020/may/25/how-we-made-airplane-the-movie",
+          "quote": "Sigourney Weaver and Shelley Long tried for Elaine, the air stewardess, and were both good, but Julie Hagerty was so strikingly different we knew she was the one.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "Elaine's part was auditioned for by Sigourney Weaver and Shelley Long but eventually went to Julie Hagerty, in her film debut.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flower",
+      "start_ms": 481062,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "I'm sorry.",
+        "cue_start_ms": 473515,
+        "near": [
+          {
+            "text": "- Elaine, if you just give me one more... - It's too late, Ted.",
+            "cue_start_ms": 466300
+          },
+          {
+            "text": "When I get back to Chicago, I'm going to start my life all over again.",
+            "cue_start_ms": 469053
+          },
+          {
+            "text": "Well, good evening. There you go.",
+            "cue_start_ms": 492242
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That shaved head helped David Leisure get the part. He was also Robert Hays’s old college roommate.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "The role of the Hare Krishna in the airport went to a college roommate of Hays's, newcomer David Leisure, due to Leisure's willingness to shave his head for the bit part; it would be several more years before Leisure landed his breakthrough role as Joe Isuzu.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "general",
+      "start_ms": 2146852,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "Well, I could go on for hours, but I'd probably start to bore you.",
+        "cue_start_ms": 2144852,
+        "near": [
+          {
+            "text": "We did come back to the States.",
+            "cue_start_ms": 2140472
+          },
+          {
+            "text": "I tried a number of jobs.",
+            "cue_start_ms": 2142891
+          },
+          {
+            "text": "You know, I really couldn't blame Elaine.",
+            "cue_start_ms": 2148272
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "When Robert Hays was asked to write more dialogue for the Japanese general scene, he panicked. Jim Abrahams assured him he only had to bore people to death.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "How We Made: Airplane! | Airplane! | The Guardian",
+          "url": "https://www.theguardian.com/film/2020/may/25/how-we-made-airplane-the-movie",
+          "quote": "Jim came to me and said: “Tomorrow we’re shooting the scene where you’re boring the Japanese general and we need more dialogue.” I had a heart attack because I’m not a writer. Jim said: “Calm down, you just have to bore people to death.” So I wrote all this stuff that went on and on and on.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "graves",
+      "start_ms": 1626915,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "You like movies about gladiators?",
+        "cue_start_ms": 1623915,
+        "near": [
+          {
+            "text": "up and down the court for 48 minutes.",
+            "cue_start_ms": 1612695
+          },
+          {
+            "text": "Elaine, just hear me out.",
+            "cue_start_ms": 1631380
+          },
+          {
+            "text": "I know things haven't been right for a long time, but it'll be different.",
+            "cue_start_ms": 1634217
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Peter Graves threw the script in the trash when he read what Captain Oveur had to say to Joey. His wife and daughter changed his mind.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Airplane! 40th Anniversary Essay - Why No One Knew Airplane Would Be One of the Best Comedies of All Time",
+          "url": "https://www.esquire.com/entertainment/movies/a33024479/airplane-1980-comedy-40th-anniversary-essay-history/",
+          "quote": "According to Jerry Zucker, when Graves first read the script, he threw it in the trash, thinking that his pilot character, Captain Oveur, who asks a young boy whether he’s ever seen a grown man naked and if likes gladiator films, came off like a pedophile. Eventually, his wife and daughter made him see the light.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jet",
+      "start_ms": 4913738,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "The best investment in America.",
+        "cue_start_ms": 4908738,
+        "near": [
+          {
+            "text": "(TIRES SQUEAL AND CAR CRASHES)",
+            "cue_start_ms": 4898186
+          },
+          {
+            "text": "(WOMAN EXCLAIMS)",
+            "cue_start_ms": 4901314
+          },
+          {
+            "text": "Municipal bonds, Ted. I'm talking double-A rating.",
+            "cue_start_ms": 4905359
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Watch the departing jet. The production used a real TWA 707 and a scale model, but the plane taking off at the end is a 727.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "The aircraft for the fictional Trans American Airlines was based on a Boeing 707 with Trans World Airlines (TWA) livery. An actual TWA 707 and a scale model were used to depict the aircraft in the film; the final shot of the film, featuring the plane taking off, used footage of a Boeing 727.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "letterman",
+      "start_ms": 279025,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "I came home early and found your note.",
+        "cue_start_ms": 278195,
+        "near": [
+          {
+            "text": "- Elaine! - Ted!",
+            "cue_start_ms": 275025
+          },
+          {
+            "text": "I guess you meant for me to read it later.",
+            "cue_start_ms": 280281
+          },
+          {
+            "text": "Elaine, I've gotta talk to you.",
+            "cue_start_ms": 282533
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ted Striker was written for David Letterman. The directors asked him back after his screen test, but Letterman wasn’t interested.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "The role of Ted Striker was written for David Letterman, who had auditioned for a news anchorman role in Kentucky Fried Movie. Letterman did a screen test in 1979 that ZAZ liked and they wanted him to do a second audition, but Letterman did not want to pursue the role and was not selected.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "machine",
+      "start_ms": 3000202,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "I am serious. And don't call me Shirley.",
+        "cue_start_ms": 2996202,
+        "near": [
+          {
+            "text": "Can you fly this plane and land it?",
+            "cue_start_ms": 2991656
+          },
+          {
+            "text": "Surely you can't be serious?",
+            "cue_start_ms": 2994659
+          },
+          {
+            "text": "Doctor, I've checked everyone. Mr. Striker's the only one.",
+            "cue_start_ms": 2999956
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Robert Hays had a secret obstacle to keeping a straight face. Leslie Nielsen would punctuate his request to land the plane with a handheld fart machine.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "How We Made: Airplane! | Airplane! | The Guardian",
+          "url": "https://www.theguardian.com/film/2020/may/25/how-we-made-airplane-the-movie",
+          "quote": "Leslie Nielsen had this little thing he called his machine. He’d squeeze it and it would make a fart noise. He’d wander over and casually lean against the wall as he was talking – and let rip. While filming, he’d use it during his lines to me: “Mr Striker – PRRRRP – can you – PRRRRP – land this plane?",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "merman",
+      "start_ms": 1799838,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "(SINGING) You'll be swell",
+        "cue_start_ms": 1797838,
+        "near": [
+          {
+            "text": "He thinks he's Ethel Merman.",
+            "cue_start_ms": 1795628
+          },
+          {
+            "text": "You'll be great",
+            "cue_start_ms": 1800299
+          },
+          {
+            "text": "Gonna have the whole world on a plate",
+            "cue_start_ms": 1801842
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In her final film appearance, Ethel Merman plays a soldier under the mistaken impression that he’s Ethel Merman.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "Ethel Merman had her final on-screen role as Lt. Hurwitz, a shellshocked soldier who believes he is Ethel Merman.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nun",
+      "start_ms": 1861690,
+      "duration_ms": 11500,
+      "anchor": {
+        "text": "Could I borrow your guitar? I thought maybe I could cheer her up.",
+        "cue_start_ms": 1857690,
+        "near": [
+          {
+            "text": "There's a little girl onboard, up front,",
+            "cue_start_ms": 1851851
+          },
+          {
+            "text": "- who's ill and, well... - Oh, yes, I saw. Poor child.",
+            "cue_start_ms": 1853602
+          },
+          {
+            "text": "- Oh, of course. - Thank you. Thank you.",
+            "cue_start_ms": 1860776
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "They nearly got the singing nun from Airport 1975, Helen Reddy. That’s Maureen McGovern, who sang the themes for The Poseidon Adventure and The Towering Inferno.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "ZAZ also agreed not to cast their first choice Helen Reddy as the singing nun (which parodied a similar role in Airport 1975), with the understanding that Reddy playing a similar character in both films might constitute plagiarism.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "Singer Maureen McGovern, who had previously sung the theme songs of the disaster films The Poseidon Adventure (1972) and The Towering Inferno (1974), made her credited acting debut as the singing nun.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "passenger",
+      "start_ms": 729475,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Hi, we'll be taking off real soon, so I better fasten you in tight.",
+        "cue_start_ms": 725475,
+        "near": [
+          {
+            "text": "Oh, Mother, this is so exciting.",
+            "cue_start_ms": 730480
+          },
+          {
+            "text": "I know, but remember, you must get some rest.",
+            "cue_start_ms": 732482
+          },
+          {
+            "text": "That's good advice.",
+            "cue_start_ms": 735527
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Robert Hays read the script on a flight, then handed it to a flight attendant. He knew it played when she laughed so hard her hair came loose.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "How We Made: Airplane! | Airplane! | The Guardian",
+          "url": "https://www.theguardian.com/film/2020/may/25/how-we-made-airplane-the-movie",
+          "quote": "I read the script on an aeroplane. There was something on every page that made me laugh out loud and the stewardess noticed. I gave it to her when I was done.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "How We Made: Airplane! | Airplane! | The Guardian",
+          "url": "https://www.theguardian.com/film/2020/may/25/how-we-made-airplane-the-movie",
+          "quote": "Soon her hair was coming undone and she was laughing uproariously. “That’s a good sign,” I thought.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rights",
+      "start_ms": 1309554,
+      "duration_ms": 11500,
+      "anchor": {
+        "text": "Yes. Joey will have the steak, and my wife and I will have the fish.",
+        "cue_start_ms": 1304554,
+        "near": [
+          {
+            "text": "Would you like to order dinner now?",
+            "cue_start_ms": 1303052
+          },
+          {
+            "text": "When can I see the cockpit, Dad?",
+            "cue_start_ms": 1307807
+          },
+          {
+            "text": "Joey, I think the pilots",
+            "cue_start_ms": 1309726
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The directors used to dub silly voices over serious movies. They followed one thriller, Zero Hour!, so closely here that they bought the rights for about $2,500.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "How We Made: Airplane! | Airplane! | The Guardian",
+          "url": "https://www.theguardian.com/film/2020/may/25/how-we-made-airplane-the-movie",
+          "quote": "We used to seek out movies that were mind-numbingly serious and dub them with our own voices. Late one night, we caught Zero Hour! – a 1957 film about a former world war two pilot landing a stricken passenger flight – and thought: “Why don’t we recreate this whole movie instead?”",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "They were able to obtain the rights from Warner Bros. and Paramount for about $2,500 at the time.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rumack",
+      "start_ms": 2234396,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Are you a doctor?",
+        "cue_start_ms": 2230396,
+        "near": [
+          {
+            "text": "I think the man sitting next to me is a doctor.",
+            "cue_start_ms": 2224807
+          },
+          {
+            "text": "We have some passengers that are very sick.",
+            "cue_start_ms": 2233065
+          },
+          {
+            "text": "- Could you come take a look at them? - Yes. Yes, of course.",
+            "cue_start_ms": 2234858
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Vincent Price, Jack Webb and Christopher Lee all turned down the doctor. Lee later counted it as a huge mistake.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "How We Made: Airplane! | Airplane! | The Guardian",
+          "url": "https://www.theguardian.com/film/2020/may/25/how-we-made-airplane-the-movie",
+          "quote": "A bunch of actors turned down the doctor part, among them Vincent Price and Jack Webb.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "Christopher Lee would later acknowledge that turning down the role (to star in the film 1941) was a huge mistake.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "score",
+      "start_ms": 4405899,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "ELAINE: We're now at 2,000 feet, beginning our descent.",
+        "cue_start_ms": 4402899,
+        "near": [
+          {
+            "text": "8 miles. Turn right to heading 044.",
+            "cue_start_ms": 4396685
+          },
+          {
+            "text": "I want every light you can get poured onto that field.",
+            "cue_start_ms": 4407279
+          },
+          {
+            "text": "Being done right now.",
+            "cue_start_ms": 4409281
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The directors hired the composer of The Ten Commandments and The Great Escape, then asked Elmer Bernstein for the corniest B-movie score he could give them.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "The film's score was composed and conducted by Elmer Bernstein, who had provided soundtracks for classic films including The Ten Commandments, The Magnificent Seven, To Kill a Mockingbird, and The Great Escape, and performed by the Hollywood Studio Symphony. ZAZ told Bernstein they did not want an epic score like his past works but \"a B-Movie level score, overdone and corny\".",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sport",
+      "start_ms": 1570482,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "You are Kareem. I've seen you play. My dad's got season tickets.",
+        "cue_start_ms": 1566482,
+        "near": [
+          {
+            "text": "I'm sorry, son, but you must have me confused with someone else.",
+            "cue_start_ms": 1560685
+          },
+          {
+            "text": "I think you should go back to your seat now, Joey. Right, Clarence?",
+            "cue_start_ms": 1571237
+          },
+          {
+            "text": "No, he's not bothering anyone. Let him stay here.",
+            "cue_start_ms": 1575366
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Joey might have had to know his baseball. The filmmakers considered Pete Rose for Roger Murdock.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "Baseball player Pete Rose was originally considered for the role of Roger Murdock.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stack",
+      "start_ms": 3388258,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Striker, this is Captain Rex Kramer speaking.",
+        "cue_start_ms": 3385258,
+        "near": [
+          {
+            "text": "Now, you can work them direct from here, Captain.",
+            "cue_start_ms": 3377291
+          },
+          {
+            "text": "Yes, Captain Kramer. Read you loud and clear.",
+            "cue_start_ms": 3391055
+          },
+          {
+            "text": "All right. It's obvious you remember me.",
+            "cue_start_ms": 3398145
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The directors showed Robert Stack a tape of John Byner impersonating him. Listen closely and you’ll hear Stack doing Byner doing Stack.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "Stack initially played his role in a way that was different from what the directors had in mind. They showed him a tape of impressionist John Byner impersonating Robert Stack. According to the producers, Stack was \"doing an impression of John Byner doing an impression of Stack\".",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "taxi",
+      "start_ms": 229098,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "I'll be back in a minute.",
+        "cue_start_ms": 222098,
+        "near": [
+          {
+            "text": "Therapeutically, there's no danger involved.",
+            "cue_start_ms": 209335
+          },
+          {
+            "text": "(TIRES SCREECHING)",
+            "cue_start_ms": 213839
+          },
+          {
+            "text": "on behalf of the Church of Religious Consciousness.",
+            "cue_start_ms": 232650
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The passenger leaving that meter running is Howard Jarvis, the man who helped pass California’s Proposition 13 tax measure.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Airplane!",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392858432",
+          "quote": "Jarvis, who was well known in California at the time for getting his tax policy Proposition 13 passed in 1978, plays the patient passenger who gets into Ted Striker's cab at the start of the film. He then spends the entire movie sitting in an empty cab with the meter running.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "translate",
+      "start_ms": 3625953,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "- I speak jive. - Oh, good.",
+        "cue_start_ms": 3622953,
+        "near": [
+          {
+            "text": "Cutty say he can't hang.",
+            "cue_start_ms": 3620034
+          },
+          {
+            "text": "He said that he's in great pain,",
+            "cue_start_ms": 3624997
+          },
+          {
+            "text": "and he wants to know if you can help him.",
+            "cue_start_ms": 3628209
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Al White and Norm Gibbs invented their own dialogue at the audition. Then they taught it to their interpreter, Barbara Billingsley.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "How We Made: Airplane! | Airplane! | The Guardian",
+          "url": "https://www.theguardian.com/film/2020/may/25/how-we-made-airplane-the-movie",
+          "quote": "When we were auditioning for the “jive talk” sequence, the script just read: “Shi-mo-fo.” We apologised to the actors saying that was the best three white Jewish guys from Milwaukee could do. Al White and Norm Gibbs auditioned together and said: “Do you mind if we do our own thing?” We didn’t write any of that, it was all them.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "How We Made: Airplane! | Airplane! | The Guardian",
+          "url": "https://www.theguardian.com/film/2020/may/25/how-we-made-airplane-the-movie",
+          "quote": "They also coached Barbara Billingsley, the passenger who steps in to translate.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "zipper",
+      "start_ms": 4222384,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "\"And I won't smell too good, that's for sure.\"",
+        "cue_start_ms": 4220384,
+        "near": [
+          {
+            "text": "\"I don't know where I'll be then, Doc,\" he said.",
+            "cue_start_ms": 4215962
+          },
+          {
+            "text": "Excuse me, Doc.",
+            "cue_start_ms": 4225972
+          },
+          {
+            "text": "I've got a plane to land.",
+            "cue_start_ms": 4228809
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Zipper is a play on the Gipper, Ronald Reagan’s George Gipp in Knute Rockne, All American. This spoof hit theaters during his presidential run.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Knute Rockne, All American",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384468031",
+          "quote": "The phrase \"win one for the Gipper\" was later used as a political slogan by Ronald Reagan, who was often referred to as the Gipper because he had played the role of George Gipp in Knute Rockne, All American.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Knute Rockne, All American",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384468031",
+          "quote": "The speech is parodied in the film Airplane!, which was released when Reagan was running for the presidency in 1980.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

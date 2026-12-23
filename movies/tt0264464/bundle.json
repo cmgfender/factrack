@@ -1,0 +1,463 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Catch Me If You Can",
+  "ids": {
+    "imdb": "tt0264464"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 8460000,
+    "release": "Catch.Me.If.You.Can[ENG][Tushar]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "custody",
+    "quebec"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 8440915,
+      "notes": {
+        "custody": 7028187,
+        "quebec": 6747066,
+        "city": 6800460,
+        "family": 7333156,
+        "galley": 7246878,
+        "payroll": 5293452,
+        "pursuit": 288119,
+        "reunion": 2691855,
+        "sentence": 7421244,
+        "shift": 4657985
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951722870,
+        "release": "Catch.Me.If.You.Can[ENG][Tushar].srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "city",
+      "start_ms": 6800460,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Merry Christmas!",
+        "cue_start_ms": 6802962,
+        "near": [
+          {
+            "text": "(thumping and fluttering)",
+            "cue_start_ms": 6796456
+          },
+          {
+            "text": "(clattering slows)",
+            "cue_start_ms": 6797957
+          },
+          {
+            "text": "How is it that we're always talking on Christmas, Carl?",
+            "cue_start_ms": 6804464
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Right country, wrong city and year. The movie has Frank caught in Montrichard in 1967. His arrest in France was in Montpellier in September 1969.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "In 1967, Carl tracks Frank down in his mother's hometown of Montrichard, France, and convinces him to surrender to the French police.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Frank Abagnale",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390447086",
+          "quote": "Two weeks after a Louisiana bench warrant was issued, Abagnale was arrested in Montpellier, France, in September 1969, after stealing an automobile and defrauding two families in Klippan, Sweden.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "custody",
+      "start_ms": 7028187,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "I have him in custody.",
+        "cue_start_ms": 7028187,
+        "near": [
+          {
+            "text": "(tires screeching)",
+            "cue_start_ms": 7025685
+          },
+          {
+            "text": "(officer shouting in French)",
+            "cue_start_ms": 7027186
+          },
+          {
+            "text": "I got him! It's all right!",
+            "cue_start_ms": 7030690
+          },
+          {
+            "text": "(shouting continues)",
+            "cue_start_ms": 7032191
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Frank Abagnale gets to arrest himself. The real Abagnale plays one of the French officers taking his screen double into custody.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "The real Frank Abagnale appears in a cameo appearance as a French police officer arresting his onscreen counterpart.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "family",
+      "start_ms": 7333156,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Where's your mommy?",
+        "cue_start_ms": 7330156,
+        "near": [
+          {
+            "text": "What's your name?",
+            "cue_start_ms": 7325151
+          },
+          {
+            "text": "(blows note) ? They know that Santa's on his way... ?",
+            "cue_start_ms": 7327153
+          },
+          {
+            "text": "? ...He's loaded lots of toys and goodies on his sleigh ?",
+            "cue_start_ms": 7333659
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "According to Abagnale, his mother never remarried. The new family Frank sees through the window was invented for the movie.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "Grief-stricken, Frank escapes from the plane through a toilet and reaches the house of his mother, who is now married to Barnes and is living with him and their young daughter.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "In real life, my mother never remarried; there's a scene in the movie where she's remarried, and has a little girl.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false,
+      "spoiler": true
+    },
+    {
+      "id": "galley",
+      "start_ms": 7246878,
+      "duration_ms": 11500,
+      "anchor": {
+        "text": "You do it. Yeah.",
+        "cue_start_ms": 7218878,
+        "near": [
+          {
+            "text": "All of you need to be in your seats",
+            "cue_start_ms": 7211370
+          },
+          {
+            "text": "Frank, open the door! with your seat belts fastened.",
+            "cue_start_ms": 7212872
+          },
+          {
+            "text": "(engines decelerating)",
+            "cue_start_ms": 7232892
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Even Frank’s own version of this escape is less outlandish. He claimed he slipped out through the plane’s catering galley. The movie sends him through the toilet.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "Grief-stricken, Frank escapes from the plane through a toilet and reaches the house of his mother, who is now married to Barnes and is living with him and their young daughter.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "I escaped off the aircraft through the kitchen galley where they bring the food and stuff onto the plane; and there they had me escape through the toilet.\" I thought he stayed very close to the story, but pretty much all of that.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false,
+      "spoiler": true
+    },
+    {
+      "id": "payroll",
+      "start_ms": 5293452,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "How did you cheat on the bar exam in Louisiana?",
+        "cue_start_ms": 5291452,
+        "near": [
+          {
+            "text": "Hey, Frank...",
+            "cue_start_ms": 5287949
+          },
+          {
+            "text": "Someone else took the test for you, didn't they?",
+            "cue_start_ms": 5296457
+          },
+          {
+            "text": "It's a simple question.",
+            "cue_start_ms": 5303965
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Louisiana checked the bar exam records for Frank’s name and his aliases. No sign of him there, or on the attorney general’s payroll.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Frank Abagnale",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390447086",
+          "quote": "No record has been found of Abagnale ever being a member of the Louisiana Bar. In 1978, the Louisiana State Bar Association reviewed all bar exam records and concluded Abagnale had never taken the exam under his name or any alias; the state attorney general's office examined payroll records for the period Abagnale claimed to have worked there and found no trace of him.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pursuit",
+      "start_ms": 288119,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "His name was Carl Hanratty.",
+        "cue_start_ms": 280613,
+        "near": [
+          {
+            "text": "(French accent): Han-an-an-ratty.",
+            "cue_start_ms": 282615
+          },
+          {
+            "text": "(American accent): Hanratty.",
+            "cue_start_ms": 286119
+          },
+          {
+            "text": "Han-ratty.",
+            "cue_start_ms": 287120
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Carl Hanratty is fictional. In Abagnale’s account of the production, Spielberg got much of his information from a trio of retired agents.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Frank Abagnale",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390447086",
+          "quote": "Steven Spielberg directed the film adaptation, Catch Me If You Can, released in December 2002, with Leonardo DiCaprio as Abagnale and Tom Hanks as fictitious FBI agent Carl Hanratty pursuing him.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "In a 2017 presentation for \"Talks at Google\", Abagnale commented on the accuracy of the film:",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "And then of course, as he later said, \"I really got most of my information from those three retired agents\" ...",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "quebec",
+      "start_ms": 6747066,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "Montrichard.",
+        "cue_start_ms": 6740066,
+        "near": [
+          {
+            "text": "Tell me you wrote down",
+            "cue_start_ms": 6737564
+          },
+          {
+            "text": "the name of the village, Mr. Fox.",
+            "cue_start_ms": 6738565
+          },
+          {
+            "text": "CHORUS (in distance): ? Laeti triumphantes ?",
+            "cue_start_ms": 6743570
+          },
+          {
+            "text": "? Venite, venite ?",
+            "cue_start_ms": 6748074
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The trail leads to Montrichard, but that’s Place Royale in Old Quebec. The church is Notre-Dame-des-Victoires.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "Quebec City was chosen for its atmosphere. Place Royale, within Old Quebec, stands in for Montrichard, and the church in the background of the arrest scene is Notre-Dame-des-Victoires.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "reunion",
+      "start_ms": 2691855,
+      "duration_ms": 11700,
+      "anchor": {
+        "text": "So, Dad... Daddy, have you gotten the postcards?",
+        "cue_start_ms": 2691855,
+        "near": [
+          {
+            "text": "Sit down.",
+            "cue_start_ms": 2687351
+          },
+          {
+            "text": "Of course.",
+            "cue_start_ms": 2694358
+          },
+          {
+            "text": "No, no, Dad, th-that's a chilled salad fork.",
+            "cue_start_ms": 2697861
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Abagnale said he never saw his father again after running away. Spielberg kept bringing Christopher Walken back to give Frank someone he was still trying to impress.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "Abagnale said he never saw his father again after he ran away from home, but Spielberg \"wanted to continue to have that connection where Frank kept trying to please his father; by making him proud of him; by seeing him in the uniform, the Pan-American uniform\".",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "In real life I never saw my father after I ran away; in the movie they keep having him come back to Christopher Walken in the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "sentence",
+      "start_ms": 7421244,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "and sentence you to 12 years",
+        "cue_start_ms": 7418244,
+        "near": [
+          {
+            "text": "I have no choice but to ignore your request",
+            "cue_start_ms": 7412738
+          },
+          {
+            "text": "and recommend strongly that you be kept in isolation",
+            "cue_start_ms": 7423249
+          },
+          {
+            "text": "for the entirety of that sentence.",
+            "cue_start_ms": 7426752
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The total checks out. The real sentence breaks down into ten years for forging checks worth less than $1,500 and two more for escaping from jail.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "Heartbroken by his mother having a new family, Frank surrenders to Carl and a judge sentences him to 12 years in a maximum-security prison.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Frank Abagnale",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390447086",
+          "quote": "He was arrested in Cobb County, Georgia, on November 2, 1970, after cashing ten fake Pan Am payroll checks across five states. He escaped from the Cobb County jail and was recaptured four days later in New York City. In 1971, he was sentenced to ten years for forging checks totaling less than $1,500, with an additional two years for the jail escape.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false,
+      "spoiler": true
+    },
+    {
+      "id": "shift",
+      "start_ms": 4657985,
+      "duration_ms": 12100,
+      "anchor": {
+        "text": "So you concur?",
+        "cue_start_ms": 4656985,
+        "near": [
+          {
+            "text": "Um, the boy told us.",
+            "cue_start_ms": 4654983
+          },
+          {
+            "text": "Concur? Uh...",
+            "cue_start_ms": 4658487
+          },
+          {
+            "text": "I think we should take an X ray",
+            "cue_start_ms": 4659988
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "There’s a problem with Frank’s story about supervising a hospital night shift. Administrators said that shift didn’t exist. Prison records put him behind bars at the time.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Frank Abagnale",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390447086",
+          "quote": "Abagnale claimed to have worked for a year as a supervising pediatrician at Cobb General Hospital in Marietta, Georgia, overseeing seven residents and 42 nurses on a midnight-to-8 am shift. Hospital administrators told journalist Ira Perry that no such overnight pediatrician shift existed at the hospital during the period in question. Author Alan C.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Frank Abagnale",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390447086",
+          "quote": "Logan later demonstrated, using New York State Archives records, that Abagnale was incarcerated at Great Meadow Prison at the age of 18, the same age at which he claimed to have worked at Cobb General.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "format": "factrack/0.2",
+  "title": "Hot Fuzz",
+  "ids": {
+    "imdb": "tt0425112"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6905719,
+    "release": "Hot.Fuzz.2007.1080p.BluRay.DTS.x264-CtrlHD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "hendon",
+      "start_ms": 76136,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Attended Hendon College of Police Training.",
+        "cue_start_ms": 75136,
+        "near": [
+          {
+            "text": "Graduated Canterbury University in 1993 with a double first in politics and sociology.",
+            "cue_start_ms": 69255
+          },
+          {
+            "text": "Displayed great aptitude in field exercises.",
+            "cue_start_ms": 78806
+          },
+          {
+            "text": "Notably, urban pacification and riot control.",
+            "cue_start_ms": 83936
+          }
+        ]
+      },
+      "text": "That really is Hendon Police College. The crew filmed on its running track and the skid pan where officers practice recovering control of a car.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "Filming also took place at the Hendon Police College, including the driving school skid pan and athletic track and at the Metropolitan Police Specialist Training Centre at Gravesend.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bob",
+      "start_ms": 419520,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "- Is it Bob? - No.",
+        "cue_start_ms": 417520,
+        "near": [
+          {
+            "text": "Actually, there's something I need to tell you.",
+            "cue_start_ms": 412848
+          },
+          {
+            "text": "- You're seeing someone else. - Yes. How did you...",
+            "cue_start_ms": 414975
+          },
+          {
+            "text": "Does Bob look like the kind of person I'd go out with?",
+            "cue_start_ms": 419605
+          }
+        ]
+      },
+      "text": "That’s Joe Cornish behind Bob’s mask. He’d go on to direct Attack the Block, sending Nick Frost up against an alien invasion of his own.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Joe Cornish",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392895995",
+          "quote": "He made a brief appearance in Hot Fuzz as a white suited and bemasked Scenes-of-Crime Officer named \"Bob\".",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Attack the Block",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390464613",
+          "quote": "Attack the Block is a 2011 British science fiction comedy horror film written and directed by Joe Cornish in his feature directional debut and starring John Boyega, Jodie Whittaker, and Nick Frost.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "penn",
+      "start_ms": 772707,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Right. I'm taking you to the station.",
+        "cue_start_ms": 771707,
+        "near": [
+          {
+            "text": "I hope you're not planning on driving that.",
+            "cue_start_ms": 751604
+          },
+          {
+            "text": "Where is it?",
+            "cue_start_ms": 776253
+          }
+        ]
+      },
+      "text": "William Penn, the founder of Pennsylvania, once preached from a window of the very pub where Angel has just rounded up the local drinkers.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Hot Fuzz | Film Locations",
+          "url": "https://www.movie-locations.com/movies/h/Hot-Fuzz.php",
+          "quote": "The local pub where the cops meet after work, and outside which Angel nicks a seriously plastered Danny Butterman (Nick Frost) on his first night in ‘Sandford’, is The Crown at Wells, on the south side of Market Square, a 15th century Grade II listed coaching inn. It was from a window at the Crown that Quaker leader William Penn (founder of Pennsylvania) once preached.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "other-side",
+      "start_ms": 1103287,
+      "duration_ms": 11400,
+      "anchor": {
+        "text": "Nicholas, this is Tom Weaver.",
+        "cue_start_ms": 1101287,
+        "near": [
+          {
+            "text": "Well, well, well, I see we have visitors.",
+            "cue_start_ms": 1098617
+          },
+          {
+            "text": "Civilian liaison with the Neighbourhood Watch Alliance.",
+            "cue_start_ms": 1103956
+          },
+          {
+            "text": "You'll find that we run a very tight ship here.",
+            "cue_start_ms": 1107460
+          }
+        ]
+      },
+      "text": "Edward Woodward used to be the outsider with a badge. In The Wicker Man he played the strict police sergeant trying to get answers out of an isolated community.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "Edward Woodward as Professor Tom Weaver, a professor who represents the Neighbourhood Watch Alliance",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "Hot Fuzz also includes references to The Wicker Man, in which Edward Woodward had played a policeman tough on law and order.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Wicker Man",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392710855",
+          "quote": "The Wicker Man is a 1973 British folk horror film directed by Robin Hardy and starring Edward Woodward, Britt Ekland, Diane Cilento, Ingrid Pitt, and Christopher Lee.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Wicker Man",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392710855",
+          "quote": "The plot centres on the visit of a police officer, Sergeant Neil Howie, to the fictional, isolated Scottish island of Summerisle in search of a missing girl.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "duo",
+      "start_ms": 1477412,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Hi, hi, Tim Messenger.",
+        "cue_start_ms": 1476412,
+        "near": [
+          {
+            "text": "that if you shoot it, it will blow up?",
+            "cue_start_ms": 1470364
+          },
+          {
+            "text": "Can I get a quick shot for the Sandford Citizen?",
+            "cue_start_ms": 1477955
+          },
+          {
+            "text": "How about you put the teacher in handcuffs?",
+            "cue_start_ms": 1481584
+          }
+        ]
+      },
+      "text": "Tim Messenger and Bob from the crime scene are a double act. They’re Adam Buxton and Joe Cornish, better known together as Adam and Joe.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "Adam Buxton as Tim Messenger, journalist at the Sandford Citizen",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Joe Cornish",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392895995",
+          "quote": "With Adam Buxton, he forms the comedy duo Adam and Joe.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Joe Cornish",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392895995",
+          "quote": "He made a brief appearance in Hot Fuzz as a white suited and bemasked Scenes-of-Crime Officer named \"Bob\".",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "fences",
+      "start_ms": 1810319,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "What's the matter, Danny? You never taken a shortcut before.",
+        "cue_start_ms": 1800319,
+        "near": [
+          {
+            "text": "You mothers.",
+            "cue_start_ms": 1790476
+          },
+          {
+            "text": "- Let's cut through here. Head him off. - Through the gardens?",
+            "cue_start_ms": 1795564
+          }
+        ]
+      },
+      "text": "Pegg cleared three fences himself. A stuntman took the flip. Watch Frost look back after his crash, just to prove he did his own stunt.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "In one scene, Angel wants to chase a shoplifter by jumping over several garden fences; however, Danny is reluctant. Angel says, \"What's the matter, Danny? You never taken a shortcut before?\" He smiles assuredly before jumping over four in a row (according to the DVD commentary, Pegg vaulted over three fences, and a stunt man did a back flip over the fourth).",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "The DVD commentary says that Frost purposely looked back at the camera after crashing through the fence, to show that he had done the stunt rather than someone else.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "stage",
+      "start_ms": 2151419,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Poison? I'll kiss thy lips.",
+        "cue_start_ms": 2150419,
+        "near": [
+          {
+            "text": "Here's to my love.",
+            "cue_start_ms": 2134862
+          },
+          {
+            "text": "Happily some poison doth yet hang on them.",
+            "cue_start_ms": 2154882
+          }
+        ]
+      },
+      "text": "Even amateur Shakespeare gets a location change. The audience enters a theater in Wells and sits down inside another in Welwyn Garden City.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Where was Hot Fuzz filmed? | CN Traveller",
+          "url": "https://www.cntraveller.com/gallery/where-was-hot-fuzz-filmed",
+          "quote": "Likewise, the theatre where Angel sits open-mouthed through a credibility-testing am-dram Romeo & Juliet moves from the exterior of Wells’ Little Theatre to the inside of The Barn Theatre in Welwyn Garden City.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "farmer",
+      "start_ms": 2559743,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "\"He only chopped it down 'cause it spoilt his view.",
+        "cue_start_ms": 2559495,
+        "near": [
+          {
+            "text": "\"What's Reaper moaning about?\"",
+            "cue_start_ms": 2561163
+          },
+          {
+            "text": "Look, I appreciate your position, Mr Webley,",
+            "cue_start_ms": 2563833
+          },
+          {
+            "text": "but you can't go around chopping down other people's hedges without permission.",
+            "cue_start_ms": 2565251
+          }
+        ]
+      },
+      "text": "If you can pick out Mr. Webley’s voice through that accent, you may recognize a Hogwarts regular. David Bradley played the caretaker, Argus Filch.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "David Bradley as Arthur Webley, a Sandford farmer with an impenetrable accent",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • David Bradley (English actor)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392748093",
+          "quote": "He is best known for his screen roles, which include Argus Filch in the Harry Potter film series, Walder Frey in the HBO fantasy series Game of Thrones and Abraham Setrakian in the FX horror series The Strain.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "dvd",
+      "start_ms": 3088351,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Point Break or Bad Boys II?",
+        "cue_start_ms": 3082351,
+        "near": [
+          {
+            "text": "Which one do you think I'll prefer?",
+            "cue_start_ms": 3084854
+          },
+          {
+            "text": "No, I mean which one do you wanna watch first?",
+            "cue_start_ms": 3086272
+          },
+          {
+            "text": "You are pulling my leg?",
+            "cue_start_ms": 3088482
+          }
+        ]
+      },
+      "text": "Danny’s movie night took some serious paperwork. Wright needed permission from everyone in the clips, right down to the stunt performers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "Various scenes in Hot Fuzz feature a variety of action film DVDs such as Supercop and scenes from Point Break and Bad Boys II. Wright had to get permission from every actor in each video clip, including stunt men, to use the clips and for the use of the DVD covers had to pay for the rights from the studios.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "tower",
+      "start_ms": 3512279,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And the next name is...",
+        "cue_start_ms": 3510279,
+        "near": [
+          {
+            "text": "Tim, your number's up.",
+            "cue_start_ms": 3528089
+          }
+        ]
+      },
+      "text": "Wells Cathedral sneaks into the picture here. The team erased it from the skyline, then used its spiral staircase for the figure in black.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Hot Fuzz | Film Locations",
+          "url": "https://www.movie-locations.com/movies/h/Hot-Fuzz.php",
+          "quote": "'St Vincent's’, the church outside which journalist Tim Messenger is splatted, in an homage to The Omen, is not the famous cathedral, but St Cuthbert's Church – though the shot of the sinister figure on the spiral stair – is Wells Cathedral.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "Wells Cathedral was digitally painted out of every shot of the cathedral city, as Wright wanted the Church of St Cuthbert to be the centre building for the fictional town of Sandford; however, the Bishop's Palace is identifiable in some shots (and was itself used as the setting for some scenes).",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "lily",
+      "start_ms": 3909013,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "And why the move, if you don't mind me asking?",
+        "cue_start_ms": 3908013,
+        "near": [
+          {
+            "text": "- Are you going somewhere, Miss Tiller? - Yes. I'm moving away.",
+            "cue_start_ms": 3902257
+          },
+          {
+            "text": "- Well, just between you and I... - Yes?",
+            "cue_start_ms": 3911266
+          },
+          {
+            "text": "- You know that fella who blew up? - George Merchant.",
+            "cue_start_ms": 3916313
+          }
+        ]
+      },
+      "text": "Angel’s hunt for a peace lily takes him surprisingly close to Gotham. The nursery is just behind the filming location for Arkham Asylum in Batman Begins.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Hot Fuzz | Film Locations",
+          "url": "https://www.movie-locations.com/movies/h/Hot-Fuzz.php",
+          "quote": "It's Finchley Nurseries Garden Centre, Burton Hole Lane, Mill Hill. Incidentally, this is just behind the location of ‘Arkham Asylum’ in Christopher Nolan’s Batman Begins.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Where was Hot Fuzz filmed? | CN Traveller",
+          "url": "https://www.cntraveller.com/gallery/where-was-hot-fuzz-filmed",
+          "quote": "The garden centre where Angel goes to buy a Japanese peace lily and performs another preposterous chase is Finchley Nurseries in Mill Hill, while the local police station is Cadogan House in Bushey, part of a former private school.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "roof",
+      "start_ms": 4361755,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "It's a well known fact that the church roof is in dire need of repair.",
+        "cue_start_ms": 4358755,
+        "near": [
+          {
+            "text": "Or for that matter, stage a car crash?",
+            "cue_start_ms": 4356211
+          },
+          {
+            "text": "And isn't it true that two of your own employees",
+            "cue_start_ms": 4362217
+          },
+          {
+            "text": "operate the vehicle removal service for the council?",
+            "cue_start_ms": 4364469
+          }
+        ]
+      },
+      "text": "There’s a much bigger church missing from Sandford’s skyline. The effects team painted out Wells Cathedral to give St Cuthbert’s top billing.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "Wells Cathedral was digitally painted out of every shot of the cathedral city, as Wright wanted the Church of St Cuthbert to be the centre building for the fictional town of Sandford; however, the Bishop's Palace is identifiable in some shots (and was itself used as the setting for some scenes).",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bruise",
+      "start_ms": 4676910,
+      "duration_ms": 12700,
+      "anchor": {
+        "text": "Hey, big one, playtime's over.",
+        "cue_start_ms": 4679910,
+        "near": [
+          {
+            "text": "Michael? Are you there?",
+            "cue_start_ms": 4689461
+          },
+          {
+            "text": "Michael? Is everything okay?",
+            "cue_start_ms": 4692797
+          },
+          {
+            "text": "Sergeant Angel's been taken care of?",
+            "cue_start_ms": 4700764
+          }
+        ]
+      },
+      "text": "Rory McCann, who plays Lurch, left finger-shaped bruises on Pegg’s chest when he picked him up. Pegg couldn’t bring himself to tell McCann he was hurting him because he was so nice.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Simon Pegg and Edgar Wright | Movies | The Guardian",
+          "url": "https://www.theguardian.com/film/2007/feb/12/guardianinterviewsatbfisouthbank",
+          "quote": "The physical side was great - to spend 12 hours fighting a 6ft 7in man was - ah, it was lovely.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Simon Pegg and Edgar Wright | Movies | The Guardian",
+          "url": "https://www.theguardian.com/film/2007/feb/12/guardianinterviewsatbfisouthbank",
+          "quote": "Rory McCann, who played Lurch, has no concept of how strong he is, and he would just grab huge handfuls of my tits when he picked me up. I had big finger bruises on my chest for much of the shoot.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Simon Pegg and Edgar Wright | Movies | The Guardian",
+          "url": "https://www.theguardian.com/film/2007/feb/12/guardianinterviewsatbfisouthbank",
+          "quote": "SP: He didn't realise he'd done it. He's the sweetest guy and I didn't have the heart to say, \"You're really hurting me, Rory.\" He's too nice.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "escape",
+      "start_ms": 5148335,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Crusty jugglers. Crusty jugglers.",
+        "cue_start_ms": 5149421,
+        "near": [
+          {
+            "text": "Thieving kids. Dog muck.",
+            "cue_start_ms": 5141997
+          },
+          {
+            "text": "There hasn't been a recorded murder in Sandford for 20 years.",
+            "cue_start_ms": 5155302
+          },
+          {
+            "text": "There's a reason we accommodate a few of the younglings at the pub.",
+            "cue_start_ms": 5159014
+          }
+        ]
+      },
+      "text": "Angel’s escape takes a detour through a familiar apocalypse. Waverley Abbey also appeared in 28 Days Later. The crypt is a mansion cellar in Essex.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Where was Hot Fuzz filmed? | CN Traveller",
+          "url": "https://www.cntraveller.com/gallery/where-was-hot-fuzz-filmed",
+          "quote": "When Angel has to escape them, however, the location switches to Waverley Abbey (pictured), near Farnham, another ruin previously seen in 28 Days Later(2002), and for the crypt into the cellars at Copped Hall, a Georgian mansion near Epping in Essex.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "square",
+      "start_ms": 5538348,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "- It's... - Angel.",
+        "cue_start_ms": 5535348,
+        "near": [
+          {
+            "text": "Wanna do something useful?",
+            "cue_start_ms": 5514536
+          },
+          {
+            "text": "Annette, that Sergeant Angel's back. Check out his horse.",
+            "cue_start_ms": 5525797
+          },
+          {
+            "text": "Roger that!",
+            "cue_start_ms": 5531678
+          }
+        ]
+      },
+      "text": "According to Wright, six weeks of filming in Market Square prompted a real local protest. One shop went to the paper to get the production kicked out.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Where was Hot Fuzz filmed? | CN Traveller",
+          "url": "https://www.cntraveller.com/gallery/where-was-hot-fuzz-filmed",
+          "quote": "At the heart of the film – and the city – is Market Square (pictured). The production spent six weeks encamped here – long enough for one shop to start a campaign in the local paper to get rid of them, according to Wright.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Where was Hot Fuzz filmed? | CN Traveller",
+          "url": "https://www.cntraveller.com/gallery/where-was-hot-fuzz-filmed",
+          "quote": "This is where you’ll find the Market Cross and fountain, the film’s hangout for the local teenage hoodies that’s crashed into, graffitied and finally the scene of an ultraviolent shootout.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "armed",
+      "start_ms": 5876060,
+      "duration_ms": 11600,
+      "anchor": {
+        "text": "- Danny, let's roll. - What you thinking?",
+        "cue_start_ms": 5867722,
+        "near": [
+          {
+            "text": "- You're a doctor, deal with it. - Yeah, motherfucker.",
+            "cue_start_ms": 5862968
+          }
+        ]
+      },
+      "text": "As an amateur, Wright made his own Somerset answer to Dirty Harry. Look for Dead Right on the Hot Fuzz DVD to see some of the same locations, including Somerfield.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "Wright has said that Hot Fuzz takes elements from his final amateur film, Dead Right, which he described as both \"Lethal Weapon set in Somerset\" and \"a Dirty Harry film in Somerset\". He uses some of the same locations in both films, including the Somerfield supermarket, where he used to work as a shelf-stacker.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Edgar Wright",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384889619",
+          "quote": "These films were mostly comedic pastiches of popular genres, such as the super hero-inspired Carbolic Soap and Dirty Harry tribute Dead Right (which was featured on the DVD release of Hot Fuzz).",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "lurch",
+      "start_ms": 6241512,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "- How's Lurch? - He's in the freezer.",
+        "cue_start_ms": 6240512,
+        "near": [
+          {
+            "text": "- Did you say, \"Cool off\"? - No, I didn't say anything, actually.",
+            "cue_start_ms": 6242556
+          },
+          {
+            "text": "There was a bit earlier on that you missed",
+            "cue_start_ms": 6246851
+          },
+          {
+            "text": "when I distracted him with the cuddly monkey.",
+            "cue_start_ms": 6248353
+          }
+        ]
+      },
+      "text": "The man they’ve just put on ice is Rory McCann. The actor who played Lurch went on to play the Hound in Game of Thrones.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Rory McCann",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390796681",
+          "quote": "Rory McCann (born 24 April 1969) is a Scottish actor, best known for portraying Sandor \"The Hound\" Clegane on the HBO series Game of Thrones, Michael \"Lurch\" Armstrong in Edgar Wright's crime-comedy Hot Fuzz (2007), Jurgen the Brutal in the adventure comedy Jumanji: The Next Level (2019) and the voice of Megatron in Transformers: EarthSpark.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Hot Fuzz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392194968",
+          "quote": "Rory McCann as Michael Armstrong / \"Lurch\", a huge but dimwitted Somerfield employee",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "free",
+      "start_ms": 6581769,
+      "duration_ms": 12000,
+      "anchor": {
+        "text": "Isn't that right, Danny?",
+        "cue_start_ms": 6584022,
+        "near": [
+          {
+            "text": "I'm going to need some ice-cream.",
+            "cue_start_ms": 6575263
+          },
+          {
+            "text": "Yeah, well, don't worry. There's plenty of ice-cream at the station.",
+            "cue_start_ms": 6580769
+          },
+          {
+            "text": "- Pack it in, Frank, you silly bastard! - Now, now.",
+            "cue_start_ms": 6587651
+          }
+        ]
+      },
+      "text": "Free Cornettos at the Shaun of the Dead party gave Wright and Pegg an idea. Put ice cream in the next movie and maybe another box would turn up. They were still waiting.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Three Flavours Cornetto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813193",
+          "quote": "Wright had written in Cornetto ice cream as a hangover cure for Frost's character in Shaun of the Dead, based on his own experiences. At the after party for the film, they received free Cornetto ice creams so Wright and Pegg decided to include another reference to Cornetto in their next film in a failed attempt to get more free ice cream.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Spaced duo savour sweet taste of success | Movies | The Guardian",
+          "url": "https://www.theguardian.com/film/2008/apr/03/news.uk",
+          "quote": "A strawberry Cornetto appeared in the pair's 2004 breakthrough film Shaun of the Dead, an original flavour in Hot Fuzz and for the final film it will, somehow, be mint choc chip. \"We're still waiting for the box of Cornettos to be sent to us,\" said Wright.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "premiere",
+      "start_ms": 6890412,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Chief, we've had a report of some hippy types",
+        "cue_start_ms": 6893665,
+        "near": [
+          {
+            "text": "- Any officers near the church? - Go ahead, Doris.",
+            "cue_start_ms": 6890412
+          },
+          {
+            "text": "messing with the recycling bins at the supermarket.",
+            "cue_start_ms": 6895458
+          },
+          {
+            "text": "- Leave it with us. - Righto.",
+            "cue_start_ms": 6898003
+          }
+        ]
+      },
+      "text": "The premiere had a motorcycle escort for Pegg and Frost. Even the carpet matched the blue of their uniforms.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "London's 'Fuzz' buzz",
+          "url": "https://variety.com/2007/scene/markets-festivals/london-s-fuzz-buzz-1117959507/",
+          "quote": "Brit comic duo Simon Pegg and Nick Frost, the team behind “Shaun of the Dead,” and director Edgar Wright drew huge applause from die-hard fans as they arrived Tuesday at Leicester Square.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "London's 'Fuzz' buzz",
+          "url": "https://variety.com/2007/scene/markets-festivals/london-s-fuzz-buzz-1117959507/",
+          "quote": "The carpet was unconventionally blue to match the uniforms of the police officers, played by Pegg and Frost in the pic, which transposes the cliched Hollywood formula of police actioner buddy films like “Bad Boys 2” onto a sleepy English village.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "BBC NEWS | Entertainment | Blue carpet for Hot Fuzz premiere",
+          "url": "https://news.bbc.co.uk/1/hi/entertainment/6360685.stm",
+          "quote": "The police theme continued with stars Simon Pegg and Nick Frost, escorted to the cinema by a fleet of motorcycles.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

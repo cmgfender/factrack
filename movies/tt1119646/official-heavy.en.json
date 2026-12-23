@@ -1,0 +1,87 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Hangover",
+  "ids": {
+    "imdb": "tt1119646"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 6000000,
+    "release": "The Hangover [2009] DDC XVID - STG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "trunk",
+      "start_ms": 3302305,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Open it./ Okay.",
+        "cue_start_ms": 3293305,
+        "near": [
+          {
+            "text": "It's in the trunk.",
+            "cue_start_ms": 3285870
+          },
+          {
+            "text": "Doug's in the trunk.",
+            "cue_start_ms": 3287565
+          }
+        ]
+      },
+      "text": "Ken Jeong says the bit where he jumps naked onto Bradley Cooper’s neck was improvised.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Hangover",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392733968",
+          "quote": "Jeong stated that his jumping on Cooper's neck naked wasn't a part of the script, but rather improvisation on their part.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "piano",
+      "start_ms": 3756956,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Do they dream of mauling zebras or Halle Berry in her Catwoman suite.",
+        "cue_start_ms": 3761956,
+        "near": [
+          {
+            "text": "What do tigers dream off when they take a little tiger snooze.",
+            "cue_start_ms": 3754671
+          },
+          {
+            "text": "Don't you worry, you pretty stripped-head we're gonna get you back to Tyson...",
+            "cue_start_ms": 3769526
+          },
+          {
+            "text": "And your cozy tiger bed.",
+            "cue_start_ms": 3774302
+          }
+        ]
+      },
+      "text": "Stu’s song owes its existence to the furniture. The real suite had a piano, so Todd Phillips let Ed Helms improvise at one on the set.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Hangover",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392733968",
+          "quote": "Since there was a piano in the real suite, Phillips allowed Helms to improvise a scene with the piano on the soundstage, which became known as \"Stu's song\" in the film.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

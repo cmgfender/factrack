@@ -1,0 +1,803 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Untouchables",
+  "ids": {
+    "imdb": "tt0094226"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6862236,
+    "release": "en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 6862236,
+      "notes": {
+        "accent": 4359280,
+        "bat": 2221560,
+        "border": 3075000,
+        "bridge": 2876960,
+        "case": 6297280,
+        "casting": 6380880,
+        "dry": 579160,
+        "face": 238560,
+        "family": 2508360,
+        "hotel": 208560,
+        "investigator": 2696800,
+        "lindbergh": 3909360,
+        "mentor": 1404400,
+        "nitti": 6105440,
+        "parasol": 892640,
+        "partner": 1107800,
+        "pram": 5440320,
+        "rooftop": 6059880,
+        "steps": 5232840
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 57988,
+        "release": "en.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "accent",
+      "start_ms": 4359280,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "I need to know where this guy is, and I need to know now!",
+        "cue_start_ms": 4358280,
+        "near": [
+          {
+            "text": "- What do you think he's gonna do? - Keep your mouth off that!",
+            "cue_start_ms": 4354240
+          },
+          {
+            "text": "I'm gonna rat you out for all the shit that I know that you've done!",
+            "cue_start_ms": 4362440
+          },
+          {
+            "text": "- This is a dead man talkin' to me. - Is it?",
+            "cue_start_ms": 4369160
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Sean Connery won an Oscar for Malone, but the Scottish vowels came through loud and clear. In 2003 Empire readers voted his accent the worst in film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "Despite receiving the Academy Award for Best Supporting Actor for his performance, Connery was voted first place in a 2003 Empire poll for worst film accent because his Scottish accent was still very noticeable.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bat",
+      "start_ms": 2221560,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "If his team don't field... what is he?",
+        "cue_start_ms": 2226280,
+        "near": [
+          {
+            "text": "Part of a team.",
+            "cue_start_ms": 2204760
+          },
+          {
+            "text": "Looks, throws, catches, hustles. Part of one big team.",
+            "cue_start_ms": 2212880
+          },
+          {
+            "text": "You follow me?",
+            "cue_start_ms": 2232320
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The banquet is the stuff of legend. Historians doubt this dinner played out as shown, though Capone really did attack people with a baseball bat.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The scene where Capone beats a lieutenant (John Bracci) to death with a baseball bat is based on an urban legend, albeit one that historians doubt actually happened: after discovering that John Scalise, Albert Anselmi and Joseph Guinta were planning to betray him, Capone reportedly invited the trio to a dinner party and beat them to death.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "At a gala dinner for his associates, he delivers a long motivational speech with a baseball motif. To finish, he whips out an actual baseball bat and beats one of them to death at the table. No doubt everyone who works in the corporate world has fantasised about doing just such a thing during a team-building exercise. The scene, too, is fantasy, but not unjustified.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "In real life, Capone personally attacked people with a baseball bat on at least three occasions.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "border",
+      "start_ms": 3075000,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "What the hell! You got to die of somethin'.",
+        "cue_start_ms": 3068000,
+        "near": [
+          {
+            "text": "Malone, you and I will take the men...",
+            "cue_start_ms": 3054560
+          },
+          {
+            "text": "Get over here! Leave the stuff in the cars!",
+            "cue_start_ms": 3060320
+          },
+          {
+            "text": "Move, move!",
+            "cue_start_ms": 3077000
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The river and the bridge are real, but the raid is fiction. The Untouchables never mounted this horseback ambush at the Canadian border.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "Wunderwald suggested the Hardy Bridge, which crosses the Missouri River near the small town of Cascade, southwest of Great Falls.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The raid at the Canada–United States border never happened, and neither did the courthouse or railway station shootouts.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "The parasol scene is partially based on one Ness raid but is an entirely fact-free zone, as are the later sequences showing a horseback raid in Montana and a shootout at a station.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bridge",
+      "start_ms": 2876960,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "You're doing good. You're gonna do just fine.",
+        "cue_start_ms": 2871160,
+        "near": [
+          {
+            "text": "You're a good cop, Giuseppe.",
+            "cue_start_ms": 2868480
+          },
+          {
+            "text": "Then stamp your feet. It'll keep you warm.",
+            "cue_start_ms": 2881080
+          },
+          {
+            "text": "You learn something, 20 years walking the beat.",
+            "cue_start_ms": 2884240
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The river is the Missouri, seen from Hardy Bridge in Montana. The production hired 25 locals to saddle up as Mounties.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "Wunderwald suggested the Hardy Bridge, which crosses the Missouri River near the small town of Cascade, southwest of Great Falls. From October 6–20, the bridge was closed to traffic to film the shootout sequence. 25 local residents were cast to ride horseback as Royal Canadian Mounted Police during the scene.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "case",
+      "start_ms": 6297280,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "where they've just begun hearing a divorce action.",
+        "cue_start_ms": 6291080,
+        "near": [
+          {
+            "text": "I want you to go next door to Judge Hoffman's Court,",
+            "cue_start_ms": 6288200
+          },
+          {
+            "text": "I want you to bring that jury in here and take this jury to his court.",
+            "cue_start_ms": 6294280
+          },
+          {
+            "text": "- Are those instructions clear? - Yes, sir, they're clear.",
+            "cue_start_ms": 6301040
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The tax trial gives Ness credit for a case built by a separate federal team. His brewery raids served as diversions.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "What brought Capone down in the end was not any of his more dramatic crimes, but income tax evasion. The film acknowledges this by putting a geeky looking accountant on Ness's team and giving him a great big gun. Funnily enough, this is not entirely the way it worked. Ness had nothing to do with the federal tax investigation: his raids on breweries were intended as diversions.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "In reality, Ness' unit had very little to do with Capone's final tax evasion conviction, which was orchestrated by U.S. Attorney George E. Q. Johnson and IRS Agent Frank J. Wilson, who inspired the character of Oscar Wallace (Charles Martin Smith) but was never part of the Untouchables.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "casting",
+      "start_ms": 6380880,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Are you gonna go after the organisation?",
+        "cue_start_ms": 6383640,
+        "near": [
+          {
+            "text": "Bailiff, clear the courtroom!",
+            "cue_start_ms": 6372360
+          },
+          {
+            "text": "Your Honour! Is that justice?",
+            "cue_start_ms": 6377640
+          },
+          {
+            "text": "Excuse me.",
+            "cue_start_ms": 6386320
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Variety announced Jack Nicholson as Eliot Ness in 1985. Harrison Ford, Jeff Bridges and Mickey Rourke all turned down the part.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "De Palma initially wanted Don Johnson to portray Eliot Ness. Mickey Rourke, Jeff Bridges, William Hurt, Harrison Ford and Michael Douglas also turned down the role. A 1985 issue of Variety announced the casting of Jack Nicholson as Ness, but he was ultimately replaced by Kevin Costner.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "dry",
+      "start_ms": 579160,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "It's not a question of whether it's 'a harmless drink'. It may well be.",
+        "cue_start_ms": 578160,
+        "near": [
+          {
+            "text": "But now we must be pure, and I want you to stop.",
+            "cue_start_ms": 573440
+          },
+          {
+            "text": "But it's against the law.",
+            "cue_start_ms": 582600
+          },
+          {
+            "text": "And as we are going to enforce the law, we must do first by example.",
+            "cue_start_ms": 584320
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ness insists his men stay dry on the job. Historian Alex von Tunzelmann points out that the real Prohibition agent struggled with alcoholism.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "The family man shown on the screen insists that no one on his force can take a drink while they're enforcing prohibition; the real Ness was an inveterate philanderer and alcoholic.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "face",
+      "start_ms": 238560,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Your reputation is that you control your business through violence.",
+        "cue_start_ms": 245040,
+        "near": [
+          {
+            "text": "And all this talk of bootlegging. What is bootlegging?",
+            "cue_start_ms": 234680
+          },
+          {
+            "text": "On the boat it's bootlegging, on Lake Shore Drive it's hospitality.",
+            "cue_start_ms": 237560
+          },
+          {
+            "text": "I'm a businessman.",
+            "cue_start_ms": 241400
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Bob Hoskins got £20,000 for leaving Capone to Robert De Niro. He called Brian De Palma to ask if he had any other movies he didn’t want him in.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "He also wanted to gain about 30 pounds (14 kg) to play Capone; according to De Palma, De Niro was \"very concerned about the shape of his face for the part.\" De Palma met with Bob Hoskins to discuss the role in case De Niro could not appear.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "When De Niro took the part, De Palma mailed Hoskins a check for £20,000 with a \"Thank You\" note, which prompted Hoskins to call up De Palma and ask him if there were any more films he didn't want him to be in.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "family",
+      "start_ms": 2508360,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Little girl's havin' a birthday, huh?",
+        "cue_start_ms": 2507360,
+        "near": [
+          {
+            "text": "Hey! Nice house!",
+            "cue_start_ms": 2500920
+          },
+          {
+            "text": "I said, nice house! Do you live there?",
+            "cue_start_ms": 2503040
+          },
+          {
+            "text": "Nice to have a family.",
+            "cue_start_ms": 2513120
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The filmmakers gave Ness a daughter and renamed his wife. Her real name was Edna, and the couple had no children.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "In the film, Ness' wife is called Catherine (Patricia Clarkson) and they have a young daughter (Kaitlin Montgomery). In real life, Ness's wife at the time was named Edna and the couple had no children, though Ness would later adopt a son, Robert.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "hotel",
+      "start_ms": 208560,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "Well, I tell ya, it's touching. Like a lot of things in life,",
+        "cue_start_ms": 206560,
+        "near": [
+          {
+            "text": "you're not simply being appointed to that position.",
+            "cue_start_ms": 199320
+          },
+          {
+            "text": "we laugh because it's funny, and we laugh because it's true.",
+            "cue_start_ms": 211080
+          },
+          {
+            "text": "Some people say, reformers here say:",
+            "cue_start_ms": 215440
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Capone’s suite at the Lexington Hotel is the upper foyer of the Chicago Theatre. To get to the lobby downstairs you’d have to travel to Roosevelt University.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The Lexington Hotel, Capone's residence, had been closed since 1980, so the location was portrayed through three locations in the film: the exterior and lower lobby was filmed at Roosevelt University, while Capone's suite was the upper foyer of the Chicago Theatre.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "investigator",
+      "start_ms": 2696800,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "If we can establish any payments to him,",
+        "cue_start_ms": 2691440,
+        "near": [
+          {
+            "text": "You know he's making over $3 million a year?",
+            "cue_start_ms": 2685840
+          },
+          {
+            "text": "But he's paid no taxes, nothing's in his name.",
+            "cue_start_ms": 2688760
+          },
+          {
+            "text": "Try a murderer for not paying his taxes?!",
+            "cue_start_ms": 2702760
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Wallace is based on Frank Wilson, the investigator who spent years following Capone’s money for the IRS. Wilson never belonged to the Untouchables.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The character of the IRS agent Oscar Wallace was partially based on Frank J. Wilson, the IRS criminal investigator who spent years keeping tabs on Capone's financial dealings before laying charges.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "Wilson, who inspired the character of Oscar Wallace (Charles Martin Smith) but was never part of the Untouchables.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "lindbergh",
+      "start_ms": 3909360,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Take a day off. Get out of the city for a while.",
+        "cue_start_ms": 3917360,
+        "near": [
+          {
+            "text": "Sometimes it's better not to get involved.",
+            "cue_start_ms": 3911440
+          },
+          {
+            "text": "You know what I mean?",
+            "cue_start_ms": 3921080
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The investigator behind Wallace lived through the Capone case. Frank Wilson went on to help investigate the Lindbergh kidnapping.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The character of the IRS agent Oscar Wallace was partially based on Frank J. Wilson, the IRS criminal investigator who spent years keeping tabs on Capone's financial dealings before laying charges. Unlike Wallace, Wilson was not killed during the investigation, and was later involved in the Lindbergh kidnapping case.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "mentor",
+      "start_ms": 1404400,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Do you want to tell me?",
+        "cue_start_ms": 1406480,
+        "near": [
+          {
+            "text": "If I'm such a good cop...",
+            "cue_start_ms": 1399840
+          },
+          {
+            "text": "How come I'm walkin' the beat, then, at my age?",
+            "cue_start_ms": 1403400
+          },
+          {
+            "text": "Well, maybe I'm that Whore with a Heart of Gold.",
+            "cue_start_ms": 1408520
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Costner got help playing Ness from a real Untouchable. He went to Al “Wallpaper” Wolff’s house to learn how his old boss carried himself.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "In preparing for his role as Ness, Kevin Costner met with former FBI agent and Untouchable Al \"Wallpaper\" Wolff at his home in Lincolnwood for historical context and to learn about Ness' mannerisms.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "nitti",
+      "start_ms": 6105440,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Did he sound anything like that?",
+        "cue_start_ms": 6103440,
+        "near": [
+          {
+            "text": "I said that your friend died screaming like a stuck Irish pig.",
+            "cue_start_ms": 6083480
+          },
+          {
+            "text": "Now you think about that when I beat the rap.",
+            "cue_start_ms": 6087160
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The real Frank Nitti outlived this trial by 12 years. He died in 1943, the day before he was due in court himself.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "Ness did not kill Frank Nitti, who died in 1943, 12 years after the Capone trial, by suicide the day before Nitti himself was scheduled to be in court.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "parasol",
+      "start_ms": 892640,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Liquor, huh?",
+        "cue_start_ms": 892640,
+        "near": [
+          {
+            "text": "Get him out of here.",
+            "cue_start_ms": 896960
+          },
+          {
+            "text": "- Tear the place apart! - I mean now, get him out!",
+            "cue_start_ms": 899080
+          },
+          {
+            "text": "That means you, too.",
+            "cue_start_ms": 907400
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The parasol made for a better photo than history. The raid took inspiration from a real bust, but the embarrassing payoff was made up.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "Wielding an axe, Ness instructs a photographer to take his picture while he smashes into the first crate. The shutter clicks just as he pulls out not a bottle of rye, but a pretty green parasol. To Capone's delight, the picture in the paper the next morning, headlined \"Poor Butterfly\", makes Ness look like a right numpty.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "It is true that Ness was a self-publicist of the first order, but that's as far as the accuracy of his character goes.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "The parasol scene is partially based on one Ness raid but is an entirely fact-free zone, as are the later sequences showing a horseback raid in Montana and a shootout at a station.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "partner",
+      "start_ms": 1107800,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Here endeth the lesson.",
+        "cue_start_ms": 1112640,
+        "near": [
+          {
+            "text": "- Are you going home now? - I was about to.",
+            "cue_start_ms": 1094240
+          },
+          {
+            "text": "Well, then, you just fulfilled the first rule of law enforcement.",
+            "cue_start_ms": 1100040
+          },
+          {
+            "text": "Make sure when your shift is over you go home alive.",
+            "cue_start_ms": 1107800
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "There was no Jimmy Malone on the real squad. Ness’s streetwise Irish partner was invented for the movie.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "Kevin Costner as Ness and Robert De Niro as Capone are both fine, but the highlight is Sean Connery as Ness's fictional partner, Jimmy Malone. He is supposed to be Chicago Irish, but what comes out when Sean Connery tries to do Chicago Irish is a sound never before heard on Planet Earth.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "Astonishingly, this performance won Connery an Oscar.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pram",
+      "start_ms": 5440320,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "I'm walkin' out with the bookkeeper.",
+        "cue_start_ms": 5445480,
+        "near": [
+          {
+            "text": "- Hold it! - Please...",
+            "cue_start_ms": 5433920
+          },
+          {
+            "text": "- My baby! - Stay there. He's all right.",
+            "cue_start_ms": 5437320
+          },
+          {
+            "text": "I said hold it!",
+            "cue_start_ms": 5442440
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The station shootout never happened. It did get a second life as a dream sequence in Naked Gun 33⅓.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The raid at the Canada–United States border never happened, and neither did the courthouse or railway station shootouts.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The railway station shoot-out is a homage to the Odessa Steps montage in Sergei Eisenstein's famous 1925 silent movie Battleship Potemkin, and it was parodied in the 1994 movie Naked Gun 33+1⁄3: The Final Insult as a dream sequence.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "rooftop",
+      "start_ms": 6059880,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Don't just stand there! Harass me!",
+        "cue_start_ms": 6059880,
+        "near": [
+          {
+            "text": "What are you waitin' for?",
+            "cue_start_ms": 6056680
+          },
+          {
+            "text": "Don't push me.",
+            "cue_start_ms": 6066600
+          },
+          {
+            "text": "- They're gonna burn you, buddy. - Yeah?",
+            "cue_start_ms": 6071520
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The chase is fiction. Neither the shootout in the courthouse nor the pursuit onto the roof was part of the Capone trial.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "The Untouchables: punch-drunk with inaccuracies | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/mar/18/reel-history-the-untouchables",
+          "quote": "Even in the completely inaccurate pivotal courtroom scene, in which Ness is shown spearheading the case against Capone, the director inserts a completely inaccurate rooftop chase.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The raid at the Canada–United States border never happened, and neither did the courthouse or railway station shootouts.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "steps",
+      "start_ms": 5232840,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "Are you all right? Thank you.",
+        "cue_start_ms": 5237280,
+        "near": [
+          {
+            "text": "- Here, let me. Get your bags. - Oh, thank you so much. Thank you.",
+            "cue_start_ms": 5231840
+          },
+          {
+            "text": "You're such a gentleman. It's so kind of you to help me.",
+            "cue_start_ms": 5242320
+          },
+          {
+            "text": "I really wasn't sure if we'd make it or not.",
+            "cue_start_ms": 5245240
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "These stairs were supposed to be in a hospital. De Palma moved his tribute to the Odessa Steps sequence in Battleship Potemkin to Chicago’s Union Station.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "For instance, the scene paying homage to the Potemkin Stairs from Battleship Potemkin (1925) was moved from a hospital to Chicago Union Station.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Untouchables (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392755645",
+          "quote": "The railway station shoot-out is a homage to the Odessa Steps montage in Sergei Eisenstein's famous 1925 silent movie Battleship Potemkin, and it was parodied in the 1994 movie Naked Gun 33+1⁄3: The Final Insult as a dream sequence.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "format": "factrack/0.2",
+  "title": "Mission: Impossible",
+  "ids": {
+    "imdb": "tt0117060"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 6600000,
+    "release": "Mission Impossible 1 1996.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "change",
+      "start_ms": 4111771,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "He's at the vault.",
+        "cue_start_ms": 4185771,
+        "near": [
+          {
+            "text": "Four yellows.",
+            "cue_start_ms": 4200661
+          },
+          {
+            "text": "Get moving.",
+            "cue_start_ms": 4217636
+          }
+        ]
+      },
+      "text": "The secret to keeping Ethan level was in his shoes. Tom Cruise used British pound coins as counterweights.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Mission: Impossible (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390163225",
+          "quote": "During the filming of the scene in the vault heist where Cruise is suspended by a cable, Cruise put British pound coins in his shoes as counterweights to stay level.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wind",
+      "start_ms": 6005240,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "No, it's in the tunnel!",
+        "cue_start_ms": 6029240,
+        "near": [
+          {
+            "text": "No, no, don't! It'll crash into us!",
+            "cue_start_ms": 6031867
+          },
+          {
+            "text": "Accelerate! Accelerate!",
+            "cue_start_ms": 6034078
+          }
+        ]
+      },
+      "text": "Cruise remembered a wind machine from his skydiving training. The crew tracked one down in Europe and cranked it up to 140 mph to make his face ripple.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Mission: Impossible (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390163225",
+          "quote": "For the actual sequence, Cruise wanted the wind powerful enough that it could blow him off the train. Cruise had difficulty finding the right machine to create the wind velocity that would look visually accurate before remembering a simulator he used while training as a skydiver. The only machine of its kind in Europe was located and acquired.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Mission: Impossible (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390163225",
+          "quote": "Cruise had it produce winds up to 140 miles per hour so it would distort his face.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

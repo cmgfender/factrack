@@ -1,0 +1,251 @@
+{
+  "format": "factrack/0.2",
+  "title": "Apocalypto",
+  "ids": {
+    "imdb": "tt0472043"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7744500,
+    "release": "Apocalypto.2006.Bluray.1080p.DTS.PROPER.x264-CtrlHD.ENG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "tapir",
+      "start_ms": 277640,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Father took tapir balls all ten times.",
+        "cue_start_ms": 277640,
+        "near": [
+          {
+            "text": "What do you think?",
+            "cue_start_ms": 269130
+          },
+          {
+            "text": "But how many times does it take?",
+            "cue_start_ms": 272670
+          },
+          {
+            "text": "I have eight older sisters and one brother.",
+            "cue_start_ms": 274670
+          }
+        ]
+      },
+      "text": "That’s a Baird’s tapir. For the shots that would have hurt an animal, the filmmakers switched to puppets and mechanical doubles.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392429410",
+          "quote": "A number of animals are featured in Apocalypto, including a Baird's tapir and a black jaguar. Animatronics or puppets were employed for the scenes injurious to animals.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pyramid",
+      "start_ms": 3982370,
+      "duration_ms": 11800,
+      "anchor": {
+        "text": "Have you been successful?",
+        "cue_start_ms": 3982610,
+        "near": [
+          {
+            "text": "Welcome back.",
+            "cue_start_ms": 3980370
+          },
+          {
+            "text": "Ask my son.",
+            "cue_start_ms": 3984680
+          },
+          {
+            "text": "How many captives?",
+            "cue_start_ms": 3987710
+          }
+        ]
+      },
+      "text": "The skyline is a deliberate mix of centuries. The temples have the shape of those at Tikal and decorations from the far side of the Yucatán that came along much later.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392429410",
+          "quote": "However, while many of the architectural details of the Mayan cities are correct, they are blended from different locations and eras, a decision Farhad Safinia said was made for aesthetic reasons. While Apocalypto is set during the terminal Postclassic period of Mayan civilization, the film's central pyramid is a structure built in the classic period, six hundred years earlier.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392429410",
+          "quote": "It is a later Mayan city built around a pyramid that had been erected centuries before, examples of which are found in places such as the Postclassic sites of Muyil, Coba, and others in Quintana Roo, Mexico. The temples are in the shape of those of Tikal in the central lowlands classic style but decorated with the Puuc style elements of the northwest Yucatán centuries later.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "elite",
+      "start_ms": 4563050,
+      "duration_ms": 11600,
+      "anchor": {
+        "text": "The heart of god!",
+        "cue_start_ms": 4563050,
+        "near": [
+          {
+            "text": "From age to age.",
+            "cue_start_ms": 4543430
+          },
+          {
+            "text": "Thanks be to you.",
+            "cue_start_ms": 4546670
+          }
+        ]
+      },
+      "text": "Who would have ended up on that altar? Anthropologist Stephen Houston objects to the choice of ordinary villagers. He says the Maya sacrificed members of the elite.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392429410",
+          "quote": "Other disputed depictions of the Mayas include the sacrifice of commoners and mass graves. The Mayas sacrificed nobility and societal elites instead of commoners according to Anthropology professor Stephen Houston.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392429410",
+          "quote": "Archaeological sites indicate that the Mayas used several methods for sacrifice such as \"decapitation, heart excision, dismemberment, hanging, disembowelment, skin flaying, skull splitting and burning.\" Anthropologists have also pointed out that there is no evidence of mass graves in Maya as depicted in the film.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392429410",
+          "quote": "Hansen states that this is \"conjecture\", saying that \"all [Gibson was] trying to do there is express the horror of it\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "targets",
+      "start_ms": 5098920,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "...now run.",
+        "cue_start_ms": 5092210,
+        "near": [
+          {
+            "text": "Go to it.",
+            "cue_start_ms": 5086710
+          },
+          {
+            "text": "You're free...",
+            "cue_start_ms": 5088940
+          },
+          {
+            "text": "I said run.",
+            "cue_start_ms": 5096920
+          }
+        ]
+      },
+      "text": "The filmmakers acknowledged making up the captives’ run through a hail of weapons. They needed a way to get the chase started.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392429410",
+          "quote": "Another disputed scene, when Jaguar Paw and the rest of the captives are used as target practice, was acknowledged by the filmmakers to be invented as a plot device for igniting the chase sequence.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "fall",
+      "start_ms": 6538330,
+      "duration_ms": 11500,
+      "anchor": {
+        "text": "We are going over.",
+        "cue_start_ms": 6539330,
+        "near": [
+          {
+            "text": "Come on!",
+            "cue_start_ms": 6535420
+          },
+          {
+            "text": "We climb down around.",
+            "cue_start_ms": 6541600
+          },
+          {
+            "text": "We cannot let him get away.",
+            "cue_start_ms": 6545600
+          }
+        ]
+      },
+      "text": "The camera went over the waterfall too. A cable rig took it past the actor’s shoulder and down through the spray. The housing leaked once and the lens fogged up.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392429410",
+          "quote": "We had a Spydercam shot from the top of [the] 150-foot [46 m] waterfall, looking over an actor's shoulder and then plunging over the edge—literally in the waterfall. I thought we'd be doing it on film, but we put the Genesis [camera] up there in a light-weight water housing.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392429410",
+          "quote": "The temperatures were beyond 100 degrees [38 °C] at [the] top, and about 60 degrees [15 °C] at the bottom, with the water and the mist. We shot two fifty-minute tapes without any problems—though we [did get] water in there once and fogged up.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "beginning",
+      "start_ms": 7730890,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "We should go to the forest.",
+        "cue_start_ms": 7733890,
+        "near": [
+          {
+            "text": "They bring men.",
+            "cue_start_ms": 7717200
+          },
+          {
+            "text": "Should we go to them?",
+            "cue_start_ms": 7723680
+          },
+          {
+            "text": "To seek a new beginning.",
+            "cue_start_ms": 7742600
+          }
+        ]
+      },
+      "text": "The title sounds like the end of the world. Gibson’s own translation of the Greek word behind Apocalypto includes “a new beginning.”",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypto",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392429410",
+          "quote": "Gibson has defined the title, based on Greek word (ἀποκαλύπτω, apokaluptō), as \"a new beginning or an unveiling – a revelation...Everything has a beginning and an end, and all civilizations have operated like that\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false,
+      "spoiler": true
+    }
+  ]
+}

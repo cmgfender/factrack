@@ -1,0 +1,627 @@
+{
+  "format": "factrack/0.2",
+  "title": "Star Trek",
+  "ids": {
+    "imdb": "tt0796366"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7620000,
+    "release": "Star.Trek.2009.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "kelvin-name",
+      "start_ms": 82036,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We sent you a transmission. Did you receive it?",
+        "cue_start_ms": 82036,
+        "near": [
+          {
+            "text": "USS Kelvin, go for Starfleet base. Starfleet Base.",
+            "cue_start_ms": 78906
+          },
+          {
+            "text": "Kelvin, can you double-check those readings?",
+            "cue_start_ms": 83997
+          }
+        ]
+      },
+      "text": "The USS Kelvin honours both J.J. Abrams' grandfather and the physicist and engineer Lord Kelvin.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "USS Kelvin, the ship Kirk's father serves on, is named after J.J. Abrams' grandfather, as well as the physicist and engineer Lord Kelvin (William Thomson).",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "v-ridges",
+      "start_ms": 392000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Where are you from?",
+        "cue_start_ms": 390989,
+        "near": [
+          {
+            "text": "2233.04.",
+            "cue_start_ms": 386497
+          }
+        ]
+      },
+      "text": "These Romulans lack the V-shaped forehead ridges seen everywhere outside the original series. A plan for Nero's crew to scar themselves into a V was dropped.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "The film's Romulans lack the V-shaped ridges on the foreheads, which had been present in all of their depictions outside the original series.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Neville Page wanted to honor that by having Nero's crew ritually scar themselves too, forming keloids reminiscent of the 'V'-ridges. It was abandoned as they did not pursue the idea enough.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bakersfield",
+      "start_ms": 712000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hey, are you out of your mind? That car is an antique.",
+        "cue_start_ms": 737176,
+        "near": [
+          {
+            "text": "You think you can get away with this just because your mother's off planet.",
+            "cue_start_ms": 739777
+          }
+        ]
+      },
+      "text": "Kirk's Iowa childhood was actually filmed in Bakersfield, California, by the second unit in April 2008.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "second unit filming occurred in Bakersfield, California, in April 2008, which stood in for Kirk's childhood home in Iowa.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "erhu",
+      "start_ms": 1075853,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "May I ask a personal query? Anything.",
+        "cue_start_ms": 1075853,
+        "near": [
+          {
+            "text": "Should I choose to complete the Vulcan discipline of Kolinahr.",
+            "cue_start_ms": 1081756
+          }
+        ]
+      },
+      "text": "The score's Vulcan themes feature an erhu, a bowed string instrument, played by Karen Han.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "An erhu, performed by Karen Han, was used for the Vulcan themes.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "urban-fan",
+      "start_ms": 1608129,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I don't need a doctor, damn it. I am a doctor.",
+        "cue_start_ms": 1608129,
+        "near": [
+          {
+            "text": "You need a doctor. I told you people,",
+            "cue_start_ms": 1606582
+          },
+          {
+            "text": "You need to get back to your seat.",
+            "cue_start_ms": 1609586
+          }
+        ]
+      },
+      "text": "Karl Urban had been a Star Trek fan since he was seven, and he got McCoy at his first audition.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Urban has been a fan of the show since he was seven years old",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Urban was cast at his first audition, which was two months after his initial meeting with Abrams.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "auditorium",
+      "start_ms": 2005000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Cadet Kirk, evidence has been submitted to this council,",
+        "cue_start_ms": 2000190,
+        "near": [
+          {
+            "text": "James T. Kirk, step forward.",
+            "cue_start_ms": 1996189
+          },
+          {
+            "text": "suggesting that you violated the ethical code of conduct",
+            "cue_start_ms": 2002991
+          }
+        ]
+      },
+      "text": "This hall was too small for all the cadets. Svengali FX filled the back rows with real extras filmed on bluescreen at ILM.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide: Star Trek: Digital Domain and Svengali FX (2009)",
+          "url": "https://www.fxguide.com/fxfeatured/star_trek_digital_domain_and_svengali_fx/",
+          "quote": "That location wasn’t big enough to put in all the cadets, so they filmed it using greenscreen and asked us to make it bigger and include more people.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "fxguide: Star Trek: Digital Domain and Svengali FX (2009)",
+          "url": "https://www.fxguide.com/fxfeatured/star_trek_digital_domain_and_svengali_fx/",
+          "quote": "for the people in the back, instead of making them all CG or using something like Massive, we used real people. They were shot on bluescreen at ILM by Roger",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bridge-apple",
+      "start_ms": 2421273,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Thrusters fired. Separating from space dock.",
+        "cue_start_ms": 2421273,
+        "near": [
+          {
+            "text": "retracted, captain, dock control reports ready.",
+            "cue_start_ms": 2418671
+          }
+        ]
+      },
+      "text": "The bridge keeps the original layout in brighter colours. Abrams likened it to Pierre Cardin and 2001's sets, joking it made the Apple Store look 'uncool'.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Production designer Scott Chambliss maintained the layout of the original bridge, but aesthetically altered it with brighter colors to reflect the optimism of Star Trek.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Abrams compared the redesign to the sleek modernist work of Pierre Cardin and the sets from 2001: A Space Odyssey, which were from the 1960s. He joked the redesigned bridge made the Apple Store look \"uncool\".",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "balance-terror",
+      "start_ms": 2742511,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "was never seen or heard from again.",
+        "cue_start_ms": 2742511,
+        "near": [
+          {
+            "text": "That ship, which had formidable and advanced weaponry...",
+            "cue_start_ms": 2739911
+          },
+          {
+            "text": "The Kelvin attacked a place on the edge of Klingon space.",
+            "cue_start_ms": 2744413
+          }
+        ]
+      },
+      "text": "'Balance of Terror', the original episode where Kirk becomes one of the first humans to see a Romulan, was one of this film's influences.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "The episode of the original continuity in which Kirk becomes one of the first humans to ever see a Romulan, \"Balance of Terror\", served as one of the influences for the film.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cho-fencing",
+      "start_ms": 3180301,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fencing.",
+        "cue_start_ms": 3180301,
+        "near": [
+          {
+            "text": "So what kinda combat training do you have?",
+            "cue_start_ms": 3178300
+          },
+          {
+            "text": "Pre-jump.",
+            "cue_start_ms": 3184803
+          }
+        ]
+      },
+      "text": "John Cho spent two weeks in fight training for Sulu. He cited the character's masculinity as important to him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "He cited the masculinity of the character as being important to him, and spent two weeks fight training.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "transporter-swirl",
+      "start_ms": 3504741,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Transporter control is reengaged sir.",
+        "cue_start_ms": 3504741,
+        "near": [
+          {
+            "text": "The jamming signal's gone. Transport abilities are reestablished.",
+            "cue_start_ms": 3501240
+          },
+          {
+            "text": "Check all gravitational sensors.",
+            "cue_start_ms": 3506743
+          }
+        ]
+      },
+      "text": "Unlike earlier Star Trek, the transporter beams swirl instead of sparkle; Abrams wanted them to look like beams that pick people up and move them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Unlike other Star Trek films and series, the transporter beam effects swirl rather than speckle.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Abrams conceived the redesign to emphasize the notion of transporters as beams that can pick up and move people, rather than a signal composed of scrambled atoms.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "unification",
+      "start_ms": 4059527,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And for 25 years I planned my revenge against the Federation.",
+        "cue_start_ms": 4059527,
+        "near": [
+          {
+            "text": "And when I lost her. I promised myself retribution.",
+            "cue_start_ms": 4054626
+          },
+          {
+            "text": "And forgot what it was like to live a normal life.",
+            "cue_start_ms": 4063727
+          }
+        ]
+      },
+      "text": "Using Romulans continues Spock's story from his last chronological appearance, the Next Generation episode 'Unification', set in 2368.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "the Romulan presence continues Spock's story from his last chronological appearance in \"Unification\", an episode of Star Trek: The Next Generation set in 2368.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nimoy-lips",
+      "start_ms": 4524483,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "James T. Kirk.",
+        "cue_start_ms": 4524483,
+        "near": [
+          {
+            "text": "Excuse me? How did you find me?",
+            "cue_start_ms": 4528483
+          }
+        ]
+      },
+      "text": "Nimoy's lips in this scene are digital. After he re-recorded lines, the campfire's bouncing light made it impossible to rotoscope in his real mouth.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Nimoy's mouth was reanimated in his first scene with Kirk following a rerecording session.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "they realized they had to digitally recreate his lips because of the bouncing light created by the campfire.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bipolar",
+      "start_ms": 4866325,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Okay then. Are you out of your Vulcan mind?",
+        "cue_start_ms": 4866325,
+        "near": [
+          {
+            "text": "I welcome it. Do you?",
+            "cue_start_ms": 4863624
+          },
+          {
+            "text": "Are you making a logical choice sending Kirk away?",
+            "cue_start_ms": 4869925
+          }
+        ]
+      },
+      "text": "Why is McCoy so grumpy? Karl Urban's joking answer: he might be a 'little bipolar actually!'",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "When asked why McCoy is so cantankerous, Urban joked the character might be a \"little bipolar actually!\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nimoy-parents",
+      "start_ms": 5228774,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "A trick I learned from an old friend.",
+        "cue_start_ms": 5228774,
+        "near": []
+      },
+      "text": "Nimoy had long been friends with Abrams' parents, but only really got to know the director during filming.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "He was a longtime friend of Abrams' parents, but became better acquainted with Abrams during filming.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "overexposed",
+      "start_ms": 5611853,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Either we're going down or they are.",
+        "cue_start_ms": 5611853,
+        "near": [
+          {
+            "text": "I want all departments at battle stations and ready in 10 minutes.",
+            "cue_start_ms": 5608572
+          },
+          {
+            "text": "Kirk out.",
+            "cue_start_ms": 5616853
+          }
+        ]
+      },
+      "text": "Nobody told editor Mary Jo Markey about the flares at first. She contacted the film lab asking why the footage looked overexposed.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Editor Mary Jo Markey later said in an interview that he had not told her (or fellow editor Maryann Brandon) this, and initially contacted the film developers asking why the film seemed overexposed.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nyota",
+      "start_ms": 5929592,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So her first name's Nyota? I have no comment on the matter.",
+        "cue_start_ms": 5929592,
+        "near": [
+          {
+            "text": "Oky doky then.",
+            "cue_start_ms": 5932392
+          }
+        ]
+      },
+      "text": "This line is the first time Uhura's first name, Nyota, had ever been spoken on TV or in film.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "The film officially establishes the character's first name, which had never been previously uttered on TV or in film.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bana-teeth",
+      "start_ms": 6262432,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "James T. Kirk was considered to be a great man.",
+        "cue_start_ms": 6262432,
+        "near": [
+          {
+            "text": "He went on to captain the USS Enterprise.",
+            "cue_start_ms": 6265833
+          }
+        ]
+      },
+      "text": "Nero's teeth needed so much damage that Lola Visual Effects replaced Bana's whole mouth in some shots.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Bana required extensive damage to his teeth, which was significant enough to completely replace his mouth in some shots.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oscillator",
+      "start_ms": 6697258,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm giving it all she's got captain.",
+        "cue_start_ms": 6697258,
+        "near": [
+          {
+            "text": "Go to maximum warp. Push it!",
+            "cue_start_ms": 6695693
+          }
+        ]
+      },
+      "text": "A 1960s oscillator gave the warp and transporter effects a musical, emotional hum.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Burtt used a 1960s oscillator to create a musical and emotional hum to the warping and transporting sounds.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nimoy-frontier",
+      "start_ms": 7076704,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "SPACE, THE FINAL FRONTIER",
+        "cue_start_ms": 7076704,
+        "near": [
+          {
+            "text": "THESE ARE THE VOYAGES OF THE STARSHIP ENTERPRISE",
+            "cue_start_ms": 7081604
+          }
+        ]
+      },
+      "text": "Nimoy speaks the 'Space, the final frontier' lines here; William Shatner voiced them in the original series and films.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Leonard Nimoy voices the \"Space, the final frontier...\" lines at the end of the film,  lines which were voiced by William Shatner in the original TV series and original cast films.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "4k-first",
+      "start_ms": 7430000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "TO BOLDLY GO WHERE NO ONE HAS GONE BEFORE.",
+        "cue_start_ms": 7095106,
+        "near": [
+          {
+            "text": "TO SEEK OUT NEW LIFE FORMS AND NEW CIVILISATIONS",
+            "cue_start_ms": 7090805
+          }
+        ]
+      },
+      "text": "In 2016 this film and its sequel became Paramount's first ever 4K Blu-ray releases.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "On June 14, 2016, the film and its sequel were released on 4K Ultra HD Blu-ray. These together were Paramount's first ever 4K Blu-ray releases.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

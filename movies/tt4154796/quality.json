@@ -1,0 +1,35 @@
+{
+  "en": {
+    "tier": "gold",
+    "next": [
+      {
+        "need": "check",
+        "notes": [
+          "double"
+        ]
+      },
+      {
+        "need": "coverage",
+        "window_ms": 180000,
+        "have": 0.68,
+        "want": 0.8,
+        "spoilers": false
+      },
+      {
+        "need": "gap",
+        "from_ms": 8828695,
+        "to_ms": 9672496,
+        "longest_ms": 480000,
+        "spoilers": false
+      },
+      {
+        "need": "signoff"
+      },
+      {
+        "need": "people",
+        "have": 0,
+        "want": 10
+      }
+    ]
+  }
+}

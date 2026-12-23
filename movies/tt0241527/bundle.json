@@ -1,0 +1,3976 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Harry Potter and the Sorcerer's Stone",
+  "ids": {
+    "imdb": "tt0241527"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9180000,
+    "release": "Harry.Potter.and.the.Sorcerers.Stone.2001.1080p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "privet-bracknell",
+    "no-cheerleaders",
+    "cleese-nick",
+    "susan-bones",
+    "dudley-2001",
+    "quidditch-effects",
+    "edinburgh-meeting",
+    "real-candles",
+    "thirty-others",
+    "roth-snape",
+    "hermione-teeth",
+    "snitch-cheat",
+    "coltrane-take",
+    "durham",
+    "goathland",
+    "kings-cross",
+    "detention-change",
+    "fluffy-creatures",
+    "malkin-cut",
+    "quidditch-robes",
+    "harris-granddaughter",
+    "horner-williams",
+    "chicago-screening",
+    "record-opening",
+    "columbus-pitch",
+    "columbus-spiderman",
+    "diagon-set",
+    "gilliam-first-choice",
+    "peeves-cut",
+    "school-hours",
+    "spielberg-animated",
+    "drafty-hangars",
+    "offcamera-voldemort",
+    "penshurst-doors",
+    "real-chess",
+    "tears-cut",
+    "three-stages",
+    "dumbledore-offers",
+    "watson-audition",
+    "williams-hagrid",
+    "lewis-leeds",
+    "australia-house",
+    "divinity-school",
+    "bludger-voice",
+    "snitch-hummingbird",
+    "odonnell-molly",
+    "smith-coltrane-wanted",
+    "fifteen-thousand",
+    "harris-candles",
+    "rickman-book-seven",
+    "alnwick-gloucester",
+    "bodleian",
+    "trophy-room",
+    "norbert-rh",
+    "pitch-towers",
+    "troll-schmidt",
+    "feather-rod",
+    "not-the-wicked-witch",
+    "rulebook",
+    "hedwigs-theme",
+    "bafta-noms",
+    "oscar-noms",
+    "blue-eyes",
+    "columbus-colour",
+    "fake-injuries",
+    "great-hall",
+    "ilm-face",
+    "kloves-hermione",
+    "olton-hall",
+    "shot-twice",
+    "stop-smiling",
+    "bike-seat",
+    "darker-sets",
+    "june-shoot",
+    "kloves-line",
+    "lions-den",
+    "no-electricity",
+    "snape-words",
+    "strike-adr",
+    "aiken-harry",
+    "bremmer-hart",
+    "davis-goblins",
+    "rowling-lily",
+    "thewlis-quirrell",
+    "fearon-firenze",
+    "coltrane-prep",
+    "felton-auditions",
+    "grint-rap",
+    "phillips-hat",
+    "radcliffe-copperfield",
+    "hart-lennon",
+    "watson-millie",
+    "wrong-terminus",
+    "green-lining",
+    "flamel",
+    "butcher",
+    "mirror-writing",
+    "bank-faces",
+    "courtyard"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 8605012,
+      "notes": {
+        "aiken-harry": 1813563,
+        "alnwick-gloucester": 2399515,
+        "australia-house": 1308817,
+        "bafta-noms": 8455584,
+        "bank-faces": 1378844,
+        "barrier": 2025540,
+        "bike-seat": 4736758,
+        "bludger-voice": 3909709,
+        "blue-eyes": 1646982,
+        "bodleian": 5346566,
+        "bremmer-hart": 1782616,
+        "butcher": 3119974,
+        "chicago-screening": 8665000,
+        "cleese-nick": 2863972,
+        "coltrane-prep": 905587,
+        "coltrane-take": 927482,
+        "columbus-colour": 1238790,
+        "columbus-pitch": 305871,
+        "columbus-spiderman": 819877,
+        "comeback": 2309374,
+        "courtyard": 2341374,
+        "darker-sets": 2969910,
+        "davis-goblins": 1346229,
+        "detention-change": 6176049,
+        "diagon-set": 1261646,
+        "divinity-school": 8069745,
+        "drafty-hangars": 2780265,
+        "dudley-2001": 657593,
+        "dumbledore-offers": 1035799,
+        "durham": 3051198,
+        "edinburgh-meeting": 346579,
+        "fake-injuries": 3445877,
+        "fearon-firenze": 6459077,
+        "feather-rod": 3966806,
+        "felton-auditions": 2477716,
+        "fifteen-thousand": 8745000,
+        "flamel": 5898902,
+        "fluffy-creatures": 5044312,
+        "gilliam-first-choice": 719779,
+        "goathland": 2279105,
+        "great-hall": 2507997,
+        "green-lining": 5282379,
+        "grint-rap": 2073360,
+        "harris-candles": 2559254,
+        "harris-granddaughter": 98501,
+        "hart-lennon": 7650750,
+        "hart-voice": 7838435,
+        "hedwigs-theme": 8597472,
+        "hermione-teeth": 8566567,
+        "horner-williams": 30000,
+        "ilm-face": 7821459,
+        "june-shoot": 4683373,
+        "kings-cross": 1893767,
+        "kloves-hermione": 4003800,
+        "kloves-line": 5179360,
+        "kremlin": 1401154,
+        "lewis-leeds": 6830526,
+        "lions-den": 4552243,
+        "malkin-cut": 2447645,
+        "mirror-writing": 5582507,
+        "no-cheerleaders": 4591408,
+        "no-electricity": 5307611,
+        "norbert-rh": 6058517,
+        "not-the-wicked-witch": 3318544,
+        "odonnell-molly": 1989988,
+        "offcamera-voldemort": 7862250,
+        "olton-hall": 2096383,
+        "oscar-noms": 8304893,
+        "peeves-cut": 2845370,
+        "penshurst-doors": 3720647,
+        "phillips-hat": 2605843,
+        "pitch-towers": 3842935,
+        "privet-bracknell": 287062,
+        "quidditch-effects": 4850955,
+        "quidditch-robes": 4629070,
+        "radcliffe-copperfield": 251694,
+        "real-candles": 2533230,
+        "real-chess": 7266287,
+        "record-opening": 8705000,
+        "reptile-house": 397421,
+        "rickman-book-seven": 3095658,
+        "roth-snape": 2813755,
+        "rowling-lily": 5644527,
+        "rulebook": 4650631,
+        "school-hours": 3159930,
+        "shot-twice": 5854066,
+        "smith-coltrane-wanted": 82277,
+        "snape-words": 4895164,
+        "snitch-cheat": 4984501,
+        "snitch-hummingbird": 3931522,
+        "spielberg-animated": 212114,
+        "stop-smiling": 3213482,
+        "strike-adr": 8785000,
+        "susan-bones": 2631868,
+        "tears-cut": 8625000,
+        "thewlis-quirrell": 1184944,
+        "thirty-others": 502233,
+        "three-stages": 4786683,
+        "troll-schmidt": 4193613,
+        "trophy-room": 3647116,
+        "watson-audition": 2244196,
+        "watson-millie": 7047906,
+        "williams-hagrid": 144547,
+        "wrong-terminus": 1930929
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952738579,
+        "release": "Harry.Potter.And.The.Sorcerers.Stone.550MB.BRRip.x264-RippeR.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "aiken-harry",
+      "start_ms": 1813563,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Me? Voldemort tried to kill me?",
+        "cue_start_ms": 1813563,
+        "near": [
+          {
+            "text": "Nobody, not one.",
+            "cue_start_ms": 1806390
+          },
+          {
+            "text": "Except you.",
+            "cue_start_ms": 1809184
+          },
+          {
+            "text": "Yes. That ain't no ordinary cut on your forehead, Harry.",
+            "cue_start_ms": 1818151
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Columbus's favourite for Harry was Liam Aiken, his young star from Stepmom. Rowling held firm on British actors and even called Columbus to confirm Aiken wouldn't be cast.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Aiken was Columbus' favorite for the role, having worked with him on the film Stepmom (1998). However, Rowling was firm on her British actors only rule, and even called Columbus to confirm that Aiken would not be cast.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alnwick-gloucester",
+      "start_ms": 2399515,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "While you're here, your house will be like your family.",
+        "cue_start_ms": 2399515,
+        "near": [
+          {
+            "text": "They are Gryffindor, Hufflepuff...",
+            "cue_start_ms": 2391299
+          },
+          {
+            "text": "...Ravenclaw and Slytherin.",
+            "cue_start_ms": 2394635
+          },
+          {
+            "text": "Your triumphs will earn you points.",
+            "cue_start_ms": 2405187
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Alnwick Castle and Gloucester Cathedral became the main Hogwarts locations. Canterbury Cathedral turned the production down over the story's \"pagan\" theme.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Canterbury rejected Warner Bros. proposal due to concerns about the film's \"pagan\" theme, despite being offered substantial amount of money to turn the building to Hogwarts. Alnwick Castle and Gloucester Cathedral were eventually selected as the principal locations for Hogwarts",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "australia-house",
+      "start_ms": 1308817,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There's your money. Gringotts, the wizard bank.",
+        "cue_start_ms": 1308817,
+        "near": [
+          {
+            "text": "It's the fastest model yet.",
+            "cue_start_ms": 1297014
+          },
+          {
+            "text": "But how am I to pay for all this? I haven't any money.",
+            "cue_start_ms": 1304020
+          },
+          {
+            "text": "Ain't no safer place, not one. Except perhaps Hogwarts.",
+            "cue_start_ms": 1312404
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Gringotts is London's Australia House.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "London's Australia House was selected as the location for Gringotts Wizarding Bank",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bafta-noms",
+      "start_ms": 8455584,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Assuming that my calculations are correct...",
+        "cue_start_ms": 8455584,
+        "near": [
+          {
+            "text": "...I believe that a change of decoration is in order.",
+            "cue_start_ms": 8459212
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "At the BAFTAs it drew seven nominations, among them Best British Film and a Best Supporting Actor nod for Robbie Coltrane.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391210469",
+          "quote": "The film was also nominated for seven BAFTA Awards: Best British Film, Best Supporting Actor for Robbie Coltrane, Best Costume Design, Best Production Design, Best Makeup and Hair, Best Sound, and Best Visual Effects.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bank-faces",
+      "start_ms": 1378844,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "It's about You-Know-What in vault you-know-which.",
+        "cue_start_ms": 1378844,
+        "near": [
+          {
+            "text": "And there's something else as well.",
+            "cue_start_ms": 1367332
+          },
+          {
+            "text": "Professor Dumbledore gave me this.",
+            "cue_start_ms": 1371462
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Compare the tellers at Gringotts. Nick Dudman’s team gave each goblin a personality by changing the shape of the ears, chin and nose.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Creature Effects | Studio Tour London",
+          "url": "https://www.wbstudiotour.co.uk/explore-the-tour/creature-effects/",
+          "quote": "Goblins in the Harry Potter film series act as bank officials and tellers at Gringotts WIzarding Bank in Diagon Alley. Created by Nick Dudman, Creature and Make-Up Effects Designer, and his team, each goblin was given a particular personality perceptible in their distinctive ears, chins and noses to ensure they all looked different.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "barrier",
+      "start_ms": 2025540,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "- Best to run if you're nervous. - Good luck.",
+        "cue_start_ms": 2002540,
+        "near": [
+          {
+            "text": "How to get onto the platform? Not to worry, dear.",
+            "cue_start_ms": 1989988
+          },
+          {
+            "text": "It's Ron's first time to Hogwarts as well.",
+            "cue_start_ms": 1993741
+          },
+          {
+            "text": "All you do is walk straight at the wall between platforms 9 and 10.",
+            "cue_start_ms": 1996410
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Try the wrong platforms and you might find the right wall. The entrance to Platform 9¾ was filmed between platforms 4 and 5.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Harry Potter And The Philosopher's Stone (Harry Potter And The Sorcerer's Stone) | Film Locations",
+          "url": "https://www.movie-locations.com/movies/h/Harry-Potter-1.php",
+          "quote": "The Hogwarts Express supposedly departs from ‘Platform 9 3/4‘ of King’s Cross Station. The magical entrance is actually the arched wall between Platforms 4 and 5.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bike-seat",
+      "start_ms": 4736758,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Another 10 points to Gryffindor!",
+        "cue_start_ms": 4736758,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Oliver Phelps recalls that early flying shots put each player on a tiny bike seat fixed to a broomstick, one person at a time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "OLIVER PHELPS (George Weasley): When we first started, the Quidditch scenes were very much [filmed] on a tiny little bike seat on a broomstick, and there could only be one person at a time",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bludger-voice",
+      "start_ms": 3909709,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bludger. Nasty little buggers.",
+        "cue_start_ms": 3909709,
+        "near": [
+          {
+            "text": "What was that?",
+            "cue_start_ms": 3906665
+          },
+          {
+            "text": "But you are a Seeker.",
+            "cue_start_ms": 3913670
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That nasty little noise the Bludger makes is the film's sound designer, recording his own voice.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "My sound designer Martin Cantwell thought it was a great idea to record his voice for the Bludger; that weird little nasty sound",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blue-eyes",
+      "start_ms": 1646982,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sorry, but what's curious?",
+        "cue_start_ms": 1646982,
+        "near": [
+          {
+            "text": "Very curious.",
+            "cue_start_ms": 1643854
+          },
+          {
+            "text": "I remember every wand I've ever sold, Mr. Potter.",
+            "cue_start_ms": 1651820
+          },
+          {
+            "text": "It so happens that the phoenix...",
+            "cue_start_ms": 1655324
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Harry's eyes are green in the books. Radcliffe's are blue, and the green contact lenses irritated him so badly that Rowling agreed Harry could have blue eyes.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Radcliffe was initially meant to wear green contact lenses as his eyes are blue, and not green like Harry's, but the lenses gave Radcliffe extreme irritation. Upon consultation with Rowling, it was agreed that Harry could have blue eyes.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bodleian",
+      "start_ms": 5346566,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Flamel. Nicholas Flamel. Where are you?",
+        "cue_start_ms": 5346566,
+        "near": [
+          {
+            "text": "There was no name. It just said, \"Use it well.\"",
+            "cue_start_ms": 5307611
+          },
+          {
+            "text": "Famous Fire-Eaters. Fifteenth-Century Fiends.",
+            "cue_start_ms": 5340477
+          },
+          {
+            "text": "Who's there?",
+            "cue_start_ms": 5371215
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Hogwarts library is Duke Humfrey's Library, part of Oxford's Bodleian.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Duke Humfrey's Library, part of the Bodleian, was used as the Hogwarts Library.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bremmer-hart",
+      "start_ms": 1782616,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Voldemort started to gather some followers.",
+        "cue_start_ms": 1782616,
+        "near": [
+          {
+            "text": "- All right, Voldemort. - Voldemort?",
+            "cue_start_ms": 1769854
+          },
+          {
+            "text": "It was dark times, Harry.",
+            "cue_start_ms": 1778071
+          },
+          {
+            "text": "Brought them over to the Dark Side.",
+            "cue_start_ms": 1785994
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The hooded Voldemort in this flashback is Richard Bremmer. Voldemort's voice comes from Ian Hart, who also plays Quirrell.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Hart also voiced Lord Voldemort, while Richard Bremmer provided his physical appearance and portrayed him as a hooded figure during a flashback.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "butcher",
+      "start_ms": 3119974,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "...brew glory and even put a stopper in death.",
+        "cue_start_ms": 3119974,
+        "near": [
+          {
+            "text": "...and ensnare the senses.",
+            "cue_start_ms": 3114093
+          },
+          {
+            "text": "I can tell you how to bottle fame...",
+            "cue_start_ms": 3117221
+          },
+          {
+            "text": "Then again, maybe some of you have come to Hogwarts with abilities...",
+            "cue_start_ms": 3129942
+          },
+          {
+            "text": "...so formidable that you feel confident enough...",
+            "cue_start_ms": 3135029
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Some of Snape’s ingredients came from a local butcher. Among the more than 950 potion jars are baked animal bones and handmade shrunken heads.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Props - Warner Bros. Studio Tour London",
+          "url": "https://www.wbstudiotour.co.uk/explore-the-tour/props/",
+          "quote": "Over 950 potion jars line the walls of the classroom, each with unique props kept inside them including baked animal bones from a local butcher shop, dried leaves, herbs and shrunken heads made by the Props Department. Each jar features a label hand designed by Graphic Design duo MinaLima.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chicago-screening",
+      "start_ms": 8665000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Not really.",
+        "cue_start_ms": 8603103,
+        "near": [
+          {
+            "text": "I'm not going home.",
+            "cue_start_ms": 8600809
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Columbus test-screened a cut that ran nearly three hours in Chicago. The parents said it was too long; the kids said it was too short.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "so the studio flew us from London to Chicago to screen the film. At that point, it was nearly three hours long.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "We did the focus group, and all the parents said the film is too long, and all the kids said it's too short.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cleese-nick",
+      "start_ms": 2863972,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I know you. You're Nearly Headless Nick.",
+        "cue_start_ms": 2863972,
+        "near": [
+          {
+            "text": "Hello, Sir Nicholas. Have a nice summer?",
+            "cue_start_ms": 2852503
+          },
+          {
+            "text": "Dismal. Once again, my request to join the Headless Hunt has been denied.",
+            "cue_start_ms": 2855506
+          },
+          {
+            "text": "I prefer Sir Nicholas, if you don't mind.",
+            "cue_start_ms": 2867100
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Nearly Headless Nick is John Cleese, who joined the cast in November 2000.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "In November 2000, Julie Walters and John Cleese joined the cast as Molly Weasley and Nearly-Headless Nick, respectively.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "coltrane-prep",
+      "start_ms": 905587,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You're a wizard, Harry.",
+        "cue_start_ms": 905587,
+        "near": [
+          {
+            "text": "Didn't you ever wonder where your mum and dad learned it all?",
+            "cue_start_ms": 898831
+          },
+          {
+            "text": "Learned what?",
+            "cue_start_ms": 904003
+          },
+          {
+            "text": "- I'm a what? - A wizard.",
+            "cue_start_ms": 909340
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Coltrane was already a fan of the books. To prepare, he talked through Hagrid's past and future with Rowling herself.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Coltrane, who was already a fan of the books, prepared for the role by discussing Hagrid's past and future with Rowling.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "coltrane-take",
+      "start_ms": 927482,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, Just Harry, did you ever make anything happen?",
+        "cue_start_ms": 927482,
+        "near": [
+          {
+            "text": "I mean, I'm just Harry. Just Harry.",
+            "cue_start_ms": 921644
+          },
+          {
+            "text": "Anything you couldn't explain, when you were angry or scared?",
+            "cue_start_ms": 931695
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "According to Columbus, Robbie Coltrane nailed this moment on the first take. Columbus shot two more only for safety.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "So Robbie Coltrane delivering the line \"You're a wizard, Harry,\" he got it on the first take.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "I probably did two other takes for safety",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "director Chris Columbus spoke to Variety",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "columbus-colour",
+      "start_ms": 1238790,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome, Harry, to Diagon Alley.",
+        "cue_start_ms": 1238790,
+        "near": [
+          {
+            "text": "All those people, how is it they know who I am?",
+            "cue_start_ms": 1214307
+          },
+          {
+            "text": "I'm not sure I'm the right person to tell you that.",
+            "cue_start_ms": 1217977
+          },
+          {
+            "text": "Here, you get your quills and ink.",
+            "cue_start_ms": 1258892
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Columbus pitched a bleak, dreary Muggle world and a wizarding world rich in colour and detail. For the look, he drew on David Lean's Great Expectations and Oliver Twist.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "He took inspiration from David Lean's adaptations of Great Expectations (1946) and Oliver Twist (1948)",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "stating that he wanted the Muggle scenes \"to be bleak and dreary\" but those set in the wizarding world \"to be steeped in color, mood, and detail.\"",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "columbus-pitch",
+      "start_ms": 305871,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Hurry up! Bring my coffee, boy. - Yes, Uncle Vernon.",
+        "cue_start_ms": 305871,
+        "near": [
+          {
+            "text": "- Yes, Aunt Petunia. - I want everything to be perfect...",
+            "cue_start_ms": 297572
+          },
+          {
+            "text": "...for my Dudley's special day!",
+            "cue_start_ms": 302743
+          },
+          {
+            "text": "Aren't they wonderful, darling?",
+            "cue_start_ms": 312086
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "To win the job, Chris Columbus wrote his own 130-page version of the script in two weeks and pitched it in an impassioned 45-minute talk.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "During two weeks of waiting, Columbus wrote a 130-page director's version of the screenplay to explain his vision for the film's tone. The day of his meeting with Warner Bros. executives including Alan F. Horn, Columbus delivered an \"impassioned 45-minute talk\" and showed them his annotated script.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "columbus-spiderman",
+      "start_ms": 819877,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Dry up, Dursley, you great prune.",
+        "cue_start_ms": 819877,
+        "near": [
+          {
+            "text": "Sorry about that.",
+            "cue_start_ms": 803112
+          },
+          {
+            "text": "I demand that you leave at once. You are breaking and entering.",
+            "cue_start_ms": 812412
+          },
+          {
+            "text": "I haven't seen you since you was a baby, Harry.",
+            "cue_start_ms": 827927
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Columbus turned down Spider-Man (2002) so he could make this film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Columbus turned down the chance to direct Spider-Man (2002) in order to direct the film.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "comeback",
+      "start_ms": 2309374,
+      "duration_ms": 11500,
+      "anchor": {
+        "text": "Right, then. This way to the boats. Come on now, follow me.",
+        "cue_start_ms": 2299374,
+        "near": [
+          {
+            "text": "Right, then. First years, this way, please!",
+            "cue_start_ms": 2279105
+          },
+          {
+            "text": "Come on, first years, don't be shy. Come on now, hurry up.",
+            "cue_start_ms": 2283109
+          },
+          {
+            "text": "- Hello, Harry. - Hi, Hagrid.",
+            "cue_start_ms": 2295329
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Hogwarts Express stops at a station that came back from the dead. Goathland closed in 1965, a century after it opened, and welcomed passengers again in 1973.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Harry Potter And The Philosopher's Stone (Harry Potter And The Sorcerer's Stone) | Film Locations",
+          "url": "https://www.movie-locations.com/movies/h/Harry-Potter-1.php",
+          "quote": "North to North Yorkshire, where ‘Hogsmeade Station’ is Goathland Station on the North Yorkshire Moors Railway, a few miles southwest of the coastal resort of Whitby in North Yorkshire. Dating from 1865, the station served for just 100 years until it closed in 1965. In 1968, Goathland became the headquarters of the fledgling North Yorkshire Moors Railway, opening to passengers again in 1973.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "courtyard",
+      "start_ms": 2341374,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Right, then. This way to the boats. Come on now, follow me.",
+        "cue_start_ms": 2299374,
+        "near": [
+          {
+            "text": "- Hello, Harry. - Hi, Hagrid.",
+            "cue_start_ms": 2295329
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look across the water at Hogwarts. The crew filmed a model right down to its courtyards and turrets, then added digital effects.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Art Department | Studio Tour London",
+          "url": "https://www.wbstudiotour.co.uk/explore-the-tour/art-department/",
+          "quote": "The jewel in the crown of the Art Department is the intricately-detailed model of Hogwarts castle. Built for the first film, Harry Potter and the Philosopher’s Stone, the model’s every courtyard, tower and turret were filmed and enhanced with digital effects to create unforgettably realistic views of the magical school.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "darker-sets",
+      "start_ms": 2969910,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome to the Gryffindor common room.",
+        "cue_start_ms": 2969910,
+        "near": [
+          {
+            "text": "Gather around here.",
+            "cue_start_ms": 2965781
+          },
+          {
+            "text": "Boys' dormitory is upstairs to the left. Girls, the same on your right.",
+            "cue_start_ms": 2973413
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rowling warned that the books would grow darker. So Columbus had Hogwarts designed to start warm and storybook-like, but able to plunge into darkness later.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TheWrap: 'Harry Potter' Director Chris Columbus on 'Sorcerer's Stone' 20 Years Later",
+          "url": "https://thewrap.com/harry-potter-sorcerers-stone-interview-chris-columbus",
+          "quote": "as director and producer Chris Columbus told TheWrap",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap: 'Harry Potter' Director Chris Columbus on 'Sorcerer's Stone' 20 Years Later",
+          "url": "https://thewrap.com/harry-potter-sorcerers-stone-interview-chris-columbus",
+          "quote": "Because we knew Jo had told us that the books were going to get progressively darker",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap: 'Harry Potter' Director Chris Columbus on 'Sorcerer's Stone' 20 Years Later",
+          "url": "https://thewrap.com/harry-potter-sorcerers-stone-interview-chris-columbus",
+          "quote": "We have to design a world in which we can start with this storybook version of Hogwarts.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap: 'Harry Potter' Director Chris Columbus on 'Sorcerer's Stone' 20 Years Later",
+          "url": "https://thewrap.com/harry-potter-sorcerers-stone-interview-chris-columbus",
+          "quote": "They have to feel as if this is a world that could be plunging into darkness.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "davis-goblins",
+      "start_ms": 1346229,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. Harry Potter wishes to make a withdrawal.",
+        "cue_start_ms": 1346229,
+        "near": [
+          {
+            "text": "They're goblins. Clever as they come, but not the most friendly of beasts.",
+            "cue_start_ms": 1334760
+          },
+          {
+            "text": "Best stay close.",
+            "cue_start_ms": 1340223
+          },
+          {
+            "text": "And does Mr. Harry Potter have his key?",
+            "cue_start_ms": 1354111
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Warwick Davis, who plays Professor Flitwick, is also the head goblin teller here, and he dubs Griphook, who is physically played by Verne Troyer.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Davis also plays two other roles in the film: the Goblin Head Teller at Gringotts, and dubs the voice of Griphook, who is embodied by Verne Troyer.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "detention-change",
+      "start_ms": 6176049,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You'll be serving detention with Hagrid tonight.",
+        "cue_start_ms": 6176049,
+        "near": [
+          {
+            "text": "Was a time detention found you hanging by your thumbs in the dungeons.",
+            "cue_start_ms": 6165748
+          },
+          {
+            "text": "God, I miss the screaming.",
+            "cue_start_ms": 6170669
+          },
+          {
+            "text": "He's got a little job to do inside the Dark Forest.",
+            "cue_start_ms": 6179552
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In the book, Harry and Hermione smuggle Norbert out and Filch catches them. The film has Dumbledore take the dragon, so Malfoy catching them at Hagrid's hut leads here instead.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "In the film, the responsibility of taking Norbert away is given to Dumbledore, while in the book, Harry and Hermione have to bring him by hand to Charlie Weasley's friends.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "while in the film, all three protagonists receive detention after Malfoy finds them in Hagrid's hut after hours",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "diagon-set",
+      "start_ms": 1261646,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Over there, all your bits and bobs for doing wizardry.",
+        "cue_start_ms": 1261646,
+        "near": [
+          {
+            "text": "Here, you get your quills and ink.",
+            "cue_start_ms": 1258892
+          },
+          {
+            "text": "It's a world-class racing broom.",
+            "cue_start_ms": 1290423
+          },
+          {
+            "text": "Look at it! The new Nimbus 2000!",
+            "cue_start_ms": 1292883
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Stuart Craig was asked to film Diagon Alley on a real old street, but built his own set instead, mixing Tudor, Georgian and Queen Anne buildings.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Although originally asked to use an existing old street to film the Diagon Alley scenes, Craig decided to build his own set, comprising Tudor, Georgian and Queen Anne architecture.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "divinity-school",
+      "start_ms": 8069745,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Good afternoon, Harry.",
+        "cue_start_ms": 8069745,
+        "near": [
+          {
+            "text": "- Tokens from your admirers? - Admirers?",
+            "cue_start_ms": 8074375
+          },
+          {
+            "text": "What happened in the dungeons between you and Professor Quirrell is a secret.",
+            "cue_start_ms": 8079088
+          },
+          {
+            "text": "So, naturally, the whole school knows.",
+            "cue_start_ms": 8085302
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This hospital wing scene was filmed in the Divinity School at the University of Oxford.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Oxford University's Divinity School served as the Hogwarts Hospital Wing",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "drafty-hangars",
+      "start_ms": 2780265,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let the feast begin.",
+        "cue_start_ms": 2780265,
+        "near": [
+          {
+            "text": "Your attention, please.",
+            "cue_start_ms": 2775426
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Leavesden was then a row of drafty Second World War aircraft hangars. A draft broke two of the floating lights' supports, so after a few days they became CGI.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo News Canada (Evening Standard): Harry Potter special effects wizard John Richardson reveals secrets from making first movie",
+          "url": "https://ca.news.yahoo.com/harry-potter-special-effects-wizard-165129816.html",
+          "quote": "it was a series of old aircraft hangers where they built aircrafts in the Second World War",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo News Canada (Evening Standard): Harry Potter special effects wizard John Richardson reveals secrets from making first movie",
+          "url": "https://ca.news.yahoo.com/harry-potter-special-effects-wizard-165129816.html",
+          "quote": "it was blowing the flames of the candles onto the tungsten wires and it caused two of the wires to break",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo News Canada (Evening Standard): Harry Potter special effects wizard John Richardson reveals secrets from making first movie",
+          "url": "https://ca.news.yahoo.com/harry-potter-special-effects-wizard-165129816.html",
+          "quote": "it was decided that we would take them out and put them in from CGI from there on",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dudley-2001",
+      "start_ms": 657593,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No blasted letters today! No, sir.",
+        "cue_start_ms": 657593,
+        "near": [
+          {
+            "text": "- Because there's no post on Sundays? - Right you are, Harry!",
+            "cue_start_ms": 648793
+          },
+          {
+            "text": "No post on Sunday.",
+            "cue_start_ms": 653422
+          },
+          {
+            "text": "Not one single bloody letter. Not one!",
+            "cue_start_ms": 662097
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The book sets Harry's eleventh birthday in 1991, but the film ignores that: on the Privet Drive set, Dudley's primary school certificates are dated 2001.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "In the book, Harry's eleventh birthday is in 1991. On the film set for 4 Privet Drive, Dudley's certificates from primary school bear the year 2001.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dumbledore-offers",
+      "start_ms": 1035799,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He'll be under the finest headmaster Hogwarts has seen, Albus Dumbledore.",
+        "cue_start_ms": 1035799,
+        "near": [
+          {
+            "text": "Non-magic folk. This boy's had his name down since he were born.",
+            "cue_start_ms": 1027498
+          },
+          {
+            "text": "He's going to the finest school of witchcraft and wizardry.",
+            "cue_start_ms": 1031710
+          },
+          {
+            "text": "I will not pay to have a crackpot old fool teach him magic tricks.",
+            "cue_start_ms": 1041930
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Dumbledore was also offered to Sean Connery and Christopher Lee, who both said no. Lee chose The Fellowship of the Ring instead.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Sean Connery and Christopher Lee were offered the role of Dumbledore, but both declined. Lee turned it down for The Lord of the Rings: The Fellowship of the Ring (2001).",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "durham",
+      "start_ms": 3051198,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Can you imagine the look on old McGonagall's face if we were late?",
+        "cue_start_ms": 3051198,
+        "near": [
+          {
+            "text": "Made it!",
+            "cue_start_ms": 3049363
+          },
+          {
+            "text": "- That was bloody brilliant! - Thank you for that assessment.",
+            "cue_start_ms": 3058872
+          },
+          {
+            "text": "It'd be better if I transfigured Mr. Potter and you into a watch.",
+            "cue_start_ms": 3064043
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hogwarts corridors and some classroom scenes were shot over two weeks in Durham Cathedral.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Other Hogwarts scenes were filmed in Durham Cathedral over a two-week period; these included shots of the corridors and some classroom scenes.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "edinburgh-meeting",
+      "start_ms": 346579,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm warning you now, boy.",
+        "cue_start_ms": 346579,
+        "near": [
+          {
+            "text": "Any funny business, any at all...",
+            "cue_start_ms": 348622
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Columbus's last hurdle was meeting Rowling in Edinburgh. He described his vision for two and a half hours, and she said that was exactly how she saw it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TheWrap: 'Harry Potter' Director Chris Columbus on 'Sorcerer's Stone' 20 Years Later",
+          "url": "https://thewrap.com/harry-potter-sorcerers-stone-interview-chris-columbus",
+          "quote": "You got to go to Edinburgh and meet Jo Rowling",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap: 'Harry Potter' Director Chris Columbus on 'Sorcerer's Stone' 20 Years Later",
+          "url": "https://thewrap.com/harry-potter-sorcerers-stone-interview-chris-columbus",
+          "quote": "I speak for two and a half hours about my vision for the film, and she says, “That’s exactly the way I see the film.”",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fake-injuries",
+      "start_ms": 3445877,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Keep your feet on the ground while I take him to the hospital wing.",
+        "cue_start_ms": 3445877,
+        "near": [
+          {
+            "text": "Is he all right?",
+            "cue_start_ms": 3436369
+          },
+          {
+            "text": "Oh, dear, it's a broken wrist. Poor boy. Come on now, up you get.",
+            "cue_start_ms": 3438913
+          },
+          {
+            "text": "Understand? If I see a single broom in the air...",
+            "cue_start_ms": 3450756
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The child actors grew fond of the fake facial injuries the makeup team gave them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "They developed a liking for fake facial injuries from the makeup staff.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fearon-firenze",
+      "start_ms": 6459077,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Harry Potter, you must leave. You are known to many creatures here.",
+        "cue_start_ms": 6459077,
+        "near": [
+          {
+            "text": "The Forest is not safe at this time. Especially for you.",
+            "cue_start_ms": 6464792
+          },
+          {
+            "text": "What was that thing you saved me from?",
+            "cue_start_ms": 6469005
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Firenze, the centaur who rescues Harry, is voiced by Ray Fearon.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Ray Fearon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389584044",
+          "quote": "In 2001 he appeared in Harry Potter and the Philosopher's Stone (as Firenze the centaur).",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "feather-rod",
+      "start_ms": 3966806,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Do you have your feathers? Good.",
+        "cue_start_ms": 3966806,
+        "near": [
+          {
+            "text": "...or the ability to make objects fly.",
+            "cue_start_ms": 3962636
+          },
+          {
+            "text": "Now, don't forget the nice wrist movement we've been practicing.",
+            "cue_start_ms": 3969476
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hermione's floating feather isn't CGI. It hung on a very fine wire from a fishing rod held by John Richardson, standing beside the camera.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo News Canada (Evening Standard): Harry Potter special effects wizard John Richardson reveals secrets from making first movie",
+          "url": "https://ca.news.yahoo.com/harry-potter-special-effects-wizard-165129816.html",
+          "quote": "rather than have a CGI feather, we put one on a fishing rod on a very, very fine wire",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo News Canada (Evening Standard): Harry Potter special effects wizard John Richardson reveals secrets from making first movie",
+          "url": "https://ca.news.yahoo.com/harry-potter-special-effects-wizard-165129816.html",
+          "quote": "I stood next to the camera holding the fishing rod able to control the feather",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo News Canada (Evening Standard): Harry Potter special effects wizard John Richardson reveals secrets from making first movie",
+          "url": "https://ca.news.yahoo.com/harry-potter-special-effects-wizard-165129816.html",
+          "quote": "Harry Potter special effects supervisor John Richardson has given a rare insight",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "felton-auditions",
+      "start_ms": 2477716,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I think I can tell the wrong sort for myself, thanks.",
+        "cue_start_ms": 2477716,
+        "near": [
+          {
+            "text": "You don't want to go making friends with the wrong sort.",
+            "cue_start_ms": 2469333
+          },
+          {
+            "text": "I can help you there.",
+            "cue_start_ms": 2473337
+          },
+          {
+            "text": "We're ready for you now. Follow me.",
+            "cue_start_ms": 2487185
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Tom Felton auditioned for both Harry and Ron before being cast as Draco.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Tom Felton (who also auditioned for Ron, and was later cast as Draco Malfoy)",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fifteen-thousand",
+      "start_ms": 8745000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Not really.",
+        "cue_start_ms": 8603103,
+        "near": [
+          {
+            "text": "I'm not going home.",
+            "cue_start_ms": 8600809
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Besides its UK and US versions, the film was prepared in 30 languages, for a total of 15,000 prints.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "FilmSound.org: The sound of magic",
+          "url": "https://www.filmsound.org/studiosound/The%20sound%20of%20magic%20Harry%20Potter.htm",
+          "quote": "Aside from the two main versions, the movie has also been prepared in 30 different languages, making for a total of 15,000 prints.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flamel",
+      "start_ms": 5898902,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"The only Stone currently in existence belongs to Mr. Nicholas Flamel...",
+        "cue_start_ms": 5898902,
+        "near": [
+          {
+            "text": "- Immortal? - It means you'll never die.",
+            "cue_start_ms": 5893562
+          },
+          {
+            "text": "I know what it means!",
+            "cue_start_ms": 5895940
+          },
+          {
+            "text": "...the noted alchemist who last year celebrated his 665th birthday.\"",
+            "cue_start_ms": 5903823
+          },
+          {
+            "text": "That's what Fluffy's guarding.",
+            "cue_start_ms": 5910704
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Nicolas Flamel was real. He made a living drafting documents in France. The stories about his philosopher’s stone appeared centuries after his death.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Nicolas Flamel",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392192211",
+          "quote": "Nicolas Flamel (French: [nikɔla flamɛl];  c. 1340 – 22 March 1418) was a French écrivain public, a draftsman of public documents such as contracts, letters, agreements and requests, at a time when few people could write and read.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Nicolas Flamel",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392192211",
+          "quote": "Long after his death, Flamel developed a reputation as an alchemist thought to have created and discovered the philosopher's stone and to have thereby achieved immortality. These legendary accounts first appeared in the 17th century.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fluffy-creatures",
+      "start_ms": 5044312,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Who told you about Fluffy? - Fluffy?",
+        "cue_start_ms": 5044312,
+        "near": [
+          {
+            "text": "Nonsense! Why would Snape put a curse on Harry's broom?",
+            "cue_start_ms": 5035719
+          },
+          {
+            "text": "Who knows? Why was he trying to get past that three-headed dog?",
+            "cue_start_ms": 5040182
+          },
+          {
+            "text": "- That thing has a name? - Of course he has a name. He's mine.",
+            "cue_start_ms": 5046938
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Columbus first planned to mix animatronics and CGI for creatures like Fluffy, with Jim Henson's Creature Shop on creature effects.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Columbus originally planned to use both animatronics and CGI animation to create the magical creatures, including Fluffy.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "with Jim Henson's Creature Shop providing creature effects",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gilliam-first-choice",
+      "start_ms": 719779,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They're my letters! Let go of me!",
+        "cue_start_ms": 719779,
+        "near": [
+          {
+            "text": "Give me that! Give me that letter!",
+            "cue_start_ms": 707309
+          },
+          {
+            "text": "Get off!",
+            "cue_start_ms": 714273
+          },
+          {
+            "text": "That's it! We're going away!",
+            "cue_start_ms": 724784
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rowling's first choice to direct was Terry Gilliam. Warner Bros. picked Columbus instead, pointing to his family films Home Alone and Mrs. Doubtfire.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Rowling's first choice director was Gilliam, but Warner Bros. chose Columbus, citing his work on other family films such as Home Alone (1990) and Mrs. Doubtfire (1993) as influences for their decision.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goathland",
+      "start_ms": 2279105,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Right, then. First years, this way, please!",
+        "cue_start_ms": 2279105,
+        "near": [
+          {
+            "text": "You've got dirt on your nose. Did you know?",
+            "cue_start_ms": 2261128
+          },
+          {
+            "text": "Just there.",
+            "cue_start_ms": 2264799
+          },
+          {
+            "text": "Come on, first years, don't be shy. Come on now, hurry up.",
+            "cue_start_ms": 2283109
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The station where the train arrives was filmed at Goathland railway station in North Yorkshire, on 2 October 2000.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Filming at the North Yorkshire's Goathland railway station took place on 2 October 2000.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "great-hall",
+      "start_ms": 2507997,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The ceiling isn't real. It's bewitched to look like the night sky.",
+        "cue_start_ms": 2507997,
+        "near": [
+          {
+            "text": "We're ready for you now. Follow me.",
+            "cue_start_ms": 2487185
+          },
+          {
+            "text": "I read about it in Hogwarts, A History.",
+            "cue_start_ms": 2512835
+          },
+          {
+            "text": "Will you wait along here, please?",
+            "cue_start_ms": 2528976
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Production designer Stuart Craig built the Great Hall at Leavesden Studios, basing it on many English cathedrals.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Production designer Stuart Craig built the sets at Leavesden Studios, including Hogwarts Great Hall, basing it on many English cathedrals.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "green-lining",
+      "start_ms": 5282379,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "- What is it? - Some kind of cloak.",
+        "cue_start_ms": 5282379,
+        "near": [
+          {
+            "text": "Well, let's see, then. Put it on.",
+            "cue_start_ms": 5286383
+          },
+          {
+            "text": "My body's gone!",
+            "cue_start_ms": 5294725
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "One version of the Invisibility Cloak had a green lining. That made it a wearable green screen, letting the effects team erase whatever it covered.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "SFX & VFX - Warner Bros. Studio Tour London",
+          "url": "https://www.wbstudiotour.co.uk/explore-the-tour/special-visual-effects/",
+          "quote": "Gifted to Harry in Harry Potter and the Philosopher’s Stone, the Invisibility Cloak features prominently in the films. Several different cloaks were made, including a version with a green fabric lining which allowed the Visual Effects Department to make Harry and his friends invisible in post-production.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "grint-rap",
+      "start_ms": 2073360,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm Ron, by the way. Ron Weasley.",
+        "cue_start_ms": 2073360,
+        "near": [
+          {
+            "text": "Excuse me. Do you mind? Everywhere else is full.",
+            "cue_start_ms": 2063601
+          },
+          {
+            "text": "Not at all.",
+            "cue_start_ms": 2068064
+          },
+          {
+            "text": "I'm Harry. Harry Potter.",
+            "cue_start_ms": 2076030
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "After seeing a Newsround report on the open casting, Rupert Grint sent in a video of himself rapping about wanting the part. He was sure he was perfect for Ron because of his ginger hair.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "A fan of the series, Grint decided he would be perfect for the part \"because [he has] ginger hair\". Having seen a Newsround report about the open casting he sent in a video of himself rapping about how he wished to receive the part.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "harris-candles",
+      "start_ms": 2559254,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...that the third-floor corridor is out of bounds...",
+        "cue_start_ms": 2559254,
+        "near": [
+          {
+            "text": "Also, our caretaker, Mr. Filch, has asked me to remind you...",
+            "cue_start_ms": 2553541
+          },
+          {
+            "text": "...to everyone who does not wish to die a most painful death.",
+            "cue_start_ms": 2564176
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "On Richard Harris's first day as Dumbledore, he sent for effects supervisor John Richardson just to tell him how great the candles looked.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Yahoo News Canada (Evening Standard): Harry Potter special effects wizard John Richardson reveals secrets from making first movie",
+          "url": "https://ca.news.yahoo.com/harry-potter-special-effects-wizard-165129816.html",
+          "quote": "In fact, on Richard Harris's first day as Dumbledore, he sent for me to go on the set",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo News Canada (Evening Standard): Harry Potter special effects wizard John Richardson reveals secrets from making first movie",
+          "url": "https://ca.news.yahoo.com/harry-potter-special-effects-wizard-165129816.html",
+          "quote": "Harry Potter special effects supervisor John Richardson has given a rare insight",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "harris-granddaughter",
+      "start_ms": 98501,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Good evening, Professor Dumbledore.",
+        "cue_start_ms": 98501,
+        "near": [
+          {
+            "text": "I should've known that you would be here, Professor McGonagall.",
+            "cue_start_ms": 82277
+          },
+          {
+            "text": "Are the rumors true, Albus?",
+            "cue_start_ms": 104173
+          },
+          {
+            "text": "I'm afraid so, professor. The good and the bad.",
+            "cue_start_ms": 107427
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Richard Harris first turned Dumbledore down. He changed his mind after his granddaughter said she would never speak to him again if he didn't take it.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Harris initially rejected the role, only to reverse his decision after his granddaughter stated she would never speak to him again if he did not take it.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hart-lennon",
+      "start_ms": 7650750,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yes, he does seem the type, doesn't he?",
+        "cue_start_ms": 7650750,
+        "near": [
+          {
+            "text": "No, it can't be. Snape, he was the...",
+            "cue_start_ms": 7646705
+          },
+          {
+            "text": "Next to him, who would suspect...",
+            "cue_start_ms": 7654003
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Quirrell's Ian Hart has played John Lennon more than once: in The Hours and Times, then as the Hamburg-era Lennon in Backbeat.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Ian Hart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383643659",
+          "quote": "In 1991, Hart played John Lennon in the low-budget independent film The Hours and Times.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Ian Hart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383643659",
+          "quote": "He played Lennon twice more: a slightly younger Lennon during the Beatles' 1960-62 Hamburg period in Backbeat (1994)",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hart-voice",
+      "start_ms": 7838435,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Unicorn blood can sustain me...",
+        "cue_start_ms": 7838435,
+        "near": [
+          {
+            "text": "See what I must do to survive?",
+            "cue_start_ms": 7829843
+          },
+          {
+            "text": "Live off another. A mere parasite.",
+            "cue_start_ms": 7833639
+          },
+          {
+            "text": "...but it cannot give me a body of my own.",
+            "cue_start_ms": 7841979
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ian Hart plays Quirrell and also voices Voldemort, so in this scene he's on both sides of the turban.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Hart also voiced Lord Voldemort",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hedwigs-theme",
+      "start_ms": 8597472,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Feels strange to be going home, doesn't it?",
+        "cue_start_ms": 8597472,
+        "near": [
+          {
+            "text": "But we're not allowed to do magic away from Hogwarts. You know that.",
+            "cue_start_ms": 8582084
+          },
+          {
+            "text": "I do. But your cousin don't, do he?",
+            "cue_start_ms": 8587630
+          },
+          {
+            "text": "I'm not going home.",
+            "cue_start_ms": 8600809
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "John Williams kept \"Hedwig's Theme\" in his score because everyone seemed to like it. It went on to recur throughout the whole series.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "One of the main themes is entitled \"Hedwig's Theme\"; Williams retained it for his finished score as \"everyone seemed to like it,\" and it became a recurring theme throughout the series.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hermione-teeth",
+      "start_ms": 8566567,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Go on. On with you. On with you now. Oh, listen, Harry.",
+        "cue_start_ms": 8566567,
+        "near": [
+          {
+            "text": "If that dolt of a cousin of yours, Dudley, gives you any grief...",
+            "cue_start_ms": 8571405
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look closely: Hermione wears fake protruding teeth here, to match the book. They made speaking so hard that they were never used again.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "We had these fake teeth made for Emma, and she's wearing them in that final scene.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "They were so difficult for her to speak with that we've decided never to use them again, but you can see them if you look carefully.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "horner-williams",
+      "start_ms": 30000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I should've known that you would be here, Professor McGonagall.",
+        "cue_start_ms": 82277,
+        "near": []
+      },
+      "lang": "en",
+      "text": "James Horner was first approached to score the film but said no. John Williams wrote the music at his homes in Los Angeles and Tanglewood, then recorded it in London.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391210469",
+          "quote": "James Horner was initially sought to compose the score, but declined the opportunity.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391210469",
+          "quote": "Williams composed the score at his homes in Los Angeles and Tanglewood before recording it in London in September 2001.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ilm-face",
+      "start_ms": 7821459,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...we meet again.",
+        "cue_start_ms": 7821459,
+        "near": [
+          {
+            "text": "I have strength enough for this.",
+            "cue_start_ms": 7796184
+          },
+          {
+            "text": "Harry Potter...",
+            "cue_start_ms": 7818373
+          },
+          {
+            "text": "Yes. You see what I've become?",
+            "cue_start_ms": 7825631
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Voldemort's face on the back of Quirrell's head was created by Industrial Light & Magic.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Industrial Light & Magic created Lord Voldemort's face on the back of Quirrell",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "june-shoot",
+      "start_ms": 4683373,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Angelina Johnson scores! Ten points for Gryffindor!",
+        "cue_start_ms": 4683373,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Robert Legato's effects team was meant to film this by February or March. It slipped to June, with the release due in October.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "ROBERT LEGATO (visual effects supervisor)",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "I think we were supposed to finish somewhere in February or March, to shoot the Quidditch match. We couldn't shoot the Quidditch match until June, and the movie had to come out in October.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kings-cross",
+      "start_ms": 1893767,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"Platform 93/4\"?",
+        "cue_start_ms": 1893767,
+        "near": [
+          {
+            "text": "Well, he'll be wanting to see me. Your train leaves in 10 minutes.",
+            "cue_start_ms": 1880463
+          },
+          {
+            "text": "Here's your ticket. Stick to your ticket, that's very important.",
+            "cue_start_ms": 1885551
+          },
+          {
+            "text": "But, Hagrid, there must be a mistake. This says platform 93/4.",
+            "cue_start_ms": 1896228
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "As in the book, these scenes were shot at the real King's Cross Station in London.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "with King's Cross Station also being used as the book specifies",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kloves-hermione",
+      "start_ms": 4003800,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Besides, you're saying it wrong. It's Leviosa, not Leviosar.",
+        "cue_start_ms": 4003800,
+        "near": [
+          {
+            "text": "No, stop, stop, stop! You're going to take someone's eye out.",
+            "cue_start_ms": 3999296
+          },
+          {
+            "text": "You do it then, if you're so clever. Go on, go on.",
+            "cue_start_ms": 4010348
+          },
+          {
+            "text": "Well done! See here, everyone, Miss Granger's done it!",
+            "cue_start_ms": 4026407
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rowling expected to hate screenwriter Steve Kloves, sure he'd name Ron as his favourite character. He said Hermione, and she \"just kind of melted\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Rowling admitted that she \"was really ready to hate this Steve Kloves,\"",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "You're gonna say Ron. I know you're gonna say Ron. But he said 'Hermione.' And I just kind of melted",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kloves-line",
+      "start_ms": 5179360,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Change of plans. My parents went to Romania to visit my brother Charlie.",
+        "cue_start_ms": 5179360,
+        "near": [
+          {
+            "text": "I see you haven't.",
+            "cue_start_ms": 5177525
+          },
+          {
+            "text": "- He's studying dragons there. - Good. You can help Harry.",
+            "cue_start_ms": 5184699
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rowling approved Kloves's added dialogue, but one line had to go: she told him it would contradict events in Order of the Phoenix, which wasn't out yet.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391210469",
+          "quote": "Kloves described the film as being \"really faithful\" to the book.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391210469",
+          "quote": "He added dialogue, of which Rowling approved.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391210469",
+          "quote": "One of the lines originally included had to be removed after Rowling told him that it would directly contradict an event in the then-unreleased fifth Harry Potter novel Harry Potter and the Order of the Phoenix.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kremlin",
+      "start_ms": 1401154,
+      "duration_ms": 12200,
+      "anchor": {
+        "text": "Lamp, please.",
+        "cue_start_ms": 1397154,
+        "near": [
+          {
+            "text": "Very well.",
+            "cue_start_ms": 1385225
+          },
+          {
+            "text": "Vault 687.",
+            "cue_start_ms": 1392398
+          },
+          {
+            "text": "Key, please.",
+            "cue_start_ms": 1407957
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Gringotts has quite a résumé. This hall in Australia House also played the Kremlin in X-Men: First Class and the department store where Wonder Woman gets a London makeover.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Harry Potter And The Philosopher's Stone (Harry Potter And The Sorcerer's Stone) | Film Locations",
+          "url": "https://www.movie-locations.com/movies/h/Harry-Potter-1.php",
+          "quote": "The crazily angled exterior of ‘Gringott’s Bank’ is obviously a set, but the interior is the imposing Exhibition Hall of Australia House, the Strand WC2, with its chandeliers and Australian marble columns.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Harry Potter And The Philosopher's Stone (Harry Potter And The Sorcerer's Stone) | Film Locations",
+          "url": "https://www.movie-locations.com/movies/h/Harry-Potter-1.php",
+          "quote": "The same interior became the 'Kremlin' in Matthew Vaughn’s X-Men: First Class and the 'Selfridge' department store where Diana Prince gets a new outfit in Patty Jenkins's Wonder Woman.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "lewis-leeds",
+      "start_ms": 6830526,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You'll get Gryffindor into trouble again. I'll fight you.",
+        "cue_start_ms": 6830526,
+        "near": [
+          {
+            "text": "Neither should you. You're sneaking out again, aren't you?",
+            "cue_start_ms": 6820683
+          },
+          {
+            "text": "Neville, I'm really sorry about this. Petrificus Totalus.",
+            "cue_start_ms": 6835324
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Matthew Lewis, a fan of the books, got Neville through an open audition at a Leeds hotel, then a screen test for Chris Columbus two months later.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Matthew Lewis (actor)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384885874",
+          "quote": "Lewis, a fan of the series, initially attended an open audition at the Queens Hotel, Leeds, before being contacted two months later to perform a screen test for director Chris Columbus, eventually earning the role of Neville Longbottom.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lions-den",
+      "start_ms": 4552243,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's all right. I felt the same way before my first game.",
+        "cue_start_ms": 4552243,
+        "near": [
+          {
+            "text": "- Scared, Harry? - A little.",
+            "cue_start_ms": 4549532
+          },
+          {
+            "text": "- What happened? - I don't really remember.",
+            "cue_start_ms": 4556122
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Sound editor Eddy Joseph pictured the walk out as a Roman amphitheater: the kids marching, heads held high, into the lion's den.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "EDDY JOSEPH (supervising sound editor): We thought of it as a Roman amphitheater",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "the kids marching in trepidation but head held high, walking into the lion's den",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "malkin-cut",
+      "start_ms": 2447645,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And I'm Malfoy.",
+        "cue_start_ms": 2447645,
+        "near": [
+          {
+            "text": "Harry Potter has come to Hogwarts.",
+            "cue_start_ms": 2439888
+          },
+          {
+            "text": "This is Crabbe and Goyle.",
+            "cue_start_ms": 2444767
+          },
+          {
+            "text": "Think my name's funny, do you? I've no need to ask yours.",
+            "cue_start_ms": 2454569
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In the book, Harry first meets Draco in Madam Malkin's robe shop. The film drops that scene, so they meet here instead.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Harry and Draco's first encounter in Madam Malkin's robe shop and the midnight duel are not in the film.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mirror-writing",
+      "start_ms": 5582507,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Mum?",
+        "cue_start_ms": 5582507,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Read the inscription on the frame backwards and move the spaces. It says “I show not your face but your heart’s desire.”",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Magical objects in Harry Potter",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391131767",
+          "quote": "The Mirror of Erised is a mystical mirror discovered by Harry in an abandoned classroom in Philosopher's Stone. On it is inscribed \"erised stra ehru oyt ube cafru oyt on wohsi\". When mirrored and correctly spaced, this reads \"I show not your face but your heart's desire\".",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-cheerleaders",
+      "start_ms": 4591408,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Today's game, Slytherin versus Gryffindor!",
+        "cue_start_ms": 4591408,
+        "near": [
+          {
+            "text": "Welcome to Hogwarts' first Quidditch game of the season.",
+            "cue_start_ms": 4587820
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rowling had sat through pitches from other directors that merged the first two books or added cheerleaders to Quidditch. She wasn't into it.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "there was always talk about combining the first two books [into one movie], adding cheerleaders to the Quidditch game, and all things she wasn't into",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "Aside from Warner Brothers hiring me, I still had to meet with Jo Rowling.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-electricity",
+      "start_ms": 5307611,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There was no name. It just said, \"Use it well.\"",
+        "cue_start_ms": 5307611,
+        "near": [
+          {
+            "text": "They're really rare. I wonder who gave it to you.",
+            "cue_start_ms": 5302732
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hogwarts couldn't be seen to have electricity, so it's all candlelight. The torches on the walls flare up as someone walks past.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "FilmSound.org: The sound of magic",
+          "url": "https://www.filmsound.org/studiosound/The%20sound%20of%20magic%20Harry%20Potter.htm",
+          "quote": "Hogwarts, for example, could not be seen to have electricity, so everything is lit by candles",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "FilmSound.org: The sound of magic",
+          "url": "https://www.filmsound.org/studiosound/The%20sound%20of%20magic%20Harry%20Potter.htm",
+          "quote": "Prime amongst these are the flambeaus, which activate when someone walks past.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "norbert-rh",
+      "start_ms": 6058517,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hello, Norbert.",
+        "cue_start_ms": 6058517,
+        "near": [
+          {
+            "text": "My brother works with these in Romania.",
+            "cue_start_ms": 6049884
+          },
+          {
+            "text": "Isn't he beautiful? Oh, bless him. Look, he knows his mummy.",
+            "cue_start_ms": 6052970
+          },
+          {
+            "text": "- Norbert? - He's gotta have a name, don't he?",
+            "cue_start_ms": 6060602
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Baby Norbert was animated by Rhythm & Hues.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Rhythm & Hues animated Norbert (Hagrid's baby dragon)",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-the-wicked-witch",
+      "start_ms": 3318544,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome to your first flying lesson.",
+        "cue_start_ms": 3318544,
+        "near": [
+          {
+            "text": "Good afternoon, Amanda. Good afternoon.",
+            "cue_start_ms": 3314456
+          },
+          {
+            "text": "What are you waiting for? Step up to your broomstick.",
+            "cue_start_ms": 3321213
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Columbus's biggest worry was making broom flying not look silly. He didn't want it to resemble the Wicked Witch of the West in The Wizard of Oz.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "The biggest challenge was making these characters look like they were flying a broomstick. That could potentially come off as silly!",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "With all due respect to Margaret Hamilton and the Wicked Witch of the West [from The Wizard of Oz], we didn't want it to look like that.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "odonnell-molly",
+      "start_ms": 1989988,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How to get onto the platform? Not to worry, dear.",
+        "cue_start_ms": 1989988,
+        "near": [
+          {
+            "text": "Excuse me.",
+            "cue_start_ms": 1983314
+          },
+          {
+            "text": "Could you tell me how to?",
+            "cue_start_ms": 1986985
+          },
+          {
+            "text": "It's Ron's first time to Hogwarts as well.",
+            "cue_start_ms": 1993741
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Julie Walters plays Molly Weasley. Rosie O'Donnell met Columbus and offered to play Molly for free, but was turned away under the British-only rule.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Rosie O'Donnell met with Columbus to express her interest in playing the role of Molly and offered the role for \"free\", but was, like Williams and Aiken, turned away over the British actors only rule.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "offcamera-voldemort",
+      "start_ms": 7862250,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Don't be a fool.",
+        "cue_start_ms": 7862250,
+        "near": [
+          {
+            "text": "Why suffer an horrific death...",
+            "cue_start_ms": 7865503
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "With nothing real to react to, the kids needed help, so Columbus acted out the unseen parts himself off camera, including the face under Quirrell's turban.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "director Chris Columbus spoke to Variety",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "I was off-camera pretending to be those characters",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "whether it was Voldemort on the back of [Professor] Quirrell's head or the Basilisk in the second film",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "olton-hall",
+      "start_ms": 2096383,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Anything off the trolley, dears? - No, thanks. I'm all set.",
+        "cue_start_ms": 2096383,
+        "near": [
+          {
+            "text": "- The what? - The scar?",
+            "cue_start_ms": 2085664
+          },
+          {
+            "text": "We'll take the lot.",
+            "cue_start_ms": 2105600
+          },
+          {
+            "text": "- Bertie Bott's Every Flavor Beans? - They mean every flavor.",
+            "cue_start_ms": 2118613
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Hogwarts Express is the locomotive Olton Hall. Taw Valley, repainted to promote the books, was rejected by Columbus as looking too modern.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "was GWR 4900 Class 5972 Olton Hall, but it was originally not the first locomotive to be selected as the Hogwarts Express.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "the Southern Railway locomotive 34027 Taw Valley was repainted and renamed temporarily, but was rejected by director Chris Columbus as looking 'too modern' for the film.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oscar-noms",
+      "start_ms": 8304893,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Third place, Hufflepuff with 352 points.",
+        "cue_start_ms": 8304893,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Oscar voters nominated the film three times: for its art direction, its costumes, and John Williams's score.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391210469",
+          "quote": "Philosopher's Stone received three Academy Award nominations: Best Art Direction, Best Costume Design, and Best Original Score for John Williams.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "peeves-cut",
+      "start_ms": 2845370,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's the Bloody Baron!",
+        "cue_start_ms": 2845370,
+        "near": [
+          {
+            "text": "Hello! How are you?",
+            "cue_start_ms": 2829312
+          },
+          {
+            "text": "Welcome to Gryffindor.",
+            "cue_start_ms": 2831898
+          },
+          {
+            "text": "Hello, Sir Nicholas. Have a nice summer?",
+            "cue_start_ms": 2852503
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "One ghost is missing: Peeves the poltergeist. Rik Mayall was cast and filmed scenes, but they were cut and never released.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Several minor characters were removed from the film version, most prominently Peeves the poltergeist. Rik Mayall was cast, but his scenes were cut and never released.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "penshurst-doors",
+      "start_ms": 3720647,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- It's locked! - We're done for!",
+        "cue_start_ms": 3720647,
+        "near": [
+          {
+            "text": "Move over!",
+            "cue_start_ms": 3722900
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Sound effects editor Martin Cantwell went to Penshurst Castle in Kent to record sounds for the film, creaking doors among them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "FilmSound.org: The sound of magic",
+          "url": "https://www.filmsound.org/studiosound/The%20sound%20of%20magic%20Harry%20Potter.htm",
+          "quote": "Cantwell also went to Penshurst Castle in Kent to record, among other things, creaking doors.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "FilmSound.org: The sound of magic",
+          "url": "https://www.filmsound.org/studiosound/The%20sound%20of%20magic%20Harry%20Potter.htm",
+          "quote": "Joseph and sound effects editor Martin Cantwell spent a lot of time",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phillips-hat",
+      "start_ms": 2605843,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Okay. Gryffindor!",
+        "cue_start_ms": 2605843,
+        "near": [
+          {
+            "text": "Oh, no. Okay, relax.",
+            "cue_start_ms": 2589911
+          },
+          {
+            "text": "Mental, that one, I'm telling you.",
+            "cue_start_ms": 2592914
+          },
+          {
+            "text": "Right, then. Right.",
+            "cue_start_ms": 2601756
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Sorting Hat's voice is Leslie Phillips.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "and Leslie Phillips voices the Sorting Hat",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pitch-towers",
+      "start_ms": 3842935,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There are three kinds of balls. This one's called the Quaffle.",
+        "cue_start_ms": 3842935,
+        "near": [
+          {
+            "text": "Quidditch is easy to understand. Each team has seven players.",
+            "cue_start_ms": 3827710
+          },
+          {
+            "text": "Three Chasers, two Beaters, one Keeper and a Seeker. That's you.",
+            "cue_start_ms": 3832133
+          },
+          {
+            "text": "The Chasers handle the Quaffle and try to put it through one of those hoops.",
+            "cue_start_ms": 3847273
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The book's Quidditch stadium became an open field ringed by spectator towers for the film.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "The Quidditch pitch is altered from a traditional stadium to an open field circled by spectator towers.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "privet-bracknell",
+      "start_ms": 287062,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Here he comes, the birthday boy. - Happy birthday, son.",
+        "cue_start_ms": 287062,
+        "near": [
+          {
+            "text": "Wake up, cousin! We're going to the zoo!",
+            "cue_start_ms": 272505
+          },
+          {
+            "text": "Cook breakfast. And try not to burn anything.",
+            "cue_start_ms": 294194
+          },
+          {
+            "text": "- Yes, Aunt Petunia. - I want everything to be perfect...",
+            "cue_start_ms": 297572
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Privet Drive is Picket Post Close in Bracknell, Berkshire. The street shoot ran two days instead of one, so residents were paid more. Later films used a cheaper studio set.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Filming for Privet Drive took place on Picket Post Close in Bracknell, Berkshire. Filming in the street took two days instead of the planned single day, so payments to the street's residents were correspondingly increased.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "For all the subsequent film's scenes set in Privet Drive, filming took place on a constructed set in Leavesden Film Studios, which proved to be cheaper than filming on location.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "quidditch-effects",
+      "start_ms": 4850955,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's Snape. He's jinxing the broom!",
+        "cue_start_ms": 4850955,
+        "near": [
+          {
+            "text": "What's going on with Harry's broomstick?",
+            "cue_start_ms": 4838776
+          },
+          {
+            "text": "- Jinxing the broom? What do we do? - Leave it to me.",
+            "cue_start_ms": 4853374
+          },
+          {
+            "text": "Come on, Hermione!",
+            "cue_start_ms": 4879524
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The film has nearly 600 effects shots from several companies. This Quidditch match was Sony Pictures Imageworks' work.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "The film features nearly 600 special effects shots, involving numerous companies.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Sony Pictures Imageworks produced the Quidditch scenes",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "quidditch-robes",
+      "start_ms": 4629070,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...as Madam Hooch steps onto the field to begin the game!",
+        "cue_start_ms": 4629070,
+        "near": [
+          {
+            "text": "Today's game, Slytherin versus Gryffindor!",
+            "cue_start_ms": 4591408
+          },
+          {
+            "text": "The players take their positions...",
+            "cue_start_ms": 4626401
+          },
+          {
+            "text": "Now, I want a nice, clean game...",
+            "cue_start_ms": 4633074
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Costume designer Judianna Makovsky found the robes on the American book cover \"a mess\", so she put the players in preppy sweaters, 19th-century fencing breeches and arm guards.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "She re-designed the Quidditch robes, having initially planned to use those shown on the cover of the American book, but deemed them \"a mess\". Instead, she dressed the Quidditch players in \"preppie sweaters, 19th-century fencing breeches and arm guards\".",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "radcliffe-copperfield",
+      "start_ms": 251694,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Up. Get up!",
+        "cue_start_ms": 251694,
+        "near": [
+          {
+            "text": "Good luck...",
+            "cue_start_ms": 229380
+          },
+          {
+            "text": "...Harry Potter.",
+            "cue_start_ms": 231633
+          },
+          {
+            "text": "Wake up, cousin! We're going to the zoo!",
+            "cue_start_ms": 272505
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Columbus wanted Daniel Radcliffe after seeing him in the BBC's David Copperfield, but was told his protective parents wouldn't let him take the part.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Columbus had wanted Radcliffe for the role since he saw him in the BBC's production of David Copperfield before the open casting sessions had taken place but had been told by casting director Susan Figgis that Radcliffe's protective parents would not allow their son to take part",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-candles",
+      "start_ms": 2533230,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now, before we begin...",
+        "cue_start_ms": 2533230,
+        "near": [
+          {
+            "text": "Will you wait along here, please?",
+            "cue_start_ms": 2528976
+          },
+          {
+            "text": "...Professor Dumbledore would like to say a few words.",
+            "cue_start_ms": 2536233
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The floating candles began as 400 real ones with live flames, hung over the tables on very fine tungsten wire so they could bob up and down.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo News Canada (Evening Standard): Harry Potter special effects wizard John Richardson reveals secrets from making first movie",
+          "url": "https://ca.news.yahoo.com/harry-potter-special-effects-wizard-165129816.html",
+          "quote": "We ended up hanging 400 floating candles with real flames burning.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo News Canada (Evening Standard): Harry Potter special effects wizard John Richardson reveals secrets from making first movie",
+          "url": "https://ca.news.yahoo.com/harry-potter-special-effects-wizard-165129816.html",
+          "quote": "We had to make the wires as thin as possible so they wouldn't photographed so we used a very fine tungsten wire",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-chess",
+      "start_ms": 7266287,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's a chessboard.",
+        "cue_start_ms": 7266287,
+        "near": []
+      },
+      "lang": "en",
+      "text": "The giant chess set was built for real, and even the explosions were practical, so the kids had something tangible to play against.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "In the chess match, they really were able to relate because we built everything. There are a few CG moments in the film, but even the explosions were real.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "We're on a real set with tangible, life-sized chess pieces.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "record-opening",
+      "start_ms": 8705000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Not really.",
+        "cue_start_ms": 8603103,
+        "near": [
+          {
+            "text": "I'm not going home.",
+            "cue_start_ms": 8600809
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The film opened to a then-record $90.3 million weekend. Filming on Chamber of Secrets had started the Monday after it opened.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "TheWrap: 'Harry Potter' Director Chris Columbus on 'Sorcerer's Stone' 20 Years Later",
+          "url": "https://thewrap.com/harry-potter-sorcerers-stone-interview-chris-columbus",
+          "quote": "the film grossed a then-record-breaking $90.3 million on its opening weekend",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap: 'Harry Potter' Director Chris Columbus on 'Sorcerer's Stone' 20 Years Later",
+          "url": "https://thewrap.com/harry-potter-sorcerers-stone-interview-chris-columbus",
+          "quote": "“Chamber of Secrets,” which started filming the Monday after “Sorcerer’s Stone” was released",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "reptile-house",
+      "start_ms": 397421,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's just, I've never talked to a snake before.",
+        "cue_start_ms": 397421,
+        "near": [
+          {
+            "text": "...watching people press their ugly faces in on you.",
+            "cue_start_ms": 385700
+          },
+          {
+            "text": "Can you hear me?",
+            "cue_start_ms": 392249
+          },
+          {
+            "text": "Do you?",
+            "cue_start_ms": 401925
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The snake scene was shot in the Reptile House at London Zoo.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "London Zoo's Reptile House was used as the location for the scene in which Harry accidentally sets a snake on Dudley",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rickman-book-seven",
+      "start_ms": 3095658,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...the subtle science and exact art that is potion-making.",
+        "cue_start_ms": 3095658,
+        "near": [
+          {
+            "text": "As such, I don't expect many of you to appreciate...",
+            "cue_start_ms": 3091779
+          },
+          {
+            "text": "However, for those select few...",
+            "cue_start_ms": 3099578
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rowling privately told Rickman where Snape was headed. When Columbus asked about odd choices on set, Rickman said, \"You'll know after you read book seven.\"",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TheWrap: 'Harry Potter' Director Chris Columbus on 'Sorcerer's Stone' 20 Years Later",
+          "url": "https://thewrap.com/harry-potter-sorcerers-stone-interview-chris-columbus",
+          "quote": "Rowling shared another key piece of info early on, but not with Columbus. The author told Alan Rickman where the character of Snape was going",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap: 'Harry Potter' Director Chris Columbus on 'Sorcerer's Stone' 20 Years Later",
+          "url": "https://thewrap.com/harry-potter-sorcerers-stone-interview-chris-columbus",
+          "quote": "He goes, “You’ll know after you read book seven.”",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "roth-snape",
+      "start_ms": 2813755,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Professor Snape, head of Slytherin house.",
+        "cue_start_ms": 2813755,
+        "near": [
+          {
+            "text": "Bit of a nasty shock for him when he found out.",
+            "cue_start_ms": 2805122
+          },
+          {
+            "text": "Percy, who's that teacher talking to Professor Quirrell?",
+            "cue_start_ms": 2809626
+          },
+          {
+            "text": "- What's he teach? - Potions.",
+            "cue_start_ms": 2817092
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Tim Roth was the original choice for Snape but turned it down for Planet of the Apes. Alan Rickman was confirmed in August 2000.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Tim Roth was the original choice for Snape, but he turned it down for Planet of the Apes (2001).",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "By August 2000, Alan Rickman and Richard Harris were in final talks to play Severus Snape and Albus Dumbledore, respectively, and were confirmed later that month.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rowling-lily",
+      "start_ms": 5644527,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on! Come! Come look, it's my parents!",
+        "cue_start_ms": 5644527,
+        "near": [
+          {
+            "text": "Ron, come on, get out of bed!",
+            "cue_start_ms": 5631138
+          },
+          {
+            "text": "- Why? - There's something you've got to see!",
+            "cue_start_ms": 5634224
+          },
+          {
+            "text": "Harry, do you think this mirror shows the future?",
+            "cue_start_ms": 5673430
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rowling herself was considered to play Harry's mother, Lily. She turned it down, and Geraldine Somerville got the part.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Rowling herself was considered for Lily Evans; Harry's mother, but she turned down the role so Geraldine Somerville was cast.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rulebook",
+      "start_ms": 4650631,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Seeker who catches the Snitch ends the game.",
+        "cue_start_ms": 4650631,
+        "near": [
+          {
+            "text": "Remember, the Snitch is worth 150 points.",
+            "cue_start_ms": 4647712
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Audiences had to grasp the rules right away, so Rowling wrote the filmmakers a rulebook explaining every detail of the game.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: Chris Columbus Says He Struggled Shooting These Harry Potter Scenes",
+          "url": "https://www.slashfilm.com/721776/chris-columbus-says-he-struggled-shooting-these-harry-potter-scenes",
+          "quote": "And the audience had to understand the rules immediately. So Jo Rowling basically did a rulebook for us, a Quidditch rulebook, explaining every detail of the game.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "school-hours",
+      "start_ms": 3159930,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What would I get if I added root of asphodel to an infusion of wormwood?",
+        "cue_start_ms": 3159930,
+        "near": [
+          {
+            "text": "Mr. Potter.",
+            "cue_start_ms": 3150128
+          },
+          {
+            "text": "Our new celebrity.",
+            "cue_start_ms": 3153924
+          },
+          {
+            "text": "You don't know? Let's try again.",
+            "cue_start_ms": 3168980
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The young cast filmed for four hours, then did three hours of schoolwork. The UK even loosened its child labour rules to make that schedule work.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "The children filmed for four hours and then did three hours of schoolwork.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "as well as changing the UK's child labour laws (adding a small number of working hours per week and making the timing of on-set classes more flexible)",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shot-twice",
+      "start_ms": 5854066,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I had you looking in the wrong section. How could I be so stupid?",
+        "cue_start_ms": 5854066,
+        "near": [
+          {
+            "text": "I checked this out weeks ago for a bit of light reading.",
+            "cue_start_ms": 5859989
+          },
+          {
+            "text": "This is light?",
+            "cue_start_ms": 5863284
+          },
+          {
+            "text": "The what?",
+            "cue_start_ms": 5876755
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Because the US title differs, every scene naming the stone was shot twice: once with the actors saying \"Philosopher's\" and once with \"Sorcerer's\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Because the American title was different, all scenes that mention the philosopher's stone by name had to be shot twice, once with the actors saying \"philosopher's\" and once with \"sorcerer's\".",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "smith-coltrane-wanted",
+      "start_ms": 82277,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I should've known that you would be here, Professor McGonagall.",
+        "cue_start_ms": 82277,
+        "near": [
+          {
+            "text": "Good evening, Professor Dumbledore.",
+            "cue_start_ms": 98501
+          },
+          {
+            "text": "Are the rumors true, Albus?",
+            "cue_start_ms": 104173
+          },
+          {
+            "text": "I'm afraid so, professor. The good and the bad.",
+            "cue_start_ms": 107427
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Maggie Smith and Robbie Coltrane were the two actors Rowling wanted most. Steven Spielberg had also suggested both, plus Richard Harris, while he was developing the film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Smith was one of the two actors Rowling wanted most, along with Coltrane as Hagrid.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "While developing the film, Spielberg suggested Harris, Maggie Smith and Robbie Coltrane to be cast.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "snape-words",
+      "start_ms": 4895164,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Lacarnum Inflamarae.",
+        "cue_start_ms": 4895164,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Snape's muttering wasn't made up on set. Columbus says Jo was very specific about the words he mouths, and wrote them for him.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "Jo was very specific about those words [Snape was mouthing]. She wrote those for him",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "snitch-cheat",
+      "start_ms": 4984501,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He's got the Snitch!",
+        "cue_start_ms": 4984501,
+        "near": [
+          {
+            "text": "Looks like he's gonna be sick.",
+            "cue_start_ms": 4981082
+          },
+          {
+            "text": "Harry Potter receives 150 points for catching the Snitch!",
+            "cue_start_ms": 4986170
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "You never actually see the Snitch go into Harry's mouth. Sound editor Eddy Joseph admits it was \"a little bit of a cheat\".",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "We never actually see the Snitch go into his mouth.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "So it was a little bit of a cheat.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "EDDY JOSEPH (supervising sound editor)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "snitch-hummingbird",
+      "start_ms": 3931522,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Just wait. It's wicked fast and damn near impossible to see.",
+        "cue_start_ms": 3931522,
+        "near": [
+          {
+            "text": "- I like this ball. - You like it now.",
+            "cue_start_ms": 3928310
+          },
+          {
+            "text": "What do I do with it?",
+            "cue_start_ms": 3935734
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Each ball got its own sound. The Snitch hums like a beautiful hummingbird, while the Quaffle is a ball within a ball you barely hear.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "When it came to the Golden Snitch, that was very much [meant to be] like a beautiful hummingbird.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "The Quaffle, we felt, was like a ball within a ball — there was movement in it, but you barely heard it",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spielberg-animated",
+      "start_ms": 212114,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There, there, Hagrid. It's not really goodbye, after all.",
+        "cue_start_ms": 212114,
+        "near": [
+          {
+            "text": "He's far better off growing up away from all of that.",
+            "cue_start_ms": 190591
+          },
+          {
+            "text": "Until he's ready.",
+            "cue_start_ms": 197349
+          },
+          {
+            "text": "Good luck...",
+            "cue_start_ms": 229380
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Spielberg was first in talks to direct. He reportedly wanted an animated DreamWorks film mixing in later books, with Haley Joel Osment voicing Harry.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Spielberg reportedly wanted the adaptation to be an animated film produced by DreamWorks Animation that incorporated elements from subsequent books as well, with American actor Haley Joel Osment to provide Harry Potter's voice.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stop-smiling",
+      "start_ms": 3213482,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Turn it to rum. Actually managed a weak tea yesterday, before...",
+        "cue_start_ms": 3213482,
+        "near": [
+          {
+            "text": "Eye of rabbit...",
+            "cue_start_ms": 3208686
+          },
+          {
+            "text": "What's Seamus trying to do to the water?",
+            "cue_start_ms": 3210562
+          },
+          {
+            "text": "Mail's here.",
+            "cue_start_ms": 3224911
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Columbus shot with multiple cameras and cut often because he struggled to get the young cast to stop smiling into the camera.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Columbus said the film had a lot of cuts and was filmed with multiple cameras because he had trouble getting the young cast to \"stop smiling\" into the camera.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "strike-adr",
+      "start_ms": 8785000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Not really.",
+        "cue_start_ms": 8603103,
+        "near": [
+          {
+            "text": "I'm not going home.",
+            "cue_start_ms": 8600809
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "With a Screen Actors Guild strike looming, every line of re-recorded dialogue was done by the end of June, soon after it was shot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "FilmSound.org: The sound of magic",
+          "url": "https://www.filmsound.org/studiosound/The%20sound%20of%20magic%20Harry%20Potter.htm",
+          "quote": "A strike by members of the Screen Actors Guild was in the offing this summer, so all ADR was recorded by the end of June, pretty much as soon as the dialogue had been shot on location.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "susan-bones",
+      "start_ms": 2631868,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Susan Bones.",
+        "cue_start_ms": 2631868,
+        "near": [
+          {
+            "text": "Every wizard who went bad was in Slytherin.",
+            "cue_start_ms": 2628740
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Susan Bones is played by Columbus's own daughter. She spent 60 or 70 days on set but never says a word, because Columbus kept speaking roles British.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "The A.V. Club: Chris Columbus on how he convinced Alan Rickman to enter the Potterverse",
+          "url": "https://www.avclub.com/chris-columbus-on-how-he-convinced-alan-rickman-to-ente-1848035986",
+          "quote": "Chris Columbus: My daughter had pestered me to read the books",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "The A.V. Club: Chris Columbus on how he convinced Alan Rickman to enter the Potterverse",
+          "url": "https://www.avclub.com/chris-columbus-on-how-he-convinced-alan-rickman-to-ente-1848035986",
+          "quote": "I mean, my own daughter is in the movie. She plays Susan Bones.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "The A.V. Club: Chris Columbus on how he convinced Alan Rickman to enter the Potterverse",
+          "url": "https://www.avclub.com/chris-columbus-on-how-he-convinced-alan-rickman-to-ente-1848035986",
+          "quote": "She’s in 60 or 70 days of the first movie and the same in the second movie. She didn’t utter a word because she’s not British",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tears-cut",
+      "start_ms": 8625000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Not really.",
+        "cue_start_ms": 8603103,
+        "near": [
+          {
+            "text": "I'm not going home.",
+            "cue_start_ms": 8600809
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Harry's last line is Columbus's favourite moment. When he called cut, he and producer David Heyman both had tears in their eyes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "My favorite moment in the film was something we shot at end at the train station.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Variety): 'Harry Potter' Turns 20: Director Chris Columbus on Working With Young Daniel Radcliffe",
+          "url": "https://www.yahoo.com/entertainment/harry-potter-turns-20-director-150554043.html",
+          "quote": "I remember looking over at [producer] David Heyman, we're standing next to each other, and I yelled, \"cut.\" David and I both had tears in our eyes.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thewlis-quirrell",
+      "start_ms": 1184944,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Professor Quirrell will be your Defense Against the Dark Arts teacher.",
+        "cue_start_ms": 1184944,
+        "near": [
+          {
+            "text": "Harry Potter. Can't tell you how pleased I am to meet you.",
+            "cue_start_ms": 1176728
+          },
+          {
+            "text": "Hello, professor. I didn't see you.",
+            "cue_start_ms": 1182192
+          },
+          {
+            "text": "Oh, nice to meet you.",
+            "cue_start_ms": 1190158
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "David Thewlis auditioned for Quirrell. He joined the series later as Remus Lupin in Prisoner of Azkaban.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "David Thewlis auditioned for Quirinus Quirrell; he would later be cast as Remus Lupin in Harry Potter and the Prisoner of Azkaban (2004).",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thirty-others",
+      "start_ms": 502233,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The glass was there and then it was gone, like magic.",
+        "cue_start_ms": 502233,
+        "near": [
+          {
+            "text": "- What happened? - I swear, I don't know!",
+            "cue_start_ms": 499104
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "When Columbus told his agent he wanted to direct, she warned him that 30 other people did too. So he asked to be the very last director interviewed.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The A.V. Club: Chris Columbus on how he convinced Alan Rickman to enter the Potterverse",
+          "url": "https://www.avclub.com/chris-columbus-on-how-he-convinced-alan-rickman-to-ente-1848035986",
+          "quote": "Chris Columbus: My daughter had pestered me to read the books",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "The A.V. Club: Chris Columbus on how he convinced Alan Rickman to enter the Potterverse",
+          "url": "https://www.avclub.com/chris-columbus-on-how-he-convinced-alan-rickman-to-ente-1848035986",
+          "quote": "She said. “You and 30 other people.”",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "The A.V. Club: Chris Columbus on how he convinced Alan Rickman to enter the Potterverse",
+          "url": "https://www.avclub.com/chris-columbus-on-how-he-convinced-alan-rickman-to-ente-1848035986",
+          "quote": "after all the other directors have been interviewed, I want to be the last guy in the room.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "three-stages",
+      "start_ms": 4786683,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Take that side!",
+        "cue_start_ms": 4786683,
+        "near": []
+      },
+      "lang": "en",
+      "text": "At the peak, Columbus had three motion-control stages going at once for this sequence, hopping between them and the main stage. \"It was madness to see.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "COLUMBUS: At its height of intensity, we had three Quidditch stages going. I would hop back and forth. It was motion control",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Entertainment (Entertainment Weekly): The complete oral history of the first Harry Potter Quidditch match",
+          "url": "https://www.yahoo.com/entertainment/complete-oral-history-first-harry-182338779.html",
+          "quote": "the three Quidditch stages that the crew had shot. It was madness to see.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "troll-schmidt",
+      "start_ms": 4193613,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's going into the girls' bathroom.",
+        "cue_start_ms": 4193613,
+        "near": [
+          {
+            "text": "- What? - Hermione! She doesn't know.",
+            "cue_start_ms": 4170382
+          },
+          {
+            "text": "I think the troll's left the dungeon.",
+            "cue_start_ms": 4186481
+          },
+          {
+            "text": "Hermione, move!",
+            "cue_start_ms": 4226812
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Sony Pictures Imageworks made the mountain troll, with actor Michael Q. Schmidt as the reference for its body.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Sony Pictures Imageworks produced the Quidditch scenes, as well as the effects for the mountain troll, with actor Michael Q. Schmidt serving as reference for the troll's body.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "trophy-room",
+      "start_ms": 3647116,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You never told me your father was a Seeker too.",
+        "cue_start_ms": 3647116,
+        "near": [
+          {
+            "text": "I've never played. What if I make a fool of myself?",
+            "cue_start_ms": 3630142
+          },
+          {
+            "text": "You won't make a fool of yourself. It's in your blood.",
+            "cue_start_ms": 3633770
+          },
+          {
+            "text": "I didn't know.",
+            "cue_start_ms": 3651788
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Hogwarts trophy room was filmed at Christ Church, Oxford.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "while Christ Church, Oxford, was the location for the Hogwarts trophy room",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "watson-audition",
+      "start_ms": 2244196,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm Hermione Granger. And you are?",
+        "cue_start_ms": 2244196,
+        "near": [
+          {
+            "text": "That's better, isn't it?",
+            "cue_start_ms": 2236271
+          },
+          {
+            "text": "Holy cricket, you're Harry Potter!",
+            "cue_start_ms": 2240066
+          },
+          {
+            "text": "- I'm Ron Weasley. - Pleasure.",
+            "cue_start_ms": 2248492
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Emma Watson's Oxford theatre teacher passed her name to the casting team. She went through more than five interviews before landing Hermione.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "Watson's Oxford theatre teacher passed her name on to the casting agents and she had to do over five interviews before she got the part.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "watson-millie",
+      "start_ms": 7047906,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I remember reading something in Herbology.",
+        "cue_start_ms": 7047906,
+        "near": [
+          {
+            "text": "- We've gotta do something. - What?",
+            "cue_start_ms": 7045154
+          },
+          {
+            "text": "Devil's Snare, Devil's Snare. It's deadly fun...",
+            "cue_start_ms": 7051702
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Emma Watson's pet hamster, Millie, died while she was making this film. When she was named British Artist of the Year, she dedicated the prize to Millie.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Emma Watson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390274027",
+          "quote": "Watson was awarded British Artist of the Year, and she dedicated the prize to Millie, her pet hamster who died as Watson was filming Harry Potter and the Philosopher's Stone.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "williams-hagrid",
+      "start_ms": 144547,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Professor Dumbledore, sir. Professor McGonagall.",
+        "cue_start_ms": 144547,
+        "near": [
+          {
+            "text": "Is it wise to trust Hagrid with something so important?",
+            "cue_start_ms": 116352
+          },
+          {
+            "text": "Professor, I would trust Hagrid with my life.",
+            "cue_start_ms": 120772
+          },
+          {
+            "text": "- No problems, I trust, Hagrid? - No, sir.",
+            "cue_start_ms": 148885
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Robin Williams was interested in playing Hagrid, according to casting director Susie Figgis, but was turned away under the British and Irish actors only rule.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303165",
+          "quote": "According to Figgis, Robin Williams was interested in playing the role of Hagrid, but was turned down for the role because of the \"strictly British and Irish actors only\" rule which Columbus was determined to maintain.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wrong-terminus",
+      "start_ms": 1930929,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Can you tell me where I might find platform 93/4?",
+        "cue_start_ms": 1930929,
+        "near": [
+          {
+            "text": "Excuse me. Excuse me.",
+            "cue_start_ms": 1926173
+          },
+          {
+            "text": "Think you're being funny, do you?",
+            "cue_start_ms": 1934933
+          },
+          {
+            "text": "It's the same every year, packed with Muggles.",
+            "cue_start_ms": 1937685
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rowling discovered after publication why her barrier was so hard to find at King’s Cross. She’d been picturing Euston station.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Places in Harry Potter",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389459952",
+          "quote": "The Hogwarts Express train departs from the fictional platform 9¾ at King's Cross railway station in central London. The platform is accessed by magically walking through a solid barrier between platforms 9 and 10. After the Harry Potter novels were published, Rowling found that she had confused the layout of King's Cross with that of Euston station.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

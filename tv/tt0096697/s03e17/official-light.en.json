@@ -1,0 +1,93 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: Homer at the Bat",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 17
+  },
+  "reference": {
+    "runtime_ms": 1367345,
+    "release": "Simpsons 3x17 Homer_At_The_Bat"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "casey",
+      "start_ms": 64177,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Hey, Homer, slow down.",
+        "cue_start_ms": 64177,
+        "near": [
+          {
+            "text": "Mmm, doughnuts.",
+            "cue_start_ms": 57404
+          },
+          {
+            "text": "You're going to choke or something.",
+            "cue_start_ms": 65779
+          },
+          {
+            "text": "Don't tell me how to eat doughnuts.",
+            "cue_start_ms": 67514
+          }
+        ]
+      },
+      "text": "Homer owes his spot in the title to Ernest Thayer. The poem “Casey at the Bat” dates to 1888.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "The title is a reference to Ernest Thayer's 1888 baseball poem \"Casey at the Bat\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bench",
+      "start_ms": 811833,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "Smithers, there's no way I can lose this bet...",
+        "cue_start_ms": 811833,
+        "near": [
+          {
+            "text": "Didn't mean to get your hopes up.",
+            "cue_start_ms": 797871
+          },
+          {
+            "text": "unless, of course, my nine all-stars...",
+            "cue_start_ms": 814836
+          },
+          {
+            "text": "fall victim to nine separate misfortunes...",
+            "cue_start_ms": 817505
+          }
+        ]
+      },
+      "text": "Burns missed out on a few stars. The show tried to recruit Nolan Ryan and Rickey Henderson too.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "In several cases, the writers were unable to get the player who was their first choice. Nolan Ryan, Rickey Henderson, Ryne Sandberg, and Carlton Fisk were among the players who turned down the chance to guest star.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

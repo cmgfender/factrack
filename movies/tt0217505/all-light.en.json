@@ -1,0 +1,401 @@
+{
+  "format": "factrack/0.2",
+  "title": "Gangs of New York",
+  "ids": {
+    "imdb": "tt0217505"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10020000,
+    "release": "Gangs.of.New.York.2002.REMASTERED.1080p.BluRay"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "shoemaker-return",
+      "start_ms": 399128,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Is this it, Priest? The pope's new army?",
+        "cue_start_ms": 399128,
+        "near": [
+          {
+            "text": "A few crusty bitches and a handful of ragtags?",
+            "cue_start_ms": 402131
+          }
+        ]
+      },
+      "text": "Bill marked Day-Lewis's comeback. He'd quit acting three years earlier and gone to Italy as an apprentice shoemaker before Scorsese brought him back.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Daniel Day-Lewis",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390051176",
+          "quote": "He retired from acting twice, from 1997 to 2000, when he took up a new profession as an apprentice shoe-maker in Italy",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Daniel Day-Lewis",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390051176",
+          "quote": "After a three-year absence from acting on screen, Day-Lewis returned to film by reuniting with Martin Scorsese for Gangs of New York (2002).",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mile-of-sets",
+      "start_ms": 1250438,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "When I close my hand, it becomes a fist.",
+        "cue_start_ms": 1250438,
+        "near": [
+          {
+            "text": "Each of the Five Points is a finger.",
+            "cue_start_ms": 1247351
+          },
+          {
+            "text": "And any time that I wish, I can turn it against you.",
+            "cue_start_ms": 1254942
+          }
+        ]
+      },
+      "text": "None of this is New York. Dante Ferretti built over a mile of the old city at Cinecittà in Rome, including a thirty-building stretch of Broadway and a replica Tammany Hall.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Gangs of New York",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+          "quote": "Production designer Dante Ferretti recreated over a mile of mid-nineteenth century New York buildings, consisting of a five-block area of Lower Manhattan, including the Five Points slum",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Gangs of New York",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+          "quote": "a thirty-building stretch of lower Broadway, a patrician mansion, and replicas of Tammany Hall",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Gangs of New York",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+          "quote": "All sets were built completely on the exterior stages of Cinecittà Studios in Rome.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chinese-anachronism",
+      "start_ms": 2011574,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "at Sparrow's Chinese Pagoda in Mott Street.",
+        "cue_start_ms": 2011574,
+        "near": [
+          {
+            "text": "Every year the Natives celebrated the killing of my father all over again...",
+            "cue_start_ms": 2005818
+          },
+          {
+            "text": "The Chinks hated the Natives worse than we did.",
+            "cue_start_ms": 2016829
+          }
+        ]
+      },
+      "text": "Too early: big Chinese migration to New York didn't start until 1869, and the Chinese theater on Pell Street wasn't finished until the 1890s.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia: Gangs of New York",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+          "quote": "significant Chinese migration to New York City did not begin until 1869",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Gangs of New York",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+          "quote": "The Chinese theater on Pell St. was not finished until the 1890s.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "western-in-space",
+      "start_ms": 2734630,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The beggars and newsboys and quick thieves here in Paradise.",
+        "cue_start_ms": 2734630,
+        "near": [
+          {
+            "text": "Now everything you see belongs to me, to one degree or another.",
+            "cue_start_ms": 2731043
+          },
+          {
+            "text": "The sailor dives and gin mills and blind tigers on the waterfront.",
+            "cue_start_ms": 2737883
+          }
+        ]
+      },
+      "text": "Scorsese found Herbert Asbury's 1928 book in 1970 and pitched it to Jay Cocks: \"Think of it like a western in outer space\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Gangs of New York",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+          "quote": "In 1970, Scorsese came across Herbert Asbury's book The Gangs of New York: An Informal History of the Underworld (1928)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Gangs of New York",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+          "quote": "\"Think of it like a western in outer space\", Scorsese had told him.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tweed-ring-300m",
+      "start_ms": 3558371,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Some even go so far as to accuse Tammany...",
+        "cue_start_ms": 3558371,
+        "near": [
+          {
+            "text": "coming in here to harass me about crime in the Points.",
+            "cue_start_ms": 3554700
+          },
+          {
+            "text": "of connivance in this so-called rampant criminality.",
+            "cue_start_ms": 3560998
+          }
+        ]
+      },
+      "text": "They had reason to accuse Tammany. Tweed's ring embezzled up to $300 million, much of it through a courthouse that took years to build.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Tweed Courthouse",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385652783",
+          "quote": "was assisted by a ring of political allies, who as a whole embezzled up to $300 million",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Tweed Courthouse",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385652783",
+          "quote": "The chief portion of this theft came from the extremely slow pace of construction on the new courthouse.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lundys-lane",
+      "start_ms": 4412475,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Murdered by the British with all his men on the 25th of July, anno Domini 1814.",
+        "cue_start_ms": 4412475,
+        "near": [
+          {
+            "text": "My father gave his life making this country what it is.",
+            "cue_start_ms": 4408346
+          },
+          {
+            "text": "You think I'm gonna help you befoul his legacy...",
+            "cue_start_ms": 4417897
+          }
+        ]
+      },
+      "text": "Bill has the date right: Lundy's Lane was fought on 25 July 1814. His story makes him six years older than the real Poole.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Battle of Lundy's Lane",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388393574",
+          "quote": "was fought on 25 July 1814",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: William Poole",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389881098",
+          "quote": "claimed his father was killed by the British at the Battle of Lundy's Lane",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: William Poole",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389881098",
+          "quote": "making him born in 1815 – six years earlier than Poole",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pneumonia-coat",
+      "start_ms": 5230209,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The spectacle of fearsome acts.",
+        "cue_start_ms": 5230209,
+        "near": [
+          {
+            "text": "Somebody steals from me, I cut off his hands.",
+            "cue_start_ms": 5234213
+          }
+        ]
+      },
+      "text": "During filming Day-Lewis got pneumonia and at first refused a warmer coat or treatment because neither fit the period. He was eventually talked into seeing a doctor.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Daniel Day-Lewis",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390051176",
+          "quote": "At one point during filming, having been diagnosed with pneumonia, he refused to wear a warmer coat, or to take treatment, because it was not in keeping with the period. He was eventually persuaded to seek medical treatment.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "circus-knives",
+      "start_ms": 5986365,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- The Morning Glory! - The Wheel of Death!",
+        "cue_start_ms": 5986365,
+        "near": [
+          {
+            "text": "- The Spider's Kiss! - The River of Blood!",
+            "cue_start_ms": 5983028
+          },
+          {
+            "text": "- William Tell! - The Butterfly!",
+            "cue_start_ms": 5990161
+          }
+        ]
+      },
+      "text": "Day-Lewis really learned to throw knives for this act: he hired circus performers to teach him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Daniel Day-Lewis",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390051176",
+          "quote": "To help him get into character, he hired circus performers to teach him to throw knives.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "studios-passed",
+      "start_ms": 7186941,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There's more of us coming off these ships every day.",
+        "cue_start_ms": 7186941,
+        "near": [
+          {
+            "text": "I heard 15,000 Irish a week.",
+            "cue_start_ms": 7191112
+          }
+        ]
+      },
+      "text": "Disney's Joe Roth rejected the script as too violent. Warner Bros., Fox, Paramount and MGM passed too before Miramax said yes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Gangs of New York",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+          "quote": "In 1999, Scorsese was able to find a partnership with Harvey Weinstein, noted producer and co-chairman of Miramax Films.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Gangs of New York",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+          "quote": "whose then-chairman Joe Roth turned down the film due to its excessive violence",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Gangs of New York",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390218136",
+          "quote": "The film was declined by Warner Bros. as well, and afterward declined similarly by 20th Century Fox, Paramount Pictures and Metro-Goldwyn-Mayer (MGM).",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-drawing",
+      "start_ms": 8318697,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And then it came, the first day of the draft.",
+        "cue_start_ms": 8318697,
+        "near": [
+          {
+            "text": "Thomas O'Neill. Andrew Lewis. Joseph Flynn.",
+            "cue_start_ms": 8322284
+          }
+        ]
+      },
+      "text": "The first drawing of draft numbers, on Saturday, July 11, went off peacefully. The riots began at the second drawing on Monday, July 13.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: New York City draft riots",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390229439",
+          "quote": "the first drawing of draft numbers—on Saturday, July 11—occurred peaceably in Manhattan. The second drawing was held on Monday, July 13",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "true-american",
+      "start_ms": 9174470,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I die a true American.",
+        "cue_start_ms": 9174470,
+        "near": [
+          {
+            "text": "Thank God.",
+            "cue_start_ms": 9171383
+          }
+        ]
+      },
+      "text": "Bill's last words are the real Poole's, as one newsman reported them: \"Good-bye, boys; I die a true American.\"",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: William Poole",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389881098",
+          "quote": "One local newsman reported Poole's last words were, \"Good-bye, boys; I die a true American,\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "format": "factrack/0.2",
+  "title": "Beetlejuice",
+  "ids": {
+    "imdb": "tt0094721"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 5520000,
+    "release": "Beetlejuice.1988.BluRay.720p.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "carpet",
+      "start_ms": 3195808,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Otho, are you doing this?",
+        "cue_start_ms": 3180808,
+        "near": [
+          {
+            "text": "That's cute, Delia.",
+            "cue_start_ms": 3166959
+          }
+        ]
+      },
+      "text": "In the original script the dinner guests stayed put. The vines on the carpet came to life and tied them to their chairs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392713178",
+          "quote": "The original script is far less comedic and much darker; the Maitlands' car crash is depicted graphically, with Barbara's arm crushed and the couple screaming for help as they slowly drown.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392713178",
+          "quote": "Instead of possessing the Deetzes and forcing them to dance during dinner, the Maitlands cause a vine-patterned carpet to come to life and attack them by lashing them to their chairs.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

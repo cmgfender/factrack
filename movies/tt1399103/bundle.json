@@ -1,0 +1,742 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Transformers: Dark of the Moon",
+  "ids": {
+    "imdb": "tt1399103"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8796606,
+    "release": "Transformers.Dark.Of.The.Moon.2011.BluRay.720p.DTS.x264-CHD.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 8796606,
+      "notes": {
+        "bridges": 6297247,
+        "busway": 5900601,
+        "dive": 7936989,
+        "dodges": 4684534,
+        "drawbridge": 4072582,
+        "driller": 6484099,
+        "face": 2955703,
+        "farewell": 5289522,
+        "fracture": 6843760,
+        "island": 4035043,
+        "landing": 6272631,
+        "office": 1625732,
+        "pad": 5047482,
+        "reactor": 991132,
+        "skyline": 588140,
+        "spock": 748179,
+        "station": 6527021,
+        "wings": 1785770
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952972518,
+        "release": "Transformers.Dark.Of.The.Moon.2011.BluRay.720p.DTS.x264-CHD.eng.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "bridges",
+      "start_ms": 6297247,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Raise the bridges! Find them!",
+        "cue_start_ms": 6295247,
+        "near": [
+          {
+            "text": "Autobots! They're alive!",
+            "cue_start_ms": 6287489
+          },
+          {
+            "text": "Decepticons, defend the pillar!",
+            "cue_start_ms": 6290742
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Megatron has commandeered real Chicago River crossings here, the Wabash Street and State Street bridges.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "On hearing that the Autobots are still alive, the Wabash Street Bridge and State Street Bridge across the Chicago River are raised on the orders of Megatron to defend the Pillars.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "busway",
+      "start_ms": 5900601,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Listen, if you go in this building, that's if she's even still alive,",
+        "cue_start_ms": 5904601,
+        "near": [
+          {
+            "text": "You came all the way out here to get yourself killed? Huh?",
+            "cue_start_ms": 5898762
+          },
+          {
+            "text": "Listen to what I'm saying.",
+            "cue_start_ms": 5901640
+          },
+          {
+            "text": "She's here because of me. Do you understand?",
+            "cue_start_ms": 5902766
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Chicago had a spare road for the apocalypse. The crew used the McCormick Place Busway to stage the wreckage instead of shutting down Lake Shore Drive.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "Arriving from the south of Chicago, the crew encounters a landscape of wholesale urban devastation, not on Lakeshore Drive (which would have been a nightmare to close for filming) but on the McCormick Place Busway, where it runs beneath the East Congress Parkway.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "dive",
+      "start_ms": 7936989,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Stand by to jump!",
+        "cue_start_ms": 7934989,
+        "near": [
+          {
+            "text": "I'm downstairs.",
+            "cue_start_ms": 7930693
+          },
+          {
+            "text": "We got five targets and Shockwave right below us.",
+            "cue_start_ms": 7932153
+          },
+          {
+            "text": "All right, let's go! Get ready, get ready.",
+            "cue_start_ms": 7936824
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look for the skyscraper screening the wingsuit team’s approach. That’s Willis Tower, still better known to many by its old name, Sears Tower.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "Lennox and his troops are on hand, flying over Lake Michigan and Navy Pier. Equipped with the new must-have wingsuits, they dive from the ’copter Willis Tower (better known by its former name of Sears Tower), 233 South Wacker Drive, as cover.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "dodges",
+      "start_ms": 4684534,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "I could really use some advice from Dylan, and there he is.",
+        "cue_start_ms": 4683534,
+        "near": [
+          {
+            "text": "It's funny. I was just thinking on the way over here,",
+            "cue_start_ms": 4681699
+          },
+          {
+            "text": "- Can I speak to you, Carly? - Welcome. Please, sit down.",
+            "cue_start_ms": 4685661
+          },
+          {
+            "text": "Have a drink.",
+            "cue_start_ms": 4687288
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Even Dylan’s mansion has an automotive pedigree. Meadow Brook Hall was commissioned for Matilda Dodge Wilson, widow of car pioneer John Dodge.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "If you hadn’t already twigged, smooth operator Gould is revealed as a bad sort when Sam discovers him entertaining Carly in his posh mansion. His Tudor-revival house is Meadow Brook Hall, 480 South Adams Road, a National Historic Landmark in Rochester Hills, about 25 miles north of Detroit.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "Another property built with money from the fledgling auto industry, it was commissioned in 1929 for Matilda Dodge Wilson, widow of automobile pioneer John Dodge.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "drawbridge",
+      "start_ms": 4072582,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bee, you've got to move faster! Faster, Bee! Go!",
+        "cue_start_ms": 4065951
+      },
+      "lang": "en",
+      "text": "Bumblebee catches Sam on the same drawbridge the van falls from in Inception. The chase has jumped from Indiana to Long Beach, California.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "The ensuing highway pursuit is in East Chicago (which, despite the name, is in Indiana), along Cline Avenue, passing over Indianapolis Boulevard, among the white circular tanks of the BP Whiting Refinery.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "As the chase hots up, the road becomes the familiar Terminal Island Freeway down in Long Beach, south Los Angeles, where Sam is suddenly ejected from – and recaptured by – the transforming Bumblebee on the Commodore Schuyler F Helms Draw Bridge, spanning Cerritos Channel, which separates Long Beach from Terminal Island.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "Since it’s relatively easy to close this stretch of freeway without causing a major traffic snarl up, it’s frequently used for on-screen mayhem – such as the ’copter chase in Terminator 2: Judgment Day. Keen-eyed movie buffs might also recognise the draw bridge as the one from which the van slowly plunges in Christopher Nolan’s Inception.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "driller",
+      "start_ms": 6484099,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "Autobot victory! Autobot victory!",
+        "cue_start_ms": 6478099,
+        "near": [
+          {
+            "text": "We're coming north and low. You guys drive them to the east.",
+            "cue_start_ms": 6458745
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Devastator took 72 hours per IMAX frame in Revenge of the Fallen. The Driller could occupy the entire render farm for 122 hours on a single frame.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "In Revenge of the Fallen, it took 72 hours per frame to fully render Devastator for the IMAX format, which is approximately a frame amount of 4,000. For the Driller, which required the entire render farm, it was up to 122 hours per frame.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "face",
+      "start_ms": 2955703,
+      "duration_ms": 12000,
+      "anchor": {
+        "text": "These things run on Energon, and he's out of it. He's in a",
+        "cue_start_ms": 2956496,
+        "near": [
+          {
+            "text": "I'll take my orders from the Autobots. I know them. I don't know you.",
+            "cue_start_ms": 2947404
+          },
+          {
+            "text": "You will.",
+            "cue_start_ms": 2951283
+          },
+          {
+            "text": "sort of a sleep mode.",
+            "cue_start_ms": 2959791
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "There’s a little James Bond in Sentinel Prime. ILM modeled his features on Sean Connery, then worked Leonard Nimoy’s performance into the face when he got the voice role.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "Dark of the Moon also had numerous Star Trek references, partly because scriptwriter Ehren Kruger was a \"big Star Trek geek\", but also as a nod to the fact that new character Sentinel Prime was voiced by Leonard Nimoy, who originated the iconic role of Spock on Star Trek and voiced Galvatron in The Transformers: The Movie.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "ILM had based most of Sentinel Prime's features on Sean Connery, and after Leonard Nimoy was cast to voice the role, the effects were altered to incorporate Nimoy's acting as well.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "farewell",
+      "start_ms": 5289522,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "We're gonna do whatever we can. Make it like it was.",
+        "cue_start_ms": 5285726,
+        "near": [
+          {
+            "text": "We're loading up.",
+            "cue_start_ms": 5276550
+          },
+          {
+            "text": "All right, hustle up! We're launching at dawn.",
+            "cue_start_ms": 5278677
+          },
+          {
+            "text": "I gotta be going on.",
+            "cue_start_ms": 5293609
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Listen to the words “my friend.” Bumblebee is borrowing Leonard Nimoy’s voice from Spock’s goodbye to Kirk in Star Trek II: The Wrath of Khan.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "Dark of the Moon also had numerous Star Trek references, partly because scriptwriter Ehren Kruger was a \"big Star Trek geek\", but also as a nod to the fact that new character Sentinel Prime was voiced by Leonard Nimoy, who originated the iconic role of Spock on Star Trek and voiced Galvatron in The Transformers: The Movie.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "Like the Starship Enterprise in here.\" The third reference is when Bumblebee says goodbye to Sam at Cape Canaveral: the words \"my friend\" are sampled from Spock in Star Trek II: The Wrath of Khan (\"You are ... my friend. I am and always shall be yours.\").",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "fracture",
+      "start_ms": 6843760,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "The building is going over!",
+        "cue_start_ms": 6843760,
+        "near": [
+          {
+            "text": "I don't even care if the building collapses.",
+            "cue_start_ms": 6838797
+          },
+          {
+            "text": "I'm having a heart attack anyway.",
+            "cue_start_ms": 6840632
+          },
+          {
+            "text": "- Hang on! - Tak e cover!",
+            "cue_start_ms": 6845470
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "ILM simulated the breakup right down to the office furniture. The hardest shots of the Driller tearing into the tower took 288 hours to render per frame.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "The most complex scene involved the Driller destroying a computer-generated skyscraper, which took 288 hours per frame. For said sequence, ILM relied on its internal proprietary physics simulation engine to depict the destruction of the building, which included breaking concrete floors and walls, windows, columns and pieces of office furnishings.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "island",
+      "start_ms": 4035043,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Shoot him! Shoot him! Shoot him, Bee!",
+        "cue_start_ms": 4035462,
+        "near": [
+          {
+            "text": "Watch out! Watch out! Watch out!",
+            "cue_start_ms": 4014524
+          },
+          {
+            "text": "Got you!",
+            "cue_start_ms": 4033043
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Part of this pursuit was already in theaters in 2005. Bay reused highway shots from his own film The Island.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "A serious injury to an extra on-set meant the part of the car chase which would have included the accident was replaced with shots from Michael Bay's 2005 film The Island.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "Dark of the Moon was found to carry recycled footage from an earlier film directed by Michael Bay—The Island (2005).",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "landing",
+      "start_ms": 6272631,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Bee, fire!",
+        "cue_start_ms": 6260295
+      },
+      "lang": "en",
+      "text": "Watch where the stolen ship lands. It squeezes between Chicago’s twin Marina City towers and hits the pavement on Griswold Street in Detroit.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "Sam and Bumblebee commandeer a downed Decepticon craft and rescue Carly from Trump Tower, just about making it away between the twin ‘corncob’ towers of Marina City before crashlanding. But when the ship bounces to earth on the roadway, it’s scooting north on Griswold Street between Grand River Avenue and Clifford Street in central Detroit.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "Which Sam’s assurance to Director Mearing via a drone camera that he’s “eight blocks from the Decepticon’s building”, it’s quite a bit of a fib.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "office",
+      "start_ms": 1625732,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "and astronaut Dr. Buzz Aldrin,",
+        "cue_start_ms": 1624732,
+        "near": [
+          {
+            "text": "Allow me to please introduce to you",
+            "cue_start_ms": 1620478
+          },
+          {
+            "text": "two of NASA's founding mission directors",
+            "cue_start_ms": 1622063
+          },
+          {
+            "text": "one of the first two men to step foot on the moon.",
+            "cue_start_ms": 1627026
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The government has moved into the Joker’s old target. Chicago’s Old Post Office played the bank he robs at the start of The Dark Knight.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "If you saw The Dark Knight, you might recognise the ‘Department of Health and Human Services’ which serves as the secret ‘Washington DC’ HQ of NEST (Non-biological Extraterrestrial Species Treaty). It’s Chicago’s enormous Old Post Office building, 433 West Van Buren Street, which served as the ‘Gotham’ bank robbed by the Joker (Heath Ledger) at the opening of Christopher Nolan’s epic.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pad",
+      "start_ms": 5047482,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "We linked it with a decommissioned shuttle",
+        "cue_start_ms": 5044482,
+        "near": [
+          {
+            "text": "and it's been under NASA 's care and study ever since.",
+            "cue_start_ms": 5041145
+          },
+          {
+            "text": "to maintain military control until they're gone.",
+            "cue_start_ms": 5046317
+          },
+          {
+            "text": "Gonna be 10,000 pounds of torque on that itsy-bitsy bolt, not 19!",
+            "cue_start_ms": 5049070
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Bay had more than a view of the real shuttle facilities. The crew filmed on Launch Pad 39A and inside the Vehicle Assembly Building at Kennedy Space Center.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "The Xantium, the craft needed to transport the exiled Autobots, is prepared for launch at the the Kennedy Space Center, Merritt Island, Florida, where Sam meets up with old ally Epps (Tyrese Gibson).",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "In late September, the production moved to NASA's Kennedy Space Center in Florida, just before the launch of Space Shuttle mission STS-133. Scenes were filmed at Launch Pad 39A, the Vehicle Assembly Building and the Orbiter Processing Facility.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "reactor",
+      "start_ms": 991132,
+      "duration_ms": 11700,
+      "anchor": {
+        "text": "At least. Ukraine was the most fertile land.",
+        "cue_start_ms": 989132,
+        "near": [
+          {
+            "text": "I hear it won't be livable again for another 20,000 years?",
+            "cue_start_ms": 985962
+          },
+          {
+            "text": "It's a tragedy.",
+            "cue_start_ms": 992385
+          },
+          {
+            "text": "Gear up! We have 60 minutes on the ground.",
+            "cue_start_ms": 995972
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The route to Chernobyl crosses a state line. Pripyat is a South Side Chicago apartment complex and the reactor is a disused cement plant on Lake Michigan in Indiana.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "Lennox is immediately dispatched to investigate, but the glum, deserted Soviet-era buildings of ‘Pripyat’, the town alongside the remains of the Chernobyl reactor, are back in Chicago.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "The Michigan Boulevard Garden Apartments, more commonly known as the Rosenwald Apartments, 4600 South Michigan Avenue at East 47th Street in the Bronzeville district, are a large South Side housing project now standing empty and abandoned.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "South of the Illinois state line in Indiana, the ‘Chernobyl’ reactor site itself is an old cement plant on the shore of Lake Michigan, now part of the grounds of the Majestic Star Casino on Buffington Harbor Drive, in Gary.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "skyline",
+      "start_ms": 588140,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Come on, get up.",
+        "cue_start_ms": 586140,
+        "near": [
+          {
+            "text": "Today's important.",
+            "cue_start_ms": 582762
+          },
+          {
+            "text": "- Hey, wear that nice tie. - Yeah.",
+            "cue_start_ms": 587850
+          },
+          {
+            "text": "You need any money for lunch?",
+            "cue_start_ms": 590603
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The view gives away Sam and Carly’s Washington apartment. That angled roof belongs to the Crain Communications Building in downtown Chicago.",
+      "category": "revealing-mistake",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "There’s no Witwicky house this time round, with Sam and Carly together occupying an artfully distressed loft in ‘Washington DC’.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "Since this apartment has an excellent view of the Chicago Cultural Center and is overlooked by the angled profile of the Crain Communications Building on Chicago’s North Michigan Avenue, you won’t be surprised to hear that it’s in the heart of Chicago’s central Loop, on North Garland Court just south of East Washington Street.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "spock",
+      "start_ms": 748179,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "Shit, I seen this one. It's the one where Spock goes nuts.",
+        "cue_start_ms": 747179,
+        "near": [
+          {
+            "text": "Giddyup, little doggie!",
+            "cue_start_ms": 739922
+          },
+          {
+            "text": "- Yo, Brains, wassup? - Doing good.",
+            "cue_start_ms": 744218
+          },
+          {
+            "text": "What if she dumps us like the last girl?",
+            "cue_start_ms": 753894
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Wheelie is watching the Star Trek episode “Amok Time.” Leonard Nimoy also voices Sentinel Prime.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "Dark of the Moon also had numerous Star Trek references, partly because scriptwriter Ehren Kruger was a \"big Star Trek geek\", but also as a nod to the fact that new character Sentinel Prime was voiced by Leonard Nimoy, who originated the iconic role of Spock on Star Trek and voiced Galvatron in The Transformers: The Movie.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "The first Star Trek reference is when refugee robots Brains and Wheelie, who live in Sam and Carly's apartment complex, are watching TOS episode \"Amok Time\"; Wheelie comments \"I've seen this one.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Transformers: Dark of the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391695643",
+          "quote": "It's the one where Spock goes nuts.\" The second reference is when Sam meets his girlfriend, Carly Spencer at work, and is being introduced to Carly's employer, Dylan Gould, Sam marvels at their workplace: \"It's a beautiful building you guys have.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "station",
+      "start_ms": 6527021,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "we need a diversion.",
+        "cue_start_ms": 6525021,
+        "near": [
+          {
+            "text": "Shockwave can't hunt all of us at once. Wreck ers,",
+            "cue_start_ms": 6520141
+          },
+          {
+            "text": "- Let's get some! - You got that right.",
+            "cue_start_ms": 6526814
+          },
+          {
+            "text": "Listen, we're gonna circle around to that glass building.",
+            "cue_start_ms": 6529859
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Bay’s used this Detroit train station before. Michigan Central stood in for downtown Los Angeles in the first Transformers and turned up in The Island too.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "The vast, crumbling edifice, in which Sam and the Autobots take time out to regroup and Optimus orders the Wreckers to stage a diversion, is the old Michigan Central Station, 2198 Michigan Avenue, west of downtown Detroit.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "The grand, disused rail terminal was a Michael Bay favourite, having previously appeared as a downtown Los Angeles building at the climax of the first Transformers movie and also featured in The Island.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "wings",
+      "start_ms": 1785770,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "It's like the Starship Enterprise in here.",
+        "cue_start_ms": 1785770,
+        "near": [
+          {
+            "text": "Well, vice versa. It's a beautiful building you got.",
+            "cue_start_ms": 1783351
+          },
+          {
+            "text": "Thank you very much. It leaks.",
+            "cue_start_ms": 1787397
+          },
+          {
+            "text": "Before Carly came to help run the collection,",
+            "cue_start_ms": 1789023
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Sam’s Enterprise comparison is apt. This wing of the Milwaukee Art Museum has a movable sunscreen with a 217-foot wingspan that opens and closes twice a day.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "There’s another trip out of state, this time north to Wisconsin, to find the ostentatiously flashy automobile art gallery owned by ostentatiously flashy billionaire Dylan Gould (Patrick Dempsey), where Carly works as curator. It’s the postmodern Quadracci Pavilion of Milwaukee Art Museum, 700 Art Museum Drive, Milwaukee.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Transformers: Dark Of The Moon | Film Locations",
+          "url": "https://www.movie-locations.com/movies/t/Transformers-Dark-Of-The-Moon.php",
+          "quote": "Built in 2001, designed by Spanish architect Santiago Calatrava and worthy of a corporate plutocrat, the gallery houses the soaring cathedral-like space of Windhover Hall with its vaulted a 90-foot-high glass ceiling, the Reiman Bridge, a pedestrian connection to the city, and the spectacular Burke Brise Soleil, a movable sunscreen with a 217-foot wingspan that unfolds and folds twice daily.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

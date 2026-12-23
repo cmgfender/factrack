@@ -1,0 +1,98 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Man Who Invented Christmas",
+  "ids": {
+    "imdb": "tt6225520"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5817804,
+    "release": "The.Man.Who.Invented.Christmas.2017.1080p.BluRay.x264.DTS-HD.MA.5.1-FGT.eng22"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "standiford",
+      "start_ms": 150373,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Ladies and gentlemen,",
+        "cue_start_ms": 146871,
+        "near": [
+          {
+            "text": "The Shakespeare of the novel.",
+            "cue_start_ms": 138830
+          },
+          {
+            "text": "The people's author.",
+            "cue_start_ms": 140965
+          },
+          {
+            "text": "The great and marvelous Boz!",
+            "cue_start_ms": 143167
+          },
+          {
+            "text": "Thank you! Thank you!",
+            "cue_start_ms": 160016
+          }
+        ]
+      },
+      "text": "The film adapts Les Standiford's 2008 book of the same name, with Dan Stevens playing Dickens.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Man Who Invented Christmas (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383323070",
+          "quote": "Based on Les Standiford's 2008 book of the same name, it stars Dan Stevens, Christopher Plummer, and Jonathan Pryce, and follows Dickens (Stevens) as he conceives and writes A Christmas Carol.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "warrens",
+      "start_ms": 4215601,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "It's a graveyard.",
+        "cue_start_ms": 4213934,
+        "near": [
+          {
+            "text": "Ah, it's the old Warren's Factory. They moved from there years ago.",
+            "cue_start_ms": 4215601
+          },
+          {
+            "text": "Oi, I smell the river.",
+            "cue_start_ms": 4206393
+          },
+          {
+            "text": "I wonder they've not pulled it down yet.",
+            "cue_start_ms": 4219338
+          },
+          {
+            "text": "Yeah. Or burnt it down.",
+            "cue_start_ms": 4221341
+          }
+        ]
+      },
+      "text": "A slip: the real Warren's Blacking Factory was demolished in the early 1830s, so an adult Dickens could not have revisited it.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: The Man Who Invented Christmas (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383323070",
+          "quote": "Dickens is shown visiting Warren's Blacking Factory as an adult, but this building was demolished in the early 1830s.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "format": "factrack/0.2",
+  "title": "Jumanji",
+  "ids": {
+    "imdb": "tt0113497"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 6240000,
+    "release": "dp-jumanji.1995.ws.int.dvdrip.xvid"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "makeup",
+      "start_ms": 3909310,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Peter, your hands! Look at your hands!",
+        "cue_start_ms": 3906310,
+        "near": [
+          {
+            "text": "No. l tried to drop the dice so they'd land on 12.",
+            "cue_start_ms": 3898736
+          },
+          {
+            "text": "Oh, okay, honey. WelI, that would be cheating.",
+            "cue_start_ms": 3902006
+          }
+        ]
+      },
+      "text": "For two and a half months, Bradley Pierce spent three and a half hours a day in the makeup chair becoming a monkey.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Jumanji (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392591699",
+          "quote": "Actor Bradley Pierce underwent three and a half hours of prosthetic makeup application daily for a period of two and a half months to film the scenes in which he slowly transformed into a monkey.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

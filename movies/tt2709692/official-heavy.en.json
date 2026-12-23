@@ -1,0 +1,61 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Grinch",
+  "ids": {
+    "imdb": "tt2709692"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 4828449,
+    "release": "The.Grinch.2018.REMUX.1080p.Blu-ray.AVC.TrueHD.DTS-HD.MA.7.1-LEGi0N.English"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "heart-swell",
+      "start_ms": 4126456,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "What? Oh, no!",
+        "cue_start_ms": 4144432,
+        "near": [
+          {
+            "text": "And the luscious sound swelled, reaching up to the skies.",
+            "cue_start_ms": 4121409
+          },
+          {
+            "text": "And the Grinch heard with his heart, and it tripled in size.",
+            "cue_start_ms": 4126456
+          },
+          {
+            "text": "No! No, no, no!",
+            "cue_start_ms": 4147310
+          }
+        ]
+      },
+      "text": "Variety's Owen Gleiberman wrote that by the end your own heart will swell too, if maybe just one or two sizes.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Grinch (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389431328",
+          "quote": "yet it's nimble and affectionate in a way that can hook today's children, and more than a few adults, by conjuring a feeling that comes close enough. By the end, your own heart will swell, though maybe just one or two sizes.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Grinch (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389431328",
+          "quote": "Owen Gleiberman of Variety compared the film favorably to the 2000 live-action version",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

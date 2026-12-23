@@ -1,0 +1,525 @@
+{
+  "format": "factrack/0.2",
+  "title": "Finding Nemo",
+  "ids": {
+    "imdb": "tt0266543"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6030482,
+    "release": "Finding.Nemo.2003.1080p.BluRay.6CH.1.9GB.MkvCage"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "dad-fans-eggs",
+      "start_ms": 161912,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "There's over 400 eggs.",
+        "cue_start_ms": 161912,
+        "near": [
+          {
+            "text": "In a couple of days, we're going to be parents!",
+            "cue_start_ms": 153779
+          },
+          {
+            "text": "What if they don't like me? -Marlin...",
+            "cue_start_ms": 159076
+          },
+          {
+            "text": "Odds are one of them is bound to like you.",
+            "cue_start_ms": 163413
+          },
+          {
+            "text": "You remember how we met? -I try not to.",
+            "cue_start_ms": 171630
+          }
+        ]
+      },
+      "text": "Real clownfish do split chores this way: the males tend and fan the eggs, while the bigger females stand guard against predators.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "University of Exeter: Clownfish males become fierce females if their 'wife' is eaten (2017)",
+          "url": "https://news-archive.exeter.ac.uk/2017/july/title_594884_en.html",
+          "quote": "Male fish tend to look after the eggs and fan them while females act as security guards, scanning the surroundings for predators, issuing warning calls and even launching attacks.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "clownfish-photo",
+      "start_ms": 622414,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Just so you know, he's got a little fin.",
+        "cue_start_ms": 622414,
+        "near": [
+          {
+            "text": "In an anemoninny. Anemonemenemone.",
+            "cue_start_ms": 615699
+          },
+          {
+            "text": "Don't hurt yourself. Welcome aboard.",
+            "cue_start_ms": 619953
+          },
+          {
+            "text": "If he's having trouble swimming, let him take a break. 15 minutes.",
+            "cue_start_ms": 624541
+          },
+          {
+            "text": "Dad, it's time for you to go now.",
+            "cue_start_ms": 628128
+          }
+        ]
+      },
+      "text": "Marlin and Nemo came from a photo of two clownfish peeking out of an anemone. Stanton didn't know the species, but the name clownfish was perfect.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Finding Nemo",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388973687",
+          "quote": "In an interview with National Geographic magazine, Stanton said that the idea for the characters of Marlin and Nemo came from a photograph of two clownfish peeking out of an anemone:",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Finding Nemo",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388973687",
+          "quote": "I had no idea what kind of fish they were, but I couldn't take my eyes off them. And as an entertainer, the fact that they were called clownfish—it was perfect.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dory-male",
+      "start_ms": 1115198,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "I forget things almost instantly. It runs in my family.",
+        "cue_start_ms": 1115198,
+        "near": [
+          {
+            "text": "I don't believe this. -No.",
+            "cue_start_ms": 1113279
+          },
+          {
+            "text": "At least I think it does.",
+            "cue_start_ms": 1118784
+          },
+          {
+            "text": "Where are they?",
+            "cue_start_ms": 1122872
+          },
+          {
+            "text": "Can I help you?",
+            "cue_start_ms": 1129003
+          }
+        ]
+      },
+      "text": "Dory was first imagined as male. Stanton turned to DeGeneres after an episode of Ellen in which she changed the subject five times before finishing one sentence.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Finding Nemo",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388973687",
+          "quote": "Although he originally envisioned the character of Dory as male, Stanton was inspired to cast Ellen DeGeneres when he watched an episode of Ellen in which he saw her \"change the subject five times before finishing one sentence\".",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tank-corners",
+      "start_ms": 1563312,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Prep for his anterior crown, would you, please?",
+        "cue_start_ms": 1563312,
+        "near": [
+          {
+            "text": "And I'll need more cotton rolls. -All right.",
+            "cue_start_ms": 1565481
+          },
+          {
+            "text": "Hello, little fella.",
+            "cue_start_ms": 1571654
+          },
+          {
+            "text": "Beauty, isn't he?",
+            "cue_start_ms": 1574156
+          }
+        ]
+      },
+      "text": "Notice how rarely you see the corners of this tank. Pixar's renderer then couldn't calculate how water looks through two corners of glass.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "BFI: Pixar directors reveal Finding Dory animation secrets",
+          "url": "https://bfi.org.uk/interviews/pixar-directors-animation-secrets-finding-dory",
+          "quote": "in the dentist office, you almost never see the corners of the tank, of the glass tank. And that’s because the renderer that we use could not kind of calculate the fraction of the water in two corners of the glass.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "degeneres-saturn",
+      "start_ms": 1955037,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Hey, Mr Grumpy Gills.",
+        "cue_start_ms": 1955037,
+        "near": [
+          {
+            "text": "What are you doing? -I've lost the mask.",
+            "cue_start_ms": 1943900
+          },
+          {
+            "text": "Did you drop it? -You dropped it!",
+            "cue_start_ms": 1946320
+          },
+          {
+            "text": "That was my only chance of finding my son. Now it's gone.",
+            "cue_start_ms": 1948322
+          },
+          {
+            "text": "When you're down, know what to do? -I don't want to know.",
+            "cue_start_ms": 1958707
+          }
+        ]
+      },
+      "text": "Ellen DeGeneres won the Saturn Award for Best Supporting Actress for this role, plus a Kids' Choice Award for favorite animated voice.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Finding Nemo",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388973687",
+          "quote": "Kids Choice Awards for Favorite Movie and Favorite Voice from an Animated Movie (Ellen DeGeneres), and the Saturn Award for Best Supporting Actress (Ellen DeGeneres).",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "initiation",
+      "start_ms": 2267849,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "State your name.",
+        "cue_start_ms": 2267849,
+        "near": [
+          {
+            "text": "Brother Bloat, proceed.",
+            "cue_start_ms": 2271770
+          },
+          {
+            "text": "Nemo, newcomer of orange and white.",
+            "cue_start_ms": 2275357
+          }
+        ]
+      },
+      "text": "This ritual came out of a car ride: Stanton and Bob Peterson cooked it up in a story conference on their way to a voice recording session.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Finding Nemo",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388973687",
+          "quote": "The idea for the initiation sequence came from a story conference between Stanton and Bob Peterson while they were driving to record the actors.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gould-voice",
+      "start_ms": 2593508,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "Go easy on him. He's lost his son Fabio.",
+        "cue_start_ms": 2593508,
+        "near": [
+          {
+            "text": "Wait right here.",
+            "cue_start_ms": 2586626
+          },
+          {
+            "text": "Guys. -Is he bothering you again?",
+            "cue_start_ms": 2589671
+          },
+          {
+            "text": "No, he's a good guy.",
+            "cue_start_ms": 2591839
+          },
+          {
+            "text": "Sydney? Oh, sure.",
+            "cue_start_ms": 2598554
+          }
+        ]
+      },
+      "text": "Nemo's original voice kept doing the role until about age 14, when his voice changed too much. Hayden Rolence took over for Finding Dory; the original actor has a cameo.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Good Morning America: 'Finding Nemo' turns 20: Alexander Gould, voice of Nemo, reflects on the film (2023)",
+          "url": "https://www.goodmorningamerica.com/culture/story/finding-nemo-turns-20-alexander-gould-voice-nemo-99584877",
+          "quote": "After the filming of \"Finding Nemo\" I still did the voice ... until I was about 14. Around that time I was told that, unfortunately, my voice had changed too much.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Good Morning America: 'Finding Nemo' turns 20: Alexander Gould, voice of Nemo, reflects on the film (2023)",
+          "url": "https://www.goodmorningamerica.com/culture/story/finding-nemo-turns-20-alexander-gould-voice-nemo-99584877",
+          "quote": "So they brought in someone new [Hayden Rolence] who was able to capture the essence that I had in the original film, and he did a really fantastic job doing that. I came back and did a small little cameo [in \"Finding Dory\"].",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fish-release",
+      "start_ms": 2933681,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "All drains lead to the ocean, kid.",
+        "cue_start_ms": 2933681,
+        "near": [
+          {
+            "text": "My first escape, landed on dental tools.",
+            "cue_start_ms": 2928342
+          },
+          {
+            "text": "I was aiming for the toilet. -The toilet?",
+            "cue_start_ms": 2931220
+          },
+          {
+            "text": "Wow. How many times have you tried to get out?",
+            "cue_start_ms": 2936642
+          },
+          {
+            "text": "I've lost count. Fish aren't meant to be in a box, kid. It does things to you.",
+            "cue_start_ms": 2939729
+          }
+        ]
+      },
+      "text": "After the film, some aquarium owners set their pet fish free in the ocean, often in the wrong habitat, bringing in species that harm local reefs.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Finding Nemo",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388973687",
+          "quote": "After seeing the film, some aquarium owners released their pet fish into the ocean, but failed to release them into the correct oceanic habitat, which introduced species that are harmful to the indigenous environment, a practice that is harming reefs worldwide.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "feathers-mcgraw",
+      "start_ms": 3451448,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "You're rats with wings. -This bloke's looking for his boy, Nemo.",
+        "cue_start_ms": 3451448,
+        "near": [
+          {
+            "text": "That's one dedicated father, if you ask me.",
+            "cue_start_ms": 3430552
+          },
+          {
+            "text": "Would you just shut up?",
+            "cue_start_ms": 3448654
+          },
+          {
+            "text": "He was taken off the reef by divers... -There. Take it.",
+            "cue_start_ms": 3455327
+          },
+          {
+            "text": "Say that again. You said something about Nemo.",
+            "cue_start_ms": 3460040
+          }
+        ]
+      },
+      "text": "The seagulls were modeled on Feathers McGraw, the penguin from the 1993 Wallace & Gromit short The Wrong Trousers.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Finding Nemo",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388973687",
+          "quote": "The seagulls in the film were modeled after Feathers McGraw in the 1993 Wallace & Gromit short film, The Wrong Trousers.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "whale-speak",
+      "start_ms": 3967672,
+      "duration_ms": 6300,
+      "anchor": {
+        "text": "What are you doing? Are you sure you speak whale?",
+        "cue_start_ms": 3967672,
+        "near": [
+          {
+            "text": "We need",
+            "cue_start_ms": 3961750
+          },
+          {
+            "text": "to find his son.",
+            "cue_start_ms": 3964377
+          },
+          {
+            "text": "Can you give us...",
+            "cue_start_ms": 3970550
+          },
+          {
+            "text": "Heaven knows what you're saying. -...directions?",
+            "cue_start_ms": 3973595
+          }
+        ]
+      },
+      "text": "One review called this attempt at whale, all vocal calisthenics and facial contortions, sublime.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: 'Finding Nemo' Review (Sheri Linden, 2003)",
+          "url": "https://www.hollywoodreporter.com/review/finding-nemo-review-2003-movie-1115691",
+          "quote": "she insists on communicating with a blue whale in its native language, the combination of vocal calisthenics and facial contortions is sublime.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thomas-newman",
+      "start_ms": 4479725,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "The Aqua Scum 2003 is an all-purpose, self-cleaning salt-water purifier",
+        "cue_start_ms": 4479725,
+        "near": [
+          {
+            "text": "What are we going to do? -What's it say, Peach?",
+            "cue_start_ms": 4474011
+          },
+          {
+            "text": "I can't hear you, Peach.",
+            "cue_start_ms": 4477932
+          },
+          {
+            "text": "that extends the life of your aquarium fish.",
+            "cue_start_ms": 4484146
+          },
+          {
+            "text": "Stop it!",
+            "cue_start_ms": 4486816
+          }
+        ]
+      },
+      "text": "This was Pixar's first film not scored by Randy Newman. His cousin Thomas Newman took over, in his first animated score.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Finding Nemo (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386896574",
+          "quote": "Finding Nemo was the first Pixar film not to be scored by Randy Newman. Instead, his cousin Thomas was recruited to score the film, for whom it marked his first score for an animated film.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "box-office",
+      "start_ms": 5276897,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Well, you heard my son. Come on.",
+        "cue_start_ms": 5276897,
+        "near": [
+          {
+            "text": "You're right. I know you can.",
+            "cue_start_ms": 5267304
+          },
+          {
+            "text": "Lucky fin. -Now, go. Hurry!",
+            "cue_start_ms": 5271058
+          },
+          {
+            "text": "Dory, you have to tell everybody to... -Swim down together.",
+            "cue_start_ms": 5281693
+          },
+          {
+            "text": "Do you understand what I'm saying?",
+            "cue_start_ms": 5286031
+          }
+        ]
+      },
+      "text": "It earned $871 million worldwide in its first run, passing The Lion King to become the highest-grossing animated film at the time.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Finding Nemo",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388973687",
+          "quote": "for a worldwide total of $871.0 million.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Finding Nemo",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388973687",
+          "quote": "In all three occasions, it had outgrossed The Lion King to become the highest-grossing animated film.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mcqueen",
+      "start_ms": 5587707,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "That's the shortest red light I've ever seen.",
+        "cue_start_ms": 5587707,
+        "near": [
+          {
+            "text": "Where'd the fish go?",
+            "cue_start_ms": 5575487
+          },
+          {
+            "text": "Now what?",
+            "cue_start_ms": 5601680
+          }
+        ]
+      },
+      "text": "The film is dedicated to Pixar animator Glenn McQueen, who died of melanoma in October 2002.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Finding Nemo",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388973687",
+          "quote": "The film was dedicated to Glenn McQueen, a Pixar animator who died of melanoma in October 2002.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

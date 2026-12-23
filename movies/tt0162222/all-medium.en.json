@@ -1,0 +1,77 @@
+{
+  "format": "factrack/0.2",
+  "title": "Cast Away",
+  "ids": {
+    "imdb": "tt0162222"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 8580000,
+    "release": "Cast.Away.2000.720p.BluRay.x264.DTS-WiKi.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "drift",
+      "start_ms": 4244824,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "You wouldn't have a match... by any chance, would you?",
+        "cue_start_ms": 4244824,
+        "near": []
+      },
+      "text": "Wilson washed up in real life. Screenwriter William Broyles Jr. spent a week stranded by choice on a beach. A Wilson soccer ball drifted ashore.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Cast Away",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389772922",
+          "quote": "Named after the volleyball's manufacturer, Wilson Sporting Goods, the character was created by screenwriter William Broyles Jr.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Cast Away",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389772922",
+          "quote": "While researching for the film, he consulted with professional survival experts, and then chose to deliberately strand himself for one week on an isolated beach in the Gulf of California, to force himself to search for water and food, and obtain his own shelter. During this time, a Wilson-branded soccer ball washed up on shore, providing the inspiration for the film's inanimate companion.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "beard",
+      "start_ms": 4905150,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Shut up!",
+        "cue_start_ms": 4905150,
+        "near": []
+      },
+      "text": "While Tom Hanks grew that beard and lost the weight, Robert Zemeckis and the crew had time to shoot an entire second movie, What Lies Beneath.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Cast Away",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389772922",
+          "quote": "After most of the film was shot, production was paused so he could lose the weight and grow his hair and beard to look like he had been living on the island for years.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Cast Away",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389772922",
+          "quote": "During the year-long hiatus, Zemeckis used the same film crew to make another film, What Lies Beneath.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

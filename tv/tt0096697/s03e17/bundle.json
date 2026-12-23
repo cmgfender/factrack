@@ -1,0 +1,744 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Simpsons: Homer at the Bat",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 17
+  },
+  "reference": {
+    "runtime_ms": 1367345,
+    "release": "Simpsons 3x17 Homer_At_The_Bat"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "casey",
+    "bat",
+    "lights",
+    "furniture",
+    "director",
+    "scouts",
+    "mystery",
+    "autographs",
+    "party",
+    "chorus",
+    "haircut",
+    "bench",
+    "canseco",
+    "chicken",
+    "heckle",
+    "victory",
+    "ballad"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1367345,
+      "notes": {
+        "autographs": 541982,
+        "ballad": 1307729,
+        "bat": 126173,
+        "bench": 811833,
+        "canseco": 915136,
+        "casey": 64177,
+        "chicken": 1054942,
+        "chorus": 661001,
+        "director": 360073,
+        "furniture": 331545,
+        "haircut": 742688,
+        "heckle": 1116637,
+        "lights": 243423,
+        "mystery": 482256,
+        "party": 623263,
+        "scouts": 420928,
+        "victory": 1250137
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952025057,
+        "release": "Simpsons 3x17 Homer_At_The_Bat.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "autographs",
+      "start_ms": 541982,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "I'm here to run the solid contaminate encapsulator.",
+        "cue_start_ms": 541982,
+        "near": [
+          {
+            "text": "With them on the team, you won't need us.",
+            "cue_start_ms": 537010
+          },
+          {
+            "text": "Well, duh. You, Scioscia, sign up.",
+            "cue_start_ms": 539246
+          },
+          {
+            "text": "One more outburst, and I'll send you back to the big leagues.",
+            "cue_start_ms": 545419
+          },
+          {
+            "text": "- You're Darryl Strawberry. - Yes.",
+            "cue_start_ms": 550357
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The players spent about five minutes apiece at the microphone. Signing autographs for the staff took another hour.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "Each player recorded their part in roughly five minutes and spent the next hour writing autographs for the staff.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ballad",
+      "start_ms": 1307729,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "## With Roger Clemens clucking all the while ##",
+        "cue_start_ms": 1307729,
+        "near": [
+          {
+            "text": "## Well, Mr. Burns had done it ##",
+            "cue_start_ms": 1303758
+          },
+          {
+            "text": "## The power plant had won it ##",
+            "cue_start_ms": 1305760
+          },
+          {
+            "text": "##Mike Scioscia's tragic illness made us smile ##",
+            "cue_start_ms": 1311366
+          },
+          {
+            "text": "## While Wade Boggs lay unconscious ##",
+            "cue_start_ms": 1315770
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That’s Terry Cashman parodying his own “Talkin’ Baseball.” Jeff Martin wrote the new lyrics and Cashman came in to sing them.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "The end song \"Talkin' Softball\" is a parody of \"Talkin' Baseball\" by Terry Cashman. Jeff Martin wrote the new version of the song, but Cashman was brought in to sing it.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bat",
+      "start_ms": 126173,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "What's that? A homemade bat?",
+        "cue_start_ms": 126173,
+        "near": [
+          {
+            "text": "- Count me in. - I'm there.",
+            "cue_start_ms": 121034
+          },
+          {
+            "text": "Come here, boy. I want to show you something.",
+            "cue_start_ms": 123670
+          },
+          {
+            "text": "It's something very special--",
+            "cue_start_ms": 127941
+          },
+          {
+            "text": "a homemade bat.",
+            "cue_start_ms": 129443
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Homer’s Wonderbat has a big-screen cousin. Roy Hobbs calls his homemade bat Wonderboy in The Natural.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "The episode makes several allusions to The Natural (1984). Homer's secret weapon, his self-created \"Wonderbat\", is akin to Roy Hobbs's \"Wonderboy\", and both bats are eventually destroyed.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bench",
+      "start_ms": 811833,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "Smithers, there's no way I can lose this bet...",
+        "cue_start_ms": 811833,
+        "near": [
+          {
+            "text": "Didn't mean to get your hopes up.",
+            "cue_start_ms": 797871
+          },
+          {
+            "text": "unless, of course, my nine all-stars...",
+            "cue_start_ms": 814836
+          },
+          {
+            "text": "fall victim to nine separate misfortunes...",
+            "cue_start_ms": 817505
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Burns missed out on a few stars. The show tried to recruit Nolan Ryan and Rickey Henderson too.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "In several cases, the writers were unable to get the player who was their first choice. Nolan Ryan, Rickey Henderson, Ryne Sandberg, and Carlton Fisk were among the players who turned down the chance to guest star.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "canseco",
+      "start_ms": 915136,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "Oh, thank you, Mr. Canseco.",
+        "cue_start_ms": 915136,
+        "near": [
+          {
+            "text": "- My baby! My baby! - Don't worry, ma'am.",
+            "cue_start_ms": 909163
+          },
+          {
+            "text": "I'll save your baby.",
+            "cue_start_ms": 911332
+          },
+          {
+            "text": "Never fear, ma'am. I'll save your cat.",
+            "cue_start_ms": 920374
+          },
+          {
+            "text": "- My player piano!",
+            "cue_start_ms": 927348
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "An abandoned Bull Durham gag had Canseco miss the game by waking up with Edna Krabappel. His wife objected.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "He was originally slated to wake up in bed with Edna Krabappel and miss the game (in a parody of Bull Durham), but Canseco's then-wife, Esther Haddad, objected.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "casey",
+      "start_ms": 64177,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Hey, Homer, slow down.",
+        "cue_start_ms": 64177,
+        "near": [
+          {
+            "text": "Mmm, doughnuts.",
+            "cue_start_ms": 57404
+          },
+          {
+            "text": "You're going to choke or something.",
+            "cue_start_ms": 65779
+          },
+          {
+            "text": "Don't tell me how to eat doughnuts.",
+            "cue_start_ms": 67514
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Homer owes his spot in the title to Ernest Thayer. The poem “Casey at the Bat” dates to 1888.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "The title is a reference to Ernest Thayer's 1888 baseball poem \"Casey at the Bat\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chicken",
+      "start_ms": 1054942,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "My starting pitcher thinks he's a chicken.",
+        "cue_start_ms": 1054942,
+        "near": [
+          {
+            "text": "That damn hypnotist!",
+            "cue_start_ms": 1051339
+          },
+          {
+            "text": "You! Look what you've done.",
+            "cue_start_ms": 1053040
+          },
+          {
+            "text": "I'm going to report this...",
+            "cue_start_ms": 1057445
+          },
+          {
+            "text": "to the American Hypnotical Association.",
+            "cue_start_ms": 1059046
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Those are authentic Roger Clemens chicken noises. The pitcher supplied his own clucking.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "Roger Clemens, who made his own chicken noises, was directed by Jeff Martin, as was Wade Boggs.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chorus",
+      "start_ms": 661001,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "We are all very good players.",
+        "cue_start_ms": 661001,
+        "near": [
+          {
+            "text": "Throw it in the pile, I suppose.",
+            "cue_start_ms": 655162
+          },
+          {
+            "text": "You are all very good players.",
+            "cue_start_ms": 657664
+          },
+          {
+            "text": "You will beat Shelbyville.",
+            "cue_start_ms": 663003
+          },
+          {
+            "text": "We will beat Shelbyville.",
+            "cue_start_ms": 665405
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Getting the players to speak together for the hypnotist was an editing puzzle. Their voices were recorded months apart.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "One of the hardest pieces of editing was the hypnotist segment, which featured several of the guest stars speaking in unison. It was difficult because the parts were recorded over a period of several months and thus it was hard to sync their voices.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "director",
+      "start_ms": 360073,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "I disagree.",
+        "cue_start_ms": 360073,
+        "near": [
+          {
+            "text": "The Gladiators from my power plant...",
+            "cue_start_ms": 354968
+          },
+          {
+            "text": "will crush your team like nine flabby grapes.",
+            "cue_start_ms": 357204
+          },
+          {
+            "text": "Would you care to bet a million dollars?",
+            "cue_start_ms": 361741
+          },
+          {
+            "text": "Why don't we make it interesting?",
+            "cue_start_ms": 364344
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The show made a pitching change behind the camera. Baseball fan Jim Reardon took over directing duties from Rich Moore, who knew nothing about the sport.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "Rich Moore was originally intended to direct the episode, but as he did not know anything about baseball he was switched with Jim Reardon, who was a baseball fan.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "furniture",
+      "start_ms": 331545,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "I got my magic bat off a piano.",
+        "cue_start_ms": 331545,
+        "near": [
+          {
+            "text": "Such a mighty wallop.",
+            "cue_start_ms": 324638
+          },
+          {
+            "text": "My sister let me use her wooden leg.",
+            "cue_start_ms": 334047
+          },
+          {
+            "text": "Good news, sir.",
+            "cue_start_ms": 343256
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Detroit’s Norm Cash really tried batting with furniture against Nolan Ryan during a no-hitter. He brought a table leg to the plate.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "Carl batting with a piano leg is a reference to Norm Cash of the Detroit Tigers, who once tried to bat with a table leg in a game where Nolan Ryan was extremely overpowering and threw a no-hitter.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "haircut",
+      "start_ms": 742688,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "Mattingly, get rid of those sideburns.",
+        "cue_start_ms": 739513,
+        "near": [
+          {
+            "text": "All right, I'll take Louis.",
+            "cue_start_ms": 734674
+          },
+          {
+            "text": "I'll takeJose Canseco.",
+            "cue_start_ms": 736676
+          },
+          {
+            "text": "What sideburns?",
+            "cue_start_ms": 742516
+          },
+          {
+            "text": "You heard me, hippie.",
+            "cue_start_ms": 743517
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Yankees really did bench Mattingly over a haircut. The Simpsons cast recorded this joke a year before it happened.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "Don Mattingly, who was forced to shave off his \"sideburns\" by Mr. Burns during the episode, would later have an actual \"haircut controversy\" while he was playing for the New York Yankees.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "The coaching staff ordered him to cut his long hair, and he was briefly dropped from the team lineup for not doing so. As the episode continued to air in syndication, some people watching believed the joke in the episode to be a reference to the incident, but \"Homer at the Bat\" was recorded a year before the real-life benching happened.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "heckle",
+      "start_ms": 1116637,
+      "duration_ms": 6300,
+      "anchor": {
+        "text": "Darryl.",
+        "cue_start_ms": 1116637,
+        "near": [
+          {
+            "text": "You stink, Strawberry!",
+            "cue_start_ms": 1109597
+          },
+          {
+            "text": "We want Home Run Homer!",
+            "cue_start_ms": 1111799
+          },
+          {
+            "text": "- Darryl. - Darryl.",
+            "cue_start_ms": 1118939
+          },
+          {
+            "text": "Children, that's not very nice.",
+            "cue_start_ms": 1121676
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Strawberry had heard this chant before. Fans used it against him during the 1986 World Series.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "When Darryl Strawberry forces Homer to stay on the bench, Bart and Lisa jeer by repeatedly yelling \"Darrrr-ull! Darrrr-ulll!\", a taunt Strawberry was subjected to during the 1986 World Series.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lights",
+      "start_ms": 243423,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "Okay, Homer, bases loaded, and you're up.",
+        "cue_start_ms": 243423,
+        "near": [
+          {
+            "text": "That's all right, dear. I can do it.",
+            "cue_start_ms": 232612
+          },
+          {
+            "text": "Men, stop that!",
+            "cue_start_ms": 239986
+          },
+          {
+            "text": "Where's that secret weapon?",
+            "cue_start_ms": 246326
+          },
+          {
+            "text": "Check it out, boys.",
+            "cue_start_ms": 247828
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Homer borrows more than a bat from The Natural. The stadium lights explode just as they do in the movie.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "The scene featuring the explosion of stadium lights as Homer circles the basepaths is also taken directly from the film.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "The episode makes several allusions to The Natural (1984).",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mystery",
+      "start_ms": 482256,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Are you Ozzie Smith?",
+        "cue_start_ms": 482256,
+        "near": [
+          {
+            "text": "he liked to unwind by watching up to three TVs at once.",
+            "cue_start_ms": 476416
+          },
+          {
+            "text": "Man, oh, man, what a lifestyle.",
+            "cue_start_ms": 479920
+          },
+          {
+            "text": "I have a proposition for you.",
+            "cue_start_ms": 484758
+          },
+          {
+            "text": "- Hello. Are you Don Mattingly?",
+            "cue_start_ms": 487561
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ozzie Smith has a very specific reason for wanting a return visit to Springfield. He’d like to get out of the Mystery Spot.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "Mike Scioscia accepted his guest spot in \"half a second,\" while Ozzie Smith has said he would like to guest star again \"so [he] can get out [of the Springfield Mystery spot]\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "party",
+      "start_ms": 623263,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "It's like there's a party in my mouth...",
+        "cue_start_ms": 623263,
+        "near": [
+          {
+            "text": "It has been known to cause gigantism...",
+            "cue_start_ms": 617424
+          },
+          {
+            "text": "but only in rare cases.",
+            "cue_start_ms": 619860
+          },
+          {
+            "text": "and everyone's invited.",
+            "cue_start_ms": 625799
+          },
+          {
+            "text": "Let's begin our training, shall we?",
+            "cue_start_ms": 628301
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ken Griffey Jr. struggled with the party in his mouth. His dad Ken Griffey Sr. was in the room trying to coach him through it.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "Ken Griffey Jr. became frustrated while recording his line \"there's a party in my mouth and everyone's invited\" because he had trouble understanding it. He was directed by Mike Reiss, and his father Ken Griffey Sr. was also present, trying to coach his son.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scouts",
+      "start_ms": 420928,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Find me some good players-- living players.",
+        "cue_start_ms": 420928,
+        "near": [
+          {
+            "text": "and, uh, passed on.",
+            "cue_start_ms": 413987
+          },
+          {
+            "text": "In fact, your right fielder has been dead for 1 30 years.",
+            "cue_start_ms": 415689
+          },
+          {
+            "text": "Scour the professional ranks--",
+            "cue_start_ms": 423330
+          },
+          {
+            "text": "the American League, the National League...",
+            "cue_start_ms": 424998
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The producers booked their roster around the Dodgers and Angels schedules. It took six months to catch the visitors in Los Angeles.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "They succeeded, and the nine players who agreed to guest star were recorded over a period of six months, whenever they were playing the Los Angeles Dodgers or California Angels.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "victory",
+      "start_ms": 1250137,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "Now batting for Darryl Strawberry-- Homer Simpson.",
+        "cue_start_ms": 1250137,
+        "near": [
+          {
+            "text": "Mmm... potato chips.",
+            "cue_start_ms": 1244698
+          },
+          {
+            "text": "- Got that, Simpson? - Yes, sir.",
+            "cue_start_ms": 1248135
+          },
+          {
+            "text": "- All right! - Yea!",
+            "cue_start_ms": 1254809
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Springfield also scored a win in the ratings. This was the first new Simpsons episode to beat a new Cosby Show.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Homer at the Bat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375811933",
+          "quote": "This was the first time a new Simpsons episode beat a new Cosby Show episode.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

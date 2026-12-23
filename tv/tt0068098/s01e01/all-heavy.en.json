@@ -1,0 +1,828 @@
+{
+  "format": "factrack/0.2",
+  "title": "M*A*S*H: Pilot",
+  "ids": {
+    "imdb": "tt0068098"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1530000,
+    "release": "MASH.S01E01.MASH.the.Pilot.1080p.AMZN.WEB-DL.DD+2.0.H.264-AJP69"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "theme",
+      "start_ms": 66000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I don't hear nothing. Wait for it.",
+        "cue_start_ms": 64368,
+        "near": [
+          {
+            "text": "Here they come!",
+            "cue_start_ms": 61844
+          }
+        ]
+      },
+      "text": "The theme is \"Suicide Is Painless\" from the 1970 film, minus the lyrics. Robert Altman said his son earned over $1 million co-writing it; Altman got $70,000 to direct the film.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Suicide Is Painless",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390391676",
+          "quote": "is a song written by Johnny Mandel (music) and Michael Altman (lyrics) for the 1970 film M*A*S*H",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Suicide Is Painless",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390391676",
+          "quote": "Altman said that, while he made only $70,000 for directing the movie, his son had earned more than $1 million for co-writing the song.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Suicide Is Painless",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390391676",
+          "quote": "Several instrumental versions of the song were used as the theme for the TV series, but the lyrics were never used in the show.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "malibu",
+      "start_ms": 128998,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He's in shock! Get him down there!",
+        "cue_start_ms": 128998,
+        "near": [
+          {
+            "text": "This guy's got a rapid pulse!",
+            "cue_start_ms": 127214
+          },
+          {
+            "text": "We'll work on him first aid! Let's go!",
+            "cue_start_ms": 130565
+          }
+        ]
+      },
+      "text": "Korea is really the hills near Malibu. The camp's outdoor set stood on Fox's Century Ranch, now Malibu Creek State Park.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: M*A*S*H (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388618402",
+          "quote": "An outdoor set in the mountains near Malibu",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: M*A*S*H (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388618402",
+          "quote": "The Malibu location is today known as Malibu Creek State Park. Formerly called the Century Ranch and owned by 20th Century Fox Studios until the 1980s",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dga",
+      "start_ms": 169908,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Dear Dad. Hawkeye here.",
+        "cue_start_ms": 169908,
+        "near": [
+          {
+            "text": "You said I sounded a bit callous about my job",
+            "cue_start_ms": 172911
+          }
+        ]
+      },
+      "text": "Larry Gelbart wrote this pilot and Gene Reynolds directed it. Reynolds won the Directors Guild award for it, and the episode got two Emmy nominations.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (M*A*S*H)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1362222456",
+          "quote": "The episode was written by Larry Gelbart and directed by Gene Reynolds, who received the Directors Guild of America Award for it. It was also nominated for two Emmys for its direction and writing.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "laughs",
+      "start_ms": 211123,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "clean that up for us, will you?",
+        "cue_start_ms": 211123,
+        "near": [
+          {
+            "text": "Okay. Hey, Dish, look,",
+            "cue_start_ms": 209861
+          },
+          {
+            "text": "Put some suction in there. Give me a clamp.",
+            "cue_start_ms": 212560
+          }
+        ]
+      },
+      "text": "Gelbart wanted no laugh track at all. CBS's one concession was that laughter could be left out of operating-room scenes like this one.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: M*A*S*H (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388618402",
+          "quote": "Series creators Larry Gelbart and Gene Reynolds wanted M*A*S*H broadcast without a laugh track. Though CBS initially rejected the idea, a compromise was reached that allowed for omitting the laughter during operating room scenes if desired.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "linville",
+      "start_ms": 236627,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, give me what I want, not what I asked for!",
+        "cue_start_ms": 236627,
+        "near": [
+          {
+            "text": "But that's what you asked for.",
+            "cue_start_ms": 234973
+          },
+          {
+            "text": "Hey, Ginger, put a clamp on his mouth!",
+            "cue_start_ms": 238325
+          }
+        ]
+      },
+      "text": "Larry Linville signed a five-year contract to play Frank Burns. When it ran out he turned down two more seasons.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Larry Linville",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384892456",
+          "quote": "Linville signed a five-year contract for the role of Major Frank Burns",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Larry Linville",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384892456",
+          "quote": "Linville was offered a renewal for two more seasons, but declined",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "swit",
+      "start_ms": 293423,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"Major,\" to you.",
+        "cue_start_ms": 293423,
+        "near": [
+          {
+            "text": "Oh, sorry, baby.",
+            "cue_start_ms": 292379
+          },
+          {
+            "text": "Why, sorry, Major, baby.",
+            "cue_start_ms": 294946
+          }
+        ]
+      },
+      "text": "Loretta Swit was nominated for an Emmy as Houlihan in every season and won two. She and Alda are the only actors in both the pilot and the finale.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Loretta Swit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385290223",
+          "quote": "for which she was nominated for Emmy Awards in each season of the long-running show, and won two",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Loretta Swit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385290223",
+          "quote": "Swit and Alda were the only actors to have been in both the pilot episode and the finale",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hojon",
+      "start_ms": 324541,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hi, Ho-Jon. Hi.",
+        "cue_start_ms": 324541,
+        "near": [
+          {
+            "text": "Yeah, yeah, right. The one I was tellin' you about.",
+            "cue_start_ms": 323061
+          },
+          {
+            "text": "She came to me once with a sore throat.",
+            "cue_start_ms": 325977
+          }
+        ]
+      },
+      "text": "Ho-Jon is played by Patrick Adiarte here; Kim Atwood had the part in the film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "Ho-Jon was portrayed by Kim Atwood in the film, and Patrick Adiarte in the series.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vietnam",
+      "start_ms": 360534,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "throw away all the guns",
+        "cue_start_ms": 360534,
+        "near": [
+          {
+            "text": "You know, we gotta do it someday--",
+            "cue_start_ms": 358096
+          },
+          {
+            "text": "and invite all the jokers from the North and the South",
+            "cue_start_ms": 362318
+          }
+        ]
+      },
+      "text": "Korea on screen, Vietnam in mind. Like the film, the series was as much about the Vietnam War, still going when it began, as about Korea.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: M*A*S*H (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388618402",
+          "quote": "Like the movie, the series was as much an allegory about the Vietnam War (still in progress when the show began) as it was about the Korean War.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "novel-jesus",
+      "start_ms": 425468,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"Your request to enter the Korean boy Ho-Jon",
+        "cue_start_ms": 425468,
+        "near": [
+          {
+            "text": "After my first autopsy, I mailed him a nervous system.",
+            "cue_start_ms": 421638
+          },
+          {
+            "text": "\"seems one of your nobler gestures,",
+            "cue_start_ms": 427949
+          }
+        ]
+      },
+      "text": "In the novel, the doctors also send Ho-Jon to college, but there Trapper grows a beard, poses as Jesus Christ and signs photos sold for a dollar each.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "The Swampmen, who are very fond of Ho-Jon, arrange to have him sent to Hawkeye's old college in the US.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "To raise funds, Trapper grows a beard, poses as Jesus Christ (complete with a cross mounted on a jeep or hanging from a helicopter), and autographs thousands of photos which the Swampmen sell for a dollar apiece.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spearchucker",
+      "start_ms": 479087,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Maybe we could sell Spearchucker while he's asleep.",
+        "cue_start_ms": 479087,
+        "near": [
+          {
+            "text": "Must be something we can sell.",
+            "cue_start_ms": 481176
+          }
+        ]
+      },
+      "text": "Spearchucker, the 4077th's only black surgeon, was dropped after a few episodes. The producers said they couldn't write enough for him alongside Hawkeye and Trapper.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "was the sole black surgeon at the 4077th",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "The producers decided to drop the character after the first few episodes, reasoning that they wouldn't be able to write enough meaningful episodes for Spearchucker if they were concentrating on Hawkeye and Trapper.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "burghoff",
+      "start_ms": 536100,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yes, sir, you wanted to see me, sir?",
+        "cue_start_ms": 536100,
+        "near": [
+          {
+            "text": "Radar, don't do that.",
+            "cue_start_ms": 534359
+          },
+          {
+            "text": "Yes, but let me say \"I want to see you,\"",
+            "cue_start_ms": 538102
+          }
+        ]
+      },
+      "text": "Gary Burghoff made his film debut as Radar in the 1970 movie. He was the only actor from the film to stay on as a series regular.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Gary Burghoff",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383271657",
+          "quote": "Burghoff made his feature film debut in Robert Altman's M*A*S*H (1970).",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Gary Burghoff",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383271657",
+          "quote": "Burghoff was the only actor to continue as a regular, in the role of Radar O'Reilly.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stevenson",
+      "start_ms": 570657,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All right, Henry, let's skip the gristle",
+        "cue_start_ms": 570657,
+        "near": [
+          {
+            "text": "\"How are you\" is how am I.",
+            "cue_start_ms": 568785
+          },
+          {
+            "text": "and get right down to the bone.",
+            "cue_start_ms": 572963
+          }
+        ]
+      },
+      "text": "McLean Stevenson won a Golden Globe as Henry in 1974. He left anyway; Swit said he told her he had to go and be number one.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: McLean Stevenson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389312377",
+          "quote": "He is best known for his role as Lieutenant Colonel Henry Blake in the television series M*A*S*H, which earned him a Golden Globe Award in 1974.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: McLean Stevenson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389312377",
+          "quote": "I know I will not be in anything as good as this show, but I have to leave and be number one.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dish",
+      "start_ms": 615310,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Lieutenant Dish'll never agree to this.",
+        "cue_start_ms": 615310,
+        "near": [
+          {
+            "text": "Lieutenant Dish. Lieutenant Dish.",
+            "cue_start_ms": 613482
+          },
+          {
+            "text": "Oh, but she will",
+            "cue_start_ms": 616572
+          }
+        ]
+      },
+      "text": "Lt. Dish didn't last. After starring as the raffle prize here, she appeared in just one more episode. Her film role was mostly cut too.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "After being prominently featured as Hawkeye's love interest in the pilot, she appeared in only one further episode",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "Dish's role in the finished film was limited, as a large portion of her role did not make the final cut.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "painless",
+      "start_ms": 685597,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ten dollars for the Painless Pole.",
+        "cue_start_ms": 685597,
+        "near": [
+          {
+            "text": "Here's $10 for Radar's ticket.",
+            "cue_start_ms": 682072
+          },
+          {
+            "text": "And $10 for the winning ticket.",
+            "cue_start_ms": 688165
+          }
+        ]
+      },
+      "text": "The Painless Pole is the camp dentist from the film, whose staged \"Last Supper\" suicide is where \"Suicide Is Painless\" gets its name.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "Mulcahy reluctantly helps the doctors to stage the famous \"Last Supper\" faux suicide, to convince Painless that he should continue with life.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Suicide Is Painless",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390391676",
+          "quote": "In addition to being performed by characters in the film",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mash-units",
+      "start_ms": 793923,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, Henry, that's pretty Regular Army of you,",
+        "cue_start_ms": 793923,
+        "near": [
+          {
+            "text": "You can forget about the party and raffle business tomorrow.",
+            "cue_start_ms": 791399
+          },
+          {
+            "text": "isn't it? It's just as well.",
+            "cue_start_ms": 796534
+          }
+        ]
+      },
+      "text": "Real MASH units had 60 beds each. The Army ran them from Korea to the Gulf War and deactivated the last one in 2006.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Mobile Army Surgical Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1355291999",
+          "quote": "Each MASH unit had 60 beds",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Mobile Army Surgical Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1355291999",
+          "quote": "MASH units were in operation from the Korean War to the Gulf War before being phased out in the early 2000s",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Mobile Army Surgical Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1355291999",
+          "quote": "The U.S. Army deactivated the last MASH unit on February 16, 2006.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mulcahy",
+      "start_ms": 1003741,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Excuse me. Father.",
+        "cue_start_ms": 1003741,
+        "near": [
+          {
+            "text": "'Scuse me. Oh!",
+            "cue_start_ms": 1000434
+          }
+        ]
+      },
+      "text": "This is the only episode with George Morgan as Father Mulcahy. The producers wanted someone quirkier and recast William Christopher.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "William Christopher except in the pilot where he is played by George Morgan",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "but the producers decided that a quirkier individual was needed fo",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gantry",
+      "start_ms": 1053443,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Why don't you stop worrying about Elmer Gantry.",
+        "cue_start_ms": 1053443,
+        "near": [
+          {
+            "text": "Grab yourself a partner and give him a dancing physical.",
+            "cue_start_ms": 1055663
+          }
+        ]
+      },
+      "text": "Elmer Gantry is the 1960 film about a con man staging revival sermons. Burt Lancaster won Best Actor for it.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Elmer Gantry (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388569093",
+          "quote": "Elmer Gantry is a 1960 American psychological drama film directed by Richard Brooks and starring Burt Lancaster",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Elmer Gantry (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388569093",
+          "quote": "it focuses on a charismatic con man who, along with an itinerant evangelist sister, stages revival sermons",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Elmer Gantry (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388569093",
+          "quote": "It won Best Actor for Lancaster",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gelbart",
+      "start_ms": 1199285,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Star of stage, screen, and radiology,",
+        "cue_start_ms": 1199285,
+        "near": [
+          {
+            "text": "will dip her sensuous claw into the bowl",
+            "cue_start_ms": 1201591
+          }
+        ]
+      },
+      "text": "Jokes like this came from Gelbart, who co-wrote the Broadway farce A Funny Thing Happened on the Way to the Forum and later the film Tootsie.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Larry Gelbart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383319250",
+          "quote": "co-writer of the Broadway musicals A Funny Thing Happened on the Way to the Forum and City of Angels",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Larry Gelbart",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383319250",
+          "quote": "Gelbart's best known screen work is perhaps the screenplay for 1982's Tootsie",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hammond",
+      "start_ms": 1256951,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is Brigadier General Hammond,",
+        "cue_start_ms": 1256951,
+        "near": [
+          {
+            "text": "You're Tinker Bell?",
+            "cue_start_ms": 1255776
+          },
+          {
+            "text": "chief medical officer of the Seoul sector.",
+            "cue_start_ms": 1259867
+          }
+        ]
+      },
+      "text": "G. Wood played Hammond in the film too. He and Gary Burghoff are the only actors to carry their film roles into the series.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: List of M*A*S*H characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390778803",
+          "quote": "In both the film and the TV series, Hammond is played by G. Wood, making him one of two actors to reprise his film role in the TV show. (Gary Burghoff is the other.)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-tales",
+      "start_ms": 1331242,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Those helicopters you're about to hear",
+        "cue_start_ms": 1331242,
+        "near": [
+          {
+            "text": "What? Wait for it.",
+            "cue_start_ms": 1329023
+          },
+          {
+            "text": "are gonna be filled with Canadians",
+            "cue_start_ms": 1332635
+          }
+        ]
+      },
+      "text": "Plenty of early plots were lifted from stories told by actual Korean War doctors the production team interviewed.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: M*A*S*H (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388618402",
+          "quote": "Many of the stories in the early seasons are based on tales told by real MASH surgeons who were interviewed by the production team.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hooker",
+      "start_ms": 1395089,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "those two maniacs are the best surgeons",
+        "cue_start_ms": 1395089,
+        "near": [
+          {
+            "text": "And that's an order. Henry,",
+            "cue_start_ms": 1393217
+          },
+          {
+            "text": "I've ever seen.",
+            "cue_start_ms": 1397874
+          }
+        ]
+      },
+      "text": "The real Hawkeye was a surgeon: \"Richard Hooker\" was Richard Hornberger, who served at the 8055th MASH. He reportedly disliked Alda's Hawkeye and preferred Donald Sutherland's.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Richard Hooker (author)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389688118",
+          "quote": "Hiester Richard Hornberger Jr. (February 1, 1924 – November 4, 1997) was an American writer and surgeon who wrote under the pseudonym Richard Hooker.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Richard Hooker (author)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389688118",
+          "quote": "Unit8055th Mobile Army Surgical Hospital",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Richard Hooker (author)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389688118",
+          "quote": "Hornberger reportedly did not like Alan Alda's portrayal of Captain \"Hawkeye\" Pierce in the TV series, favoring the Robert Altman film, in which Pierce was played by Donald Sutherland.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "finale",
+      "start_ms": 1437784,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's no use. We're doomed.",
+        "cue_start_ms": 1437784,
+        "near": [
+          {
+            "text": "or we'll never get out of here.",
+            "cue_start_ms": 1436304
+          },
+          {
+            "text": "Maybe we should start using rusty instruments.",
+            "cue_start_ms": 1439176
+          }
+        ]
+      },
+      "text": "Doomed they weren't. The run ended with \"Goodbye, Farewell and Amen\", still the most-watched finale of any TV series, seen by 106 million viewers.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: M*A*S*H (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388618402",
+          "quote": "it remains both the most-watched finale of any television series",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: M*A*S*H (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388618402",
+          "quote": "became the most-watched U.S. television broadcast in history at that time, with 106 million viewers",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ranked",
+      "start_ms": 1470556,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to the 4077 Mobile Army Surgical Hospital:",
+        "cue_start_ms": 1470556,
+        "near": [
+          {
+            "text": "The following personnel are assigned",
+            "cue_start_ms": 1469119
+          }
+        ]
+      },
+      "text": "The show started slowly: the first season ranked 46th. Later seasons never left the Top 10.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Ultimate Classic Rock",
+          "url": "https://ultimateclassicrock.com/mash-pilot-episode/",
+          "quote": "The show ranked 46th. Later seasons never left the Top 10 rankings.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+{
+  "format": "factrack/0.2",
+  "title": "The X-Files: Pilot",
+  "ids": {
+    "imdb": "tt0106179"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 2900000,
+    "release": "The.X-Files.S01E01.1080p.BluRay.x264-ROVERS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "scare-pants",
+      "start_ms": 101176,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No visible cause.",
+        "cue_start_ms": 97797,
+        "near": [
+          {
+            "text": "All we have is this.",
+            "cue_start_ms": 101176
+          },
+          {
+            "text": "No sign of battery or sexual assault.",
+            "cue_start_ms": 98965
+          },
+          {
+            "text": "Can we turn her over?",
+            "cue_start_ms": 108225
+          }
+        ]
+      },
+      "text": "Chris Carter's goal for this pilot, in his words: to \"scare people's pants off.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "When conceiving the episode, Chris Carter wanted to \"scare people's pants off.\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cbc-newsroom",
+      "start_ms": 153436,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Agent Dana Scully.",
+        "cue_start_ms": 153436,
+        "near": [
+          {
+            "text": "It's happening again, isn't it?",
+            "cue_start_ms": 129412
+          },
+          {
+            "text": "Come in.",
+            "cue_start_ms": 178253
+          }
+        ]
+      },
+      "text": "Every FBI headquarters interior was shot in the CBC's main newsroom. The open-plan offices the crew wanted had mostly been turned into cubicles.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "All of the interior shots of FBI headquarters were filmed in the main newsroom of the Canadian Broadcasting Corporation",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "the open plan offices they wished to represent no longer existed, having typically been converted into cubicles",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-lines",
+      "start_ms": 185468,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Agent Scully, thank you for coming on such short notice.",
+        "cue_start_ms": 185468,
+        "near": [
+          {
+            "text": "Come in.",
+            "cue_start_ms": 178253
+          },
+          {
+            "text": "Please...",
+            "cue_start_ms": 188721
+          }
+        ]
+      },
+      "text": "William B. Davis, the silent smoker in the corner, auditioned for the senior FBI agent, a part with three lines. He lost it and got the part with no lines.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "I auditioned for the senior FBI agent who had three lines.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "I didn't get that part—I got the part with no lines.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mulder-name",
+      "start_ms": 226509,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Um, he's an Oxford-educated psychologist",
+        "cue_start_ms": 226509,
+        "near": [
+          {
+            "text": "By reputation.",
+            "cue_start_ms": 224341
+          },
+          {
+            "text": "who wrote a monograph on serial killers and the occult",
+            "cue_start_ms": 229595
+          }
+        ]
+      },
+      "text": "Mulder was his mom's maiden name. And \"Fox\" isn't a nod to the network that aired it: it comes from a boyhood friend.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Fox Mulder",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385401329",
+          "quote": "Carter has said that he named Mulder after his mother's maiden name.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Fox Mulder",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385401329",
+          "quote": "Carter said he had a childhood friend named Fox.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "four-words",
+      "start_ms": 255246,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Are you familiar with the so-called X Files?",
+        "cue_start_ms": 255246,
+        "near": [
+          {
+            "text": "to an unassigned project outside the Bureau mainstream.",
+            "cue_start_ms": 252118
+          },
+          {
+            "text": "I believe they have to do with unexplained phenomena.",
+            "cue_start_ms": 258249
+          }
+        ]
+      },
+      "text": "The Smoking Man says only four audible words in the whole first season, yet he grows into the series' main villain.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Cigarette Smoking Man",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388579719",
+          "quote": "Although he utters only four audible words in the entire first season of the show, the Smoking Man eventually develops into the series' primary antagonist.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "believer-skeptic",
+      "start_ms": 277227,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "that you want me to debunk the X Files project, sir?",
+        "cue_start_ms": 277227,
+        "near": [
+          {
+            "text": "Am I to understand",
+            "cue_start_ms": 275392
+          },
+          {
+            "text": "Agent Scully, we trust",
+            "cue_start_ms": 280271
+          }
+        ]
+      },
+      "text": "Carter flipped the usual TV setup: the man is the believer and the woman the skeptic, a role that had traditionally been a man's.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "Carter decided to play against established stereotypes, making the male character a believer and the female a skeptic, as the latter role had traditionally been a male one on television.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vin-scully",
+      "start_ms": 321062,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm Dana Scully.",
+        "cue_start_ms": 321062,
+        "near": [
+          {
+            "text": "Agent Mulder.",
+            "cue_start_ms": 319477
+          },
+          {
+            "text": "I've been assigned to work with you.",
+            "cue_start_ms": 322439
+          }
+        ]
+      },
+      "text": "Scully is named after Carter's favorite sportscaster, the Dodgers' Vin Scully. Agent John Doggett, years later, got the name of Vin's broadcast partner.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Dana Scully",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388118790",
+          "quote": "Chris Carter named Scully after his favorite sportscaster, Vin Scully of the Los Angeles Dodgers.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Dana Scully",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388118790",
+          "quote": "John Doggett was likewise named after Vin Scully's longtime broadcasting partner, Jerry Doggett.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lambs-encounters",
+      "start_ms": 484559,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's why they put the \"I\" in FBI.",
+        "cue_start_ms": 484559,
+        "near": [
+          {
+            "text": "You have to know where to look.",
+            "cue_start_ms": 482223
+          },
+          {
+            "text": "See you tomorrow morning, Scully, bright and early.",
+            "cue_start_ms": 488396
+          }
+        ]
+      },
+      "text": "Producer and writer Glen Morgan called this pilot an impressive blend of The Silence of the Lambs and Close Encounters of the Third Kind.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "Producer and writer Glen Morgan felt that the episode's \"merging of Silence of the Lambs and Close Encounters of the Third Kind\" was impressive",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vancouver",
+      "start_ms": 551750,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This must be the place.",
+        "cue_start_ms": 551750,
+        "near": [
+          {
+            "text": "Please remain seated.",
+            "cue_start_ms": 549666
+          },
+          {
+            "text": "You didn't mention yesterday",
+            "cue_start_ms": 572062
+          }
+        ]
+      },
+      "text": "Bellefleur, Oregon is really the Vancouver area. The show stayed there for five years, moving to Los Angeles for its sixth season at Duchovny's behest.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "Filming for the episode took place in and around Vancouver, British Columbia, Canada.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "The series would use the Vancouver area for production for the next five years, although production would move to Los Angeles from the beginning of the sixth season at the behest of Duchovny.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "coat-hanger",
+      "start_ms": 576150,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yeah, the FBI got involved after the first three deaths",
+        "cue_start_ms": 576150,
+        "near": [
+          {
+            "text": "this case has already been investigated.",
+            "cue_start_ms": 574064
+          },
+          {
+            "text": "when local authorities failed to turn up any evidence.",
+            "cue_start_ms": 579862
+          }
+        ]
+      },
+      "text": "Fox was a long shot back then. Executive Danielle Gelber recalls NBC's Brandon Tartikoff still calling it \"the coat-hanger network.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film",
+          "url": "https://www.slashfilm.com/1528801/why-fox-executives-hesitated-greenlighting-the-x-files/",
+          "quote": "Fox was still being called 'the coat-hanger network' by [former NBC president] Brandon Tartikoff.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "graveyard",
+      "start_ms": 856513,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This isn't official procedure.",
+        "cue_start_ms": 856513,
+        "near": [
+          {
+            "text": "I got it.",
+            "cue_start_ms": 833699
+          },
+          {
+            "text": "Really?",
+            "cue_start_ms": 857848
+          }
+        ]
+      },
+      "text": "The Bellefleur graveyard is Queen Elizabeth Park, its first time playing a graveyard. It played one again in the fourth-season episode \"Kaddish.\"",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "The scene set in the Bellefleur graveyard was shot in Queen Elizabeth Park, marking the first time the location had been used to represent a graveyard; the location would later be used for the same purpose in the fourth season episode \"Kaddish.\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ethan",
+      "start_ms": 996653,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm way too wired. I'm going for a run.",
+        "cue_start_ms": 996653,
+        "near": [
+          {
+            "text": "Steven Spielberg.",
+            "cue_start_ms": 984182
+          },
+          {
+            "text": "You want to come?",
+            "cue_start_ms": 998197
+          }
+        ]
+      },
+      "text": "Two cut scenes gave Scully a boyfriend, Ethan Minette (Tim Ransom), added because Fox wanted romance. Carter found him \"very easy\" to remove.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "Two filmed scenes were cut from the final version of the episode.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "Both featured Tim Ransom as Scully's boyfriend, Ethan Minette.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "The addition of Scully's boyfriend was an attempt by Fox executives to create the romantic interest they felt was missing between Mulder and Scully.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "Carter ultimately found that it was \"very easy\" to remove the character from the episode",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "riverview",
+      "start_ms": 1026224,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ray Soames was a patient of mine, yes.",
+        "cue_start_ms": 1026224,
+        "near": [
+          {
+            "text": "Good night.",
+            "cue_start_ms": 1007957
+          },
+          {
+            "text": "I oversaw his treatment for just over a year",
+            "cue_start_ms": 1028351
+          }
+        ]
+      },
+      "text": "The psychiatric hospital is a disused building of Riverview Hospital in Coquitlam, where the crew first met producer R. W. Goodwin.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "The interior shots of the psychiatric hospital were filmed in a disused building owned by Riverview Hospital in Coquitlam, marking the first time the crew met producer R",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mack-survey",
+      "start_ms": 1170077,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I think those kids have been abducted.",
+        "cue_start_ms": 1170077,
+        "near": [
+          {
+            "text": "The truth?",
+            "cue_start_ms": 1168075
+          },
+          {
+            "text": "By who?",
+            "cue_start_ms": 1171581
+          }
+        ]
+      },
+      "text": "Carter had just read a survey by Dr. John Mack saying 10 percent of Americans believed they'd had contact with, or been abducted by, extraterrestrials.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film",
+          "url": "https://www.slashfilm.com/1528801/why-fox-executives-hesitated-greenlighting-the-x-files/",
+          "quote": "I had recently come upon a scientific survey done by Dr. John Mack.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "/Film",
+          "url": "https://www.slashfilm.com/1528801/why-fox-executives-hesitated-greenlighting-the-x-files/",
+          "quote": "It said that 10 percent of Americans believed they had contact with, been abducted by or believed in extraterrestrials.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lynn-valley",
+      "start_ms": 1333615,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Special Agent Dana Scully, FBI.",
+        "cue_start_ms": 1333615,
+        "near": [
+          {
+            "text": "Mulder?",
+            "cue_start_ms": 1317391
+          },
+          {
+            "text": "Drop your weapon.",
+            "cue_start_ms": 1335533
+          }
+        ]
+      },
+      "text": "The forest is Lynn Valley's Lower Seymour Conservation Reserve. The crew spent $9,000 building wooden paths so cast and gear could get through.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "The forest scenes were shot on location in Lynn Valley, in the Lower Seymour Conservation Reserve",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "The crew spent $9,000 building wooden pathways for equipment, cast, and crew to move easily through the area.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gelber-terrified",
+      "start_ms": 1474548,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We lost nine minutes.",
+        "cue_start_ms": 1474548,
+        "near": [
+          {
+            "text": "Brakes, steering, everything.",
+            "cue_start_ms": 1470043
+          },
+          {
+            "text": "Whoo!",
+            "cue_start_ms": 1476383
+          }
+        ]
+      },
+      "text": "Fox executive Danielle Gelber remembers reading this pilot alone late at night \"and being terrified... chilled to the bone.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film",
+          "url": "https://www.slashfilm.com/1528801/why-fox-executives-hesitated-greenlighting-the-x-files/",
+          "quote": "I remember reading the pilot alone in my house late at night and being terrified",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "/Film",
+          "url": "https://www.slashfilm.com/1528801/why-fox-executives-hesitated-greenlighting-the-x-files/",
+          "quote": "she said, \"chilled to the bone.\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "underwear",
+      "start_ms": 1609391,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What are they?",
+        "cue_start_ms": 1609391,
+        "near": [
+          {
+            "text": "Come on in.",
+            "cue_start_ms": 1583448
+          },
+          {
+            "text": "Mulder, what are they?!",
+            "cue_start_ms": 1612894
+          }
+        ]
+      },
+      "text": "Gillian Anderson was unhappy with this motel scene in underwear. Carter insists it was there to show how platonic the partnership is.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "Anderson has expressed displeasure with the scene in which Scully visits Mulder in his motel room in her underwear",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "Carter has explained that the scene was simply intended to highlight the platonic relationship between the two lead roles.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "samantha",
+      "start_ms": 1647929,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I was 12 when it happened.",
+        "cue_start_ms": 1647929,
+        "near": [
+          {
+            "text": "Take your time.",
+            "cue_start_ms": 1637794
+          },
+          {
+            "text": "My sister was eight.",
+            "cue_start_ms": 1651224
+          }
+        ]
+      },
+      "text": "Samantha Mulder vanished from the family home on Martha's Vineyard on November 27, 1973. She was 8 years old.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: Samantha Mulder",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380973095",
+          "quote": "On the evening of November 27, 1973, Samantha Mulder was apparently abducted by aliens from the Mulder family home on Martha's Vineyard, when she was 8 years old.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "melanie-green",
+      "start_ms": 1680545,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I came back, got recruited by the Bureau.",
+        "cue_start_ms": 1680545,
+        "near": [
+          {
+            "text": "Eventually, I went off to school in England.",
+            "cue_start_ms": 1677834
+          },
+          {
+            "text": "Seems I had a natural aptitude",
+            "cue_start_ms": 1683339
+          }
+        ]
+      },
+      "text": "Duchovny wanted a film career, but in 1993 his manager Melanie Green handed him the script for this pilot.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Fox Mulder",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385401329",
+          "quote": "At first, he wanted to base his acting career around films, but in 1993 his manager Melanie Green gave him a script of the pilot episode of The X-Files.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bombshell",
+      "start_ms": 1754327,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm here just like you... to solve this.",
+        "cue_start_ms": 1754327,
+        "near": [
+          {
+            "text": "You've got to trust me.",
+            "cue_start_ms": 1751533
+          },
+          {
+            "text": "I'm telling you this, Scully, because you need to know",
+            "cue_start_ms": 1762418
+          }
+        ]
+      },
+      "text": "Fox wanted a more glamorous \"bombshell\" as Scully. Anderson has said Pamela Anderson was the network's first choice.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Dana Scully",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388118790",
+          "quote": "Fox executives had wanted a more glamorous \"bombshell\" for the part",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Dana Scully",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388118790",
+          "quote": "Anderson stated that Pamela Anderson had actually been the network's first choice",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nosebleed",
+      "start_ms": 1997070,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm going to die, aren't I?",
+        "cue_start_ms": 1997070,
+        "near": [
+          {
+            "text": "Yes.",
+            "cue_start_ms": 1993691
+          },
+          {
+            "text": "I'm going to be next.",
+            "cue_start_ms": 1998988
+          }
+        ]
+      },
+      "text": "Toby Lindala built a prop so Sarah Koskoff could get a nosebleed on camera. In tests the tubing burst and the blood ran down her forehead instead.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "Make-up effects artist Toby Lindala was tasked with creating a prop which would allow actress Sarah Koskoff to simulate a nosebleed on-camera",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "during test shots, the prop's tubing burst, causing the stage blood to begin dripping down Koskoff's forehead, rather than from her nose.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "early-favorite",
+      "start_ms": 2209657,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We're going to pay a visit to Billy Miles.",
+        "cue_start_ms": 2209657,
+        "near": [
+          {
+            "text": "Where are we going?",
+            "cue_start_ms": 2208564
+          },
+          {
+            "text": "Now, we could stand here until the second coming",
+            "cue_start_ms": 2212493
+          }
+        ]
+      },
+      "text": "Fox was far warmer on Duchovny than on Anderson. Carter says he was an \"early favorite\" with the network.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "David Duchovny, on the other hand, was met with a more positive response from Fox, with Carter even saying he was an \"early favorite.\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leaf-vortex",
+      "start_ms": 2415530,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let her go.",
+        "cue_start_ms": 2415530,
+        "near": [
+          {
+            "text": "No!",
+            "cue_start_ms": 2414111
+          },
+          {
+            "text": "Leave her alone.",
+            "cue_start_ms": 2418699
+          }
+        ]
+      },
+      "text": "The swirling leaves are computer imagery by visual designer Mat Beck. Carter has said the shot was more complicated than the Normandy landings.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "featured a swirling vortex of leaves created using computer imagery by the series's visual designer Mat Beck, which Carter has described as more complicated to achieve than the Normandy landings.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "three-hours",
+      "start_ms": 2636917,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My reports are personal and subjective.",
+        "cue_start_ms": 2636917,
+        "near": [
+          {
+            "text": "Yes, sir.",
+            "cue_start_ms": 2635332
+          },
+          {
+            "text": "I don't think I've gone so far as to draw any conclusion",
+            "cue_start_ms": 2639420
+          }
+        ]
+      },
+      "text": "The final cut was assembled just three hours before Fox's preview. Carter says the test screening for Rupert Murdoch got \"spontaneous applause.\"",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "with the final version assembled only three hours before its preview screening for Fox executives",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "the episode's test screening for Rupert Murdoch and other Fox executives was met with \"spontaneous applause.\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "set-the-tone",
+      "start_ms": 2713452,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Agent Mulder believes we are not alone.",
+        "cue_start_ms": 2713452,
+        "near": [
+          {
+            "text": "Agent Mulder... what are his thoughts?",
+            "cue_start_ms": 2707988
+          },
+          {
+            "text": "Thank you, Agent Scully.",
+            "cue_start_ms": 2717706
+          }
+        ]
+      },
+      "text": "Writer Howard Gordon said \"the pilot set the tone of the show,\" setting up a premise and a cast in just \"forty-eight minutes.\"",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "Writer Howard Gordon stated that \"the pilot set the tone of the show really successfully,\" noting the difficulty inherent in introducing both a series' premise and its main cast in \"forty-eight minutes\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "knowledge-warehouse",
+      "start_ms": 2790000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Tomorrow.",
+        "cue_start_ms": 2782688,
+        "near": [
+          {
+            "text": "We need to talk, Scully.",
+            "cue_start_ms": 2775723
+          },
+          {
+            "text": "Yes.",
+            "cue_start_ms": 2780060
+          }
+        ]
+      },
+      "text": "The vast Pentagon evidence room where the implant is stored was really a document warehouse at the headquarters of Canadian TV network Knowledge.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "storing the implant amongst other identical ones in a vast evidence room within the Pentagon",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (The X-Files)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364719536",
+          "quote": "The episode's final warehouse scene was filmed in a document warehouse belonging to the headquarters of the Canadian television network Knowledge.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "snow-echo",
+      "start_ms": 2830000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Tomorrow.",
+        "cue_start_ms": 2782688,
+        "near": [
+          {
+            "text": "Yes.",
+            "cue_start_ms": 2780060
+          }
+        ]
+      },
+      "text": "Mark Snow's theme took shape when he rested his hand on his keyboard with an echo effect on. As a single it topped the charts in France and hit #2 in the UK.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Mark Snow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385977793",
+          "quote": "It began taking its eventual shape when Snow accidentally placed his hand on his keyboard while an echo sound effect was programmed",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Mark Snow",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385977793",
+          "quote": "the theme was released as a single, topping the charts in France and reaching #2 in the United Kingdom.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

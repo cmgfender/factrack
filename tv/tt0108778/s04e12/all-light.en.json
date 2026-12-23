@@ -1,0 +1,104 @@
+{
+  "format": "factrack/0.2",
+  "title": "Friends: The One with the Embryos",
+  "ids": {
+    "imdb": "tt0108778"
+  },
+  "episode": {
+    "season": 4,
+    "episode": 12
+  },
+  "reference": {
+    "edition": "Uncut DVD",
+    "runtime_ms": 1440000,
+    "release": "Friends.S04E12.The.One.with.the.Embryos.UNCUT.DVDRip.XviD-SAiNTS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "pets",
+      "start_ms": 48648,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "It's the chick.",
+        "cue_start_ms": 48648,
+        "near": [
+          {
+            "text": "Get up! Get up! Get up!",
+            "cue_start_ms": 35168
+          },
+          {
+            "text": "What is that noise?",
+            "cue_start_ms": 42442
+          },
+          {
+            "text": "She's going through some changes.",
+            "cue_start_ms": 50950
+          },
+          {
+            "text": "What kind of changes?",
+            "cue_start_ms": 54287
+          }
+        ]
+      },
+      "text": "The chick and the duck were meant to last one episode. The writers got so much material out of the pair they kept them around.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The One with the Embryos",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387968770",
+          "quote": "The chick and the duck, who first appeared in \"The One with a Chick and a Duck\" as Chandler and Joey's pets were used \"as a spark\" for the main plot. The animals were originally intended for one episode but because the producers believed they got \"so much mileage out of them\", they made recurring appearances.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "occupation",
+      "start_ms": 964430,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's not even a word!",
+        "cue_start_ms": 964430,
+        "near": [
+          {
+            "text": "Something to do with transponding.",
+            "cue_start_ms": 957389
+          },
+          {
+            "text": "He's a transponster!",
+            "cue_start_ms": 959858
+          },
+          {
+            "text": "I can get this! I can get this!",
+            "cue_start_ms": 967900
+          }
+        ]
+      },
+      "text": "The writers couldn’t have answered that one either. They only settled on statistical analysis and data reconfiguration when Chandler quit in season 9.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Friends: Oral History of the Trivia Game Episode \"The One with the Embryos\" - TV Guide",
+          "url": "https://www.tvguide.com/news/features/friends-oral-history-trivia-game-embryos-episode/",
+          "quote": "Kauffman: One of the things I really enjoy is the last question about Chandler's job because we had no idea. We had no idea what his job was or what we called it.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Friends: Oral History of the Trivia Game Episode \"The One with the Embryos\" - TV Guide",
+          "url": "https://www.tvguide.com/news/features/friends-oral-history-trivia-game-embryos-episode/",
+          "quote": "We didn't decide until Season 9 when he quit [what his job was -- statistical analysis and data reconfiguration].",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

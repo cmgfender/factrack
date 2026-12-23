@@ -1,0 +1,208 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Mandalorian: Chapter 1: The Mandalorian",
+  "ids": {
+    "imdb": "tt8111088"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 2178751,
+    "release": "The.Mandalorian.S01E01.INTERNAL.1080p.WEB.h264-SKGTV"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "huttese",
+      "start_ms": 111156,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "He says you spilled his drink.",
+        "cue_start_ms": 111156,
+        "near": [
+          {
+            "text": "It's fine.",
+            "cue_start_ms": 118290
+          },
+          {
+            "text": "It's on me.",
+            "cue_start_ms": 120126
+          }
+        ]
+      },
+      "text": "The alien chatter in the bar is real Huttese with a set meaning. The official site later printed the lines: 'Uba hasa mee yocola' means 'You spilled my drink.'",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "StarWars.com: Bounty Puck: Chapter 1 Trivia Gallery",
+          "url": "https://www.starwars.com/series/the-mandalorian/chapter-1-trivia-gallery",
+          "quote": "Jacta gratoog! (Close the door!)  |  Uba hasa mee yocola... (You spilled my drink)  |  Achuta, Mando! (Hey, Mando!)",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "StarWars.com: Bounty Puck: Chapter 1 Trivia Gallery",
+          "url": "https://www.starwars.com/series/the-mandalorian/chapter-1-trivia-gallery",
+          "quote": "You can learn to speak Huttese! Here's the dialogue from this episode and what was actually translated:",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "razor-model",
+      "start_ms": 595000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Probably not.",
+        "cue_start_ms": 580950,
+        "near": [
+          {
+            "text": "But I guess that's not gonna happen this year.",
+            "cue_start_ms": 578412
+          }
+        ]
+      },
+      "text": "In space, Mando's ship is usually a real model: printed in many 3D pieces, hand-finished at ILM, with working LED engine lights.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "VFX Voice: Miniature Work Highlights Hybrid Approach to The Mandalorian VFX (2020)",
+          "url": "https://vfxvoice.com/miniature-work-highlights-hybrid-approach-to-the-mandalorian-vfx/",
+          "quote": "After helping build it, Landis cut the ship up into many different pieces so they could be 3D printed on one of our high-fidelity units.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "VFX Voice: Miniature Work Highlights Hybrid Approach to The Mandalorian VFX (2020)",
+          "url": "https://vfxvoice.com/miniature-work-highlights-hybrid-approach-to-the-mandalorian-vfx/",
+          "quote": "The finished spaceship featured practical LED engine lighting and was shot using traditional motion control techniques involving multiple camera passes.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "legion-501",
+      "start_ms": 901081,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Please excuse his lack of decorum.",
+        "cue_start_ms": 901081,
+        "near": [
+          {
+            "text": "This is Doctor Pershing.",
+            "cue_start_ms": 898745
+          },
+          {
+            "text": "His enthusiasm outweighs his discretion.",
+            "cue_start_ms": 905086
+          }
+        ]
+      },
+      "text": "Short of stormtrooper armor for a shot, Favreau and Filoni called in fans from the 501st Legion costume group. Their armor went home screen-used.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "StarWars.com: SWCC 2019: 9 Things We Learned from The Mandalorian Panel (2019)",
+          "url": "https://www.starwars.com/news/swcc-2019-9-things-we-learned-from-the-mandalorian-panel",
+          "quote": "members of the Imperial fan cosplay group the 501st Legion answered, arriving on set for filming much to their surprise.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "StarWars.com: SWCC 2019: 9 Things We Learned from The Mandalorian Panel (2019)",
+          "url": "https://www.starwars.com/news/swcc-2019-9-things-we-learned-from-the-mandalorian-panel",
+          "quote": "At one point during filming, he realized they didn’t have enough sets of stormtrooper armor to complete a shot.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "StarWars.com: SWCC 2019: 9 Things We Learned from The Mandalorian Panel (2019)",
+          "url": "https://www.starwars.com/news/swcc-2019-9-things-we-learned-from-the-mandalorian-panel",
+          "quote": "The minute they left that day all their armor was screen-used",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "big-country",
+      "start_ms": 1553094,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Your ancestors rode the great Mythosaur.",
+        "cue_start_ms": 1553094,
+        "near": [
+          {
+            "text": "Do you have a Landspeeder or Speeder bike that I could hire?",
+            "cue_start_ms": 1546735
+          },
+          {
+            "text": "You are Mandalorian!",
+            "cue_start_ms": 1549881
+          },
+          {
+            "text": "Surely you can ride this young foal.",
+            "cue_start_ms": 1557433
+          },
+          {
+            "text": "Easy. Easy.",
+            "cue_start_ms": 1576663
+          }
+        ]
+      },
+      "text": "The riding lesson borrows from the western The Big Country (1958), in which an old hand teaches James McKay to ride a horse.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Chapter 1: The Mandalorian",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386643472",
+          "quote": "The Big Country (1958) also serves as an influence for the series, for the scene where the Mandalorian is trained to ride a Blurrg by Kuiil, similarly when James McKay is trained to ride a horse by a more experienced rancher.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "look-1977",
+      "start_ms": 1880769,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He's in there!",
+        "cue_start_ms": 1880769,
+        "near": [
+          {
+            "text": "Affirmative.",
+            "cue_start_ms": 1882104
+          }
+        ]
+      },
+      "text": "Favreau wanted the show to look as if shot in 1977 for the original Star Wars, so no shot could use an angle a real camera couldn't get.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "VFX Voice: Miniature Work Highlights Hybrid Approach to The Mandalorian VFX (2020)",
+          "url": "https://vfxvoice.com/miniature-work-highlights-hybrid-approach-to-the-mandalorian-vfx/",
+          "quote": "Jon himself stressed that he wanted to make things look like they had been filmed back in 1977 for the original Star Wars",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "VFX Voice: Miniature Work Highlights Hybrid Approach to The Mandalorian VFX (2020)",
+          "url": "https://vfxvoice.com/miniature-work-highlights-hybrid-approach-to-the-mandalorian-vfx/",
+          "quote": "not wanting to do shots that couldn’t be achieved with traditional cameras.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "format": "factrack/0.2",
+  "title": "Avatar: The Last Airbender: The Boy in the Iceberg",
+  "ids": {
+    "imdb": "tt0417299"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1400000,
+    "release": "Avatar.The.Last.Airbender.S01E01.The.Boy.in.the.Iceberg.1080p.AMZN.WEB-DL.DD+2.0.H.264-CtrlHD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "kisu",
+      "start_ms": 9000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My grandmother used to",
+        "cue_start_ms": 17767,
+        "near": [
+          {
+            "text": "tell me stories about the old days--",
+            "cue_start_ms": 19700
+          }
+        ]
+      },
+      "text": "Every bending style is a real martial art. The creators hired Sifu Kisu of the Harmonious Fist Chinese Athletic Association to consult on the moves.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Avatar: The Last Airbender",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392073520",
+          "quote": "The gestures used by the \"bender\" characters are derived from Chinese martial arts, for which the creators employed Sifu Kisu of the Harmonious Fist Chinese Athletic Association as a consultant.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "filoni",
+      "start_ms": 757067,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Aang. Aang, wake up!",
+        "cue_start_ms": 757067,
+        "near": []
+      },
+      "text": "Director Dave Filoni, later of Star Wars, storyboarded the first two episodes on tiny Post-its that covered all four walls of an office at Nickelodeon.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Den of Geek",
+          "url": "https://www.denofgeek.com/tv/avatar-the-last-airbender-two-college-friends-created-best-show-of-all-time/",
+          "quote": "I storyboarded the first two episodes on tiny Post-Its, which took up all four walls of an entire office at Nickelodeon.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: The Boy in the Iceberg",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1360927134",
+          "quote": "The episode was directed by Dave Filoni",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

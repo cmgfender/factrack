@@ -1,0 +1,79 @@
+{
+  "format": "factrack/0.2",
+  "title": "How to Train Your Dragon",
+  "ids": {
+    "imdb": "tt0892769"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 5880000,
+    "release": "How.To.Train.Your.Dragon.2010.DVDRip.XviD-TASTE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "panther",
+      "start_ms": 1739584,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Toothless.",
+        "cue_start_ms": 1739584,
+        "near": [
+          {
+            "text": "I could have sworn you had...",
+            "cue_start_ms": 1741586
+          },
+          {
+            "text": "I don't have any more!",
+            "cue_start_ms": 1755333
+          }
+        ]
+      },
+      "text": "There’s a black panther in the design of Toothless. His oversized eyes and ears give him a way to tell us what he’s feeling.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: How to Train Your Dragon (2010 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392206254",
+          "quote": "The dragons' designers made sure to create animals that were comical and also innovative compared to other dragon fiction. Toothless in particular tried to combine various dragon traits in a black panther-inspired design, that also had large ears and eyes to convey emotion better.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "garden",
+      "start_ms": 3355799,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "All right, I admit it. This is pretty cool.",
+        "cue_start_ms": 3355799,
+        "near": [
+          {
+            "text": "Hiccup, your final exam is tomorrow.",
+            "cue_start_ms": 3369212
+          }
+        ]
+      },
+      "text": "Imagine trying this on the Toothless of the book. Hiccup thinks he’s got a tiny Common or Garden Dragon. The movie gave him a Night Fury big enough to seat two.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: How to Train Your Dragon (2010 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392206254",
+          "quote": "In the novel, Hiccup's dragon, Toothless, is believed to be a Common or Garden Dragon, a small breed. In the film, Toothless is an injured Night Fury, the rarest species of all dragons, far faster, aerodynamic and more powerful than the other species, and is large enough to serve as a flying mount for both Hiccup and Astrid.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

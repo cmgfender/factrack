@@ -1,0 +1,19 @@
+{
+  "en": {
+    "tier": "silver",
+    "next": [
+      {
+        "need": "master-coverage",
+        "window_ms": 300000,
+        "have": 0.65,
+        "want": 0.8
+      },
+      {
+        "need": "gap",
+        "from_ms": 2715542,
+        "to_ms": 3668250,
+        "longest_ms": 900000
+      }
+    ]
+  }
+}

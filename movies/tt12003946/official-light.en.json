@@ -1,0 +1,47 @@
+{
+  "format": "factrack/0.2",
+  "title": "Violent Night",
+  "ids": {
+    "imdb": "tt12003946"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6431780,
+    "release": "Violent.Night.2022.720P.WebDl.English.Msubs.Vegamovies.to"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "final-fight-cold",
+      "start_ms": 5588780,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Yeah, over here. Over here.",
+        "cue_start_ms": 5582780,
+        "near": [
+          {
+            "text": "Come on. Come on. Come on.",
+            "cue_start_ms": 5580903
+          }
+        ]
+      },
+      "text": "This last fight was shot at minus 25, in the middle of the night and the middle of nowhere.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TheWrap: 'Violent Night' Director Tommy Wirkola on Maintaining Heart Among the Chaos (2022)",
+          "url": "https://www.thewrap.com/violent-night-tommy-wirkola-interview",
+          "quote": "Like final fight in the film is shot in -25 in the middle of the night, in the middle of nowhere. But it really shows that we were there and we were outside and we were shooting in that environment.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

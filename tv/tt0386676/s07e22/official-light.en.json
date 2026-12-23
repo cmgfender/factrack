@@ -1,0 +1,128 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Office: Goodbye, Michael",
+  "ids": {
+    "imdb": "tt0386676"
+  },
+  "episode": {
+    "season": 7,
+    "episode": 22
+  },
+  "reference": {
+    "runtime_ms": 2133625,
+    "release": "The.Office.US.S07E22-E23.Goodbye.Michael.(Pt1&2).1080p.BluRay.x264-DEiMOS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "altitude",
+      "start_ms": 8641,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Just up here getting used to the altitude.",
+        "cue_start_ms": 7641,
+        "near": [
+          {
+            "text": "Well, I'm moving to Colorado to start my new life with Holly.",
+            "cue_start_ms": 4071
+          },
+          {
+            "text": "Michael? Yes?",
+            "cue_start_ms": 10577
+          },
+          {
+            "text": "I've got a treat for you.",
+            "cue_start_ms": 11812
+          }
+        ]
+      },
+      "text": "A little extra altitude really did come with this job. Michael and Dwight are standing on the roof of the building where the writers worked.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Goodbye, Michael",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388469715",
+          "quote": "The cold open was filmed on the roof of the building where the show's writers work, the scene with Pam at the movie theater was filmed on-location at the Fox Theater Pomona in Pomona, California, and the airport scene was filmed at LA/Ontario International Airport in Ontario, California, depicted in the episode as Wilkes-Barre/Scranton International Airport.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "holly",
+      "start_ms": 769367,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "No. No, I just needed to hear your voice.",
+        "cue_start_ms": 767367,
+        "near": [
+          {
+            "text": "What is the name of our town?",
+            "cue_start_ms": 761361
+          },
+          {
+            "text": "Is something wrong? Are you okay?",
+            "cue_start_ms": 764897
+          },
+          {
+            "text": "Oh, you mean this?",
+            "cue_start_ms": 770103
+          }
+        ]
+      },
+      "text": "This is Amy Ryan’s farewell to the series too. Holly gets to be part of Michael’s last day entirely by voice.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Goodbye, Michael",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388469715",
+          "quote": "Additionally, it is also Amy Ryan’s final appearance on the show, although she only provided her voice for the episode.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "ping",
+      "start_ms": 1731195,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "It's Ping!",
+        "cue_start_ms": 1730195,
+        "near": [
+          {
+            "text": "He's coming right in.",
+            "cue_start_ms": 1726558
+          },
+          {
+            "text": "Hi, everybody!",
+            "cue_start_ms": 1727826
+          },
+          {
+            "text": "And I'm here to say goodbye to all you wonderful people.",
+            "cue_start_ms": 1732497
+          }
+        ]
+      },
+      "text": "Ping has turned up at work before, in “The Dundies” and “The Seminar.”",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Goodbye, Michael",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388469715",
+          "quote": "Michael's character Ping appears, having previously appeared in \"The Dundies\" and \"The Seminar.\" It also featured the reforming of the Party Planning Committee after being broken up in \"Moroccan Christmas\", and briefly showed Creed's continual habit of using the women's bathroom as seen in \"Women's Appreciation\".",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

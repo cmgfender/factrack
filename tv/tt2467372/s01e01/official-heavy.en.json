@@ -1,0 +1,934 @@
+{
+  "format": "factrack/0.2",
+  "title": "Brooklyn Nine-Nine: Pilot",
+  "ids": {
+    "imdb": "tt2467372"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1365000,
+    "release": "Brooklyn.Nine-Nine.S01E01.1080p.BluRay.x264-BORDURE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "lord-miller",
+      "start_ms": 3044,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This job is eating me alive.",
+        "cue_start_ms": 3044,
+        "near": [
+          {
+            "text": "I can't breathe anymore.",
+            "cue_start_ms": 5588
+          }
+        ]
+      },
+      "text": "The pilot was directed by Phil Lord and Christopher Miller, the duo behind 21 Jump Street, so an undercover-cop spoof is right in their wheelhouse. They later directed Project Hail Mary.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "directed by Phil Lord and Christopher Miller",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Phil Lord and Christopher Miller",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389542863",
+          "quote": "They were the directors of the live-action comedy films 21 Jump Street (2012) and 22 Jump Street (2014), and the science fiction adventure film Project Hail Mary (2026).",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "barney",
+      "start_ms": 30488,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So, the store was hit about two hours ago.",
+        "cue_start_ms": 30488,
+        "near": [
+          {
+            "text": "Get it together, man. Okay?",
+            "cue_start_ms": 28319
+          },
+          {
+            "text": "They took mostly tablets, laptops, and cameras.",
+            "cue_start_ms": 32281
+          }
+        ]
+      },
+      "text": "Creators Dan Goor and Michael Schur, friends since Harvard and colleagues on Parks and Recreation, set this in a squad room because they felt TV comedy had barely used one since Barney Miller.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Brooklyn Nine-Nine",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391520835",
+          "quote": "Writers and producers Michael Schur and Dan Goor, who had known each other since they were students at Harvard University, and had collaborated on the sitcom Parks and Recreation, conceived the idea to set a comedy in a police station, a setting they felt had been insufficiently used in television comedies since Barney Miller.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "snl",
+      "start_ms": 55471,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I had an informant on the inside.",
+        "cue_start_ms": 55471,
+        "near": [
+          {
+            "text": "And how do you know that?",
+            "cue_start_ms": 53803
+          },
+          {
+            "text": "He's been here for years.",
+            "cue_start_ms": 57723
+          }
+        ]
+      },
+      "text": "Andy Samberg took days to say yes. He hadn't seen a script, he'd just finished seven years on SNL, and a hit would mean years of his life.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "Samberg took days after being offered the role to sign on",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "Well, I hadn't seen a script. And I just did seven years on SNL.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "but if it works, it will be years of my life",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sabotage",
+      "start_ms": 98000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Don't walk away from me!",
+        "cue_start_ms": 95971,
+        "near": []
+      },
+      "text": "The theme riffs on the Beastie Boys' \"Sabotage\", a nod to Spike Jonze's video that dressed the band up as a '70s cop show.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "Brooklyn Nine-Nine's theme riffs on the Beastie Boys' 'Sabotage,'",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "It's a nod to Spike Jonze's epic, iconic video for the song, featuring the mustachioed-out Beasties in full on homage mode to cop shows of the '70s.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "precinct",
+      "start_ms": 128000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "J.P., update on the Morgenthau murder?",
+        "cue_start_ms": 132424,
+        "near": [
+          {
+            "text": "Yeah. Good news for all you murder fans.",
+            "cue_start_ms": 135051
+          }
+        ]
+      },
+      "text": "The station you see outside is the real 78th Precinct, a block south of Barclays Center. There's no actual 99th: Brooklyn precincts can run up to 99, but none has been given that number.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "is the actual 78th Precinct building at the corner of Sixth Avenue and Bergen Street, one block south of the Barclays Center",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Brooklyn Nine-Nine",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391520835",
+          "quote": "If the 99th Precinct were real, it would be considered a Brooklyn police precinct (where numbers can theoretically range from 60 to 99), but no precinct has yet been assigned the number \"99\".",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "terry-name",
+      "start_ms": 168585,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Okay. I want you on this.",
+        "cue_start_ms": 168585,
+        "near": [
+          {
+            "text": "We're heading back when they're done.",
+            "cue_start_ms": 167292
+          },
+          {
+            "text": "It's gonna be priority one for the new CO.",
+            "cue_start_ms": 169961
+          }
+        ]
+      },
+      "text": "Sergeant Terry Jeffords doesn't just share Terry Crews's first name. The character is based on the actor playing him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Brooklyn Nine-Nine characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377984386",
+          "quote": "is based on and portrayed by Terry Crews",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vocab",
+      "start_ms": 261970,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "following every rule in the Patrol Guide.",
+        "cue_start_ms": 261970,
+        "near": [
+          {
+            "text": "who's only concerned with",
+            "cue_start_ms": 260886
+          },
+          {
+            "text": "Meep, morp, zeep!",
+            "cue_start_ms": 265182
+          }
+        ]
+      },
+      "text": "Goor says the police setting was the key: viewers already know the language of cop shows, so the jokes can use it as a shortcut.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Bullseye with Jesse Thorn",
+          "url": "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-brooklyn-nine-nine-showrunner-co-creator-dan-goor",
+          "quote": "we would be able to lean on the history of cop comedy and buddy cop comedy and also really utilize the sort of vocabulary of cop television shows as a shortcut, so that people would instantly recognize the world and feel comfortable in it",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "holt-emmys",
+      "start_ms": 325409,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm your new Commanding Officer, Captain Ray Holt.",
+        "cue_start_ms": 325409,
+        "near": []
+      },
+      "text": "Holt's deadpan earned Andre Braugher four Emmy nominations for Outstanding Supporting Actor in a Comedy Series.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Andre Braugher",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391564979",
+          "quote": "For his performance in Brooklyn Nine-Nine, he was nominated for four Primetime Emmy Awards for Outstanding Supporting Actor in a Comedy Series.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cagney",
+      "start_ms": 371664,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Cagney and Lacey.",
+        "cue_start_ms": 371664,
+        "near": [
+          {
+            "text": "A year ago, my wife and I had twin baby girls, uh…",
+            "cue_start_ms": 366993
+          },
+          {
+            "text": "They have adorable chubby cheeks.",
+            "cue_start_ms": 373040
+          }
+        ]
+      },
+      "text": "Terry named his twins after Cagney & Lacey, the CBS show about two New York City police detectives.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Cagney & Lacey",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388002885",
+          "quote": "Cagney & Lacey is an American police procedural drama television series that aired on the CBS television network",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Cagney & Lacey",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388002885",
+          "quote": "The show is about two New York City police detectives who lead very different lives",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ritchson",
+      "start_ms": 402778,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Scully, Hitchcock, and Daniels.",
+        "cue_start_ms": 402778,
+        "near": [
+          {
+            "text": "They're pretty much worthless.",
+            "cue_start_ms": 404780
+          }
+        ]
+      },
+      "text": "Scully and Hitchcock got their own origin episode later, with Alan Ritchson, now Reacher, as young Scully. Goor says they seriously talked about an eighties spin-off.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TV Insider",
+          "url": "https://www.tvinsider.com/1296198/brooklyn-nine-nine-nycc-dan-goor-interview-audition-stories-heist-episodes-sunset-pi/",
+          "quote": "the Hitchcock and Scully origin episode, in which Alan Ritchson portrayed a younger version of Scully",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TV Insider",
+          "url": "https://www.tvinsider.com/1296198/brooklyn-nine-nine-nycc-dan-goor-interview-audition-stories-heist-episodes-sunset-pi/",
+          "quote": "we really talked very seriously about whether or not there was an eighties spin-off",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lotruglio",
+      "start_ms": 429388,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Charles Boyle. He's a grinder.",
+        "cue_start_ms": 429388,
+        "near": [
+          {
+            "text": "Yes, you will.",
+            "cue_start_ms": 426927
+          },
+          {
+            "text": "Not the most brilliant detective,",
+            "cue_start_ms": 431223
+          }
+        ]
+      },
+      "text": "Joe Lo Truglio came up in the sketch troupe The State and was in Wet Hot American Summer and Superbad before Boyle.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Joe Lo Truglio",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387225564",
+          "quote": "he also was a cast member on the television series The State and Reno 911!",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Joe Lo Truglio",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387225564",
+          "quote": "His notable film roles include Wet Hot American Summer, I Love You, Man, Superbad",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oltl",
+      "start_ms": 450994,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "She's got seven brothers.",
+        "cue_start_ms": 450994,
+        "near": [
+          {
+            "text": "So she's always trying to prove she's tough.",
+            "cue_start_ms": 452120
+          }
+        ]
+      },
+      "text": "Melissa Fumero's first job was on the soap One Life to Live. She got the offer hours after her last exam at NYU. Amy was her first main role.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Melissa Fumero",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389917154",
+          "quote": "Hours after her final exam at NYU, she was offered the role of Adriana Cramer on the soap opera One Life to Live",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Melissa Fumero",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389917154",
+          "quote": "she had her first main role as Amy Santiago in the comedy series Brooklyn Nine-Nine",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ninety-nine",
+      "start_ms": 499167,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "But I want to make it the best one in Brooklyn.",
+        "cue_start_ms": 499167,
+        "near": [
+          {
+            "text": "This precinct is doing fine.",
+            "cue_start_ms": 497874
+          },
+          {
+            "text": "And I need your help.",
+            "cue_start_ms": 501837
+          }
+        ]
+      },
+      "text": "Fox ordered thirteen episodes on May 8, 2013, then picked the show up for a full 22-episode season that October.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "On May 8, 2013, Fox placed a thirteen-episode order for the single-camera ensemble comedy.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "The series was picked up for a full season of 22 episodes in October 2013.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jamon",
+      "start_ms": 560478,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Jamon Iberico is an amazing cured ham from Spain.",
+        "cue_start_ms": 560478,
+        "near": [
+          {
+            "text": "$6,000 for a ham?",
+            "cue_start_ms": 558476
+          },
+          {
+            "text": "They had it at my uncle's funeral.",
+            "cue_start_ms": 564566
+          }
+        ]
+      },
+      "text": "Boyle knows his ham: jamón ibérico comes from pigs that eat acorns in Spanish oak groves, then cures for at least twelve months, sometimes up to 48.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: Jamón ibérico",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388841321",
+          "quote": "to feed naturally on grass, herbs, acorns, chestnuts, and roots",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Jamón ibérico",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388841321",
+          "quote": "The curing process then takes at least twelve months, although some producers cure their jamones ibéricos for up to 48 months.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "film-forum",
+      "start_ms": 610278,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "playing at the Film Forum this week.",
+        "cue_start_ms": 610278,
+        "near": [
+          {
+            "text": "there's an old movie festival",
+            "cue_start_ms": 608193
+          },
+          {
+            "text": "You want to go?",
+            "cue_start_ms": 613491
+          }
+        ]
+      },
+      "text": "Film Forum is real: a nonprofit cinema on West Houston Street, founded in 1970 and known for its revival programs.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Film Forum",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1372176177",
+          "quote": "The Film Forum is a nonprofit movie theater at 209 West Houston Street in Greenwich Village, Manhattan, New York City. Founded in 1970, it screens first-run independent and foreign films alongside a repertory program of revivals",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mustang",
+      "start_ms": 660663,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's an old Mustang. It's pretty sweet.",
+        "cue_start_ms": 660663,
+        "near": [
+          {
+            "text": "Jake has to give her his car.",
+            "cue_start_ms": 658786
+          },
+          {
+            "text": "If he gets more arrests,",
+            "cue_start_ms": 663165
+          }
+        ]
+      },
+      "text": "The show later pins it down: Jake's old Mustang is a 1967 Ford Mustang, which he bought outright on his first day as a cop.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Brooklyn Nine-Nine characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377984386",
+          "quote": "He has a strong emotional tie to his muscle car, a 1967 Ford Mustang, which he buys outright on his first day as a cop.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "armisen",
+      "start_ms": 712840,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mmm-hmm. Mlepnos.",
+        "cue_start_ms": 712840,
+        "near": [
+          {
+            "text": "What's your name? My name?",
+            "cue_start_ms": 711130
+          },
+          {
+            "text": "Can you spell that, please?",
+            "cue_start_ms": 714300
+          }
+        ]
+      },
+      "text": "Mlepnos is guest star Fred Armisen, an SNL cast member from 2002 to 2013, so he overlapped with Samberg's SNL years of 2005 to 2012.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Fred Armisen",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391569240",
+          "quote": "guest-star appearances in television shows such as 30 Rock, Parks and Recreation, Brooklyn Nine-Nine",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Fred Armisen",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391569240",
+          "quote": "Saturday Night Live (SNL) from 2002 to 2013",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Andy Samberg",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392210673",
+          "quote": "Saturday Night Live from 2005 to 2012",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "training",
+      "start_ms": 870832,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "NYPD. Everyone, down!",
+        "cue_start_ms": 870832,
+        "near": [
+          {
+            "text": "Kill. And scene.",
+            "cue_start_ms": 867162
+          },
+          {
+            "text": "Ma'am, if you could just get down.",
+            "cue_start_ms": 873502
+          }
+        ]
+      },
+      "text": "For the raids, Fumero says the cast got police and firearms training to prepare.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Melissa Fumero",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389917154",
+          "quote": "To prepare, she and Brooklyn's cast received police and firearm training.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "die-hard",
+      "start_ms": 898485,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ow! Ratko! I'm getting mad!",
+        "cue_start_ms": 898485,
+        "near": [
+          {
+            "text": "Whoa. Whoa, whoa.",
+            "cue_start_ms": 897400
+          },
+          {
+            "text": "That's a waste of Manchego!",
+            "cue_start_ms": 899903
+          }
+        ]
+      },
+      "text": "The action-comedy mix is deliberate. Goor calls himself a huge Die Hard fan, and Jake goes on to quote Die Hard throughout the series.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Bullseye with Jesse Thorn",
+          "url": "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-brooklyn-nine-nine-showrunner-co-creator-dan-goor",
+          "quote": "I’m a huge Die Hard fan. Lethal Weapon. There’s such a history of mixing the action and the comedy.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: List of Brooklyn Nine-Nine characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377984386",
+          "quote": "He often quotes and makes references to Die Hard",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "studio",
+      "start_ms": 936147,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Is he seriously assigning me to the records room?",
+        "cue_start_ms": 936147,
+        "near": [
+          {
+            "text": "I mean, why do we even have a records room?",
+            "cue_start_ms": 938692
+          }
+        ]
+      },
+      "text": "Brooklyn only on screen: the precinct interiors were shot at CBS Studio Center in Studio City, Los Angeles.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "The series is filmed at CBS Studio Center in Studio City, Los Angeles.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "disco",
+      "start_ms": 966804,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's over, Disco Man.",
+        "cue_start_ms": 966804,
+        "near": [
+          {
+            "text": "In 1981, he caught the Disco Strangler.",
+            "cue_start_ms": 961591
+          },
+          {
+            "text": "Put down the yo-yo and back away from the girl.",
+            "cue_start_ms": 968639
+          }
+        ]
+      },
+      "text": "The Disco Strangler in the flashback is an uncredited Kevin McDonald of The Kids in the Hall.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "Kevin McDonald as Disco Strangler (Ernest Zumowski) (uncredited)",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Kevin McDonald",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384627871",
+          "quote": "He is a member of the comedy troupe The Kids in the Hall",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rosa-bi",
+      "start_ms": 1016979,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You think I'm opinionated?",
+        "cue_start_ms": 1016979,
+        "near": [
+          {
+            "text": "because you're sort of opinionated.",
+            "cue_start_ms": 1014518
+          },
+          {
+            "text": "Okay, here's an opinion for you.",
+            "cue_start_ms": 1018439
+          }
+        ]
+      },
+      "text": "Beatriz shaped Rosa's later coming-out story. Goor says she inspired the character being bi, since she is bisexual herself, and she wanted Rosa to say the word.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Bullseye with Jesse Thorn",
+          "url": "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-brooklyn-nine-nine-showrunner-co-creator-dan-goor",
+          "quote": "who actually was the inspiration for her character being bi, because she, herself, is bisexual",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Bullseye with Jesse Thorn",
+          "url": "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-brooklyn-nine-nine-showrunner-co-creator-dan-goor",
+          "quote": "She wanted the character to say, “I’m bisexual.” And to use those words.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "holt-gay",
+      "start_ms": 1138435,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Because I'm gay.",
+        "cue_start_ms": 1138435,
+        "near": [
+          {
+            "text": "why'd it take you so long to get your first command?",
+            "cue_start_ms": 1134638
+          }
+        ]
+      },
+      "text": "This reveal set up a TV first: a lead character who is an openly gay, no-nonsense black captain in a same-sex interracial marriage.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Brooklyn Nine-Nine",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391520835",
+          "quote": "Portraying Captain Raymond Holt, a lead character, as an openly gay, no-nonsense black man in a same-sex interracial marriage is unprecedented in cinema and television.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "holt-history",
+      "start_ms": 1201581,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "but they put me in a public affairs unit.",
+        "cue_start_ms": 1201581,
+        "near": [
+          {
+            "text": "I made Captain,",
+            "cue_start_ms": 1200038
+          },
+          {
+            "text": "I was a good soldier.",
+            "cue_start_ms": 1203959
+          }
+        ]
+      },
+      "text": "Later episodes fill in this history: Holt came out in 1987 and spent twelve years in the Community Affairs Bureau before he got the Nine-Nine.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Brooklyn Nine-Nine characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377984386",
+          "quote": "He came out in 1987 and led a group that supported LGBTQ African-American NYPD members",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: List of Brooklyn Nine-Nine characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377984386",
+          "quote": "spent twelve years in the Community Affairs Bureau immediately prior to promoting to Captain of the Nine-Nine",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ratings",
+      "start_ms": 1235073,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fantastic. 3,000 identical blue doors.",
+        "cue_start_ms": 1235073,
+        "near": [
+          {
+            "text": "Looks like we all got door duty.",
+            "cue_start_ms": 1237659
+          }
+        ]
+      },
+      "text": "The pilot drew 6.17 million viewers on Fox on September 17, 2013.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "The pilot was watched by 6.17 million viewers",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "It aired on Fox in the United States on September 17, 2013.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nbc-save",
+      "start_ms": 1293131,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "you'll see Detectives Boyle and Diaz.",
+        "cue_start_ms": 1293131,
+        "near": [
+          {
+            "text": "'Cause if you take a look to your left",
+            "cue_start_ms": 1291504
+          },
+          {
+            "text": "Right there is Detective Santiago.",
+            "cue_start_ms": 1295884
+          }
+        ]
+      },
+      "text": "NBC passed on the show at first. When Fox cancelled it after five seasons, fans campaigned and NBC picked it up just thirty hours later.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Brooklyn Nine-Nine",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391520835",
+          "quote": "NBC, passed on airing it, so the duo sold it to Fox",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Brooklyn Nine-Nine",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391520835",
+          "quote": "Fox canceled the series after five seasons in May 2018.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Brooklyn Nine-Nine",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391520835",
+          "quote": "After fans launched a social-media campaign calling for a renewal, and only thirty hours following the show's cancellation by Fox, Goor announced that NBC had picked up the series",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "globes",
+      "start_ms": 1324372,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Boom! Nailed it!",
+        "cue_start_ms": 1324372,
+        "near": [
+          {
+            "text": "and you want us to all wear that same uniform.",
+            "cue_start_ms": 1321702
+          },
+          {
+            "text": "Yes, you did. Now, just arrest Ratko.",
+            "cue_start_ms": 1325790
+          }
+        ]
+      },
+      "text": "Nailed it, indeed: the first season won the Golden Globe for best comedy series, and Samberg won best actor in a comedy the same night.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Brooklyn Nine-Nine",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391520835",
+          "quote": "The first season won the Golden Globe Award for Best Television Series – Musical or Comedy, and on the same night, Samberg won the Golden Globe Award for Best Actor – Television Series Musical or Comedy.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

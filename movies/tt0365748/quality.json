@@ -1,0 +1,55 @@
+{
+  "en": {
+    "tier": "gold",
+    "next": [
+      {
+        "need": "check",
+        "notes": [
+          "apartment",
+          "aspirin",
+          "best-man",
+          "bin",
+          "bite",
+          "bowie",
+          "clubbers",
+          "conductor",
+          "cure",
+          "dance",
+          "deal",
+          "doorway",
+          "heat",
+          "island",
+          "kate",
+          "lager",
+          "local",
+          "plane",
+          "poster",
+          "skip",
+          "trail"
+        ]
+      },
+      {
+        "need": "coverage",
+        "window_ms": 180000,
+        "have": 0.75,
+        "want": 0.8,
+        "spoilers": false
+      },
+      {
+        "need": "gap",
+        "from_ms": 4574028,
+        "to_ms": 5717166,
+        "longest_ms": 480000,
+        "spoilers": false
+      },
+      {
+        "need": "signoff"
+      },
+      {
+        "need": "people",
+        "have": 0,
+        "want": 10
+      }
+    ]
+  }
+}

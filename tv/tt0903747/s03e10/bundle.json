@@ -1,0 +1,249 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Breaking Bad: Fly",
+  "ids": {
+    "imdb": "tt0903747"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 10
+  },
+  "reference": {
+    "runtime_ms": 2721246,
+    "release": "Breaking.Bad.S03E10.720p.WEB-DL.DD5.1.H.264-RTARHD-eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "trucks",
+    "lullaby",
+    "quiet",
+    "jane",
+    "company"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 2721246,
+      "notes": {
+        "company": 930012,
+        "jane": 1987104,
+        "lullaby": 2267565,
+        "quiet": 1823400,
+        "trucks": 172212
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953443617,
+        "release": "Breaking.Bad.S03E10.720p.WEB-DL.DD5.1.H.264-RTARHD-eng.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "company",
+      "start_ms": 930012,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "No cooking until this fly is dealt with.",
+        "cue_start_ms": 927012,
+        "near": [
+          {
+            "text": "Have you not heard a word I said?",
+            "cue_start_ms": 923864
+          },
+          {
+            "text": "Have I been speaking to myself?",
+            "cue_start_ms": 930527
+          },
+          {
+            "text": "The timer went off.",
+            "cue_start_ms": 933085
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hank, Marie and Walt Jr. all get billing. Once you subtract the laundry extras, the entire on-screen cast is Bryan Cranston and Aaron Paul.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Fly (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364203106",
+          "quote": "Apart from extras in the laundromat, Bryan Cranston and Aaron Paul are the only two actors who appear in the episode. Series regulars Dean Norris (Hank), Betsy Brandt (Marie), and RJ Mitte (Walt Jr.) are credited but do not appear.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jane",
+      "start_ms": 1987104,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "It was the night Jane died.",
+        "cue_start_ms": 1983104,
+        "near": [
+          {
+            "text": "How could I possibly...",
+            "cue_start_ms": 1963532
+          },
+          {
+            "text": "I know the moment.",
+            "cue_start_ms": 1976829
+          },
+          {
+            "text": "I was at home and...",
+            "cue_start_ms": 1994783
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Bryan Cranston’s tears when Walt watched Jane die were unscripted. He’d imagined his own daughter, Taylor Dearden, in Krysten Ritter’s place.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Phoenix (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383473903",
+          "quote": "Actress Krysten Ritter recounted filming her character's death scene and its effect on her: \"It wasn't really until we were shooting it that the whole death around the character hit me.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Phoenix (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383473903",
+          "quote": "Cranston’s crying during the scene was not scripted, having become emotional after imagining his daughter, Taylor Dearden, in Ritter’s place as the scene was being filmed.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true,
+      "spoiler": true
+    },
+    {
+      "id": "lullaby",
+      "start_ms": 2267565,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "She was singing a lullaby.",
+        "cue_start_ms": 2265565,
+        "near": [
+          {
+            "text": "Skyler and Holly were in another room.",
+            "cue_start_ms": 2253238
+          },
+          {
+            "text": "I could hear them on the baby monitor.",
+            "cue_start_ms": 2259158
+          },
+          {
+            "text": "If had just lived right up to that moment",
+            "cue_start_ms": 2276826
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Remember the lullaby over the opening shots? Anna Gunn’s voice came from “Phoenix,” the very episode in which Walt met Jane’s father.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Fly (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364203106",
+          "quote": "Anna Gunn (Skyler)'s voice is heard in the episode, but it is reused audio from the second-season episode \"Phoenix\".",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Fly (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364203106",
+          "quote": "He finally decides the perfect moment to die would have been the night Jane Margolis died, telling Jesse of his conversation with her father Donald.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Phoenix (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383473903",
+          "quote": "Walt goes to a bar to unwind, where he unknowingly sits next to Donald.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "quiet",
+      "start_ms": 1823400,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "There was some perfect moment,",
+        "cue_start_ms": 1819400,
+        "near": [
+          {
+            "text": "That's great.",
+            "cue_start_ms": 1805210
+          },
+          {
+            "text": "Yeah, I had to have enough to leave them.",
+            "cue_start_ms": 1828438
+          },
+          {
+            "text": "That was the whole point.",
+            "cue_start_ms": 1833275
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Vince Gilligan liked having a stretch this quiet even apart from the budget savings. He felt it made the big, explosive episodes hit harder.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Fly (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364203106",
+          "quote": "Gilligan noted that the limited setting and cast allowed for a slower pace and deeper exploration of character traits and motives:",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Fly (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1364203106",
+          "quote": "The quiet episodes make the tenser, more dramatic episodes pop even more than they usually would just by their contrast.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "trucks",
+      "start_ms": 172212,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Get us a couple flunkies in here.",
+        "cue_start_ms": 170212,
+        "near": [
+          {
+            "text": "we should have equipment maintainer guys.",
+            "cue_start_ms": 154257
+          },
+          {
+            "text": "And water boys. You know?",
+            "cue_start_ms": 161229
+          },
+          {
+            "text": "Treat us right.",
+            "cue_start_ms": 172831
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jesse wants more staff, but Vince Gilligan could barely afford to move the trucks. A single change of location cost the show $25,000 to $35,000.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Vince Gilligan at Breaking Bad Museum Exhibit: ‘That’s a Bit of a Spoiler’",
+          "url": "https://www.vulture.com/2013/07/vince-gilligan-breaking-bad-exhibit-tour-guide.html",
+          "quote": "“We were hopelessly over budget,” said Gilligan, noting that moving production trucks to a new location costs $25,000 to $35,000. “And we needed to come up with what is called a bottle episode, set in one location.” The episode, in which Walt goes to great lengths to catch a fly buzzing around his meticulously clean meth lab, turned out to be one of Gilligan’s favorites.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

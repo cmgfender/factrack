@@ -1,0 +1,79 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Miracle on 34th Street",
+  "ids": {
+    "imdb": "tt0110527"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6768052,
+    "release": "Miracle On 34th Street (1994) 720p Bluray x264-M@"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "parade"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6768052,
+      "notes": {
+        "parade": 461250
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953307145,
+        "release": "Miracle.On.34th.Street.1994.720p.Bluray.x264.ENG-M@.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "parade",
+      "start_ms": 461250,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "in the Cole's Thanksgiving Day Parade.",
+        "cue_start_ms": 458250,
+        "near": [
+          {
+            "text": "has started already.",
+            "cue_start_ms": 453036
+          },
+          {
+            "text": "It's you, right now, or else there is no Santa...",
+            "cue_start_ms": 455038
+          },
+          {
+            "text": "Might I perhaps have a moment to think about it?",
+            "cue_start_ms": 465507
+          },
+          {
+            "text": "Don't worry about a thing. Just... be yourself.",
+            "cue_start_ms": 468593
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Macy’s sat out the remake, so the filmmakers invented Cole’s. They still shot the parade at the very corner where the real Macy’s parade began.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Miracle on 34th Street (1994 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392317611",
+          "quote": "The New York City based Macy's department store, which was featured in the original film, declined any involvement with this remake, saying \"we feel the original stands on its own and could not be improved upon\", despite the fact that Macy's allowed their name to be used in prior television remakes in 1955, 1959, and 1973.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Miracle on 34th Street (1994 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392317611",
+          "quote": "This led to the production creating the fictitious \"Cole's\" as its replacement, which - despite the name change - was analogous to Macy's including filming the Cole's parade at 77th Street and Central Park West (the starting point for the Macy's Thanksgiving Day Parade) and Macy's being the sole major department store on 34th Street.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

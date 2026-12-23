@@ -1,0 +1,60 @@
+{
+  "format": "factrack/0.2",
+  "title": "Catch Me If You Can",
+  "ids": {
+    "imdb": "tt0264464"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 8460000,
+    "release": "Catch.Me.If.You.Can[ENG][Tushar]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "custody",
+      "start_ms": 7028187,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "I have him in custody.",
+        "cue_start_ms": 7028187,
+        "near": [
+          {
+            "text": "(tires screeching)",
+            "cue_start_ms": 7025685
+          },
+          {
+            "text": "(officer shouting in French)",
+            "cue_start_ms": 7027186
+          },
+          {
+            "text": "I got him! It's all right!",
+            "cue_start_ms": 7030690
+          },
+          {
+            "text": "(shouting continues)",
+            "cue_start_ms": 7032191
+          }
+        ]
+      },
+      "text": "Frank Abagnale gets to arrest himself. The real Abagnale plays one of the French officers taking his screen double into custody.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Catch Me If You Can",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392356553",
+          "quote": "The real Frank Abagnale appears in a cameo appearance as a French police officer arresting his onscreen counterpart.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

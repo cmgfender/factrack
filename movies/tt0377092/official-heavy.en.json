@@ -1,0 +1,60 @@
+{
+  "format": "factrack/0.2",
+  "title": "Mean Girls",
+  "ids": {
+    "imdb": "tt0377092"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 5820000,
+    "release": "Mean Girls - English (29,970FPS)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "coco",
+      "start_ms": 2090487,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Four for you, Glenn Cocco. You go, Glenn Cocco.",
+        "cue_start_ms": 2088487,
+        "near": [
+          {
+            "text": "- Candy cane-grams! - OK, hurry up.",
+            "cue_start_ms": 2080546
+          },
+          {
+            "text": "Taylor Zimmerman? Two for you.",
+            "cue_start_ms": 2083949
+          },
+          {
+            "text": "And Cady Heron.",
+            "cue_start_ms": 2092391
+          },
+          {
+            "text": "Do we have a Cady Heron here?",
+            "cue_start_ms": 2094660
+          }
+        ]
+      },
+      "text": "There’s a real Glen Coco. Tina Fey borrowed the name from her brother’s friend Glenn Cocco, a film editor in Los Angeles.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Mean Girls - Wikipedia",
+          "url": "https://www.nytimes.com/2007/04/24/movies/24orig.html",
+          "quote": "Minor character Glen Coco is named after the real Glenn Cocco, a film editor in Los Angeles and friend of Tina Fey's older brother.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

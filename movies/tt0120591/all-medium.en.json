@@ -1,0 +1,390 @@
+{
+  "format": "factrack/0.2",
+  "title": "Armageddon",
+  "ids": {
+    "imdb": "tt0120591"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9025056,
+    "release": "Armageddon.1998.BluRay.1080p.DTSMA.x264.dxva-SuBoXoNe.ENG_HI"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "voice",
+      "start_ms": 71081,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "It hit with the force of 10,000 nuclear weapons.",
+        "cue_start_ms": 81081,
+        "near": [
+          {
+            "text": "A piece of rock just six miles wide",
+            "cue_start_ms": 67525
+          },
+          {
+            "text": "A trillion tons of dirt and rock hurtled into the atmosphere,",
+            "cue_start_ms": 88046
+          },
+          {
+            "text": "creating a suffocating blanket of dust",
+            "cue_start_ms": 92801
+          }
+        ]
+      },
+      "text": "That’s Charlton Heston narrating the end of the dinosaurs’ world.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Armageddon movie review & film summary",
+          "url": "https://www.rogerebert.com/reviews/armageddon-1998",
+          "quote": "The movie begins with a Charlton Heston narration telling us about the asteroid that wiped out the dinosaurs.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "scale",
+      "start_ms": 662451,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "- It's the size of Texas, Mr. President. - Y-Yes, sir.",
+        "cue_start_ms": 660451,
+        "near": [
+          {
+            "text": "How big are we talking?",
+            "cue_start_ms": 655905
+          },
+          {
+            "text": "Sir, our best estimate is 97.6 billion...",
+            "cue_start_ms": 658407
+          },
+          {
+            "text": "Dan, we didn't see this thing coming?",
+            "cue_start_ms": 663537
+          }
+        ]
+      },
+      "text": "Compare Texas with 1999 JM8, among the largest known potentially hazardous asteroids. It measures about 7 kilometers across.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Armageddon (1998 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+          "quote": "Additionally, the largest known potentially hazardous asteroid (PHA) is (53319) 1999 JM8, which is only 7 kilometres (4.3 mi) in diameter, while the asteroid in the movie is described as being \"the size of Texas\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "danger",
+      "start_ms": 1468505,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Half the world's population will be incinerated by the heat blast.",
+        "cue_start_ms": 1465505,
+        "near": [
+          {
+            "text": "Japan's gone. Australia's wiped out.",
+            "cue_start_ms": 1461918
+          },
+          {
+            "text": "The rest'll freeze to death from nuclear winter.",
+            "cue_start_ms": 1468508
+          },
+          {
+            "text": "[Whispering] That's unbelievable.",
+            "cue_start_ms": 1471553
+          }
+        ]
+      },
+      "text": "Michael Bay had doubts about the whole rescue plan. He admitted the unlikely part was NASA being able to do anything about a threat like this.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Armageddon (1998 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+          "quote": "In an interview with Entertainment Weekly, Bay admitted that the film's central premise \"that NASA could actually do something in a situation like this\" was unrealistic.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "training",
+      "start_ms": 2345048,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "You have 12 days.",
+        "cue_start_ms": 2345468,
+        "near": [
+          {
+            "text": "so you don't freak out on the asteroid.",
+            "cue_start_ms": 2338711
+          },
+          {
+            "text": "United States astronauts train for years.",
+            "cue_start_ms": 2342048
+          },
+          {
+            "text": "Do we have any intelligent questions before we get started?",
+            "cue_start_ms": 2347553
+          }
+        ]
+      },
+      "text": "Ben Affleck asked why NASA couldn’t teach astronauts to drill instead. On the commentary, he recalls Michael Bay telling him to shut up.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Armageddon (1998 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+          "quote": "In the commentary track found on the Criterion LaserDisc and DVD editions, Ben Affleck says he \"asked Michael why it was easier to train oil drillers to become astronauts than it was to train astronauts to become oil drillers, and he told me to shut the fuck up, so that was the end of that talk.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "gravity",
+      "start_ms": 2681427,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "First team that hits 800 feet wins.",
+        "cue_start_ms": 2677466,
+        "near": [
+          {
+            "text": "Now this rock is big, dense. It's got some gravity. You can walk around,",
+            "cue_start_ms": 2680427
+          },
+          {
+            "text": "but use your thrusters so you can work easier.",
+            "cue_start_ms": 2684306
+          },
+          {
+            "text": "Okay, Mr. Truman, let's say that we actually do land on this.",
+            "cue_start_ms": 2687184
+          }
+        ]
+      },
+      "text": "Roger Ebert took issue with this briefing. Even a rock the size of Texas would have a weak gravitational pull compared with Earth.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Armageddon movie review & film summary",
+          "url": "https://www.rogerebert.com/reviews/armageddon-1998",
+          "quote": "Texas is a big state, but as a celestial object, it wouldn’t be able to generate much gravity. Yet when the astronauts get to the asteroid, they walk around on it as if the gravity is the same as on Earth.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "basement",
+      "start_ms": 5568226,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "I never thought I'd be so happy to see your ugly face.",
+        "cue_start_ms": 5559428,
+        "near": [
+          {
+            "text": "[Bear] I'm in the shuttle, man.",
+            "cue_start_ms": 5551671
+          },
+          {
+            "text": "[Sharp] Check your thrusters.",
+            "cue_start_ms": 5565226
+          },
+          {
+            "text": "[Sharp] Is everyone good to go?",
+            "cue_start_ms": 5568396
+          }
+        ]
+      },
+      "text": "This asteroid had a second life on Home Improvement. After Richard Karn stumbled onto the set, the sitcom used it for a cave in Wilson’s basement.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Armageddon (1998 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+          "quote": "After filming was complete, according to Home Improvement actor Richard Karn, he stumbled upon the main asteroid set and suggested to Tim Allen that they needed to film on it. According to Karn, Allen asked then ABC executive Bob Iger who then asked Michael Bay for permission. Bay required waiting six months after the film was released.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Armageddon (1998 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+          "quote": "The asteroid set was used as a credit roll gag scene to imitate a cave in Wilson's basement.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "wire",
+      "start_ms": 6539157,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Go! Go! Go! Red wire \"A.\" Ready? And...",
+        "cue_start_ms": 6539157,
+        "near": [
+          {
+            "text": "- Okay. Are we free of static? - Oh, do a good job. Do a good job.",
+            "cue_start_ms": 6533235
+          },
+          {
+            "text": "- Steady. Steady. - Good job. All right. All right.",
+            "cue_start_ms": 6536780
+          },
+          {
+            "text": "Now. Come on! Come on! Come on! Come on!",
+            "cue_start_ms": 6542953
+          }
+        ]
+      },
+      "text": "Roger Ebert spotted an odd wrinkle in the wire dilemma. The military sent this particular man along precisely because he knows this particular bomb.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Armageddon movie review & film summary",
+          "url": "https://www.rogerebert.com/reviews/armageddon-1998",
+          "quote": "There’s even a retread of the classic scene where they’re trying to disconnect the timer, and they have to decide whether to cut the red wire or the blue wire. The movie has forgotten that *this is not a terrorist bomb,* but a standard-issue U.S. military bomb, being defused by a military guy who is on board specifically because he knows about this bomb.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Armageddon movie review & film summary",
+          "url": "https://www.rogerebert.com/reviews/armageddon-1998",
+          "quote": "A guy like that, the first thing he should know is, red or blue?",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "paris",
+      "start_ms": 7179710,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "I think one's about to hit near Paris.",
+        "cue_start_ms": 7175710,
+        "near": [
+          {
+            "text": "- [Man #1] We've got incoming. - [Man #2] I got tracks.",
+            "cue_start_ms": 7171080
+          },
+          {
+            "text": "NORAD's tracking four small incoming over Europe.",
+            "cue_start_ms": 7172999
+          },
+          {
+            "text": "[Asteroid Shrieking]",
+            "cue_start_ms": 7180173
+          }
+        ]
+      },
+      "text": "Paris was a late addition. Disney spent an extra $3 million so the TV ads could show a disaster that would set Armageddon apart from Deep Impact.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Armageddon (1998 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+          "quote": "In May 1998, Walt Disney Studios chairman Joe Roth expanded the film's budget by $3 million to include additional special effects scenes by Dream Quest Images showing an asteroid impacting Paris.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Armageddon (1998 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+          "quote": "This additional footage, incorporated two months prior to the film's release, was specifically added for the television advertising campaign to visually differentiate the film from Deep Impact which was released a few months before.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "power",
+      "start_ms": 8274682,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "- We're goin' back and do it ourselves. - Just don't. Wait one minute.",
+        "cue_start_ms": 8276518,
+        "near": [
+          {
+            "text": "Something's not right. Too much time has gone by.",
+            "cue_start_ms": 8266758
+          },
+          {
+            "text": "Zero barrier's about to be breached. One minute.",
+            "cue_start_ms": 8271346
+          },
+          {
+            "text": "Harry, come on. Press that button.",
+            "cue_start_ms": 8273682
+          }
+        ]
+      },
+      "text": "Physicists ran the numbers for this rescue. They estimated the blast would need a billion times the energy of the largest nuclear explosion ever recorded.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Armageddon (1998 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+          "quote": "The infeasibility of the H-bomb approach was published by four physics postdocs in 2011 and then reported by The Daily Telegraph in 2012: A mathematical analysis of the situation found that for Willis's approach to be effective, he would need to be in possession of an H-bomb a billion times stronger than the Soviet Union's \"Big Ivan\", the biggest ever detonated on Earth.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Armageddon (1998 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+          "quote": "Using estimates of the asteroid's size, density, speed and distance from Earth based on information in the film, the postgraduate students from Leicester University found that to split the asteroid in two, with both pieces clearing Earth, would require 800 trillion terajoules of energy.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "disclaimer",
+      "start_ms": 8681921,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Well, I just wanna be with you right here",
+        "cue_start_ms": 8693226,
+        "near": [
+          {
+            "text": "With you just like this",
+            "cue_start_ms": 8696854
+          },
+          {
+            "text": "Well, I just wanna hold you close",
+            "cue_start_ms": 8701025
+          }
+        ]
+      },
+      "text": "Look for NASA’s disclaimer near the end of the credits. The agency helped make the film but explicitly withheld its endorsement of the story.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • Armageddon (1998 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390324425",
+          "quote": "Near the end of the credits, there is a disclaimer stating, \"The National Aeronautics and Space Administration's cooperation and assistance does not reflect an endorsement of the contents of the film or the treatment of the characters depicted therein.\" Astronomers would subsequently note that Deep Impact was more scientifically accurate.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

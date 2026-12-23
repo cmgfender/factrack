@@ -1,0 +1,3727 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Harry Potter and the Order of the Phoenix",
+  "ids": {
+    "imdb": "tt0373889"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8280000,
+    "release": "Harry.Potter.and.the.Order.of.the.Phoenix.2007.1080p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "burnham-beeches",
+    "phone-box",
+    "exam-break",
+    "kitten-plates",
+    "rowling-fax",
+    "phelps-table-read",
+    "umbridge-theme",
+    "thames-flight",
+    "centaurs-cut",
+    "hogwarts-model",
+    "veil-set",
+    "australia-petition",
+    "westminster",
+    "kings-cross",
+    "kreacher-still",
+    "five-day-333",
+    "atrium-size",
+    "dneg",
+    "goldenberg",
+    "dementor-strips",
+    "dneg-19-months",
+    "fireworks-dragon",
+    "floating-candles",
+    "forest-set",
+    "lockhart-draft",
+    "prophecy-stands",
+    "real-fireworks",
+    "second-shortest",
+    "secret-house",
+    "thestral-rig",
+    "voldemort-nose",
+    "water-globe",
+    "yates-unsure",
+    "lynch-luna",
+    "mccrory-bellatrix",
+    "leung-kiss",
+    "staunton-ride",
+    "thompson-fun",
+    "budget",
+    "imax-final-20",
+    "tokyo-premiere",
+    "kreacher-saved",
+    "no-dobby",
+    "worst-memory",
+    "watson-hopes",
+    "watson-politics",
+    "thames-again",
+    "blenheim",
+    "glen-etive",
+    "glenfinnan-viaduct",
+    "no-skeeter",
+    "st-mungos",
+    "christmas-birthday",
+    "taiko",
+    "boys-will-be-boys",
+    "dvd-2007",
+    "fandango-90",
+    "midnight-12m",
+    "on-paper-loss",
+    "atrium-design",
+    "blood-quill",
+    "brain-room",
+    "courtroom",
+    "digital-prophecies",
+    "grawp-capture",
+    "no-quidditch",
+    "political-film",
+    "wand-combat",
+    "yates-chosen",
+    "eardrum",
+    "cut-scenes",
+    "death-eater-smoke",
+    "dndynamite",
+    "fire-snake",
+    "grawp-keyframed",
+    "grawp-virtual-set",
+    "leavesden-interiors",
+    "ministry-render",
+    "oldman-rig",
+    "patronus-trails",
+    "possessed-eyes",
+    "prophecy-onion",
+    "prophet-pullback",
+    "rowling-liberties",
+    "thestral-models",
+    "lewis-background",
+    "lego-one-set",
+    "wandprints",
+    "mcmanus-hogs-head",
+    "angelina-cut",
+    "figg-hunter",
+    "griffiths-dursley",
+    "grint-tougher",
+    "heyman-kids",
+    "radcliffe-intensity",
+    "walcott-cameo",
+    "lost-lily",
+    "writing-luna",
+    "classroom",
+    "editions",
+    "informer",
+    "broken-orb",
+    "teacher"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 7675333,
+      "notes": {
+        "angelina-cut": 8030000,
+        "atrium-design": 7405979,
+        "atrium-size": 1177814,
+        "australia-petition": 7940000,
+        "birthplace": 5651715,
+        "blenheim": 8150000,
+        "blood-quill": 2317832,
+        "boys-will-be-boys": 1994299,
+        "brain-room": 6793281,
+        "broken-orb": 6954339,
+        "budget": 924393,
+        "burnham-beeches": 2594985,
+        "centaurs-cut": 6142336,
+        "christmas-birthday": 4284431,
+        "classroom": 2118760,
+        "courtroom": 1256393,
+        "cut-scenes": 8060000,
+        "death-eater-smoke": 6921535,
+        "dementor-strips": 249007,
+        "digital-prophecies": 6539735,
+        "dndynamite": 6712117,
+        "dneg": 3546523,
+        "dneg-19-months": 7700000,
+        "dvd-2007": 7850000,
+        "eardrum": 6873403,
+        "editions": 5148798,
+        "exam-break": 2198379,
+        "fandango-90": 7820000,
+        "figg-hunter": 299224,
+        "fire-snake": 7150000,
+        "fireworks-dragon": 5733000,
+        "five-day-333": 7760000,
+        "floating-candles": 1813911,
+        "forest-set": 5318635,
+        "glen-etive": 595000,
+        "glenfinnan-viaduct": 1690578,
+        "goldenberg": 211386,
+        "grawp-capture": 5351918,
+        "grawp-keyframed": 5420000,
+        "grawp-virtual-set": 5397214,
+        "griffiths-dursley": 8210000,
+        "grint-tougher": 3748351,
+        "heyman-kids": 3906010,
+        "hogwarts-model": 7730000,
+        "imax-final-20": 8180000,
+        "informer": 6009394,
+        "kings-cross": 1541554,
+        "kitten-plates": 2300940,
+        "kreacher-saved": 739874,
+        "kreacher-still": 761521,
+        "leavesden-interiors": 841644,
+        "lego-one-set": 8120000,
+        "leung-kiss": 3992763,
+        "lewis-background": 3825970,
+        "lockhart-draft": 2164637,
+        "lost-lily": 5626888,
+        "lynch-luna": 1794099,
+        "mccrory-bellatrix": 4815631,
+        "mcmanus-hogs-head": 3215066,
+        "midnight-12m": 7790000,
+        "ministry-render": 1146283,
+        "no-dobby": 3497766,
+        "no-quidditch": 2477785,
+        "no-skeeter": 951253,
+        "office": 1117946,
+        "oldman-rig": 7002867,
+        "on-paper-loss": 7880000,
+        "patronus-trails": 4936126,
+        "phelps-table-read": 5761246,
+        "phone-box": 1096774,
+        "political-film": 7673039,
+        "possessed-eyes": 7290113,
+        "prophecy-onion": 6485264,
+        "prophecy-stands": 6433045,
+        "prophet-pullback": 4790439,
+        "radcliffe-intensity": 2402501,
+        "real-fireworks": 5705000,
+        "rowling-fax": 4427157,
+        "rowling-liberties": 1008686,
+        "second-shortest": 8000000,
+        "secret-house": 645000,
+        "st-mungos": 4885409,
+        "staunton-ride": 6169280,
+        "taiko": 4226414,
+        "teacher": 1904962,
+        "thames-again": 6314051,
+        "thames-flight": 543595,
+        "thestral-models": 1754726,
+        "thestral-rig": 6279640,
+        "thompson-fun": 2923064,
+        "tokyo-premiere": 7910000,
+        "umbridge-theme": 1951131,
+        "veil-set": 6767839,
+        "voldemort-nose": 7260917,
+        "walcott-cameo": 8090000,
+        "wand-combat": 7113477,
+        "wandprints": 7970000,
+        "water-globe": 7185000,
+        "watson-hopes": 4040769,
+        "watson-politics": 2789264,
+        "westminster": 1071707,
+        "worst-memory": 5595538,
+        "yates-chosen": 149657,
+        "yates-unsure": 4367514
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951983196,
+        "release": "Harry.Potter.and.the.Order.of.the.Phoenix.2007.720p.BluRay.DTS.x264-ESiR.ENG.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "angelina-cut",
+      "start_ms": 8030000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Tiana Benjamin was due back as Angelina Johnson but left for EastEnders, where she played Chelsea Fox. The role was then cut.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Tiana Benjamin was scheduled to return for the film in the role of Angelina Johnson",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "she had to withdraw due to a commitment to playing Chelsea Fox in EastEnders.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "atrium-design",
+      "start_ms": 7405979,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He's back.",
+        "cue_start_ms": 7405979,
+        "near": [
+          {
+            "text": "And I feel sorry for you.",
+            "cue_start_ms": 7355554
+          },
+          {
+            "text": "You're a fool, Harry Potter.",
+            "cue_start_ms": 7381496
+          },
+          {
+            "text": "And you will lose everything.",
+            "cue_start_ms": 7385917
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Stuart Craig based the atrium on early Underground stations that mimicked classical architecture in ceramic tile, and on a Burger King's Victorian façade in Tottenham Court Road.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Craig's design was inspired by early London Underground stations, where, he said, architects \"tried to imitate classical architecture but they used ceramic tile\", as well as a Burger King on Tottenham Court Road in London, where \"there's a fantastic Victorian façade which just embodies the age\".",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "atrium-size",
+      "start_ms": 1177814,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Morning, Arthur. - Morning, Bob.",
+        "cue_start_ms": 1177814,
+        "near": [
+          {
+            "text": "Daily Prophet, ladies and gentlemen. Anybody for Daily Prophet?",
+            "cue_start_ms": 1149369
+          },
+          {
+            "text": "Dumbledore: Is he daft, or is he dangerous?",
+            "cue_start_ms": 1152831
+          },
+          {
+            "text": "Interdepartmental memos.",
+            "cue_start_ms": 1183236
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Ministry atrium set is over 200 feet long, the largest and most expensive set of the series up to this point.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The atrium in the Ministry of Magic is over 200 feet in length, making it the largest and most expensive set built for the Potter film series to date.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "australia-petition",
+      "start_ms": 7940000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Australia was first given a 6 September 2007 release. A petition with 2,000 signatures moved it up to 11 July 2007.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Originally, Warner Bros. set the Australian release date as 6 September 2007",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "including a petition garnering 2,000 signatures the date was pulled back to 11 July 2007.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "birthplace",
+      "start_ms": 5651715,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "- What's your name? - Michael.",
+        "cue_start_ms": 5647715,
+        "near": [
+          {
+            "text": "Your hand's gonna be fine, Michael.",
+            "cue_start_ms": 5650050
+          },
+          {
+            "text": "Yeah. It's not as bad as it seems. See?",
+            "cue_start_ms": 5652136
+          },
+          {
+            "text": "It's fading already.",
+            "cue_start_ms": 5655347
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "James and his friends torment young Snape on the grounds of Blenheim Palace. In the Muggle history books, it’s Winston Churchill’s birthplace.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Harry Potter And The Order Of The Phoenix | Film Locations",
+          "url": "https://www.movie-locations.com/movies/h/Harry-Potter-5.php",
+          "quote": "The flashback to Harry’s father tormenting the young Severus Snape, was filmed in the grounds of Blenheim Palace, Woodstock, in Oxfordshire. The grand estate is home to the Duke of Marlborough, and the birthplace of Sir Winston Churchill.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "blenheim",
+      "start_ms": 8150000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Some scenes were filmed around Oxford, at Blenheim Palace in Woodstock.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Other scenes were filmed in and around Oxford, specifically at nearby Blenheim Palace in Woodstock.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blood-quill",
+      "start_ms": 2317832,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...I want you to write, \"I must not tell lies.\"",
+        "cue_start_ms": 2317832,
+        "near": [
+          {
+            "text": "Going to be using a rather special one of mine.",
+            "cue_start_ms": 2307113
+          },
+          {
+            "text": "How many times?",
+            "cue_start_ms": 2325799
+          },
+          {
+            "text": "Well, let's say for as long as it takes for the message to sink in.",
+            "cue_start_ms": 2328134
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The quill Umbridge hands Harry was designed by the film's set designers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The quill which Umbridge gives Harry to write lines is designed by the set designers.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "boys-will-be-boys",
+      "start_ms": 1994299,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Me mum didn't want me to come back this year.",
+        "cue_start_ms": 1994299,
+        "near": [
+          {
+            "text": "Better than Seamus', anyway.",
+            "cue_start_ms": 1990754
+          },
+          {
+            "text": "- Why not? - Let me see. Because of you.",
+            "cue_start_ms": 1996802
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The common room music is \"Boys Will Be Boys\" by The Ordinary Boys. Rupert Grint said Yates chose it to make the room feel more casual.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The film also featured the song \"Boys Will Be Boys\" by The Ordinary Boys which played during a scene in the Gryffindor common room",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "According to Rupert Grint, David Yates used the song to create a more \"casual\" feel to the Common Room.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brain-room",
+      "start_ms": 6793281,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Harry, it's just an empty archway.",
+        "cue_start_ms": 6793281,
+        "near": [
+          {
+            "text": "Let's get out of here.",
+            "cue_start_ms": 6786649
+          },
+          {
+            "text": "I hear them too.",
+            "cue_start_ms": 6788568
+          },
+          {
+            "text": "Please, Harry.",
+            "cue_start_ms": 6798661
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "To speed up the climax, several Ministry scenes from the book were cut on the way to this fight, including the brain room.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Also, to speed up the film's climax, several events in the Ministry leading up to Harry's battle with Voldemort were removed, including the brain room.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "broken-orb",
+      "start_ms": 6954339,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "Listen to me, you just get everyone out of here.",
+        "cue_start_ms": 6954339,
+        "near": [
+          {
+            "text": "No, l'm staying with you.",
+            "cue_start_ms": 6957939
+          },
+          {
+            "text": "Harry, you turn out beautifully.",
+            "cue_start_ms": 6959339
+          },
+          {
+            "text": "Now, listen to me. Take the others and get out of here.",
+            "cue_start_ms": 6954401
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In the novel Neville accidentally sends the prophecy down some steps. The film hands that mistake to Lucius Malfoy.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388882831",
+          "quote": "Neville accidentally knocks the sphere down some steps, destroying it.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The Death Eaters overpower the students and force Harry to surrender the prophecy. When Harry hands it to Lucius, Sirius and Remus Lupin arrive with Order members, including Nymphadora Tonks, Kingsley Shacklebolt and Mad-Eye Moody. Lucius accidentally drops the prophecy during the chaos, destroying it.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "budget",
+      "start_ms": 924393,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It seems your hearing in the Ministry is to be before the entire Wizengamot.",
+        "cue_start_ms": 924393,
+        "near": [
+          {
+            "text": "This is very, very peculiar.",
+            "cue_start_ms": 921974
+          },
+          {
+            "text": "I don't understand. What has the Ministry of Magic got against me?",
+            "cue_start_ms": 928230
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This film reportedly cost £75 to 100 million. The priciest of the earlier films, Goblet of Fire, cost £75 million.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The film's budget was reportedly between £75 and 100 million (US$150–200 million).",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The largest budget of the other films in the series has been the £75 million it cost to make Goblet of Fire.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "burnham-beeches",
+      "start_ms": 2594985,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- What are they? - They're called Thestrals.",
+        "cue_start_ms": 2594985,
+        "near": [
+          {
+            "text": "Unfortunately, all my shoes have mysteriously disappeared.",
+            "cue_start_ms": 2580971
+          },
+          {
+            "text": "I suspect Nargles are behind it.",
+            "cue_start_ms": 2585559
+          },
+          {
+            "text": "They're quite gentle, really, but people avoid them because they're a bit...",
+            "cue_start_ms": 2599281
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hagrid introducing his class to Thestrals was shot at Burnham Beeches but cut. Yates's first cut ran three hours, 45 minutes too long.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Burnham Beeches was used for filming the scene where Hagrid introduces his fifth-year Care of magical creatures class to Thestrals",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "he had originally shot a three-hour cut of Order of the Phoenix. However, some material had to be cut out in the final edit, as the movie was 45 minutes too long.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "centaurs-cut",
+      "start_ms": 6142336,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You were trying to trick me.",
+        "cue_start_ms": 6142336,
+        "near": [
+          {
+            "text": "There isn't one, is there?",
+            "cue_start_ms": 6137290
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Framestore's centaurs once had a stampede and long dialogue scenes. Editing cut the stampede to three or four shots, and left them almost silent.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "Initially, the centaur sequences were much more developed, including an extensive stampede and long dialogue scenes.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "The stampede sequence was reduced down to three or four shots in the final cut",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "As for the dialog, the centaurs are now almost silent.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "christmas-birthday",
+      "start_ms": 4284431,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ho, ho, ho. Merry Christmas.",
+        "cue_start_ms": 4284431,
+        "near": [
+          {
+            "text": "Here we go.",
+            "cue_start_ms": 4287267
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "David Yates said directing this film was like \"Christmas and birthday all at the same time\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://editorial.rottentomatoes.com/article/rtuk-wizards-fly-into-london",
+          "quote": "Christmas and birthday all at the same time, it’s very exciting.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "classroom",
+      "start_ms": 2118760,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Good morning, children",
+        "cue_start_ms": 2118760,
+        "near": [
+          {
+            "text": "Ordinary Wizarding Level Examinations",
+            "cue_start_ms": 2122360
+          },
+          {
+            "text": "Well, commonly known as...OWLS",
+            "cue_start_ms": 2130440
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look past Umbridge at the classroom. She’s teaching in the same room used in films two through four. The pink overhaul was for her office.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "New professor Dolores Umbridge, though she teaches in a classroom that has appeared in films two through four, inhabits an office vastly different from those of her predecessors. The set was redressed with \"fluffy, pink filigree\" and a number of plates upon which moving kittens were animated in post-production.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "courtroom",
+      "start_ms": 1256393,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...into offenses committed by Harry James Potter...",
+        "cue_start_ms": 1256393,
+        "near": [
+          {
+            "text": "Good luck, Harry.",
+            "cue_start_ms": 1248009
+          },
+          {
+            "text": "Disciplinary hearing of the 12th of August...",
+            "cue_start_ms": 1253723
+          },
+          {
+            "text": "...resident at Number 4 Privet Drive, Little Whinging, Surrey.",
+            "cue_start_ms": 1259521
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This courtroom is the Karkaroff trial set from Goblet of Fire, doubled in size while keeping its symmetry.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The set used for Igor Karkaroff's trial scene in Goblet of Fire was doubled in size for Harry's trial in this film, while still protecting its symmetry.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cut-scenes",
+      "start_ms": 8060000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Cut scenes include McGonagall recovering from Stunning Spells, shot at Virginia Water, and Harry skimming stones by the Glenfinnan Monument.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "In Virginia Water, scenes were shot where Professor McGonagall recovers from Stunning Spells",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Harry skips stones in front of the Glenfinnan Monument in Glenfinnan in another cut scene.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "death-eater-smoke",
+      "start_ms": 6921535,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Get away from my godson.",
+        "cue_start_ms": 6921535,
+        "near": []
+      },
+      "lang": "en",
+      "text": "The Death Eaters' trailing ribbons and vapour plumes were animated in Houdini, while the billowing smoke came from Maya fluids.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "The trailing ribbons of cloth and tendril-like vapor plumes were animated in Houdini, whilst the billowing clouds of smoke were created in Maya fluids.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dementor-strips",
+      "start_ms": 249007,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Expecto Patronum.",
+        "cue_start_ms": 249007,
+        "near": []
+      },
+      "lang": "en",
+      "text": "ILM rebuilt the Dementors' cloaks as long strips. Yates wanted them to reach for Harry like an octopus, but in the end went back to the original look.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "On Order of the Phoenix, the cloth was made out of long strips, whereas on Azkaban, it was one large piece.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "The director wanted the strips to be able to reach up and interact with Harry, as if it was an octopus",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "In the end, the director decided to go back to the original Dementor look, and we didn't use this octopus effect.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "digital-prophecies",
+      "start_ms": 6539735,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now, hand me the prophecy.",
+        "cue_start_ms": 6539735,
+        "near": [
+          {
+            "text": "...and reality.",
+            "cue_start_ms": 6530642
+          },
+          {
+            "text": "You saw only what the Dark Lord wanted you to see.",
+            "cue_start_ms": 6534062
+          },
+          {
+            "text": "If you do anything to us, I'll break it.",
+            "cue_start_ms": 6541403
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Hall of Prophecies is entirely digital. Had it been a physical set, resetting all the smashed prophecies between takes would have taken weeks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The set of the Hall of Prophecies was entirely digitally built. During a fight scene which occurs there, prophecies crash to the ground and break; had it been an actual physical set, the reset time would have been weeks.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dndynamite",
+      "start_ms": 6712117,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Reducto.",
+        "cue_start_ms": 6712117,
+        "near": []
+      },
+      "lang": "en",
+      "text": "The toppling shelves ran on dnDynamite, a new rigid-body tool by developer Peter Kyme that replaced Maya's own solver.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "a new rigid body dynamics system was used to animate hundreds of toppling shelves and smashing spheres.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "Created by software developer Peter Kyme, dnDynamite replaced Maya's native RBD solver.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dneg-19-months",
+      "start_ms": 7700000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Double Negative made more than 950 of the film's shots, four times the next company. Its team of 250 worked on them for 19 months.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "The London-based company eventually produced over 950 shots, four times more than the next largest vendor.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "After 19 months of intense work, the team of 250 artists, developers and technicians, delivered Double Negative's final shot.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dneg",
+      "start_ms": 3546523,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You're just flourishing your wand too much. Try it like this. Expelliarmus.",
+        "cue_start_ms": 3546523,
+        "near": [
+          {
+            "text": "It's brilliant. It's like Hogwarts wants us to fight back.",
+            "cue_start_ms": 3522416
+          },
+          {
+            "text": "I'm hopeless.",
+            "cue_start_ms": 3544980
+          },
+          {
+            "text": "Charming, Ronald. But, yes, that is the general idea.",
+            "cue_start_ms": 3517411
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The film has over 1,400 effects shots. Double Negative made more than 950, including the Room of Requirement, the forest, the Hall of Prophecies and the Death Chamber.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The film required over 1,400 visual effects shots, and the London-based company Double Negative created more than 950 of them.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Double Negative was largely responsible for sequences in the Room of Requirement, the Forbidden Forest, the Hall of Prophecies, and the Death Chamber.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dvd-2007",
+      "start_ms": 7850000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "On DVD it sold 10.14 million copies in 2007, the year's seventh best seller.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Order of the Phoenix was the seventh best-selling DVD of 2007, with 10.14 million units.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eardrum",
+      "start_ms": 6873403,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Give me the prophecy now...",
+        "cue_start_ms": 6873403,
+        "near": [
+          {
+            "text": "I'll make this simple for you, Potter.",
+            "cue_start_ms": 6865979
+          },
+          {
+            "text": "...or watch your friends die.",
+            "cue_start_ms": 6876906
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "While making this film, Helena Bonham Carter accidentally perforated Matthew Lewis's eardrum when she stuck her wand into his ear.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Helena Bonham Carter",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390359544",
+          "quote": "While filming Harry Potter and the Order of the Phoenix, she accidentally perforated the eardrum of Matthew Lewis (playing Neville Longbottom) when she stuck her wand into his ear canal.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "editions",
+      "start_ms": 5148798,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "''Umbridge has replaced Dumbledore''",
+        "cue_start_ms": 5148798,
+        "near": [
+          {
+            "text": "Boys and girls are not permitted to be within eight inches of each other.",
+            "cue_start_ms": 5154179
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "A new headline meant a new design. By the end of the films MinaLima had put together more than 40 different editions of the Daily Prophet.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Art Department | Studio Tour London",
+          "url": "https://www.wbstudiotour.co.uk/explore-the-tour/art-department/",
+          "quote": "Graphic design duo MinaLima designed an array of props from potions textbooks to wizarding sweet packaging and issues of the Quibbler. By the end of the Harry Potter film series, they had designed over 40 editions of the wizarding world newspaper, The Daily Prophet.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "exam-break",
+      "start_ms": 2198379,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...which, after all, is what school is all about.",
+        "cue_start_ms": 2198379,
+        "near": [
+          {
+            "text": "...that a theoretical knowledge will be sufficient...",
+            "cue_start_ms": 2193333
+          },
+          {
+            "text": "...to get you through your examinations...",
+            "cue_start_ms": 2196252
+          },
+          {
+            "text": "And how's theory supposed to prepare us for what's out there?",
+            "cue_start_ms": 2201007
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Real exams paused the shoot: filming took a two-month break from May 2006 so Radcliffe could sit his AS Levels and Watson her GCSEs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Filming was put on a two-month hiatus starting in May 2006 so Radcliffe could sit his A/S Levels and Watson could sit her GCSE exams.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fandango-90",
+      "start_ms": 7820000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Hundreds of midnight shows sold out on Fandango, around 90% of the site's ticket sales that week.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "were sold out, making up approximately 90% of the site's weekly ticket sales.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "figg-hunter",
+      "start_ms": 299224,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Dumbledore asked me to keep an eye on you.",
+        "cue_start_ms": 299224,
+        "near": [
+          {
+            "text": "- Whole world's gone topsy-turvy. - I don't understand. How do you know...?",
+            "cue_start_ms": 295095
+          },
+          {
+            "text": "Dumbledore asked you? You know Dumbledore?",
+            "cue_start_ms": 301602
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Mrs. Figg, the Dursleys' neighbour, is played by stage actor Kathryn Hunter.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Kathryn Hunter plays the Dursley's neighbour, Mrs. Figg.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fire-snake",
+      "start_ms": 7150000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...shall be dead.",
+        "cue_start_ms": 7124488,
+        "near": [
+          {
+            "text": "By which time I shall be gone, and you...",
+            "cue_start_ms": 7118774
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "MPC built Voldemort's fire snake in Flowline, Scanline's fluid software. It was much like the oil fire MPC had done for Poseidon.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "We used Flowline on Poseidon",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "the fire simulation in Order of the Phoenix was very similar to the oil fire effect that we had done for that film",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fireworks-dragon",
+      "start_ms": 5733000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fred, I've been thinking exactly the same thing.",
+        "cue_start_ms": 5684710,
+        "near": [
+          {
+            "text": "...I've always felt our futures lay outside the world of academic achievement.",
+            "cue_start_ms": 5680873
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The fireworks dragon is a 3D model that MPC animated to emit and launch firework particles, each able to act as its own light.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "For the 'fireworks dragon', we animated a 3D geometry that was used to emit and launch firework particles.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "a shader that allowed each particle to act as an individual light source",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "five-day-333",
+      "start_ms": 7760000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "The film took $333 million worldwide in its first 5 days, at the time the fourteenth-biggest opening ever.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The film opened to a worldwide 5-day opening of $333 million, the fourteenth-biggest opening of all time.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "floating-candles",
+      "start_ms": 1813911,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I hope there's pudding.",
+        "cue_start_ms": 1813911,
+        "near": [
+          {
+            "text": "- What's a Nargle? - No idea.",
+            "cue_start_ms": 1816872
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Great Hall's floating candles are Cinesite's: five basic models, copied and placed at random in spirals at different heights above the tables.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "Five basic candle models were created in Maya and replicated.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "randomly positioned the candles in spirals at varying heights above the tables",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "forest-set",
+      "start_ms": 5318635,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And they're dangerous at the best of times.",
+        "cue_start_ms": 5318635,
+        "near": [
+          {
+            "text": "I've never seen the centaurs so riled.",
+            "cue_start_ms": 5315799
+          },
+          {
+            "text": "The Ministry restricts their territory much more...",
+            "cue_start_ms": 5322138
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The forest is a stage set at Leavesden, big enough to get lost in. Its trees stopped at about 25 feet, so every look up into the canopy is a digital extension.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "The set was big enough that it was quite possible to lose your direction within all the enormous trees!",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "the trees topped out at about 25 feet",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "All up angles into the forest canopy required extensions.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "glen-etive",
+      "start_ms": 595000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Stay in formation, everyone. Don't break ranks if one of us is killed.",
+        "cue_start_ms": 568077,
+        "near": []
+      },
+      "lang": "en",
+      "text": "The aerial backdrops were shot in Glen Coe, Clachaig Gully and Glen Etive, then one of the few spots in Scotland with no snow.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Aerial scenes were shot in Glen Coe, Clachaig Gully, and Glen Etive, which, at the time of filming, was one of the few places in Scotland without snow, making it ideal for a backdrop.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "glenfinnan-viaduct",
+      "start_ms": 1690578,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm surprised the Ministry's still letting you walk around free.",
+        "cue_start_ms": 1690578,
+        "near": [
+          {
+            "text": "Better enjoy it while you can.",
+            "cue_start_ms": 1693664
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "On its way north, the Hogwarts Express crosses the Glenfinnan viaduct again, as it did in the earlier films.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "In Glenfinnan, the Hogwarts Express crosses a viaduct, as it has in the past films.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goldenberg",
+      "start_ms": 211386,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Dudley, run.",
+        "cue_start_ms": 211386,
+        "near": [
+          {
+            "text": "- I'm not doing anything. - We're getting out of here, Dudley.",
+            "cue_start_ms": 156372
+          },
+          {
+            "text": "Come on, Dudley, hurry up.",
+            "cue_start_ms": 159500
+          },
+          {
+            "text": "Expecto Patronum.",
+            "cue_start_ms": 249007
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "With Steve Kloves busy, Michael Goldenberg wrote this one. He'd been considered for the first film; Kloves returned for the rest of the series.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Steve Kloves, the screenwriter of the first four Potter films, had other commitments. Michael Goldenberg, who was considered to pen the first film in the series, filled in and wrote the script. Kloves subsequently returned to write all remaining instalments of the series.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "grawp-capture",
+      "start_ms": 5351918,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Down here, you great buffoon.",
+        "cue_start_ms": 5351918,
+        "near": [
+          {
+            "text": "And I just couldn't leave without telling someone about him.",
+            "cue_start_ms": 5340198
+          },
+          {
+            "text": "...I'll likely be getting the sack any day now.",
+            "cue_start_ms": 5336861
+          },
+          {
+            "text": "- Grawpy, that is not polite. - Hagrid, do something.",
+            "cue_start_ms": 5392126
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Grawp is built from actor Tony Maudsley's movements and facial expressions, using Image Metrics' Soul Capturing technology.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Grawp, Hagrid's giant half-brother, came to life by a new technology called Soul Capturing, developed by Image Metrics. Instead of building the character from scratch, the movements and facial expressions of actor Tony Maudsley were used to model Grawp's actions.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "grawp-keyframed",
+      "start_ms": 5420000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's your new friend, Hermione.",
+        "cue_start_ms": 5397214,
+        "near": [
+          {
+            "text": "We talked about this. You do not grab, do you?",
+            "cue_start_ms": 5394628
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Late changes to the scene meant Double Negative ended up keyframing all of Grawp's animation by hand.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "In the end though, due to changes in the sequence during postproduction, we eventually keyframed all of the animation.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "grawp-virtual-set",
+      "start_ms": 5397214,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's your new friend, Hermione.",
+        "cue_start_ms": 5397214,
+        "near": [
+          {
+            "text": "We talked about this. You do not grab, do you?",
+            "cue_start_ms": 5394628
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "A live virtual set let the crew see Grawp on set, mixed into the camera's video feed, so moves and performances matched where he would be.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "the Grawp shots were filmed using an innovative virtual set system that allowed the director and crew to \"see\" the giant on set composited into the live video feed from the main camera.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "griffiths-dursley",
+      "start_ms": 8210000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "At the premiere, Richard Griffiths wished there was more time for Vernon Dursley, as most of his part ends up on the cutting-room floor.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://editorial.rottentomatoes.com/article/rtuk-wizards-fly-into-london",
+          "quote": "I just wish there was more time for Dursley",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://editorial.rottentomatoes.com/article/rtuk-wizards-fly-into-london",
+          "quote": "most of it ends on the cutting-room floor because time, time, time is the problem with the film.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "grint-tougher",
+      "start_ms": 3748351,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Working hard is important, but there's something that matters even more:",
+        "cue_start_ms": 3748351,
+        "near": [
+          {
+            "text": "Believing in yourself.",
+            "cue_start_ms": 3752814
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rupert Grint enjoyed Ron finally getting to fight. In earlier films he'd \"been a bit of a wimp\", but here he's tougher and more mature.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://editorial.rottentomatoes.com/article/rtuk-wizards-fly-into-london",
+          "quote": "Usually Ron isn’t the bravest of the three, and in the other films he’s been a bit of a wimp, but this time he’s much tougher and much more mature and gets to fight a little bit.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "heyman-kids",
+      "start_ms": 3906010,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Are you all right? I heard Umbridge gave you a rough time the other day.",
+        "cue_start_ms": 3906010,
+        "near": [
+          {
+            "text": "Yeah. I'm okay.",
+            "cue_start_ms": 3910890
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "David Heyman felt the young cast had improved hugely, bringing their own lives outside Potter into their performances.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://editorial.rottentomatoes.com/article/rtuk-wizards-fly-into-london",
+          "quote": "I think the kids have improved so much – they bring themselves and their experiences away from Potter to it",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hogwarts-model",
+      "start_ms": 7730000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Hogwarts' exteriors use the original 1:24 scale model, taken out of storage and amended. Cinesite also built a 1:16 scale Hogsmeade.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "the huge original 1:24 scale model was once again taken out of storage, and amended for the new production.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "built a 1:16 scale model of Hogsmead, the local town.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "imax-final-20",
+      "start_ms": 8180000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "In IMAX, the whole film ran in 2D except the final 20 minutes, which were shown in 3D.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The IMAX release featured the full movie in 2D and the final 20 minutes of the film in 3D.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "informer",
+      "start_ms": 6009394,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "The last of it on Miss Chang.",
+        "cue_start_ms": 6009394,
+        "near": [
+          {
+            "text": "Have you brought the Verita Serum?",
+            "cue_start_ms": 6004914
+          },
+          {
+            "text": "l'm afraid you've used up from my stores on the entire students.",
+            "cue_start_ms": 6006224
+          },
+          {
+            "text": "Unless you wish to poison him, l assure you...",
+            "cue_start_ms": 6016664
+          },
+          {
+            "text": "l would have the greatest sympathy if you did.",
+            "cue_start_ms": 6019034
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Cho takes the blame in the film. The student who gives up Dumbledore’s Army in the book is another Ravenclaw, Marietta Edgecombe.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Dolores Umbridge",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391334990",
+          "quote": "Dumbledore's Army was eventually betrayed by Ravenclaw student Marietta Edgecombe.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Harry believes Cho betrayed Dumbledore's Army to Umbridge, ending their budding relationship.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kings-cross",
+      "start_ms": 1541554,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Padfoot. Are you barking mad?",
+        "cue_start_ms": 1541554,
+        "near": [
+          {
+            "text": "You'll blow the entire operation.",
+            "cue_start_ms": 1544807
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Platform nine and three-quarters is King's Cross station once more, as in the earlier films.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Filming at platform nine and three-quarters took place at King's Cross station, as it has in the past.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kitten-plates",
+      "start_ms": 2300940,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You're going to be doing some lines for me today, Mr. Potter.",
+        "cue_start_ms": 2300940,
+        "near": [
+          {
+            "text": "Good evening, Mr. Potter.",
+            "cue_start_ms": 2289429
+          },
+          {
+            "text": "No, not with your quill.",
+            "cue_start_ms": 2305028
+          },
+          {
+            "text": "Going to be using a rather special one of mine.",
+            "cue_start_ms": 2307113
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Umbridge's office is redressed in fluffy pink. The moving kittens on her plates were added in post, after a 24-hour photo shoot of real kittens.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The set was redressed with \"fluffy, pink filigree\" and a number of plates upon which moving kittens were animated in post-production. A 24-hour photo shoot was held to photograph and film the kittens for use on these plates.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kreacher-saved",
+      "start_ms": 739874,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...what would she say to old Kreacher?",
+        "cue_start_ms": 739874,
+        "near": [
+          {
+            "text": "Mudblood, werewolves, traitors, thieves.",
+            "cue_start_ms": 729447
+          },
+          {
+            "text": "If my poor mistress knew the scum they let into her house...",
+            "cue_start_ms": 734828
+          },
+          {
+            "text": "Oh, the shame.",
+            "cue_start_ms": 743211
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Kreacher, voiced by Timothy Bateson, was cut from one draft. Rowling warned that cutting him would tie a seventh film in knots, so he went back in.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Timothy Bateson voices house-elf, Kreacher",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Rowling prodded the filmmakers to include him, saying, \"You know, I wouldn't [cut him] if I were you. Or you can, but if you get to make a seventh film, you'll be tied in knots\", he was added back into the script.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kreacher-still",
+      "start_ms": 761521,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Scum of the earth. Not like it was in the days of my fathers.",
+        "cue_start_ms": 761521,
+        "near": [
+          {
+            "text": "- Freaks. - There, there, mistress.",
+            "cue_start_ms": 758601
+          },
+          {
+            "text": "Kreacher is here.",
+            "cue_start_ms": 765066
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Framestore found Kreacher too obvious when fully animated, so they toned him down until he barely moved. He suddenly felt more real. He's in under a dozen shots.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "we dialed down the animation until we reached a point where Kreacher was not moving much at all -- and all of the sudden, the character felt more real.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "although it appeared in less than a dozen shots.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leavesden-interiors",
+      "start_ms": 841644,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Do you wanna hear something a little more interesting?",
+        "cue_start_ms": 841644,
+        "near": [
+          {
+            "text": "- Don't bottle it up, though. Let it out. - If you're all done shouting...",
+            "cue_start_ms": 837431
+          },
+          {
+            "text": "If anyone has a right to know, it's Harry. If it wasn't for Harry...",
+            "cue_start_ms": 845481
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The producers looked at shooting outside the UK, but Grimmauld Place, like the Great Hall and Privet Drive, was built at Leavesden Studios again.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Though the producers explored options to film outside of the UK",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Leavesden Film Studios in Watford was again the location on which many of the interior scenes, including the Great Hall, Privet Drive, and Number Twelve, Grimmauld Place were shot.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lego-one-set",
+      "start_ms": 8120000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Lego made just one set for this film, a model of Hogwarts, its fewest for any Potter film so far.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Lego produced just one set, a model of Hogwarts, the lowest number of sets for a film so far.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leung-kiss",
+      "start_ms": 3992763,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, how was it?",
+        "cue_start_ms": 3992763,
+        "near": [
+          {
+            "text": "I'm sure Harry's kissing was more than satisfactory.",
+            "cue_start_ms": 4002148
+          },
+          {
+            "text": "I mean, she was sort of crying.",
+            "cue_start_ms": 3997893
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "As Harry's first romance, Katie Leung's on-screen kiss with Daniel Radcliffe got heavy media coverage. She put off art college to make this film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Katie Leung",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390163098",
+          "quote": "As a result, Leung and co-star Daniel Radcliffe (Harry) shared an on-screen kiss that received much media coverage.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Katie Leung",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390163098",
+          "quote": "Leung delayed plans to go to art college and university to film Harry Potter and the Order of the Phoenix.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lewis-background",
+      "start_ms": 3825970,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fantastic, Neville. Well done, man.",
+        "cue_start_ms": 3825970,
+        "near": [
+          {
+            "text": "Now, we're not gonna be meeting again until after the holidays.",
+            "cue_start_ms": 3833311
+          },
+          {
+            "text": "So that's it for this lesson.",
+            "cue_start_ms": 3830975
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Matthew Lewis said he and Yates talked about what Neville would be doing and feeling, even in the background of a scene.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Matthew Lewis (actor)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384885874",
+          "quote": "In a 2009 interview, Lewis spoke about his experience working with director David Yates, discussing \"about what Neville would be doing and feeling, even [..] in the background.\"",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lockhart-draft",
+      "start_ms": 2164637,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There's nothing in here about using defensive spells?",
+        "cue_start_ms": 2164637,
+        "near": [
+          {
+            "text": "...course of defensive magic. Yes?",
+            "cue_start_ms": 2160633
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Another Defence teacher almost came back: Kenneth Branagh's Gilderoy Lockhart was in the first draft of the script, but not the finished film.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "said that former Hogwarts professor Gilderoy Lockhart, played by Kenneth Branagh in Harry Potter and the Chamber of Secrets, was in the first draft of the script for Phoenix.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Neither Branagh nor the character of Lockhart appears in the final version.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lost-lily",
+      "start_ms": 5626888,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Get out!",
+        "cue_start_ms": 5626888,
+        "near": [
+          {
+            "text": "Your lesson has gone to an end",
+            "cue_start_ms": 5623818
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Someone’s missing from this memory. In the book Lily stands up for Snape. Susie Shinner even appeared as young Lily in publicity stills.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "In a significant scene in the book, Harry sees a memory of his own father humiliating Snape in their school days, and Snape insulting his mother after she stood up for him.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Things get trimmed out, but I kept the meat of that in there – and that was what really gave me the coming-of-age story.\" Young Lily Potter did not appear at all, but promotional screenshots showed unknown teenager Susie Shinner in the role.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lynch-luna",
+      "start_ms": 1794099,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Luna Lovegood.",
+        "cue_start_ms": 1794099,
+        "near": [
+          {
+            "text": "You're just as sane as I am.",
+            "cue_start_ms": 1781837
+          },
+          {
+            "text": "Everyone, this is Loony Love...",
+            "cue_start_ms": 1789261
+          },
+          {
+            "text": "What an interesting necklace.",
+            "cue_start_ms": 1799938
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Evanna Lynch beat more than 15,000 girls to Luna at an open casting call with a line a mile long. Saoirse Ronan also auditioned but was judged too young.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Evanna Lynch won the role of Luna Lovegood over 15,000 other girls who attended the open casting call, waiting in a line of hopefuls that stretched a mile long. Saoirse Ronan auditioned for the role but was considered too young.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mccrory-bellatrix",
+      "start_ms": 4815631,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...cousin of escapee Bellatrix Lestrange.",
+        "cue_start_ms": 4815631,
+        "near": [
+          {
+            "text": "...by a man with personal experience in escaping from Azkaban...",
+            "cue_start_ms": 4805579
+          },
+          {
+            "text": "...notorious mass murderer Sirius Black...",
+            "cue_start_ms": 4809958
+          },
+          {
+            "text": "Dumbledore warned Fudge this could happen.",
+            "cue_start_ms": 4830312
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Helen McCrory was first cast as Bellatrix but withdrew when she became pregnant, as she couldn't do the Ministry battle scenes. She later played Narcissa Malfoy.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "On 2 February 2006, it was announced that McCrory had indeed been cast as Bellatrix. However, in April 2006 she revealed that she was three months pregnant and withdrew from the film because she would not have been able to perform the intense battle sequences in the Ministry of Magic",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "McCrory was subsequently cast as Narcissa Malfoy from Harry Potter and the Half-Blood Prince onwards.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mcmanus-hogs-head",
+      "start_ms": 3215066,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Just a couple of people.",
+        "cue_start_ms": 3215066,
+        "near": [
+          {
+            "text": "- Thanks, Ron. - I'm here for you, mate.",
+            "cue_start_ms": 3208601
+          },
+          {
+            "text": "Who's supposed to be meeting us, then?",
+            "cue_start_ms": 3212563
+          },
+          {
+            "text": "Lovely spot.",
+            "cue_start_ms": 3222198
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Hog's Head barman is Albus's brother, Aberforth, played here by Jim McManus.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "In April 2006, representatives of Jim McManus said he would be playing Aberforth Dumbledore, Albus's brother and the barman of the Hog's Head, in which Harry and his friends found Dumbledore's Army.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "midnight-12m",
+      "start_ms": 7790000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "In the US and Canada, 2,311 midnight screenings made $12 million, called the most successful batch of midnight shows ever.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "brought in $12 million from 2,311 midnight exhibitions making the showings \"the most successful batch of midnight exhibitions ever\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ministry-render",
+      "start_ms": 1146283,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Terrible. Lost a lot of Galleons trading on the potions market.",
+        "cue_start_ms": 1146283,
+        "near": [
+          {
+            "text": "Daily Prophet, ladies and gentlemen. Anybody for Daily Prophet?",
+            "cue_start_ms": 1149369
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "MPC extended the Ministry set digitally. It was so big, with so much geometry and so many lights, that it took months to work out how to render it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "The set ended up being so huge that we had great difficulties to render it",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "it took us months to figure out an efficient way to render it all procedurally",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-dobby",
+      "start_ms": 3497766,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You've done it, Neville. You found the Room of Requirement.",
+        "cue_start_ms": 3497766,
+        "near": [
+          {
+            "text": "Any student in noncompliance will be expelled.",
+            "cue_start_ms": 3455766
+          },
+          {
+            "text": "Watch where you're going, Longbottom.",
+            "cue_start_ms": 3459603
+          },
+          {
+            "text": "The what?",
+            "cue_start_ms": 3502187
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Every Dobby scene was cut from this film and his key actions handed to other characters. Here, Neville is the one who finds the Room of Requirement.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Whilst Kreacher remained, all parts involving Dobby were cut, and his important actions were given to other characters.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-quidditch",
+      "start_ms": 2477785,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- If the parents knew about this... - I haven't got any of those, have I, Ron?",
+        "cue_start_ms": 2477785,
+        "near": [
+          {
+            "text": "I don't want to give Umbridge the satisfaction.",
+            "cue_start_ms": 2472905
+          },
+          {
+            "text": "Bloody hell, Harry. The woman's torturing you.",
+            "cue_start_ms": 2475199
+          },
+          {
+            "text": "Harry, you've got to report this.",
+            "cue_start_ms": 2484542
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "There's no Quidditch in this film. Goldenberg hated cutting Ron's tryout subplot, and Rupert Grint had been \"quite looking forward to the Quidditch stuff\".",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "One cut Goldenberg had to make, which he \"hated\" to do, was the absence of Quidditch, the Wizarding sport.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "In the book, Ron grows as a character by trying out for the Quidditch team.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The change disappointed actor Rupert Grint who had been \"quite looking forward to the Quidditch stuff\".",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-skeeter",
+      "start_ms": 951253,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fudge is using all his power, including his influence at the Daily Prophet...",
+        "cue_start_ms": 951253,
+        "near": [
+          {
+            "text": "Show him. He'll find out soon enough.",
+            "cue_start_ms": 932610
+          },
+          {
+            "text": "He's been attacking Dumbledore as well.",
+            "cue_start_ms": 946415
+          },
+          {
+            "text": "...to smear anyone who claims the Dark Lord has returned.",
+            "cue_start_ms": 956592
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rita Skeeter is cut from this film. In the book, Hermione blackmails her into writing a pro-Harry article while the rest of the wizarding world denies his claims.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Rita Skeeter, the journalist played by Miranda Richardson in Goblet of Fire, was also removed. In the book, Hermione blackmails her into writing an article that supports Harry as the rest of the wizarding world denies his claims.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "office",
+      "start_ms": 1117946,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Right. Good. I'll just get my Muggle money.",
+        "cue_start_ms": 1101946,
+        "near": [
+          {
+            "text": "Here we are.",
+            "cue_start_ms": 1093145
+          },
+          {
+            "text": "I've never used the visitors' entrance before. Should be fun.",
+            "cue_start_ms": 1096774
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The red phone box wasn’t a permanent fixture on Great Scotland Yard. The bridge beside it was a disguise for an office door.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Harry Potter And The Order Of The Phoenix | Film Locations",
+          "url": "https://www.movie-locations.com/movies/h/Harry-Potter-5.php",
+          "quote": "On Great Scotland Yard, running between Whitehall and Northumberland Avenue, at the junction with Scotland Place, stood the red phone box containing the visitors’ entrance.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Harry Potter And The Order Of The Phoenix | Film Locations",
+          "url": "https://www.movie-locations.com/movies/h/Harry-Potter-5.php",
+          "quote": "There is no phone box (come on, if King’s Cross Station can install half a luggage trolley, why has nobody turned this spot into a must-visit photo opportunity?), and notice how a fake bridge was added to cover up the office door alongside.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "oldman-rig",
+      "start_ms": 7002867,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Avada Kedavra.",
+        "cue_start_ms": 7002867,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Gary Oldman was lifted through the arch on a flying rig. Double Negative then drained the colour from his face and dulled his eyes.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "On set, Gary Oldman was carried up on a flying rig through the Arch.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "In addition, we sucked out the color from Gary's face and added a subtle cataract dullness to his eyes.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "on-paper-loss",
+      "start_ms": 7880000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Studio documents leaked in July 2010 showed that, on paper, the film \"lost\" Warner Bros. about $167 million.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "In studio documents leaked in July 2010, it was revealed the film \"lost\" Warner Bros. Pictures about $167 million.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "patronus-trails",
+      "start_ms": 4936126,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Wow, that was really good.",
+        "cue_start_ms": 4936126,
+        "near": [
+          {
+            "text": "...but shield forms can also be equally useful against a variety of opponents.",
+            "cue_start_ms": 4932122
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Each student's Patronus has its own animal at its core. Double Negative built them in Maya, then gave them spiralling trails in Houdini.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "Each child casts a unique version of the Patronus with its own individual animal at its core.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "Created in Maya, the 3D creatures were exported to Houdini, which was used to generate spiraling soft body trails.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phelps-table-read",
+      "start_ms": 5761246,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All right, professor!",
+        "cue_start_ms": 5761246,
+        "near": [
+          {
+            "text": "Here you go.",
+            "cue_start_ms": 5771673
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Phelps twins were cast after about six auditions. Who played Fred and who played George was only settled at the first table reading.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: James and Oliver Phelps",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1357527336",
+          "quote": "After about six auditions, the twins were cast as Fred and George Weasley in the film Harry Potter and the Philosopher's Stone.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: James and Oliver Phelps",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1357527336",
+          "quote": "At the first table reading after being cast, James was given the role of Fred and Oliver was given the role of George.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phone-box",
+      "start_ms": 1096774,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I've never used the visitors' entrance before. Should be fun.",
+        "cue_start_ms": 1096774,
+        "near": [
+          {
+            "text": "Ingenious, these Muggles.",
+            "cue_start_ms": 1073667
+          },
+          {
+            "text": "Here we are.",
+            "cue_start_ms": 1093145
+          },
+          {
+            "text": "Right. Good. I'll just get my Muggle money.",
+            "cue_start_ms": 1101946
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The visitors' entrance is a real red phone box near Scotland Yard.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "A red telephone booth near Scotland Yard was used as Harry and Arthur Weasley enter the Ministry",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "political-film",
+      "start_ms": 7673039,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": [
+          {
+            "text": "What's that?",
+            "cue_start_ms": 7661110
+          },
+          {
+            "text": "That even though we've got a fight ahead of us...",
+            "cue_start_ms": 7663404
+          },
+          {
+            "text": "...we've got one thing that Voldemort doesn't have.",
+            "cue_start_ms": 7666365
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "David Heyman called this a political film about teen rebellion and the abuse of power. Yates thought his TV work like State of Play got him the job.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "\"[Order of the Phoenix] is a political film, not with a capital P, but it's about teen rebellion and the abuse of power.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "which some of his previous television projects including State of Play, Sex Traffic and The Girl in the Café demonstrated",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "possessed-eyes",
+      "start_ms": 7290113,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So vulnerable.",
+        "cue_start_ms": 7290113,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Rising Sun gave the possessed Harry Voldemort's eyes, shrinking his pupils to pin-holes, changing their colour and darkening his eye sockets.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "an iris/pupil treatment morphing Harry's wide pupils to match Voldemort's small pin-hole pupils",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "an iris color change; the darkening of Harry's eye sockets",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prophecy-onion",
+      "start_ms": 6485264,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The one with the power to vanquish the Dark Lord approaches.",
+        "cue_start_ms": 6485264,
+        "near": [
+          {
+            "text": "And the Dark Lord shall mark him as his equal...",
+            "cue_start_ms": 6490477
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The swirling inside each prophecy is layered like an onion: noise textures mapped through closely nested spheres, animated against each other.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "mapped a complex, animating fractal noise texture through a series of closely nested concentric spheres like the layers in an onion's skin.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "The layers were offset-animated against each other, producing a three-dimensional swirling effect.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prophecy-stands",
+      "start_ms": 6433045,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ninety-two. Ninety-three.",
+        "cue_start_ms": 6433045,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Double Negative modelled around 60 prophecy stands in aged wood and corroded metal, and wrote a rule-based system to fill the shelves with spheres.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "We modeled a library of around 60 prophecy stands, all shaded to look like aged wood or corroded metal",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "We then developed a rule-based system for placing the spheres automatically on the shelves.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prophet-pullback",
+      "start_ms": 4790439,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We have confirmed that 10 high-security prisoners...",
+        "cue_start_ms": 4790439,
+        "near": [
+          {
+            "text": "...in the early hours of yesterday evening did escape.",
+            "cue_start_ms": 4793650
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This shot starts with an ILM pull-back from Azkaban that turns into a Daily Prophet front-page photo, animated by Cinesite.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "One shot, in particular, started with a massive pullback -- created by ILM -- on the prison of Azkaban, and continued into a front-page photograph on the newspaper.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "radcliffe-intensity",
+      "start_ms": 2402501,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Because you know, deep down...",
+        "cue_start_ms": 2402501,
+        "near": [
+          {
+            "text": "- Nothing. - That's right.",
+            "cue_start_ms": 2398205
+          },
+          {
+            "text": "...you deserve to be punished.",
+            "cue_start_ms": 2406630
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Radcliffe found this film much more challenging, and more fun for it. He preferred the emotional, intense scenes to the action.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://editorial.rottentomatoes.com/article/rtuk-wizards-fly-into-london",
+          "quote": "It was much more challenging, but that’s what made it more fun to be perfectly honest",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://editorial.rottentomatoes.com/article/rtuk-wizards-fly-into-london",
+          "quote": "Rather than all the action side of things, I much preferred doing the side of things that’s more about the emotion and the intensity.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-fireworks",
+      "start_ms": 5705000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fred, I've been thinking exactly the same thing.",
+        "cue_start_ms": 5684710,
+        "near": [
+          {
+            "text": "...I've always felt our futures lay outside the world of academic achievement.",
+            "cue_start_ms": 5680873
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "MPC's Greg Butler called the twins' fireworks great fun, especially when the team had to go and shoot real fireworks for reference.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "This sequence really was a lot of fun to work on, especially the part when we had to go and shoot real fireworks for reference!",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rowling-fax",
+      "start_ms": 4427157,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is the Black family tree.",
+        "cue_start_ms": 4427157,
+        "near": [
+          {
+            "text": "I offered it to Dumbledore as headquarters for the Order.",
+            "cue_start_ms": 4417522
+          },
+          {
+            "text": "About the only useful thing I've been able to do.",
+            "cue_start_ms": 4422486
+          },
+          {
+            "text": "My deranged cousin.",
+            "cue_start_ms": 4430452
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Black family tapestry spans three walls. When the producers asked about each name and birth year, Rowling faxed them the entire family tree.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The set of Number Twelve, Grimmauld Place contains the Black family tapestry spread across three walls; when the producers told Rowling they wanted to visualise the details of each name and birth year, she faxed them a complete copy of the entire tree.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rowling-liberties",
+      "start_ms": 1008686,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "But gathering followers isn't the only thing he's interested in.",
+        "cue_start_ms": 1008686,
+        "near": [
+          {
+            "text": "He's been recruiting heavily, and we've been attempting to do the same.",
+            "cue_start_ms": 1003722
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rowling told the filmmakers she just wanted to see a great movie, and gave them leave to take whatever liberties they needed with her longest book.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "she just wanted to see a great movie, and gave [them] permission to take whatever liberties [they] felt [they] needed to take to translate the book into a movie she would love",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "second-shortest",
+      "start_ms": 8000000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "From the longest book, at over 700 pages, came a 138-minute film, the second shortest of the series.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Even though the book is the longest in the series (over 700 pages), the film is 138 minutes long (2 hours and 18 minutes), the second shortest in the entire film series.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "secret-house",
+      "start_ms": 645000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "In you go, son.",
+        "cue_start_ms": 666968,
+        "near": [
+          {
+            "text": "There've been no sightings.",
+            "cue_start_ms": 670305
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rising Sun Pictures made Grimmauld Place squeeze out from between its neighbours, building six houses in Maya from photos and a LIDAR scan of the set.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "One of RSP's key assignments was the creation of a secret house that magically appears from between two regular buildings.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "To create the effect, six houses were built in Maya from reference photographs and a LIDAR scan of the set.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "st-mungos",
+      "start_ms": 4885409,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "She tortured them for information...",
+        "cue_start_ms": 4885409,
+        "near": [
+          {
+            "text": "...a Death Eater named Bellatrix Lestrange...",
+            "cue_start_ms": 4877234
+          },
+          {
+            "text": "...used a Cruciatus Curse on my parents.",
+            "cue_start_ms": 4881655
+          },
+          {
+            "text": "...but they never gave in.",
+            "cue_start_ms": 4889580
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In the book, Harry learns about Neville's parents during a chance meeting at St Mungo's Hospital. That scene needed a new set, so it was moved here.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The scene at St Mungo's, the hospital where Harry and friends run into classmate Neville Longbottom and learn that his parents were tortured into insanity by Bellatrix Lestrange, was cut because it required the construction of a new set. The main purpose of the action of the scene was relocated to the Room of Requirement",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "staunton-ride",
+      "start_ms": 6169280,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You have no business here, centaur. This is a Ministry matter.",
+        "cue_start_ms": 6169280,
+        "near": [
+          {
+            "text": "Lower your weapons.",
+            "cue_start_ms": 6176370
+          },
+          {
+            "text": "I warn you, under the law, as creatures of near-human intelligence...",
+            "cue_start_ms": 6178206
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Imelda Staunton played Umbridge again in 2025, for the Battle at the Ministry ride at Universal's Epic Universe.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Imelda Staunton",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390389680",
+          "quote": "Staunton reprised her role as Dolores Umbridge for the Harry Potter and the Battle at the Ministry attraction, which opened at Universal Epic Universe on May 22, 2025.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "taiko",
+      "start_ms": 4226414,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Used properly, the power of Occlumency...",
+        "cue_start_ms": 4226414,
+        "near": [
+          {
+            "text": "...only when he had them literally begging for death, would he finally...",
+            "cue_start_ms": 4219741
+          },
+          {
+            "text": "...kill them.",
+            "cue_start_ms": 4224204
+          },
+          {
+            "text": "...will help shield you from access or influence.",
+            "cue_start_ms": 4229000
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "For a deeper, darker percussion sound, Hooper's score uses a Japanese taiko drum. The music was recorded at Abbey Road Studios.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "A Japanese Taiko drum was used for a deeper sound in the percussion.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "In March and April 2007, Hooper and the Chamber Orchestra of London recorded nearly two hours of music at Abbey Road Studios in London.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "teacher",
+      "start_ms": 1904962,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "The Ministry of Magic, has always considered...",
+        "cue_start_ms": 1904962,
+        "near": [
+          {
+            "text": "l'm sure we'll all going to be very good friends.",
+            "cue_start_ms": 1894452
+          },
+          {
+            "text": "That's likely. -That's likely.",
+            "cue_start_ms": 1900122
+          },
+          {
+            "text": "the education of young witches and wizards...",
+            "cue_start_ms": 1907932
+          },
+          {
+            "text": "to be a vital importance.",
+            "cue_start_ms": 1910772
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Imelda Staunton drew on Margaret Thatcher for the screen version. Rowling had a teacher of her own in mind.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Dolores Umbridge",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391334990",
+          "quote": "Former Prime Minister of the United Kingdom Margaret Thatcher was an influence on the way the character was portrayed in the film adaptations, according to director David Yates and actress Imelda Staunton. Rowling has stated that Umbridge is in fact based on a teacher of hers and was not inspired by Thatcher.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thames-again",
+      "start_ms": 6314051,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We fly, of course.",
+        "cue_start_ms": 6314051,
+        "near": [
+          {
+            "text": "Maybe you don't have to do this all by yourself, mate.",
+            "cue_start_ms": 6302372
+          },
+          {
+            "text": "So how are we going to get to London?",
+            "cue_start_ms": 6310506
+          },
+          {
+            "text": "Department of Mysteries.",
+            "cue_start_ms": 6367354
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Dumbledore's Army's flight to the Ministry was also filmed along the River Thames.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "One of the locations in England is the River Thames, used for the flight of the Order of the Phoenix to Number Twelve, Grimmauld Place and the flight of Dumbledore's Army to the Ministry of Magic.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thames-flight",
+      "start_ms": 543595,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You haven't been. Not yet. Kingsley, you take point.",
+        "cue_start_ms": 543595,
+        "near": [
+          {
+            "text": "- What are you doing here? - Rescuing you, of course.",
+            "cue_start_ms": 534794
+          },
+          {
+            "text": "But where are we going? The letter said I've been expelled.",
+            "cue_start_ms": 540717
+          },
+          {
+            "text": "But the letter said...",
+            "cue_start_ms": 546181
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Order's flight to Grimmauld Place follows the real River Thames, past landmarks like the London Eye, Big Ben and HMS Belfast.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "One of the locations in England is the River Thames, used for the flight of the Order of the Phoenix to Number Twelve",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "This sequence also includes such landmarks as the London Eye, Canary Wharf, Big Ben, Buckingham Palace, and HMS Belfast.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thestral-models",
+      "start_ms": 1754726,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Nothing's pulling the carriage, Harry.",
+        "cue_start_ms": 1754726,
+        "near": [
+          {
+            "text": "- What's what? - That. Pulling the carriage.",
+            "cue_start_ms": 1750639
+          },
+          {
+            "text": "It's pulling itself, like always.",
+            "cue_start_ms": 1757688
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "ILM built the Thestral twice: an outer skin and a detailed skeleton underneath, so the skin could slide over the bones. Alexander called that pretty unusual.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "We actually had to build two models, which was pretty unusual.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "Since the creature is basically skin and bones, it was very important for the skin to slide against the bones.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thestral-rig",
+      "start_ms": 6279640,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That was clever, Ron.",
+        "cue_start_ms": 6279640,
+        "near": [
+          {
+            "text": "They told me to bugger off and ate the lot themselves.",
+            "cue_start_ms": 6276262
+          },
+          {
+            "text": "- Has been known to happen. - It was brilliant.",
+            "cue_start_ms": 6281976
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "For the Thestral flight, ILM animated the creatures first. That data was sent to London to drive the motion rig the actors rode.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "Once approved, the data was sent to the stage in London where it drove the motion rig on which the actors were filmed.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thompson-fun",
+      "start_ms": 2923064,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's Professor Trelawney.",
+        "cue_start_ms": 2923064,
+        "near": [
+          {
+            "text": "Cho. What's going on?",
+            "cue_start_ms": 2920729
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Emma Thompson came back as Trelawney here and again in Deathly Hallows – Part 2. She has called working on the series \"great fun\".",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Emma Thompson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390365473",
+          "quote": "She later reprised the role in Order of the Phoenix (2007) and Deathly Hallows – Part 2 (2011), and has described her time working on the popular franchise as \"great fun\".",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tokyo-premiere",
+      "start_ms": 7910000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "The world premiere was in Tokyo, on 28 June 2007.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The world premiere took place in Tokyo, Japan on 28 June 2007.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "umbridge-theme",
+      "start_ms": 1951131,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Thank you, Professor Umbridge. That really was most illuminating.",
+        "cue_start_ms": 1951131,
+        "near": [
+          {
+            "text": "...perfect what can be perfected...",
+            "cue_start_ms": 1933781
+          },
+          {
+            "text": "...and prune practices that ought to be prohibited.",
+            "cue_start_ms": 1937451
+          },
+          {
+            "text": "- Illuminating? What a load of waffle. - What's it mean?",
+            "cue_start_ms": 1955427
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "New composer Nicholas Hooper gave Umbridge one of the score's two new main themes; the other is for Voldemort invading Harry's mind.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Nicholas Hooper was the composer for the soundtrack of the film",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "the two new main themes reflect the sinister new character Dolores Umbridge, and Lord Voldemort's invasion of Harry's mind",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "veil-set",
+      "start_ms": 6767839,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Department of Mysteries. They got that bit right, didn't they?",
+        "cue_start_ms": 6767839,
+        "near": [
+          {
+            "text": "The voices.",
+            "cue_start_ms": 6777557
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Death Chamber was only a partial set: walls and arch stopped at about 20 feet. The veil itself is a CG cloth simulation.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "Due to height limitations, the walls and arch topped off at approximately 20 feet, which necessitated digital set extensions on most of the shots.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-1",
+          "quote": "The Veil itself was created using a combination the Syflex cloth simulation plug-in for Maya",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "voldemort-nose",
+      "start_ms": 7260917,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You've lost, old man.",
+        "cue_start_ms": 7260917,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Ralph Fiennes wore tracking markers so MPC could replace his nose. The digital patch ran from eyes to upper lip, about three inches wide.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "On set, Ralph had tracking markers on the face that we used to track on the CG nose.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "The digital appliance went from his eyes down to the upper lip and was about three inches wide.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "walcott-cameo",
+      "start_ms": 8090000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "Footballer Theo Walcott's family has a cameo. Yates's partner is Theo's aunt; Theo himself had to pull out because of Arsenal.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "The family of footballer Theo Walcott made a cameo appearance in the film.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "who is the partner of Yvonne Walcott, Theo's aunt.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "though his commitments to Arsenal Football Club forced him to pull out.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wand-combat",
+      "start_ms": 7113477,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It was foolish of you to come here tonight, Tom.",
+        "cue_start_ms": 7113477,
+        "near": [
+          {
+            "text": "Do it.",
+            "cue_start_ms": 7094458
+          },
+          {
+            "text": "The Aurors are on their way.",
+            "cue_start_ms": 7116856
+          },
+          {
+            "text": "By which time I shall be gone, and you...",
+            "cue_start_ms": 7118774
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Choreographer Paul Harris, a regular Yates collaborator, created a physical language for wand combat to stage the film's duels.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Choreographer Paul Harris, who had previously worked with David Yates several times, created a physical language for wand combat to choreograph the wand fighting scenes.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wandprints",
+      "start_ms": 7970000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something worth fighting for.",
+        "cue_start_ms": 7673039,
+        "near": []
+      },
+      "lang": "en",
+      "text": "After the US premiere, Radcliffe, Grint and Watson left handprints, footprints and \"wandprints\" in the cement outside Grauman's Chinese Theatre.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "their handprints, footprints, and \"wandprints\" were placed in the cement in front of Grauman's Chinese Theatre.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "water-globe",
+      "start_ms": 7185000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...shall be dead.",
+        "cue_start_ms": 7124488,
+        "near": [
+          {
+            "text": "By which time I shall be gone, and you...",
+            "cue_start_ms": 7118774
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Dumbledore's water prison is a CG sphere of fluid simulations. When it bursts, that's a real dump tank filmed on set.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "the giant water globe was created as a displaced sphere rendered with many Flowline fluid and particle simulations.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/print/vfxworld/order-phoenix-escalating-potter-vfx-part-2",
+          "quote": "For the shot of the bubble bursting, MPC used a filmed element of a big dump tank on set.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "watson-hopes",
+      "start_ms": 4040769,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Just because you've got the emotional range of a teaspoon...",
+        "cue_start_ms": 4040769,
+        "near": [
+          {
+            "text": "One person couldn't feel all that. They'd explode.",
+            "cue_start_ms": 4037016
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "With the last book still weeks away, Emma Watson said she wanted Hermione to end up with Ron, and desperately hoped she wouldn't die.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://editorial.rottentomatoes.com/article/rtuk-wizards-fly-into-london",
+          "quote": "I want them to get together, I want her to have a really good career and I desperately hope she doesn’t die!",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "watson-politics",
+      "start_ms": 2789264,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...Dolores Umbridge will, as high inquisitor, have powers...",
+        "cue_start_ms": 2789264,
+        "near": [
+          {
+            "text": "...the teaching of Defense Against the Dark Arts...",
+            "cue_start_ms": 2784926
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Emma Watson saw the story as being about life after the 7 July London bombings: how scared people behave, and how truth gets denied.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "somehow it talks about life after 7 July, the way people behave when they're scared, the way truth is often denied",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "westminster",
+      "start_ms": 1071707,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Trains. Underground.",
+        "cue_start_ms": 1071707,
+        "near": [
+          {
+            "text": "Before the entire Wizengamot.",
+            "cue_start_ms": 1059570
+          },
+          {
+            "text": "Ingenious, these Muggles.",
+            "cue_start_ms": 1073667
+          },
+          {
+            "text": "Here we are.",
+            "cue_start_ms": 1093145
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The crew closed Westminster tube station on 22 October 2006 to film Arthur taking Harry to his hearing.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "the crew closed the Westminster tube station on 22 October 2006 to allow for filming of Arthur Weasley accompanying Harry to his trial at the Ministry of Magic",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "worst-memory",
+      "start_ms": 5595538,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Snape. Expelliarmus.",
+        "cue_start_ms": 5595538,
+        "near": [
+          {
+            "text": "- Legilimens. - Protego.",
+            "cue_start_ms": 5586779
+          },
+          {
+            "text": "Come on, Moony, Padfoot.",
+            "cue_start_ms": 5593828
+          },
+          {
+            "text": "Nice one, James.",
+            "cue_start_ms": 5597790
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The book's long memory of James bullying Snape is cut down to an \"idea\" here. Goldenberg kept its core: realising your parents are flawed human beings.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "In the film, it is abbreviated to an \"idea\", in Goldenberg's words. \"It's an iconic moment when you realise your parents are normal, flawed human beings.",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "Harry sees a memory of his own father humiliating Snape in their school days",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "writing-luna",
+      "start_ms": 2646281,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "My dad and l believe you by the way",
+        "cue_start_ms": 2646281,
+        "near": [
+          {
+            "text": "l do feel very sad about it sometimes",
+            "cue_start_ms": 2638611
+          },
+          {
+            "text": "But i've a dad",
+            "cue_start_ms": 2641881
+          },
+          {
+            "text": "And he must not be named's back",
+            "cue_start_ms": 2651821
+          },
+          {
+            "text": "And you fought him",
+            "cue_start_ms": 2653991
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The casting changed the books. Rowling said she could hear Evanna Lynch’s voice in her head when she wrote Luna in the final novels.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Evanna Lynch",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389421086",
+          "quote": "Rowling has maintained that, of all the actors in the film series, Lynch had the most influence on how the respective character was subsequently written; in 2012, she told Charlie Rose that when writing the final books, \"I saw her. [She] got in my head. I even heard her voice when I was writing Luna.\"",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "yates-chosen",
+      "start_ms": 149657,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Dudley. - Dudley, let's go.",
+        "cue_start_ms": 149657,
+        "near": [
+          {
+            "text": "Is she dead?",
+            "cue_start_ms": 131931
+          },
+          {
+            "text": "Is she a dead Pott...?",
+            "cue_start_ms": 134100
+          },
+          {
+            "text": "- What's going on? - What are you doing?",
+            "cue_start_ms": 154370
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "TV director David Yates got the job after Mike Newell, Jean-Pierre Jeunet, Guillermo del Toro, Matthew Vaughn and Mira Nair all turned it down.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Harry Potter and the Order of the Phoenix (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390303449",
+          "quote": "British television director David Yates was chosen to direct the film after Harry Potter and the Goblet of Fire director Mike Newell, as well as Jean-Pierre Jeunet, Guillermo del Toro, Matthew Vaughn and Mira Nair, turned down offers.",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "yates-unsure",
+      "start_ms": 4367514,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I don't know why...",
+        "cue_start_ms": 4367514,
+        "near": [
+          {
+            "text": "No more than usual, Ron.",
+            "cue_start_ms": 4365470
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Yates wasn't sure at first that he suited the job, but said he'd have been stupid to walk away from it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://editorial.rottentomatoes.com/article/rtuk-wizards-fly-into-london",
+          "quote": "I wasn’t sure initially whether I was really suited to it",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://editorial.rottentomatoes.com/article/rtuk-wizards-fly-into-london",
+          "quote": "But I’d have been stupid to walk away from it",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

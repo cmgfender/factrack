@@ -1,0 +1,265 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Sound of Music",
+  "ids": {
+    "imdb": "tt0059742"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 10440000,
+    "release": "The.Sound.Of.Music.1965.720p.BluRay.x264-CiNEFiLE.ENG-SDH"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "lessons",
+      "start_ms": 1051592,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "There is a family near Salzburg...",
+        "cue_start_ms": 1048798,
+        "near": [
+          {
+            "text": "If it is God's will.",
+            "cue_start_ms": 1044168
+          },
+          {
+            "text": "- Until September? - To take care of seven children.",
+            "cue_start_ms": 1053886
+          },
+          {
+            "text": "Well, yes, but seven!",
+            "cue_start_ms": 1059475
+          }
+        ]
+      },
+      "text": "Maria’s real teaching assignment was much smaller. Only Maria Franziska needed lessons at home while she recovered from scarlet fever.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Sound of Music (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+          "quote": "Maria Kutschera had indeed been a novice at Nonnberg Abbey in Salzburg and had been hired by the von Trapp family. However, she was hired only to be a tutor to young Maria Franziska, who had contracted scarlet fever and needed her lessons at home; she was not hired to be a governess to all of the children.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "signals",
+      "start_ms": 1717383,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, I-I won't need to whistle for them, Reverend Captain.",
+        "cue_start_ms": 1717383,
+        "near": [
+          {
+            "text": "And Gretl. [ Clears Throat ]",
+            "cue_start_ms": 1707790
+          },
+          {
+            "text": "I mean, um, I'll use their names. And such lovely names.",
+            "cue_start_ms": 1719927
+          },
+          {
+            "text": "The grounds are very extensive, and I will not have anyone shouting.",
+            "cue_start_ms": 1725808
+          }
+        ]
+      },
+      "text": "The daughter called Louisa here remembered a much warmer father. Georg made gifts in his workshop and led family music sessions on violin.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Sound of Music (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+          "quote": "Georg is depicted in the film as a humorless, emotionally distant father. In reality, third child Maria Franziska von Trapp (called \"Louisa\" in the film) described her father as a doting parent who made handmade gifts for the children in his woodshop and who would often lead family musicales on his violin.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "larger",
+      "start_ms": 2462168,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "♪ I am sixteen going on seventeen ♪",
+        "cue_start_ms": 2462168,
+        "near": [
+          {
+            "text": "♪ I know that I'm naive ♪",
+            "cue_start_ms": 2465880
+          },
+          {
+            "text": "♪ Fellows I meet may tell me I'm sweet ♪",
+            "cue_start_ms": 2469509
+          }
+        ]
+      },
+      "text": "The gazebo grew for the dance. Some shots use the original in Salzburg, but the singers got a roomier replica on the Fox lot.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Sound of Music (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+          "quote": "The gazebo scenes for \"Something Good\" and \"Sixteen Going on Seventeen\" were filmed on a larger reconstructed set at Fox studios, while some shots of the original gazebo were filmed on the grounds at Schloss Leopoldskron in Salzburg.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vows",
+      "start_ms": 8105596,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "Is there anyone I should go to to ask permission to marry you?",
+        "cue_start_ms": 8103596,
+        "near": [
+          {
+            "text": "- Maria. - Hmm.",
+            "cue_start_ms": 8100926
+          },
+          {
+            "text": "- Well, why don't we ask the children? - The children?",
+            "cue_start_ms": 8112772
+          }
+        ]
+      },
+      "text": "The real wedding took place in 1927. By the time Austria was annexed, Maria and Georg had been married over a decade and already had two children together.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia • The Sound of Music (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+          "quote": "I learned to love him more than I have ever loved before or after.\" They were married in 1927, not in 1938 as depicted in the film. They had been married for over a decade by the time of the Anschluss and had two of their three children together by that time.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "concert",
+      "start_ms": 8630079,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "- We're going to sing in the festival tonight. - What?",
+        "cue_start_ms": 8629079,
+        "near": [
+          {
+            "text": "We missed all the noise you make in the morning telling each other to be quiet.",
+            "cue_start_ms": 8617859
+          },
+          {
+            "text": "- Mostly, we missed hearing you sing. - Oh, you came back just in time.",
+            "cue_start_ms": 8621113
+          },
+          {
+            "text": "Look, Fraülein Maria- I mean, Mother.",
+            "cue_start_ms": 8625242
+          }
+        ]
+      },
+      "text": "The family began performing to pay the bills after losing much of its wealth in a bank collapse. The concerts embarrassed Georg.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • The Sound of Music (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+          "quote": "The von Trapp family lost most of its wealth during the worldwide depression of the early 1930s, when the Austrian national bank folded. In order to survive, the family dismissed the servants and began taking in boarders. They also started singing onstage to earn money, a fact that caused the proud Georg much embarrassment.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "rail",
+      "start_ms": 9038945,
+      "duration_ms": 12100,
+      "anchor": {
+        "text": "[ Gretl ] Are Father and Uncle Max going to push the car...",
+        "cue_start_ms": 9034401,
+        "near": [
+          {
+            "text": "They didn't know anything about it if anyone asks them.",
+            "cue_start_ms": 9027435
+          },
+          {
+            "text": "- Will we be coming back here? - Someday, Liesl.",
+            "cue_start_ms": 9029604
+          },
+          {
+            "text": "- all the way to Switzerland? - Shh!",
+            "cue_start_ms": 9036945
+          }
+        ]
+      },
+      "text": "The real escape started with a walk to the station and a train to Italy. Georg’s birthplace had become Italian territory, giving the family a claim to Italian citizenship.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Sound of Music (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+          "quote": "In reality, the family simply walked to the local train station and boarded a train to Italy, from which they travelled to Switzerland, France, and London. The Trapps were entitled to Italian citizenship since Georg had been born in Zadar, Dalmatia, Austria-Hungary, which had been annexed by Italy after World War I. From London they emigrated to the United States on their Italian passports.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "hike",
+      "start_ms": 10406980,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "♪ Climb every mountain ♪",
+        "cue_start_ms": 10406980,
+        "near": [
+          {
+            "text": "♪ Every day of your life ♪",
+            "cue_start_ms": 10396219
+          },
+          {
+            "text": "♪ For as long as you live ♪",
+            "cue_start_ms": 10399598
+          },
+          {
+            "text": "♪ Ford every stream ♪",
+            "cue_start_ms": 10412027
+          }
+        ]
+      },
+      "text": "The mountains give away the direction of this hike. These slopes are near Berchtesgaden in Germany, with Switzerland over two hundred miles from Salzburg.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • The Sound of Music (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+          "quote": "In the film, the von Trapp family hikes over the Alps from Austria to Switzerland to escape the Nazis, which would not have been possible; Salzburg is over two hundred miles from Switzerland.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Sound of Music (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+          "quote": "The von Trapp villa, however, was only a few kilometers from the Austria–Germany border, and the final scene shows the family hiking on the Obersalzberg near the German town of Berchtesgaden, within sight of Adolf Hitler's Kehlsteinhaus Eagle's Nest retreat.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false,
+      "spoiler": true
+    }
+  ]
+}

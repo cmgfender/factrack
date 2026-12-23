@@ -1,0 +1,87 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Notebook",
+  "ids": {
+    "imdb": "tt0332280"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 7380000,
+    "release": "The.Notebook.DVDRip.XviD-DiAMOND"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "house",
+      "start_ms": 3336566,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "He would rebuild the old house from the ground up.",
+        "cue_start_ms": 3336566,
+        "near": [
+          {
+            "text": "but only saw one thing...",
+            "cue_start_ms": 3328325
+          },
+          {
+            "text": "He decided right there to fulfill his life-long dream.",
+            "cue_start_ms": 3333196
+          },
+          {
+            "text": "And when Noah went to Charleston to get the building plans approved,",
+            "cue_start_ms": 3343106
+          },
+          {
+            "text": "fate stepped in and dealt him a sweet card.",
+            "cue_start_ms": 3348211
+          }
+        ]
+      },
+      "text": "Noah has to restore this house. The effects team had the opposite job. They took a perfectly sound private home on Wadmalaw Island and made it look derelict.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Notebook",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391690732",
+          "quote": "Specifically, the house that Noah is seen fixing up is a private residence at Wadmalaw Island, another locality situated 10 miles (16 km) closer to Charleston. The house was not actually in a dilapidated state at the time and instead was made to look that way by special effects.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "river",
+      "start_ms": 4631920,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Well, we better get going, the rain's coming in.",
+        "cue_start_ms": 4624920,
+        "near": [
+          {
+            "text": "- You like it? - It's spectacular.",
+            "cue_start_ms": 4652848
+          }
+        ]
+      },
+      "text": "Ryan Gosling moved to Charleston to learn how to be Noah. He spent two months rowing the Ashley River and making furniture.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Notebook",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391690732",
+          "quote": "To prepare for the part, Gosling temporarily moved to Charleston, South Carolina, prior to filming. During two months, he rowed the Ashley River and made furniture.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

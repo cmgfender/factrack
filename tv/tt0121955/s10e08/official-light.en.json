@@ -1,0 +1,113 @@
+{
+  "format": "factrack/0.2",
+  "title": "South Park: Make Love, Not Warcraft",
+  "ids": {
+    "imdb": "tt0121955"
+  },
+  "episode": {
+    "season": 10,
+    "episode": 8
+  },
+  "reference": {
+    "runtime_ms": 1304701,
+    "release": "10x08.en--\"South Park\" Make Love, Not Warcraft"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "hello-kitty",
+      "start_ms": 380896,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Yeah, but I'm playing Hello Kitty Island Adventure.",
+        "cue_start_ms": 380896,
+        "near": [
+          {
+            "text": "I don't play World of Warcraft.",
+            "cue_start_ms": 375206
+          },
+          {
+            "text": "Butters, you said you were on your computer all the time!",
+            "cue_start_ms": 378625
+          },
+          {
+            "text": "Butters, go buy World of Warcraft, install it on your computer",
+            "cue_start_ms": 385795
+          },
+          {
+            "text": "and join the online sensation before we all murder you.",
+            "cue_start_ms": 388575
+          }
+        ]
+      },
+      "text": "Butters' made-up game became a real title: Hello Kitty Island Adventure came out on July 28, 2023. Its makers deny any tie to South Park.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Make Love, Not Warcraft",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387919568",
+          "quote": "In 2023, the video game Hello Kitty Island Adventure was announced for Apple Arcade, and was released on July 28, 2023.",
+          "retrieved": "2026-12-03"
+        },
+        {
+          "name": "Wikipedia: Make Love, Not Warcraft",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387919568",
+          "quote": "Sanrio and the game has \"no tie-in or affiliation with South Park\"",
+          "retrieved": "2026-12-03"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-machinima-emmy",
+      "start_ms": 1233546,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Looks like you're about to get pwned.",
+        "cue_start_ms": 1233546,
+        "near": [
+          {
+            "text": "You killed my father.",
+            "cue_start_ms": 1214876
+          },
+          {
+            "text": "His shield and armor spells are down!",
+            "cue_start_ms": 1221507
+          },
+          {
+            "text": "Dad? Dad?",
+            "cue_start_ms": 1244548
+          },
+          {
+            "text": "I've never been able to say this before, but...",
+            "cue_start_ms": 1248788
+          }
+        ]
+      },
+      "text": "It won an Emmy in 2007, the first ever for a work that uses machinima.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Make Love, Not Warcraft",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387919568",
+          "quote": "The episode additionally went on to win a Primetime Emmy Award for Outstanding Animated Program (for programming less than one hour), becoming the first machinima work to win an Emmy.",
+          "retrieved": "2026-12-03"
+        },
+        {
+          "name": "Wikipedia: Make Love, Not Warcraft",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387919568",
+          "quote": "In 2007, this episode won the Primetime Emmy Award for Outstanding Animated Program",
+          "retrieved": "2026-12-03"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

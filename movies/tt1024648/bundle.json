@@ -1,0 +1,1094 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Argo",
+  "ids": {
+    "imdb": "tt1024648"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7219963,
+    "release": "Argo.2012.720p.BluRay.x264-SPARKS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 7219963,
+      "notes": {
+        "aircraft": 6027926,
+        "allies": 870409,
+        "arrival": 3082703,
+        "basement": 2636506,
+        "casting": 2397977,
+        "chase": 6111166,
+        "compound": 318692,
+        "cover-page": 1972135,
+        "days": 682182,
+        "drawings": 5591127,
+        "earlier": 6807133,
+        "guards": 5509335,
+        "hero": 6402644,
+        "homes": 1008339,
+        "leaving": 3501579,
+        "makeup": 1585165,
+        "office": 2003208,
+        "paperwork": 2976139,
+        "phone": 5795038,
+        "producer": 1771603,
+        "role": 3759838,
+        "school": 5130790,
+        "scout": 4300671,
+        "scripts": 2741111,
+        "sign": 1541387,
+        "veto": 4625912,
+        "yard": 1475975
+      },
+      "quiet": [
+        [
+          6848968,
+          7217961
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953347320,
+        "release": "Argo.2012.720p.BluRay.x264-SPARKS.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "aircraft",
+      "start_ms": 6027926,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Ladies and gentlemen, from the flight deck, we are number two for takeoff.",
+        "cue_start_ms": 6014926,
+        "near": [
+          {
+            "text": "Swissair 363, clearance for taxi?",
+            "cue_start_ms": 5998910
+          },
+          {
+            "text": "Swissair 363, you are number two for departure.",
+            "cue_start_ms": 6004081
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That Swissair 747-300 wouldn’t enter service until 1983. The real escape plane was a DC-8 with a remarkably fitting name, Aargau.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The Swissair flight that took Mendez and the hostage group out of Tehran is shown operated with a Boeing 747 -300, a type which entered service in 1983, and is painted in a livery that Swissair introduced in 1980. In real life, the group departed Iran on a Swissair Douglas DC-8 coincidentally named \"Aargau\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "allies",
+      "start_ms": 870409,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Brits turned them away, Kiwis turned them away.",
+        "cue_start_ms": 868409,
+        "near": [
+          {
+            "text": "The six of them went out a back exit.",
+            "cue_start_ms": 865656
+          },
+          {
+            "text": "Canadians took them in.",
+            "cue_start_ms": 871079
+          },
+          {
+            "text": "Traffic calls them \"The Houseguests.\"",
+            "cue_start_ms": 872955
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Both the British and the New Zealanders helped. The Americans even stayed on British premises until the danger there made a move necessary.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "Upon its release in October 2012, the film was criticized for its suggestion that British and New Zealand embassies had turned away the American diplomats in Tehran. In fact both embassies, together with the Canadians, helped the Americans.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The British had initially hosted the American diplomats; however, the location was deemed unsafe as the British embassy itself had been targeted and surrounded by mobs and all involved officials from the various nations believed the Canadian ambassador's residence to be a safer location.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "arrival",
+      "start_ms": 3082703,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "The captain has informed us that we have entered Iranian airspace.",
+        "cue_start_ms": 3080703,
+        "near": [
+          {
+            "text": "Your guy better get them...",
+            "cue_start_ms": 3075406
+          },
+          {
+            "text": "and get the hell out.",
+            "cue_start_ms": 3078033
+          },
+          {
+            "text": "We'll be coming through to collect any remaining alcoholic beverages.",
+            "cue_start_ms": 3083831
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jimmy Carter put Tony Mendez’s time in Tehran at just a day and a half.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "In a CNN interview, former U.S. president Jimmy Carter addressed the controversy:",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "But Ben Affleck's character in the film was... only in Tehran a day and a half.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "basement",
+      "start_ms": 2636506,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "And we think everybody knows Hollywood people.",
+        "cue_start_ms": 2633506,
+        "near": [
+          {
+            "text": "Yes, we do. One, there are no more foreign teachers in Iran.",
+            "cue_start_ms": 2629961
+          },
+          {
+            "text": "Everybody knows they'd shoot in Stalingrad with Pol Pot directing if it would sell tickets.",
+            "cue_start_ms": 2635925
+          },
+          {
+            "text": "There are only bad options.",
+            "cue_start_ms": 2640638
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Only the arrival at CIA headquarters was filmed in the real building. Inside Langley you’re looking at the basement of the Los Angeles Times building.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The scene in which Mendez drives up to and walks into the CIA headquarters lobby was filmed with permission at the CIA's original headquarters building in Virginia; all other scenes set at the CIA were filmed in the basement of the Los Angeles Times Building.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "casting",
+      "start_ms": 2397977,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Argo, by Mary Ann Boyd.",
+        "cue_start_ms": 2395977,
+        "near": [
+          {
+            "text": "Excuse me. May I have your attention, ladies and gentlemen?",
+            "cue_start_ms": 2388386
+          },
+          {
+            "text": "If our artists could settle in. We're just about ready to begin the reading.",
+            "cue_start_ms": 2391264
+          },
+          {
+            "text": "Exterior, bazaar.",
+            "cue_start_ms": 2402275
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "When The Hollywood Reporter asked the real filmmakers about casting, Robert Sidell answered that he’d been sworn to secrecy.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "The Odd Hollywood History Behind Ben Affleck’s ‘Argo’",
+          "url": "https://www.hollywoodreporter.com/news/ben-affleck-argo-odd-hollywood-history-374054",
+          "quote": "To make it all look authentic, they took out trade ads and began giving interviews. Sidell told THR that “foreign financing” was behind the film. When asked who he was planning to cast, Sidell, as if enjoying an inside joke, said, “We are sworn to secrecy on the names.”",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "chase",
+      "start_ms": 6111166,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "We got wheels up.",
+        "cue_start_ms": 6130166,
+        "near": [
+          {
+            "text": "Ladies and gentlemen, it is our pleasure to announce...",
+            "cue_start_ms": 6148392
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The runway chase was invented. Lijek remembers an ordinary departure for Zurich and a ride to the American ambassador’s residence in Berne.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The film has a dramatic chase sequence as the plane takes off; this did not occur.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "The big climax is a heart-pounding chase down the runway as gun-toting members of the Revolutionary Guard try to stop them taking off.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "\"The truth is the immigration officers barely looked at us and we were processed out in the regular way. We got on the flight to Zurich and then we were taken to the US ambassador's residence in Berne. It was that straightforward.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "compound",
+      "start_ms": 318692,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "- Can anyone hear me? We need help. - I need police right now. Right now, goddamn it!",
+        "cue_start_ms": 317692,
+        "near": [
+          {
+            "text": "Marines to Number One. Fall back.",
+            "cue_start_ms": 315357
+          },
+          {
+            "text": "- Jesus. - Can anybody hear me?",
+            "cue_start_ms": 321363
+          },
+          {
+            "text": "There was a breach.",
+            "cue_start_ms": 323198
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Mark Lijek, who escaped the embassy, was impressed by how Affleck staged its capture. The crew pieced Tehran together from Istanbul and California.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "Mark Lijek, now retired, is impressed with how Ben Affleck stages the taking of the US embassy in Argo, a sequence filmed partly in Istanbul and partly on location in California.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "cover-page",
+      "start_ms": 1972135,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Argo. A science-fantasy adventure.\"",
+        "cue_start_ms": 1970135,
+        "near": [
+          {
+            "text": "Women gather, offering ecstatic libations to the sky gods.",
+            "cue_start_ms": 1965797
+          },
+          {
+            "text": "- It's in turnaround. It's dog shit. - It's a space movie in the Middle East.",
+            "cue_start_ms": 1973346
+          },
+          {
+            "text": "- Does it matter? - Can we get the option?",
+            "cue_start_ms": 1976725
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That script should have a different cover. Mendez took a proposed adaptation of Roger Zelazny’s Lord of Light and put the title Argo on it himself.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The film depicts Mendez discovering the script with the title of Argo . In reality the script was titled Lord of Light , based on the book of the same name by Roger Zelazny . The CIA changed the title to Argo.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Odd Hollywood History Behind Ben Affleck’s ‘Argo’",
+          "url": "https://www.hollywoodreporter.com/news/ben-affleck-argo-odd-hollywood-history-374054",
+          "quote": "Then, without his knowledge, he claims, Chambers gave the script and storyboards for Lord of Light to Mendez, who slapped on a new cover page and retitled the project Argo, the name of the ship used by the mythological figure Jason on his quest to find the Golden Fleece.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "days",
+      "start_ms": 682182,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "No, I was screaming his name because I was fucking him.",
+        "cue_start_ms": 679804,
+        "near": [
+          {
+            "text": "- Schafer! - You still haven't found Schafer?",
+            "cue_start_ms": 677594
+          },
+          {
+            "text": "CANADIAN AMBASSADOR'S RESIDENCE, TEHRAN",
+            "cue_start_ms": 682182
+          },
+          {
+            "text": "- I was told five. - No, sir, apparently it's six.",
+            "cue_start_ms": 687228
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Bob Anders, the Lijeks and the Staffords spent six days on the run before they reached Canadian safety. The film skips that stretch.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The screenplay does not include the six days Bob Anders, Mark and Cora Lijek and Joe and Kathy Stafford were on the run before taking refuge with the Canadians nor where Lee Schatz was until he joined the group at John and Zena Sheardown's home.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "drawings",
+      "start_ms": 5591127,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "These are the drawings that show what we will film for the movie.",
+        "cue_start_ms": 5591127,
+        "near": [
+          {
+            "text": "No, I'm the writer.",
+            "cue_start_ms": 5584996
+          },
+          {
+            "text": "Kevin, give me the storyboards.",
+            "cue_start_ms": 5588666
+          },
+          {
+            "text": "Alien villains have taken over the hero's planet.",
+            "cue_start_ms": 5595340
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "These drawings predate the hostage crisis. Comic artist Jack Kirby made designs for a real attempt to film Lord of Light years before the CIA needed them.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "Comic book artist Jack Kirby did not do storyboard work for the fabricated CIA film production. Kirby created concept art for a proposed production of Lord of Light a few years before the Iranian hostage situation.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Odd Hollywood History Behind Ben Affleck’s ‘Argo’",
+          "url": "https://www.hollywoodreporter.com/news/ben-affleck-argo-odd-hollywood-history-374054",
+          "quote": "Armed with a script he wrote and Kirby’s Middle Eastern- and Hindu-influenced designs, Geller began raising money.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "earlier",
+      "start_ms": 6807133,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "They went in, as you know, under the guise of creating a motion-picture film.",
+        "cue_start_ms": 6806133,
+        "near": [
+          {
+            "text": "But that it had a very high possibility of failure.",
+            "cue_start_ms": 6811346
+          },
+          {
+            "text": "And after it was successful, of course...",
+            "cue_start_ms": 6816143
+          },
+          {
+            "text": "it was a great temptation to reveal all the stories...",
+            "cue_start_ms": 6818603
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "A TV movie called Escape from Iran told this story in 1981. That version left out the CIA altogether.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "In 1981, a TV movie called Escape from Iran: The Canadian Caper told the story minus the CIA's involvement.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "guards",
+      "start_ms": 5509335,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "We're together, yes. The six of us, we're from Canada.",
+        "cue_start_ms": 5507335,
+        "near": [
+          {
+            "text": "Purser's telling Swissair they're not on the plane.",
+            "cue_start_ms": 5512549
+          },
+          {
+            "text": "They should have boarded already.",
+            "cue_start_ms": 5514801
+          },
+          {
+            "text": "Still no answer in L.A.",
+            "cue_start_ms": 5516469
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Mark Lijek says the immigration officers barely looked at them. The group had arrived deliberately early, when few Revolutionary Guards were around.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The film portrays a tense situation when the crew tries to board the plane, and their identities are nearly discovered. No such confrontation with security officials took place at the departure gate.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "\"Fortunately for us, there were very few Revolutionary Guards about. It's why we turned up for a flight at 5.30 in the morning; even they weren't zealous enough to be there that early. \"The truth is the immigration officers barely looked at us and we were processed out in the regular way.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "hero",
+      "start_ms": 6402644,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "\"You see what those Canadians pulled off? Why can't we do something like that?\"",
+        "cue_start_ms": 6400644,
+        "near": [
+          {
+            "text": "So I'm sitting in Jerry's this morning, I'm having breakfast.",
+            "cue_start_ms": 6394513
+          },
+          {
+            "text": "Waitress comes over to me, she's waving a newspaper, and she says:",
+            "cue_start_ms": 6397391
+          },
+          {
+            "text": "And I said to her-- Do you know what I said?",
+            "cue_start_ms": 6404815
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jimmy Carter called Ambassador Ken Taylor the real hero of the escape. Ronald Reagan presented Taylor with the Congressional Gold Medal in 1981.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "In a CNN interview, former U.S. president Jimmy Carter addressed the controversy:",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "And the main hero, in my opinion, was Ken Taylor, who was the Canadian ambassador who orchestrated the entire process.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "In 1981, Taylor was presented with the Congressional Gold Medal by President Ronald Reagan.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "homes",
+      "start_ms": 1008339,
+      "duration_ms": 12800,
+      "anchor": {
+        "text": "They're in hiding at the Canadian ambassador's residence.",
+        "cue_start_ms": 1006339,
+        "near": [
+          {
+            "text": "And Bob Anders. Senior consular officer...",
+            "cue_start_ms": 1000875
+          },
+          {
+            "text": "oldest of the group and most likely to be group leader.",
+            "cue_start_ms": 1003586
+          },
+          {
+            "text": "Fortunately, we do not believe the Iranians are aware the six have escaped.",
+            "cue_start_ms": 1009383
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Putting everybody under the same roof makes the arguments more dramatic. The escapees were actually split between Ken Taylor’s house and the home of Canadian diplomat John Sheardown.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "The screenplay has the escapees - Mark and Cora Lijek, Bob Anders, Lee Schatz and Joe and Kathy Stafford - settling down to enforced cohabitation at the residence of the Canadian ambassador Ken Taylor. In reality, after several nights - including one spent in the UK residential compound - the group was split between the Taylor house and the home of another Canadian official, John Sheardown.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "Mark Lijek says he can see why Argo makes the switch. \"That group dynamic builds the tension, I suppose, and makes it seem more dramatic when there's disagreement.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "leaving",
+      "start_ms": 3501579,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "We've got orders to close the embassy and go back. There's nowhere for them to stay.",
+        "cue_start_ms": 3499579,
+        "near": [
+          {
+            "text": "I know there are risks involved. Serious risks.",
+            "cue_start_ms": 3491113
+          },
+          {
+            "text": "But it is time to go.",
+            "cue_start_ms": 3495409
+          },
+          {
+            "text": "We will never make it through immigration at the airport. I'm serious.",
+            "cue_start_ms": 3505711
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The order to close the Canadian embassy adds a deadline that never existed. The Canadians never considered leaving the Americans behind.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "But I realize this is a movie and you have to keep the audience on the edge of their seats.\" In the film, Taylor is shown as having been ordered to close down the Canadian embassy. This did not happen, and the Canadians never considered abandoning the six Americans who had taken refuge under their protection.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "makeup",
+      "start_ms": 1585165,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Kevin Harkins.",
+        "cue_start_ms": 1585292,
+        "near": [
+          {
+            "text": "If he could act, he wouldn't be playing the Minotaur.",
+            "cue_start_ms": 1574364
+          },
+          {
+            "text": "Mr. Chambers?",
+            "cue_start_ms": 1583165
+          },
+          {
+            "text": "Hey, Tony.",
+            "cue_start_ms": 1588504
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The CIA already knew what John Chambers could do with a face. He had worked with Tony Mendez on disguises before this rescue.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "The Odd Hollywood History Behind Ben Affleck’s ‘Argo’",
+          "url": "https://www.hollywoodreporter.com/news/ben-affleck-argo-odd-hollywood-history-374054",
+          "quote": "First, though, he had to set up a Hollywood façade, and so he turned to makeup expert John Chambers, winner of an Honorary Oscar for his work on 1968’s Planet of the Apes. The men had collaborated on secret projects in the past that relied on Chambers’ expertise to provide disguises for CIA operations.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "office",
+      "start_ms": 2003208,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "- Who are you again? - Kevin Harkins. Studio Six Films.",
+        "cue_start_ms": 2001208,
+        "near": [
+          {
+            "text": "Up like a carny ride.",
+            "cue_start_ms": 1998205
+          },
+          {
+            "text": "One month, yeah.",
+            "cue_start_ms": 1999998
+          },
+          {
+            "text": "He's the money.",
+            "cue_start_ms": 2003752
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Studio Six got its name from the six people in hiding. Mendez provided $10,000 and the team rented actual office space at Sunset Gower Studios.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "The Odd Hollywood History Behind Ben Affleck’s ‘Argo’",
+          "url": "https://www.hollywoodreporter.com/news/ben-affleck-argo-odd-hollywood-history-374054",
+          "quote": "So, with $10,000 in financing from Mendez, Sidell and Chambers formed a production company called Studio Six (named for the six Americans in hiding) and rented offices at the Sunset Gower Studios in Hollywood.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "paperwork",
+      "start_ms": 2976139,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "to verify you came into the country when you say you did.",
+        "cue_start_ms": 2975139,
+        "near": [
+          {
+            "text": "Everyone who lands at Mehrabad now fills in one of these.",
+            "cue_start_ms": 2965254
+          },
+          {
+            "text": "That slip makes a copy to the one underneath. Passenger keeps yellow, airport keeps white.",
+            "cue_start_ms": 2969383
+          },
+          {
+            "text": "When you leave, they match them up...",
+            "cue_start_ms": 2973429
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The paperwork worried the real escapees too. Mark Lijek says the CIA had checked and found the border officers routinely skipped matching up the documents.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "\"It's true there could have been problems with documentation - it was our biggest vulnerability. \"But the Agency had done its homework and knew the Iranian border authorities habitually made no attempt to reconcile documents.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "phone",
+      "start_ms": 5795038,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Studio Six Productions.",
+        "cue_start_ms": 5794038,
+        "near": [
+          {
+            "text": "Sorry, pal. We're gonna be in the movie. Call my agent.",
+            "cue_start_ms": 5777647
+          },
+          {
+            "text": "May I speak to a Mr. Kevin Harkins?",
+            "cue_start_ms": 5796958
+          },
+          {
+            "text": "I'm sorry, Mr. Harkins is out of country on a location scout. May I take a message?",
+            "cue_start_ms": 5799544
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Andi Sidell handled three public lines for the company and a private CIA line. In three weeks that private line rang exactly once.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "The Odd Hollywood History Behind Ben Affleck’s ‘Argo’",
+          "url": "https://www.hollywoodreporter.com/news/ben-affleck-argo-odd-hollywood-history-374054",
+          "quote": "Sidell recruited his wife, Andi, to handle the company’s three public phone lines, plus one that was solely for incoming CIA calls. That line rang only once during the three weeks they were in the office. And when Andi answered the phone, a voice said: “They’re out.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "producer",
+      "start_ms": 1771603,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "You want to lie to Hollywood, a town where everybody lies for a living.",
+        "cue_start_ms": 1771603,
+        "near": [
+          {
+            "text": "all of whom chant \"Death to America\" all the livelong day.",
+            "cue_start_ms": 1766014
+          },
+          {
+            "text": "You want to set up a movie in a week.",
+            "cue_start_ms": 1769851
+          },
+          {
+            "text": "Then you're gonna sneak 007 over here...",
+            "cue_start_ms": 1775190
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Alan Arkin’s producer is a composite of real Hollywood recruit Robert Sidell, a makeup artist, and the personality of studio boss Jack Warner.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "Lester Siegel, played by Alan Arkin , is not a real person. His name and some contribution are based on Robert Sidell while his personality is based on that of Jack Warner .",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Odd Hollywood History Behind Ben Affleck’s ‘Argo’",
+          "url": "https://www.hollywoodreporter.com/news/ben-affleck-argo-odd-hollywood-history-374054",
+          "quote": "As the operation got underway in 1980, Chambers enlisted Robert Sidell, a makeup artist with credits ranging from The Waltons to E.T.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Odd Hollywood History Behind Ben Affleck’s ‘Argo’",
+          "url": "https://www.hollywoodreporter.com/news/ben-affleck-argo-odd-hollywood-history-374054",
+          "quote": "Instead, he created a composite, fictional producer he calls Lester Siegel, played by Arkin.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "role",
+      "start_ms": 3759838,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "What I know is, we need to pretend to be a movie crew.",
+        "cue_start_ms": 3758838,
+        "near": [
+          {
+            "text": "You said a day to learn our covers, then straight to the airport.",
+            "cue_start_ms": 3753875
+          },
+          {
+            "text": "They suspect something?",
+            "cue_start_ms": 3757045
+          },
+          {
+            "text": "We go to the bazaar today, we fly out from the airport tomorrow.",
+            "cue_start_ms": 3761758
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Mark Lijek loved the cover story. Who else but a film crew, he figured, would visit Tehran in the middle of a revolution?",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "Mark Lijek recalls that, of the group, he was the most immediately enthusiastic. \"I thought it had the right amount of pizzazz. Who but film-makers would be crazy enough to come to Tehran in the middle of a revolution? I had no problem pretending to be in the movie industry.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "school",
+      "start_ms": 5130790,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Yes, this is Mr. Murphy from Pace Academy calling for Mr. Jordan.",
+        "cue_start_ms": 5128790,
+        "near": [
+          {
+            "text": "White House.",
+            "cue_start_ms": 5127581
+          },
+          {
+            "text": "Yeah, I'm afraid it is an emergency.",
+            "cue_start_ms": 5133545
+          },
+          {
+            "text": "Hold for the chief of staff's office.",
+            "cue_start_ms": 5136048
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "There’s a problem with the call from school. White House chief of staff Hamilton Jordan had no children at the time.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "a CIA officer is portrayed as getting the White House telephone operator to connect him to Chief of Staff Hamilton Jordan by impersonating a representative of the school attended by Jordan's children. In reality, Jordan was unmarried and had no children at the time.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "scout",
+      "start_ms": 4300671,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "He wants the photograph you took.",
+        "cue_start_ms": 4298753,
+        "near": [
+          {
+            "text": "He says he did not give you permission to take a photograph of his store.",
+            "cue_start_ms": 4303925
+          },
+          {
+            "text": "That's okay. You can tell him he can have it.",
+            "cue_start_ms": 4307345
+          },
+          {
+            "text": "Please, please, just take the photograph.",
+            "cue_start_ms": 4311307
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Mark Lijek remembers the exact opposite cover story for this location scout. The group would say the ambassador had warned them off the streets.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "There is a sequence in the film where the six go on a location scout in Tehran to create the impression they are movie people. According to Mark, the scene is total fiction. \"We could never have done that. Our story was to be that the Canadian ambassador had strongly advised us not to scout for locations because of instability on the streets.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "scripts",
+      "start_ms": 2741111,
+      "duration_ms": 11300,
+      "anchor": {
+        "text": "We got a green light. Keep the office running until you hear otherwise.",
+        "cue_start_ms": 2740321,
+        "near": [
+          {
+            "text": "They'll kill you long before prison.",
+            "cue_start_ms": 2723638
+          },
+          {
+            "text": "- Thanks for the ride. - Yeah.",
+            "cue_start_ms": 2727642
+          },
+          {
+            "text": "Studio Six.",
+            "cue_start_ms": 2739111
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Mendez says the fake studio was so convincing that 26 scripts turned up at its address even after it closed. A submission from Steven Spielberg was among them.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "According to Tony Mendez, Studio Six—the phony Hollywood production office he helped create at the core of the CIA plan—proved so convincing that even weeks after the rescue was complete and the office had folded, 26 scripts were delivered to its address, including one from Steven Spielberg.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "sign",
+      "start_ms": 1541387,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Chambers. John Chambers, makeup!",
+        "cue_start_ms": 1555387,
+        "near": [
+          {
+            "text": "What the fuck, Brian?",
+            "cue_start_ms": 1549006
+          },
+          {
+            "text": "- Cut. - We're cutting.",
+            "cue_start_ms": 1550257
+          },
+          {
+            "text": "- What an idiot. - It really hurt.",
+            "cue_start_ms": 1551633
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look for the battered letters on the Hollywood sign. The film shows the old damage, but the real sign had been repaired in 1978.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The Hollywood Sign is shown dilapidated as it had been in the 1970s. The sign had been repaired in 1978, two years before the events described in the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "veto",
+      "start_ms": 4625912,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "- It's over, Tony. - If they stay here, they will be taken.",
+        "cue_start_ms": 4624912,
+        "near": [
+          {
+            "text": "Fuck. Goddamn it. I never would have exposed them if I wasn't authorized to get them out.",
+            "cue_start_ms": 4621033
+          },
+          {
+            "text": "- Probably not alive. - Listen to me. The thinking has changed.",
+            "cue_start_ms": 4627790
+          },
+          {
+            "text": "Six Americans get pulled out of a Canadian diplomat's house and executed...",
+            "cue_start_ms": 4632711
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "President Carter’s last-minute reversal is fiction. The real delay lasted 30 minutes, while Mendez was still in Europe.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The film depicts a dramatic last-minute cancellation of the mission by the Carter administration and Mendez declaring he will proceed with the mission. Carter delayed authorization by only 30 minutes, and that was before Mendez had left Europe for Iran.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "yard",
+      "start_ms": 1475975,
+      "duration_ms": 12100,
+      "anchor": {
+        "text": "- Who saw me go outside? I'm just curious. - That's not the point, Bob.",
+        "cue_start_ms": 1475975,
+        "near": [
+          {
+            "text": "- I need some fresh air. I can't breathe. - Stay inside the fucking house.",
+            "cue_start_ms": 1472805
+          },
+          {
+            "text": "- It doesn't matter who saw you go out. - Did you see me?",
+            "cue_start_ms": 1478978
+          },
+          {
+            "text": "- No. - I did, okay? I saw you.",
+            "cue_start_ms": 1481397
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Going outside was less risky for some of the real houseguests. Mark Lijek remembers walking freely in the Sheardowns’ courtyard garden between books and games of Scrabble.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "\"However, it's not true we could never go outside. John Sheardown's house had an interior courtyard with a garden and we could walk there freely. \"But it is true we had little to do except read books and play Scrabble.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

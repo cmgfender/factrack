@@ -1,0 +1,301 @@
+{
+  "format": "factrack/0.2",
+  "title": "Star Trek",
+  "ids": {
+    "imdb": "tt0796366"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7620000,
+    "release": "Star.Trek.2009.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "kelvin-name",
+      "start_ms": 82036,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We sent you a transmission. Did you receive it?",
+        "cue_start_ms": 82036,
+        "near": [
+          {
+            "text": "USS Kelvin, go for Starfleet base. Starfleet Base.",
+            "cue_start_ms": 78906
+          },
+          {
+            "text": "Kelvin, can you double-check those readings?",
+            "cue_start_ms": 83997
+          }
+        ]
+      },
+      "text": "The USS Kelvin honours both J.J. Abrams' grandfather and the physicist and engineer Lord Kelvin.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "USS Kelvin, the ship Kirk's father serves on, is named after J.J. Abrams' grandfather, as well as the physicist and engineer Lord Kelvin (William Thomson).",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vasquez",
+      "start_ms": 876000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My name is James Tiberius Kirk.",
+        "cue_start_ms": 858828,
+        "near": [
+          {
+            "text": "Citizen, what is your name?",
+            "cue_start_ms": 856026
+          },
+          {
+            "text": "Vulcan",
+            "cue_start_ms": 863169
+          }
+        ]
+      },
+      "text": "Vulcan's exteriors were filmed at Vasquez Rocks, a location used in various episodes of the original series.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Other Vulcan exteriors were shot at Vasquez Rocks, a location that was used in various episodes of the original series.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "urban-fan",
+      "start_ms": 1608129,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I don't need a doctor, damn it. I am a doctor.",
+        "cue_start_ms": 1608129,
+        "near": [
+          {
+            "text": "You need a doctor. I told you people,",
+            "cue_start_ms": 1606582
+          },
+          {
+            "text": "You need to get back to your seat.",
+            "cue_start_ms": 1609586
+          }
+        ]
+      },
+      "text": "Karl Urban had been a Star Trek fan since he was seven, and he got McCoy at his first audition.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Urban has been a fan of the show since he was seven years old",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Urban was cast at his first audition, which was two months after his initial meeting with Abrams.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bridge-apple",
+      "start_ms": 2421273,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Thrusters fired. Separating from space dock.",
+        "cue_start_ms": 2421273,
+        "near": [
+          {
+            "text": "retracted, captain, dock control reports ready.",
+            "cue_start_ms": 2418671
+          }
+        ]
+      },
+      "text": "The bridge keeps the original layout in brighter colours. Abrams likened it to Pierre Cardin and 2001's sets, joking it made the Apple Store look 'uncool'.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Production designer Scott Chambliss maintained the layout of the original bridge, but aesthetically altered it with brighter colors to reflect the optimism of Star Trek.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Abrams compared the redesign to the sleek modernist work of Pierre Cardin and the sets from 2001: A Space Odyssey, which were from the 1960s. He joked the redesigned bridge made the Apple Store look \"uncool\".",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-greenscreen",
+      "start_ms": 3271242,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Approaching the platform at 5800 m.",
+        "cue_start_ms": 3271242,
+        "near": [
+          {
+            "text": "Kirk to Enterprise. Distance to target 5000 m.",
+            "cue_start_ms": 3273542
+          }
+        ]
+      },
+      "text": "Abrams avoided shooting against only blue or green screens, which he said 'makes me insane', using them just to extend sets and locations.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Abrams avoided shooting only against bluescreen and greenscreen, because it \"makes me insane\", using them instead to extend the scale of sets and locations.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "unification",
+      "start_ms": 4059527,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And for 25 years I planned my revenge against the Federation.",
+        "cue_start_ms": 4059527,
+        "near": [
+          {
+            "text": "And when I lost her. I promised myself retribution.",
+            "cue_start_ms": 4054626
+          },
+          {
+            "text": "And forgot what it was like to live a normal life.",
+            "cue_start_ms": 4063727
+          }
+        ]
+      },
+      "text": "Using Romulans continues Spock's story from his last chronological appearance, the Next Generation episode 'Unification', set in 2368.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "the Romulan presence continues Spock's story from his last chronological appearance in \"Unification\", an episode of Star Trek: The Next Generation set in 2368.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shatner-scene",
+      "start_ms": 4819119,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You often spoke of him as being your inspiration for joining Starfleet.",
+        "cue_start_ms": 4819119,
+        "near": [
+          {
+            "text": "Yes.",
+            "cue_start_ms": 4817319
+          },
+          {
+            "text": "He proudly lived to see you become captain of the Enterprise.",
+            "cue_start_ms": 4823520
+          }
+        ]
+      },
+      "text": "The writers wrote a scene for Shatner: old Spock would give his younger self a recorded birthday message from the original Kirk.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Orci and Kurtzman wrote a scene for William Shatner, where old Spock gives his younger self a recorded message by Kirk from the previous timeline.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "It was basically a Happy Birthday wish",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nyota",
+      "start_ms": 5929592,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So her first name's Nyota? I have no comment on the matter.",
+        "cue_start_ms": 5929592,
+        "near": [
+          {
+            "text": "Oky doky then.",
+            "cue_start_ms": 5932392
+          }
+        ]
+      },
+      "text": "This line is the first time Uhura's first name, Nyota, had ever been spoken on TV or in film.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "The film officially establishes the character's first name, which had never been previously uttered on TV or in film.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nimoy-frontier",
+      "start_ms": 7076704,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "SPACE, THE FINAL FRONTIER",
+        "cue_start_ms": 7076704,
+        "near": [
+          {
+            "text": "THESE ARE THE VOYAGES OF THE STARSHIP ENTERPRISE",
+            "cue_start_ms": 7081604
+          }
+        ]
+      },
+      "text": "Nimoy speaks the 'Space, the final frontier' lines here; William Shatner voiced them in the original series and films.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391657447",
+          "quote": "Leonard Nimoy voices the \"Space, the final frontier...\" lines at the end of the film,  lines which were voiced by William Shatner in the original TV series and original cast films.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

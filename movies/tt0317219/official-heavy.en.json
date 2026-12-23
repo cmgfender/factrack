@@ -1,0 +1,56 @@
+{
+  "format": "factrack/0.2",
+  "title": "Cars",
+  "ids": {
+    "imdb": "tt0317219"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 7020000,
+    "release": "Cars[2006]DvDrip[Eng]-aXXo"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "gesture",
+      "start_ms": 441358,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "We need tires now! Come on, let's go!",
+        "cue_start_ms": 441358,
+        "near": [
+          {
+            "text": "Come on, come on, come on!",
+            "cue_start_ms": 431265
+          },
+          {
+            "text": "- No, no, no, no! No tires, just gas! - [Male] What?",
+            "cue_start_ms": 443527
+          },
+          {
+            "text": "You need tires, you idiot!",
+            "cue_start_ms": 446363
+          }
+        ]
+      },
+      "text": "Watch the front tires when a car talks. Tilting them in and out is the animators’ version of opening and closing a pair of hands.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Cars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392578261",
+          "quote": "Our car characters may not have arms and legs, but we can lean the tires in or out to suggest hands opening up or closing in. We can use steering to point a certain direction.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

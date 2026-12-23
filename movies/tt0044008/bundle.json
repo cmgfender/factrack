@@ -1,0 +1,73 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Scrooge",
+  "ids": {
+    "imdb": "tt0044008"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5189934,
+    "release": "A.Christmas.Carol.1951.BRRIP.X264.AAC.CrEwSaDe"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "maid"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5189934,
+      "notes": {
+        "maid": 4883793
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952250438,
+        "release": "A Christmas Carol - Scrooge (1951) 720p_E.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "maid",
+      "start_ms": 4883793,
+      "duration_ms": 11100,
+      "anchor": {
+        "text": "Uncle Ebenezer!",
+        "cue_start_ms": 4880793,
+        "near": [
+          {
+            "text": "\"And all she said when there she came: \"",
+            "cue_start_ms": 4868864
+          },
+          {
+            "text": "\"Young man, l think...\"",
+            "cue_start_ms": 4874495
+          },
+          {
+            "text": "Fred, is it too late to accept your invitation to dinner?",
+            "cue_start_ms": 4884338
+          },
+          {
+            "text": "Too late? l'm delighted, delighted! My dear, look who it is!",
+            "cue_start_ms": 4887424
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Fred’s maid gives Scrooge a little encouragement. Teresa Derrington recalled getting a chilly reception from Alastair Sim, who asked if this was her first film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Scrooge (1951 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387834026",
+          "quote": "Teresa Derrington, who played Fred's maid who gives Scrooge quiet encouragement to see Fred, said Sim was not as encouraging to her during filming, and asked her sneeringly if it was her first film role.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

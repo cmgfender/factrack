@@ -1,0 +1,313 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Mist",
+  "ids": {
+    "imdb": "tt0884328"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7555222,
+    "release": "The_Mist[2007]720p[Bluray]x264-SEPTiC"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 7555222,
+      "notes": {
+        "creatures": 1789926,
+        "driveway": 6374700,
+        "family": 4240301,
+        "radio": 6985652,
+        "store": 587651,
+        "voice": 2611575,
+        "window": 5487746
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952819557,
+        "release": "The_Mist[2007]720p[Bluray]x264-SEPTiC.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "creatures",
+      "start_ms": 1789926,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "That’s the first thing",
+        "cue_start_ms": 1789854,
+        "near": [
+          {
+            "text": "What’s next?",
+            "cue_start_ms": 1785316
+          },
+          {
+            "text": "DAVID: Jesus Christ! Oh, God!",
+            "cue_start_ms": 1800965
+          },
+          {
+            "text": "Oh, God Oh, God Oh, God",
+            "cue_start_ms": 1807772
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "King gave the designers only a few sentences about the creatures. Greg Nicotero went back through earlier movie monsters to see which designs to avoid.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Mist (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391250533",
+          "quote": "Because the creatures were described in only a few sentences in the novella, Darabont sought to create new designs, but specifically designs which felt unique. Nicotero, who was versed in film and genre history, reviewed past creature designs to avoid duplicating earlier screen monsters.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Mist (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391250533",
+          "quote": "When the designs were completed, Nicotero and Burrell educated the cast on the appearance of the creatures by showing them puppets and the function of their eyes and mouths.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "driveway",
+      "start_ms": 6374700,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "I'm sorry, David, I'm just so sorry",
+        "cue_start_ms": 6374700,
+        "near": [
+          {
+            "text": "M y",
+            "cue_start_ms": 6356248
+          },
+          {
+            "text": "DAVID: Let's, uh",
+            "cue_start_ms": 6393118
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "David gets an answer King denied him. In the novella fallen trees block the driveway, so he can’t get close enough to learn what happened to Stephanie.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Mist (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391250533",
+          "quote": "The group stops by David's house, where they see Stephanie's dead body.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Mist (novella)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386272659",
+          "quote": "The rest attempt to reach David's house to determine Stephanie's fate, but the driveway is hopelessly blocked by fallen trees.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false,
+      "spoiler": true
+    },
+    {
+      "id": "family",
+      "start_ms": 4240301,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "AMANDA: I don't know how long she was there like that,",
+        "cue_start_ms": 4239301,
+        "near": [
+          {
+            "text": "lying there next to us",
+            "cue_start_ms": 4241604
+          },
+          {
+            "text": "I thought she was sleeping",
+            "cue_start_ms": 4243005
+          },
+          {
+            "text": "I got my 4-wheel drive",
+            "cue_start_ms": 4246075
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "King gives David and Amanda a brief affair. Darabont wanted the bond between them to feel more like a family forming under pressure.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Mist (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391250533",
+          "quote": "In adapting the novella, Darabont altered some character dynamics. For instance, the novella includes a brief extramarital affair between the characters David Drayton and Amanda Dumfries, but Darabont chose to instead create a more emotional, surrogate family dynamic between them in the film.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Mist (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391250533",
+          "quote": "Jane, who played David, noted that his character and Amanda (Laurie Holden) become a \"little unit\" in the face of the horrors they endure together.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "radio",
+      "start_ms": 6985652,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "They’re... they’re dead",
+        "cue_start_ms": 6994652,
+        "near": [
+          {
+            "text": "(helicopter passes overhead)",
+            "cue_start_ms": 6976200
+          },
+          {
+            "text": "For what?",
+            "cue_start_ms": 6997221
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "King leaves David straining to hear a radio in an abandoned Howard Johnson’s. A word that sounds like “Hartford” gives him a little hope.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Mist (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391250533",
+          "quote": "Suddenly, the mist begins to clear, as the U.S. Army arrives soon after to exterminate the creatures and rescue survivors. One of the survivors is the woman who left at the onset of the disaster, now safe and reunited with her children. Realizing that his actions were for naught, a distraught David collapses, screaming and wailing in anguish.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Mist (novella)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386272659",
+          "quote": "While stopped for the night at an abandoned Howard Johnson's, David searches the radio bands and, through the mist's interference, possibly hears someone say \"Hartford,\" giving him a last shred of hope.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false,
+      "spoiler": true
+    },
+    {
+      "id": "store",
+      "start_ms": 587651,
+      "duration_ms": 12800,
+      "anchor": {
+        "text": "BUD: I need some change on register five",
+        "cue_start_ms": 585651,
+        "near": [
+          {
+            "text": "Good morning, Ms Reppler",
+            "cue_start_ms": 589221
+          },
+          {
+            "text": "BILLY: Hello, Ms Reppler",
+            "cue_start_ms": 591324
+          },
+          {
+            "text": "Well, hello to you, Billy Drayton",
+            "cue_start_ms": 592658
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "After a real thunderstorm Stephen King took his son shopping. He went looking for hot dog buns, imagined a prehistoric reptile flying through the store and had the story by checkout.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Mist (novella)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386272659",
+          "quote": "King, in the notes section in Skeleton Crew, says The Mist was inspired by a real-life experience, when a massive thunderstorm much like the one that opens the story occurred where King lived at the time. The day after the storm, he went to a local supermarket with his son. While looking for hot dog buns, King imagined a \"big prehistoric flying reptile\" flapping around in the store.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Mist (novella)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386272659",
+          "quote": "By the time the two were in line to pay for their purchases, King had the basis for his story: survivors trapped in a supermarket surrounded by unknown creatures.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "voice",
+      "start_ms": 2611575,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "JIM: Oh, prepare to meet shit!",
+        "cue_start_ms": 2611575,
+        "near": [
+          {
+            "text": "That we all prepare",
+            "cue_start_ms": 2607004
+          },
+          {
+            "text": "to meet our Maker",
+            "cue_start_ms": 2610107
+          },
+          {
+            "text": "Lady, your tongue must be hung in the middle",
+            "cue_start_ms": 2614778
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "William Sadler has already lived through this story from the other side of the argument. He played David Drayton in the 1986 audiobook.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Mist (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391250533",
+          "quote": "William Sadler, Jeffrey DeMunn and Brian Libby, each of whom appeared in Darabont's previous Stephen King adaptations The Shawshank Redemption and The Green Mile, were cast in supporting roles. Sadler had previously played Jane's role, David Drayton, in a 1986 audiobook version of The Mist.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "window",
+      "start_ms": 5487746,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Well, maybe your window turned out to be a door Didn't it?",
+        "cue_start_ms": 5486746,
+        "near": [
+          {
+            "text": "you know, so they could look through and see what’s on the other side",
+            "cue_start_ms": 5481941
+          },
+          {
+            "text": "Not mine! Those scientists'!",
+            "cue_start_ms": 5489549
+          },
+          {
+            "text": "Oh, the scientists! Yes, the scientists!",
+            "cue_start_ms": 5491484
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "King leaves the mist’s origins murky. Darabont once planned to open the film inside the lab, showing the storm knocking a portal out of control.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Mist (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391250533",
+          "quote": "The film also elaborates on the origins of the mist, which is left vague in the novella. Darabont introduced an explanation involving the Arrowhead Project, a military experiment that opened portals to other dimensions. He wrote in 2005, but did not film, an opening scene in which the thunderstorm causes a malfunction at the project's lab that allows a portal to stay open too long.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

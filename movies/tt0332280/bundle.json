@@ -1,0 +1,138 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Notebook",
+  "ids": {
+    "imdb": "tt0332280"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 7380000,
+    "release": "The.Notebook.DVDRip.XviD-DiAMOND"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "river",
+    "house",
+    "birds"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 7047899,
+      "notes": {
+        "birds": 4665458,
+        "house": 3336566,
+        "river": 4631920
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 207638,
+        "release": "The.Notebook.DVDRip.XviD-DiAMOND.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "birds",
+      "start_ms": 4665458,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "- Do you want to feed them? - Yeah.",
+        "cue_start_ms": 4663458,
+        "near": [
+          {
+            "text": "- You like it? - It's spectacular.",
+            "cue_start_ms": 4652848
+          },
+          {
+            "text": "It's like a dream.",
+            "cue_start_ms": 4660722
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Even the birds were cast. The crew brought trained birds to Cypress Gardens in Moncks Corner, South Carolina.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Notebook",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391690732",
+          "quote": "Other locations included Edisto Island, Cypress Gardens (in Moncks Corner, South Carolina) with trained birds that were brought in from elsewhere.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "house",
+      "start_ms": 3336566,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "He would rebuild the old house from the ground up.",
+        "cue_start_ms": 3336566,
+        "near": [
+          {
+            "text": "but only saw one thing...",
+            "cue_start_ms": 3328325
+          },
+          {
+            "text": "He decided right there to fulfill his life-long dream.",
+            "cue_start_ms": 3333196
+          },
+          {
+            "text": "And when Noah went to Charleston to get the building plans approved,",
+            "cue_start_ms": 3343106
+          },
+          {
+            "text": "fate stepped in and dealt him a sweet card.",
+            "cue_start_ms": 3348211
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Noah has to restore this house. The effects team had the opposite job. They took a perfectly sound private home on Wadmalaw Island and made it look derelict.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Notebook",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391690732",
+          "quote": "Specifically, the house that Noah is seen fixing up is a private residence at Wadmalaw Island, another locality situated 10 miles (16 km) closer to Charleston. The house was not actually in a dilapidated state at the time and instead was made to look that way by special effects.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "river",
+      "start_ms": 4631920,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Well, we better get going, the rain's coming in.",
+        "cue_start_ms": 4624920,
+        "near": [
+          {
+            "text": "- You like it? - It's spectacular.",
+            "cue_start_ms": 4652848
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ryan Gosling moved to Charleston to learn how to be Noah. He spent two months rowing the Ashley River and making furniture.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Notebook",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391690732",
+          "quote": "To prepare for the part, Gosling temporarily moved to Charleston, South Carolina, prior to filming. During two months, he rowed the Ashley River and made furniture.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

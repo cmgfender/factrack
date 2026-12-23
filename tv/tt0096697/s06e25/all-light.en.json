@@ -1,0 +1,93 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: Who Shot Mr. Burns? (Part One)",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 6,
+    "episode": 25
+  },
+  "reference": {
+    "runtime_ms": 1357695,
+    "release": "The.Simpsons.S06E25.Who.Shot.Mr.Burns_Part.1.DVDRip.XviD-MEDiEVAL"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "clocks",
+      "start_ms": 48394,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Washbasin fresh. That funk must be coming from one of the classrooms.",
+        "cue_start_ms": 47394,
+        "near": [
+          {
+            "text": "Is there nothing so intoxicating as the school hallway at early morn?",
+            "cue_start_ms": 36342
+          },
+          {
+            "text": "The school normally doesn't smell so rank.",
+            "cue_start_ms": 42848
+          },
+          {
+            "text": "Poor fellow. Crushed by his own water bottle.",
+            "cue_start_ms": 56280
+          }
+        ]
+      },
+      "text": "Check the clocks around Springfield. Nearly all of them read three or nine. Keep the direction of those hands in mind.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "Almost every clock is set at three or nine o'clock. The point of the clocks was to teach the viewer to view the sundial at the end upside down.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pavement",
+      "start_ms": 910801,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "- Stop it. Stop it. Stop it! - Look out!",
+        "cue_start_ms": 912801,
+        "near": [
+          {
+            "text": "Who is that blubber-pot? Who is that bafflewit?",
+            "cue_start_ms": 906670
+          },
+          {
+            "text": "Lummox. Puddinghead. Mooncalf. Limpnoodle.",
+            "cue_start_ms": 909131
+          },
+          {
+            "text": "Goldbricker. Drizzlepuss...",
+            "cue_start_ms": 911300
+          }
+        ]
+      },
+      "text": "Freeze on Homer crossing the pavement. He briefly blocks just enough of the lettering to leave “NO” and an arrow pointing at himself.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • Who Shot Mr. Burns?",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387588889",
+          "quote": "Just before entering Mr. Burns' office to spray paint his name, Homer passes in front of the words \"ONLY IN\" on the pavement (upside down from the viewer's perspective), and very briefly blocks all of the letters except \"NO\" and a small arrow pointing at him.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

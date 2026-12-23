@@ -1,0 +1,145 @@
+{
+  "format": "factrack/0.2",
+  "title": "Breaking Bad: Face Off",
+  "ids": {
+    "imdb": "tt0903747"
+  },
+  "episode": {
+    "season": 4,
+    "episode": 13
+  },
+  "reference": {
+    "runtime_ms": 2899062,
+    "release": "breaking.bad_.s04e13.720p.bluray.x264-demand"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "albuquerque-setting",
+      "start_ms": 563480,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Yes. Albuquerque, New Mexico.",
+        "cue_start_ms": 563480,
+        "near": [
+          {
+            "text": "The number of Rebecca Simmons, 306 Negra Arroyo Lane.",
+            "cue_start_ms": 566650
+          },
+          {
+            "text": "Would you connect it for me, please? Thank you.",
+            "cue_start_ms": 571821
+          },
+          {
+            "text": "Becky, hi. it's waiter White.",
+            "cue_start_ms": 579788
+          }
+        ]
+      },
+      "text": "Early scripts were set in Riverside, California. Sony steered production to Albuquerque for New Mexico's financial perks, and the story moved with it.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Breaking Bad",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388724150",
+          "quote": "The initial versions of the script were set in Riverside, California, but at the suggestion of Sony, Albuquerque was chosen for the production's location due to the favorable financial conditions offered by the state of New Mexico.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Breaking Bad",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388724150",
+          "quote": "the story setting was changed to the actual production location",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "san-quentin",
+      "start_ms": 1474723,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "So, Mr. Salamanca, you got something you wanna tell me?",
+        "cue_start_ms": 1474723,
+        "near": [
+          {
+            "text": "Hank, thanks for coming down.",
+            "cue_start_ms": 1459667
+          },
+          {
+            "text": "No problem at all.",
+            "cue_start_ms": 1461794
+          },
+          {
+            "text": "Good to see you, sir.",
+            "cue_start_ms": 1463295
+          },
+          {
+            "text": "Row So... P, Q, R, S...",
+            "cue_start_ms": 1492324
+          }
+        ]
+      },
+      "text": "Don't expect a confession: Hector served 17 years in San Quentin and never gave the authorities a thing.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: List of characters in the Breaking Bad franchise",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389526313",
+          "quote": "Though brutal, Hector is very loyal. He spent 17 years in San Quentin State Prison but never revealed any information to the authorities.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lily-final-shot",
+      "start_ms": 2897311,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "I won.",
+        "cue_start_ms": 2897311,
+        "near": [
+          {
+            "text": "...that if you do have loved ones in their care, please do not call in...",
+            "cue_start_ms": 2884590
+          },
+          {
+            "text": "Was this you?",
+            "cue_start_ms": 2889345
+          },
+          {
+            "text": "What happened?",
+            "cue_start_ms": 2893766
+          }
+        ]
+      },
+      "text": "The last shot, a lily of the valley in Walt's backyard, reveals who poisoned Brock. A spun gun pointing at that planter last episode hinted at it.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Face Off (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389567282",
+          "quote": "The episode ends with a shot of a lily of the valley plant in Walt's backyard, revealing that it was Walt who had poisoned Brock.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "fxguide: Breaking Bad: the end of Gus (2011)",
+          "url": "https://www.fxguide.com/?p=26743",
+          "quote": "He finally spun it a third time and it pointed at a planter, and you don't realize the significance of that until the last shot of season four",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

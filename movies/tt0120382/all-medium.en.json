@@ -1,0 +1,521 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Truman Show",
+  "ids": {
+    "imdb": "tt0120382"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 6180000,
+    "release": "The.Truman.Show.1998.720p.BluRay.x264-SEPTiC.ENG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "greeting",
+      "start_ms": 174868,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "- Morning, Truman. - Morning, Spencer. Hey, Pluto.",
+        "cue_start_ms": 176868,
+        "near": [
+          {
+            "text": "- Good morning! - Good morning!",
+            "cue_start_ms": 166190
+          },
+          {
+            "text": "And in case I don't see you, good afternoon and good night.",
+            "cue_start_ms": 169944
+          },
+          {
+            "text": "- He won't hurt you. - I know. It's just me.",
+            "cue_start_ms": 180913
+          },
+          {
+            "text": "Come on, Pluto.",
+            "cue_start_ms": 185543
+          }
+        ]
+      },
+      "text": "Carrey came up with that all-purpose farewell as a tribute to his father. He wanted everyone to feel they’d been taken care of.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Twenty Years Later, Everything Is The Truman Show | Vanity Fair",
+          "url": "https://www.vanityfair.com/hollywood/2018/06/truman-show-anniversary-jim-carrey-peter-weir-laura-linney",
+          "quote": "Carrey also coined his character’s signature line—“In case I don’t see ya . . . good afternoon, good evening, and good night”—in tribute to his father, the “type of spirit who wanted people to feel covered,” even if he only saw them once that day.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pose",
+      "start_ms": 558708,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "It's a dicer, grater, peeler, all in one. No sharpening, dishwater-safe.",
+        "cue_start_ms": 558708,
+        "near": [
+          {
+            "text": "Look what I got free at the checkout. It's a \"Chef's Pal\".",
+            "cue_start_ms": 553620
+          },
+          {
+            "text": "Wow... that's amazing.",
+            "cue_start_ms": 563838
+          },
+          {
+            "text": "Truman... you missed a spot.",
+            "cue_start_ms": 569010
+          }
+        ]
+      },
+      "text": "Laura Linney learned the art of being Meryl by studying Sears catalogues and watching Carol Merrill show off prizes on Let’s Make a Deal.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Twenty Years Later, Everything Is The Truman Show | Vanity Fair",
+          "url": "https://www.vanityfair.com/hollywood/2018/06/truman-show-anniversary-jim-carrey-peter-weir-laura-linney",
+          "quote": "For inspiration, Linney watched Carol Merrill on Let’s Make a Deal, and pored over images Weir had pulled from Sears, Roebuck catalogues of the 40s, building Meryl into a perfectly uncanny Stepford Wife.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "commute",
+      "start_ms": 922739,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Get out of the way!",
+        "cue_start_ms": 922739,
+        "near": [
+          {
+            "text": "Hey, what are you doing?",
+            "cue_start_ms": 918067
+          },
+          {
+            "text": "Stop those people! Stop! Stop!",
+            "cue_start_ms": 927785
+          },
+          {
+            "text": "Open the door! Somebody stop the bus! Stop the bus!",
+            "cue_start_ms": 932582
+          }
+        ]
+      },
+      "text": "The original script tested Truman’s courage on the New York subway. When another passenger was attacked, Truman failed to intervene.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Truman Show Writer Reveals Darker Script, Alternate Ending Line",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/the-truman-show-writer-darker-script-1235528928/",
+          "quote": "In the original script, there was an innocent passenger attacked on the subway as a way to test Truman’s courage",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Twenty Years Later, Everything Is The Truman Show | Vanity Fair",
+          "url": "https://www.vanityfair.com/hollywood/2018/06/truman-show-anniversary-jim-carrey-peter-weir-laura-linney",
+          "quote": "In one scene, he fails to intervene in an assault on the subway.”",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Twenty Years Later, Everything Is The Truman Show | Vanity Fair",
+          "url": "https://www.vanityfair.com/hollywood/2018/06/truman-show-anniversary-jim-carrey-peter-weir-laura-linney",
+          "quote": "Niccol’s initial script was darker in tone and set in a parallel dimension in New York City, rather than an idyllic seaside town.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dance",
+      "start_ms": 1246385,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "- Truman, you've studied enough. - I've got to commit this to memory.",
+        "cue_start_ms": 1319385,
+        "near": [
+          {
+            "text": "I've been such a klutz all day. I must have sprained this ankle.",
+            "cue_start_ms": 1218451
+          },
+          {
+            "text": "You're gonna have to copy off me, so be careful.",
+            "cue_start_ms": 1327602
+          },
+          {
+            "text": "You're a better person than I am.",
+            "cue_start_ms": 1331731
+          }
+        ]
+      },
+      "text": "That rockabilly number at the college dance is T. Rex in disguise. The Big Six are playing their version of “20th Century Boy.”",
+      "category": "music",
+      "sources": [
+        {
+          "name": "The Truman Show Remains A 20th Century Masterpiece, 25 Years Later | Movies | Empire",
+          "url": "https://www.empireonline.com/movies/features/the-truman-show-25-years-later/",
+          "quote": "Truman and his college pals are at a ‘50s-style dance in their tuxes, twisting to a twangy, yee-haw version of T Rex’s ‘20th Century Boy’ which sounds like it was recorded at Sun Records.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: The Truman Show: Music from the Motion Picture",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385246136",
+          "quote": "as well as the song 20th Century Boy performed by rockabilly band The Big Six.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "budget",
+      "start_ms": 1683082,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "I can't believe he married Meryl on the rebound.",
+        "cue_start_ms": 1683082,
+        "near": [
+          {
+            "text": "- Why didn't he just follow her? - His mother got really sick.",
+            "cue_start_ms": 1673323
+          },
+          {
+            "text": "He couldn't leave her. He's kind. Maybe he's too kind.",
+            "cue_start_ms": 1678620
+          },
+          {
+            "text": "Come on, Sal. We've already got this on the greatest hits tape.",
+            "cue_start_ms": 1687337
+          }
+        ]
+      },
+      "text": "Weir’s objection to building a fake Manhattan was financial. Even a hit like Christof’s couldn’t make enough money to pay for the set.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Interview: The clevering-up of America | The Independent | The Independent",
+          "url": "https://www.independent.co.uk/arts-entertainment/interview-the-cleveringup-of-america-1199351.html",
+          "quote": "One of Weir's first moves was to transplant the setting from New York City to a rural community. \"You have to serve the strict logic of the story,\" he says. \"If you build Manhattan, you must be making money beyond what any show could generate.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "suburb",
+      "start_ms": 2106214,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "And the radio starts following me, talking about everything I'm doing.",
+        "cue_start_ms": 2106214,
+        "near": [
+          {
+            "text": "A lot of strange things have been happening.",
+            "cue_start_ms": 2092408
+          },
+          {
+            "text": "The people on the elevator, there was no backing on it...",
+            "cue_start_ms": 2100500
+          },
+          {
+            "text": "- This is one of your fantasies. - I think this is about my dad.",
+            "cue_start_ms": 2112303
+          },
+          {
+            "text": "I think he's alive. I'll tell you about it later. I'm being followed.",
+            "cue_start_ms": 2117225
+          }
+        ]
+      },
+      "text": "Seaside has design rules even Christof might envy. Houses have to look different from one another, and only native plants belong in front yards.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Seaside, Florida",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391972676",
+          "quote": "Individual housing units in Seaside are required to be different from other buildings, with designs ranging from styles such as Victorian, New Classical, Modern, Postmodern, and Deconstructivism.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Seaside, Florida",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391972676",
+          "quote": "Seaside has no private front lawns, and only native plants are used in front yards.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "surveillance",
+      "start_ms": 2468284,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I had to go to Fiji. I'll call when I get there.",
+        "cue_start_ms": 2468284,
+        "near": [
+          {
+            "text": "That's not possible. She's in pre-op.",
+            "cue_start_ms": 2458399
+          },
+          {
+            "text": "Sure... Okay, fine. Can you pass along a message?",
+            "cue_start_ms": 2462070
+          },
+          {
+            "text": "- When you get to Fiji? - You got it.",
+            "cue_start_ms": 2472163
+          },
+          {
+            "text": "- Fine. I'll tell her. - Thank you so much.",
+            "cue_start_ms": 2475708
+          }
+        ]
+      },
+      "text": "To get the look of someone spying on Truman, Weir, his cinematographer Peter Biziou and designer Dennis Gassner studied real surveillance techniques.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Truman Show",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392560151",
+          "quote": "Weir, Peter Biziou and Dennis Gassner researched surveillance techniques for certain shots.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leak",
+      "start_ms": 3115473,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Leak at the plant. The whole area is being evacuated.",
+        "cue_start_ms": 3115473,
+        "near": [
+          {
+            "text": "SEAHAVEN NUCLEAR POWER STATION",
+            "cue_start_ms": 3105880
+          },
+          {
+            "text": "- Looks like a leak at the plant. - Back up.",
+            "cue_start_ms": 3111803
+          },
+          {
+            "text": "- Thank you for your help. - You're welcome, Truman.",
+            "cue_start_ms": 3122397
+          },
+          {
+            "text": "Truman, come back!",
+            "cue_start_ms": 3131155
+          }
+        ]
+      },
+      "text": "That checkpoint outside the nuclear plant is at a real power station. The crew filmed at the entrance to the Lansing Smith plant in Lynn Haven.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Truman Show",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392560151",
+          "quote": "The scene at the Seahaven Nuclear Power Station was filmed outside the front entrance of the Lansing Smith Generating Plant at Lynn Haven, operated at the time by Gulf Power.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "weekend",
+      "start_ms": 3743810,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Tonight, something very special:",
+        "cue_start_ms": 3743810,
+        "near": [
+          {
+            "text": "I'm your host, Mike Michaelson.",
+            "cue_start_ms": 3737095
+          },
+          {
+            "text": "Welcome to Tru-Talk, our forum for issues growing out of the show.",
+            "cue_start_ms": 3740139
+          },
+          {
+            "text": "An exclusive interview with the show's creator.",
+            "cue_start_ms": 3747480
+          },
+          {
+            "text": "Let's go live to the 221st floor of the Omni-Cam Ecosphere.",
+            "cue_start_ms": 3751943
+          }
+        ]
+      },
+      "text": "Harris remembers driving up the coast from his home in Malibu to meet Weir on a Friday. By Monday he was playing the man in charge.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "'The Truman Show' Star Ed Harris Looks Back on His \"Pretty Twisted\" Character",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/the-truman-show-ed-harris-1234994300/",
+          "quote": "“They were shooting a scene in Malibu, and I live in Malibu,” recalls Harris, now 70. “So I drove up the coast to meet with Peter. We talked. It was a Friday. I think I started work on Monday.”",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "helmet",
+      "start_ms": 4267125,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "I hereby proclaim this planet...",
+        "cue_start_ms": 4267125,
+        "near": [
+          {
+            "text": "That's an unusual cat, my man.",
+            "cue_start_ms": 4259993
+          },
+          {
+            "text": "... Trumania of the Burbank galaxy.",
+            "cue_start_ms": 4274924
+          },
+          {
+            "text": "- Is he gonna go? - Hallway camera ready.",
+            "cue_start_ms": 4280054
+          }
+        ]
+      },
+      "text": "Carrey used to draw costumes on the mirror in soap and fit his reflection inside them. His spaceman found a home in the Burbank galaxy.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Twenty Years Later, Everything Is The Truman Show | Vanity Fair",
+          "url": "https://www.vanityfair.com/hollywood/2018/06/truman-show-anniversary-jim-carrey-peter-weir-laura-linney",
+          "quote": "They imagined that Truman probably had a hidden camera in his bathroom: “I had been drawing character costumes with soap on the mirror that you could fit yourself into—like a pirate and a spaceman,” said Carrey. Weir ended up recycling the bit for the film.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: The Truman Show",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392560151",
+          "quote": "Carrey brought his own innovations to the role, including the idea for the scene in which Truman declares \"this planet Trumania of the Burbank galaxy\" to the bathroom mirror.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sunrise",
+      "start_ms": 4810043,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Cue the sun.",
+        "cue_start_ms": 4810043,
+        "near": [
+          {
+            "text": "- What time is it? - It's way too early for that.",
+            "cue_start_ms": 4799574
+          },
+          {
+            "text": "What time is it?",
+            "cue_start_ms": 4817842
+          },
+          {
+            "text": "Christof, what's going on? There's rumours that he's dead.",
+            "cue_start_ms": 4820511
+          }
+        ]
+      },
+      "text": "Weir admitted to enjoying Christof’s powers. He wondered what film director hadn’t dreamed of giving the order to cue the sun.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Interview: The clevering-up of America | The Independent | The Independent",
+          "url": "https://www.independent.co.uk/arts-entertainment/interview-the-cleveringup-of-america-1199351.html",
+          "quote": "He is a kind of director-surrogate. \"I enjoyed his excesses, his exploitation of emotions,\" Weir admits. \"He sees himself as a god. And what director hasn't wanted to say, 'Cue the sun!'\"",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "signal",
+      "start_ms": 5274408,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "That's enough.",
+        "cue_start_ms": 5258408,
+        "near": []
+      },
+      "text": "Carrey says his clenched fist was a real distress signal mistaken for acting. Weir confirmed the close call and changed the safety procedures.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Twenty Years Later, Everything Is The Truman Show | Vanity Fair",
+          "url": "https://www.vanityfair.com/hollywood/2018/06/truman-show-anniversary-jim-carrey-peter-weir-laura-linney",
+          "quote": "I don’t know if you can see it in the film, but they’ve got divers under the water, and I’m actually giving the signal of like, ‘I’m in trouble,’ which was a clenched fist. They just saw it as acting. I went under, I had no breath left, and I was drowning.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Twenty Years Later, Everything Is The Truman Show | Vanity Fair",
+          "url": "https://www.vanityfair.com/hollywood/2018/06/truman-show-anniversary-jim-carrey-peter-weir-laura-linney",
+          "quote": "We only learned this after I called cut—sobering, to say the least. Needless to say, we made changes to our safety procedures following this near accident and, despite what had happened, Jim was up for more takes.”",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "souvenirs",
+      "start_ms": 5760363,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Cease transmission.",
+        "cue_start_ms": 5748481,
+        "near": [
+          {
+            "text": "He made it! All right, Truman!",
+            "cue_start_ms": 5735176
+          },
+          {
+            "text": "- You want another slice? - No. Let's see what else is on.",
+            "cue_start_ms": 5755363
+          }
+        ]
+      },
+      "text": "One ending followed Truman through the exit into a studio tour and a souvenir shop full of cardboard cutouts of himself.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Truman Show Writer Reveals Darker Script, Alternate Ending Line",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/the-truman-show-writer-darker-script-1235528928/",
+          "quote": "There was even a version where we followed Truman through the sky, and he encountered a studio tour and a souvenir store all devoted to him. In the end, Peter made the right decision to end it when he left the set.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "The Truman Show Remains A 20th Century Masterpiece, 25 Years Later | Movies | Empire",
+          "url": "https://www.empireonline.com/movies/features/the-truman-show-25-years-later/",
+          "quote": "“He went into his own souvenir store,” Niccol told the BFI in 2018. “There were cardboard cut-outs of himself.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

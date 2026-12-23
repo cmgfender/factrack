@@ -1,0 +1,123 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Grease",
+  "ids": {
+    "imdb": "tt0077631"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 6600000,
+    "release": "Grease"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "campuses"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 6622730,
+      "notes": {
+        "campuses": 410620,
+        "collar": 903330
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952185900,
+        "release": "Grease.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "campuses",
+      "start_ms": 410620,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "- So, this is Rydell? - Yep. You'll love it.",
+        "cue_start_ms": 410620,
+        "near": [
+          {
+            "text": "- Do I look OK, Frenchy? - Sure, you look good.",
+            "cue_start_ms": 404240
+          },
+          {
+            "text": "- I'm really nervous. - You look terrific.",
+            "cue_start_ms": 407160
+          },
+          {
+            "text": "I loved the last school I was at. I wish I was there right now.",
+            "cue_start_ms": 414670
+          },
+          {
+            "text": "Still, I'm no stranger to heartbreak.",
+            "cue_start_ms": 418630
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rydell High is a patchwork. Venice High supplied the parking lot and bleachers, Huntington Park High hosted the dance and John Marshall High got the carnival.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Grease (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389791266",
+          "quote": "The exterior Rydell scenes, including the front parking lot scenes, the auto shop, the \"Summer Nights\" bleachers number, Rizzo's \"There Are Worse Things I Can Do\" number, the basketball, baseball, and track segments, and the interior of the gymnastics gym, were shot at Venice High School in Venice, California, during the summer of 1977.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Grease (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389791266",
+          "quote": "The Rydell interiors, including the high school dance, were filmed at Huntington Park High School.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: Grease (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389791266",
+          "quote": "The final scene where the carnival took place used John Marshall High School in Los Feliz.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "collar",
+      "start_ms": 903330,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "# Met a boy, cute as can be",
+        "cue_start_ms": 891610,
+        "near": [
+          {
+            "text": "# I met a girl, crazy for me",
+            "cue_start_ms": 887690
+          },
+          {
+            "text": "# Summer days, drifting away",
+            "cue_start_ms": 895360
+          },
+          {
+            "text": "- # Uh-huh, uh-huh, uh-huh, uh-huh - # Do-do, do-do, do-do-do-do",
+            "cue_start_ms": 910840
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Watch Danny’s hair and his leather jacket as the cutting speeds up. Both shift between shots during the musical numbers.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "15 Movie Mistakes We Can't Believe Made it All the Way Into the Final Cut | Den of Geek",
+          "url": "https://www.denofgeek.com/movies/15-movie-mistakes-we-cant-believe-made-it-all-the-way-into-the-final-cut/",
+          "quote": "Grease (1978) Danny’s hairstyle and leather jacket subtly shift between shots during several musical numbers, creating small but noticeable continuity errors.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

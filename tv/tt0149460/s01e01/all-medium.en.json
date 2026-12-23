@@ -1,0 +1,129 @@
+{
+  "format": "factrack/0.2",
+  "title": "Futurama: Space Pilot 3000",
+  "ids": {
+    "imdb": "tt0149460"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1335000,
+    "release": "Futurama.S01E01.1080p.WEB.h264-NiXON"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "nibbler-shadow",
+      "start_ms": 116000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Here's to another lousy millennium.",
+        "cue_start_ms": 93889,
+        "near": [
+          {
+            "text": "i'd be the one making the crank calls.",
+            "cue_start_ms": 89450
+          },
+          {
+            "text": "ten!",
+            "cue_start_ms": 99112
+          }
+        ]
+      },
+      "text": "Watch the wall as Fry falls: that odd shadow is Nibbler's. The fourth-season episode \"The Why of Fry\" reveals he helped send Fry to the future.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Futurama characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390046680",
+          "quote": "In the pilot episode, Nibbler's shadow can be seen as Fry falls into the cryogenic freezer, alluding to the reveal in the fourth season episode \"The Why of Fry\" that he helped send Fry to the future.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true,
+      "spoiler": true
+    },
+    {
+      "id": "300-auditions",
+      "start_ms": 496508,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bite my shiny metal ass.",
+        "cue_start_ms": 496508,
+        "near": [
+          {
+            "text": "Or is that some kind of cheesy new year's costume?",
+            "cue_start_ms": 493289
+          },
+          {
+            "text": "It doesn't look so shiny to me.",
+            "cue_start_ms": 499337
+          }
+        ]
+      },
+      "text": "Bender was the hardest role to cast: every actor read for him, whatever their part. After about 300 auditions even co-creator David X. Cohen tried out.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Bender (Futurama)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391911215",
+          "quote": "Bender's voice was the most difficult to cast, in part because the show's creators had not yet decided what robots should sound like.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Bender (Futurama)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391911215",
+          "quote": "every voice actor who auditioned, no matter for what role, was also asked to read for Bender",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Bender (Futurama)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391911215",
+          "quote": "After about 300 auditions, even series co-creator Cohen attempted to audition after being told he sounded like a robot.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dick-clark",
+      "start_ms": 1082398,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hello. I'm dick clark's head.",
+        "cue_start_ms": 1082398,
+        "near": [
+          {
+            "text": "but we have a doddering old relative to mooch off of.",
+            "cue_start_ms": 1076176
+          },
+          {
+            "text": "Welcome to a special year 3000 edition",
+            "cue_start_ms": 1084661
+          }
+        ]
+      },
+      "text": "That really is Dick Clark, cameoing as a head in a jar hosting New Year's Rockin' Eve 3000.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Space Pilot 3000",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392261891",
+          "quote": "Dick Clark made a cameo as a head in a jar, hosting Dick Clark's New Year's Rockin' Eve 3000.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

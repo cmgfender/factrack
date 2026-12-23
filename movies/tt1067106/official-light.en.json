@@ -1,0 +1,55 @@
+{
+  "format": "factrack/0.2",
+  "title": "A Christmas Carol",
+  "ids": {
+    "imdb": "tt1067106"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5397377,
+    "release": "DVDRip.XviD.AC3-ViSiON [and T0XiC]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "spirits",
+      "start_ms": 1886706,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "I am the Ghost of Christmas Past.",
+        "cue_start_ms": 1882706,
+        "near": [
+          {
+            "text": "I just thought I...",
+            "cue_start_ms": 1858982
+          },
+          {
+            "text": "Who and what are you?",
+            "cue_start_ms": 1876733
+          },
+          {
+            "text": "And walk with me.",
+            "cue_start_ms": 1900324
+          }
+        ]
+      },
+      "text": "Scrooge is talking to himself in a sense. Jim Carrey played the miser and all three Christmas spirits.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • A Christmas Carol (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392750061",
+          "quote": "Jim Carrey, who played Ebenezer Scrooge and each of the three spirits, has described the film as \"a classical version of A Christmas Carol [...] There are a lot of vocal things, a lot of physical things, I have to do.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

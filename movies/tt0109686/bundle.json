@@ -1,0 +1,1288 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Dumb and Dumber",
+  "ids": {
+    "imdb": "tt0109686"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6741659,
+    "release": "Dumb.And.Dumber.1994.720p.BluRay.x264-SiNNERS.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 6741659,
+      "notes": {
+        "airport": 613743,
+        "aspen": 3670730,
+        "bus": 6439424,
+        "cage": 3140365,
+        "cork": 4583842,
+        "counter": 171503,
+        "danbury": 3892485,
+        "depot": 4244203,
+        "duet": 2614710,
+        "estate": 1801463,
+        "farm": 824221,
+        "father": 5528415,
+        "friends": 6245199,
+        "gelatin": 393552,
+        "hair": 51415,
+        "harry": 688786,
+        "loser": 6130251,
+        "pairing": 2520545,
+        "pay": 874902,
+        "pep-talk": 5430183,
+        "petey": 1257418,
+        "pigeons": 1886378,
+        "rivals": 2858083,
+        "scooter": 3571359,
+        "short-trip": 2414641,
+        "ski-nuts": 1122951,
+        "snow": 4926009,
+        "studio": 5954543,
+        "tongue": 4845833,
+        "tooth": 310438,
+        "trailer": 201866,
+        "waiting": 4801055
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1951981825,
+        "release": "Dumb.And.Dumber.1994.720p.BluRay.x264-SiNNERS.eng.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "airport",
+      "start_ms": 613743,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "Hold that plane!",
+        "cue_start_ms": 612743,
+        "near": [
+          {
+            "text": "Sir, you can't go in there!",
+            "cue_start_ms": 614745
+          },
+          {
+            "text": "It's okay!",
+            "cue_start_ms": 617448
+          },
+          {
+            "text": "I'm a limo driver!",
+            "cue_start_ms": 618749
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Lloyd is chasing that plane through Salt Lake City International Airport.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Dumb and Dumber",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392523093",
+          "quote": "Some of the external street scenes were filmed in Salt Lake City, and the airport scene was filmed at Salt Lake City International Airport.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "aspen",
+      "start_ms": 3670730,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "( bell tolling )",
+        "cue_start_ms": 3668730,
+        "near": [
+          {
+            "text": "( both shivering )",
+            "cue_start_ms": 3660388
+          },
+          {
+            "text": "We're there.",
+            "cue_start_ms": 3688917
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Playing Aspen is Breckenridge, Colorado. The higher altitude gave the crew better odds of finding snow in late spring.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Dumb And Dumber | Film Locations",
+          "url": "https://www.movie-locations.com/movies/d/Dumb-And-Dumber.php",
+          "quote": "The arrival of Harry and Lloyd in ‘Aspen’ actually filmed on Main Street, Breckenridge, central Colorado, which is at a higher altitude than the swanky ski resort, and therefore was more likely to be snow-covered in late spring.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bus",
+      "start_ms": 6439424,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "The town is back that way.",
+        "cue_start_ms": 6436424,
+        "near": [
+          {
+            "text": "You'll have to excuse my friend.",
+            "cue_start_ms": 6431086
+          },
+          {
+            "text": "He's a little slow.",
+            "cue_start_ms": 6433421
+          },
+          {
+            "text": "Two lucky guys",
+            "cue_start_ms": 6450738
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The studio wanted them on the bus. Both stars refused to climb aboard. As they saw it, Harry and Lloyd had to stay idiots right to the end.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "In the final scene, a bus-full of girls on a national bikini tour offer Harry and Lloyd jobs as oil boys. The studio absolutely wanted them to get on the bus, but Jeff and Jim both said: “We’re not getting on that bus. Lloyd and Harry are too dumb. These guys are dumb and they remain dumb.” We agreed. It was a risky move. The studio was upset – but the audience loved it.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "cage",
+      "start_ms": 3140365,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "Sure. You know, I'm heading up to Aspen myself.",
+        "cue_start_ms": 3136365,
+        "near": [
+          {
+            "text": "- ( gasoline ignites ) - Thank you.",
+            "cue_start_ms": 3134162
+          },
+          {
+            "text": "Maybe we could, you know, meet up,",
+            "cue_start_ms": 3139368
+          },
+          {
+            "text": "have some hot chocolate or something.",
+            "cue_start_ms": 3141103
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Picture Nicolas Cage in Harry’s place. Cage says he passed on the part to do Leaving Las Vegas.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Dumb and Dumber",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392523093",
+          "quote": "Nicolas Cage, who was proposed to be Carrey's co-star, tried to negotiate a $2 million increase in his fee but New Line Cinema decided against casting him and signed Jeff Daniels instead. Cage said he turned it down to do Leaving Las Vegas instead.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "cork",
+      "start_ms": 4583842,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "at the head table, pal. And we already got the tuxes.",
+        "cue_start_ms": 4576670,
+        "near": [
+          {
+            "text": "- ( loud thud ) - ( owl squawks )",
+            "cue_start_ms": 4581842
+          },
+          {
+            "text": "- Woman: Gracious sakes! - ( crowd murmuring )",
+            "cue_start_ms": 4587481
+          },
+          {
+            "text": "- Man : Good grief! - Boy, this party really died.",
+            "cue_start_ms": 4589850
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The champagne cork had a mechanical target. Both of the rare owls at the benefit were machines.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Dumb And Dumber - American Humane Society",
+          "url": "https://humanehollywood.org/production/dumb-and-dumber/",
+          "quote": "They get dressed up in gaudy tuxedos and crash the Preservationist Benefit, where we see two Snowy Owls in a large cage on display. Being the klutz that he is, Lloyd pops a bottle of champagne only to have the cork hit one of the owls, killing off yet another of the precious endangered species. For this scene, fake mechanical owls were used.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "counter",
+      "start_ms": 171503,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Next, we got roast beef au jus.",
+        "cue_start_ms": 171503,
+        "near": [
+          {
+            "text": "There you go, buddy. Yeah.",
+            "cue_start_ms": 167499
+          },
+          {
+            "text": "Let's see.",
+            "cue_start_ms": 169934
+          },
+          {
+            "text": "Who's got the roast beef au jus?",
+            "cue_start_ms": 175874
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look between the seats. Trainers behind the curtain cued each dog as its order came up. The small customers stood on a carrier to reach the camera.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Dumb And Dumber - American Humane Society",
+          "url": "https://humanehollywood.org/production/dumb-and-dumber/",
+          "quote": "Back in the driver’s seat, he calls them up to the front of the van, one by one, to give them their take-out orders. For this scene, the trainers were behind the curtain that separated the front and back of the van and placed the dogs between the van seats when the sandwich or dog’s name was called. A carry-kennel was put between the seats so the smaller dogs could be seen by the camera.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Dumb And Dumber - American Humane Society",
+          "url": "https://humanehollywood.org/production/dumb-and-dumber/",
+          "quote": "A platform was placed behind the carrier so that the dogs could get up and down with a minimum of assistance.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "danbury",
+      "start_ms": 3892485,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "This is the Hotel Danbury",
+        "cue_start_ms": 3890485,
+        "near": [
+          {
+            "text": "- We're good for it. - Our word is our bond.",
+            "cue_start_ms": 3886381
+          },
+          {
+            "text": "Presidential Suite, gentlemen,",
+            "cue_start_ms": 3892520
+          },
+          {
+            "text": "normally reserved for royalty,",
+            "cue_start_ms": 3894522
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Hotel Danbury is the Stanley Hotel in Estes Park, Colorado. The production used its bar and staircase.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Dumb and Dumber",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392523093",
+          "quote": "The Stanley Hotel in Estes Park, Colorado was transformed into the \"Danbury Hotel\" for the filming of the movie. The \"Danbury Hotel\" bar scene and staircase shot were the shots filmed there.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "depot",
+      "start_ms": 4244203,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "The Aspen Preservation Society",
+        "cue_start_ms": 4242203,
+        "near": [
+          {
+            "text": "- two martinis, please. - Yes, sir. Right away.",
+            "cue_start_ms": 4236964
+          },
+          {
+            "text": "is the world's foremost defender",
+            "cue_start_ms": 4244338
+          },
+          {
+            "text": "of 23 endangered species,",
+            "cue_start_ms": 4246407
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The owls have taken over a train station. The benefit was shot in Salt Lake City’s Union Pacific Railroad Depot, built in 1909.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Dumb And Dumber | Film Locations",
+          "url": "https://www.movie-locations.com/movies/d/Dumb-And-Dumber.php",
+          "quote": "The ‘Snowy Owl Benefit’ was filmed in the 1909 Union Pacific Railroad Depot, now reborn as live music venue The Depot, 400 West South Temple, in Salt Lake City, Utah.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "duet",
+      "start_ms": 2614710,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "- # -bird # - # Sí #",
+        "cue_start_ms": 2614710,
+        "near": [
+          {
+            "text": "( cows moo )",
+            "cue_start_ms": 2607103
+          },
+          {
+            "text": "( playing acoustic guitar )",
+            "cue_start_ms": 2608804
+          },
+          {
+            "text": "- # -ing- # - # Sí#",
+            "cue_start_ms": 2613175
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Good luck finding this duet on the soundtrack album. Carrey and Daniels’ unaccompanied assault on “Mockingbird” stayed in the movie.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Dumb and Dumber (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389179192",
+          "quote": "Though not present on the soundtrack, the film famously features Carrey and Daniels singing an a cappella version of \"Mockingbird\" to Mike Starr's character.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "estate",
+      "start_ms": 1801463,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "Mary: How could they not have gotten the ransom?",
+        "cue_start_ms": 1800463,
+        "near": [
+          {
+            "text": "( coughs, retches )",
+            "cue_start_ms": 1797727
+          },
+          {
+            "text": "It just doesn't make sense.",
+            "cue_start_ms": 1804401
+          },
+          {
+            "text": "I left the money exactly where they instructed me to.",
+            "cue_start_ms": 1806036
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Mary’s New England mansion is La Caille, a 20-acre estate in Sandy, Utah. It was built in 1975.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Dumb And Dumber | Film Locations",
+          "url": "https://www.movie-locations.com/movies/d/Dumb-And-Dumber.php",
+          "quote": "Mary Swanson’s ‘New England’ mansion is actually in Utah. It’s La Caille, a 20-acre estate built in 1975, at Quail Run, Little Cottonwood Canyon in the city of Sandy.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "farm",
+      "start_ms": 824221,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "I mean, the guy's got worms in his living room.",
+        "cue_start_ms": 824221,
+        "near": [
+          {
+            "text": "send him a little message.",
+            "cue_start_ms": 818149
+          },
+          {
+            "text": "I don't think he's going to get that message, Joe.",
+            "cue_start_ms": 821786
+          },
+          {
+            "text": "Oh, I got a better idea.",
+            "cue_start_ms": 828793
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The worm farm was an aquarium full of dirt. The worms were spaghetti.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Dumb And Dumber - American Humane Society",
+          "url": "https://humanehollywood.org/production/dumb-and-dumber/",
+          "quote": "When we see Harry and Lloyd at home, we also see Lloyd’s worm farm and Harry’s pet parakeet, Petey. The worm farm appeared to contain no live worms and was built by the prop department out of an aquarium filled with dirt and spaghetti.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "father",
+      "start_ms": 5528415,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "- Huh? - The toilet doesn't flush.",
+        "cue_start_ms": 5526415,
+        "near": [
+          {
+            "text": "I hope you're not using the toilet. It's broken.",
+            "cue_start_ms": 5519508
+          },
+          {
+            "text": "( ominous music plays )",
+            "cue_start_ms": 5523312
+          },
+          {
+            "text": "No, I was just shaving.",
+            "cue_start_ms": 5530152
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Daniels sat beside his parents at a Michigan preview. While the crowd howled, his dad buried his face in his hands and said “No, Jeffrey …”",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "I have a theatre company in Michigan so I put on a preview. I was sat next to my parents and when we got to the toilet scene, my father hung his head in his hands and said: “No, Jeffrey …” Meanwhile 5,000 people fell out of their chairs laughing.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "friends",
+      "start_ms": 6245199,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "# We can't play this game anymore #",
+        "cue_start_ms": 6239527,
+        "near": [
+          {
+            "text": "How come I didn't get a gun?",
+            "cue_start_ms": 6235323
+          },
+          {
+            "text": "Did you get a gun?",
+            "cue_start_ms": 6237225
+          },
+          {
+            "text": "# Things just can't go on like before #",
+            "cue_start_ms": 6250472
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The man asking “Can We Still Be Friends?” also wrote the film’s score. Todd Rundgren’s song goes back to 1978.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Dumb and Dumber",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392523093",
+          "quote": "The score for Dumb and Dumber was composed by Todd Rundgren, whose 1978 song \"Can We Still Be Friends?\" was used in the film.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "gelatin",
+      "start_ms": 393552,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Where have you been? My dogs were supposed to be here 40 minutes ago!",
+        "cue_start_ms": 387552,
+        "near": [
+          {
+            "text": "no humping, no pushing, no sniffing heinies.",
+            "cue_start_ms": 385383
+          },
+          {
+            "text": "Now I hardly have any time to primp them.",
+            "cue_start_ms": 392056
+          },
+          {
+            "text": "Don't worry about a thing, Mrs. Neugy-burger.",
+            "cue_start_ms": 394058
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That mess on the dogs is washable. The trainers used water-soluble gelatin dyed yellow, green and red to stand in for the condiments.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Dumb And Dumber - American Humane Society",
+          "url": "https://humanehollywood.org/production/dumb-and-dumber/",
+          "quote": "Harry has also thrown the condiments into the back of the van so that the dogs can help themselves. By the time he arrives at the dog show, the animals are a complete mess, covered in mustard, catsup and relish, to the complete horror of their owners. For this scene, the dogs were covered in a water soluble gelatin, colored with yellow, green and red to simulate the different condiments.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Dumb And Dumber - American Humane Society",
+          "url": "https://humanehollywood.org/production/dumb-and-dumber/",
+          "quote": "The animals were placed into the van by their trainers, given voice commands and rewarded with food and praise for their actions.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "hair",
+      "start_ms": 51415,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "and my driver's a bit lost.",
+        "cue_start_ms": 50415,
+        "near": [
+          {
+            "text": "I'm supposed to be doing a lecture in about 20 minutes,",
+            "cue_start_ms": 47913
+          },
+          {
+            "text": "( Austrian accent ) You go straight ahead,",
+            "cue_start_ms": 52317
+          },
+          {
+            "text": "and, uh, you make a left over the bridge.",
+            "cue_start_ms": 55186
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jim Carrey actually used a bowl to cut his hair for rehearsals. He told the directors it was the haircut he’d had as a kid.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "One day Jim came into rehearsals having put a bowl on his head and cut his hair, because that’s how his character Lloyd would do it.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "We showed up at his house before shooting and he had that haircut and his tooth was chipped. We were hysterical. He said it was the haircut he had when he was a kid.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "harry",
+      "start_ms": 688786,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "- So you got fired again, huh? - Oh, yeah.",
+        "cue_start_ms": 688786,
+        "near": [
+          {
+            "text": "( bird chirping )",
+            "cue_start_ms": 681345
+          },
+          {
+            "text": "They always freak out when you leave the scene of an accident, you know?",
+            "cue_start_ms": 692490
+          },
+          {
+            "text": "Yeah, well, I lost my job too.",
+            "cue_start_ms": 698262
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jeff Daniels answered Carrey’s bowl cut with Holiday Inn shampoo. He skipped conditioner, towel-dried his hair and kept the comb out of it.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "Jeff Daniels, played Harry I was bored with drama and wanted to explore comedy, but my agents didn’t want me to do the film.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "One day Jim came into rehearsals having put a bowl on his head and cut his hair, because that’s how his character Lloyd would do it. I thought: “I gotta come up with something.” We were staying at a Holiday Inn and I started using the shampoo but with no conditioner. Then I’d towel my hair dry and not comb it. And that was it. I came in and said: “Maybe this is Harry’s look?” Everyone agreed.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "After a couple of months, you could almost break my hair off.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "loser",
+      "start_ms": 6130251,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Now, which one of you losers wants to get it first?",
+        "cue_start_ms": 6129251,
+        "near": [
+          {
+            "text": "- Put it right-- - Shut up!",
+            "cue_start_ms": 6123278
+          },
+          {
+            "text": "Over here...",
+            "cue_start_ms": 6133455
+          },
+          {
+            "text": "I was the one that got you into this whole mess.",
+            "cue_start_ms": 6136057
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Beck turned down a request to make “Loser” the theme song. He remembers his manager pausing for a long time before telling him the title of the movie.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Dumb and Dumber (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389179192",
+          "quote": "Beck had been approached about including his song \"Loser\" on the soundtrack, but he refused. He recalled the process: \"I remember getting a phone call one day. My manager said, 'There's a film. They want to use 'Loser' as the theme song'. There was a long pause, and he said, 'The name of the film is Dumb And Dumber. And I just remember: That sums up what the world thinks of me at this point.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Dumb and Dumber (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389179192",
+          "quote": "I tried to have fun with it, tried to not take it too serious.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pairing",
+      "start_ms": 2520545,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Saddle up, partner.",
+        "cue_start_ms": 2516545,
+        "near": [
+          {
+            "text": "We usually don't pick up hitchhikers,",
+            "cue_start_ms": 2508504
+          },
+          {
+            "text": "but I'm going to go with my instinct on this one.",
+            "cue_start_ms": 2512708
+          },
+          {
+            "text": "- No startsies. - You can't do that.",
+            "cue_start_ms": 2526389
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Reading opposite Jeff rattled Jim enough to win his vote. “I was on my heels the whole time,” he told the Farrellys.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "We knew Jeff Daniels had a comedic sensibility but the studio didn’t see it. Jim read with him and said: “That guy scared the shit out of me. I was on my heels the whole time. That’s got to be the guy.” We said: “Great. Tell the studio.” Jim called and said he wanted Jeff.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pay",
+      "start_ms": 874902,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Hey. What do l look like?",
+        "cue_start_ms": 871902,
+        "near": [
+          {
+            "text": "Okay, just get the bare essentials.",
+            "cue_start_ms": 868165
+          },
+          {
+            "text": "This is the last of our dough.",
+            "cue_start_ms": 870067
+          },
+          {
+            "text": "# Take a little walk to the edge of town #",
+            "cue_start_ms": 874538
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Carrey got $7 million. The studio offered Daniels about $50,000 in the hope that he’d say no.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Dumb and Dumber",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392523093",
+          "quote": "Based on the box office success of Ace Ventura, Carrey was able to negotiate a salary of $7 million for this film.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Dumb and Dumber",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392523093",
+          "quote": "Daniels was only paid around $50,000. New Line Cinema originally did not want Daniels in the film, as he was known only for his dramatic work at the time. However, the Farrellys and Carrey wanted Daniels for the part. Although New Line Cinema agreed to their demands, Daniels was offered the low salary in the hopes it would discourage him from signing on to the film.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pep-talk",
+      "start_ms": 5430183,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "I'm almost ready. One minute?",
+        "cue_start_ms": 5427183,
+        "near": [
+          {
+            "text": "Mary: Hi, the door's open. Come on upstairs.",
+            "cue_start_ms": 5416005
+          },
+          {
+            "text": "Hi, make yourself at home, okay?",
+            "cue_start_ms": 5425514
+          },
+          {
+            "text": "- Okay, sounds good. - Okay.",
+            "cue_start_ms": 5428684
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Before the bathroom scene Daniels told Carrey this could be the end of his career. Carrey’s advice was to go all in.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "Jeff Daniels, played Harry I was bored with drama and wanted to explore comedy, but my agents didn’t want me to do the film.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "I remember getting ready to shoot the toilet scene, after my character unknowingly drinks laxative-laden tea. Jim asked me: “Hey man, you OK?” I said: “Just cold feet. This is either the beginning of my career or the end of it.” He said: “You’ve gotta go all in man. Go all the way!” He couldn’t have been a better cheerleader.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "petey",
+      "start_ms": 1257418,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Petey didn't even have a head!",
+        "cue_start_ms": 1254418,
+        "near": [
+          {
+            "text": "You sold my dead bird to a blind kid?",
+            "cue_start_ms": 1248278
+          },
+          {
+            "text": "Lloyd, that-that-- what are you--",
+            "cue_start_ms": 1251215
+          },
+          {
+            "text": "Harry, I took care of it.",
+            "cue_start_ms": 1256954
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Petey had a stunt double. A fake parakeet handled both the hand reaching into the cage and the taped-on head.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Dumb And Dumber - American Humane Society",
+          "url": "https://humanehollywood.org/production/dumb-and-dumber/",
+          "quote": "For scenes in which Petey is alive, a real parakeet was placed in the cage by his trainer. In the scenes where we see the thug reach into the cage to kill Petey and later Petey with his head taped back on, a fake parakeet was used.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pigeons",
+      "start_ms": 1886378,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "# I saw her sitting in the rain #",
+        "cue_start_ms": 1881378,
+        "near": [
+          {
+            "text": "# Raindrops falling on her #",
+            "cue_start_ms": 1884981
+          },
+          {
+            "text": "# She didn't seem to care #",
+            "cue_start_ms": 1887717
+          },
+          {
+            "text": "# She sat there and smiled at me #",
+            "cue_start_ms": 1889853
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The birds behind Mary in Lloyd’s fantasy were homing pigeons with a very short commute. Their coop was just fifty feet from the door.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Dumb And Dumber - American Humane Society",
+          "url": "https://humanehollywood.org/production/dumb-and-dumber/",
+          "quote": "In a dream sequence when Lloyd is fantasizing about meeting Mary again, he goes to her door and as she opens it, birds flutter up behind her. For this scene, pigeons were released by their owner. The birds’ coop was only fifty feet from the doorway where they were released and they simply flew back to the coop.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "rivals",
+      "start_ms": 2858083,
+      "duration_ms": 11600,
+      "anchor": {
+        "text": "Here. Here we go, here we go.",
+        "cue_start_ms": 2850813,
+        "near": [
+          {
+            "text": "This is a lot easier if you just lay back.",
+            "cue_start_ms": 2844773
+          },
+          {
+            "text": "- Here. - He's resisting me!",
+            "cue_start_ms": 2848410
+          },
+          {
+            "text": "You want some ketchup and mustard?",
+            "cue_start_ms": 2863692
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jeff Daniels’ agents warned him that Jim Carrey might wipe him off the screen. Daniels figured the trick was to work with Carrey and make the laughs a joint effort.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "Jeff Daniels, played Harry I was bored with drama and wanted to explore comedy, but my agents didn’t want me to do the film. They said: “There’s a chance Jim Carrey will wipe you off the screen.” I said: “Maybe – but not if I work with him.” And that’s what I did. I remember thinking: “It’s either going to be such a bad career move I’ll never work again, or it just might be funny.”",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "scooter",
+      "start_ms": 3571359,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "- Lloyd, no! West! Go west, Lloyd! - Oh! Oh, yeah.",
+        "cue_start_ms": 3564359,
+        "near": [
+          {
+            "text": "- Still wanna go to Aspen? - Oh, yeah!",
+            "cue_start_ms": 3555483
+          },
+          {
+            "text": "- Okay, let's go, buddy! - Super!",
+            "cue_start_ms": 3557752
+          },
+          {
+            "text": "- ( bell rings ) - ( \"Where I Find My Heaven\" playing )",
+            "cue_start_ms": 3561456
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The mountain scooter ride was their first morning of shooting. Daniels still wasn’t sure Carrey could drive the thing when he started weaving.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "Jeff Daniels, played Harry I was bored with drama and wanted to explore comedy, but my agents didn’t want me to do the film.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "The first morning of shooting had me and Jim up against each other on a little scooter going down mountains. We had helmets on but I had no idea whether Jim could even drive a scooter – and then he started weaving!",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "short-trip",
+      "start_ms": 2414641,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "we've only gone about four inches.",
+        "cue_start_ms": 2411641,
+        "near": [
+          {
+            "text": "Harry: According to the map,",
+            "cue_start_ms": 2410106
+          },
+          {
+            "text": "You know, I don't think",
+            "cue_start_ms": 2413309
+          },
+          {
+            "text": "we have enough gas money.",
+            "cue_start_ms": 2415044
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The map isn’t far off. Most of the highways, truck stops and burger joints on this cross-country trip were clustered around Fort Morgan, Colorado.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Dumb And Dumber | Film Locations",
+          "url": "https://www.movie-locations.com/movies/d/Dumb-And-Dumber.php",
+          "quote": "Most of the transcontinental journey, the highways, fast-food joints and truckstops, were filmed around Fort Morgan (boyhood home of bandleader Glenn Miller) on the eastern plains of Colorado.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "ski-nuts",
+      "start_ms": 1122951,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Aspen it is.",
+        "cue_start_ms": 1120951,
+        "near": [
+          {
+            "text": "( soft piano music playing )",
+            "cue_start_ms": 1113944
+          },
+          {
+            "text": "Okay, Lloyd.",
+            "cue_start_ms": 1115245
+          },
+          {
+            "text": "You'd better not be foolin'.",
+            "cue_start_ms": 1126757
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Farrellys trace this trip back to John Hughes. He had a title, Ski Nuts, and a premise about two idiots in Aspen.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "Peter and Bobby Farrelly, directors The idea came from John Hughes. He was planning a movie called Ski Nuts about two dumb guys in Aspen. That’s all he had. Our agent asked if we wanted to work with him. We pitched the first act of Dumb and Dumber and he literally fell off his chair laughing.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "snow",
+      "start_ms": 4926009,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "Chablis, please.",
+        "cue_start_ms": 4920009,
+        "near": [
+          {
+            "text": "This one's on me.",
+            "cue_start_ms": 4913770
+          },
+          {
+            "text": "Bad day, huh?",
+            "cue_start_ms": 4931120
+          },
+          {
+            "text": "'Course everything's been bad",
+            "cue_start_ms": 4936659
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The snowy slopes here belong to Colorado’s Copper Mountain Resort.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Dumb and Dumber",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392523093",
+          "quote": "The scenes filmed in the snow were shot at Copper Mountain Resort, Colorado.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "studio",
+      "start_ms": 5954543,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Aren't you going to invite me in?",
+        "cue_start_ms": 5954543,
+        "near": [
+          {
+            "text": "Husband?! Wait a minute!",
+            "cue_start_ms": 5945767
+          },
+          {
+            "text": "What was all that one-in-a-million talk?",
+            "cue_start_ms": 5950739
+          },
+          {
+            "text": "Beth: Hey, Harry, you never called!",
+            "cue_start_ms": 5962317
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Most of the interiors came courtesy of the Osmonds. The crew used a studio the family built in Orem, Utah, for Donny and Marie’s variety show.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Dumb And Dumber | Film Locations",
+          "url": "https://www.movie-locations.com/movies/d/Dumb-And-Dumber.php",
+          "quote": "Most interiors were filmed, by the way, in Intermountain Studios, Orem in Utah, the studio built by The Osmonds for The Donnie and Marie Osmond Show.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "tongue",
+      "start_ms": 4845833,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "- Are you okay? - ( muffled ) Oh, yeah,",
+        "cue_start_ms": 4843833,
+        "near": [
+          {
+            "text": "- Harry? - ( grunting )",
+            "cue_start_ms": 4838161
+          },
+          {
+            "text": "I do this all the time.",
+            "cue_start_ms": 4845702
+          },
+          {
+            "text": "Let's go to the top this time.",
+            "cue_start_ms": 4852475
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Watch Daniels try to keep a straight face. He says the frozen tongue gag is a rare place where you can actually see him break.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "Jeff Daniels, played Harry I was bored with drama and wanted to explore comedy, but my agents didn’t want me to do the film.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "The scene where I got my tongue stuck to the icy chairlift was bumpy, too. It’s one of the few times where you can see me break into laughter because I just knew it was funny.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "tooth",
+      "start_ms": 310438,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "I'm Mary Swanson.",
+        "cue_start_ms": 307438,
+        "near": [
+          {
+            "text": "Name's Christmas, Lloyd Christmas.",
+            "cue_start_ms": 304035
+          },
+          {
+            "text": "This isn't my real job, you know.",
+            "cue_start_ms": 309674
+          },
+          {
+            "text": "- No? - Nope, my friend Harry and I",
+            "cue_start_ms": 312677
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Lloyd’s broken tooth dates back to a real fight with a classmate. Carrey chipped it as a kid and had since had it repaired.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Dumb and Dumber",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392523093",
+          "quote": "Carrey's chipped tooth was genuine, resulting from a fight with a classmate in his childhood, but he had since had it capped.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "‘Jim Carrey told me to “go all the way” with the laxative toilet scene’: Jeff Daniels on Dumb and Dumber",
+          "url": "https://www.theguardian.com/film/2025/feb/03/jim-carrey-how-we-made-dumb-and-dumber-jeff-daniels-laxative-toilet-scene",
+          "quote": "He had chipped his tooth as a kid, too.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "trailer",
+      "start_ms": 201866,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "- Get a move on it! - Yes, sir.",
+        "cue_start_ms": 201866,
+        "near": [
+          {
+            "text": "Uh, sir, I didn't want to send them",
+            "cue_start_ms": 197195
+          },
+          {
+            "text": "to a performance on an empty stomach, sir.",
+            "cue_start_ms": 199898
+          },
+          {
+            "text": "Mutt cutts. 10-4.",
+            "cue_start_ms": 204502
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "For the moving shots a trailer towed the van slowly through the city, with a police escort. Some of Harry’s driving was done at a standstill.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Dumb And Dumber - American Humane Society",
+          "url": "https://humanehollywood.org/production/dumb-and-dumber/",
+          "quote": "The van was set on a trailer that simulated movement making it appear as if Harry was driving and serving at the same time. The van was not actually moving for some of these interior shots. Other camera angles were shot as the trailer and van were pulled around the city at a slow pace accompanied by a police escort.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Dumb And Dumber - American Humane Society",
+          "url": "https://humanehollywood.org/production/dumb-and-dumber/",
+          "quote": "Harry appears to be driving at a reckless pace and the dogs are presumably sliding around in the back of the van.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "waiting",
+      "start_ms": 4801055,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "I'm meeting someone here.",
+        "cue_start_ms": 4799055,
+        "near": [
+          {
+            "text": "You're a little early.",
+            "cue_start_ms": 4794350
+          },
+          {
+            "text": "We don't open for about 45 minutes.",
+            "cue_start_ms": 4796052
+          },
+          {
+            "text": "- Mind if I wait at the bar? - No. Come on in.",
+            "cue_start_ms": 4801491
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Lloyd is waiting for Mary in the Stanley Hotel bar. A stay at the Stanley gave Stephen King the idea for the Overlook in The Shining.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Dumb And Dumber | Film Locations",
+          "url": "https://www.movie-locations.com/movies/d/Dumb-And-Dumber.php",
+          "quote": "The lavish ‘Danbury Hotel’, in which Harry and Lloyd stay (and treat themselves to a Lamborghini too), after dipping into the case of money, is the Stanley Hotel, 333 West Wonder View Avenue, Estes Park in Colorado. The grandly imposing hotel became the inspiration for the ‘Overlook’ in The Shining after Stephen King stayed there in 1973.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Dumb And Dumber | Film Locations",
+          "url": "https://www.movie-locations.com/movies/d/Dumb-And-Dumber.php",
+          "quote": "The ‘Avalanche Bar & Grill’, where Lloyd waits in vain for Mary Swanson, is the Stanley’s bar.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

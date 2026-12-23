@@ -1,0 +1,507 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Sopranos: Made in America",
+  "ids": {
+    "imdb": "tt0141842"
+  },
+  "episode": {
+    "season": 6,
+    "episode": 21
+  },
+  "reference": {
+    "runtime_ms": 3523353,
+    "release": "The.Sopranos.S06E21.Made.In.America.1080p.HMAX.WEB-DL.DD.5.1.H.264-SLiGNOME-NHI"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 3523353,
+      "notes": {
+        "bathroom": 3468463,
+        "bookends": 145687,
+        "clearance": 3327863,
+        "dylan": 1052131,
+        "fbi": 2420124,
+        "jacket": 3410073,
+        "jersey": 1171377,
+        "leaves": 3016260,
+        "little-feat": 3253843,
+        "permit": 3059180,
+        "plotting": 375497,
+        "station": 2391678
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1957699791,
+        "release": "The.Sopranos.S06E21.Made.In.America.1080p.HMAX.WEB-DL.DD.5.1.H.264-SLiGNOME-NHI.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "bathroom",
+      "start_ms": 3468463,
+      "duration_ms": 11600,
+      "anchor": {
+        "text": "Well, it's true, I guess.",
+        "cue_start_ms": 3464961,
+        "near": [
+          {
+            "text": "Isn't that what you said one time?",
+            "cue_start_ms": 3456119
+          },
+          {
+            "text": "- I did? - Yeah.",
+            "cue_start_ms": 3460165
+          },
+          {
+            "text": "♪ Searching in the night ♪",
+            "cue_start_ms": 3467463
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That trip to the restroom has a familiar setting. In “Johnny Cakes” we learned Tony’s favorite Godfather scene is Michael fetching a gun from a restaurant bathroom.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "The final scene showing a man who glances at Tony twice (credited as \"Man in Members Only Jacket\") and who later goes to the bathroom, has been interpreted as a reference to Michael Corleone retrieving a hidden gun from a restaurant bathroom to kill his enemies in The Godfather (1972); in the episode \"Johnny Cakes\", it was revealed that this is Tony's favorite scene from the film.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bookends",
+      "start_ms": 145687,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Half an hour, he says.",
+        "cue_start_ms": 145687,
+        "near": [
+          {
+            "text": "It's a fucking hour and a half already.",
+            "cue_start_ms": 146980
+          },
+          {
+            "text": "He's busy.",
+            "cue_start_ms": 148731
+          },
+          {
+            "text": "Enjoy the music.",
+            "cue_start_ms": 151276
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "David Chase directed just the bookends of The Sopranos. He and cinematographer Alik Sakharov shot the pilot in 1997 and teamed up again for the finale.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "\"Made in America\" was directed by Chase and photographed by Alik Sakharov. The two served in the same capacities for the pilot episode, \"The Sopranos\", which was filmed in 1997. The series finale marks the second time Chase has officially directed an episode of The Sopranos, although as showrunner, he would oversee the direction of most episodes throughout the show's production.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "clearance",
+      "start_ms": 3327863,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "- Hey. - Hey.",
+        "cue_start_ms": 3324863,
+        "near": [
+          {
+            "text": "♪ Just a small-town girl ♪",
+            "cue_start_ms": 3321776
+          },
+          {
+            "text": "♪ Living in a lonely world ♪",
+            "cue_start_ms": 3326406
+          },
+          {
+            "text": "♪ Just a city boy ♪",
+            "cue_start_ms": 3338001
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Journey’s Jonathan Cain knew a year in advance that the song would close the show. Steve Perry only gave his approval three days before airtime.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Journey Members Reflect on Importance of ‘Sopranos’ and ‘Glee,’ Talk PBS Doc",
+          "url": "https://www.hollywoodreporter.com/live-feed/journey-members-reflect-importance-sopranos-600432",
+          "quote": "David Chase‘s landmark TV drama famously used the band’s “Don’t Stop Believin’ ” in the cryptic closing scene of the HBO series’ finale.  “David had called us, and we knew a year in advance that [the song] was going to close the show,” said Cain, also crediting Glee with increased exposure.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "Steve Perry initially refused to clear the song for use, fearing it would be remembered for being part of a death sequence; Chase promised otherwise, and Perry ultimately gave final approval three days before the episode aired.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "dylan",
+      "start_ms": 1052131,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "This could be a mistake.",
+        "cue_start_ms": 1049131,
+        "near": [
+          {
+            "text": "♪ That somebody thinks They really found you ♪",
+            "cue_start_ms": 1041665
+          },
+          {
+            "text": "We're good friends.",
+            "cue_start_ms": 1053343
+          },
+          {
+            "text": "♪ Yet you know there is No answer fit to satisfy ♪",
+            "cue_start_ms": 1056722
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "A.J. and Rhiannon have Bob Dylan on the stereo. The song is “It’s Alright, Ma (I’m Only Bleeding)” from Bringing It All Back Home.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "In the scene in which Anthony Jr.'s vehicle catches fire while parked on leaves, Anthony and Rhiannon are listening to \"It's Alright, Ma (I'm Only Bleeding)\" from the album Bringing It All Back Home by Bob Dylan.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "fbi",
+      "start_ms": 2420124,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "Your old beat. Phil Leotardo got popped.",
+        "cue_start_ms": 2413619,
+        "near": [
+          {
+            "text": "Oh, shit!",
+            "cue_start_ms": 2399146
+          },
+          {
+            "text": "Seen \"Metro\" news?",
+            "cue_start_ms": 2410157
+          },
+          {
+            "text": "We're gonna win this thing.",
+            "cue_start_ms": 2418124
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Harris’s outburst came from a real FBI supervisor. Lindley DeVecchio said it after hearing that Larry Lampasi had been killed outside his Brooklyn home.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "Chase again included allusions to real-life American Mafia history and events in the script for \"Made in America\". Specifically, the line \"Damn! We're gonna win this thing!\", spoken by Dwight Harris after being informed of Phil Leotardo's death, is quoted from former FBI supervisor Lindley DeVecchio.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "DeVecchio said the line after being told Lorenzo \"Larry\" Lampasi had been killed in front of his Brooklyn home.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "jacket",
+      "start_ms": 3410073,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Best in the state as far as I'm concerned.",
+        "cue_start_ms": 3396476,
+        "near": [
+          {
+            "text": "♪ Up and down the boulevard ♪",
+            "cue_start_ms": 3390553
+          },
+          {
+            "text": "♪ Their shadows ♪",
+            "cue_start_ms": 3393306
+          },
+          {
+            "text": "Mmm, onion rings.",
+            "cue_start_ms": 3394849
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The man watching Tony is billed as “Man in Members Only Jacket.” Go back to the start of this season and check the episode title. It’s “Members Only.”",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "The final scene showing a man who glances at Tony twice (credited as \"Man in Members Only Jacket\")",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "Speculation has also linked the jacket of the man to the title of the opening episode of the season, \"Members Only\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "jersey",
+      "start_ms": 1171377,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "If there was children playing in those leaves,",
+        "cue_start_ms": 1170377,
+        "near": [
+          {
+            "text": "I didn't see the leaves.",
+            "cue_start_ms": 1163954
+          },
+          {
+            "text": "Oh, you're gonna get cute now?",
+            "cue_start_ms": 1175507
+          },
+          {
+            "text": "I was just answering her question.",
+            "cue_start_ms": 1178010
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Sopranos lived in New Jersey, but the inside of their house lived in Queens. It shared a studio with the back room of the Bada Bing.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "Additional interior scenes—including indoor shots of the Soprano residence and the back room of the Bada Bing! strip club—were filmed in a sound stage in Silvercup Studios in Long Island City, Queens, New York.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "leaves",
+      "start_ms": 3016260,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "I thought we'd go to Holsten's.",
+        "cue_start_ms": 3013260,
+        "near": [
+          {
+            "text": "Oh, listen, we're not eating at home tonight.",
+            "cue_start_ms": 3011299
+          },
+          {
+            "text": "You said we'd have manigott'.",
+            "cue_start_ms": 3014720
+          },
+          {
+            "text": "Well, I got meetings with carpenters.",
+            "cue_start_ms": 3016263
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Some crew members got a decoy script that ended with Tony raking leaves. David Chase actually got compliments on that ending.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "To prevent leaks of the episode's ending or plot details, the scripts given to crew members had their final pages removed or given ones with alternate endings. In one example, the ending scene featured Tony raking leaves outside his house, which is a scene that occurs 10 minutes before the ending in the final cut; Chase received compliments for this ending from those with the edited script.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "little-feat",
+      "start_ms": 3253843,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "Well, that's nice.",
+        "cue_start_ms": 3224054,
+        "near": [
+          {
+            "text": "You and my dad.",
+            "cue_start_ms": 3214044
+          },
+          {
+            "text": "You two ran North Jersey.",
+            "cue_start_ms": 3216796
+          },
+          {
+            "text": "- We did? - Yeah.",
+            "cue_start_ms": 3218715
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Before Tony makes his jukebox pick, the restaurant is playing Little Feat’s “All That You Dream.”",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "In the final scene, \"All That You Dream\" by Little Feat plays on the restaurant's speakers as Tony enters the diner ahead of his family. The song \"Don't Stop Believin'\" by Journey then plays throughout the rest of the scene.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "permit",
+      "start_ms": 3059180,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Holsten's is the consensus.",
+        "cue_start_ms": 3058180,
+        "near": [
+          {
+            "text": "All right, I gotta see some people.",
+            "cue_start_ms": 3061600
+          },
+          {
+            "text": "- Carter? - That's correct.",
+            "cue_start_ms": 3067355
+          },
+          {
+            "text": "And you win $400.",
+            "cue_start_ms": 3069191
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Bloomfield’s council voted to keep The Sopranos out of Holsten’s. The crew met the town’s filming rules, so the town had to issue the permit anyway.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "The final scene was filmed in March 2007 at Holsten's Brookdale Confectionery, an ice cream and candy shop located in Bloomfield, New Jersey. The Bloomfield Township Council tried to stop HBO from filming in the town because they found the series offensive to Italian-Americans and voted to deny the production company a filming permit.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "As the council had no authority to stop filming in the town as long as the crew met the requirements stated in Bloomfield's code for filming crews, a permit was issued.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "plotting",
+      "start_ms": 375497,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "It's not toxic.",
+        "cue_start_ms": 369035,
+        "near": [
+          {
+            "text": "Well, your remodel will fix all that.",
+            "cue_start_ms": 364280
+          },
+          {
+            "text": "Maybe it's toxic.",
+            "cue_start_ms": 366282
+          },
+          {
+            "text": "I'm working on it.",
+            "cue_start_ms": 378586
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "David Chase figured out how to end the show during the 21 months between seasons 5 and 6. He filmed the last scene as he’d first pictured it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "Showrunner David Chase planned The Sopranos ending during the 21-month hiatus between seasons 5 and 6; the final scene was filmed as Chase had envisioned, while then-HBO chairman Chris Albrecht suggested concluding the series with the sixth season.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "station",
+      "start_ms": 2391678,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "Oh, God, they're locked in there!",
+        "cue_start_ms": 2392389,
+        "near": [
+          {
+            "text": "Somebody help!",
+            "cue_start_ms": 2383756
+          },
+          {
+            "text": "Help me! The babies!",
+            "cue_start_ms": 2386217
+          },
+          {
+            "text": "- Okay, okay. - Help me, please!",
+            "cue_start_ms": 2389678
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Phil’s last stop is a real Raceway gas station in Morris Plains, New Jersey.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Made in America (The Sopranos)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386107886",
+          "quote": "The scene where Phil Leotardo was killed was filmed in Morris Plains, New Jersey.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "The Sopranos location guide - Raceway gas station",
+          "url": "https://www.sopranos-locations.com/locations/raceway-gas-station/",
+          "quote": "In real life, this location is known as: Raceway gas station, Morris Plains. It appears in the following episode: 6x21",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,1279 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Alien: Romulus",
+  "ids": {
+    "imdb": "tt18412256"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7140000,
+    "release": "Alien.Romulus.2024.720p.WEB.H264-SLOT.HI",
+    "edition": "theatrical"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "probe",
+    "power",
+    "sunrise",
+    "pairs",
+    "smoke",
+    "gimbal",
+    "lenses",
+    "phones",
+    "order",
+    "dina",
+    "decks",
+    "orange",
+    "mother",
+    "creatures",
+    "holm",
+    "wiki",
+    "voice",
+    "wand",
+    "hardware",
+    "legs",
+    "zoom",
+    "shark",
+    "blink",
+    "rifle",
+    "rat",
+    "giger",
+    "andy",
+    "acid",
+    "credits",
+    "score",
+    "height",
+    "tail",
+    "vinyl"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-20",
+      "runtime_ms": 7122510,
+      "notes": {
+        "acid": 5469157,
+        "andy": 5263183,
+        "blink": 4258655,
+        "creatures": 2514278,
+        "credits": 5694383,
+        "decks": 1783240,
+        "dina": 1735659,
+        "giger": 4831388,
+        "gimbal": 909268,
+        "hardware": 3247738,
+        "height": 6231584,
+        "holm": 2627420,
+        "legs": 3448037,
+        "lenses": 1116745,
+        "mother": 2180004,
+        "orange": 2033428,
+        "order": 1531160,
+        "pairs": 658319,
+        "phones": 1325823,
+        "power": 321984,
+        "probe": 171970,
+        "rat": 4507960,
+        "rifle": 4402322,
+        "score": 5888682,
+        "shark": 4044439,
+        "smoke": 820185,
+        "sunrise": 482672,
+        "tail": 6469860,
+        "vinyl": 6689448,
+        "voice": 2826486,
+        "wand": 3025221,
+        "wiki": 2701360,
+        "zoom": 3724720
+      },
+      "quiet": [
+        [
+          6783303,
+          7121507
+        ]
+      ]
+    }
+  },
+  "notes": [
+    {
+      "id": "acid",
+      "start_ms": 5469157,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "The elevator won't work without gravity.",
+        "cue_start_ms": 5469157,
+        "near": []
+      },
+      "lang": "en",
+      "text": "The effects team singled out this floating acid as one of the trickiest shots to get right.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Two particularly complex effects were Navarro using an x-ray wand to discover a Chestburster, that required a reproduction of the character's internal anatomy, and the acid blood floating in zero gravity.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "andy",
+      "start_ms": 5263183,
+      "duration_ms": 6300,
+      "anchor": {
+        "text": "Andy, can you tell me one of your jokes?",
+        "cue_start_ms": 5263183,
+        "near": [
+          {
+            "text": "Press the button...",
+            "cue_start_ms": 5250540
+          },
+          {
+            "text": "and let me honor their sacrifice.",
+            "cue_start_ms": 5252204
+          },
+          {
+            "text": "Why don't monsters eat clowns?",
+            "cue_start_ms": 5268053
+          },
+          {
+            "text": "- 'Cause they taste funny. - They taste funny.",
+            "cue_start_ms": 5272567
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The family resemblance extends to the score. Wallfisch built Andy’s tune out of Rain’s melody.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370997309",
+          "quote": "The relationship between Rain and her brother Andy was central to the score, which Wallfisch aimed to connect their themes musically; Andy's theme was derived from Rain's theme, which reinforced their emotional ties.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blink",
+      "start_ms": 4258655,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "[Rook over monitor] Actually, quite the opposite.",
+        "cue_start_ms": 4258655,
+        "near": [
+          {
+            "text": "[Rain] What is that?",
+            "cue_start_ms": 4254148
+          },
+          {
+            "text": "Probably some fucked up bio-weapon, I'm sure.",
+            "cue_start_ms": 4255484
+          },
+          {
+            "text": "Andy, tell them.",
+            "cue_start_ms": 4262156
+          },
+          {
+            "text": "Tell them what I told you.",
+            "cue_start_ms": 4264017
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Some of Rook’s smallest movements got digital help. Artists used machine learning to add blinks and redirect his gaze.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "For certain shots, the practical character was also enhanced with machine-learning tools from the AI company Metaphysic, which visual effects supervisor Eric Barba said were used to retarget eyelines, add blinks and adjust the facial performance in post-production.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "creatures",
+      "start_ms": 2514278,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "[Rain] It's choking her.",
+        "cue_start_ms": 2514278,
+        "near": [
+          {
+            "text": "[Tyler] Stay still. Stay still.",
+            "cue_start_ms": 2509739
+          },
+          {
+            "text": "[Bjorn] I know! Whoa, whoa, whoa!",
+            "cue_start_ms": 2510805
+          },
+          {
+            "text": "Stop! You gotta stop! Hey!",
+            "cue_start_ms": 2516006
+          },
+          {
+            "text": "- It's choking her! - [Tyler] Shit.",
+            "cue_start_ms": 2517780
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The creatures have their own workshops. Wētā built the facehuggers, Studio Gillis the chestbursters and Legacy the adult aliens.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "To that end, effects companies Legacy Effects, Studio Gillis, and Wētā Workshop created the film's practical adult Xenomorphs, chestbursters and facehuggers, respectively, and the production would alternate between using animatronics, rod puppets or creature suits depending on the amount of movement required for the shot.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "credits",
+      "start_ms": 5694383,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "[automated voice] Impact event in 10,",
+        "cue_start_ms": 5694383,
+        "near": [
+          {
+            "text": "- four, three... - Come on.",
+            "cue_start_ms": 5704995
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Some of the technicians who made Aliens came back to work on the story that slips between it and Alien.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "The film was said to take place between the events of Alien (1979) and Aliens (1986), with some technical crew members returning from the latter film.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "decks",
+      "start_ms": 1783240,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Romulus and Remus,",
+        "cue_start_ms": 1783240,
+        "near": [
+          {
+            "text": "the center of Weyland-Yutani Research and Development.",
+            "cue_start_ms": 1775637
+          },
+          {
+            "text": "The station is divided into two halves,",
+            "cue_start_ms": 1779968
+          },
+          {
+            "text": "each dedicated to our quest to improve",
+            "cue_start_ms": 1786215
+          },
+          {
+            "text": "mankind's role in outer space.",
+            "cue_start_ms": 1789181
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The station straddles the franchise. Romulus takes its look from Alien and Isolation, while Remus looks ahead to Aliens.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "As such, the Romulus section of the Renaissance space station was designed to be reminiscent of the set design seen in the film Alien and the video game Alien: Isolation, influenced by the original Alien concept art by Ron Cobb, as well as industrial heavy-lift machinery and vehicles.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Meanwhile, the more advanced Remus section was designed to be reminiscent of the production design depicted in the film Aliens.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dina",
+      "start_ms": 1735659,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "I'm just happy this baby will get to see the sun.",
+        "cue_start_ms": 1735659,
+        "near": [
+          {
+            "text": "He has enough things to worry about.",
+            "cue_start_ms": 1731962
+          },
+          {
+            "text": "No. I won't say anything.",
+            "cue_start_ms": 1733598
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Kay’s pregnancy traces back to Dina in The Last of Us Part II. Álvarez was playing it while he wrote the film.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "The pregnancy of character Kay was inspired by Dina from The Last of Us Part II (2020), who would later be portrayed by the same actress, due to Álvarez playing the game while writing the film.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "giger",
+      "start_ms": 4831388,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "- [Rain] Andy! - [Xenomorph snarling]",
+        "cue_start_ms": 4831388,
+        "near": [
+          {
+            "text": "Is that all you got? Is that all you got?",
+            "cue_start_ms": 4822875
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The creature designers skipped back past the sequels to get closer to H. R. Giger’s first Alien.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "The Xenomorph was made to more closely resemble H. R. Giger's original Alien design from the first film, rather than designs from the sequels.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gimbal",
+      "start_ms": 909268,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "[engines powering up]",
+        "cue_start_ms": 909268,
+        "near": [
+          {
+            "text": "Yeah. It's gonna be all right.",
+            "cue_start_ms": 907169
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Corbelan’s cockpit could move under the actors. A gimbal rocked the whole set to simulate flight.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Sets were built as enclosed spaces, with the cockpit of the Corbelan IV hauler built on a gimbal to simulate flight.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hardware",
+      "start_ms": 3247738,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "to cross to the Romulus module.",
+        "cue_start_ms": 3247738,
+        "near": [
+          {
+            "text": "There's still hope.",
+            "cue_start_ms": 3236494
+          },
+          {
+            "text": "[Tyler] We need to find a way",
+            "cue_start_ms": 3246407
+          },
+          {
+            "text": "[Rain] They must've spread from the lab.",
+            "cue_start_ms": 3259148
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look at the industrial shapes around Romulus. The designers took cues from heavy lifting equipment and vehicles.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "As such, the Romulus section of the Renaissance space station was designed to be reminiscent of the set design seen in the film Alien and the video game Alien: Isolation, influenced by the original Alien concept art by Ron Cobb, as well as industrial heavy-lift machinery and vehicles.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "height",
+      "start_ms": 6231584,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "[Rain] Andy! Andy!",
+        "cue_start_ms": 6231584,
+        "near": [
+          {
+            "text": "Rain. Rain. Help her.",
+            "cue_start_ms": 6236755
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Inside the Offspring is Robert Bobroczkyi. The Romanian performer used to play basketball.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Trevor Newlin portrays the xenomorph, while the human–xenomorph hybrid (credited as the \"Offspring\") is portrayed by Romanian former basketball player Robert Bobroczkyi.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "holm",
+      "start_ms": 2627420,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "Mission's priority. All other priorities rescinded.",
+        "cue_start_ms": 2627420,
+        "near": [
+          {
+            "text": "I need to secure Z-01 compound.",
+            "cue_start_ms": 2625083
+          },
+          {
+            "text": "Must complete the mission.",
+            "cue_start_ms": 2629625
+          },
+          {
+            "text": "but your mission has failed.",
+            "cue_start_ms": 2632925
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Rook’s head began with a scan Ian Holm made for The Lord of the Rings. His estate gave the go-ahead.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "After securing permission from Holm's estate, Rook was realized by effects company Legacy Effects, who created an  animatronic head and torso based on a headscan Holm had made during the production of The Lord of the Rings film trilogy.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "legs",
+      "start_ms": 3448037,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Now, stay calm and stay quiet.",
+        "cue_start_ms": 3448037,
+        "near": [
+          {
+            "text": "That's your skin trying to cool your body down.",
+            "cue_start_ms": 3443300
+          },
+          {
+            "text": "So watch out for those.",
+            "cue_start_ms": 3445736
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The facehuggers got a speed boost. The effects team could make them scuttle more smoothly and quickly than the mechanical versions allowed.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "While the creature movements tried to mostly be close to the original films, the Facehuggers were faster and more fluid to overcome the technical limitations of the animatronic versions and make the scene more exciting.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lenses",
+      "start_ms": 1116745,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Before the station crashes against the rings.",
+        "cue_start_ms": 1116745,
+        "near": [
+          {
+            "text": "It's just the belt's a bit closer than I thought.",
+            "cue_start_ms": 1107098
+          },
+          {
+            "text": "It's 36 hours, give or take.",
+            "cue_start_ms": 1113704
+          },
+          {
+            "text": "What did you just say? That doesn't sound very good.",
+            "cue_start_ms": 1121387
+          },
+          {
+            "text": "We should be in and out in 30 minutes.",
+            "cue_start_ms": 1125091
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Even the camera splits the difference between films. Romulus takes its wide frame from Alien and its spherical lenses from Aliens.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Cinematographer Galo Olivares shot the film using Arri Alexa 35 digital cameras with Arri Master Prime and Ultra Prime spherical lenses for a 2.39:1 widescreen aspect ratio. This was chosen to be a visual balance between Alien, which was shot using anamorphic lenses in a 2.39:1 aspect ratio, and Aliens, which was filmed using spherical lenses for a 1.85:1 aspect ratio.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mother",
+      "start_ms": 2180004,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I can try to transfer its credentials to Andy.",
+        "cue_start_ms": 2180004,
+        "near": [
+          {
+            "text": "Hey, what are you doing?",
+            "cue_start_ms": 2177535
+          },
+          {
+            "text": "If this module is still working,",
+            "cue_start_ms": 2178770
+          },
+          {
+            "text": "A higher clearance should open that door.",
+            "cue_start_ms": 2182644
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "There’s a person behind Mother. Annemarie Griggs provides the station computer’s voice.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Annemarie Griggs voices the Romulus's computer \"Mother\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "orange",
+      "start_ms": 2033428,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "[Tyler] Bjorn, take the torch please.",
+        "cue_start_ms": 2033428,
+        "near": [
+          {
+            "text": "[Bjorn] I don't think there's any pods in here.",
+            "cue_start_ms": 2039733
+          },
+          {
+            "text": "[Tyler] Nah, just cooling equipment.",
+            "cue_start_ms": 2041931
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Watch for the warm orange tint. Álvarez deliberately moved away from the cooler blues of earlier films.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Álvarez selected an orange hue as the film's defining color, diverging from the blue tones of earlier \"Alien\" films.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "order",
+      "start_ms": 1531160,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "Okay, strong reading. Must be a cryo depot nearby.",
+        "cue_start_ms": 1531160,
+        "near": [
+          {
+            "text": "So what are we supposed to do now? Huh?",
+            "cue_start_ms": 1526086
+          },
+          {
+            "text": "- What are we gonna do? - [Tyler] Shut up.",
+            "cue_start_ms": 1529024
+          },
+          {
+            "text": "We should find more fuel there.",
+            "cue_start_ms": 1534125
+          },
+          {
+            "text": "Navarro, I'm ejecting the EEV.",
+            "cue_start_ms": 1536061
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The cast got to experience the station in story order. The filmmakers shot chronologically on physical sets.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "The film was filmed chronologically and emphasized practical effects, using physical sets and creature designs to enhance realism.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pairs",
+      "start_ms": 658319,
+      "duration_ms": 6600,
+      "anchor": {
+        "text": "And I know my brother missed you, too.",
+        "cue_start_ms": 658319,
+        "near": [
+          {
+            "text": "- Kay. - Rain.",
+            "cue_start_ms": 651813
+          },
+          {
+            "text": "[Kay] I missed you.",
+            "cue_start_ms": 656554
+          },
+          {
+            "text": "I'm really glad you came.",
+            "cue_start_ms": 664959
+          },
+          {
+            "text": "[Rain] I heard about your dad.",
+            "cue_start_ms": 668227
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Count the siblings, including the ones who chose each other. The story is built around three pairs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "The story centers on three pairs of siblings, whether blood relatives or found family.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phones",
+      "start_ms": 1325823,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "- [machinery whirring] - [gravity generators warbling]",
+        "cue_start_ms": 1325823,
+        "near": [
+          {
+            "text": "[Tyler] Guys, it looks like we're in zero-g.",
+            "cue_start_ms": 1320477
+          },
+          {
+            "text": "[Bjorn] Yeah, I can feel it in my stomach.",
+            "cue_start_ms": 1322412
+          },
+          {
+            "text": "Wait, what's that?",
+            "cue_start_ms": 1329720
+          },
+          {
+            "text": "Gravity generators.",
+            "cue_start_ms": 1330854
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Watch for emergency phones on the walls. The save points from Alien: Isolation are danger signals here.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "The film also draws inspiration from the video game Alien: Isolation (2014). This involved integrating the emergency phone registration points from the game into the film's set design.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "These phones, which functioned as save points in the game, served as easter eggs that would foreshadow impending danger for the audience.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "power",
+      "start_ms": 321984,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "Day shift starting in T-minus 15 minutes.",
+        "cue_start_ms": 321984,
+        "near": [
+          {
+            "text": "[announcer over PA] Attention all workers.",
+            "cue_start_ms": 318782
+          },
+          {
+            "text": "Attention all workers.",
+            "cue_start_ms": 320086
+          },
+          {
+            "text": "Farmers to report to mess hall immediately.",
+            "cue_start_ms": 325219
+          },
+          {
+            "text": "If you are experiencing any symptoms,",
+            "cue_start_ms": 328858
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Those industrial surroundings have a day job. A working power plant in Budapest doubled as the mining colony.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Principal photography took place in Budapest from March 9 to July 3, 2023, utilizing unique locations including a working power plant for the Jackson's Star mining colony.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "probe",
+      "start_ms": 171970,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "[boosters roaring]",
+        "cue_start_ms": 171970,
+        "near": []
+      },
+      "lang": "en",
+      "text": "The Echo probe and the Corbelan have something in common. Ian Hunter and the Pro Machina team made miniatures of both.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Visual effects artist Ian Hunter created miniature effects for the film, in collaboration with the effects company Pro Machina and its founders Alec Gillis, Camille Balsamo-Gillis, and Reid Collums. This consisted of the spaceship Corbelan IV and the Weyland-Yutani Echo probe.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rat",
+      "start_ms": 4507960,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "[rat squeaking]",
+        "cue_start_ms": 4507960,
+        "near": [
+          {
+            "text": "[automated voice] T-minus 20 minutes to impact event.",
+            "cue_start_ms": 4515737
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The lab rat’s security footage is stop-motion animation. Phil Tippett made the little animal’s body rebuild itself a frame at a time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Filmefex Studios created the prosthetic makeup for the actors as well as the film's dead bodies, while a sequence showing time lapse security footage of a rat being crushed and regenerated was stop motion animation created by Phil Tippett.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rifle",
+      "start_ms": 4402322,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "Right, this is an F44AA pulse rifle.",
+        "cue_start_ms": 4402322,
+        "near": [
+          {
+            "text": "Can you manage yourself with a gun?",
+            "cue_start_ms": 4391344
+          },
+          {
+            "text": "Yes, I fucking can.",
+            "cue_start_ms": 4394618
+          },
+          {
+            "text": "It's rotating breech, electronic pulse action.",
+            "cue_start_ms": 4404699
+          },
+          {
+            "text": "It's what the Colonial Marines used.",
+            "cue_start_ms": 4406865
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look closely at the weapon. It combines the flamethrower from Alien with the pulse rifle from Aliens.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "One notable design element is the pulse rifle, which merges features from the original Alien flamethrower and the Aliens pulse rifle.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "score",
+      "start_ms": 5888682,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Do what's best for us.",
+        "cue_start_ms": 5888682,
+        "near": [
+          {
+            "text": "If that's what's best for Rain.",
+            "cue_start_ms": 5880337
+          },
+          {
+            "text": "Andy, I have a new directive for you.",
+            "cue_start_ms": 5884770
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The score remembers earlier films. Alongside Goldsmith and Horner are pieces of “Life” and “We Were Right” from Prometheus.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "The score features themes and cues from Alien, composed by Jerry Goldsmith; Aliens, composed by James Horner; and the tracks 'Life' and 'We Were Right' from Prometheus, composed by Harry Gregson-Williams.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shark",
+      "start_ms": 4044439,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "That's what the creature's waiting for us to do.",
+        "cue_start_ms": 4044439,
+        "near": [
+          {
+            "text": "- over there. Andy. - [Kay] Tyler, what's wrong?",
+            "cue_start_ms": 4039962
+          },
+          {
+            "text": "Hey, I need you to open that door right now, okay?",
+            "cue_start_ms": 4042371
+          },
+          {
+            "text": "- [Kay] Open it, please. - [snarling]",
+            "cue_start_ms": 4047440
+          },
+          {
+            "text": "[Tyler] Andy. Andy, open the door.",
+            "cue_start_ms": 4050113
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Even brushing past this thing should look dangerous. The designers gave its skin a serrated texture inspired by sharks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "However, the Xenomorphs' design was altered to feature serrated skin resembling that of a shark, to give the impression that someone could be cut just by touching it.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "smoke",
+      "start_ms": 820185,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "You won't even have to get out of the Corbelan.",
+        "cue_start_ms": 820185,
+        "near": [
+          {
+            "text": "I don't want to end up like our parents.",
+            "cue_start_ms": 807006
+          },
+          {
+            "text": "Is it as easy as you're making it sound, this plan of yours?",
+            "cue_start_ms": 815612
+          },
+          {
+            "text": "That much I can promise you, okay?",
+            "cue_start_ms": 822448
+          },
+          {
+            "text": "Come on. What do you say?",
+            "cue_start_ms": 828518
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The models were only meant as guides for the effects crew. Studio Gillis finished them in enough detail to film them in smoke.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "This consisted of the spaceship Corbelan IV and the Weyland-Yutani Echo probe.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Originally the miniatures were only designed to work as visual effect aids; however, the miniatures were eventually built, painted and finished by effects company Studio Gillis and shot in front of full screens and smoke.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sunrise",
+      "start_ms": 482672,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "You can actually see the sun out there.",
+        "cue_start_ms": 482672,
+        "near": [
+          {
+            "text": "I met my quota, and I should be free to go now.",
+            "cue_start_ms": 471234
+          },
+          {
+            "text": "It's an independent system, but it's fully terraformed.",
+            "cue_start_ms": 478539
+          },
+          {
+            "text": "Where are your parents?",
+            "cue_start_ms": 484911
+          },
+          {
+            "text": "Uh, they died three cycles ago.",
+            "cue_start_ms": 487345
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That longing for daylight is in the music. Rain’s melody began as what Wallfisch called a sunrise theme.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370997309",
+          "quote": "Rain's theme evolved from a \"sunrise theme\" to \"rain theme\" that symbolized her quest for hope and light.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tail",
+      "start_ms": 6469860,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "[automated voice] Pull up. Pull up.",
+        "cue_start_ms": 6469860,
+        "near": []
+      },
+      "lang": "en",
+      "text": "There’s a dividing line in that silhouette. Legacy covered the performer in prosthetics, but the tail was animated digitally.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "To portray the Offspring, Bobroczkyi wore full body prosthetic makeup created by Legacy Effects, with the exception of the creature's tail which was CGI.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vinyl",
+      "start_ms": 6689448,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "signing off.",
+        "cue_start_ms": 6689448,
+        "near": [
+          {
+            "text": "This is Rain Carradine,",
+            "cue_start_ms": 6685743
+          },
+          {
+            "text": "last survivor of the Corbelan...",
+            "cue_start_ms": 6687145
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The vinyl score comes with six extra tracks and notes from Álvarez himself.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370997309",
+          "quote": "In addition to this on November 15, 2024, a vinyl edition of the album was distributed by Mutant and featured six bonus tracks of the film score, packaged in a 240-gram LP record with liner notes from Álvarez and artwork by illustrator Kilian Eng.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "voice",
+      "start_ms": 2826486,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "That the creature's finished its job already.",
+        "cue_start_ms": 2826486,
+        "near": [
+          {
+            "text": "60 to 40 against your friend.",
+            "cue_start_ms": 2821081
+          },
+          {
+            "text": "What are the odds on what?",
+            "cue_start_ms": 2823687
+          },
+          {
+            "text": "[weakly] What is he talking about?",
+            "cue_start_ms": 2830828
+          },
+          {
+            "text": "[synthetic] Listen to me.",
+            "cue_start_ms": 2833928
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Daniel Betts recorded Rook’s lines. His voice was then filtered using Ian Holm’s dialogue as Ash in Alien.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Rook, an android science officer on board the Romulus, is voiced by Daniel Betts, while his physical appearance is based on the likeness of the late Ian Holm, who portrayed the android Ash in the original film.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Betts' dialogue recordings were then modified with the filtering software Speecher, to be based on Ash's dialogue pulled from the original Alien.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wand",
+      "start_ms": 3025221,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "- [bones cracking] - [Navarro grunts]",
+        "cue_start_ms": 3025221,
+        "near": [
+          {
+            "text": "Are you all right?",
+            "cue_start_ms": 3010168
+          },
+          {
+            "text": "What's wrong? What do you need?",
+            "cue_start_ms": 3012142
+          },
+          {
+            "text": "[Kay] Oh, my God, what is that?",
+            "cue_start_ms": 3031260
+          },
+          {
+            "text": "Navarro, please. Navarro! Navarro!",
+            "cue_start_ms": 3036166
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The X-ray view needed its own effects work. The artists had to recreate Navarro’s anatomy from the inside.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Two particularly complex effects were Navarro using an x-ray wand to discover a Chestburster, that required a reproduction of the character's internal anatomy, and the acid blood floating in zero gravity.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wiki",
+      "start_ms": 2701360,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "We've been searching for it ever since.",
+        "cue_start_ms": 2701360,
+        "near": [
+          {
+            "text": "aboard the USS Nostromo, only one survived,",
+            "cue_start_ms": 2696322
+          },
+          {
+            "text": "blowing the creature out of the airlock.",
+            "cue_start_ms": 2698489
+          },
+          {
+            "text": "170 days ago, our search came to an end",
+            "cue_start_ms": 2704264
+          },
+          {
+            "text": "and the body of the Xenomorph was brought on board...",
+            "cue_start_ms": 2707599
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Álvarez had help keeping all that history straight. He consulted the fans’ own Alien encyclopedia, Xenopedia, as he wrote.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Álvarez stuck as close as possible to the established canon of the film series and used the fan wiki Xenopedia as a reference point while writing the story.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "zoom",
+      "start_ms": 3724720,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "[Kay] Please, Tyler, help me.",
+        "cue_start_ms": 3724720,
+        "near": [
+          {
+            "text": "[sobbing] Oh, my God, Tyler...",
+            "cue_start_ms": 3720848
+          },
+          {
+            "text": "[Tyler whispers] Kay, I'm here. I'm here.",
+            "cue_start_ms": 3722313
+          },
+          {
+            "text": "Everyone's dead. I can't open this door.",
+            "cue_start_ms": 3726957
+          },
+          {
+            "text": "[whispers] The lever with the red button,",
+            "cue_start_ms": 3736460
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Watch the space tighten around the characters. Olivares started scenes wide and switched to longer lenses as the tension rose.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Alien: Romulus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391813250",
+          "quote": "Olivares would begin filming scenes with wide angle lenses, and gradually switch to increasingly longer lenses as scenes became more intense, with a 75mm lens being the longest lens used.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

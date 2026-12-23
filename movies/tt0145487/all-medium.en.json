@@ -1,0 +1,667 @@
+{
+  "format": "factrack/0.2",
+  "title": "Spider-Man",
+  "ids": {
+    "imdb": "tt0145487"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7278782,
+    "release": "Spider.Man.2002.1080p.BluRay.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "museum-lab",
+      "start_ms": 289289,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "We're guests of Columbia University's Science Department.",
+        "cue_start_ms": 289289,
+        "near": [
+          {
+            "text": "No wandering. Proceed direct... Knock it off.",
+            "cue_start_ms": 281448
+          },
+          {
+            "text": "Remember, it is a privilege to be here.",
+            "cue_start_ms": 285452
+          },
+          {
+            "text": "So behave accordingly.",
+            "cue_start_ms": 292751
+          },
+          {
+            "text": "Let's not have a repeat of our trip to the planetarium.",
+            "cue_start_ms": 295128
+          }
+        ]
+      },
+      "text": "This 'Columbia University' lab is really Los Angeles' Natural History Museum, standing in for the lab where Peter gets bitten.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Spider-Man (2002 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390063683",
+          "quote": "In Los Angeles, filming locations included the Natural History Museum for the Columbia University laboratory where Peter is bitten",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "human-tarantula",
+      "start_ms": 841258,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "I gotta crash. Everything's fine.",
+        "cue_start_ms": 841258,
+        "near": [
+          {
+            "text": "You won't have a bite? - Had a bite.",
+            "cue_start_ms": 835335
+          },
+          {
+            "text": "Did you get some pictures, Peter?",
+            "cue_start_ms": 838005
+          },
+          {
+            "text": "What's that all about?",
+            "cue_start_ms": 845512
+          },
+          {
+            "text": "In this recombination lab...",
+            "cue_start_ms": 868368
+          }
+        ]
+      },
+      "text": "It could have been a horror film: producers Golan and Globus once mistook Spider-Man for a werewolf-like character, and one script turned Peter into a human tarantula.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Spider-Man (2002 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390063683",
+          "quote": "Golan and Globus were not familiar with Spider-Man and mistook him for a werewolf-like character.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Spider-Man (2002 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390063683",
+          "quote": "Stevens' script depicted Peter Parker as a photographer who is subjected to a mad scientist's experiment, which transforms him into a human tarantula.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tray-catch",
+      "start_ms": 1331456,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Wow! Great reflexes!",
+        "cue_start_ms": 1331456,
+        "near": [
+          {
+            "text": "What about it? - Stolen, sir.",
+            "cue_start_ms": 1304513
+          },
+          {
+            "text": "Thanks. - No problem.",
+            "cue_start_ms": 1335085
+          },
+          {
+            "text": "Hey, you have blue eyes. I didn't notice without your glasses.",
+            "cue_start_ms": 1338338
+          },
+          {
+            "text": "You just get contacts?",
+            "cue_start_ms": 1343010
+          }
+        ]
+      },
+      "text": "That catch is real, with no visual effects: Maguire's hand was glued to the tray, and it took 156 takes and 16 hours to get.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Spider-Man (2002 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390063683",
+          "quote": "The shot in which Peter catches Mary Jane's food tray was achieved without visual effects and with Maguire's hand glued to the tray. The shot took 156 takes and 16 hours to accomplish.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fur-webs",
+      "start_ms": 1990000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What's going on in there?",
+        "cue_start_ms": 2011303,
+        "near": [
+          {
+            "text": "I'm exercising. I'm not dressed, Aunt May.",
+            "cue_start_ms": 2013555
+          }
+        ]
+      },
+      "text": "The webs are built from computer fur: hair-like ribbons that a RenderMan shader folds into tubes. Each web was rendered in 10 separate passes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World: Nitty Gritty Spider (June 2002)",
+          "url": "https://www.cgw.com/Publications/CGW/2002/Volume-25-Issue-6-June-2002-/Nitty-Gritty-Spider.aspx",
+          "quote": "To create the translucent strands of the web, senior effects animator Theo Vandernoot and his team used CG fur-little pieces of hair with four points or vertices in them strung end to end.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Computer Graphics World: Nitty Gritty Spider (June 2002)",
+          "url": "https://www.cgw.com/Publications/CGW/2002/Volume-25-Issue-6-June-2002-/Nitty-Gritty-Spider.aspx",
+          "quote": "But for the web, they needed a tube, like rigatoni. \"To create rigatoni, we used a shader in RenderMan to fold the ribbon,\" he says.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Computer Graphics World: Nitty Gritty Spider (June 2002)",
+          "url": "https://www.cgw.com/Publications/CGW/2002/Volume-25-Issue-6-June-2002-/Nitty-Gritty-Spider.aspx",
+          "quote": "the team wrote a system that rendered the web in 10 passes to separate such elements as specular lights and shadows.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "savage-the-spider",
+      "start_ms": 2320821,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "What's your name, kid? - The Human Spider.",
+        "cue_start_ms": 2320821,
+        "near": [
+          {
+            "text": "Will the next victim please enter the arena at this time?",
+            "cue_start_ms": 2305722
+          },
+          {
+            "text": "If he can withstand just three minutes in the cage with Bone Saw McGraw...",
+            "cue_start_ms": 2310602
+          },
+          {
+            "text": "That's it? That's the best you got?",
+            "cue_start_ms": 2324408
+          },
+          {
+            "text": "Yeah. - Oh, that sucks.",
+            "cue_start_ms": 2326952
+          }
+        ]
+      },
+      "text": "Fitting: Randy Savage's very first wrestling character was called The Spider, and was similar to Spider-Man.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Randy Savage",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388993249",
+          "quote": "His first wrestling character, The Spider, was similar to Spider-Man.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Randy Savage",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388993249",
+          "quote": "Savage first broke into the wrestling business in 1973 during the fall and winter of the baseball off-season.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-helicopter",
+      "start_ms": 2790000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Get a unit to the rear!",
+        "cue_start_ms": 2832874,
+        "near": [
+          {
+            "text": "I got the back!",
+            "cue_start_ms": 2837838
+          }
+        ]
+      },
+      "text": "John Dykstra's team built this New York digitally: even before 9/11, no one could fly a helicopter down its streets, so the virtual city had to be indistinguishable from the real one.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World: Nitty Gritty Spider (June 2002)",
+          "url": "https://www.cgw.com/Publications/CGW/2002/Volume-25-Issue-6-June-2002-/Nitty-Gritty-Spider.aspx",
+          "quote": "\"We had to help the viewers cross the line between reality and fantasy in a way that doesn't jar them out of the story,\" says visual effects designer John Dykstra.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Computer Graphics World: Nitty Gritty Spider (June 2002)",
+          "url": "https://www.cgw.com/Publications/CGW/2002/Volume-25-Issue-6-June-2002-/Nitty-Gritty-Spider.aspx",
+          "quote": "\"Even before 9/11, we couldn't fly a helicopter down the streets of New York,\" says Dykstra. \"So, we needed to build a world for Spider-Man and his camera. Our version of New York City had to be indistinguishable from the real city.\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "forty-five-minutes",
+      "start_ms": 3291875,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "I think he's human, a man. Could be a woman.",
+        "cue_start_ms": 3291875,
+        "near": [
+          {
+            "text": "He's not a man. My brother saw him build a nest in Lincoln Center.",
+            "cue_start_ms": 3287955
+          },
+          {
+            "text": "Bobby. Get a load of this!",
+            "cue_start_ms": 3299174
+          },
+          {
+            "text": "He throws up his hands, ropes come out, and he climbs up them.",
+            "cue_start_ms": 3305097
+          },
+          {
+            "text": "I see the web, his signature, and I know Spider-Man was here.",
+            "cue_start_ms": 3309643
+          }
+        ]
+      },
+      "text": "Koepp's big pitch was to take a really long time getting Peter into costume: no outfit for 45 minutes, so the origin story could breathe.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Variety: 'Spider-Man' oral history at 20 (2022)",
+          "url": "https://variety.com/2022/film/features/spider-man-2002-oral-history-sam-raimi-sony-pictures-1235240553/",
+          "quote": "Koepp: My big pitch was it should take a really long time for Peter Parker to become Spider-Man. He’s not going to have the outfit on for 45 minutes, and that’s OK.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hand-sculpted",
+      "start_ms": 3655000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's go! Move it!",
+        "cue_start_ms": 3653612,
+        "near": [
+          {
+            "text": "Hello.",
+            "cue_start_ms": 3650442
+          },
+          {
+            "text": "Watch the street!",
+            "cue_start_ms": 3657073
+          }
+        ]
+      },
+      "text": "The digital hero was hand-sculpted by animator Koji Morihiro after six months studying video of the stunt work, then given 50 percent more range of motion.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World: Nitty Gritty Spider (June 2002)",
+          "url": "https://www.cgw.com/Publications/CGW/2002/Volume-25-Issue-6-June-2002-/Nitty-Gritty-Spider.aspx",
+          "quote": "\"It's pretty unforgiving, so we had Koji Morihiro, CG character animator, hand-sculpt how he should look.\"",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Computer Graphics World: Nitty Gritty Spider (June 2002)",
+          "url": "https://www.cgw.com/Publications/CGW/2002/Volume-25-Issue-6-June-2002-/Nitty-Gritty-Spider.aspx",
+          "quote": "Morihiro spent six months studying videotapes of Maguires' stunt double, Chris Daniels, going through various motions, and lined up body curvatures and musculature to match.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Computer Graphics World: Nitty Gritty Spider (June 2002)",
+          "url": "https://www.cgw.com/Publications/CGW/2002/Volume-25-Issue-6-June-2002-/Nitty-Gritty-Spider.aspx",
+          "quote": "\"And then we accounted for him having 50 percent more range of motion than that and took our best guess while still trying to keep within the laws of physics,\" Stokdyk says.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dick-clark-balcony",
+      "start_ms": 4043335,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Harry! Help me! Harry!",
+        "cue_start_ms": 4043335,
+        "near": [
+          {
+            "text": "Code three!",
+            "cue_start_ms": 4017768
+          },
+          {
+            "text": "Oh, my God! Harry! - M.J.!",
+            "cue_start_ms": 4035202
+          },
+          {
+            "text": "Out, am I?",
+            "cue_start_ms": 4052761
+          },
+          {
+            "text": "Mary Jane! - Harry!",
+            "cue_start_ms": 4059059
+          }
+        ]
+      },
+      "text": "Mary Jane is on the same Times Square balcony Dick Clark used for his New Year's Eve broadcast. Its collapse used a rigged replica on Sony's Stage 27.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "American Cinematographer (ASC): Spider's Stratagem: Spider-Man",
+          "url": "https://theasc.com/articles/spiders-stratagem-spider-man",
+          "quote": "Mary Jane Watson (Kirsten Dunst), the object of Parker’s secret crush, is standing on the same balcony where Dick Clark does his famous New Year’s Eve telecast.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "American Cinematographer (ASC): Spider's Stratagem: Spider-Man",
+          "url": "https://theasc.com/articles/spiders-stratagem-spider-man",
+          "quote": "Additional elements of the sequence were shot on Sony’s Stage 27, where a replica of the Times Square balcony was constructed and rigged to collapse.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goblin-comics",
+      "start_ms": 4472848,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "It is not. I resent that.",
+        "cue_start_ms": 4482316,
+        "near": [
+          {
+            "text": "Copyright \"Green Goblin.\" I want a quarter every time it's said.",
+            "cue_start_ms": 4472848
+          },
+          {
+            "text": "These weirdos all got to have a name. - Mr. Jameson...",
+            "cue_start_ms": 4466800
+          },
+          {
+            "text": "Hoffman! - Yeah?",
+            "cue_start_ms": 4469970
+          },
+          {
+            "text": "How about \"Green Meanie\"?",
+            "cue_start_ms": 4476810
+          }
+        ]
+      },
+      "text": "In the comics the Goblin debuted in The Amazing Spider-Man #14 (1964) with no known identity. Readers only learned he was Norman Osborn in #39 (1966).",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Norman Osborn (2002 film series character)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390144500",
+          "quote": "He first appeared in The Amazing Spider-Man #14 (1964) as a character without a human identity like other Spider-Man villains. However, the comic suggested his identity would be revealed in the future, and at the end of The Amazing Spider-Man #39 (1966), the Goblin revealed himself as Norman Osborn.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kiss-drowning",
+      "start_ms": 4862029,
+      "duration_ms": 11400,
+      "anchor": {
+        "text": "Do I get to say thank you this time?",
+        "cue_start_ms": 4862029,
+        "near": [
+          {
+            "text": "You are amazing.",
+            "cue_start_ms": 4850893
+          },
+          {
+            "text": "Some people don't think so.",
+            "cue_start_ms": 4854480
+          },
+          {
+            "text": "But you are. - Nice to have a fan.",
+            "cue_start_ms": 4858275
+          }
+        ]
+      },
+      "text": "Romantic on screen, rough to shoot: Maguire hung upside down in a harness that cut into his shoulders while rain ran into his nose, so he could only breathe through his mouth.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Rotten Tomatoes: Most Memorable Moments, The Upside-Down Kiss (2019)",
+          "url": "https://editorial.rottentomatoes.com/article/most-memorable-movie-moments-spider-man-upside-down-kiss",
+          "quote": "he was slightly drowning because he couldn’t wipe his nose and the water was falling down into his upside-down nose, into his nostrils. So he was kinda drowning, and the only way he could breathe was through his mouth.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Rotten Tomatoes: Most Memorable Moments, The Upside-Down Kiss (2019)",
+          "url": "https://editorial.rottentomatoes.com/article/most-memorable-movie-moments-spider-man-upside-down-kiss",
+          "quote": "Also what was difficult for him was that he was in a harness that was cutting into his shoulders",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "theater-monster",
+      "start_ms": 5320237,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Something has come to my attention.",
+        "cue_start_ms": 5320237,
+        "near": [
+          {
+            "text": "Bike messenger.",
+            "cue_start_ms": 5306390
+          },
+          {
+            "text": "Knocked me down.",
+            "cue_start_ms": 5308308
+          },
+          {
+            "text": "Are you all right?",
+            "cue_start_ms": 5323824
+          },
+          {
+            "text": "I'm fine, just fine. Thank you, Mrs. Parker. Everyone.",
+            "cue_start_ms": 5325284
+          }
+        ]
+      },
+      "text": "Dafoe came from a theater tradition, and saw the chance to play a monster grounded in a psychological portrait of a tortured man.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Variety: 'Spider-Man' oral history at 20 (2022)",
+          "url": "https://variety.com/2022/film/features/spider-man-2002-oral-history-sam-raimi-sony-pictures-1235240553/",
+          "quote": "I did come from a theater tradition that appreciated a different kind of performance style than naturalism. And I saw the opportunities in having this kind of monster character, and then have it grounded with a certain psychological portrait of this tortured guy.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "elfman-romance",
+      "start_ms": 5643185,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "I said, \"The great thing about M.J...",
+        "cue_start_ms": 5643185,
+        "near": [
+          {
+            "text": "He asked me what I thought about you.",
+            "cue_start_ms": 5630798
+          },
+          {
+            "text": "And what did you say?",
+            "cue_start_ms": 5636011
+          },
+          {
+            "text": "I said, \"Spider-Man.\"",
+            "cue_start_ms": 5638764
+          },
+          {
+            "text": "...when you look in her eyes...",
+            "cue_start_ms": 5650734
+          }
+        ]
+      },
+      "text": "Raimi says Danny Elfman's score has a heart and a soul, which the film needed because it's really a romance. Elfman won a Saturn Award for it.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "The Star: What Sam Raimi told us 20 years ago about making 'Spider-Man' (2002/2022)",
+          "url": "https://www.thestar.com.my/lifestyle/entertainment/2022/05/03/from-the-archives-what-sam-raimi-told-us-20-years-ago-about-making-039spider-man039",
+          "quote": "It's got a heart, a heart and a soul, which is just what we needed for Peter Parker and Mary Jane because really, the movie is a romance,\" he says.",
+          "retrieved": "2026-12-08"
+        },
+        {
+          "name": "Wikipedia: Spider-Man (2002 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390063683",
+          "quote": "Raimi, Maguire, Dunst and Elfman were all nominated for Saturn Awards, with Elfman winning for his musical score.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bridge-sparks",
+      "start_ms": 6122539,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Save us!",
+        "cue_start_ms": 6122539,
+        "near": [
+          {
+            "text": "...or suffer the little children.",
+            "cue_start_ms": 6112070
+          },
+          {
+            "text": "Spider-Man! - Save us!",
+            "cue_start_ms": 6119536
+          },
+          {
+            "text": "Make your choice, Spider-Man...",
+            "cue_start_ms": 6125125
+          },
+          {
+            "text": "...and see how a hero is rewarded.",
+            "cue_start_ms": 6127920
+          }
+        ]
+      },
+      "text": "For the Goblin's CG fly-by, the crew set off a real spark and flame on the bridge set so Mary Jane had something to react to.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer (ASC): Spider's Stratagem: Spider-Man",
+          "url": "https://theasc.com/articles/spiders-stratagem-spider-man",
+          "quote": "The Queensboro Bridge sequence features a CG shot of the Green Goblin making a fly-by, and I made sure to have a spark effect hit so that as he flies by and hits the bridge, we set off a big spark and flame. Mary Jane is perched on top of the bridge as he swoops by, and the practical effect gives her something to react to.",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goblin-dies-comics",
+      "start_ms": 6576076,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "Don't tell Harry.",
+        "cue_start_ms": 6576076,
+        "near": [
+          {
+            "text": "His name was Ben Parker.",
+            "cue_start_ms": 6547464
+          },
+          {
+            "text": "Godspeed, Spider-Man.",
+            "cue_start_ms": 6551844
+          }
+        ]
+      },
+      "text": "The comics' Goblin met his end too, in the second part of 'The Night Gwen Stacy Died' (1973).",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Norman Osborn (2002 film series character)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390144500",
+          "quote": "The Goblin became one of Spider-Man's most popular enemies during the 1960s and eventually died in the second part of \"The Night Gwen Stacy Died\" storyline (1973).",
+          "retrieved": "2026-12-08"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "seven-month-swing",
+      "start_ms": 6935000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm Spider-Man.",
+        "cue_start_ms": 6919544,
+        "near": [
+          {
+            "text": "Who am I?",
+            "cue_start_ms": 6917250
+          }
+        ]
+      },
+      "text": "This closing swing past the flag took 7 months to lock down, and Dykstra admits that at the start they didn't know whether the last shot would work.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World: Nitty Gritty Spider (June 2002)",
+          "url": "https://www.cgw.com/Publications/CGW/2002/Volume-25-Issue-6-June-2002-/Nitty-Gritty-Spider.aspx",
+          "quote": "\"We had to help the viewers cross the line between reality and fantasy in a way that doesn't jar them out of the story,\" says visual effects designer John Dykstra.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network: Doing Whatever a Spider-Man Can (2002)",
+          "url": "https://www.awn.com/print/animationworld/doing-whatever-spider-man-can",
+          "quote": "Just to get an idea of the amount of time it took to nail the effects, the final web swing at the end of the film took 7 months to lock down the character and camera movements.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Computer Graphics World: Another Big Leap (July 2004)",
+          "url": "https://www.cgw.com/Publications/CGW/2004/Volume-27-Issue-7-July-2004-/Another-Big-Leap.aspx",
+          "quote": "Effects lead Dan Abrams worked on that final shot of Spider-Man swinging on a flag pole for the first film.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Computer Graphics World: Another Big Leap (July 2004)",
+          "url": "https://www.cgw.com/Publications/CGW/2004/Volume-27-Issue-7-July-2004-/Another-Big-Leap.aspx",
+          "quote": "When we began that film, we didn't know if the last shot would work or not.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

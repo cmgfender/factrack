@@ -1,0 +1,235 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Incredibles 2",
+  "ids": {
+    "imdb": "tt3606756"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 7080000,
+    "release": "The.Incredibles.2.2018.720p.WEB-DL.X264.AC3-EVO"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "rebuild"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-23",
+      "runtime_ms": 6943853,
+      "notes": {
+        "rebuild": 426001,
+        "eyes": 4455898,
+        "game": 106614,
+        "homework": 1775282,
+        "language": 2322863
+      },
+      "quiet": [
+        [
+          6452926,
+          6807349
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1956094757,
+        "release": "The.Incredibles.2.2018.720p.WEB-DL.X264.AC3-EVO.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "eyes",
+      "start_ms": 4455898,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "is get a screen in front of their eyes.",
+        "cue_start_ms": 4455898,
+        "near": [
+          {
+            "text": "Look, you won. You got the guy who...",
+            "cue_start_ms": 4449992
+          },
+          {
+            "text": "Wait. All Screenslaver needs to do",
+            "cue_start_ms": 4452127
+          },
+          {
+            "text": "But what if the screen doesn't look like a screen?",
+            "cue_start_ms": 4458000
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look at the eyes behind those masks. Pixar used physically modeled human eyes here for the first time, then exaggerated their size.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Incredibles 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391914956",
+          "quote": "The studio also used physically based human eye models for the characters for the first time, which made the eyes larger and more stylized than those of real humans.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "game",
+      "start_ms": 106614,
+      "duration_ms": 11500,
+      "anchor": {
+        "text": "As if things aren't weird enough,",
+        "cue_start_ms": 112654,
+        "near": [
+          {
+            "text": "I am always beneath you, but nothing is beneath me!",
+            "cue_start_ms": 107817
+          },
+          {
+            "text": "You two, stay here.",
+            "cue_start_ms": 116025
+          },
+          {
+            "text": "Wait. Should we be doing this?",
+            "cue_start_ms": 117592
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Fans of the 2005 video game have already fought this battle. Rise of the Underminer picked up at the very same moment and took the story in a different direction.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Incredibles 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391914956",
+          "quote": "Though the sequel was released thirteen-and-a-half years after the first, Bird did not want to use a narrative element like an ellipsis or to come up with new characters, and instead continued from where the first film left off.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Incredibles 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391914956",
+          "quote": "While the plot of the 2005 follow-up video game to The Incredibles, The Incredibles: Rise of the Underminer, begins at that same point of time, the film discards the game's continuity.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "homework",
+      "start_ms": 1775282,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "They want us to do it this way.",
+        "cue_start_ms": 1771413,
+        "near": [
+          {
+            "text": "That's not the way you're supposed to do it, Dad.",
+            "cue_start_ms": 1768110
+          },
+          {
+            "text": "- It's okay, Dad. - Math is math!",
+            "cue_start_ms": 1776285
+          },
+          {
+            "text": "She won't understand it any better than I do...",
+            "cue_start_ms": 1781623
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Dash got a new voice for the sequel. Huckleberry Milner took over from Spencer Fox, while his screen sister Violet kept hers, Sarah Vowell.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Incredibles 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391914956",
+          "quote": "Nelson and Sarah Vowell would also reprise their roles, and that Spencer Fox, the original voice of Dashiell \"Dash\" Parr, would be replaced by younger newcomer Huckleberry Milner.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "language",
+      "start_ms": 2322863,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "You have powers!",
+        "cue_start_ms": 2320863,
+        "near": [
+          {
+            "text": "and there's not a scratch on you!",
+            "cue_start_ms": 2325901
+          },
+          {
+            "text": "Did you go through the locked door?",
+            "cue_start_ms": 2327970
+          },
+          {
+            "text": "Who can multiply like rabbits",
+            "cue_start_ms": 2331974
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Keeping Jack-Jack a baby let Brad Bird give him a whole menu of powers. Bird compared it to a baby’s ability to pick up different languages.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Incredibles 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391914956",
+          "quote": "Though the sequel was released thirteen-and-a-half years after the first, Bird did not want to use a narrative element like an ellipsis or to come up with new characters, and instead continued from where the first film left off.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Incredibles 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391914956",
+          "quote": "This allowed him to keep characters with the same superpowers and not have to develop new ones, nor did he need to figure out how to deal with Violet and Dash being adults. This also allowed him to keep Jack-Jack as an infant with an array of powers, which Bird likened to how infants are able to understand numerous languages.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "rebuild",
+      "start_ms": 426001,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Violet! Who's watching Jack-Jack?",
+        "cue_start_ms": 426001,
+        "near": [
+          {
+            "text": "- Heads up, Dad! - Dash!",
+            "cue_start_ms": 421931
+          },
+          {
+            "text": "Dash is watching him!",
+            "cue_start_ms": 428770
+          },
+          {
+            "text": "Violet, here, you take him!",
+            "cue_start_ms": 430272
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Parrs may look familiar, but Pixar had to build every character from scratch. The studio had retired the computer systems it used on the first film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Incredibles 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391914956",
+          "quote": "Because Pixar no longer used the same systems from the first film, all the characters had to be created from scratch on the computer again. The studio also used physically based human eye models for the characters for the first time, which made the eyes larger and more stylized than those of real humans.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

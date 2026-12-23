@@ -1,0 +1,93 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: You Only Move Twice",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 8,
+    "episode": 2
+  },
+  "reference": {
+    "runtime_ms": 1365663,
+    "release": "The.Simpsons.S08E02.INTERNAL.DVDRip.XviD-TOPAZ"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "smithers",
+      "start_ms": 67867,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Mr. Smithers, may we offer you a ride to work?",
+        "cue_start_ms": 67867,
+        "near": [
+          {
+            "text": "[Chuckles] No, thank you.",
+            "cue_start_ms": 70470
+          },
+          {
+            "text": "We're from Globex Corporation.",
+            "cue_start_ms": 74641
+          }
+        ]
+      },
+      "text": "Recognize the tune Smithers is humming? It’s “Hooray for Hollywood,” with Monty Burns getting top billing.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "At the beginning of the episode, Waylon Smithers hums \"I work for Monty Burns, M-M-M-M-M-M-Monty Burns\" to the tune of \"Hooray for Hollywood\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hammocks",
+      "start_ms": 875374,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Homer, there's four places. There's the Hammock Hut. That's on Third.",
+        "cue_start_ms": 875374,
+        "near": [
+          {
+            "text": "Hammocks? My goodness, what an idea.",
+            "cue_start_ms": 870236
+          },
+          {
+            "text": "Why didn't I think of that? Hammocks!",
+            "cue_start_ms": 873138
+          },
+          {
+            "text": "- Uh-huh. - There's Hammocks-R-Us. That's on Third too.",
+            "cue_start_ms": 878143
+          },
+          {
+            "text": "- You got Put-Your-Butt-There. - Mm-hmm.",
+            "cue_start_ms": 881146
+          }
+        ]
+      },
+      "text": "The hammock district belongs to Albert Brooks. That whole sales pitch came from him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "Entire sections of Scorpio's dialogue such as his hammock speech are Brooks's lines, not the writers'.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

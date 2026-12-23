@@ -1,0 +1,79 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Fast and the Furious",
+  "ids": {
+    "imdb": "tt0232500"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 6360000,
+    "release": "The.Fast.And.The.Furious.2001.BluRay.720p.x264.DTS-WiKi.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "corman",
+      "start_ms": 60200,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "Just packed up a real money load, and it's coming your way.",
+        "cue_start_ms": 60200,
+        "near": [
+          {
+            "text": "Look for \"Rodgers\" on the truck's side. Don't forget my share of the deal.",
+            "cue_start_ms": 63537
+          }
+        ]
+      },
+      "text": "The title came from a 1954 Roger Corman film. The price of borrowing it was a trade in stock footage.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fast and the Furious (2001 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387835890",
+          "quote": "Moritz had difficulty choosing between the titles Racer X (after the article), Redline, Race Wars and Street Wars, but was ultimately inspired by a documentary on American International Pictures, which included the 1954 film The Fast and the Furious. Moritz was traded use of some stock footage to its director, Roger Corman, in exchange for a license to use the title.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lessons",
+      "start_ms": 4263885,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "You got it.",
+        "cue_start_ms": 4257885,
+        "near": [
+          {
+            "text": "You want an adrenaline rush, it'll be two large.",
+            "cue_start_ms": 4249043
+          },
+          {
+            "text": "Right here. Right now. What's it gonna be?",
+            "cue_start_ms": 4252213
+          }
+        ]
+      },
+      "text": "Neither Michelle Rodriguez nor Jordana Brewster had a driver’s license when filming began. They took driving lessons during the shoot.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fast and the Furious (2001 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387835890",
+          "quote": "Before filming, both Jordana Brewster and Michelle Rodriguez did not have driver's licenses, so they took driving lessons during production.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

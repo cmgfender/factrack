@@ -1,0 +1,856 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Martian",
+  "ids": {
+    "imdb": "tt3659388"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "theatrical",
+    "runtime_ms": 8640000,
+    "release": "The.Martian.2015.HDRip.KORSUB.x264-FGT"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "cover",
+      "start_ms": 63272,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "All right, team, stay in sight of each other.",
+        "cue_start_ms": 129272,
+        "near": [
+          {
+            "text": "Let's make NASA proud today.",
+            "cue_start_ms": 131524
+          },
+          {
+            "text": "How's it looking over there, Watney?",
+            "cue_start_ms": 133984
+          }
+        ]
+      },
+      "text": "Part of this script has been to space. The cover page flew aboard Orion on its first test flight and splashed down in the Pacific.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Martian (Weir novel) - Wikipedia",
+          "url": "http://lumiere.obs.coe.int/web/film_info/?id=63472",
+          "quote": "On December 5, 2014, the Orion spacecraft took the cover page of The Martian script on the first test flight of the uncrewed Exploration Flight Test 1 (EFT-1). The script was launched atop a Delta IV Heavy on the flight lasting 4 hours and 24 minutes, landing at its target in the Pacific Ocean.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "commander",
+      "start_ms": 449478,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "My friend just died. I don't want my commander to die, too.",
+        "cue_start_ms": 449478,
+        "near": [
+          {
+            "text": "Commander, I know you don't wanna hear this, but... Mark is dead.",
+            "cue_start_ms": 440076
+          },
+          {
+            "text": "Hey, what the hell is wrong with you, man?",
+            "cue_start_ms": 446917
+          },
+          {
+            "text": "- Stability warning. - We're tipping!",
+            "cue_start_ms": 451964
+          },
+          {
+            "text": "Commander, you need to get back to the ship, now!",
+            "cue_start_ms": 454500
+          }
+        ]
+      },
+      "text": "Jessica Chastain modelled Lewis on astronaut Tracy Caldwell Dyson. She thought about how Tracy would carry the guilt while looking after everyone else.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Martian (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+          "quote": "She was inspired by astronaut Tracy Caldwell Dyson, saying, \"She's very matter of fact, very straightforward. My character is dealing with the guilt of leaving a crew member behind, but she's still responsible for the lives of five other crew mates.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: The Martian (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+          "quote": "I tried to play her as Tracy would have been in those moments.\" Damon prepared for the role by a different method: \"For me, the rehearsal process was sitting with Ridley and going kind of line-by-line and moment-by-moment through the script and playing out a plan of attack for what we wanted each scene to accomplish.\"",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "village",
+      "start_ms": 801716,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "Hello, this is Mark Watney, astronaut.",
+        "cue_start_ms": 956716,
+        "near": [
+          {
+            "text": "I'm entering this log for the record...",
+            "cue_start_ms": 961513
+          },
+          {
+            "text": "in case I don't make it.",
+            "cue_start_ms": 964741
+          }
+        ]
+      },
+      "text": "Inside the Hab we’re in Hungarian wine country. Korda Studios is in the village of Etyek, west of Budapest.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Martian (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+          "quote": "Korda Studios, a location 26 kilometres (16 mi) west of Budapest, Hungary, in the wine-making village of Etyek, was chosen for filming interior scenes of The Martian. It had one of the largest sound stages in the world.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "botanist",
+      "start_ms": 1288009,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "I'm a botanist.",
+        "cue_start_ms": 1288009,
+        "near": [
+          {
+            "text": "three years' worth of food here.",
+            "cue_start_ms": 1278492
+          },
+          {
+            "text": "On a planet where nothing grows.",
+            "cue_start_ms": 1281019
+          },
+          {
+            "text": "Mars will come to fear my botany powers.",
+            "cue_start_ms": 1292890
+          }
+        ]
+      },
+      "text": "There’s now a real plant named after this botanist. Solanum watneyi is an Australian bush tomato from the same genus as the potato.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Martian (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+          "quote": "Solanum watneyi, a species of bush tomato from Australia, has been named after the character of Mark Watney, to honor the fictional heroic botanist portrayal. It is a member of the same genus as the potato, Solanum.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "field",
+      "start_ms": 1731723,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Hey, there.",
+        "cue_start_ms": 1731723,
+        "near": [
+          {
+            "text": "The nation was blessed to have Mark serving in our space program.",
+            "cue_start_ms": 1743368
+          },
+          {
+            "text": "While his loss will be deeply felt,",
+            "cue_start_ms": 1747080
+          }
+        ]
+      },
+      "text": "A neighboring soundstage doubled as a farm. Staggered planting gave the crew real potato plants at different stages of growth whenever they needed them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Martian (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+          "quote": "Actual potatoes were grown in a sound stage next to the one used for filming. They were planted at different times so that different stages of growth could be shown in film scenes.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wheels",
+      "start_ms": 2160018,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "So...",
+        "cue_start_ms": 2160018,
+        "near": [
+          {
+            "text": "So I gotta live for 50 days",
+            "cue_start_ms": 2152478
+          },
+          {
+            "text": "inside a Rover with marginal life support the size of a small van.",
+            "cue_start_ms": 2155298
+          },
+          {
+            "text": "in the face of overwhelming odds, I'm left with only one option.",
+            "cue_start_ms": 2161504
+          },
+          {
+            "text": "I'm gonna have to science the shit out of this.",
+            "cue_start_ms": 2165942
+          }
+        ]
+      },
+      "text": "The film’s rover stayed in Jordan. The production gave it to the country as a thank-you and it went on display in the Royal Automobile Museum.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Martian (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+          "quote": "A special Mars rover model was built for the filming; the film cast and team presented the rover model to Jordan in return for the hospitality they had received. The rover is now exhibited in Jordan's Royal Automobile Museum.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "desk",
+      "start_ms": 2460755,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- We need to tell the crew. - Mitch, we've discussed this.",
+        "cue_start_ms": 2460755,
+        "near": [
+          {
+            "text": "- \"The overtime alone will be a nightmare.\" - The overtime alone will be a nightmare.",
+            "cue_start_ms": 2452918
+          },
+          {
+            "text": "Get started. I'll find you the money.",
+            "cue_start_ms": 2456975
+          },
+          {
+            "text": "No, you discussed this. I'm the one who decides what's best for the crew.",
+            "cue_start_ms": 2463716
+          },
+          {
+            "text": "They deserve to know.",
+            "cue_start_ms": 2469931
+          }
+        ]
+      },
+      "text": "Production designer Arthur Max spent eight hours touring Johnson Space Center. His Mission Control took the real thing several years into the future.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Martian (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+          "quote": "Green arranged an eight-hour tour of the Johnson Space Center in Houston for production designer Arthur Max, who met with specialists and took hundreds of photos.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: The Martian (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+          "quote": "The production designer created a futuristic, heavily modernized Mission Control as a studio set; Ars Technica described its depiction as \"the space agency that we all dream of\" and the opposite of the real Johnson Center's appearance as \"a run down college campus\".",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fourth",
+      "start_ms": 2762116,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Pathfinder.",
+        "cue_start_ms": 2762116,
+        "near": [
+          {
+            "text": "- Is this the replica? - This is her.",
+            "cue_start_ms": 2750846
+          },
+          {
+            "text": "Okay. Let's see it.",
+            "cue_start_ms": 2752298
+          }
+        ]
+      },
+      "text": "Pathfinder really did arrive on Mars on the Fourth of July, 1997. The lander was renamed the Carl Sagan Memorial Station.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Mars Pathfinder - Wikipedia",
+          "url": "https://www.bbfc.co.uk/release/the-martian-q29sbgvjdglvbjpwwc0zotkzmdq",
+          "quote": "Launched on December 4, 1996, by NASA aboard a Delta II booster a month after the Mars Global Surveyor, it landed on July 4, 1997, on Mars's Ares Vallis.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Mars Pathfinder - Wikipedia",
+          "url": "https://www.bbfc.co.uk/release/the-martian-q29sbgvjdglvbjpwwc0zotkzmdq",
+          "quote": "It consisted of a lander, renamed the Carl Sagan Memorial Station, and a lightweight, 10.6 kg (23 lb) wheeled robotic Mars rover named Sojourner, the first rover to operate outside the Earth–Moon system.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "receipts",
+      "start_ms": 3206564,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "\"We're working on rescue plans.",
+        "cue_start_ms": 3206564,
+        "near": [
+          {
+            "text": "\"The whole world is rooting for you.",
+            "cue_start_ms": 3199772
+          },
+          {
+            "text": "\"Amazing job getting Pathfinder.",
+            "cue_start_ms": 3203009
+          },
+          {
+            "text": "\"Meantime, we're putting together a supply mission",
+            "cue_start_ms": 3209041
+          },
+          {
+            "text": "\"to keep you fed...",
+            "cue_start_ms": 3212253
+          }
+        ]
+      },
+      "text": "A 12-year-old in Connecticut named the rover after Sojourner Truth. Valerie Ambroise’s essay won a contest that drew 3,500 entries.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Mars Pathfinder - Wikipedia",
+          "url": "https://www.bbfc.co.uk/release/the-martian-q29sbgvjdglvbjpwwc0zotkzmdq",
+          "quote": "The name Sojourner was chosen for the Mars Pathfinder rover when 12-year old Valerie Ambroise, of Bridgeport, Connecticut, won a year-long, worldwide competition in which students up to 18 years old were invited to select a heroine and submit an essay about her historical accomplishments.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Mars Pathfinder - Wikipedia",
+          "url": "https://www.bbfc.co.uk/release/the-martian-q29sbgvjdglvbjpwwc0zotkzmdq",
+          "quote": "Ambroise's winning essay, which suggested naming the rover for the 19th century women's rights activist Sojourner Truth, was selected from among 3,500 essays.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "score",
+      "start_ms": 3630897,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "I colonized Mars.",
+        "cue_start_ms": 3630897,
+        "near": [
+          {
+            "text": "They say that once you grow crops somewhere you've officially colonized it.",
+            "cue_start_ms": 3622120
+          },
+          {
+            "text": "So, technically...",
+            "cue_start_ms": 3627502
+          },
+          {
+            "text": "In your face, Neil Armstrong.",
+            "cue_start_ms": 3637296
+          },
+          {
+            "text": "In other news, there's been a request for me to pose for a photograph",
+            "cue_start_ms": 3639981
+          }
+        ]
+      },
+      "text": "Composer Harry Gregson-Williams considered treating Mars like a movie monster. He settled on long, unhurried notes to give the landscape room.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "‘The Martian’ Composer on Creating Matt Damon’s Theme, Ridley Scott’s ‘Prometheus’ Plans",
+          "url": "https://www.hollywoodreporter.com/news/martian-composer-creating-matt-damons-828847",
+          "quote": "Initially, we had thought that perhaps Mars would serve as kind of the monster, the bad guy — in the movie, there isn’t really a bad guy.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "‘The Martian’ Composer on Creating Matt Damon’s Theme, Ridley Scott’s ‘Prometheus’ Plans",
+          "url": "https://www.hollywoodreporter.com/news/martian-composer-creating-matt-damons-828847",
+          "quote": "Then, we thought that actually that approach might be counter to what we were really after, which was to illustrate that Mars actually had this austerity to it, this mystery, and in many occasions, being around Mars was very calming and spacious.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "‘The Martian’ Composer on Creating Matt Damon’s Theme, Ridley Scott’s ‘Prometheus’ Plans",
+          "url": "https://www.hollywoodreporter.com/news/martian-composer-creating-matt-damons-828847",
+          "quote": "There are plenty of long notes in the score, and it’s not in a hurry most of the time.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jokes",
+      "start_ms": 4111607,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "\"Sorry we left you behind on Mars.",
+        "cue_start_ms": 4111607,
+        "near": [
+          {
+            "text": "\"Apparently... NASA's letting us talk to you now.",
+            "cue_start_ms": 4098527
+          },
+          {
+            "text": "\"And I drew the short straw.",
+            "cue_start_ms": 4104425
+          },
+          {
+            "text": "\"But we just don't like you.",
+            "cue_start_ms": 4115637
+          },
+          {
+            "text": "\"Also, it's a lot roomier on the Hermes without you.",
+            "cue_start_ms": 4120325
+          }
+        ]
+      },
+      "text": "Scott kept bringing up The Right Stuff. He wanted the same way of dealing with mortal danger by cracking a joke or acting absurdly confident.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Why NASA Helped Ridley Scott Create ‘The Martian’ Film",
+          "url": "http://www.popsci.com/why-nasa-helped-ridley-scott-create-martian-film-and-what-means-future-sci-fi-space-movies",
+          "quote": "Ridley Scott, to his endless credit, name checked The Right Stuff, one of the better realistic space movies of all time, several times.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Why NASA Helped Ridley Scott Create ‘The Martian’ Film",
+          "url": "http://www.popsci.com/why-nasa-helped-ridley-scott-create-martian-film-and-what-means-future-sci-fi-space-movies",
+          "quote": "He was especially interested, he said, in how The Right Stuff explored pilots’ and astronauts’ fear and closeness to death, and how they dealt with both, often through humor or extreme, almost fake seeming confidence.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Why NASA Helped Ridley Scott Create ‘The Martian’ Film",
+          "url": "http://www.popsci.com/why-nasa-helped-ridley-scott-create-martian-film-and-what-means-future-sci-fi-space-movies",
+          "quote": "He wanted to explore something similar with this film.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "weight",
+      "start_ms": 4529008,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "I'm gonna dip this potato in some crushed Vicodin.",
+        "cue_start_ms": 4529008,
+        "near": [
+          {
+            "text": "\"stretch the rations four more days...\"",
+            "cue_start_ms": 4519208
+          },
+          {
+            "text": "is a real dick-punch.",
+            "cue_start_ms": 4523337
+          },
+          {
+            "text": "And there's nobody who can stop me.",
+            "cue_start_ms": 4533348
+          }
+        ]
+      },
+      "text": "Damon wanted to slim down, film the last act first and put the weight back on over Christmas. Shooting all the desert exteriors together made it impossible.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Interview: Matt Damon, First Farmer on Mars",
+          "url": "http://www.airspacemag.com/daily-planet/matt-damon-first-farmer-mars-180956410/",
+          "quote": "I asked Ridley if we could shoot the third act first, so I could lose the weight, and then, over Christmas break, try to put some weight back on and shoot the beginning of the movie. That was the plan. But then when we scheduled it out, because we had to go to Jordan and shoot our exteriors all at the same time, we realized that wouldn’t work. So we shot it all out-of-order.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "council",
+      "start_ms": 4986994,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "The Council of Elrond. It's from Lord of the Rings.",
+        "cue_start_ms": 4986994,
+        "near": [
+          {
+            "text": "Because it's a secret meeting.",
+            "cue_start_ms": 4982131
+          },
+          {
+            "text": "How do you know that? Why does \"Elrond\" mean \"secret meeting\"?",
+            "cue_start_ms": 4984217
+          },
+          {
+            "text": "It's the meeting where they decide to destroy the One Ring.",
+            "cue_start_ms": 4989946
+          },
+          {
+            "text": "If we're gonna call something \"Project Elrond\"",
+            "cue_start_ms": 4993051
+          }
+        ]
+      },
+      "text": "One person in this room actually attended the Council of Elrond. Sean Bean played Boromir, who warned against walking into Mordor.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Mordor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391435976",
+          "quote": "In the first film, Sean Bean, playing Boromir, the warrior from Gondor, declares to the Council of Elrond that \"one does not simply walk into Mordor\".",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "The Martian Set Visit Featuring 30 Things to Know",
+          "url": "https://collider.com/the-martian-set-visit-30-things-to-know/",
+          "quote": "Additionally, Jeff Daniels is the head of NASA, Chiwetel Ejiofor is the head of the Mars exploration, and Sean Bean’s character is the head of flight.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "override",
+      "start_ms": 5379659,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "- I plot the course and execute it. - Remote override.",
+        "cue_start_ms": 5379659,
+        "near": [
+          {
+            "text": "And for the rest of you guys I guarantee they will never send you back up here again.",
+            "cue_start_ms": 5370632
+          },
+          {
+            "text": "Good. So, if we go for it, how would it work?",
+            "cue_start_ms": 5374820
+          },
+          {
+            "text": "They could take over the Hermes from Mission Control.",
+            "cue_start_ms": 5382787
+          },
+          {
+            "text": "Can you disable it?",
+            "cue_start_ms": 5386466
+          }
+        ]
+      },
+      "text": "The technical detail that makes this vote stick comes straight from the book. The crew can lock out remote overrides and leave Earth to support their decision.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "The Martian (Weir novel) - Wikipedia",
+          "url": "http://lumiere.obs.coe.int/web/film_info/?id=63472",
+          "quote": "Once they begin the maneuver, having disabled the remote overrides, NASA has no choice but to support them.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wave",
+      "start_ms": 5736599,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "There's a starman waiting in the sky",
+        "cue_start_ms": 5731599,
+        "near": [
+          {
+            "text": "Did he get that?",
+            "cue_start_ms": 5706989
+          },
+          {
+            "text": "Look out your window, I can see his light",
+            "cue_start_ms": 5713278
+          },
+          {
+            "text": "He'd like to come and meet us",
+            "cue_start_ms": 5736404
+          }
+        ]
+      },
+      "text": "Watch for an astronaut waving in the supply ship. As Time pointed out, both craft have cameras and there’s nobody aboard the delivery to see him.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Martian Scientific Accuracy: What the Movie Gets Right",
+          "url": "https://time.com/4055413/martian-movie-review-science-accuracy-matt-damon/",
+          "quote": "Other errors are a bit more technical, as when an unmanned supply vehicle is docking with the Mars mother ship and an astronaut is sent outside in a spacesuit to wave it in like an airport worker on a tarmac.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "The Martian Scientific Accuracy: What the Movie Gets Right",
+          "url": "https://time.com/4055413/martian-movie-review-science-accuracy-matt-damon/",
+          "quote": "But there’s no one in the cargo ship to see him waving and video cameras on both the arriving ship and the mother ship would make it possible to control the entire operation from an indoor console.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "The Martian Scientific Accuracy: What the Movie Gets Right",
+          "url": "https://time.com/4055413/martian-movie-review-science-accuracy-matt-damon/",
+          "quote": "One rule of thumb in space travel: never take the risk of a spacewalk unless it’s absolutely necessary—and in this case it’s not.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "isolation",
+      "start_ms": 6037815,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Everywhere I go, I'm the first.",
+        "cue_start_ms": 6037815,
+        "near": [
+          {
+            "text": "It's a strange feeling.",
+            "cue_start_ms": 6042437
+          },
+          {
+            "text": "Step outside the Rover, first guy to be there.",
+            "cue_start_ms": 6044798
+          }
+        ]
+      },
+      "text": "Scott explained isolation to Damon in terms of scale. Shrink the man or his rover to a speck in the landscape and let the desert do the rest.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Interview: Matt Damon, First Farmer on Mars",
+          "url": "http://www.airspacemag.com/daily-planet/matt-damon-first-farmer-mars-180956410/",
+          "quote": "And Ridley said, “Look, it could be just as simple as looking at your small figure on this vast expanse of desert. Or you in the rover puttering along, this tiny vehicle on this giant, inhospitable planet. Shots like that serve as a reminder of the fix this guy is in, and ramp up that sense of dread.”",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thin",
+      "start_ms": 6485951,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My, my, at Waterloo Napoleon did surrender",
+        "cue_start_ms": 6479393,
+        "near": [
+          {
+            "text": "Let's do this.",
+            "cue_start_ms": 6472001
+          },
+          {
+            "text": "Oh, yeah",
+            "cue_start_ms": 6485951
+          },
+          {
+            "text": "Come on.",
+            "cue_start_ms": 6509149
+          }
+        ]
+      },
+      "text": "Damon had a less flattering estimate of his own chances. Sitting in that suit on set, he’d catch himself thinking he wouldn’t last 20 minutes on Mars.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "NASA and ‘The Martian’: It Was Written in the Stars - Newsweek",
+          "url": "http://www.newsweek.com/2015/10/02/why-nasa-faked-mars-landing-374214.html",
+          "quote": "At the end of my day on the Budapest set, I watched Damon's character shimmying into a space capsule. \"It's fun to play a character who's smarter than you,\" he says. \"He gets to the right answers quicker than I would. I can't tell you how many times I've sat in my surface suit on-set thinking, I wouldn't last 20 minutes on Mars.\"",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lift",
+      "start_ms": 6968096,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "three...",
+        "cue_start_ms": 6968096,
+        "near": [
+          {
+            "text": "seven... Mooring clamps released.",
+            "cue_start_ms": 6959894
+          },
+          {
+            "text": "- About five seconds, Watney. Hang on. - I'll see you in a few, Commander.",
+            "cue_start_ms": 6962789
+          }
+        ]
+      },
+      "text": "The countdown marks a real sticking point for NASA. When the film came out, Dave Lavery called taking off from Mars one of his team’s biggest challenges.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "How Accurate Is The Martian? 9 Things The Movie Got Right And Wrong | IFLScience",
+          "url": "https://www.iflscience.com/space/how-accurate-martian-9-things-movie-got-right-and-wrong",
+          "quote": "NASA readily admits this is one of the biggest obstacles to future Mars missions. They just simply don’t know the logistics of taking off from Mars, and all the unknowns that brings with it.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "How Accurate Is The Martian? 9 Things The Movie Got Right And Wrong | IFLScience",
+          "url": "https://www.iflscience.com/space/how-accurate-martian-9-things-movie-got-right-and-wrong",
+          "quote": "“Taking off from Mars is one of the biggest problems we’re working on right now,” said Lavery.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mailbox",
+      "start_ms": 7283747,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "You're a chemist. Can you make a bomb with what you have on board?",
+        "cue_start_ms": 7283747,
+        "near": [
+          {
+            "text": "I need you to come inside and make a bomb.",
+            "cue_start_ms": 7279376
+          },
+          {
+            "text": "Uh... again, Commander?",
+            "cue_start_ms": 7282101
+          },
+          {
+            "text": "But I feel obliged to mention that setting off an explosive device",
+            "cue_start_ms": 7290804
+          },
+          {
+            "text": "in a spacecraft is a terrible, terrible idea.",
+            "cue_start_ms": 7294167
+          }
+        ]
+      },
+      "text": "NASA engineers called Apollo 13’s improvised carbon dioxide filter adapter “the mailbox.” The crew built it with duct tape and covers from manuals.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Apollo 13 - Wikipedia",
+          "url": "http://www.mtv.com/news/2344611/the-martian-whitewashing-andy-weir/",
+          "quote": "Apollo 13 (April 11–17, 1970) was the seventh crewed mission in the Apollo space program and would have been the third Moon landing.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Apollo 13 - Wikipedia",
+          "url": "http://www.mtv.com/news/2344611/the-martian-whitewashing-andy-weir/",
+          "quote": "Engineers on the ground devised a way to bridge the gap, using plastic covers ripped from procedure manuals, duct tape, and other items available on the spacecraft.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Apollo 13 - Wikipedia",
+          "url": "http://www.mtv.com/news/2344611/the-martian-whitewashing-andy-weir/",
+          "quote": "NASA engineers referred to the improvised device as \"the mailbox\".",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Apollo 13 - Wikipedia",
+          "url": "http://www.mtv.com/news/2344611/the-martian-whitewashing-andy-weir/",
+          "quote": "The procedure for building the device was read to the crew by CAPCOM Joseph Kerwin over the course of an hour, and was built by Swigert and Haise; carbon dioxide levels began dropping immediately.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "beck",
+      "start_ms": 7762518,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "- I got him. - Way to go, Iron Man.",
+        "cue_start_ms": 7762518,
+        "near": [
+          {
+            "text": "Beck, pull us in.",
+            "cue_start_ms": 7768237
+          },
+          {
+            "text": "It's good to see you.",
+            "cue_start_ms": 7772607
+          }
+        ]
+      },
+      "text": "In the book it’s Beck who goes out on a tether to collect Watney. The film hands the catch to Lewis and lets Watney try his Iron Man idea.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "The Martian (Weir novel) - Wikipedia",
+          "url": "http://lumiere.obs.coe.int/web/film_info/?id=63472",
+          "quote": "Beck, the Hermes' EVA specialist, uses a Manned Maneuvering Unit on a tether to reach Watney and bring him back to Hermes.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "name": "Wikipedia: The Martian (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+          "quote": "Watney quickly improvises by piercing his pressure suit, and propels himself with the escaping air, reaches Lewis, and manages to hold on.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "exit",
+      "start_ms": 8210260,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "There you have it. Five years after the rescue of astronaut Mark Watney",
+        "cue_start_ms": 8114260,
+        "near": [
+          {
+            "text": "Wow. Good shot.",
+            "cue_start_ms": 8112702
+          },
+          {
+            "text": "an Ares 5 is on its way to Mars.",
+            "cue_start_ms": 8118241
+          }
+        ]
+      },
+      "text": "The songs get the last word on Watney’s predicament. “Don’t Leave Me This Way” and “I Will Survive” tell the story in song titles.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Martian (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389134609",
+          "quote": "The exit music, which includes \"Don't Leave Me This Way\" and \"I Will Survive,\" is a commentary on Watney's situation on Mars.",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

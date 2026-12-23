@@ -1,0 +1,101 @@
+{
+  "format": "factrack/0.2",
+  "title": "Seinfeld: The Marine Biologist",
+  "ids": {
+    "imdb": "tt0098904"
+  },
+  "episode": {
+    "season": 5,
+    "episode": 14
+  },
+  "reference": {
+    "runtime_ms": 1357752,
+    "release": "Seinfeld.S05E14.The.Marine.Biologist.DVDRip.XviD-SAPHiRE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "favorite",
+      "start_ms": 50550,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Golden Boy's always the first shirt I wear out of the laundry. Here.",
+        "cue_start_ms": 50550,
+        "near": [
+          {
+            "text": "I call him Golden Boy.",
+            "cue_start_ms": 44978
+          },
+          {
+            "text": "Yeah. I'm on the phone here.",
+            "cue_start_ms": 48848
+          },
+          {
+            "text": "Touch Golden Boy.",
+            "cue_start_ms": 53853
+          },
+          {
+            "text": "No, thanks. Yeah. Yeah, I'll hold.",
+            "cue_start_ms": 56356
+          }
+        ]
+      },
+      "text": "For Jerry Seinfeld, the episode with Golden Boy ranks among the show’s best.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Seinfeld: The Marine Biologist",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386040585",
+          "quote": "Jerry Seinfeld considers the episode one of his favorites. Jerry sentimentally shows off his beloved T-shirt dubbed \"Golden Boy\", nearly worn out from the laundry.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vacuum",
+      "start_ms": 824590,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "-What? What is it? -The sand. It's everywhere.",
+        "cue_start_ms": 824590,
+        "near": [
+          {
+            "text": "I transferred everything in there.",
+            "cue_start_ms": 818484
+          },
+          {
+            "text": "I threw out my old book. I'm lost now, Kramer.",
+            "cue_start_ms": 820352
+          },
+          {
+            "text": "Okay, I'll see you later.",
+            "cue_start_ms": 828928
+          },
+          {
+            "text": "-Oh, there you are. -There you are.",
+            "cue_start_ms": 831730
+          }
+        ]
+      },
+      "text": "Kramer’s sand problem once went so far that Newman caught him vacuuming sand that wasn’t there. That scene got cut.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Seinfeld: The Marine Biologist",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386040585",
+          "quote": "Sequences which were filmed but deleted prior to broadcast include George giving an in-depth account of his made-up visit to the Galapagos Islands and Newman finding a mentally unhinged Kramer vacuuming non-existent sand.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

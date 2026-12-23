@@ -1,0 +1,344 @@
+{
+  "format": "factrack/0.2",
+  "title": "Frankenstein",
+  "ids": {
+    "imdb": "tt1312221"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9000000,
+    "release": "Frankenstein.2025.1080p.NF.WEB-DL.DDP5.1.H.264-EniaHD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "parking-lot-arctic",
+      "start_ms": 64333,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Can we talk?",
+        "cue_start_ms": 64333,
+        "near": [
+          {
+            "text": "Captain!",
+            "cue_start_ms": 61958
+          },
+          {
+            "text": "Hmm.",
+            "cue_start_ms": 69375
+          }
+        ]
+      },
+      "text": "The \"Farthest North\" is a parking lot at Netflix's Toronto studio. From the deck you could see downtown Toronto, which visual effects painted out.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "“Farthest North” is actually the parking lot of Netflix studio in Toronto.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "What you would see from the top of the ship deck would be downtown Toronto, so “Thank you, visual effects, for taking that out and extending our ice expanse!”",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lecture-concert",
+      "start_ms": 1266541,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This… is life, gentlemen.",
+        "cue_start_ms": 1266541,
+        "near": [
+          {
+            "text": "expand the narrow limits of academia.",
+            "cue_start_ms": 1258875
+          },
+          {
+            "text": "Life.",
+            "cue_start_ms": 1264083
+          }
+        ]
+      },
+      "text": "Del Toro shot the lecture like a concert: \"Victor is like Mick Jagger or David Bowie to his students.\" It's the busiest camerawork in the film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/guillermo-del-toro-finds-beauty-grotesque-frankenstein",
+          "quote": "What I wanted to do was shoot it like a concert",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/guillermo-del-toro-finds-beauty-grotesque-frankenstein",
+          "quote": "Victor is like Mick Jagger or David Bowie to his students.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/guillermo-del-toro-finds-beauty-grotesque-frankenstein",
+          "quote": "It is the most active sequence in the film.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "water-tower",
+      "start_ms": 2241833,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "A few weeks later, I rode with William and Harlander",
+        "cue_start_ms": 2241833,
+        "near": [
+          {
+            "text": "to a lake near Vaduz across the channel.",
+            "cue_start_ms": 2244875
+          }
+        ]
+      },
+      "text": "It isn't a castle but an abandoned water tower. Del Toro wanted a grand municipal building that never went into service, perched on a cliff.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2025/10/production-designer-tamara-deverell-on-building-the-gothic-grandeur-of-guillermo-del-toros-frankenstein/",
+          "quote": "It’s not a castle, actually; it’s an abandoned water tower. Guillermo wanted Victor to do his work in some great municipal building that had never become operational, and he wanted it on the edge of a cliff.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lightning-key",
+      "start_ms": 3640000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No! Herr Harlander!",
+        "cue_start_ms": 3594208,
+        "near": [
+          {
+            "text": "Hold on, look at me!",
+            "cue_start_ms": 3589583
+          }
+        ]
+      },
+      "text": "In the lab, the lightning strikes are the only key light. Smoke gives way to steam, and each flash blows Victor out to white, then drops him back to silhouette.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+          "quote": "the lightning strikes are giving us the key lights",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+          "quote": "The beauty of it is that that’s the only key light we have in the scene.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+          "quote": "we’re changing from smoke to steam",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/frankenstein-guillermo-del-toro-crafts-team-interviews/",
+          "quote": "When Victor looks up, for example, the lightning strike hits and he’s blown out (visually), and then he’s down to a silhouette again.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "doug-jones",
+      "start_ms": 4527083,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "His wounds. You wounded him like that.",
+        "cue_start_ms": 4527083,
+        "near": [
+          {
+            "text": "Is he a patient? A victim?",
+            "cue_start_ms": 4522916
+          },
+          {
+            "text": "No, no, no. It was the world that hurt him, Elizabeth.",
+            "cue_start_ms": 4529291
+          }
+        ]
+      },
+      "text": "Back in 2009, del Toro had already cast his regular creature actor Doug Jones as the Creature and done makeup tests with him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Frankenstein (2025 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389783298",
+          "quote": "In 2009, del Toro stated that production on Frankenstein was not likely to begin for at least four years.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Frankenstein (2025 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389783298",
+          "quote": "he had already cast frequent collaborator Doug Jones in the role of the Creature and begun initiating makeup tests with the actor",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-movies",
+      "start_ms": 5303875,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Then I will tell you mine.",
+        "cue_start_ms": 5303875,
+        "near": []
+      },
+      "text": "At one point this was going to be two films, one for Victor and one for the Creature. Instead it became one movie in two acts.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Entertainment Weekly",
+          "url": "https://www.aol.com/articles/guillermo-del-toro-frankenstein-scene-020140369.html",
+          "quote": "it was going to be two movies: one dedicated to Victor, and the other to the Creature; now it's one movie in two acts.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ozymandias",
+      "start_ms": 6393000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"My name is Ozymandias, King of Kings.\"",
+        "cue_start_ms": 6393000,
+        "near": [
+          {
+            "text": "\"Look on my works, ye Mighty, and despair.\"",
+            "cue_start_ms": 6398333
+          }
+        ]
+      },
+      "text": "\"Ozymandias\" is by Percy Bysshe Shelley, Mary's future husband. It was published in January 1818, the same month as Frankenstein.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Ozymandias",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392325160",
+          "quote": "is a sonnet written by the English Romantic poet Percy Bysshe Shelley, first published in the 11 January 1818 issue of The Examiner of London.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Frankenstein",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390961247",
+          "quote": "particularly for her lover and future husband, Percy Bysshe Shelley",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Frankenstein",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390961247",
+          "quote": "the first edition was published anonymously in London on 1 January 1818",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wedding-dress",
+      "start_ms": 7150458,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Only for the groom.",
+        "cue_start_ms": 7150458,
+        "near": [
+          {
+            "text": "I know it is bad luck to see the bride before the ceremony.",
+            "cue_start_ms": 7146375
+          },
+          {
+            "text": "Yes, that's right. Not for me.",
+            "cue_start_ms": 7153416
+          }
+        ]
+      },
+      "text": "Hawley's first, Victorian bridal design got a flat \"No\" from del Toro. The final dress has three layers, including a jacket based on Swiss German folk dress.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "I did draw one Victorian bride look, and Guillermo just went, “No.”",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "W Magazine",
+          "url": "https://www.wmagazine.com/culture/guillermo-del-toro-frankenstein-costumes-kate-hawley-interview",
+          "quote": "That dress is three layers. There are the ribbons, there's another little jacket that's based on Swiss German folk traditional dress",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "argued-shot",
+      "start_ms": 8434833,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What are your orders?",
+        "cue_start_ms": 8434833,
+        "near": [
+          {
+            "text": "Captain…",
+            "cue_start_ms": 8432708
+          },
+          {
+            "text": "Man the sails.",
+            "cue_start_ms": 8436291
+          }
+        ]
+      },
+      "text": "Del Toro had to fight his producing partner for this shot of the Creature pushing the ship free and looking at it for a moment: \"It's a liberation.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Entertainment Weekly",
+          "url": "https://www.aol.com/articles/guillermo-del-toro-frankenstein-scene-020140369.html",
+          "quote": "we were missing a shot that I had to argue with my producing partner",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Entertainment Weekly",
+          "url": "https://www.aol.com/articles/guillermo-del-toro-frankenstein-scene-020140369.html",
+          "quote": "Because you're pushing the ship and looking at it for a second, that gained a lot more weight, I thought. It's a liberation.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "format": "factrack/0.2",
+  "title": "Avatar: The Last Airbender: The Boy in the Iceberg",
+  "ids": {
+    "imdb": "tt0417299"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1400000,
+    "release": "Avatar.The.Last.Airbender.S01E01.The.Boy.in.the.Iceberg.1080p.AMZN.WEB-DL.DD+2.0.H.264-CtrlHD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "kisu",
+      "start_ms": 9000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My grandmother used to",
+        "cue_start_ms": 17767,
+        "near": [
+          {
+            "text": "tell me stories about the old days--",
+            "cue_start_ms": 19700
+          }
+        ]
+      },
+      "text": "Every bending style is a real martial art. The creators hired Sifu Kisu of the Harmonious Fist Chinese Athletic Association to consult on the moves.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Avatar: The Last Airbender",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392073520",
+          "quote": "The gestures used by the \"bender\" characters are derived from Chinese martial arts, for which the creators employed Sifu Kisu of the Harmonious Fist Chinese Athletic Association as a consultant.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pocket",
+      "start_ms": 310267,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He's alive. We have to help.",
+        "cue_start_ms": 310267,
+        "near": [
+          {
+            "text": "Katara! Get back here!",
+            "cue_start_ms": 313133
+          }
+        ]
+      },
+      "text": "Aang wasn't meant to be frozen solid. The creators pictured him and Appa in a hollow pocket of energy inside the iceberg, but it was too complex to show.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Appa (Avatar: The Last Airbender)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383297807",
+          "quote": "The creators envisioned Aang and Appa suspended in a hollow pocket of energy within the iceberg, rather than frozen solid, though depicting this proved too complex.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "filoni",
+      "start_ms": 757067,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Aang. Aang, wake up!",
+        "cue_start_ms": 757067,
+        "near": []
+      },
+      "text": "Director Dave Filoni, later of Star Wars, storyboarded the first two episodes on tiny Post-its that covered all four walls of an office at Nickelodeon.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Den of Geek",
+          "url": "https://www.denofgeek.com/tv/avatar-the-last-airbender-two-college-friends-created-best-show-of-all-time/",
+          "quote": "I storyboarded the first two episodes on tiny Post-Its, which took up all four walls of an entire office at Nickelodeon.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: The Boy in the Iceberg",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1360927134",
+          "quote": "The episode was directed by Dave Filoni",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "penguin-otters",
+      "start_ms": 1129267,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Catching penguins is an ancient and sacred art.",
+        "cue_start_ms": 1129267,
+        "near": [
+          {
+            "text": "OK. Listen closely, my young pupil.",
+            "cue_start_ms": 1125700
+          }
+        ]
+      },
+      "text": "These are penguin-otters, and their whiskers are a Fu Manchu mustache, a style made popular by kung fu movies.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: The Boy in the Iceberg",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1360927134",
+          "quote": "the animals they ride are penguin-otters, a mix of penguins and otters, and the whiskers were influenced by a moustache style called the Fu Manchu, a moustache style that was made popular by kung fu movies",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "John Wick: Chapter 2",
+  "ids": {
+    "imdb": "tt4425200"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6809962,
+    "release": "John.Wick.Chapter.2.2017.720p.BluRay.x264-SPARKS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6809962,
+      "notes": {
+        "baths": 2758400,
+        "bed": 966960,
+        "birds": 5201160,
+        "brothers": 3747800,
+        "coop": 5118040,
+        "distance": 4808880,
+        "double": 314200,
+        "garden": 2928920,
+        "lobby": 1633880,
+        "menu": 6348200,
+        "mirrors": 5904600,
+        "mustang": 1053800,
+        "plaza": 2223960,
+        "pursuit": 224720,
+        "reunion": 5161640,
+        "roof": 1714120,
+        "skyline": 1905520,
+        "smoke": 1545560,
+        "song": 6784040,
+        "stairs": 3868400,
+        "subway": 4748800
+      },
+      "quiet": [
+        [
+          365367,
+          797840
+        ]
+      ],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955579165,
+        "release": "John.Wick.Chapter.2.2017.720p.BluRay.x264-SPARKS.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "baths",
+      "start_ms": 2758400,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "Good evening.",
+        "cue_start_ms": 2753280
+      },
+      "lang": "en",
+      "text": "Gianna’s party is in the ruins of the Baths of Caracalla. Their architecture traveled back to New York as inspiration for the original Penn Station.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "The maps are needed because Gianna d'Antonio (Claudia Gerini) is hosting a party to celebrate her “coronation” as a member of the High Table in her vast, ancient palazzo. In reality, this is the Terme di Caracalla (Baths of Caracalla), the city's second largest Roman public baths.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "The Baths' classical architecture has inspired the look of such diverse places such as New York's old Pennsylvania Station, Chicago's Union Station and Ottawa's Senate of Canada Building.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "bed",
+      "start_ms": 966960,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Hey, buddy.",
+        "cue_start_ms": 948440
+      },
+      "lang": "en",
+      "text": "Even this quiet moment had choreography. Trainers just out of frame gave the dog his cue to jump up on the bed with Reeves.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 - American Humane Society",
+          "url": "https://humanehollywood.org/production/john-wick-chapter-2/",
+          "quote": "In the scene where the dog jumps on the bed with the actor and lies next to him, trainers were off camera and cued the dog to jump on the bed. The actor and the dog had a great report, so it wasn’t difficult for them to act like buddies!",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "birds",
+      "start_ms": 5201160,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "You gave me this.",
+        "cue_start_ms": 5200160,
+        "near": [
+          {
+            "text": "I didn't even hear you comin'.",
+            "cue_start_ms": 5195040
+          },
+          {
+            "text": "Gift from the Boogeyman.",
+            "cue_start_ms": 5206760
+          },
+          {
+            "text": "Perfect for every occasion.",
+            "cue_start_ms": 5209400
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "There’s a library under the Bowery King’s pigeons. His rooftop sits at the Brooklyn end of the Manhattan Bridge, above the Adams Street Library.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "They take him to their leader, the Bowery King (Laurence Fishburne). He's tending pigeons on a rooftop at the Brooklyn end of the Manhattan Bridge, which is the roof of the Adams Street Library, 135 Plymouth Street at Adams Street.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "brothers",
+      "start_ms": 3747800,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "You're not havin' a good night, are you, John?",
+        "cue_start_ms": 3742800
+      },
+      "lang": "en",
+      "text": "For fights like this one, Keanu Reeves trained in Brazilian jiu-jitsu with the Machado brothers.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • John Wick: Chapter 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392569283",
+          "quote": "Reeves was trained in Brazilian jiu-jitsu by the Machado brothers for the role.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "His assailant turns out to be Gianna’s loyal bodyguard Cassian (Common) and the subsequent fight sees them tumbling down the Scalinata di Borgia (Stairway of the Borgias).",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "coop",
+      "start_ms": 5118040,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "As I live and breathe!",
+        "cue_start_ms": 5154040,
+        "near": [
+          {
+            "text": "John Wick.",
+            "cue_start_ms": 5157160
+          },
+          {
+            "text": "The man.",
+            "cue_start_ms": 5159640
+          },
+          {
+            "text": "The myth.",
+            "cue_start_ms": 5161640
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Even these birds had their own crew. Wranglers off camera cued the pigeons to take flight and collected any that didn’t come back to the rooftop coop.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 - American Humane Society",
+          "url": "https://humanehollywood.org/production/john-wick-chapter-2/",
+          "quote": "In the scene where the actor handles pigeons in a large coop on an apartment rooftop, the coop was constructed by production. Everything inside of it was inspected and cleaned.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "John Wick: Chapter 2 - American Humane Society",
+          "url": "https://humanehollywood.org/production/john-wick-chapter-2/",
+          "quote": "Animal wranglers were off frame at all times. When the actor releases the pigeons, on action, the wranglers cued the pigeons to fly. The pigeons returned to the coop or were easily retrieved by the wranglers.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "distance",
+      "start_ms": 4808880,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "This is Canal Street.",
+        "cue_start_ms": 4807880,
+        "near": [
+          {
+            "text": "Next stop is Rector Street.",
+            "cue_start_ms": 4815480
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The edit skips about 80 blocks between the fountain and the station. They go from Lincoln Center to the World Trade Center transit hub.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "It's quickly back to the real Manhattan as Wick fends off an attack by Cassian in the plaza of the Lincoln Center, Columbus Avenue at West 65th Street, with both of them firing crazily through the waters of its famous Revson Fountain, before they scuttle down into the nearest subway. Well, not the nearest but the most photogenic – about 80 blocks south.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "They end up in glossy white spaces of the grandly named World Trade Center Transportation Hub, 70 Vesey Street, replacing the old World Trade Center PATH station, which had only just opened when the film was shot.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "double",
+      "start_ms": 314200,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "is a man of focus...",
+        "cue_start_ms": 306560,
+        "near": [
+          {
+            "text": "Why don't we just eliminate him?",
+            "cue_start_ms": 299000
+          },
+          {
+            "text": "John Wick...",
+            "cue_start_ms": 305040
+          },
+          {
+            "text": "And sheer fuckin' will.",
+            "cue_start_ms": 321480
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The director used to take his leading man’s place in front of the camera. Chad Stahelski was his stunt double on The Matrix.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Chad Stahelski",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392508559",
+          "quote": "He first achieved prominence as a stunt performer and coordinator, notably as the key stunt double for Keanu Reeves on The Matrix (1999), and as the martial arts stunt coordinator on its first two sequels.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • John Wick: Chapter 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392569283",
+          "quote": "John Wick: Chapter 2 is a 2017 American action thriller film directed by Chad Stahelski and written by Derek Kolstad.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "garden",
+      "start_ms": 2928920,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "There was a time not so long ago in which I considered us as friends.",
+        "cue_start_ms": 2933360,
+        "near": [
+          {
+            "text": "I still do.",
+            "cue_start_ms": 2942400
+          },
+          {
+            "text": "Yet here you are.",
+            "cue_start_ms": 2947480
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Gianna’s private quarters are in the Gardens of Sallust. Julius Caesar once owned the estate.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "When Gianna retires to her stylishly bare-brick but luxurious private quarters, this is Horti Sallustiani (Gardens of Sallust), Piazza Sallustio, 21. Once an estate and landscaped pleasure garden owned by Julius Caesar, it was developed in the 1st century BCE by a historian called Sallust.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "lobby",
+      "start_ms": 1633880,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "I'd like to see the manager.",
+        "cue_start_ms": 1631880,
+        "near": [
+          {
+            "text": "Shall I announce you?",
+            "cue_start_ms": 1637680
+          },
+          {
+            "text": "Yes, please.",
+            "cue_start_ms": 1639880
+          },
+          {
+            "text": "Mr. Wick is on his way to see you, sir.",
+            "cue_start_ms": 1651560
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Guests checking in at the Continental are standing where people once bought ocean passages. That lobby was the Cunard Line’s ticket hall.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "Both carless and now homeless, Wick crosses the Brooklyn Bridge on foot, heading to the ‘Continental Hotel’, which is once again the Beaver Building, 1 Wall Street Court at the junction of Beaver and Pearl Streets in Lower Manhattan. Likewise, its deco lobby is again the old Cunard Building at 25 Broadway, once the prestigious ticket hall of the Cunard Line.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "menu",
+      "start_ms": 6348200,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Makes all the difference.",
+        "cue_start_ms": 6347200,
+        "near": [
+          {
+            "text": "Duck fat.",
+            "cue_start_ms": 6346040
+          },
+          {
+            "text": "Have you seen the menu here?",
+            "cue_start_ms": 6351320
+          },
+          {
+            "text": "- Lot of options. - Jonathan, listen to me...",
+            "cue_start_ms": 6354040
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Continental has changed buildings again. Dinner is served in the ballroom of the Jane Hotel in Greenwich Village, well away from the Cunard lobby.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Where was John Wick 2 filmed? Guide to all the Filming Locations",
+          "url": "https://www.atlasofwonders.com/2017/02/filming-locations-john-wick-chapter-two.html",
+          "quote": "Near the end of the movie, there is a key scene with Santino (played by Riccardo Scamarcio) in the Continental lounge, filmed in the Ballroom of the Jane Hotel in Greenwich Village, also located in New York.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "Likewise, its deco lobby is again the old Cunard Building at 25 Broadway, once the prestigious ticket hall of the Cunard Line.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "mirrors",
+      "start_ms": 5904600,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "No life.",
+        "cue_start_ms": 5911160,
+        "near": [
+          {
+            "text": "No wife.",
+            "cue_start_ms": 5908240
+          },
+          {
+            "text": "No home.",
+            "cue_start_ms": 5914760
+          },
+          {
+            "text": "Vengeance... it's all you have.",
+            "cue_start_ms": 5917120
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The New Modern is quite the traveling exhibition. New York is the fiction, Rome supplied the gallery, and a New Jersey studio supplied the mirrors.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Where was John Wick 2 filmed? Guide to all the Filming Locations",
+          "url": "https://www.atlasofwonders.com/2017/02/filming-locations-john-wick-chapter-two.html",
+          "quote": "The GNAM (Galleria Nazionale Arte Moderna) in Rome doubles as the museum in New York.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Where was John Wick 2 filmed? Guide to all the Filming Locations",
+          "url": "https://www.atlasofwonders.com/2017/02/filming-locations-john-wick-chapter-two.html",
+          "quote": "The hall of mirrors scene, one of the best (and most expensive) in the film, was recorded in a studio in New Jersey.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "mustang",
+      "start_ms": 1053800,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "the chassis' all bent up,",
+        "cue_start_ms": 1051800,
+        "near": [
+          {
+            "text": "Well, your motor's about to fall out and...",
+            "cue_start_ms": 1048320
+          },
+          {
+            "text": "the... the driveshaft is all destroyed.",
+            "cue_start_ms": 1054000
+          },
+          {
+            "text": "And I don't know if you noticed, but you got a crack in your windshield.",
+            "cue_start_ms": 1056080
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "For the first film the crew needed five Mustangs they could destroy. A real Boss 429 was too rare and expensive, so Mach 1s played John’s car.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • John Wick (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392569250",
+          "quote": "In the film, John's car is identified as a 1969 Boss 429 Mustang. However, due to the limited production of only 1,359 Boss 429s and the need for five cars for filming, which would all be destroyed, using the authentic model was too expensive. Instead, Ford Mustang Mach 1 models were substituted.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "plaza",
+      "start_ms": 2223960,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "- Ciao. - Nice to see you.",
+        "cue_start_ms": 2225400,
+        "near": [
+          {
+            "text": "I fail to recall the last time you were in Rome.",
+            "cue_start_ms": 2233080
+          },
+          {
+            "text": "And here I'd heard",
+            "cue_start_ms": 2237600
+          },
+          {
+            "text": "you had retired.",
+            "cue_start_ms": 2239840
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Julius runs a hotel with a museum for a front door. Once inside, we’re at Rome’s Grand Hotel Plaza. Even John’s room is a real suite there.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Where was John Wick 2 filmed? Guide to all the Filming Locations",
+          "url": "https://www.atlasofwonders.com/2017/02/filming-locations-john-wick-chapter-two.html",
+          "quote": "Reeve's production filmed the facade of the Il Continentale Hotel in Rome at the Museo Centrale del Risorgimento, located next to the Roman Forum.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Where was John Wick 2 filmed? Guide to all the Filming Locations",
+          "url": "https://www.atlasofwonders.com/2017/02/filming-locations-john-wick-chapter-two.html",
+          "quote": "The interior was filmed on location in the five-star Grand Hotel Plaza in the center of The Eternal City. John's room with magnificent views of the San Carlo al Corso church's dome was also recorded in a suite of this luxurious hotel.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "pursuit",
+      "start_ms": 224720,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Sir, with all due respect, are you sure this is our best option?",
+        "cue_start_ms": 222720,
+        "near": [
+          {
+            "text": "I mean, why can't we just correct",
+            "cue_start_ms": 225600
+          },
+          {
+            "text": "killed a dog.",
+            "cue_start_ms": 230920
+          },
+          {
+            "text": "And he stole a car.",
+            "cue_start_ms": 234120
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That opening chase crossed an international border. The bike skidded past Victoria’s Secret in Montreal and met the Chevelle on Broadway in Manhattan.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "An out-of-control bike skids to a halt in front of Victoria’s Secret on New York’s Eighth Avenue, according to the street sign. But this is Quebec, and this particular branch of VS stands on the corner of Rue Sainte-Catherine West and Rue Stanley in Montreal’s Golden Square Mile.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "John Wick’s borrowed Chevy Chevelle is in hot pursuit and the chase continues along a neon-lit Rue Saint-Catherine West until it rams the bike – in Manhattan, at the junction of Broadway and West 40th Street, just south of Times Square.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "reunion",
+      "start_ms": 5161640,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "The man.",
+        "cue_start_ms": 5159640,
+        "near": [
+          {
+            "text": "John Wick.",
+            "cue_start_ms": 5157160
+          },
+          {
+            "text": "The myth.",
+            "cue_start_ms": 5161640
+          },
+          {
+            "text": "You're not very good at retiring.",
+            "cue_start_ms": 5165760
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Bowery King made news before anyone saw the movie. Photos of Laurence Fishburne on the Brooklyn set gave away the Matrix reunion.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Laurence Fishburne Joins Keanu Reeves in 'John Wick 2' Briefly",
+          "url": "https://variety.com/2015/film/news/laurence-fishburne-keanu-reeves-john-wick-2-1201664624/",
+          "quote": "There’s been a “Matrix” reunion in “John Wick 2” – Laurence Fishburne has joined Keanu Reeves for a small role in the film. Fishburne was photographed this week in Brooklyn by Gothamist on the set of the Lionsgate production. Fishburne’s reps confirmed that the actor was shooting a cameo.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "They take him to their leader, the Bowery King (Laurence Fishburne).",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "roof",
+      "start_ms": 1714120,
+      "duration_ms": 11300,
+      "anchor": {
+        "text": "What the hell were you thinking,",
+        "cue_start_ms": 1711960,
+        "near": [
+          {
+            "text": "You rejected his marker. You're lucky he stopped there.",
+            "cue_start_ms": 1707360
+          },
+          {
+            "text": "It was the only way I could get out.",
+            "cue_start_ms": 1716280
+          },
+          {
+            "text": "Oh. You call this \"out\"?",
+            "cue_start_ms": 1718920
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The elevator has quite a range. The hotel exterior is in Lower Manhattan, but Winston’s roof garden is up at Rockefeller Plaza, facing St. Patrick’s Cathedral.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "Both carless and now homeless, Wick crosses the Brooklyn Bridge on foot, heading to the ‘Continental Hotel’, which is once again the Beaver Building, 1 Wall Street Court at the junction of Beaver and Pearl Streets in Lower Manhattan.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Where was John Wick 2 filmed? Guide to all the Filming Locations",
+          "url": "https://www.atlasofwonders.com/2017/02/filming-locations-john-wick-chapter-two.html",
+          "quote": "Winston, the owner of the hotel played by Ian McShane, meets Wick on the roof garden of the Rockefeller Plaza building at 610 5th Avenue. The stunning St. Patrick's Cathedral served as the backdrop for the scene.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "skyline",
+      "start_ms": 1905520,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "But I do find myself here.",
+        "cue_start_ms": 1904520,
+        "near": [
+          {
+            "text": "This was my father's collection.",
+            "cue_start_ms": 1894560
+          },
+          {
+            "text": "I see little more than just paint on canvas, of course.",
+            "cue_start_ms": 1898680
+          },
+          {
+            "text": "I didn't want to do this, John.",
+            "cue_start_ms": 1922720
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Empire State and Chrysler buildings are digital additions. Take them away and you’re looking at Italy’s national gallery of modern art in Rome.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "This is apparently the ‘New Modern NYC’, which houses d’Antonio’s father’s famous art collection. Never heard of it? Don’t let the digital addition of the Empire State and Chrysler Buildings fool you. This is the Galleria Nazionale d'Arte Moderna e Contemporanea (National Gallery of Modern and Contemporary Art), Viale delle Belle Arti and it's in Rome.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "That’s the gallery’s interior, too, dedicated to modern and contemporary art, and housed in the 1915 Palazzo delle Belle Arti (Palace of Fine Arts).",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "smoke",
+      "start_ms": 1545560,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Well, good evenin', John.",
+        "cue_start_ms": 1557560,
+        "near": [
+          {
+            "text": "Hey, Jimmy.",
+            "cue_start_ms": 1560520
+          },
+          {
+            "text": "Gas leak?",
+            "cue_start_ms": 1564160
+          },
+          {
+            "text": "Yeah, gas leak.",
+            "cue_start_ms": 1567520
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The dog could get close enough to lick John’s face because the ruins were a set. The crew kept the flames low or added them afterward.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 - American Humane Society",
+          "url": "https://humanehollywood.org/production/john-wick-chapter-2/",
+          "quote": "In the scene where the actor lies on the ground in front of his house that’s burned to the ground and the dog licks his face, this wasn’t really a burning house, but a set made to look like one. The fire itself was very low or added in post production, so the dog was never exposed to flames or heavy smoke.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "John Wick: Chapter 2 - American Humane Society",
+          "url": "https://humanehollywood.org/production/john-wick-chapter-2/",
+          "quote": "As they walk through the burned down house, again this was a set, and nothing was smoking or on fire.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "song",
+      "start_ms": 6784040,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "John Wick.",
+        "cue_start_ms": 6778200,
+        "near": [
+          {
+            "text": "Accounts payable.",
+            "cue_start_ms": 6765360
+          },
+          {
+            "text": "One-one-one-one-one.",
+            "cue_start_ms": 6769360
+          },
+          {
+            "text": "In one hour.",
+            "cue_start_ms": 6775360
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jerry Cantrell wrote the closing song from John’s point of view without seeing this movie. The Alice in Chains guitarist worked from the first film.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Jerry Cantrell Shares 'A Job To Do' From 'John Wick' Sequel: Exclusive First Listen | Billboard",
+          "url": "https://www.billboard.com/articles/news/7685304/jerry-cantrell-a-job-to-do-john-wick-chapter-2-exclusive",
+          "quote": "So discovered Alice in Chains’ Jerry Cantrell, who has written “A Job To Do,” the end-title song to John Wick: Chapter 2 with Tyler Bates, who also scored the film.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Jerry Cantrell Shares 'A Job To Do' From 'John Wick' Sequel: Exclusive First Listen | Billboard",
+          "url": "https://www.billboard.com/articles/news/7685304/jerry-cantrell-a-job-to-do-john-wick-chapter-2-exclusive",
+          "quote": "Cantrell didn’t see the Chad Stahelski-directed movie before writing the song, but was familiar enough with the character from the first film to get inside his head for the sequel.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • John Wick: Chapter 2",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392569283",
+          "quote": "Alice in Chains' guitarist and co-lead vocalist Jerry Cantrell in the song \"A Job to Do\", whose lyrics were written by Cantrell from the perspective of Keanu Reeves' character.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "stairs",
+      "start_ms": 3868400,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "Do I need to remind you",
+        "cue_start_ms": 3907280,
+        "near": [
+          {
+            "text": "that there will be no business",
+            "cue_start_ms": 3909120
+          },
+          {
+            "text": "conducted on the Continental grounds?",
+            "cue_start_ms": 3910840
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That long tumble took John and Cassian down Rome’s Scalinata di Borgia, the Stairway of the Borgias.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "His assailant turns out to be Gianna’s loyal bodyguard Cassian (Common) and the subsequent fight sees them tumbling down the Scalinata di Borgia (Stairway of the Borgias).",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "subway",
+      "start_ms": 4748800,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Please notify MTA personnel of any suspicious activity.",
+        "cue_start_ms": 4747800
+      },
+      "lang": "en",
+      "text": "The glowing panels in that subway fight are a giveaway. New York has borrowed Montreal’s Place des Arts station.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "John Wick: Chapter 2 | Film Locations",
+          "url": "https://www.movie-locations.com/movies/j/John-Wick-Chapter-2.php",
+          "quote": "If you were wondering where you'd find those illuminated panels on the New York subway, you won't. They are in the Place des Arts metro station in Montreal.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": false
+    }
+  ]
+}

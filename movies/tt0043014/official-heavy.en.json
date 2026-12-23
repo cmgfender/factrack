@@ -1,0 +1,2422 @@
+{
+  "format": "factrack/0.2",
+  "title": "Sunset Boulevard",
+  "ids": {
+    "imdb": "tt0043014"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6600000,
+    "release": "Sunset.Boulevard.1950.1080p.BluRay.x264-[YTS.AM]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "nestor-1911",
+      "start_ms": 20000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yes, this is Sunset Boulevard, Los Angeles, California.",
+        "cue_start_ms": 89840,
+        "near": [
+          {
+            "text": "It's about 5:00 in the morning.",
+            "cue_start_ms": 93719
+          }
+        ]
+      },
+      "text": "The street has been a film street from the start: Hollywood's first studio, Nestor, opened on Sunset Boulevard in 1911.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "has been associated with Hollywood film production since 1911, when the town's first film studio, Nestor, opened there",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "curb-title",
+      "start_ms": 50000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yes, this is Sunset Boulevard, Los Angeles, California.",
+        "cue_start_ms": 89840,
+        "near": [
+          {
+            "text": "It's about 5:00 in the morning.",
+            "cue_start_ms": 93719
+          }
+        ]
+      },
+      "text": "No title card here: the name of the film is stencilled on a curb, with dead leaves lying in the gutter below.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "the words \"SUNSET BLVD\" painted on the curb, above a street gutter littered with dead leaves",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dead-narrator",
+      "start_ms": 89840,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yes, this is Sunset Boulevard, Los Angeles, California.",
+        "cue_start_ms": 89840,
+        "near": [
+          {
+            "text": "It's about 5:00 in the morning.",
+            "cue_start_ms": 93719
+          }
+        ]
+      },
+      "text": "The man telling this story is already dead. Wilder liked that idea so much he tried it again in an early draft of his next film, Ace in the Hole.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Wilder evidently liked the device of having a dead man tell his tale since he used it again in an early draft of his next film",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "the most ruthless satire of his entire career: Ace in the Hole (1951)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mirror-shot",
+      "start_ms": 137471,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You see, the body of a young man was found floating in the pool of her mansion",
+        "cue_start_ms": 137471,
+        "near": [
+          {
+            "text": "If so, you've come to the right party.",
+            "cue_start_ms": 133509
+          },
+          {
+            "text": "with two shots in his back and one in his stomach.",
+            "cue_start_ms": 141892
+          }
+        ]
+      },
+      "text": "No camera went underwater for this angle. Art director John Meehan's trick: film the scene in a mirror laid on the bottom of the tank.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Art director John Meehan experimented until he came up with the idea to shoot the scene through a mirror at the bottom of the studio water tank.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "the camera could shoot the reflected image in the mirror without ever going underwater itself",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "clift-withdrew",
+      "start_ms": 176885,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I hadn't worked in a studio for a long time.",
+        "cue_start_ms": 176885,
+        "near": [
+          {
+            "text": "Things were tough at the moment.",
+            "cue_start_ms": 174383
+          },
+          {
+            "text": "So I sat there, grinding out original stories, two a week.",
+            "cue_start_ms": 181056
+          }
+        ]
+      },
+      "text": "Montgomery Clift was signed to play Joe, then pulled out just before filming: he felt the part was too much like his role in The Heiress.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "but withdrew just before the start of filming, claiming his role of a young man involved with an older woman was too close to the one he had played in The Heiress (1949)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "holden-pay",
+      "start_ms": 211837,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Joseph C. Gillis? -That's right.",
+        "cue_start_ms": 211837,
+        "near": [
+          {
+            "text": "We've come for the car.",
+            "cue_start_ms": 214214
+          }
+        ]
+      },
+      "text": "Holden came from Paramount's own contract list. He didn't know his $39,000 fee was well below what Clift had been offered.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Forced to consider the available Paramount contract players",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "He did not know at the time that his salary of $39,000 (equivalent to $520,000 in 2025) was much less than had been offered to Clift.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "can-of-beans",
+      "start_ms": 305305,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I had an original story kicking around Paramount.",
+        "cue_start_ms": 305305,
+        "near": [
+          {
+            "text": "My agent told me it was dead as a doornail.",
+            "cue_start_ms": 308809
+          }
+        ]
+      },
+      "text": "Paramount's bosses believed Wilder was adapting a story called A Can of Beans. It didn't exist, which left him free to make this.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Paramount executives thought Wilder was adapting a story called A Can of Beans (which did not exist)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pages-to-censors",
+      "start_ms": 346054,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bases Loaded. There's a 40-page outline.",
+        "cue_start_ms": 346054,
+        "near": [
+          {
+            "text": "Uh-huh. You got a title?",
+            "cue_start_ms": 344511
+          },
+          {
+            "text": "Call Readers' Department. Find out what they have on Bases Loaded.",
+            "cue_start_ms": 348306
+          }
+        ]
+      },
+      "text": "To keep the studio and the Hays Code censors from seeing the whole story, the writers handed the script in a few pages at a time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "To keep the full details of the story from Paramount Pictures and avoid the restrictive censorship of the Hays Code, they submitted the script a few pages at a time.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "olson-delilah",
+      "start_ms": 391558,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm sure you'll be glad to meet Mr. Gillis. He wrote it.",
+        "cue_start_ms": 391558,
+        "near": [
+          {
+            "text": "It's just a rehash of something that wasn't very good to begin with.",
+            "cue_start_ms": 388847
+          },
+          {
+            "text": "This is Miss Kramer.",
+            "cue_start_ms": 394644
+          }
+        ]
+      },
+      "text": "Nancy Olson, who plays Betty, had made only one other film before this one.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "had only been in one other film and had recently been considered for the role of Delilah in Cecil B.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "own-clothes",
+      "start_ms": 444069,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-That'll be all, Miss Kramer... Schaefer. -Goodbye, Mr. Gillis.",
+        "cue_start_ms": 444069,
+        "near": [
+          {
+            "text": "You sound like a bunch of New York critics.",
+            "cue_start_ms": 442025
+          },
+          {
+            "text": "Next time I'll write you The Naked and the Dead.",
+            "cue_start_ms": 448365
+          }
+        ]
+      },
+      "text": "Edith Head did the costumes, but Wilder told Olson and von Stroheim to wear their own clothing.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Wilder instructed von Stroheim and Nancy Olson to wear their own clothing",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "over-a-barrel",
+      "start_ms": 483972,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-I'm over a barrel. I need a job. -I haven't got a thing.",
+        "cue_start_ms": 480772,
+        "near": [
+          {
+            "text": "Are you trying to be funny? Because I'm all out of laughs.",
+            "cue_start_ms": 478186
+          },
+          {
+            "text": "Any kind of an assignment. Additional dialog.",
+            "cue_start_ms": 483817
+          }
+        ]
+      },
+      "text": "The censors made Wilder change this line. Joe first said he was \"up that creek.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "such as Gillis's \"I'm up that creek and I need a job,\" which became \"I'm over a barrel.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "schwabs",
+      "start_ms": 518935,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's the way a lot of us think about Schwab's drugstore.",
+        "cue_start_ms": 518935,
+        "near": [
+          {
+            "text": "After that I drove down to headquarters.",
+            "cue_start_ms": 515891
+          },
+          {
+            "text": "Kind of a combination office, kaffeeklatsch and waiting room.",
+            "cue_start_ms": 522105
+          }
+        ]
+      },
+      "text": "Schwab's wasn't filmed on location: the drugstore's interior was carefully recreated for the film.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "the interior of Schwab's Drug Store was carefully recreated for several scenes",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-third",
+      "start_ms": 606815,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sweetheart, maybe what you need is another agent.",
+        "cue_start_ms": 606815,
+        "near": [
+          {
+            "text": "What do you think I've been doing? I need $300.",
+            "cue_start_ms": 602727
+          }
+        ]
+      },
+      "text": "Only the first third of the script existed when cameras rolled, and Wilder still didn't know how it would end.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Only the first third of the script was written when filming began in early May 1949, and Wilder was unsure how the film would end.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phantom-house",
+      "start_ms": 716633,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I had landed myself in the driveway of some big mansion",
+        "cue_start_ms": 716633,
+        "near": [
+          {
+            "text": "that looked run-down and deserted.",
+            "cue_start_ms": 720011
+          }
+        ]
+      },
+      "text": "The mansion isn't on Sunset at all. It stood on Wilshire Boulevard, empty so long that it was nicknamed the \"Phantom House\".",
+      "category": "location",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Location scenes at Norma Desmond's mansion were shot not on Sunset Boulevard, but rather on Wilshire Boulevard.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "which earned it the nickname \"Phantom House\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rebel-house",
+      "start_ms": 782157,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It was a great big white elephant of a place.",
+        "cue_start_ms": 782157,
+        "near": [
+          {
+            "text": "telling them where to pick up the jalopy.",
+            "cue_start_ms": 776526
+          },
+          {
+            "text": "The kind crazy movie people built in the crazy '20s.",
+            "cue_start_ms": 785702
+          }
+        ]
+      },
+      "text": "The same house turns up again in Rebel Without a Cause, before the Gettys tore it down for an office building.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "The house was later featured in Nicholas Ray's Rebel Without a Cause (1955).",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "It was demolished by the Gettys in 1957 to make way for the construction of an office building.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mae-west",
+      "start_ms": 818818,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Why have you kept me waiting so long?",
+        "cue_start_ms": 818818,
+        "near": [
+          {
+            "text": "You there! Why are you so late?",
+            "cue_start_ms": 814147
+          }
+        ]
+      },
+      "text": "Wilder first pictured Mae West as Norma. She refused outright, offended at being asked to play a Hollywood has-been.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Wilder, however, recalled first wanting Mae West and Marlon Brando for the leads.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "was offended that she should be asked to play a Hollywood has-been",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "garbo-negri-bow",
+      "start_ms": 840256,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I just put my car in the garage. I had a blowout. I thought maybe...",
+        "cue_start_ms": 840256,
+        "near": [
+          {
+            "text": "Go on in.",
+            "cue_start_ms": 843176
+          }
+        ]
+      },
+      "text": "Other Normas who got away: Greta Garbo wasn't interested, Pola Negri's accent was hard to follow on the phone, and Clara Bow had left films.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "The filmmakers approached Greta Garbo, with whom they had worked previously on Ninotchka (1939), but she was not interested.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Wilder contacted Pola Negri by telephone, but had a difficult time understanding her heavy Polish accent.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "but she declined, having found the transition to sound films so difficult",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "loved-one",
+      "start_ms": 882590,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If you need any help with the coffin, call me.",
+        "cue_start_ms": 882590,
+        "near": []
+      },
+      "text": "Before this film, Wilder had wanted to adapt The Loved One, Evelyn Waugh's novel set at a Hollywood pet mortuary, but couldn't get the rights.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "had wanted to do Evelyn Waugh's 1948 novel The Loved One, but couldn't obtain the rights.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "a young British poet who is working at a Hollywood pet mortuary",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "continuity",
+      "start_ms": 945862,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Maybe red. Bright, flaming red. Let's make it gay.",
+        "cue_start_ms": 945862,
+        "near": [
+          {
+            "text": "White or deep pink.",
+            "cue_start_ms": 940148
+          }
+        ]
+      },
+      "text": "With just 61 pages of script ready, Wilder shot the story largely in order. That was new for Swanson, and it helped her build Norma's descent.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "with only 61 pages of script finished, so he had to shoot more or less in continuity",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "This was a first for Swanson, but proved a big boon in helping her develop her character's descent into madness.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pictures-got-small",
+      "start_ms": 1002490,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I am big. It's the pictures that got small.",
+        "cue_start_ms": 997789,
+        "near": [
+          {
+            "text": "You used to be in silent pictures. You used to be big!",
+            "cue_start_ms": 993910
+          }
+        ]
+      },
+      "text": "TCM picks this exchange as the best-remembered piece of the film's endlessly quotable dialogue.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "its endlessly quotable dialogue (\"I am big. It's the pictures that got small.\")",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tango-theme",
+      "start_ms": 1033700,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Fairbankses, the Gilberts, the Valentinos!",
+        "cue_start_ms": 1033700,
+        "near": [
+          {
+            "text": "They took the idols and smashed them.",
+            "cue_start_ms": 1031447
+          },
+          {
+            "text": "And who have we got now? Some nobodies!",
+            "cue_start_ms": 1036536
+          }
+        ]
+      },
+      "text": "Listen for the tango in Norma's music. Composer Franz Waxman wrote her theme that way because she had once danced the tango with Valentino.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "His theme for Norma was based on tango music, inspired by her having danced the tango with Rudolph Valentino.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cukor-test",
+      "start_ms": 1151150,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I hate that word! It's a return!",
+        "cue_start_ms": 1151150,
+        "near": [
+          {
+            "text": "Only asking. I didn't know you were planning a comeback.",
+            "cue_start_ms": 1148606
+          },
+          {
+            "text": "A return to the millions of people",
+            "cue_start_ms": 1154195
+          }
+        ]
+      },
+      "text": "Swanson balked at a screen test until George Cukor told her to do ten if they asked, \"or I will personally shoot you.\"",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "If they ask you to do ten screen tests, do ten screen tests, or I will personally shoot you.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lot-of-norma",
+      "start_ms": 1186269,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm not afraid. Read it. Max, bring something to drink.",
+        "cue_start_ms": 1186269,
+        "near": [
+          {
+            "text": "Never let another writer read your material. He may steal it.",
+            "cue_start_ms": 1183808
+          },
+          {
+            "text": "-Sit down. Is there enough light? -I've got 20-20 vision.",
+            "cue_start_ms": 1191274
+          }
+        ]
+      },
+      "text": "Wilder's later verdict on his star: \"There was a lot of Norma in her, you know.\"",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "In a 1975 interview, Wilder recalled Swanson's reaction with the observation, \"There was a lot of Norma in her, you know.\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "seitz-dust",
+      "start_ms": 1221512,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I wondered what a handwriting expert",
+        "cue_start_ms": 1221512,
+        "near": [
+          {
+            "text": "This promised to go the limit.",
+            "cue_start_ms": 1218509
+          },
+          {
+            "text": "would make of that childish scrawl of hers.",
+            "cue_start_ms": 1223472
+          }
+        ]
+      },
+      "text": "For a musty look, cinematographer John Seitz sprinkled dust in front of the camera, a trick he had used on Double Indemnity.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Seitz sprinkled dust in front of the camera before filming to suggest \"mustiness,\" a technique he had also used for Wilder's Double Indemnity (1944)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "monkey-funeral",
+      "start_ms": 1294835,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It was all done with great dignity.",
+        "cue_start_ms": 1294835,
+        "near": [
+          {
+            "text": "He must have been a very important chimp.",
+            "cue_start_ms": 1298589
+          }
+        ]
+      },
+      "text": "Seitz asked Wilder how to shoot the chimp's funeral. The answer: \"just your standard monkey funeral shot.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Seitz recalled asking Wilder what he required for the pet chimpanzee's funeral scene, to which Wilder replied, \"you know, just your standard monkey funeral shot.\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-collab",
+      "start_ms": 1331414,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-This is fascinating. -Of course it is.",
+        "cue_start_ms": 1331414,
+        "near": [
+          {
+            "text": "Maybe it's a little long and maybe there's some repetitions,",
+            "cue_start_ms": 1336919
+          }
+        ]
+      },
+      "text": "This was the last film Wilder wrote with Charles Brackett, ending one of the longest writing partnerships in Hollywood history.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Sunset Boulevard was the final collaboration for writer-producer Brackett and writer-director Wilder, one of the longest writing collaborations in Hollywood history.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alto-nido",
+      "start_ms": 1419960,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Where do you live? -Hollywood. Alto Nido Apartments.",
+        "cue_start_ms": 1419960,
+        "near": [
+          {
+            "text": "-Are you married, Mr... -Name is Gillis. Single.",
+            "cue_start_ms": 1416665
+          },
+          {
+            "text": "There's something wrong with your car, you said.",
+            "cue_start_ms": 1423506
+          }
+        ]
+      },
+      "text": "The Alto Nido is real: an apartment block at 1851 Ivar Ave. in central Hollywood, often home to struggling writers.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "a real apartment block in central Hollywood that was often home to struggling writers",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "It is located at 1851 Ivar Ave.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "boat-bed",
+      "start_ms": 1463420,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This room hasn't been used for a long time.",
+        "cue_start_ms": 1463420,
+        "near": [
+          {
+            "text": "It'll never make House Beautiful, but I guess it's okay for one night.",
+            "cue_start_ms": 1466549
+          }
+        ]
+      },
+      "text": "Norma's boat-shaped bed once belonged to the dancer Gaby Deslys, and it had already appeared in Lon Chaney's The Phantom of the Opera.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "The bed in the shape of a boat in which Norma Desmond slept had been owned by dancer Gaby Deslys",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "The bed appeared in The Phantom of the Opera (1925) starring Lon Chaney.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "swanson-fee",
+      "start_ms": 1493659,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "In one week she received 17,000 fan letters.",
+        "cue_start_ms": 1493659,
+        "near": [
+          {
+            "text": "She was the greatest of them all. You wouldn't know. You're too young.",
+            "cue_start_ms": 1489530
+          },
+          {
+            "text": "Men bribed her hairdresser to get a lock of her hair.",
+            "cue_start_ms": 1497288
+          }
+        ]
+      },
+      "text": "Once she agreed to the test, Swanson signed for $50,000.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "she signed a contract for $50,000",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "normand-name",
+      "start_ms": 1559016,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mabel Normand and John Gilbert must have swum in it 10,000 midnights ago.",
+        "cue_start_ms": 1559016,
+        "near": [
+          {
+            "text": "And, of course, she had a pool. Who didn't then?",
+            "cue_start_ms": 1554345
+          },
+          {
+            "text": "And Vilma Banky and Rod La Rocque.",
+            "cue_start_ms": 1564647
+          }
+        ]
+      },
+      "text": "One account says Norma Desmond's name comes from Mabel Normand, named right here, and William Desmond Taylor, whose 1922 murder became a huge scandal.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Norma Desmond's name was derived from silent comedienne Mabel Normand",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "the latter was murdered in 1922 under mysterious circumstances in what became one of the most notorious Hollywood scandals of the silent era",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "holden-younger",
+      "start_ms": 1736485,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, pack them up again! I didn't say I was staying!",
+        "cue_start_ms": 1741490,
+        "near": [
+          {
+            "text": "-Max, unpack Mr. Gillis' things. -It is done, Madame.",
+            "cue_start_ms": 1736485
+          },
+          {
+            "text": "Now, now, don't let's be small about such matters. We won't keep books.",
+            "cue_start_ms": 1732231
+          }
+        ]
+      },
+      "text": "Swanson's idea: a rich, self-absorbed woman like Norma wouldn't necessarily look old, so Holden was made up to look younger instead.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "would not necessarily look old, and suggested Holden be made up to appear younger",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "head-dior",
+      "start_ms": 1770894,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "hovering over me, afraid I'd do injury to that precious brainchild of hers.",
+        "cue_start_ms": 1770894,
+        "near": [
+          {
+            "text": "And what made it even tougher was that she was around all the time,",
+            "cue_start_ms": 1767057
+          }
+        ]
+      },
+      "text": "Edith Head kept Norma only a little behind the times, modelling her gowns on the Dior look of the mid-1940s.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Head designed costumes closely resembling the Dior look of the mid-1940s",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "talmadge",
+      "start_ms": 1897437,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "She'd sit very close to me",
+        "cue_start_ms": 1897437,
+        "near": [
+          {
+            "text": "on that wheezing organ.",
+            "cue_start_ms": 1893183
+          },
+          {
+            "text": "and she smelled of tuberoses, which is not my favorite perfume,",
+            "cue_start_ms": 1899648
+          }
+        ]
+      },
+      "text": "Co-writer D. M. Marshman Jr. had another explanation for the name: a blend of the actresses Norma Talmadge and Florence Desmond.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Marshman insisted the character's name was a combination of actresses Norma Talmadge and Florence Desmond.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/133574/sunset-blvd-the-essentials",
+          "quote": "Screenplay: Charles Brackett, Billy Wilder and D.M. Marshman, Jr.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "queen-kelly",
+      "start_ms": 1918834,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I guess I don't have to tell you who the star was.",
+        "cue_start_ms": 1918834,
+        "near": [
+          {
+            "text": "They were always her pictures. That's all she wanted to see.",
+            "cue_start_ms": 1922504
+          }
+        ]
+      },
+      "text": "The film on the screen is Queen Kelly, a real Swanson silent directed by von Stroheim himself. Using it was his own suggestion.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "had directed Gloria Swanson in Queen Kelly (1929), the film Norma screens for Joe",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "It was von Stroheim who suggested using clips from Queen Kelly (1929) in the film.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kelly-shelved",
+      "start_ms": 1958707,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We didn't need dialog. We had faces.",
+        "cue_start_ms": 1958707,
+        "near": [
+          {
+            "text": "Still wonderful, isn't it? And no dialog.",
+            "cue_start_ms": 1953493
+          },
+          {
+            "text": "There just aren't any faces like that anymore.",
+            "cue_start_ms": 1962961
+          }
+        ]
+      },
+      "text": "Queen Kelly, produced by Swanson's lover Joseph Kennedy, was halted mid-production and not released in the US for over 50 years.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "a starring vehicle for Gloria Swanson produced by her lover Joseph Kennedy",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "That film was halted mid-production because of Stroheim's excesses",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Queen Kelly was not released in the United States for over 50 years after Swanson walked off the set.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "waxworks",
+      "start_ms": 2011760,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I used to think of them as her waxworks.",
+        "cue_start_ms": 2011760,
+        "near": [
+          {
+            "text": "Dim figures you may still remember from the silent days.",
+            "cue_start_ms": 2007839
+          },
+          {
+            "text": "-One diamond. -One heart.",
+            "cue_start_ms": 2014596
+          }
+        ]
+      },
+      "text": "Norma's \"waxworks\" are real silent-era stars playing themselves: Buster Keaton, Anna Q. Nilsson and H. B. Warner.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "the third of Norma’s \"waxworks,\"",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Buster Keaton as himself (bridge player)",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "H. B. Warner, best known for his performance as Jesus",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "haines-keaton",
+      "start_ms": 2035000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I used to think of them as her waxworks.",
+        "cue_start_ms": 2011760,
+        "near": [
+          {
+            "text": "Dim figures you may still remember from the silent days.",
+            "cue_start_ms": 2007839
+          },
+          {
+            "text": "-One diamond. -One heart.",
+            "cue_start_ms": 2014596
+          }
+        ]
+      },
+      "text": "Wilder first offered a bridge seat to former star William Haines, but Haines was happy as an interior decorator. Keaton got the part.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Wilder originally approached former star William Haines to play one of Norma's bridge partners.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "was too happy in his new profession as an interior decorator",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "In his place, Wilder hired Buster Keaton.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "warner-jesus",
+      "start_ms": 2056000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I used to think of them as her waxworks.",
+        "cue_start_ms": 2011760,
+        "near": [
+          {
+            "text": "Dim figures you may still remember from the silent days.",
+            "cue_start_ms": 2007839
+          },
+          {
+            "text": "-One diamond. -One heart.",
+            "cue_start_ms": 2014596
+          }
+        ]
+      },
+      "text": "H. B. Warner was best known for playing Jesus in Cecil B. DeMille's The King of Kings.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "H. B. Warner, best known for his performance as Jesus in Cecil B. DeMille's The King of Kings (1927)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "head-holden",
+      "start_ms": 2228977,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Tails! That's ridiculous.",
+        "cue_start_ms": 2228977,
+        "near": [
+          {
+            "text": "you'll get a cutaway.",
+            "cue_start_ms": 2226808
+          },
+          {
+            "text": "You need them for parties. You need them for New Year's Eve.",
+            "cue_start_ms": 2230478
+          }
+        ]
+      },
+      "text": "Joe's new wardrobe is Edith Head's work too: she designed Holden's costumes as well as Norma's.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Head also designed costumes for William Holden and the minor characters",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "premiere",
+      "start_ms": 2263929,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The last week in December, the rains came.",
+        "cue_start_ms": 2263929,
+        "near": [
+          {
+            "text": "A great big package of rain,",
+            "cue_start_ms": 2267432
+          }
+        ]
+      },
+      "text": "The film's first public showing came on August 10, 1950, at Radio City Music Hall.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Sunset Boulevard had its official world premiere at Radio City Music Hall on August 10, 1950.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-locks",
+      "start_ms": 2367782,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There are no locks anywhere in this house, sir.",
+        "cue_start_ms": 2367782,
+        "near": [
+          {
+            "text": "Say, what's this with the door? There isn't any lock.",
+            "cue_start_ms": 2363403
+          }
+        ]
+      },
+      "text": "Wilder places his camera to steer your eye to these doors with their locks removed.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "using camera placement to draw the viewer's attention to a pair of doors in which the locks have been removed",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "waxman-oscar",
+      "start_ms": 2474806,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It was at her New Year's party that I found out how she felt about me.",
+        "cue_start_ms": 2474806,
+        "near": [
+          {
+            "text": "Maybe I'd been an idiot not to have sensed it was coming.",
+            "cue_start_ms": 2479602
+          }
+        ]
+      },
+      "text": "Franz Waxman's score won him his first Academy Award.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Waxman would win his first Academy Award for best musical score",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dance-dolly",
+      "start_ms": 2544626,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Come on. -Not on the same floor with Valentino.",
+        "cue_start_ms": 2544626,
+        "near": [
+          {
+            "text": "Valentino said there's nothing like tile for a tango.",
+            "cue_start_ms": 2539662
+          },
+          {
+            "text": "Just follow me.",
+            "cue_start_ms": 2547629
+          }
+        ]
+      },
+      "text": "Seitz shot this dance from a dance dolly, the same rig he had used to film Valentino's tango in The Four Horsemen of the Apocalypse.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "cameraman John Seitz used a dance dolly",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "It was the same technique he had used to shoot Rudolph Valentino's tango in The Four Horsemen of the Apocalypse (1921).",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "swanson-tour",
+      "start_ms": 2670418,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Norma, I can't take it. You've bought me enough.",
+        "cue_start_ms": 2670418,
+        "near": [
+          {
+            "text": "Here. I was going to give it to you at midnight.",
+            "cue_start_ms": 2664704
+          },
+          {
+            "text": "Shut up. I'm rich.",
+            "cue_start_ms": 2672795
+          }
+        ]
+      },
+      "text": "To sell the film, Paramount sent Swanson on a cross-country tour at $1,000 a week. She visited 33 cities in a few months.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Paramount sent Swanson on a cross-country tour, paying her $1,000 a week for her services",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "visiting 33 cities in a few months",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jack-webb",
+      "start_ms": 2856646,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Well, what do you know! Joe Gillis! -Hiya, Artie.",
+        "cue_start_ms": 2856646,
+        "near": [
+          {
+            "text": "-Welcome to the party. -Hi, Joe.",
+            "cue_start_ms": 2852892
+          },
+          {
+            "text": "Where you been keeping that gorgeous face of yours?",
+            "cue_start_ms": 2859649
+          }
+        ]
+      },
+      "text": "Artie, Joe's cheerful pal, is played by Jack Webb.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Jack Webb (Artie Green), Franklyn Farnum (Undertaker)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "party-pianists",
+      "start_ms": 2977058,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Dark Windows. How'd you like it? -I didn't.",
+        "cue_start_ms": 2977058,
+        "near": [
+          {
+            "text": "There's one called Window, something with a window.",
+            "cue_start_ms": 2973763
+          },
+          {
+            "text": "-Thank you. -Except for about six pages.",
+            "cue_start_ms": 2979226
+          }
+        ]
+      },
+      "text": "The pianists at Artie's party are songwriters Jay Livingston and Ray Evans.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Ray Evans as a pianist at Artie's party",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Jay Livingston as a pianist at Artie's party",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mayer-fury",
+      "start_ms": 3262801,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Look, I was making that up",
+        "cue_start_ms": 3262801,
+        "near": [
+          {
+            "text": "because I thought the whole thing was a mistake.",
+            "cue_start_ms": 3265721
+          }
+        ]
+      },
+      "text": "MGM boss Louis B. Mayer hated the film. He told Wilder he had disgraced the industry that made and fed him.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "You have disgraced the industry that made and fed you!",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "MGM head Louis B. Mayer screamed at Wilder",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "demille-star",
+      "start_ms": 3424630,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and deliver it to Mr. DeMille in person.",
+        "cue_start_ms": 3424630,
+        "near": [
+          {
+            "text": "You're to take the script over to Paramount",
+            "cue_start_ms": 3422961
+          },
+          {
+            "text": "Very good, Madame.",
+            "cue_start_ms": 3427674
+          }
+        ]
+      },
+      "text": "Playing himself here is the man usually given more credit than anyone for turning Swanson into a star.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "DeMille, often credited as the person most responsible for making Swanson a star, plays himself",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rt-meta",
+      "start_ms": 3553926,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, I'm sorry about New Year's.",
+        "cue_start_ms": 3553926,
+        "near": [
+          {
+            "text": "Walking out on the mob. What's the big idea?",
+            "cue_start_ms": 3551548
+          },
+          {
+            "text": "Would you believe me if I told you I stayed with a sick friend?",
+            "cue_start_ms": 3555302
+          }
+        ]
+      },
+      "text": "Critics still adore it: 98% on Rotten Tomatoes and a Metacritic score of 94.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Review aggregator Rotten Tomatoes reports that 98% of critics gave the film a positive review",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "On Metacritic, the film has a weighted average score of 94 out of 100",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bebop",
+      "start_ms": 3636341,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I don't want to be a reader all my life. I want to write.",
+        "cue_start_ms": 3636341,
+        "near": [
+          {
+            "text": "It's not your career, it's mine! I'd kind of hoped to get in on this deal.",
+            "cue_start_ms": 3631837
+          },
+          {
+            "text": "-I'm sorry if I crossed you up. -You sure have!",
+            "cue_start_ms": 3639553
+          }
+        ]
+      },
+      "text": "Joe has his own music: Waxman gave him a bebop theme for his modern, cynical writer.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "This style was contrasted with Joe's bebop theme, meant to portray his modern and more cynical writer persona.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "final-cost",
+      "start_ms": 3678633,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Her first number was always the Mac Sennett Bathing Beauty.",
+        "cue_start_ms": 3678633,
+        "near": [
+          {
+            "text": "The Norma Desmond Follies.",
+            "cue_start_ms": 3676131
+          }
+        ]
+      },
+      "text": "Filming wrapped in June at a final cost of $1,572,000.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Sunset Blvd finished filming on June 25 with a final cost of $1,572,000.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stroheim-drive",
+      "start_ms": 3904317,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Jonesy! Hey, Jonesy! -Yeah?",
+        "cue_start_ms": 3904317,
+        "near": [
+          {
+            "text": "Why, if it isn't Miss Desmond.",
+            "cue_start_ms": 3908321
+          }
+        ]
+      },
+      "text": "Von Stroheim couldn't drive. The car was towed around the lot with him at the wheel, and he still steered it into the Paramount gate.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "von Stroheim was embarrassed to admit that he didn't know how to drive",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "pulled around the lot by a tow truck while von Stroheim sat at the wheel",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Even then, he managed to steer the car into the Paramount gate.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "paramount-echo",
+      "start_ms": 3940186,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "because without me, there wouldn't be any Paramount Studio.",
+        "cue_start_ms": 3940186,
+        "near": [
+          {
+            "text": "Tell him without me, he wouldn't have any job,",
+            "cue_start_ms": 3938184
+          },
+          {
+            "text": "-You're right, Miss Desmond. -Go on, Max.",
+            "cue_start_ms": 3942272
+          }
+        ]
+      },
+      "text": "Norma's boast echoes Swanson herself, who had made 20 films for the studio and didn't see why she should audition.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "saying she had \"made 20 films for Paramount.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "Why do they want me to audition?",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "delilah-set",
+      "start_ms": 3986274,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Harry Wilcoxon! -Yes?",
+        "cue_start_ms": 3986274,
+        "near": [
+          {
+            "text": "Wait a minute.",
+            "cue_start_ms": 3985190
+          },
+          {
+            "text": "Draw your sword and raise that drape with it.",
+            "cue_start_ms": 3988151
+          }
+        ]
+      },
+      "text": "DeMille's scenes were shot on the real set of Samson and Delilah, which he finished just months before this film began.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "with his scenes filmed on the set of Samson and Delilah at Paramount Studios",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "He had also completed the Biblical epic Samson and Delilah (1949) a few months before Sunset Boulevard began shooting",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "demille-films",
+      "start_ms": 4022644,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You didn't know Norma Desmond as a lovely little girl of 17",
+        "cue_start_ms": 4022644,
+        "near": [
+          {
+            "text": "-I didn't mean to... -No, of course you didn't.",
+            "cue_start_ms": 4020266
+          },
+          {
+            "text": "with more courage and wit and heart",
+            "cue_start_ms": 4027023
+          }
+        ]
+      },
+      "text": "DeMille really had directed Swanson in her silent days, in films like Male and Female and The Affairs of Anatole.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Cecil B. DeMille had previously directed her in lavish silent vehicles such as Don't Change Your Husband (1919), Male and Female (1919) and The Affairs of Anatole (1921)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "young-fella",
+      "start_ms": 4063101,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, hello, young fellow.",
+        "cue_start_ms": 4063101,
+        "near": [
+          {
+            "text": "Thank you, dearest.",
+            "cue_start_ms": 4057804
+          },
+          {
+            "text": "-Hello, Mr. DeMille. -It's good to see you.",
+            "cue_start_ms": 4065395
+          }
+        ]
+      },
+      "text": "\"Young fella\" was DeMille's real nickname for Swanson.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "He calls Norma \"young fella\", which had been his nickname for Swanson.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "marshman-credit",
+      "start_ms": 4424087,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now, the first time they meet...",
+        "cue_start_ms": 4424087,
+        "near": [
+          {
+            "text": "Now, I see her teaching day classes while he teaches night school.",
+            "cue_start_ms": 4420833
+          },
+          {
+            "text": "Look, if you don't mind, I haven't time to listen to the whole plot.",
+            "cue_start_ms": 4426089
+          }
+        ]
+      },
+      "text": "As Joe and Betty write, a nod to the real credits: Wilder and Brackett shared the screenplay with D. M. Marshman Jr.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Screenplay: Billy Wilder, Charles Brackett and D. M. Marshman, Jr.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "montage-fight",
+      "start_ms": 4571108,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "She was absolutely determined to be ready,",
+        "cue_start_ms": 4571108,
+        "near": [
+          {
+            "text": "Went to bed every night at 9:00.",
+            "cue_start_ms": 4568648
+          },
+          {
+            "text": "ready for those cameras that would never turn.",
+            "cue_start_ms": 4574654
+          }
+        ]
+      },
+      "text": "Brackett found this beauty-treatment montage cruel. He and Wilder almost came to blows, and Wilder privately vowed they were through.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Wilder and producer-writer Charles Brackett almost came to blows over the montage depicting Norma's preparations for her comeback.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Brackett thought the sequence was cruel",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "privately told friends that he would not be making any more films with Brackett",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-backlot",
+      "start_ms": 4912825,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Maybe because I used to play here when I was a kid.",
+        "cue_start_ms": 4912825,
+        "near": [
+          {
+            "text": "You know, I like it better than any street in the world.",
+            "cue_start_ms": 4908654
+          },
+          {
+            "text": "What were you, a child actress?",
+            "cue_start_ms": 4916996
+          }
+        ]
+      },
+      "text": "No set here: these walks were filmed on Paramount's actual back lot.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "The scenes of Gillis and Betty Schaefer on Paramount's back lot were filmed on the actual studio back lot",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stroheim-last",
+      "start_ms": 5148018,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "D.W. Griffith, Cecil B. DeMille and Max von Mayerling.",
+        "cue_start_ms": 5148018,
+        "near": [
+          {
+            "text": "There were three young directors who showed promise in those days.",
+            "cue_start_ms": 5143639
+          }
+        ]
+      },
+      "text": "Von Stroheim's own directing career ended badly: he made just one more film, a talkie that Fox reshot, re-edited and retitled.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Stroheim, in fact, directed one more film, the sound feature Walking Down Broadway (1933), which Fox Studios reshot, re-edited and re-titled Hello, Sister.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "four-acting",
+      "start_ms": 5173252,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I was her first husband.",
+        "cue_start_ms": 5173252,
+        "near": []
+      },
+      "text": "Von Stroheim earned a supporting actor nomination, part of a rare sweep of all four acting categories.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Supporting Actor (Stroheim)",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "including nominations in all four acting categories",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kiss-prank",
+      "start_ms": 5338083,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Betty, there's no use running out on it. Let's face it, whatever it is.",
+        "cue_start_ms": 5338083,
+        "near": [
+          {
+            "text": "He wants me to come on to Arizona.",
+            "cue_start_ms": 5349970
+          },
+          {
+            "text": "-I got a telegram from Artie. -From Artie? What's wrong?",
+            "cue_start_ms": 5343463
+          }
+        ]
+      },
+      "text": "Wilder pranked newcomer Olson by never calling cut on a kiss with Holden. Someone finally yelled it: Holden's wife.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Wilder didn't call cut to end a kissing scene she had with Holden.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Finally, someone from behind the crew yelled, \"Cut!\" It was Holden's wife.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "silent-stars-cheer",
+      "start_ms": 5578114,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Don't hate me, Joe! I did it because I need you.",
+        "cue_start_ms": 5578114,
+        "near": [
+          {
+            "text": "I need you as I've never needed you before.",
+            "cue_start_ms": 5582077
+          }
+        ]
+      },
+      "text": "At the first industry screening, Paramount invited silent film stars. They stood and cheered Swanson's comeback.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Paramount executives invited several silent film stars. At the end, they stood and cheered for Swanson's comeback.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lloyd-webber",
+      "start_ms": 5757669,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Eight master bedrooms. A sunken tub in every bathroom.",
+        "cue_start_ms": 5757669,
+        "near": [
+          {
+            "text": "That's what I'm trying to tell you. This is an enormous place.",
+            "cue_start_ms": 5752747
+          },
+          {
+            "text": "There's a bowling alley in the cellar.",
+            "cue_start_ms": 5762549
+          }
+        ]
+      },
+      "text": "Andrew Lloyd Webber later turned the film into a stage musical, which opened in London in 1993.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Andrew Lloyd Webber's musical adaptation that bowed on the London stage in 1993",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eleven-noms",
+      "start_ms": 5979182,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What are you doing, Joe?",
+        "cue_start_ms": 5979182,
+        "near": [
+          {
+            "text": "Tell me everything is just as it was, Joe.",
+            "cue_start_ms": 5968338
+          }
+        ]
+      },
+      "text": "The film earned 11 Academy Award nominations and won three, including the story and screenplay award.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "was nominated for 11 Academy Awards, including nominations in all four acting categories, and won three",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Ultimately it won awards for Best Story and Screenplay, Score and Art Direction.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fan-mail",
+      "start_ms": 6093588,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There aren't any fan letters except the ones you write!",
+        "cue_start_ms": 6093588,
+        "near": [
+          {
+            "text": "Tell her there isn't going to be any picture!",
+            "cue_start_ms": 6091753
+          },
+          {
+            "text": "That isn't true! Max!",
+            "cue_start_ms": 6096466
+          }
+        ]
+      },
+      "text": "Max writing the fan letters was von Stroheim's own idea, one of several he gave Wilder.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "He also offered other suggestions Wilder used, including the revelation that Max was writing all of Norma's fan mail.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ages",
+      "start_ms": 6117695,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You heard him. I'm a star!",
+        "cue_start_ms": 6113316,
+        "near": [
+          {
+            "text": "Norma, you're a woman of 50. Now, grow up!",
+            "cue_start_ms": 6117695
+          }
+        ]
+      },
+      "text": "Swanson was 50 when filming began. Montgomery Clift, the first choice for Joe, was 28.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "(Clift was 28 and Swanson was 50 at the time production began in the spring of 1949.)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ageless",
+      "start_ms": 6197358,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Stars are ageless, aren't they?",
+        "cue_start_ms": 6197358,
+        "near": []
+      },
+      "text": "TCM's verdict: the film itself \"seems ageless\", even if Norma wasn't.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "Still, Sunset Boulevard seems ageless even if Norma Desmond, tragically, was not.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hopper-parsons",
+      "start_ms": 6303089,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Times City Desk? Hedda Hopper speaking.",
+        "cue_start_ms": 6303089,
+        "near": [
+          {
+            "text": "Now get off! This is more important.",
+            "cue_start_ms": 6300252
+          },
+          {
+            "text": "I'm talking from the bedroom of Norma Desmond.",
+            "cue_start_ms": 6305299
+          }
+        ]
+      },
+      "text": "Wilder wanted rival columnists Hedda Hopper and Louella Parsons both on the phone here. Parsons, sure Hopper would steal the scene, declined.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Hedda Hopper and Louella Parsons -- reporting from Norma's mansion at the end and fighting over the phone",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Realizing that former actress Hopper would easily dominate the scene, Parsons declined",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nitrate",
+      "start_ms": 6347800,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The newsreel men are here with the cameras.",
+        "cue_start_ms": 6347800,
+        "near": [
+          {
+            "text": "Or find he had stolen something?",
+            "cue_start_ms": 6345923
+          },
+          {
+            "text": "Tell them to go fly a kite! This is no time for cameras.",
+            "cue_start_ms": 6349635
+          }
+        ]
+      },
+      "text": "This was the last major Hollywood film shot on nitrate negative, a stock dropped because it was so flammable.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "this was the last major Hollywood film shot on a nitrate negative",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/afi-top-100/99390/sunset-boulevard-1950",
+          "quote": "The process was eventually abandoned because nitrate was highly flammable",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "swanson-tears",
+      "start_ms": 6442353,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Are you ready, Norma?",
+        "cue_start_ms": 6442353,
+        "near": [
+          {
+            "text": "What is the scene? Where am I?",
+            "cue_start_ms": 6446398
+          }
+        ]
+      },
+      "text": "When Swanson finished the staircase scene she burst into tears, the crew applauded, and Wilder threw her a party.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "When Swanson finished Norma's final scene, the mad staircase descent, she burst into tears and the crew applauded.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Wilder threw a party for her as soon as the shot was finished",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "staircase-retakes",
+      "start_ms": 6477513,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So they were turning after all, those cameras.",
+        "cue_start_ms": 6477513,
+        "near": [
+          {
+            "text": "Life, which can be strangely merciful, had taken pity on Norma Desmond.",
+            "cue_start_ms": 6483060
+          }
+        ]
+      },
+      "text": "Wilder came back to this descent months later: the last footage shot was retakes of it in January 1950.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "He finally finished shooting in January 1950 with re-takes of Swanson's final descent of the staircase.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stanwyck-hem",
+      "start_ms": 6523642,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I can't go on with the scene. I'm too happy!",
+        "cue_start_ms": 6523642,
+        "near": [
+          {
+            "text": "Mr. DeMille, would you mind if I say a few words? Thank you.",
+            "cue_start_ms": 6528272
+          }
+        ]
+      },
+      "text": "After a preview, Barbara Stanwyck got down at Swanson's feet to kiss the hem of her gown.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "TCM",
+          "url": "https://www.tcm.com/articles/373027/behind-the-camera-sunset-blvd",
+          "quote": "Barbara Stanwyck knelt at Swanson's feet and kissed the hem of her gown",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "close-up-afi",
+      "start_ms": 6565559,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All right, Mr. DeMille, I'm ready for my close-up.",
+        "cue_start_ms": 6565559,
+        "near": [
+          {
+            "text": "and those wonderful people out there in the dark.",
+            "cue_start_ms": 6559428
+          }
+        ]
+      },
+      "text": "This is number 7 on the American Film Institute's list of the greatest movie quotes.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "DeMille, I'm ready for my close-up.\" – #7",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "registry",
+      "start_ms": 6586000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All right, Mr. DeMille, I'm ready for my close-up.",
+        "cue_start_ms": 6565559,
+        "near": [
+          {
+            "text": "and those wonderful people out there in the dark.",
+            "cue_start_ms": 6559428
+          }
+        ]
+      },
+      "text": "In 1989 it was among the first 25 films picked for preservation in the National Film Registry.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunset Boulevard (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392136745",
+          "quote": "In 1989, the film was among the first group of 25 deemed \"culturally, historically, or aesthetically significant\" by the Library of Congress and selected for preservation in the National Film Registry.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}
