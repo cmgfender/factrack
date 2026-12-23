@@ -823,7 +823,29 @@ def timing_cases():
     forced[3]["text"] = lone["text"]
     early = cues(lambda t: t + 5000, keep=lambda t: t < 3_000_000)
     early[60]["text"] = last["anchor"]["text"]
+    def broken(speed=1):
+        """The same speech in subtitles broken up another way, 5 s later. t03's line comes behind another in one cue:
+        the lines beside it place it. Only the second half of t06's is matched, and nothing beside it: the notes around
+        it place it. t00's is late the same way, with no note before it, and t08 and t09 are both 3 s later than the
+        rest: those stay. So does t11, 2.5 s later with the lines beside it."""
+        out, at = [], [lines.index((n["start_ms"], n["anchor"]["text"])) for n in notes]
+        late = {at[8]: 3000, at[9]: 3000, **{j: 2500 for j in (at[11] - 1, at[11], at[11] + 1)}}
+        silent = {j for k in (0, 6, 8, 9) for j in (at[k] - 1, at[k] + 1)}
+        for i, (t, text) in enumerate(lines):
+            start = int(t * speed) + 5000 + late.get(i, 0)
+            cue = {"start_ms": start, "end_ms": start + 1900, "text": "[music]" if i in silent else text}
+            if i == at[3]:
+                out[-1].update(end_ms=cue["end_ms"], text=out[-1]["text"] + " " + text)
+            elif i in (at[0], at[6]):
+                words = text.split()
+                out += [dict(cue, text=" ".join(words[:2])),
+                        dict(cue, start_ms=start + 1800, end_ms=start + 3400, text=" ".join(words[2:]))]
+            else:
+                out.append(cue)
+        return out
     return [
+        case("lines-broken-up-another-way", broken()),
+        case("lines-broken-up-another-way-pal", broken(pal)),
         case("every-cue-twice", twice),
         case("line-over-two-cues", [d for c in cues(lambda t: t + 5000) for d in (
             dict(c, end_ms=c["start_ms"] + 900, text=" ".join(c["text"].split()[:3])),

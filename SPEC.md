@@ -547,7 +547,7 @@ time limit.
 ### 6.3 Steps
 
 Constants: AGREE = 1,500, WRONG = 10,000, RATIO = 4, SPEEDS = (1, 24000/25025, 25025/24000), TOLERANCE = 150,
-LEAD = 1,000, WIDE = 60,000, DENSE = 8, ENOUGH = 8, ODDS = 20.
+LEAD = 1,000, WIDE = 60,000, DENSE = 8, ENOUGH = 8, ODDS = 20, BESIDE = 5,000.
 
 **Cues a fit reads.** Only *playable* cues: the text is not blank (it has a character other than U+0009 to U+000D,
 U+001C to U+0020, U+0085, U+00A0, U+1680, U+2000 to U+200A, U+2028, U+2029, U+202F, U+205F and U+3000), start and
@@ -608,7 +608,8 @@ millisecond in every language.
    is wrong. When there are at least three matched notes, the first matched note, if matched by a near line, is
    also checked as M with P and Q the second and third, and the last, if matched by a near line, as M with P and Q
    the third-last and second-last. Decide every check first, then remove all wrong matches; those notes are now
-   unmatched (and not absent).
+   unmatched (and not absent). The offsets of the notes still matched are then **settled** (below), and every later
+   step uses the settled offsets.
 5. **Split lines.** Only when no match is left after step 2 and there is no clock: for each note with split
    candidates, take each candidate's **split start** (below) that exists and lies within 900,000 ms of its reference
    time, as the shift `split start − reference time`. If the note has at least one such shift, the largest and
@@ -661,6 +662,23 @@ these hold; otherwise there is no clock:
   earliest, and `(spread's span) × 5 ≥ (primary's span) × 4`;
 - with `quarter = floor((primary + 3) ÷ 4)`, when that is at least 3: of the earliest `quarter` primary times, and
   of the latest `quarter`, at least half are agreed (`agreed × 2 ≥ quarter`).
+
+**Settled offsets.** Two releases break the same speech into subtitles differently, so a line can turn up as the
+second half of a cue, or behind another line in one: matched, but seconds from its words. Decide every matched note
+first, from the offsets as they were before any was settled; O is the note's own.
+
+- *The lines beside it.* Take the note's lines (those step 1 tries), only the first where several have the same
+  reference time R. With `base = floor(R × S)`, look for the line among the cues whose start is within BESIDE of
+  `base + O` and, if none says the same thing, among the joined pairs (6.2) that start there. When there are hits and
+  the latest starts at most AGREE after the earliest, the line's offset is `earliest start − base`; otherwise it has
+  none. If at least 2 of these offsets are within TOLERANCE of O, O stays. If not, and at least 2 of them differ from
+  O by more than `2 × TOLERANCE`, and the lowest and highest of those differ by at most TOLERANCE, O becomes
+  `floor((lowest + highest) ÷ 2)`.
+- *The notes around it.* When the lines beside it decide neither, take up to 3 matched notes before it and up to 3
+  after it, the nearest first, passing over one whose match is the same pair as the note's own or as one already
+  taken on that side. If there are none, or the offset of any is within `2 × TOLERANCE` of O, O stays. Otherwise
+  let *middle* be the one at index `floor(n ÷ 2)` of their n offsets in ascending order: when at least 3 of them are
+  within TOLERANCE of middle, at least one of these on each side, O becomes middle.
 
 **Split start.** A line of at least 6 words, 4 of them different, may have been split over consecutive cues that
 each match it in part. Its *hits* are the starts of the single cues, anywhere in the copy, that say the same thing

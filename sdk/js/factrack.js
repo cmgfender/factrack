@@ -389,6 +389,7 @@ function similarWords(wa, wb) {
 const ANYWHERE_MIN_WORDS = 3;  // a line looked for in the whole copy needs this many words
 const AGREE_MS = 1500, WINDOW_MS = 15 * 60000, JOIN_GAP_MS = 1500, WRONG_LINE_MS = 10000;
 const WRONG_RATIO = 4;     // a match this many times further from both neighbours than they are from each other is wrong
+const BESIDE_MS = 5000;    // how far from where its note was matched a line beside it is looked for
 const NEAR_MIN_WORDS = 2;  // a one-word near line ("No!") is said all through a film: never tried
 const ENOUGH_NOTES = 8;    // with this many notes to go by, one or two matches among many absences are chance
 const LONG_ODDS = 20;      // a clock with this many times more subtitles behind it outweighs a line that disagrees
@@ -650,6 +651,61 @@ function strays(found, anywhere) {
   return out;
 }
 
+// Two releases break the same speech into subtitles differently, so a note's line can turn up as the second half of a
+// cue, or behind another line in one: matched, but seconds from its words. A match on its own like that, while the
+// lines beside it or the notes around it agree on another offset, takes theirs.
+function settled(notes, offsets, found, groups, speed) {
+  const order = [...offsets.keys()].sort((a, b) => a - b);
+  const out = new Map(offsets);
+  const beside = i => {
+    const seen = new Set(), at = [];
+    for (const [text, ref] of anchors(notes[i])) {
+      if (seen.has(ref)) continue;
+      seen.add(ref);
+      const base = Math.trunc(ref * speed), words = normalize(text);
+      for (const group of groups) {
+        let first = null, last = null;
+        for (const [start] of group.saying(words)) {
+          if (Math.abs(start - base - offsets.get(i)) > BESIDE_MS) continue;
+          first = first === null ? start : Math.min(first, start);
+          last = last === null ? start : Math.max(last, start);
+        }
+        if (first === null) continue;
+        if (last - first <= AGREE_MS) at.push(first - base);
+        break;
+      }
+    }
+    return at;
+  };
+  const around = (i, side) => {
+    const near = [], seen = new Set([found.get(i).join()]);
+    for (const j of side) {  // two notes on one line are one piece of evidence
+      const pair = found.get(j).join();
+      if (seen.has(pair)) continue;
+      seen.add(pair);
+      near.push(offsets.get(j));
+      if (near.length === 3) break;
+    }
+    return near;
+  };
+  order.forEach((i, k) => {
+    const own = offsets.get(i), lines = beside(i);
+    if (lines.filter(o => Math.abs(o - own) <= CUE_TOLERANCE_MS).length >= 2) return;  // a line beside it says the same
+    const others = lines.filter(o => Math.abs(o - own) > 2 * CUE_TOLERANCE_MS);
+    if (others.length >= 2 && Math.max(...others) - Math.min(...others) <= CUE_TOLERANCE_MS) {
+      out.set(i, Math.floor((Math.min(...others) + Math.max(...others)) / 2));
+      return;
+    }
+    const before = around(i, order.slice(0, k).reverse()), after = around(i, order.slice(k + 1));
+    const near = [...before, ...after].sort((x, y) => x - y);
+    if (!near.length || near.some(o => Math.abs(o - own) <= 2 * CUE_TOLERANCE_MS)) return;
+    const middle = near[near.length >> 1];
+    const [a, b] = [before, after].map(side => side.filter(o => Math.abs(o - middle) <= CUE_TOLERANCE_MS).length);
+    if (a >= 1 && b >= 1 && a + b >= 3) out.set(i, middle);
+  });
+  return out;
+}
+
 /**
  * Fit a compiled track to this copy using its own dialogue subtitles (from parseSrt).
  * Returns { track, stats }. Notes whose scene may be missing from this copy are hidden, never shown on the
@@ -778,7 +834,7 @@ export function sync(track, cues, { edition = null, durationMs = null } = {}) {
     const gap = Math.max(WRONG_LINE_MS, WRONG_RATIO * Math.abs(p - q));
     if (Math.abs(o - p) > gap && Math.abs(o - q) > gap) wrong.add(oi);
   }
-  const offsets = new Map([...all].filter(([i]) => !wrong.has(i)));
+  const offsets = settled(notes, new Map([...all].filter(([i]) => !wrong.has(i))), found, groups, speed);
   const matched = [...offsets.keys()];  // in note order
   const vals = [...offsets.values()];
   const uniform = vals.length > 0 && Math.max(...vals) - Math.min(...vals) <= AGREE_MS;

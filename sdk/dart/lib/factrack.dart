@@ -554,6 +554,7 @@ bool _similarWords(List<String> wa, List<String> wb) {
 
 const _agreeMs = 1500, _windowMs = 15 * 60000, _joinGapMs = 1500, _wrongLineMs = 10000;
 const _wrongRatio = 4; // a match this many times further from both neighbours than they are from each other is wrong
+const _besideMs = 5000; // how far from where its note was matched a line beside it is looked for
 const _anywhereMinWords = 3; // a line looked for in the whole copy needs this many words
 const _nearMinWords = 2; // a one-word near line ("No!") is said all through a film: never tried
 const _enoughNotes = 8; // with this many notes to go by, one or two matches among many absences are chance
@@ -887,6 +888,62 @@ bool _nothingCut(int i, List<int> matched, Map<int, int> offsets) {
   return near.reduce(max) - near.reduce(min) <= _agreeMs;
 }
 
+/// Two releases break the same speech into subtitles differently, so a note's line can turn up as the second half of
+/// a cue, or behind another line in one: matched, but seconds from its words. A match on its own like that, while the
+/// lines beside it or the notes around it agree on another offset, takes theirs.
+Map<int, int> _settled(
+    List<Json> notes, Map<int, int> offsets, Map<int, List<int>> found, List<_Lines> groups, double speed) {
+  final order = offsets.keys.toList()..sort();
+  final out = Map.of(offsets);
+
+  List<int> beside(int i) {
+    final seen = <int>{}, at = <int>[];
+    for (final line in _anchors(notes[i])) {
+      if (!seen.add(line.value)) continue;
+      final base = (line.value * speed).truncate(), words = normalize(line.key);
+      for (final group in groups) {
+        int? first, last;
+        for (final start in group.saying(words)) {
+          if ((start - base - offsets[i]!).abs() > _besideMs) continue;
+          first = first == null ? start : min(first, start);
+          last = last == null ? start : max(last, start);
+        }
+        if (first == null) continue;
+        if (last! - first <= _agreeMs) at.add(first - base);
+        break;
+      }
+    }
+    return at;
+  }
+
+  List<int> around(int i, Iterable<int> side) {
+    final near = <int>[], seen = {found[i]!.join(',')};
+    for (final j in side) {
+      if (!seen.add(found[j]!.join(','))) continue; // two notes on one line are one piece of evidence
+      near.add(offsets[j]!);
+      if (near.length == 3) break;
+    }
+    return near;
+  }
+
+  for (var k = 0; k < order.length; k++) {
+    final i = order[k], own = offsets[i]!, lines = beside(i);
+    if (lines.where((o) => (o - own).abs() <= _cueToleranceMs).length >= 2) continue; // a line beside it says the same
+    final others = [for (final o in lines) if ((o - own).abs() > 2 * _cueToleranceMs) o];
+    if (others.length >= 2 && others.reduce(max) - others.reduce(min) <= _cueToleranceMs) {
+      out[i] = ((others.reduce(min) + others.reduce(max)) / 2).floor();
+      continue;
+    }
+    final before = around(i, order.sublist(0, k).reversed), after = around(i, order.sublist(k + 1));
+    final near = [...before, ...after]..sort();
+    if (near.isEmpty || near.any((o) => (o - own).abs() <= 2 * _cueToleranceMs)) continue;
+    final middle = near[near.length >> 1];
+    int agree(List<int> side) => side.where((o) => (o - middle).abs() <= _cueToleranceMs).length;
+    if (agree(before) >= 1 && agree(after) >= 1 && agree(before) + agree(after) >= 3) out[i] = middle;
+  }
+  return out;
+}
+
 /// Matches found only by looking through the whole copy that the matches around them don't bear out: a line said
 /// again elsewhere, or (while a stream arrives) an early copy of a line whose own scene is still to come.
 Set<int> _strays(Map<int, List<int>> found, Set<int> anywhere) {
@@ -1085,7 +1142,7 @@ SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? duration
     final gap = max(_wrongLineMs, _wrongRatio * (p - q).abs());
     if ((o - p).abs() > gap && (o - q).abs() > gap) wrong.add(t[1]);
   }
-  final offsets = {for (final i in idx) if (!wrong.contains(i)) i: all[i]!};
+  final offsets = _settled(notes, {for (final i in idx) if (!wrong.contains(i)) i: all[i]!}, found, groups, speed);
   final kept0 = offsets.keys.toList();
   final vals = offsets.values.toList();
   final uniform = vals.isNotEmpty && vals.reduce(max) - vals.reduce(min) <= _agreeMs;

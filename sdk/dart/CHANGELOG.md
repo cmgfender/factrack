@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Fitting (SPEC 6.3, "Settled offsets"): when a copy's subtitles break a line up another way, its note was matched but
+  placed up to a few seconds early or late. Such a note now takes the time the lines beside it, or the notes around
+  it, agree on. Tried on every community title with a fifth of its lines split and a fifth joined: notes more than a
+  second off went from 2,012 to 196 of 24,511. No existing case changes; 2 new ones in `fit.json`.
+
 ## 0.2.2
 
 - Finding the title (SPEC Appendix D): a file named by date (`The Daily Show - 2024-03-05.mkv`) or by a number with
