@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sally-special",
+  "start_ms": 1892822,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- Hey there, Mater. - Howdy, Sally.",
+    "cue_start_ms": 1892822,
+    "near": [
+      {
+        "text": "I'll keep that in mind.",
+        "cue_start_ms": 1890720
+      },
+      {
+        "text": "- Hi, folks! - Good morning!",
+        "cue_start_ms": 1895592
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Sally is a 2002 Porsche 911 Carrera. In 2022 Porsche built a one-off \"Sally Special\" 911 with Pixar as a tribute.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: List of Cars characters",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390735068",
+      "quote": "She is a 2002 Porsche 911 Carrera.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: List of Cars characters",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390735068",
+      "quote": "In 2022, Porsche made a one-off Porsche 911 in collaboration with Pixar as a tribute to the character, referred to as the \"Sally Special\".",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
