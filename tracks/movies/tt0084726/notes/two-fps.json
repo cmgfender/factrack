@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "two-fps",
+  "start_ms": 4849386,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "If they go in there, we'll lose them.",
+    "cue_start_ms": 4849386,
+    "near": [
+      {
+        "text": "Reliant is closing.",
+        "cue_start_ms": 4837917
+      },
+      {
+        "text": "Explain it to them.",
+        "cue_start_ms": 4852515
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The nebula footage was shot at two frames per second, so it seems to swirl faster on screen.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+      "quote": "All the footage was shot at two frames per second to give the illusion of faster movement.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
