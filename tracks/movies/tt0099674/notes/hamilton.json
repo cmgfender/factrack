@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "hamilton",
+  "start_ms": 4095008,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Michael Corleone has had a diabetic stroke. I wanted you to know about it.",
+    "cue_start_ms": 4095008,
+    "near": [
+      {
+        "text": "Mr. Harrison, you said it was urgent. Have you come to confess your sins?",
+        "cue_start_ms": 4088460
+      },
+      {
+        "text": "He's in a coma. I'm here to insist the deal goes through in any event.",
+        "cue_start_ms": 4100430
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "B.J. Harrison is George Hamilton, famous for his deep tan, playing the part written to replace Tom Hagen.",
+  "category": "cast",
+  "sources": [
+    {
+      "name": "Wikipedia • George Hamilton (actor)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392964163",
+      "quote": "Hamilton is known for his deeply tanned appearance",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • The Godfather Part III",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392537879",
+      "quote": "created the character B. J. Harrison, played by George Hamilton, to replace the Hagen character",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
