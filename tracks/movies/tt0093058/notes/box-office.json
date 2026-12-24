@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "box-office",
+  "start_ms": 6250000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I saved Joker's ass.",
+    "cue_start_ms": 6398249,
+    "near": [
+      {
+        "text": "We got the sniper.",
+        "cue_start_ms": 6383526
+      },
+      {
+        "text": "I got the sniper.",
+        "cue_start_ms": 6400334
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "It grossed $46.4 million in North America and $120 million worldwide.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia • Full Metal Jacket",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392963740",
+      "quote": "total gross of $46.4 million",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Full Metal Jacket",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392963740",
+      "quote": "By 1998, the film had grossed $120 million worldwide.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
