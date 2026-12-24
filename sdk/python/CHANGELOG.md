@@ -18,6 +18,8 @@
 
 ## 0.2.2
 
+- Wrapping a note into subtitle lines is about four times faster for text with nothing double-width in it, which is
+  most of it. The lines are the same as before.
 - Finding the title (SPEC Appendix D): a file named by date (`The Daily Show - 2024-03-05.mkv`) or by a number with
   no season (`[Group] One Piece - 1071.mkv`) is now an episode of its show, with no key, where it was a film to search
   for by the show's name. A bare number needs one more sign of a show (3 digits, a `[group]` tag, a season folder or
