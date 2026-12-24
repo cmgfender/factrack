@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ign",
+  "start_ms": 3201000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I found the configuration file of the rootkit with a pattern of IP addresses.",
+    "cue_start_ms": 3198120,
+    "near": [
+      {
+        "text": "Who did this?",
+        "cue_start_ms": 3194080
+      },
+      {
+        "text": "Once you decrypt it, you'll know where the hack came from.",
+        "cue_start_ms": 3205840
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "IGN gave the pilot 8.7/10, calling Malek \"positively brilliant as Elliot.\"",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia • Eps1.0 hellofriend.mov",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383687450",
+      "quote": "The episode got a rating of 8.7/10 from Amy Ratcliffe of IGN",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Eps1.0 hellofriend.mov",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383687450",
+      "quote": "Rami Malek is positively brilliant as Elliot",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
