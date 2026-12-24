@@ -10,7 +10,7 @@
   film's second half only, the notes from the first half piled up at 0:00; with one that stops early, a line said twice
   pulled late notes to the start; and another film's subtitles could move every note by one shared line. Those notes are
   now hidden, or the shared lines ignored. On copies of 220 films' dialogue broken in those ways, notes at the wrong
-  moment went from about 4,000 to 9, with no more right ones lost. `sync` takes an optional `live`, for dialogue that
+  moment went from 3,999 to 7, and one more right one was lost. `sync` takes an optional `live`, for dialogue that
   is still arriving, which a session sets itself. 8 new cases in `fit.json`, and one session.
 - Reading subtitles (SPEC 6.1): a junk line (a long run of `<`, `{\`, spaces or digits) took the square of its length,
   so a damaged file could keep an app busy for minutes. It is read once now. A character reference with thousands of digits no longer raises an error. The cues are the same: 4 new cases in
