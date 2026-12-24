@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "tower-goof",
+  "start_ms": 4717756,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "...erected in this country by Theodore Roosevelt in 1915.",
+    "cue_start_ms": 4717756,
+    "near": [
+      {
+        "text": "Devils Tower, Wyoming was the first national monument...",
+        "cue_start_ms": 4714377
+      },
+      {
+        "text": "Thousands of civilian refugees are fleeing the area...",
+        "cue_start_ms": 4721760
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The newscast's date is off: the real Devils Tower became the nation's first national monument in 1906.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia • Devils Tower",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391100484",
+      "quote": "in 1906, Devils Tower became the nation's first national monument",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
