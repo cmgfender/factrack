@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "housing",
+  "start_ms": 4015000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "All systems normal.",
+    "cue_start_ms": 3986920,
+    "near": [
+      {
+        "text": "The cooling system's rebooting by itself.",
+        "cue_start_ms": 3898160
+      },
+      {
+        "text": "Cooling system's at full power.",
+        "cue_start_ms": 3988560
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The camera was so new that no underwater housing existed. Underwater DP Pete Romano 3D-printed his own from ARRI's CAD data.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide (Ian Failes, 2015)",
+      "url": "https://www.fxguide.com/?p=59879",
+      "quote": "it was so hot off the press that we didn’t have an underwater camera housing",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "fxguide (Ian Failes, 2015)",
+      "url": "https://www.fxguide.com/?p=59879",
+      "quote": "had to get the CAD data from ARRI and then 3d-print his own version of the 65 housing",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

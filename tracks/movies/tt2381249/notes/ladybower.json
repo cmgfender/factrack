@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ladybower",
+  "start_ms": 3850000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "That current will carry you to the torus.",
+    "cue_start_ms": 3810480,
+    "near": [
+      {
+        "text": "I'm in the elevator.",
+        "cue_start_ms": 3797920
+      },
+      {
+        "text": "Once you're there, I'll shut it down.",
+        "cue_start_ms": 3813000
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The water intake is real: an overflow at Ladybower Reservoir in England. They waited three months for enough rain to fill it.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "fxguide (Ian Failes, 2015)",
+      "url": "https://www.fxguide.com/?p=59879",
+      "quote": "Double Negative supervisor Ken Hahn filmed an inlet at Ladybower Reservoir that would fill the green hole.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "fxguide (Ian Failes, 2015)",
+      "url": "https://www.fxguide.com/?p=59879",
+      "quote": "We waited three months for enough rain to fall in England and the water filled up.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

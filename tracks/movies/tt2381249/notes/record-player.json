@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "record-player",
+  "start_ms": 412160,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- Coltrane. - Piano?",
+    "cue_start_ms": 412160,
+    "near": [
+      {
+        "text": "- Jazz. - Sax?",
+        "cue_start_ms": 410160
+      },
+      {
+        "text": "Monk.",
+        "cue_start_ms": 414160
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The message coming on a record is a nod to the record player in the original TV series.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "fxguide (Ian Failes, 2015)",
+      "url": "https://www.fxguide.com/?p=59879",
+      "quote": "There's the record-player at the beginning of the movie which is a nod to the record player in the original Mission TV series.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

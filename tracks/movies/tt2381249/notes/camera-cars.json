@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "camera-cars",
+  "start_ms": 4524560,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Go! Go! Go!",
+    "cue_start_ms": 4524560,
+    "near": [
+      {
+        "text": "Shit!",
+        "cue_start_ms": 4496160
+      },
+      {
+        "text": "I'm okay! I'm okay! I'm okay!",
+        "cue_start_ms": 4529640
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Camera cars usually stay under 25 mph. Here they stripped the crew off and used remote cameras; on the highway the slowest they went was 100 mph.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Roadracing World (2015)",
+      "url": "https://www.roadracingworld.com/news/how-an-article-in-roadracing-world-led-to-a-scene-in-mission-impossible-rogue-nation/",
+      "quote": "Normally, it is forbidden to go faster than 25 mph",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Roadracing World (2015)",
+      "url": "https://www.roadracingworld.com/news/how-an-article-in-roadracing-world-led-to-a-scene-in-mission-impossible-rogue-nation/",
+      "quote": "When we were out on the highways the slowest we were going was 100 mph",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
