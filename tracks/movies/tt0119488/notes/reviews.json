@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "reviews",
+  "start_ms": 6706000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "These are the police.",
+    "cue_start_ms": 6701080,
+    "near": [
+      {
+        "text": "Tell him we're having a discussion about the death of an actor at a motel.",
+        "cue_start_ms": 6697076
+      },
+      {
+        "text": "What do you want?",
+        "cue_start_ms": 6708922
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "On Rotten Tomatoes, 162 of 163 reviews are positive (99%). Metacritic scores it 90.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia • L.A. Confidential (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392745602",
+      "quote": "holds an approval rating of 99% and an average rating of 9/10, with 162 out of 163 reviews being positive",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • L.A. Confidential (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392745602",
+      "quote": "On Metacritic the film has a weighted average score of 90 out of 100",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
