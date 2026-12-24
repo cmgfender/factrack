@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "18-million",
+  "start_ms": 8150000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Very helpful.",
+    "cue_start_ms": 8083784,
+    "near": [
+      {
+        "text": "A large, white jewel.",
+        "cue_start_ms": 8079530
+      },
+      {
+        "text": "Well...",
+        "cue_start_ms": 8230764
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "For one shot of Smaug bursting from the hoard, Weta simulated 18 million coins at once, with a new solver written for the job.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Computer Graphics World (Barbara Robertson)",
+      "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+      "quote": "In that shot, we simulated 18 million coins at once",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Computer Graphics World (Barbara Robertson)",
+      "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+      "quote": "we had to write a new rigid-body solver that could move millions of coins quickly",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

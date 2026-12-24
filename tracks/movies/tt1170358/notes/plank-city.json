@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "plank-city",
+  "start_ms": 5046792,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Times are hard.",
+    "cue_start_ms": 5046792,
+    "near": [
+      {
+        "text": "Folk in this town are struggling.",
+        "cue_start_ms": 5044373
+      },
+      {
+        "text": "Food is scarce.",
+        "cue_start_ms": 5048168
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Digital Lake-town covers about 50 acres, with 1,400 unique, crooked buildings. Weta modeled millions of planks.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Computer Graphics World (Barbara Robertson)",
+      "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+      "quote": "a large area of approximately 50 acres filled with 1,400 highly detailed buildings",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Computer Graphics World (Barbara Robertson)",
+      "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+      "quote": "We made millions of planks.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
