@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "gunship",
+  "start_ms": 3353725,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Where's the gunship?",
+    "cue_start_ms": 3353725,
+    "near": [
+      {
+        "text": "Bruce! Bruce!",
+        "cue_start_ms": 3320400
+      },
+      {
+        "text": "Is that it?",
+        "cue_start_ms": 3374955
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The helicopter is CG, but the fire when the Hulk takes it down came from real pipes.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia • The Incredible Hulk (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+      "quote": "Pipes blew fire for when the Hulk strikes down the computer-generated helicopter.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
