@@ -11,6 +11,12 @@ from factrack_client import (DEFAULT_LANG, DEFAULT_LEVEL, DEFAULT_SET, LEVELS, S
                              compile_track, languages, note_text, rank, ranked)
 
 
+def title_dirs(root: Path) -> list[Path]:
+    """Every title folder under `root`: the ones that hold a title.json. A note can be called "title" as well, and
+    notes/title.json is that note, not another title."""
+    return sorted(p.parent for p in root.rglob("title.json") if p.parent.name not in ("notes", "facts"))
+
+
 def load_bundle(title_dir: str | Path) -> dict:
     """Read tracks/.../{title}/title.json and every notes/*.json into one bundle."""
     d = Path(title_dir)

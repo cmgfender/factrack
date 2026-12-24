@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from factrack_compile import LEVELS, SETS, compile_track, languages, load_bundle, published, ranked, read_ratings  # noqa: E402
+from factrack_compile import LEVELS, SETS, compile_track, languages, load_bundle, published, ranked, read_ratings, title_dirs  # noqa: E402
 
 
 def write(path: Path, obj) -> None:
@@ -71,8 +71,7 @@ def build(src: Path, out: Path) -> dict:
     about = src.parent / "repository.json"  # who publishes these notes, and where new ones go (SPEC 3.6)
     if about.exists():
         index["repository"] = json.loads(about.read_text(encoding="utf-8"))
-    for title_json in sorted(src.rglob("title.json")):
-        d = title_json.parent
+    for d in title_dirs(src):
         rel = d.relative_to(src).as_posix()
         bundle = load_bundle(d)
         if not bundle["notes"]:  # only facts waiting for a time (SPEC 3.7): nothing an app can show yet

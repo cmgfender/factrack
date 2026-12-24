@@ -19,7 +19,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from factrack_compile import languages, load_bundle, published  # noqa: E402
+from factrack_compile import languages, load_bundle, published, title_dirs  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
 import factrack_client as fk  # noqa: E402
@@ -117,13 +117,13 @@ def write(out: Path, root: Path = TRACKS) -> int:
 
 def _dirs(paths: list[str], root: Path = TRACKS) -> list[Path]:
     if not paths:
-        return sorted(p.parent for p in root.rglob("title.json"))
+        return title_dirs(root)
     out = []
     for p in paths:
         p = Path(p)
         p = p if p.is_absolute() or p.parts[:1] == ("tracks",) else Path("tracks") / p
         p = ROOT / p if not p.is_absolute() else p
-        out += [p] if (p / "title.json").exists() else sorted(x.parent for x in p.rglob("title.json"))
+        out += [p] if (p / "title.json").exists() else title_dirs(p)
     return out
 
 

@@ -36,6 +36,8 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from factrack_compile import title_dirs  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LABEL = "ratings"
@@ -87,16 +89,16 @@ class GitHub:
 def titles(root: Path = ROOT) -> list[tuple[str, dict, list[dict]]]:
     """(path like movies/tt0111161, title.json, notes in time order) for every title folder."""
     out = []
-    for t in sorted((root / "tracks").rglob("title.json")):
+    for d in title_dirs(root / "tracks"):
         try:
-            title = json.loads(t.read_text(encoding="utf-8"))
-            notes = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((t.parent / "notes").glob("*.json"))]
+            title = json.loads((d / "title.json").read_text(encoding="utf-8"))
+            notes = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((d / "notes").glob("*.json"))]
         except (OSError, ValueError):
             continue
         notes = [n for n in notes if isinstance(n, dict) and isinstance(n.get("id"), str)]
         if not notes:  # only facts waiting for a time: nothing to rate until one is placed
             continue
-        out.append((t.parent.relative_to(root / "tracks").as_posix(), title, sorted(
+        out.append((d.relative_to(root / "tracks").as_posix(), title, sorted(
             notes, key=lambda n: (n.get("start_ms") if isinstance(n.get("start_ms"), int) else 0, n["id"]))))
     return out
 
