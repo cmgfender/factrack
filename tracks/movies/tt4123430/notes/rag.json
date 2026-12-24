@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "rag",
+  "start_ms": 2238070,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Paris is done for us now.",
+    "cue_start_ms": 2238070,
+    "near": [
+      {
+        "text": "Pack it up.",
+        "cue_start_ms": 2236777
+      },
+      {
+        "text": "The boy with the Maledictus, what do you know about him?",
+        "cue_start_ms": 2269769
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That line cues a fully digital circus folding into itself until the whole tent is a smoking rag Skender pockets.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Computer Graphics World",
+      "url": "https://www.cgw.com/Press-Center/In-Focus/2019/Fantastic-Beasts-2-Magic-in-the-Real-World.aspx",
+      "quote": "everything in the tent ends up as a smoking rag on the floor that he pops into his pocket",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Computer Graphics World",
+      "url": "https://www.cgw.com/Press-Center/In-Focus/2019/Fantastic-Beasts-2-Magic-in-the-Real-World.aspx",
+      "quote": "We had a full-digital version of the circus set and its contents.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
