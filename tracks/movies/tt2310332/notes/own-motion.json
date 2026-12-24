@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "own-motion",
+  "start_ms": 5813850,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "They're rallying to their king.",
+    "cue_start_ms": 5813850,
+    "near": [
+      {
+        "text": "They're rallying.",
+        "cue_start_ms": 5809387
+      },
+      {
+        "text": "Any man who wants to give their last...",
+        "cue_start_ms": 5831117
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Each of those thousands of dwarves has its own edited motion-capture performance, fed through Massive.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "The Art of VFX (Mike Cozens interview)",
+      "url": "https://www.artofvfx.com/?p=10992",
+      "quote": "Massive could then “Massify” all this motion and still use the Massive rendering power to generate the final characters.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "The Art of VFX (Mike Cozens interview)",
+      "url": "https://www.artofvfx.com/?p=10992",
+      "quote": "you had original, edited motion on each of the thousands of characters in shot",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
