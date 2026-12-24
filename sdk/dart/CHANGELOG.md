@@ -6,6 +6,10 @@
   placed up to a few seconds early or late. Such a note now takes the time the lines beside it, or the notes around
   it, agree on. Tried on every community title with a fifth of its lines split and a fifth joined: notes more than a
   second off went from 2,012 to 196 of 24,511. No existing case changes; 2 new ones in `fit.json`.
+- Reading subtitles (SPEC 6.1): a junk line (a long run of `<`, `{\`, spaces or digits) took the square of its length,
+  so a damaged file could keep an app busy for minutes. It is read once now. A character reference or an
+  `MPEGTS` time too long for an `int` no longer throws. The cues are the same: 4 new cases in
+  `parse-timestamp-map.json`, 1 in `render`.
 
 ## 0.2.2
 

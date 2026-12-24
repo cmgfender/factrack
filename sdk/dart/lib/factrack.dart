@@ -1441,18 +1441,36 @@ Json? mergeAll(List<Json?> bundles, [List<Cue>? dialogue]) {
 // ------------------------------------------------------------ subtitles in and out
 
 // Whitespace exactly as JavaScript's \s. (Dart's String.trim also strips U+0085, which the spec doesn't.)
-final _wsEnds = RegExp(r'^\s+|\s+$');
-String _trim(String s) => s.replaceAll(_wsEnds, '');
+final _space = RegExp(r'\s');
 
-final _time = RegExp(r'(?:(\d+):)?(\d{2}):(\d{2})[,.](\d{1,3})'); // WebVTT may leave out the hours
+String _trim(String s) {
+  var a = 0, b = s.length;
+  while (a < b && _space.hasMatch(s[a])) {
+    a++;
+  }
+  while (b > a && _space.hasMatch(s[b - 1])) {
+    b--;
+  }
+  return s.substring(a, b);
+}
+
+final _time = RegExp(r'(?:(\d{1,7}):)?(\d{2}):(\d{2})[,.](\d{1,3})'); // WebVTT may leave out the hours
 final _entity = RegExp(r'&(amp|lt|gt|quot|apos|nbsp|lrm|rlm);|&#([0-9]+);|&#[xX]([0-9a-fA-F]+);');
 const _named = {'amp': '&', 'lt': '<', 'gt': '>', 'quot': '"', 'apos': "'", 'nbsp': '\u00a0', 'lrm': '\u200e', 'rlm': '\u200f'};
 String _decode(String s) => s.replaceAllMapped(_entity, (m) {
       if (m[1] != null) return _named[m[1]]!;
-      final cp = m[2] != null ? int.parse(m[2]!) : int.parse(m[3]!, radix: 16);
+      final cp = (m[2] != null ? int.tryParse(m[2]!) : int.tryParse(m[3]!, radix: 16)) ?? 0; // null: too long for an int
       return cp > 0 && cp <= 0x10FFFF && !(cp >= 0xD800 && cp <= 0xDFFF) ? String.fromCharCode(cp) : m[0]!;
     });
-final _tags = RegExp(r'<[^>]+>|\{\\[^}]*\}');
+// A tag that is never closed is read to the end of its line once, not again from every "<" after it: a long line of
+// them took the square of its length.
+final _tags = RegExp(r'<[^>]+(>|$)|\{\\[^}]*(\}|$)');
+final _angle = RegExp(r'<[^>]+(>|$)'), _curly = RegExp(r'\{\\[^}]*(\}|$)');
+String _untag(String line) => line.replaceAllMapped(_tags, (m) {
+      if ((m[1] ?? '') != '' || (m[2] ?? '') != '') return '';
+      // nothing after it closes this kind, but the other kind may close
+      return m[0]!.replaceAllMapped(m[0]![0] == '<' ? _curly : _angle, (k) => k[1] != '' ? '' : k[0]!);
+    });
 
 /// A copy's dialogue subtitles, tags removed.
 /// The MPEG-TS time (90 kHz) of the copy's start in HLS streams, Plex's included.
@@ -1473,7 +1491,7 @@ int _tsShift(String header, int zero) {
       final t = k == 'LOCAL' ? RegExp('^${_time.pattern}\$').firstMatch(v) : null;
       if (t != null) {
         local = _toMs(t);
-      } else if (k == 'MPEGTS' && RegExp(r'^\d+$').hasMatch(v)) {
+      } else if (k == 'MPEGTS' && RegExp(r'^\d{1,18}$').hasMatch(v)) {
         mpegts = int.parse(v);
       }
     }
@@ -1527,7 +1545,7 @@ List<Cue> parseSrt(String text, {int tsZero = defaultTsZero}) {
     // An hours figure no video has: longer than an int can hold, it would throw instead of being skipped.
     if (ms.any((m) => (m![1] ?? '').length > 6)) continue;
     final body = lines.sublist(t + 1).map((l) {
-      final x = l.replaceAll(_tags, '');
+      final x = _untag(l);
       return _trim(vtt ? _decode(x) : x);
     }).where((l) => l.isNotEmpty).toList();
     if (body.isNotEmpty) {

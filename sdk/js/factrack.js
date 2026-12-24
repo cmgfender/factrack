@@ -982,7 +982,7 @@ export function toCut(track, { edition, durationMs } = {}) {
 
 // ------------------------------------------------------------ subtitles in and out
 
-const TIME = /(?:(\d+):)?(\d{2}):(\d{2})[,.](\d{1,3})/;  // WebVTT may leave out the hours
+const TIME = /(?:(\d{1,7}):)?(\d{2}):(\d{2})[,.](\d{1,3})/;  // WebVTT may leave out the hours
 const ENTITY = /&(amp|lt|gt|quot|apos|nbsp|lrm|rlm);|&#([0-9]+);|&#[xX]([0-9a-fA-F]+);/g;
 const NAMED = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: "\u00a0", lrm: "\u200e", rlm: "\u200f" };
 const entity = (m, name, dec, hex) => {
@@ -990,7 +990,12 @@ const entity = (m, name, dec, hex) => {
   const cp = dec ? parseInt(dec, 10) : parseInt(hex, 16);
   return cp > 0 && cp <= 0x10FFFF && !(cp >= 0xD800 && cp <= 0xDFFF) ? String.fromCodePoint(cp) : m;
 };
-const TAGS = /<[^>]+>|\{\\[^}]*\}/g;
+// A tag that is never closed is read to the end of its line once, not again from every "<" after it: a long line of
+// them took the square of its length.
+const TAGS = /<[^>]+(>|$)|\{\\[^}]*(\}|$)/g, ANGLE = /<[^>]+(>|$)/g, CURLY = /\{\\[^}]*(\}|$)/g;
+const untag = line => line.replace(TAGS, (m, angle, curly) => angle || curly ? "" :
+  // nothing after it closes this kind, but the other kind may close
+  m.replace(m[0] === "<" ? CURLY : ANGLE, (k, closed) => closed ? "" : k));
 
 const runtimeOf = b => obj(obj(b).reference).runtime_ms ?? null;  // absent and null are the same: no runtime
 
@@ -1068,7 +1073,7 @@ function tsShift(header, tsZero) {
       const k = (c < 0 ? part : part.slice(0, c)).trim(), v = c < 0 ? "" : part.slice(c + 1).trim();
       const t = k === "LOCAL" ? v.match(new RegExp(`^${TIME.source}$`)) : null;
       if (t) local = ((+(t[1] || 0) * 60 + +t[2]) * 60 + +t[3]) * 1000 + +t[4].padEnd(3, "0");
-      else if (k === "MPEGTS" && /^\d+$/.test(v)) mpegts = Number(v);
+      else if (k === "MPEGTS" && /^\d{1,18}$/.test(v)) mpegts = Number(v);
     }
     if (local !== null && mpegts !== null) return Math.floor((mpegts - tsZero) / 90) - local;
   }
@@ -1119,7 +1124,7 @@ export function parseSrt(text, { tsZero = TS_ZERO } = {}) {
     if (!times[0] || !times[1]) continue;
     if (times.some(m => (m[1] || "").length > 6)) continue;  // an hours figure no video has: skipped, as in every SDK
     const [start, end] = times.map(m => ((+(m[1] || 0) * 60 + +m[2]) * 60 + +m[3]) * 1000 + +m[4].padEnd(3, "0"));
-    const body = lines.slice(t + 1).map(l => { l = l.replace(TAGS, ""); return (vtt ? l.replace(ENTITY, entity) : l).trim(); }).filter(Boolean);
+    const body = lines.slice(t + 1).map(l => { l = untag(l); return (vtt ? l.replace(ENTITY, entity) : l).trim(); }).filter(Boolean);
     if (body.length) cues.push({ start_ms: Math.max(0, start + shift), end_ms: Math.max(0, end + shift), text: body.join(" "), lines: body });
   }
   return cues;

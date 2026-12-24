@@ -342,8 +342,12 @@ def render_cases():
                      ("k2", 30000, 6000, "Tabs\tand\x0bvertical tabs are spaces; NEL\x85, DEL\x7f and \x9b C1 go."))
     combined_ai = track(("u1", 9000, 8000, "Written by AI and not checked yet."))
     combined_ai["notes"][0].update(origin="ai", reviewed=False)
+    # Every character SPEC 2 calls whitespace is one, U+FEFF included and U+0085 (a control character) not: the space
+    # left behind would count as text and move the page's end
+    spaces = track(("s1", 1000, 9000, "\ufeff A byte order mark \ufeff in the text, with a no-break\u00a0space, a thin"
+                                      "\u2009space and an ideographic\u3000space, runs on to a second page of it."))
     return ({"06-untrusted-markup": markup, "07-wide-scripts": wide, "08-unchecked-ai-untrusted": ai,
-             "13-untrusted-control-characters": controls},
+             "13-untrusted-control-characters": controls, "14-every-whitespace": spaces},
             {"01-overlaps": (combined, dialogue), "02-unchecked-ai": (combined_ai, dialogue)})
 
 
@@ -436,7 +440,16 @@ def parse_cases():
             "00:00:05,000 --> 00:00:06,000\nNo number.\n\n4\n00:00:07,000 --> 00:00:08,000\nIn 1984\n",
             # byte order mark, Windows line ends, tags, a block with no timing line
             "\ufeff1\r\n00:00:01,000 --> 00:00:02,000\r\n<i>Hi</i> {\\an8}there\r\n\r\njunk\r\n\r\n"
-            "2\r\n00:00:03,5 --> 00:00:04,25\r\nShort fractions\r\n")]
+            "2\r\n00:00:03,5 --> 00:00:04,25\r\nShort fractions\r\n",
+            # Windows line ends in a cue of two lines
+            "1\r\n00:00:01,000 --> 00:00:02,000\r\nOne\r\ntwo\r\n\r\n2\r\n00:00:03,000 --> 00:00:04,000\r\nThree\r\n",
+            # tags never closed stay as written, and a closed one of the other kind after them still goes
+            "1\n00:00:01,000 --> 00:00:02,000\n1 < 2 {\\an8}and {\\ <i>so on</i>\n<<<\n<>\n{\\}x\n",
+            # hours no video has, and more digits than a number holds
+            "1\n1234567:00:01,000 --> 00:00:02,000\nNever\n\n2\n99999999999999999999:00:01,000 --> 00:00:02,000\n"
+            "Never\n\n3\n00:00:03,000 --> 00:00:04,000\nKept\n",
+            # character references that name no character stay as written
+            "WEBVTT\n\n00:01.000 --> 00:02.000\n&#65;&#0;&#x110000;&#99999999999999999999;&#xD800;&#x000000000041;\n")]
 
 
 TV_NFO = """<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
