@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `quality` and `proof_issues` no longer raise on a source whose address isn't one (`http://[`).
 - Fitting (SPEC 6.3, "Settled offsets"): when a copy's subtitles break a line up another way, its note was matched but
   placed up to a few seconds early or late. Such a note now takes the time the lines beside it, or the notes around
   it, agree on. Tried on every community title with a fifth of its lines split and a fifth joined: notes more than a
