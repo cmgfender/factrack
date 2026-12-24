@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "jump",
+  "start_ms": 5098010,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Batter up.",
+    "cue_start_ms": 5098010,
+    "near": [
+      {
+        "text": "That's my job.",
+        "cue_start_ms": 5060264
+      },
+      {
+        "text": "Yeah. They're freaking out. Hit them again.",
+        "cue_start_ms": 5127164
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Cruise really made this jump, but not in Shanghai: he leapt from a set built on top of a parking garage at Universal Studios.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Computer Graphics World (Roger Guyett interview, 2006)",
+      "url": "https://www.cgw.com/Publications/CGW/2006/Volume-29-Issue-5-May-2006-/Mission-Possible.aspx",
+      "quote": "Tom physically jumped off a building, but it wasn’t a building in Shanghai.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Computer Graphics World (Roger Guyett interview, 2006)",
+      "url": "https://www.cgw.com/Publications/CGW/2006/Volume-29-Issue-5-May-2006-/Mission-Possible.aspx",
+      "quote": "He jumped off a matching foreground set built on top of the car park at Universal Studios.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
