@@ -392,6 +392,9 @@ const WRONG_RATIO = 4;     // a match this many times further from both neighbou
 const BESIDE_MS = 5000;    // how far from where its note was matched a line beside it is looked for
 const NEAR_MIN_WORDS = 2;  // a one-word near line ("No!") is said all through a film: never tried
 const ENOUGH_NOTES = 8;    // with this many notes to go by, one or two matches among many absences are chance
+const BEFORE_START_MS = 20000;  // a note moved back past a copy's start by this much isn't in it (a trimmed logo is shorter)
+const LONG_CUT_MS = 20 * 60000;  // few copies lack this much in one go; an incomplete subtitle file does
+const ORDER_SLACK_MS = 5000;     // notes pinned to neighbouring lines may trade places by this much
 const LONG_ODDS = 20;      // a clock with this many times more subtitles behind it outweighs a line that disagrees
 export const SPEEDS = [1.0, 24000 / 25025, 25025 / 24000];
 
@@ -707,12 +710,82 @@ function settled(notes, offsets, found, groups, speed) {
 }
 
 /**
+ * Which of the placed notes can't be where the fit put them (SPEC 6.3 step 8). Each is [its time in the reference at
+ * this copy's speed, its time in this copy, placed by a line of its own], in note order.
+ * An incomplete subtitle file, or one of the film's second half only, misleads the fit in two ways: notes from before
+ * the copy's start pile up at 0, and a line said twice stands in for one the file no longer has.
+ */
+function misplaced(placed) {
+  const out = new Set();
+  placed.forEach(([ref, at], k) => { if (at <= 0 && ref - at >= BEFORE_START_MS) out.add(k); });
+  // On either side of a leap back that no ordinary cut makes, the larger part is the copy; but a copy that really lacks
+  // a long stretch goes on after it, in order and with several notes at lines of their own.
+  const parts = [];
+  let before = 0;
+  placed.forEach(([ref, at], k) => {
+    if (out.has(k)) return;
+    if (parts.length && at - ref - before >= -LONG_CUT_MS) parts[parts.length - 1].push(k);
+    else parts.push([k]);
+    before = at - ref;
+  });
+  const joined = [];
+  const middle = times => times.sort((a, b) => a - b)[1];
+  for (const part of parts) {
+    const own = p => p.filter(k => placed[k][2]).map(k => placed[k][1]);
+    const ends = joined.length ? own(joined[joined.length - 1]).slice(-3) : [], starts = own(part).slice(0, 3);
+    if (ends.length === 3 && starts.length === 3 && middle(starts) > middle(ends)) joined[joined.length - 1].push(...part);
+    else joined.push([...part]);
+  }
+  const main = joined.reduce((best, p) => p.length > best.length ? p : best, []);
+  for (const part of joined) if (part !== main) part.forEach(k => out.add(k));
+  // What remains keeps the film's order: the longest run that does stays, and a note clearly on the wrong side of the
+  // ones around it goes. Of runs of one length, the one whose shift changes least from note to note.
+  const endsAt = [], byLength = [], length = new Map();  // the lowest time a run of each length can end at, and the notes that end one
+  for (const k of main) {
+    let lo = 0, hi = endsAt.length;
+    while (lo < hi) { const mid = (lo + hi) >> 1; if (endsAt[mid] <= placed[k][1]) lo = mid + 1; else hi = mid; }
+    length.set(k, lo);
+    endsAt[lo] = placed[k][1];
+    (byLength[lo] ||= []).push(k);
+  }
+  // How much the shift changes to this note from the one before it in its run, and that one
+  const beforeIt = k => {
+    let best = [0, null];
+    for (const j of byLength[length.get(k) - 1] || []) {
+      if (j > k || placed[j][1] > placed[k][1]) continue;
+      const change = Math.abs(placed[k][1] - placed[k][0] - placed[j][1] + placed[j][0]);
+      if (best[1] === null || change < best[0]) best = [change, j];
+    }
+    return best;
+  };
+  const run = new Set();
+  let link = null, least = Infinity;
+  for (const k of byLength[byLength.length - 1] || []) {
+    const [change] = beforeIt(k);
+    if (change < least) { least = change; link = k; }
+  }
+  for (; link !== null; link = beforeIt(link)[1]) run.add(link);
+  let latest = null, waiting = [];
+  for (const k of main) {
+    const at = placed[k][1];
+    if (run.has(k)) {
+      latest = at;
+      for (const j of waiting) if (placed[j][1] > at + ORDER_SLACK_MS) out.add(j);
+      waiting = [];
+    } else if (latest !== null && at < latest - ORDER_SLACK_MS) out.add(k);
+    else waiting.push(k);
+  }
+  return out;
+}
+
+/**
  * Fit a compiled track to this copy using its own dialogue subtitles (from parseSrt).
  * Returns { track, stats }. Notes whose scene may be missing from this copy are hidden, never shown on the
  * wrong scene. When the dialogue says nothing (another language, say), a cut named by `edition` or picked out by
- * `durationMs` still moves the notes, as toCut does. The input is not modified.
+ * `durationMs` still moves the notes, as toCut does. `live` says the cues are only those that have arrived so far, as in
+ * a Session. The input is not modified.
  */
-export function sync(track, cues, { edition = null, durationMs = null } = {}) {
+export function sync(track, cues, { edition = null, durationMs = null, live = false } = {}) {
   const out = clone(track);
   const notes = (Array.isArray(out.notes) ? out.notes : []).filter(usable).sort((a, b) => a.start_ms - b.start_ms || cmpStr(a.id, b.id));
   cues = fittingCues(cues);  // null, or cues that aren't cues, fit nothing
@@ -835,6 +908,16 @@ export function sync(track, cues, { edition = null, durationMs = null } = {}) {
     if (Math.abs(o - p) > gap && Math.abs(o - q) > gap) wrong.add(oi);
   }
   const offsets = settled(notes, new Map([...all].filter(([i]) => !wrong.has(i))), found, groups, speed);
+  if (offsets.size && !timing && !live) {
+    // Another film's subtitles share a "Get out of here!" or three. A few matches out of many notes say nothing about
+    // the timing when they are all over the place, are one line, or are two that need another speed to agree.
+    const end = cues.reduce((m, c) => Math.max(m, c.end_ms), 0);
+    const reached = notes.filter(n => n.start_ms <= end).length;
+    const lines = new Set([...offsets.keys()].map(i => found.get(i).join())).size;
+    const apart = Math.max(...offsets.values()) - Math.min(...offsets.values()) > WRONG_LINE_MS;
+    const chance = reached >= ENOUGH_NOTES && (lines === 1 || (lines === 2 && speed !== 1));
+    if (offsets.size <= 6 && offsets.size * 4 <= reached && (apart || chance)) { offsets.clear(); speed = 1.0; }
+  }
   const matched = [...offsets.keys()];  // in note order
   const vals = [...offsets.values()];
   const uniform = vals.length > 0 && Math.max(...vals) - Math.min(...vals) <= AGREE_MS;
@@ -854,7 +937,8 @@ export function sync(track, cues, { edition = null, durationMs = null } = {}) {
     const cut = pickCut(track, { edition, durationMs });
     if (cut && cut.map) return toCut(track, { edition, durationMs });
   }
-  const kept = [], hidden = [];
+  let kept = [], hidden = [];
+  const placed = [];
   notes.forEach((n, i) => {
     let shift, method;
     if (offsets.has(i)) { shift = offsets.get(i); method = "anchor"; }
@@ -872,11 +956,19 @@ export function sync(track, cues, { edition = null, durationMs = null } = {}) {
       shift = isInt(ref, 0) && timing[2].has(ref) ? timing[2].get(ref) : timing[1];
       method = "timing";
     } else { shift = 0; method = "scaled"; }
-    n.start_ms = Math.max(0, Math.trunc(n.start_ms * speed) + shift);
+    const ref = Math.trunc(n.start_ms * speed);
+    n.start_ms = Math.max(0, ref + shift);
     n.duration_ms = Math.max(1, Math.trunc(n.duration_ms * speed));
     n.sync = { method };
     kept.push(n);
+    placed.push([ref, ref + shift, method === "anchor"]);
   });
+  const gone = new Set(matched.length ? [...misplaced(placed)].map(k => kept[k].id) : []);
+  if (gone.size) {
+    kept = kept.filter(n => !gone.has(n.id));
+    hidden.forEach(id => gone.add(id));
+    hidden = notes.filter(n => gone.has(n.id)).map(n => n.id);
+  }
   out.notes = kept;
   if (cues.length) {
     out.reference = Object.assign({}, obj(out.reference), { runtime_ms: cues.reduce((m, c) => Math.max(m, c.end_ms), 0) });
@@ -1368,7 +1460,7 @@ export class Session {
       this.stats = null;
       return;
     }
-    const { track, stats } = sync(this.unfitted, this.cues, { edition: this.edition, durationMs: this.durationMs });
+    const { track, stats } = sync(this.unfitted, this.cues, { edition: this.edition, durationMs: this.durationMs, live: true });
     const end = Math.max(...this.cues.map(c => c.end_ms));
     track.notes = track.notes.filter(n => n.start_ms <= end);
     this.track = track; this.fitted = true; this.stats = stats;

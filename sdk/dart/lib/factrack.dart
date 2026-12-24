@@ -558,6 +558,9 @@ const _besideMs = 5000; // how far from where its note was matched a line beside
 const _anywhereMinWords = 3; // a line looked for in the whole copy needs this many words
 const _nearMinWords = 2; // a one-word near line ("No!") is said all through a film: never tried
 const _enoughNotes = 8; // with this many notes to go by, one or two matches among many absences are chance
+const _beforeStartMs = 20000; // a note moved back past a copy's start by this much isn't in it (a trimmed logo is shorter)
+const _longCutMs = 20 * 60000; // few copies lack this much in one go; an incomplete subtitle file does
+const _orderSlackMs = 5000; // notes pinned to neighbouring lines may trade places by this much
 const _longOdds = 20; // a clock with this many times more subtitles behind it outweighs a line that disagrees
 const speeds = [1.0, 24000 / 25025, 25025 / 24000];
 
@@ -973,11 +976,120 @@ Set<int> _strays(Map<int, List<int>> found, Set<int> anywhere) {
   return out;
 }
 
+/// Which of the placed notes can't be where the fit put them (SPEC 6.3 step 8): `ref` is a note's time in the reference
+/// at this copy's speed, `at` its time in this copy, `own` whether a line of its own placed it; in note order.
+/// An incomplete subtitle file, or one of the film's second half only, misleads the fit in two ways: notes from before
+/// the copy's start pile up at 0, and a line said twice stands in for one the file no longer has.
+Set<int> _misplaced(List<({int ref, int at, bool own})> placed) {
+  final out = {
+    for (var k = 0; k < placed.length; k++)
+      if (placed[k].at <= 0 && placed[k].ref - placed[k].at >= _beforeStartMs) k
+  };
+  // On either side of a leap back that no ordinary cut makes, the larger part is the copy; but a copy that really lacks
+  // a long stretch goes on after it, in order and with several notes at lines of their own.
+  final parts = <List<int>>[];
+  var before = 0;
+  for (var k = 0; k < placed.length; k++) {
+    if (out.contains(k)) continue;
+    final shift = placed[k].at - placed[k].ref;
+    if (parts.isNotEmpty && shift - before >= -_longCutMs) {
+      parts.last.add(k);
+    } else {
+      parts.add([k]);
+    }
+    before = shift;
+  }
+  int middle(List<int> times) => (times..sort())[1];
+  final joined = <List<int>>[];
+  for (final part in parts) {
+    final ends = joined.isEmpty
+        ? <int>[]
+        : [for (final k in joined.last.reversed.where((k) => placed[k].own).take(3)) placed[k].at];
+    final starts = [for (final k in part.where((k) => placed[k].own).take(3)) placed[k].at];
+    if (ends.length == 3 && starts.length == 3 && middle(starts) > middle(ends)) {
+      joined.last.addAll(part);
+    } else {
+      joined.add(part);
+    }
+  }
+  var main = <int>[];
+  for (final part in joined) {
+    if (part.length > main.length) main = part;
+  }
+  for (final part in joined) {
+    if (!identical(part, main)) out.addAll(part);
+  }
+  // What remains keeps the film's order: the longest run that does stays, and a note clearly on the wrong side of the
+  // ones around it goes. Of runs of one length, the one whose shift changes least from note to note.
+  final endsAt = <int>[]; // the lowest time a run of each length can end at
+  final byLength = <List<int>>[]; // the notes that end one, in note order
+  final length = <int, int>{};
+  for (final k in main) {
+    var lo = 0, hi = endsAt.length;
+    while (lo < hi) {
+      final mid = (lo + hi) >> 1;
+      if (endsAt[mid] <= placed[k].at) {
+        lo = mid + 1;
+      } else {
+        hi = mid;
+      }
+    }
+    length[k] = lo;
+    if (lo == endsAt.length) {
+      endsAt.add(placed[k].at);
+      byLength.add([k]);
+    } else {
+      endsAt[lo] = placed[k].at;
+      byLength[lo].add(k);
+    }
+  }
+  // How much the shift changes to this note from the one before it in its run, and that one
+  (int, int?) beforeIt(int k) {
+    var best = (0, null as int?);
+    if (length[k] == 0) return best;
+    for (final j in byLength[length[k]! - 1]) {
+      if (j > k || placed[j].at > placed[k].at) continue;
+      final change = (placed[k].at - placed[k].ref - placed[j].at + placed[j].ref).abs();
+      if (best.$2 == null || change < best.$1) best = (change, j);
+    }
+    return best;
+  }
+
+  final run = <int>{};
+  int? link;
+  var least = 0;
+  for (final k in byLength.isEmpty ? const <int>[] : byLength.last) {
+    final change = beforeIt(k).$1;
+    if (link == null || change < least) {
+      link = k;
+      least = change;
+    }
+  }
+  for (; link != null; link = beforeIt(link).$2) {
+    run.add(link);
+  }
+  int? latest;
+  var waiting = <int>[];
+  for (final k in main) {
+    final at = placed[k].at;
+    if (run.contains(k)) {
+      latest = at;
+      out.addAll(waiting.where((j) => placed[j].at > at + _orderSlackMs));
+      waiting = [];
+    } else if (latest != null && at < latest - _orderSlackMs) {
+      out.add(k);
+    } else {
+      waiting.add(k);
+    }
+  }
+  return out;
+}
+
 /// Fit a compiled track to this copy using its own dialogue subtitles (from [parseSrt]).
 /// Notes whose scene may be missing from this copy are hidden, never shown on the wrong scene. When the dialogue says
 /// nothing (another language, say), a cut named by [edition] or picked out by [durationMs] still moves the notes, as
-/// [toCut] does.
-SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? durationMs}) {
+/// [toCut] does. [live] says the cues are only those that have arrived so far, as in a [Session].
+SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? durationMs, bool live = false}) {
   final out = _clone(track);
   final notes = [
     for (final n in out['notes'] is List ? out['notes'] as List : const [])
@@ -1143,6 +1255,19 @@ SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? duration
     if ((o - p).abs() > gap && (o - q).abs() > gap) wrong.add(t[1]);
   }
   final offsets = _settled(notes, {for (final i in idx) if (!wrong.contains(i)) i: all[i]!}, found, groups, speed);
+  if (offsets.isNotEmpty && timing == null && !live) {
+    // Another film's subtitles share a "Get out of here!" or three. A few matches out of many notes say nothing about
+    // the timing when they are all over the place, are one line, or are two that need another speed to agree.
+    final end = cues.map((c) => c.endMs).reduce(max);
+    final reached = notes.where((n) => (n['start_ms'] as int) <= end).length;
+    final lines = {for (final i in offsets.keys) (found[i]![0], found[i]![1])}.length;
+    final apart = offsets.values.reduce(max) - offsets.values.reduce(min) > _wrongLineMs;
+    final chance = reached >= _enoughNotes && (lines == 1 || (lines == 2 && speed != 1));
+    if (offsets.length <= 6 && offsets.length * 4 <= reached && (apart || chance)) {
+      offsets.clear();
+      speed = 1.0;
+    }
+  }
   final kept0 = offsets.keys.toList();
   final vals = offsets.values.toList();
   final uniform = vals.isNotEmpty && vals.reduce(max) - vals.reduce(min) <= _agreeMs;
@@ -1167,7 +1292,8 @@ SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? duration
       return toCut(track, edition: edition, durationMs: durationMs);
     }
   }
-  final kept = <Json>[], hidden = <String>[];
+  var kept = <Json>[], hidden = <String>[];
+  final placed = <({int ref, int at, bool own})>[];
   for (var i = 0; i < notes.length; i++) {
     final n = notes[i];
     int shift;
@@ -1202,12 +1328,19 @@ SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? duration
       shift = 0;
       method = 'scaled';
     }
-    final start = ((n['start_ms'] as int) * speed).truncate() + shift;
+    final ref = ((n['start_ms'] as int) * speed).truncate(), start = ref + shift;
     n['start_ms'] = start < 0 ? 0 : start;
     final length = ((n['duration_ms'] as int) * speed).truncate();
     n['duration_ms'] = length < 1 ? 1 : length;
     n['sync'] = {'method': method};
     kept.add(n);
+    placed.add((ref: ref, at: start, own: method == 'anchor'));
+  }
+  final gone = {if (kept0.isNotEmpty) for (final k in _misplaced(placed)) kept[k]['id'] as String};
+  if (gone.isNotEmpty) {
+    kept = kept.where((n) => !gone.contains(n['id'])).toList();
+    gone.addAll(hidden);
+    hidden = [for (final n in notes) if (gone.contains(n['id'])) n['id'] as String];
   }
   out['notes'] = kept;
   if (cues.isNotEmpty) {
@@ -1847,7 +1980,7 @@ class Session {
       stats = null;
       return;
     }
-    final r = sync(u, cues, edition: edition, durationMs: durationMs);
+    final r = sync(u, cues, edition: edition, durationMs: durationMs, live: true);
     final end = cues.map((c) => c.endMs).reduce(max);
     final out = r.track;
     out['notes'] = (out['notes'] as List).where((n) => (n as Map)['start_ms'] as int <= end).toList();
