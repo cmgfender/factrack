@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "coffee-scout",
+  "start_ms": 2208790,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "It's pretty cold out there. How about some coffee?",
+    "cue_start_ms": 2208790,
+    "near": [
+      {
+        "text": "Yeah, it folded up. Like everything else in this town.",
+        "cue_start_ms": 2203952
+      },
+      {
+        "text": "Why would they close Parrish Shoes?",
+        "cue_start_ms": 2212544
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Fitting line: the location manager found Keene while out for a cappuccino. \"We have coffee to thank for the whole thing,\" he said.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Associated Press via The Washington Times • New Hampshire city in 'Jumanji' marks 30th anniversary with animal costume race (Kathy McCormack, 2025)",
+      "url": "https://m.washingtontimes.com/news/2025/jun/20/keene-new-hampshire-celebrates-30th-anniversary-jumanji/",
+      "quote": "\"I took my cherished cup of double dry cappuccino out to the front porch, took a sip, looked to my left - and by God - there was the place I had been looking for!\"",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Associated Press via The Washington Times • New Hampshire city in 'Jumanji' marks 30th anniversary with animal costume race (Kathy McCormack, 2025)",
+      "url": "https://m.washingtontimes.com/news/2025/jun/20/keene-new-hampshire-celebrates-30th-anniversary-jumanji/",
+      "quote": "\"So really, we have coffee to thank for the whole thing.\"",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

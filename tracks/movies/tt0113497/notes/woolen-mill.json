@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "woolen-mill",
+  "start_ms": 266683,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I've told you, this factory isn't a playground. It's dangerous.",
+    "cue_start_ms": 266683,
+    "near": [
+      {
+        "text": "Thanks, Bob. What are you doing here?",
+        "cue_start_ms": 264222
+      },
+      {
+        "text": "Dad, can I have a ride home?",
+        "cue_start_ms": 270353
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Parrish Shoe Factory is the Olde Woolen Mill in North Berwick, Maine.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Jumanji (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393126374",
+      "quote": "North Berwick, Maine, where the Olde Woolen Mill represented the Parrish Shoe Factory",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
