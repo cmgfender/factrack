@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "bosco",
+  "start_ms": 259509,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Good morning, Parker.",
+    "cue_start_ms": 259509,
+    "near": [
+      {
+        "text": "Morning, Flash.",
+        "cue_start_ms": 254963
+      },
+      {
+        "text": "Hey. It's Peter, right?",
+        "cue_start_ms": 267517
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Midtown Science's gym is really St. John Bosco High School in Los Angeles. Much of the city was shot in LA, not New York.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: The Amazing Spider-Man (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+      "quote": "Locations in Los Angeles included the Henry Fonda Theater in Hollywood, the gym of St. John Bosco High School",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
