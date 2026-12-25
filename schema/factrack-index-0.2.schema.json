@@ -90,6 +90,12 @@
                 "platinum"
               ]
             }
+          },
+          "rev": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "description": "Changes whenever the bundle does, in anything but its checks"
           }
         }
       }

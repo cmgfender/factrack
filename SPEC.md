@@ -271,7 +271,9 @@ notes each ready-made track holds, keyed `{set}-{level}.{lang}`). An index **SHO
 notes, Appendix A), `homepage`, `license` and `languages`. An entry **MAY** have `facts`: how many facts are waiting
 for a time for that title (3.7), so a site or app can ask viewers to help place them. A repository that grades its
 titles (3.8) gives each entry `quality`: language → tier (`bronze`, `silver`, `gold` or `platinum`), leaving out
-languages with none.
+languages with none. An entry **SHOULD** have `rev`: a short text that changes whenever the bundle does, in
+anything but its `checks` (a corrected fact, a better time, votes that change the order). An app that keeps bundles
+reads one again when its entry changes; without `rev`, most changes leave the entry as it was.
 
 ### 3.7 Fact
 
