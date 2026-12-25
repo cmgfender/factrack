@@ -1,11 +1,21 @@
 {
   "format": "factrack-note/0.2",
   "id": "farm",
-  "start_ms": 4778820,
-  "duration_ms": 9000,
+  "start_ms": 4779020,
+  "duration_ms": 10000,
   "anchor": {
     "text": "Oh, shit, that's Eamon. I'll talk to him.",
-    "cue_start_ms": 4794290
+    "cue_start_ms": 4794490,
+    "near": [
+      {
+        "text": "I thought it would...",
+        "cue_start_ms": 4786940
+      },
+      {
+        "text": "We're leaving.",
+        "cue_start_ms": 4796870
+      }
+    ]
   },
   "lang": "en",
   "text": "A studio rewrite took the farmhouse out of the picture. Matt Damon and Doug Liman fought to get these quiet scenes back in.",
@@ -15,13 +25,13 @@
       "name": "Wikipedia • The Bourne Identity (2002 film)",
       "url": "https://en.wikipedia.org/w/index.php?oldid=1392754235",
       "quote": "Particular points of contention with regard to the original Gilroy script were the scenes set in the farmhouse near the film's conclusion. Liman and Matt Damon fought to keep the scenes in the film after they were excised in a third-act rewrite that was insisted upon by the studio.",
-      "retrieved": "2026-12-22"
+      "retrieved": "2026-12-23"
     },
     {
       "name": "Wikipedia • The Bourne Identity (2002 film)",
       "url": "https://en.wikipedia.org/w/index.php?oldid=1392754235",
       "quote": "Liman and Damon argued that, though the scenes were low key, they were integral to the audience's understanding of the Bourne character and the film's central themes.",
-      "retrieved": "2026-12-22"
+      "retrieved": "2026-12-23"
     }
   ],
   "origin": "ai",
