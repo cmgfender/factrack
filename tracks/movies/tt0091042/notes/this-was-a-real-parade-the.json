@@ -1,11 +1,21 @@
 {
   "format": "factrack-note/0.2",
   "id": "this-was-a-real-parade-the",
-  "start_ms": 3675000,
-  "duration_ms": 9467,
+  "start_ms": 3675296,
+  "duration_ms": 10000,
   "anchor": {
-    "text": "- Ferris! Get off of the float! - What are you doing?",
-    "cue_start_ms": 3675000
+    "text": "Ferris! Get off of the float! -What are you doing?",
+    "cue_start_ms": 3675296,
+    "near": [
+      {
+        "text": "Cameron Frye, this one's for you.",
+        "cue_start_ms": 3665244
+      },
+      {
+        "text": "Get off the float! I can't believe you.",
+        "cue_start_ms": 3678799
+      }
+    ]
   },
   "lang": "en",
   "text": "This was a real parade. The crew slipped Ferris's float into it without telling anyone on the reviewing stand, and that included the governor.",
@@ -15,10 +25,9 @@
       "name": "Wikipedia: Ferris Bueller's Day Off",
       "url": "https://en.wikipedia.org/w/index.php?oldid=1388900905",
       "quote": "It just happened that this was an actual parade, which we put our float into—unbeknownst to anybody, all the people on the reviewing stand. Nobody knew what it was, including the governor.",
-      "retrieved": "2026-12-01"
+      "retrieved": "2026-12-23"
     }
   ],
   "origin": "ai",
-  "reviewed": true,
-  "author": "cmgfender"
+  "reviewed": true
 }
