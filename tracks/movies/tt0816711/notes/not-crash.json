@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "not-crash",
+  "start_ms": 5048320,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Sir, Cardiff Airport lost contact with the plane.",
+    "cue_start_ms": 5048320,
+    "near": [
+      {
+        "text": "Give me something good.",
+        "cue_start_ms": 5046920
+      },
+      {
+        "text": "Lane is M.I.A. I'm sorry, sir.",
+        "cue_start_ms": 5050800
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "MPC built the digital plane before anyone knew it would crash, then had to rework it to tear apart.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide • Zombie warfare: World War Z (Ian Failes, 2013)",
+      "url": "https://www.fxguide.com/?p=44318",
+      "quote": "We originally built the plane not knowing it would crash",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

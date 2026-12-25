@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "truck-cams",
+  "start_ms": 506640,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Everybody out of the car.",
+    "cue_start_ms": 506640,
+    "near": [
+      {
+        "text": "We should get out.",
+        "cue_start_ms": 505560
+      },
+      {
+        "text": "We've got to get out of the city.",
+        "cue_start_ms": 517240
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The garbage truck shot never really pans. Four fixed cameras were wedged inside the Volvo and their footage stitched together.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide • Zombie warfare: World War Z (Ian Failes, 2013)",
+      "url": "https://www.fxguide.com/?p=44318",
+      "quote": "fit four different static cameras inside Gerry’s Volvo to cover the field of view",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "fxguide • Zombie warfare: World War Z (Ian Failes, 2013)",
+      "url": "https://www.fxguide.com/?p=44318",
+      "quote": "We never actually pan in real life, the pan is a creation of the blending of the four plates together.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
