@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "salary",
+  "start_ms": 1112141,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "The past contract says $3,300...",
+    "cue_start_ms": 1111141,
+    "near": [
+      {
+        "text": "The contract says...",
+        "cue_start_ms": 1109202
+      },
+      {
+        "text": "- Okay. - It say remaining.",
+        "cue_start_ms": 1115144
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Johnson's fee for the lead role was $4 million.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: The Smashing Machine (2025 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388541802",
+      "quote": "Johnson was paid $4 million to star in the film.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

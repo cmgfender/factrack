@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "two-minutes",
+  "start_ms": 130293,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "And Kerr wins his debut.",
+    "cue_start_ms": 129293,
+    "near": [
+      {
+        "text": "It is over.",
+        "cue_start_ms": 128126
+      },
+      {
+        "text": "That's right. Varelans was unable to stop the fight.",
+        "cue_start_ms": 130925
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real fight lasted two minutes: a slam, the mount, then punches and knees.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Mark Kerr (fighter)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390497783",
+      "quote": "The bout lasted two minutes, with Kerr slamming Varelans with a takedown, mounting him and landing punches and knee strikes for the stoppage.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
