@@ -1,0 +1,40 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "purimfest",
+  "start_ms": 8018133,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Any last words?",
+    "cue_start_ms": 8017133,
+    "near": [
+      {
+        "text": "You know my name.",
+        "cue_start_ms": 8014565
+      },
+      {
+        "text": "Purim Feast, 1946!",
+        "cue_start_ms": 8019469
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Streicher's real last words included a shout of Heil Hitler and a sneering Purimfest.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Julius Streicher",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386067103",
+      "quote": "At the bottom of the scaffold he cried out \"Heil Hitler!\"",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Julius Streicher",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386067103",
+      "quote": "he delivered his last sneering reference to Jewish scripture, snapping \"Purimfest!\"",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "spoiler": true
+}

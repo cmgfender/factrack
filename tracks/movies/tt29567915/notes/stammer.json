@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "stammer",
+  "start_ms": 2794510,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "You are, Dr. Ley.",
+    "cue_start_ms": 2793510,
+    "near": [
+      {
+        "text": "\"I'm not going to trial.\"",
+        "cue_start_ms": 2791240
+      },
+      {
+        "text": "\"I never killed anyone.\"",
+        "cue_start_ms": 2798214
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Ley really did stammer, possibly from a brain injury when his plane was shot down in 1917.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Robert Ley",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391889811",
+      "quote": "In July 1917 his aircraft was shot down over France and he was taken prisoner of war.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Robert Ley",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391889811",
+      "quote": "It has been suggested that he suffered a traumatic brain injury in the crash; for the rest of his life he spoke with a stammer",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

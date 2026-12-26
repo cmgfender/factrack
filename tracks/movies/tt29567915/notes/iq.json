@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "iq",
+  "start_ms": 2135883,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "You think I am at some sort of disadvantage",
+    "cue_start_ms": 2134883,
+    "near": [
+      {
+        "text": "German-built.",
+        "cue_start_ms": 2130946
+      },
+      {
+        "text": "because I sit in a cell?",
+        "cue_start_ms": 2138419
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "No disadvantage on paper: Göring's tested IQ was 138. Only Schacht and Seyss-Inquart scored higher.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Hermann Göring",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391397488",
+      "quote": "His IQ was tested while in custody and found to be 138.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Gustave Gilbert",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379834828",
+      "quote": "Hjalmar Schacht scored highest with 143 points, followed by Arthur Seyss-Inquart and Göring.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
