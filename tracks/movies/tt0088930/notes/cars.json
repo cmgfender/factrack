@@ -1,0 +1,29 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "cars",
+  "start_ms": 421000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Want a lift?",
+    "cue_start_ms": 419836,
+    "near": [
+      {
+        "text": "Yes, please.",
+        "cue_start_ms": 421797
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Spot the paint jobs out front: each car matches its owner's piece on the board.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "TCM • Clue (1985) (Frank Miller, 2021)",
+      "url": "https://www.tcm.com/articles/020900/clue-1985",
+      "quote": "their cars match the colors of their playing pieces (and names)",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
