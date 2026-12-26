@@ -1,21 +1,28 @@
 name: Report a wrong note
-description: A note is false, at the wrong moment, a spoiler without the flag, or copied from somewhere. A maintainer fixes it.
+description: Report a mistake, spoiler, attribution issue or harmful fact.
 title: "Wrong note: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks. Every note should be true, at the right moment and backed by its proof, so reports like this matter.
-        The note's id is in its file name (`tracks/movies/{imdb}/notes/{id}.json`); if you don't know it, its words are enough.
+        **This report will be public on GitHub.** For a private report or help without a GitHub account, email [Help@charleschuckcharlie.com](mailto:Help@charleschuckcharlie.com).
+        Please omit passwords, keys, addresses and personal screenshots. Do not repeat abusive material.
   - type: input
     id: imdb
-    attributes: { label: IMDb ID, placeholder: tt0111161 }
-    validations: { required: true }
+    attributes:
+      label: IMDb ID
+      description: Optional. If you do not have it, include the title below.
+      placeholder: tt0111161
+    validations:
+      required: false
   - type: textarea
     id: note
-    attributes: { label: The note, description: "Its id, or its words as you saw them." }
-    validations: { required: true }
+    attributes:
+      label: The note
+      description: Give the fact ID or the title and approximate scene time. Include the episode if relevant.
+    validations:
+      required: true
   - type: dropdown
     id: what
     attributes:
@@ -26,8 +33,13 @@ body:
         - It gives something away without the spoiler flag
         - It's copied from IMDb or another site
         - It repeats another note
+        - It is offensive, abusive or harmful
+        - There is a rights or attribution concern
         - Something else
-    validations: { required: true }
+    validations:
+      required: true
   - type: textarea
     id: details
-    attributes: { label: Details, description: "What's right instead, the correct moment (e.g. 36:18) or a link that shows it." }
+    attributes:
+      label: Details
+      description: Explain what should change. If relevant, include a public source or correct time.
