@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "barge",
+  "start_ms": 3789000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Wait, this is your house?",
+    "cue_start_ms": 3788372,
+    "near": [
+      {
+        "text": "You show up to my house unannounced, what do you think's gonna happen?",
+        "cue_start_ms": 3785744
+      },
+      {
+        "text": "- No, no. Don't, don't, don't. - Who the hell is that?",
+        "cue_start_ms": 3789498
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Castle lives on a houseboat named Golden Girl, a converted industrial barge. It was shot at Chatham Historic Dockyard in Kent.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Spider-Man: Brand New Day",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393298932",
+      "quote": "Castle operates from a houseboat named Golden Girl, built from a converted industrial barge",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Spider-Man: Brand New Day",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393298932",
+      "quote": "Turk's Shipyard at Chatham Historic Dockyard in Kent where Castle's safe house is located",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

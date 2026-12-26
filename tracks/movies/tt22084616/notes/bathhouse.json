@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "bathhouse",
+  "start_ms": 1054000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Ditch the leotard.",
+    "cue_start_ms": 1053595,
+    "near": [
+      {
+        "text": "You don't wear clothes in the banya.",
+        "cue_start_ms": 1050467
+      },
+      {
+        "text": "This is not a leotard.",
+        "cue_start_ms": 1056056
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Yelena runs her business from a bathhouse, a set modeled on a Victorian one in Manchester.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Spider-Man: Brand New Day",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393298932",
+      "quote": "and Yelena's bathhouse \"office\", inspired by a Victorian era bathhouse in Manchester",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
