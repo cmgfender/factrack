@@ -1,15 +1,19 @@
 {
   "format": "factrack-note/0.2",
   "id": "score",
-  "start_ms": 2510000,
-  "duration_ms": 6900,
+  "start_ms": 2509999,
+  "duration_ms": 10000,
   "anchor": {
     "text": "Come to me, son.",
-    "cue_start_ms": 2501000,
+    "cue_start_ms": 2500999,
     "near": [
       {
-        "text": "(MUFASA ROARS)",
-        "cue_start_ms": 2491200
+        "text": "Simba!",
+        "cue_start_ms": 2499197
+      },
+      {
+        "text": "Jump!",
+        "cue_start_ms": 2503167
       }
     ]
   },
@@ -25,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }
