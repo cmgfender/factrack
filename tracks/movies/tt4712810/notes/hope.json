@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "hope",
+  "start_ms": 1522500,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "And truth is, she never even wore the Hope.",
+    "cue_start_ms": 1521688,
+    "near": [
+      {
+        "text": "Well...",
+        "cue_start_ms": 1520386
+      },
+      {
+        "text": "People just believe she did.",
+        "cue_start_ms": 1523990
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Henley is right. The Hope Diamond's pendant was reserved for the King, so Marie Antoinette likely never wore it.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Hope Diamond",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385728393",
+      "quote": "the historical record suggests that Marie Antoinette had never worn the Golden Fleece pendant because it had been reserved for the exclusive use of the King.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
