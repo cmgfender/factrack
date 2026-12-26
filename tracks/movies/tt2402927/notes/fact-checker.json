@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "fact-checker",
+  "start_ms": 865531,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Dannie works at the New York Times.",
+    "cue_start_ms": 864531,
+    "near": [
+      {
+        "text": "- Mmm. -Didn't you know?",
+        "cue_start_ms": 862613
+      },
+      {
+        "text": "No kidding.",
+        "cue_start_ms": 867076
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Like Dannie, Nagy worked at The New York Times. She was a fact checker there when she met Highsmith.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "NPR Fresh Air • Todd Haynes and Phyllis Nagy on 'Carol' (Terry Gross, 2016)",
+      "url": "https://www.npr.org/transcripts/462089856",
+      "quote": "I was working as a fact checker, researcher at the New York Times at the end of the '80s",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
