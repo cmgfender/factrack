@@ -1,23 +1,19 @@
 {
   "format": "factrack-note/0.2",
   "id": "runway",
-  "start_ms": 6198498,
-  "duration_ms": 10400,
+  "start_ms": 6197940,
+  "duration_ms": 10000,
   "anchor": {
-    "text": "I bet you it's up in the old hangar section.",
-    "cue_start_ms": 6195498,
+    "text": "I bet it's up in the old hangar section.",
+    "cue_start_ms": 6194940,
     "near": [
       {
-        "text": "Yeah. We're on the airfield now.",
-        "cue_start_ms": 6192964
+        "text": "Yeah, we're on the airfield now.",
+        "cue_start_ms": 6192396
       },
       {
-        "text": "let's bring it up! Bring it up!",
-        "cue_start_ms": 6203439
-      },
-      {
-        "text": "Deposit confirmation requested.",
-        "cue_start_ms": 6207043
+        "text": "Pick it up. Pick it up.",
+        "cue_start_ms": 6203282
       }
     ]
   },
@@ -39,5 +35,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }
