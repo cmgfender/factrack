@@ -2,22 +2,18 @@
   "format": "factrack-note/0.2",
   "id": "phone",
   "start_ms": 5795038,
-  "duration_ms": 9500,
+  "duration_ms": 10000,
   "anchor": {
     "text": "Studio Six Productions.",
     "cue_start_ms": 5794038,
     "near": [
       {
-        "text": "Sorry, pal. We're gonna be in the movie. Call my agent.",
-        "cue_start_ms": 5777647
+        "text": "Sir!",
+        "cue_start_ms": 5780816
       },
       {
         "text": "May I speak to a Mr. Kevin Harkins?",
-        "cue_start_ms": 5796958
-      },
-      {
-        "text": "I'm sorry, Mr. Harkins is out of country on a location scout. May I take a message?",
-        "cue_start_ms": 5799544
+        "cue_start_ms": 5796957
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

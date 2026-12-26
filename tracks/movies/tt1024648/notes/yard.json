@@ -1,23 +1,19 @@
 {
   "format": "factrack-note/0.2",
   "id": "yard",
-  "start_ms": 1475975,
-  "duration_ms": 12100,
+  "start_ms": 1475974,
+  "duration_ms": 10000,
   "anchor": {
     "text": "- Who saw me go outside? I'm just curious. - That's not the point, Bob.",
-    "cue_start_ms": 1475975,
+    "cue_start_ms": 1475974,
     "near": [
       {
-        "text": "- I need some fresh air. I can't breathe. - Stay inside the fucking house.",
-        "cue_start_ms": 1472805
+        "text": "- I need some fresh air. I can't breathe. Stay inside the fucking house.",
+        "cue_start_ms": 1472804
       },
       {
         "text": "- It doesn't matter who saw you go out. - Did you see me?",
-        "cue_start_ms": 1478978
-      },
-      {
-        "text": "- No. - I did, okay? I saw you.",
-        "cue_start_ms": 1481397
+        "cue_start_ms": 1478977
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

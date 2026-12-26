@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "beatty",
+  "start_ms": 2060000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "...when my pal Warren Beatty comes in.",
+    "cue_start_ms": 2059015,
+    "near": [
+      {
+        "text": "Couple of weeks ago, I was sitting at Trader Vic's, I was enjoying a Mai Tai...",
+        "cue_start_ms": 2055094
+      },
+      {
+        "text": "He wishes me well, we had a little chat.",
+        "cue_start_ms": 2060892
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Don't believe the name-dropping. Affleck admits the real man behind this producer was a lot less bombastic and never met Warren Beatty.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+      "url": "https://www.npr.org/transcripts/167719729",
+      "quote": "The Alan Arkin character is not quite so sexy and bombastic in real life",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+      "url": "https://www.npr.org/transcripts/167719729",
+      "quote": "he never met Warren Beatty, you know.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

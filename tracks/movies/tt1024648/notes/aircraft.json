@@ -1,16 +1,12 @@
 {
   "format": "factrack-note/0.2",
   "id": "aircraft",
-  "start_ms": 6027926,
-  "duration_ms": 9400,
+  "start_ms": 6027925,
+  "duration_ms": 10000,
   "anchor": {
     "text": "Ladies and gentlemen, from the flight deck, we are number two for takeoff.",
-    "cue_start_ms": 6014926,
+    "cue_start_ms": 6014925,
     "near": [
-      {
-        "text": "Swissair 363, clearance for taxi?",
-        "cue_start_ms": 5998910
-      },
       {
         "text": "Swissair 363, you are number two for departure.",
         "cue_start_ms": 6004081
@@ -29,5 +25,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ears",
+  "start_ms": 1445000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "John Chambers. He's a Hollywood prosthetics guy.",
+    "cue_start_ms": 1443400,
+    "near": [
+      {
+        "text": "- No, sir, we have a contact in L.A. - Chambers.",
+        "cue_start_ms": 1441440
+      },
+      {
+        "text": "He's got an Oscar, he did Planet of the Apes. Did a bunch of contract work for us in the past.",
+        "cue_start_ms": 1445694
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That prosthetics guy also gave Spock his pointed ears for Star Trek. His Oscar was honorary, since a regular makeup Oscar didn't exist until 1981.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: John Chambers (make-up artist)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389183574",
+      "quote": "Chambers worked on the pilot episode of Mission Impossible and created the pointed ears worn by Leonard Nimoy's Spock in the original Star Trek television series.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: John Chambers (make-up artist)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389183574",
+      "quote": "He won an honorary Oscar at the 41st Academy Awards in 1969 for his work on film, long before the Academy Award for Best Makeup was established in 1981.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
