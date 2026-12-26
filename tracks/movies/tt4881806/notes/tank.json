@@ -1,23 +1,19 @@
 {
   "format": "factrack-note/0.2",
   "id": "tank",
-  "start_ms": 2720022,
-  "duration_ms": 8700,
+  "start_ms": 2719130,
+  "duration_ms": 10000,
   "anchor": {
     "text": "Move! Move!",
-    "cue_start_ms": 2718022,
+    "cue_start_ms": 2717130,
     "near": [
       {
-        "text": "(SCREAMS) I want to go home!",
-        "cue_start_ms": 2705910
-      },
-      {
-        "text": "- Owen! Owen! - Owen?",
-        "cue_start_ms": 2711850
-      },
-      {
         "text": "Owen. Okay.",
-        "cue_start_ms": 2715020
+        "cue_start_ms": 2714460
+      },
+      {
+        "text": "No! No, no, no!",
+        "cue_start_ms": 2723300
       }
     ]
   },
@@ -39,5 +35,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

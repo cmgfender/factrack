@@ -1,23 +1,19 @@
 {
   "format": "factrack-note/0.2",
   "id": "herd",
-  "start_ms": 2459535,
-  "duration_ms": 9200,
+  "start_ms": 2460340,
+  "duration_ms": 10000,
   "anchor": {
-    "text": "Yes, yes, go, go! Go, go!",
-    "cue_start_ms": 2430535,
+    "text": "Go, go!",
+    "cue_start_ms": 2431340,
     "near": [
       {
-        "text": "Come on, come on, come on, come on, come on!",
-        "cue_start_ms": 2423594
+        "text": "Yes, yes, go, go!",
+        "cue_start_ms": 2429670
       },
       {
-        "text": "- (GASPING) - (DEEP RUMBLING)",
-        "cue_start_ms": 2442848
-      },
-      {
-        "text": "Holy sh...",
-        "cue_start_ms": 2447618
+        "text": "Claire!",
+        "cue_start_ms": 2444060
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

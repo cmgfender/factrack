@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ticker",
+  "start_ms": 661500,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "...the US government will take preventative action",
+    "cue_start_ms": 660490,
+    "near": [
+      {
+        "text": "Claire, it's on. Turn it up.",
+        "cue_start_ms": 657650
+      },
+      {
+        "text": "to protect the dinosaurs on Isla Nublar.",
+        "cue_start_ms": 662320
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Keep an eye on the TV news crawls. One, Trevorrow's idea, has the U.S. president doubting that dinosaurs exist at all.",
+  "category": "easter-egg",
+  "sources": [
+    {
+      "name": "Wikipedia: Jurassic World: Fallen Kingdom",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393282427",
+      "quote": "an idea from Trevorrow where a news ticker says the \"U.S. president\" has questioned the \"existence of dinosaurs in the first place\"",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
