@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "only-faces",
+  "start_ms": 261052,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "No, that's a negative.",
+    "cue_start_ms": 260052,
+    "near": [
+      {
+        "text": "Card is up.",
+        "cue_start_ms": 258092
+      },
+      {
+        "text": "I'm afraid we're getting nothing on this end, doctor.",
+        "cue_start_ms": 261846
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "In most space shots, Bullock's and Clooney's faces are the only real elements. Everything else, from suits to Earth, is digital.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Gravity (2013 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393199678",
+      "quote": "In the majority of shots the only elements captured with a camera are the faces.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "fxguide • Gravity: vfx that's anything but down to earth (Mike Seymour, 2013)",
+      "url": "https://www.fxguide.com/?p=46873",
+      "quote": "only their faces would be real, the rest of their bodies, suits, hands/limbs, environments, etc were all digital",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sole-survivor",
+  "start_ms": 2584749,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "...I, Ryan Stone, am the sole survivor...",
+    "cue_start_ms": 2583749,
+    "near": [
+      {
+        "text": "To confirm...",
+        "cue_start_ms": 2581413
+      },
+      {
+        "text": "...of STS-157.",
+        "cue_start_ms": 2587127
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Stone's shuttle mission is fictional. In reality the shuttles had retired by the time Tiangong-1 launched in 2011.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Gravity (2013 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393199678",
+      "quote": "By the time Tiangong-1 was launched in 2011, the Space Shuttle had been retired from service.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

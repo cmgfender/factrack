@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "robot-camera",
+  "start_ms": 1775857,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Aim.",
+    "cue_start_ms": 1774857,
+    "near": [
+      {
+        "text": "Steady.",
+        "cue_start_ms": 1763930
+      },
+      {
+        "text": "Fire.",
+        "cue_start_ms": 1776985
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "To make an actor fly at the lens, the actor often stayed still and a robotic camera arm flew toward them instead.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide • Gravity: vfx that's anything but down to earth (Mike Seymour, 2013)",
+      "url": "https://www.fxguide.com/?p=46873",
+      "quote": "the actor would not necessarily move but instead, the camera would fly towards the actor, with the aid of the IRIS robotic camera rig from Bot&Dolly",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

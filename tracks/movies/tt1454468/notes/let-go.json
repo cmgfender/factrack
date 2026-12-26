@@ -1,0 +1,36 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "let-go",
+  "start_ms": 1925090,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "No!",
+    "cue_start_ms": 1924090,
+    "near": [
+      {
+        "text": "You're gonna make it, Ryan.",
+        "cue_start_ms": 1920962
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Why can't Stone just tug Kowalski back? The film's science adviser says they're still decelerating, and the cords can't absorb both.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Gravity (2013 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393199678",
+      "quote": "Stone would simply need to tug the tether gently to pull Kowalski toward her",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Gravity (2013 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393199678",
+      "quote": "Kowalski thinks that the cords are not strong enough to absorb his kinetic energy as well as hers",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "spoiler": true
+}

@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "1-8-million",
+  "start_ms": 1725224,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Sip, Ryan.",
+    "cue_start_ms": 1724224,
+    "near": [
+      {
+        "text": "Wine, not beer.",
+        "cue_start_ms": 1722555
+      },
+      {
+        "text": "Houston, in the blind, we have a visual of the ISS.",
+        "cue_start_ms": 1726476
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Light Box held 1.8 million individually controlled LEDs. Light was moved by changing the image, not by moving lamps.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Gravity (2013 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393199678",
+      "quote": "1.8 million individually controlled LED lights",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "fxguide • Gravity: vfx that's anything but down to earth (Mike Seymour, 2013)",
+      "url": "https://www.fxguide.com/?p=46873",
+      "quote": "rather than moving a physical light we could just fade each individual light up and down",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

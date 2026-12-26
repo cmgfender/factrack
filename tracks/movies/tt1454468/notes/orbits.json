@@ -1,0 +1,29 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "orbits",
+  "start_ms": 1206455,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Where is he? Where is he?",
+    "cue_start_ms": 1205455,
+    "near": [
+      {
+        "text": "Roger that.",
+        "cue_start_ms": 1203704
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Astronomers point out that Hubble and the ISS sit in very different orbits. Jet-packing from one to the other like this wouldn't be possible.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Gravity (2013 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393199678",
+      "quote": "the significant differences between orbital parameters of the Hubble Space Telescope and the International Space Station would have made it impossible to travel between the two spacecraft",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

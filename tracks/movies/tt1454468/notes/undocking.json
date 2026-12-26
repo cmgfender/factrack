@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "undocking",
+  "start_ms": 3090087,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Okay, all right.",
+    "cue_start_ms": 3089087,
+    "near": [
+      {
+        "text": "Okay, what do we have?",
+        "cue_start_ms": 3086793
+      },
+      {
+        "text": "Shit.",
+        "cue_start_ms": 3101516
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "A real Soyuz undocking takes 50 minutes. The film compresses it, one of the liberties it takes with reality.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "fxguide • Gravity: vfx that's anything but down to earth (Mike Seymour, 2013)",
+      "url": "https://www.fxguide.com/?p=46873",
+      "quote": "There are certain things like the undocking procedure which takes 50 minutes",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
