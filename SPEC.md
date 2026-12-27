@@ -271,7 +271,9 @@ notes each ready-made track holds, keyed `{set}-{level}.{lang}`). An index **SHO
 notes, Appendix A), `homepage`, `license` and `languages`. An entry **MAY** have `facts`: how many facts are waiting
 for a time for that title (3.7), so a site or app can ask viewers to help place them. A repository that grades its
 titles (3.8) gives each entry `quality`: language → tier (`bronze`, `silver`, `gold` or `platinum`), leaving out
-languages with none.
+languages with none. An entry **SHOULD** have `rev`: a short text that changes whenever the bundle does, in
+anything but its `checks` (a corrected fact, a better time, votes that change the order). An app that keeps bundles
+reads one again when its entry changes; without `rev`, most changes leave the entry as it was.
 
 ### 3.7 Fact
 
@@ -547,7 +549,8 @@ time limit.
 ### 6.3 Steps
 
 Constants: AGREE = 1,500, WRONG = 10,000, RATIO = 4, SPEEDS = (1, 24000/25025, 25025/24000), TOLERANCE = 150,
-LEAD = 1,000, WIDE = 60,000, DENSE = 8, ENOUGH = 8, ODDS = 20.
+LEAD = 1,000, WIDE = 60,000, DENSE = 8, ENOUGH = 8, ODDS = 20, BESIDE = 5,000, START = 20,000, LONG = 1,200,000,
+SLACK = 5,000.
 
 **Cues a fit reads.** Only *playable* cues: the text is not blank (it has a character other than U+0009 to U+000D,
 U+001C to U+0020, U+0085, U+00A0, U+1680, U+2000 to U+200A, U+2028, U+2029, U+202F, U+205F and U+3000), start and
@@ -608,7 +611,15 @@ millisecond in every language.
    is wrong. When there are at least three matched notes, the first matched note, if matched by a near line, is
    also checked as M with P and Q the second and third, and the last, if matched by a near line, as M with P and Q
    the third-last and second-last. Decide every check first, then remove all wrong matches; those notes are now
-   unmatched (and not absent).
+   unmatched (and not absent). The offsets of the notes still matched are then **settled** (below), and every later
+   step uses the settled offsets.
+
+   *A few by chance.* Not for live dialogue (6.5), and not with a clock. With *reached* as in step 2 and `lines` the
+   number of different pairs among the matches still left, every match is discarded, and the speed is 1, when at most 6
+   notes are matched, `matched × 4 ≤ reached`, and one of these holds: the largest and smallest settled offsets differ
+   by more than WRONG; or at least ENOUGH notes are reached and `lines` is 1, or is 2 with a speed other than 1.
+   (Another film's subtitles share a "Get out of here!" or three, and two lines agree at some speed too easily.) Step 5
+   does not follow this, but 6.7 may.
 5. **Split lines.** Only when no match is left after step 2 and there is no clock: for each note with split
    candidates, take each candidate's **split start** (below) that exists and lies within 900,000 ms of its reference
    time, as the shift `split start − reference time`. If the note has at least one such shift, the largest and
@@ -629,6 +640,22 @@ millisecond in every language.
    (a copy played faster shows each note for less time). The fitted track keeps note order, leaves hidden notes out,
    and, if there were cues, sets `reference.runtime_ms` to the latest cue end and leaves out `editions` (their maps
    start from the reference's clock, which the times are no longer on).
+8. **What can't be right.** Only when some note was matched after step 4. An incomplete subtitle file, or one of the
+   film's second half only, piles notes up at 0 and pins others to a chance repeat of their line. For each note not
+   hidden, in note order, let *ref* be `floor(start_ms × speed)` (its `start_ms` before step 7) and *at* `ref + shift`,
+   before 0 is taken instead of less. These notes are **hidden** too:
+   - *Before the start*: those with `at ≤ 0` and `ref − at ≥ START`. The rest of this step passes over them.
+   - *The smaller part*: begin a new part at each note whose shift is more than LONG lower than that of the note before
+     it. From the first part on, a part joins the one before it (as joined so far) when both have at least 3 notes with
+     the method `anchor` and the middle *at*, in value, of the first 3 of them in the part is higher than that of the
+     last 3 in the one before: a copy that really lacks a long stretch goes on after it. Keep the part with the most
+     notes, the first on a tie, and hide the others.
+   - *Out of order*: in the part kept, find the longest run of notes, in note order, in which *at* never goes down. A
+     note's *length* is that of the longest such run that ends with it, and its *change* is the smallest difference
+     between its shift and that of an earlier note, one shorter in length, whose *at* is not higher (0 when its length
+     is 1). The run ends with the note of the greatest length that has the smallest change, and each note's earlier
+     note is the one that gave its change; the first in note order on a tie. A note outside the run is hidden when its *at* is more than SLACK lower than that of the nearest run note
+     before it, or more than SLACK higher than that of the nearest run note after it.
 
 When there are cues but, after step 5, no note is matched and there is no clock, the dialogue says nothing about the
 timing. If the app knows the copy's cut name or running time and 6.7 picks a cut other than the reference, the result is
@@ -662,6 +689,23 @@ these hold; otherwise there is no clock:
 - with `quarter = floor((primary + 3) ÷ 4)`, when that is at least 3: of the earliest `quarter` primary times, and
   of the latest `quarter`, at least half are agreed (`agreed × 2 ≥ quarter`).
 
+**Settled offsets.** Two releases break the same speech into subtitles differently, so a line can turn up as the
+second half of a cue, or behind another line in one: matched, but seconds from its words. Decide every matched note
+first, from the offsets as they were before any was settled; O is the note's own.
+
+- *The lines beside it.* Take the note's lines (those step 1 tries), only the first where several have the same
+  reference time R. With `base = floor(R × S)`, look for the line among the cues whose start is within BESIDE of
+  `base + O` and, if none says the same thing, among the joined pairs (6.2) that start there. When there are hits and
+  the latest starts at most AGREE after the earliest, the line's offset is `earliest start − base`; otherwise it has
+  none. If at least 2 of these offsets are within TOLERANCE of O, O stays. If not, and at least 2 of them differ from
+  O by more than `2 × TOLERANCE`, and the lowest and highest of those differ by at most TOLERANCE, O becomes
+  `floor((lowest + highest) ÷ 2)`.
+- *The notes around it.* When the lines beside it decide neither, take up to 3 matched notes before it and up to 3
+  after it, the nearest first, passing over one whose match is the same pair as the note's own or as one already
+  taken on that side. If there are none, or the offset of any is within `2 × TOLERANCE` of O, O stays. Otherwise
+  let *middle* be the one at index `floor(n ÷ 2)` of their n offsets in ascending order: when at least 3 of them are
+  within TOLERANCE of middle, at least one of these on each side, O becomes middle.
+
 **Split start.** A line of at least 6 words, 4 of them different, may have been split over consecutive cues that
 each match it in part. Its *hits* are the starts of the single cues, anywhere in the copy, that say the same thing
 (6.2). There is no split start with no hit, more than 3, or two at the same start. With one hit, the candidate
@@ -674,7 +718,7 @@ complete run; with none or two, there is none.
 
 ### 6.4 Report
 
-Alongside the fitted track a Fitter reports `{"notes": shown, "anchored": matched after step 3, "hidden": [ids, in
+Alongside the fitted track a Fitter reports `{"notes": shown, "anchored": matched after step 5, "hidden": [ids, in
 note order], "speed": the speed rounded to 4 decimal places}`, with `"timing_matches"`: the clock's count, when the
 fit ended with a clock (6.3 step 2). When 6.7 placed the notes instead, the report is 6.7's.
 
@@ -688,7 +732,8 @@ ahead of playback. A Fitter that offers a **session** fits as the pieces arrive:
 2. Each piece is parsed (6.1, HLS segments included) and its playable cues (6.3) added to those so far, except a cue
    with the same start, end and text as one it already has (a cue spanning two segments is sent in both). The cues are
    kept sorted by start, then end, in arrival order where both tie.
-3. After each piece it fits the whole track to all the cues so far (6.3) and reports as in 6.4. What it shows is the
+3. After each piece it fits the whole track to all the cues so far (6.3, without "a few by chance" in step 4: the
+   first line of a stream is all there is to go by) and reports as in 6.4. What it shows is the
    fitted track without the notes whose fitted `start_ms` is after the end of the latest-ending cue so far: their
    dialogue hasn't arrived yet, and they come back in a later fit.
 4. Changing the set, level or language fetches that track and fits it to the cues so far.

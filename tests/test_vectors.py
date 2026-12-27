@@ -176,6 +176,16 @@ def test_title_folder_and_build(tmp_path):
     assert idx["titles"][0]["counts"]["official-medium.en"] == 4
     assert (tmp_path / "dist/movies/tt0000001/official-medium.en.json").exists()
     assert (tmp_path / "dist/movies/tt0000001/all-heavy.es.json").exists()
+    # rev (SPEC 3.6): the counts stay the same after a corrected fact, a better time or a new order; it doesn't
+    bundle = json.loads((tmp_path / "dist/movies/tt0000001/bundle.json").read_text())
+    rev = idx["titles"][0]["rev"]
+    assert rev == build.rev(bundle) == build.rev(dict(bundle, checks={"timing": {"checked": "2026-12-25"}}))
+    notes = bundle["notes"]
+    for changed in (dict(bundle, official=bundle["official"][::-1]),
+                    dict(bundle, notes=[dict(notes[0], start_ms=notes[0]["start_ms"] + 1), *notes[1:]]),
+                    dict(bundle, notes=[dict(notes[0], text=notes[0]["text"] + "!"), *notes[1:]])):
+        assert build.rev(changed) != rev
+    validate.jsonschema.validate(idx, json.loads((ROOT / "schema/factrack-index-0.2.schema.json").read_text()))
     # highlights (SPEC 9.4): per language, the master's kinds and its first spoiler-free notes
     hl = json.loads((tmp_path / "dist/highlights.json").read_text())
     assert hl["format"] == "factrack-highlights/0.2"

@@ -24,7 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import auto_place  # noqa: E402
-from factrack_compile import languages, load_bundle, published  # noqa: E402
+from factrack_compile import languages, load_bundle, published, title_dirs  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
 import factrack_client as fk  # noqa: E402
@@ -68,8 +68,7 @@ def write(d: Path, rec: dict) -> None:
 def waiting(root: Path, skip: set[str]) -> list[Path]:
     """Titles whose timing check would matter, nearest Platinum first: Gold titles missing only a few things."""
     out = []
-    for t in sorted((root / "tracks").rglob("title.json")):
-        d = t.parent
+    for d in title_dirs(root / "tracks"):
         rel = d.relative_to(root / "tracks").as_posix()
         if rel in skip:
             continue

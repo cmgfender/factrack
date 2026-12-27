@@ -70,6 +70,16 @@ def test_fitting_a_huge_or_repetitive_subtitle_file_stays_quick():
     assert fk.normalize("Ça va, Zoë?") == ["ca", "va", "zoe"] and fk.normalize("你好") == ["你", "好"]
 
 
+@pytest.mark.parametrize("line", ["<" * 200_000, "{\\" * 200_000, " " * 200_000 + "x", "\r" * 200_000 + "x",
+                                  "1" * 200_000 + " --> 00:00:02,000", "&#" + "9" * 200_000 + ";"])
+def test_a_junk_line_is_read_quickly(line):
+    # Each took the square of its length: a megabyte of "<" kept an app or a server busy for a quarter of an hour.
+    import time
+    began = time.perf_counter()
+    fk.parse_srt(f"WEBVTT\n\n00:00:01,000 --> 00:00:02,000\n{line}\n")
+    assert time.perf_counter() - began < 2
+
+
 def test_a_timestamp_with_an_absurd_hours_figure_is_skipped_not_an_error():
     # Python refuses to read a number over 4,300 digits: one such line used to raise instead of being skipped.
     bad = "1\n" + "9" * 5000 + ":00:01,000 --> 00:00:02,000\nnever\n\n2\n00:00:03,000 --> 00:00:04,000\nkept\n"

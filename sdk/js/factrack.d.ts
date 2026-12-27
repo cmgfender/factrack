@@ -65,7 +65,7 @@ export function similar(a: string, b: string): boolean;
 /** The cues a fit reads: playable dialogue only (text, whole times from 0, end after start), in time order. */
 export function fittingCues(cues: Cue[] | null | undefined): Cue[];
 /** `timing_matches` is there when the fit went by cue timings alone (translated subtitles): how many lines agreed. */
-export function sync(track: Track, cues: Cue[], opts?: { edition?: string | null; durationMs?: number | null }): { track: Track; stats: { notes: number; anchored: number; hidden: string[]; speed: number; timing_matches?: number; edition?: string | null } };
+export function sync(track: Track, cues: Cue[], opts?: { edition?: string | null; durationMs?: number | null; live?: boolean }): { track: Track; stats: { notes: number; anchored: number; hidden: string[]; speed: number; timing_matches?: number; edition?: string | null } };
 export const CUT_SLACK_BEFORE_MS: number;
 export const CUT_SLACK_AFTER_MS: number;
 /** The words that name a cut: "Director's Cut" and "Directors cut" both give {"director"}. */
