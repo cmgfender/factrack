@@ -342,8 +342,12 @@ def render_cases():
                      ("k2", 30000, 6000, "Tabs\tand\x0bvertical tabs are spaces; NEL\x85, DEL\x7f and \x9b C1 go."))
     combined_ai = track(("u1", 9000, 8000, "Written by AI and not checked yet."))
     combined_ai["notes"][0].update(origin="ai", reviewed=False)
+    # Every character SPEC 2 calls whitespace is one, U+FEFF included and U+0085 (a control character) not: the space
+    # left behind would count as text and move the page's end
+    spaces = track(("s1", 1000, 9000, "\ufeff A byte order mark \ufeff in the text, with a no-break\u00a0space, a thin"
+                                      "\u2009space and an ideographic\u3000space, runs on to a second page of it."))
     return ({"06-untrusted-markup": markup, "07-wide-scripts": wide, "08-unchecked-ai-untrusted": ai,
-             "13-untrusted-control-characters": controls},
+             "13-untrusted-control-characters": controls, "14-every-whitespace": spaces},
             {"01-overlaps": (combined, dialogue), "02-unchecked-ai": (combined_ai, dialogue)})
 
 
@@ -436,7 +440,16 @@ def parse_cases():
             "00:00:05,000 --> 00:00:06,000\nNo number.\n\n4\n00:00:07,000 --> 00:00:08,000\nIn 1984\n",
             # byte order mark, Windows line ends, tags, a block with no timing line
             "\ufeff1\r\n00:00:01,000 --> 00:00:02,000\r\n<i>Hi</i> {\\an8}there\r\n\r\njunk\r\n\r\n"
-            "2\r\n00:00:03,5 --> 00:00:04,25\r\nShort fractions\r\n")]
+            "2\r\n00:00:03,5 --> 00:00:04,25\r\nShort fractions\r\n",
+            # Windows line ends in a cue of two lines
+            "1\r\n00:00:01,000 --> 00:00:02,000\r\nOne\r\ntwo\r\n\r\n2\r\n00:00:03,000 --> 00:00:04,000\r\nThree\r\n",
+            # tags never closed stay as written, and a closed one of the other kind after them still goes
+            "1\n00:00:01,000 --> 00:00:02,000\n1 < 2 {\\an8}and {\\ <i>so on</i>\n<<<\n<>\n{\\}x\n",
+            # hours no video has, and more digits than a number holds
+            "1\n1234567:00:01,000 --> 00:00:02,000\nNever\n\n2\n99999999999999999999:00:01,000 --> 00:00:02,000\n"
+            "Never\n\n3\n00:00:03,000 --> 00:00:04,000\nKept\n",
+            # character references that name no character stay as written
+            "WEBVTT\n\n00:01.000 --> 00:02.000\n&#65;&#0;&#x110000;&#99999999999999999999;&#xD800;&#x000000000041;\n")]
 
 
 TV_NFO = """<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
@@ -823,7 +836,46 @@ def timing_cases():
     forced[3]["text"] = lone["text"]
     early = cues(lambda t: t + 5000, keep=lambda t: t < 3_000_000)
     early[60]["text"] = last["anchor"]["text"]
+    # Notes with no line but their anchor's, against subtitles that share a few of those by chance
+    bare = dict(track, notes=[dict(n, anchor={k: n["anchor"][k] for k in ("text", "cue_start_ms")}) for n in notes])
+
+    def shares(places, f=lambda t: t * 1.13 + 777):
+        """Another film's subtitles, with the lines of the notes in `places` said at those times."""
+        out = cues(f, other)
+        out += [{"start_ms": int(at), "end_ms": int(at) + 1900, "text": notes[k]["anchor"]["text"]} for k, at in places.items()]
+        return sorted(out, key=lambda c: c["start_ms"])
+
+    def incomplete(end, again):
+        """A subtitle file that stops at `end`, where the lines of the notes in `again` are also said earlier."""
+        out = [c for c in cues(lambda t: t + 5000) if c["start_ms"] < end]
+        for k, at in again.items():
+            min(out, key=lambda c: abs(c["start_ms"] - at))["text"] = notes[k]["anchor"]["text"]
+        return out
+    ref = [n["start_ms"] for n in notes]
+
+    def broken(speed=1):
+        """The same speech in subtitles broken up another way, 5 s later. t03's line comes behind another in one cue:
+        the lines beside it place it. Only the second half of t06's is matched, and nothing beside it: the notes around
+        it place it. t00's is late the same way, with no note before it, and t08 and t09 are both 3 s later than the
+        rest: those stay. So does t11, 2.5 s later with the lines beside it."""
+        out, at = [], [lines.index((n["start_ms"], n["anchor"]["text"])) for n in notes]
+        late = {at[8]: 3000, at[9]: 3000, **{j: 2500 for j in (at[11] - 1, at[11], at[11] + 1)}}
+        silent = {j for k in (0, 6, 8, 9) for j in (at[k] - 1, at[k] + 1)}
+        for i, (t, text) in enumerate(lines):
+            start = int(t * speed) + 5000 + late.get(i, 0)
+            cue = {"start_ms": start, "end_ms": start + 1900, "text": "[music]" if i in silent else text}
+            if i == at[3]:
+                out[-1].update(end_ms=cue["end_ms"], text=out[-1]["text"] + " " + text)
+            elif i in (at[0], at[6]):
+                words = text.split()
+                out += [dict(cue, text=" ".join(words[:2])),
+                        dict(cue, start_ms=start + 1800, end_ms=start + 3400, text=" ".join(words[2:]))]
+            else:
+                out.append(cue)
+        return out
     return [
+        case("lines-broken-up-another-way", broken()),
+        case("lines-broken-up-another-way-pal", broken(pal)),
         case("every-cue-twice", twice),
         case("line-over-two-cues", [d for c in cues(lambda t: t + 5000) for d in (
             dict(c, end_ms=c["start_ms"] + 900, text=" ".join(c["text"].split()[:3])),
@@ -844,7 +896,28 @@ def timing_cases():
         case("translated-cut-by-running-time", cues(lambda t: t if t < 2_000_000 else t - 1_500_000, other,
                                                     lambda t: not 2_000_000 <= t < 3_500_000), duration_ms=4_700_000),
         case("dialogue-beats-the-cut-name", cues(lambda t: t + 5000), edition="Theatrical"),
+        case("second-half-only", cues(lambda t: t - 3_000_000, keep=lambda t: t >= 3_000_000)),
+        case("logo-trimmed", cues(lambda t: t - ref[0] - 9000, keep=lambda t: t >= ref[0] + 9000)),
+        case("stops-early-and-a-late-line-is-said-before", incomplete(ref[7], {7: ref[7] - 800_000})),
+        case("stops-early-and-late-lines-are-said-long-before",
+             incomplete(ref[2] - 1000, {9: ref[0] + 30_000, 10: ref[0] + 30_000 + ref[10] - ref[9]})),
+        case("another-film-shares-three-lines", shares({2: ref[2] + 300_000, 5: ref[5] - 200_000, 9: ref[9] + 40_000}),
+             track=bare),
+        case("another-film-shares-two-lines-at-another-speed", shares({3: ref[3] * pal + 90_000, 8: ref[8] * pal + 90_000}),
+             track=bare),
+        case("two-lines-agree", shares({3: ref[3] + 90_000, 8: ref[8] + 90_000}), track=bare),
+        case("another-film-shares-one-line-cut-by-name", shares({6: ref[6] + 70_000}), track=bare, edition="Theatrical"),
     ]
+
+
+def live_cases():
+    """The first pieces of a stream: one line is all there is to go by, and it says where the copy is (SPEC 6.5)."""
+    track = next(c["track"] for c in timing_cases() if c["name"] == "another-film-shares-three-lines")
+    line = track["notes"][9]
+    at = line["start_ms"] + 64_000
+    return [{"name": "one-line-so-far", "track": track, "feeds": [
+        [{"start_ms": at, "end_ms": at + 2000, "text": line["anchor"]["text"]}],
+        [{"start_ms": at + 3000, "end_ms": at + 5000, "text": "nothing any note knows"}]]}]
 
 
 def fit_cases(path):
@@ -865,6 +938,8 @@ def fit_cases(path):
         c["expected"] = fk.fitting_cues(c["cues"])
     for c in v["combined"]:
         c["expected_srt"] = fk.to_combined_srt(c["track"], c["cues"])
+    live = live_cases()
+    v["session"] = [c for c in v["session"] if c["name"] not in {x["name"] for x in live}] + live
     for c in v["session"]:
         s = fk.Session(c["track"])
         c["expected"] = [{"track": s.track, "fitted": s.fitted, "stats": s.stats}]

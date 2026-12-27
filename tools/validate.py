@@ -22,6 +22,9 @@ import jsonschema
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sdk" / "python" / "src"))
 from factrack_client import columns, cut_key  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from factrack_compile import title_dirs  # noqa: E402
+
 SCHEMAS = Path(__file__).resolve().parent.parent / "schema"
 KINDS = {
     "factrack-note/0.2": "factrack-note-0.2",
@@ -286,10 +289,6 @@ def check_file_obj(obj: dict) -> list[str]:
         if obj.get("format") == "factrack-bundle/0.2":
             problems += title_problems(obj, {n.get("id"): n for n in obj.get("notes") or []})
     return problems
-
-
-def title_dirs(root: Path) -> list[Path]:
-    return sorted(p.parent for p in root.rglob("title.json"))
 
 
 def main(argv: list[str]) -> int:

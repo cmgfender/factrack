@@ -33,7 +33,7 @@ import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from factrack_compile import LEVELS, compile_track, load_bundle  # noqa: E402
+from factrack_compile import LEVELS, compile_track, load_bundle, title_dirs  # noqa: E402
 from issue_to_note import NEAR_MS, _words, same_fact  # noqa: E402
 
 CROWD_MS = 2 * 60_000
@@ -370,7 +370,7 @@ def main(argv: list[str]) -> int:
     a = ap.parse_args(argv)
     root = Path(__file__).resolve().parent.parent
     dirs = ([Path(d) for d in a.title_dir] if a.title_dir else
-            [p.parent for p in sorted((root / "tracks").rglob("title.json"))] if a.all else [])
+            title_dirs(root / "tracks") if a.all else [])
     if a.all and a.title_dir:  # a pull request's titles: one that was deleted has nothing to score
         dirs = [d for d in dirs if (d / "title.json").is_file()]
         if not dirs:

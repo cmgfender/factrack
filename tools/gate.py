@@ -22,6 +22,9 @@ import sys
 import tempfile
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from factrack_compile import title_dirs  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 CHECKED_PARTS = ("text", "sources", "start_ms", "duration_ms", "category", "spoiler", "lang", "anchor")
 
@@ -42,7 +45,7 @@ def _load(p: Path):
 
 
 def _titles(tracks: Path) -> dict[str, Path]:
-    return {p.parent.relative_to(tracks).as_posix(): p.parent for p in tracks.rglob("title.json")} if tracks.exists() else {}
+    return {d.relative_to(tracks).as_posix(): d for d in title_dirs(tracks)}
 
 
 def vouches(base: Path, head: Path) -> tuple[list[str], list[dict]]:

@@ -554,9 +554,13 @@ bool _similarWords(List<String> wa, List<String> wb) {
 
 const _agreeMs = 1500, _windowMs = 15 * 60000, _joinGapMs = 1500, _wrongLineMs = 10000;
 const _wrongRatio = 4; // a match this many times further from both neighbours than they are from each other is wrong
+const _besideMs = 5000; // how far from where its note was matched a line beside it is looked for
 const _anywhereMinWords = 3; // a line looked for in the whole copy needs this many words
 const _nearMinWords = 2; // a one-word near line ("No!") is said all through a film: never tried
 const _enoughNotes = 8; // with this many notes to go by, one or two matches among many absences are chance
+const _beforeStartMs = 20000; // a note moved back past a copy's start by this much isn't in it (a trimmed logo is shorter)
+const _longCutMs = 20 * 60000; // few copies lack this much in one go; an incomplete subtitle file does
+const _orderSlackMs = 5000; // notes pinned to neighbouring lines may trade places by this much
 const _longOdds = 20; // a clock with this many times more subtitles behind it outweighs a line that disagrees
 const speeds = [1.0, 24000 / 25025, 25025 / 24000];
 
@@ -887,6 +891,62 @@ bool _nothingCut(int i, List<int> matched, Map<int, int> offsets) {
   return near.reduce(max) - near.reduce(min) <= _agreeMs;
 }
 
+/// Two releases break the same speech into subtitles differently, so a note's line can turn up as the second half of
+/// a cue, or behind another line in one: matched, but seconds from its words. A match on its own like that, while the
+/// lines beside it or the notes around it agree on another offset, takes theirs.
+Map<int, int> _settled(
+    List<Json> notes, Map<int, int> offsets, Map<int, List<int>> found, List<_Lines> groups, double speed) {
+  final order = offsets.keys.toList()..sort();
+  final out = Map.of(offsets);
+
+  List<int> beside(int i) {
+    final seen = <int>{}, at = <int>[];
+    for (final line in _anchors(notes[i])) {
+      if (!seen.add(line.value)) continue;
+      final base = (line.value * speed).truncate(), words = normalize(line.key);
+      for (final group in groups) {
+        int? first, last;
+        for (final start in group.saying(words)) {
+          if ((start - base - offsets[i]!).abs() > _besideMs) continue;
+          first = first == null ? start : min(first, start);
+          last = last == null ? start : max(last, start);
+        }
+        if (first == null) continue;
+        if (last! - first <= _agreeMs) at.add(first - base);
+        break;
+      }
+    }
+    return at;
+  }
+
+  List<int> around(int i, Iterable<int> side) {
+    final near = <int>[], seen = {found[i]!.join(',')};
+    for (final j in side) {
+      if (!seen.add(found[j]!.join(','))) continue; // two notes on one line are one piece of evidence
+      near.add(offsets[j]!);
+      if (near.length == 3) break;
+    }
+    return near;
+  }
+
+  for (var k = 0; k < order.length; k++) {
+    final i = order[k], own = offsets[i]!, lines = beside(i);
+    if (lines.where((o) => (o - own).abs() <= _cueToleranceMs).length >= 2) continue; // a line beside it says the same
+    final others = [for (final o in lines) if ((o - own).abs() > 2 * _cueToleranceMs) o];
+    if (others.length >= 2 && others.reduce(max) - others.reduce(min) <= _cueToleranceMs) {
+      out[i] = ((others.reduce(min) + others.reduce(max)) / 2).floor();
+      continue;
+    }
+    final before = around(i, order.sublist(0, k).reversed), after = around(i, order.sublist(k + 1));
+    final near = [...before, ...after]..sort();
+    if (near.isEmpty || near.any((o) => (o - own).abs() <= 2 * _cueToleranceMs)) continue;
+    final middle = near[near.length >> 1];
+    int agree(List<int> side) => side.where((o) => (o - middle).abs() <= _cueToleranceMs).length;
+    if (agree(before) >= 1 && agree(after) >= 1 && agree(before) + agree(after) >= 3) out[i] = middle;
+  }
+  return out;
+}
+
 /// Matches found only by looking through the whole copy that the matches around them don't bear out: a line said
 /// again elsewhere, or (while a stream arrives) an early copy of a line whose own scene is still to come.
 Set<int> _strays(Map<int, List<int>> found, Set<int> anywhere) {
@@ -916,11 +976,120 @@ Set<int> _strays(Map<int, List<int>> found, Set<int> anywhere) {
   return out;
 }
 
+/// Which of the placed notes can't be where the fit put them (SPEC 6.3 step 8): `ref` is a note's time in the reference
+/// at this copy's speed, `at` its time in this copy, `own` whether a line of its own placed it; in note order.
+/// An incomplete subtitle file, or one of the film's second half only, misleads the fit in two ways: notes from before
+/// the copy's start pile up at 0, and a line said twice stands in for one the file no longer has.
+Set<int> _misplaced(List<({int ref, int at, bool own})> placed) {
+  final out = {
+    for (var k = 0; k < placed.length; k++)
+      if (placed[k].at <= 0 && placed[k].ref - placed[k].at >= _beforeStartMs) k
+  };
+  // On either side of a leap back that no ordinary cut makes, the larger part is the copy; but a copy that really lacks
+  // a long stretch goes on after it, in order and with several notes at lines of their own.
+  final parts = <List<int>>[];
+  var before = 0;
+  for (var k = 0; k < placed.length; k++) {
+    if (out.contains(k)) continue;
+    final shift = placed[k].at - placed[k].ref;
+    if (parts.isNotEmpty && shift - before >= -_longCutMs) {
+      parts.last.add(k);
+    } else {
+      parts.add([k]);
+    }
+    before = shift;
+  }
+  int middle(List<int> times) => (times..sort())[1];
+  final joined = <List<int>>[];
+  for (final part in parts) {
+    final ends = joined.isEmpty
+        ? <int>[]
+        : [for (final k in joined.last.reversed.where((k) => placed[k].own).take(3)) placed[k].at];
+    final starts = [for (final k in part.where((k) => placed[k].own).take(3)) placed[k].at];
+    if (ends.length == 3 && starts.length == 3 && middle(starts) > middle(ends)) {
+      joined.last.addAll(part);
+    } else {
+      joined.add(part);
+    }
+  }
+  var main = <int>[];
+  for (final part in joined) {
+    if (part.length > main.length) main = part;
+  }
+  for (final part in joined) {
+    if (!identical(part, main)) out.addAll(part);
+  }
+  // What remains keeps the film's order: the longest run that does stays, and a note clearly on the wrong side of the
+  // ones around it goes. Of runs of one length, the one whose shift changes least from note to note.
+  final endsAt = <int>[]; // the lowest time a run of each length can end at
+  final byLength = <List<int>>[]; // the notes that end one, in note order
+  final length = <int, int>{};
+  for (final k in main) {
+    var lo = 0, hi = endsAt.length;
+    while (lo < hi) {
+      final mid = (lo + hi) >> 1;
+      if (endsAt[mid] <= placed[k].at) {
+        lo = mid + 1;
+      } else {
+        hi = mid;
+      }
+    }
+    length[k] = lo;
+    if (lo == endsAt.length) {
+      endsAt.add(placed[k].at);
+      byLength.add([k]);
+    } else {
+      endsAt[lo] = placed[k].at;
+      byLength[lo].add(k);
+    }
+  }
+  // How much the shift changes to this note from the one before it in its run, and that one
+  (int, int?) beforeIt(int k) {
+    var best = (0, null as int?);
+    if (length[k] == 0) return best;
+    for (final j in byLength[length[k]! - 1]) {
+      if (j > k || placed[j].at > placed[k].at) continue;
+      final change = (placed[k].at - placed[k].ref - placed[j].at + placed[j].ref).abs();
+      if (best.$2 == null || change < best.$1) best = (change, j);
+    }
+    return best;
+  }
+
+  final run = <int>{};
+  int? link;
+  var least = 0;
+  for (final k in byLength.isEmpty ? const <int>[] : byLength.last) {
+    final change = beforeIt(k).$1;
+    if (link == null || change < least) {
+      link = k;
+      least = change;
+    }
+  }
+  for (; link != null; link = beforeIt(link).$2) {
+    run.add(link);
+  }
+  int? latest;
+  var waiting = <int>[];
+  for (final k in main) {
+    final at = placed[k].at;
+    if (run.contains(k)) {
+      latest = at;
+      out.addAll(waiting.where((j) => placed[j].at > at + _orderSlackMs));
+      waiting = [];
+    } else if (latest != null && at < latest - _orderSlackMs) {
+      out.add(k);
+    } else {
+      waiting.add(k);
+    }
+  }
+  return out;
+}
+
 /// Fit a compiled track to this copy using its own dialogue subtitles (from [parseSrt]).
 /// Notes whose scene may be missing from this copy are hidden, never shown on the wrong scene. When the dialogue says
 /// nothing (another language, say), a cut named by [edition] or picked out by [durationMs] still moves the notes, as
-/// [toCut] does.
-SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? durationMs}) {
+/// [toCut] does. [live] says the cues are only those that have arrived so far, as in a [Session].
+SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? durationMs, bool live = false}) {
   final out = _clone(track);
   final notes = [
     for (final n in out['notes'] is List ? out['notes'] as List : const [])
@@ -1085,7 +1254,20 @@ SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? duration
     final gap = max(_wrongLineMs, _wrongRatio * (p - q).abs());
     if ((o - p).abs() > gap && (o - q).abs() > gap) wrong.add(t[1]);
   }
-  final offsets = {for (final i in idx) if (!wrong.contains(i)) i: all[i]!};
+  final offsets = _settled(notes, {for (final i in idx) if (!wrong.contains(i)) i: all[i]!}, found, groups, speed);
+  if (offsets.isNotEmpty && timing == null && !live) {
+    // Another film's subtitles share a "Get out of here!" or three. A few matches out of many notes say nothing about
+    // the timing when they are all over the place, are one line, or are two that need another speed to agree.
+    final end = cues.map((c) => c.endMs).reduce(max);
+    final reached = notes.where((n) => (n['start_ms'] as int) <= end).length;
+    final lines = {for (final i in offsets.keys) (found[i]![0], found[i]![1])}.length;
+    final apart = offsets.values.reduce(max) - offsets.values.reduce(min) > _wrongLineMs;
+    final chance = reached >= _enoughNotes && (lines == 1 || (lines == 2 && speed != 1));
+    if (offsets.length <= 6 && offsets.length * 4 <= reached && (apart || chance)) {
+      offsets.clear();
+      speed = 1.0;
+    }
+  }
   final kept0 = offsets.keys.toList();
   final vals = offsets.values.toList();
   final uniform = vals.isNotEmpty && vals.reduce(max) - vals.reduce(min) <= _agreeMs;
@@ -1110,7 +1292,8 @@ SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? duration
       return toCut(track, edition: edition, durationMs: durationMs);
     }
   }
-  final kept = <Json>[], hidden = <String>[];
+  var kept = <Json>[], hidden = <String>[];
+  final placed = <({int ref, int at, bool own})>[];
   for (var i = 0; i < notes.length; i++) {
     final n = notes[i];
     int shift;
@@ -1145,12 +1328,19 @@ SyncResult sync(Json track, List<Cue>? dialogue, {String? edition, int? duration
       shift = 0;
       method = 'scaled';
     }
-    final start = ((n['start_ms'] as int) * speed).truncate() + shift;
+    final ref = ((n['start_ms'] as int) * speed).truncate(), start = ref + shift;
     n['start_ms'] = start < 0 ? 0 : start;
     final length = ((n['duration_ms'] as int) * speed).truncate();
     n['duration_ms'] = length < 1 ? 1 : length;
     n['sync'] = {'method': method};
     kept.add(n);
+    placed.add((ref: ref, at: start, own: method == 'anchor'));
+  }
+  final gone = {if (kept0.isNotEmpty) for (final k in _misplaced(placed)) kept[k]['id'] as String};
+  if (gone.isNotEmpty) {
+    kept = kept.where((n) => !gone.contains(n['id'])).toList();
+    gone.addAll(hidden);
+    hidden = [for (final n in notes) if (gone.contains(n['id'])) n['id'] as String];
   }
   out['notes'] = kept;
   if (cues.isNotEmpty) {
@@ -1384,18 +1574,36 @@ Json? mergeAll(List<Json?> bundles, [List<Cue>? dialogue]) {
 // ------------------------------------------------------------ subtitles in and out
 
 // Whitespace exactly as JavaScript's \s. (Dart's String.trim also strips U+0085, which the spec doesn't.)
-final _wsEnds = RegExp(r'^\s+|\s+$');
-String _trim(String s) => s.replaceAll(_wsEnds, '');
+final _space = RegExp(r'\s');
 
-final _time = RegExp(r'(?:(\d+):)?(\d{2}):(\d{2})[,.](\d{1,3})'); // WebVTT may leave out the hours
+String _trim(String s) {
+  var a = 0, b = s.length;
+  while (a < b && _space.hasMatch(s[a])) {
+    a++;
+  }
+  while (b > a && _space.hasMatch(s[b - 1])) {
+    b--;
+  }
+  return s.substring(a, b);
+}
+
+final _time = RegExp(r'(?:(\d{1,7}):)?(\d{2}):(\d{2})[,.](\d{1,3})'); // WebVTT may leave out the hours
 final _entity = RegExp(r'&(amp|lt|gt|quot|apos|nbsp|lrm|rlm);|&#([0-9]+);|&#[xX]([0-9a-fA-F]+);');
 const _named = {'amp': '&', 'lt': '<', 'gt': '>', 'quot': '"', 'apos': "'", 'nbsp': '\u00a0', 'lrm': '\u200e', 'rlm': '\u200f'};
 String _decode(String s) => s.replaceAllMapped(_entity, (m) {
       if (m[1] != null) return _named[m[1]]!;
-      final cp = m[2] != null ? int.parse(m[2]!) : int.parse(m[3]!, radix: 16);
+      final cp = (m[2] != null ? int.tryParse(m[2]!) : int.tryParse(m[3]!, radix: 16)) ?? 0; // null: too long for an int
       return cp > 0 && cp <= 0x10FFFF && !(cp >= 0xD800 && cp <= 0xDFFF) ? String.fromCharCode(cp) : m[0]!;
     });
-final _tags = RegExp(r'<[^>]+>|\{\\[^}]*\}');
+// A tag that is never closed is read to the end of its line once, not again from every "<" after it: a long line of
+// them took the square of its length.
+final _tags = RegExp(r'<[^>]+(>|$)|\{\\[^}]*(\}|$)');
+final _angle = RegExp(r'<[^>]+(>|$)'), _curly = RegExp(r'\{\\[^}]*(\}|$)');
+String _untag(String line) => line.replaceAllMapped(_tags, (m) {
+      if ((m[1] ?? '') != '' || (m[2] ?? '') != '') return '';
+      // nothing after it closes this kind, but the other kind may close
+      return m[0]!.replaceAllMapped(m[0]![0] == '<' ? _curly : _angle, (k) => k[1] != '' ? '' : k[0]!);
+    });
 
 /// A copy's dialogue subtitles, tags removed.
 /// The MPEG-TS time (90 kHz) of the copy's start in HLS streams, Plex's included.
@@ -1416,7 +1624,7 @@ int _tsShift(String header, int zero) {
       final t = k == 'LOCAL' ? RegExp('^${_time.pattern}\$').firstMatch(v) : null;
       if (t != null) {
         local = _toMs(t);
-      } else if (k == 'MPEGTS' && RegExp(r'^\d+$').hasMatch(v)) {
+      } else if (k == 'MPEGTS' && RegExp(r'^\d{1,18}$').hasMatch(v)) {
         mpegts = int.parse(v);
       }
     }
@@ -1470,7 +1678,7 @@ List<Cue> parseSrt(String text, {int tsZero = defaultTsZero}) {
     // An hours figure no video has: longer than an int can hold, it would throw instead of being skipped.
     if (ms.any((m) => (m![1] ?? '').length > 6)) continue;
     final body = lines.sublist(t + 1).map((l) {
-      final x = l.replaceAll(_tags, '');
+      final x = _untag(l);
       return _trim(vtt ? _decode(x) : x);
     }).where((l) => l.isNotEmpty).toList();
     if (body.isNotEmpty) {
@@ -1772,7 +1980,7 @@ class Session {
       stats = null;
       return;
     }
-    final r = sync(u, cues, edition: edition, durationMs: durationMs);
+    final r = sync(u, cues, edition: edition, durationMs: durationMs, live: true);
     final end = cues.map((c) => c.endMs).reduce(max);
     final out = r.track;
     out['notes'] = (out['notes'] as List).where((n) => (n as Map)['start_ms'] as int <= end).toList();

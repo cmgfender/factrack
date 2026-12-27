@@ -1,7 +1,26 @@
 # Changelog
 
+## Unreleased
+
+- `quality` and `proof_issues` no longer raise on a source whose address isn't one (`http://[`).
+- Fitting (SPEC 6.3, "Settled offsets"): when a copy's subtitles break a line up another way, its note was matched but
+  placed up to a few seconds early or late. Such a note now takes the time the lines beside it, or the notes around
+  it, agree on. Tried on every community title with a fifth of its lines split and a fifth joined: notes more than a
+  second off went from 2,012 to 196 of 24,511. No existing case changes; 2 new ones in `fit.json`.
+- Fitting (SPEC 6.3 steps 4 and 8): a broken subtitle file no longer puts notes on the wrong scene. With a file of the
+  film's second half only, the notes from the first half piled up at 0:00; with one that stops early, a line said twice
+  pulled late notes to the start; and another film's subtitles could move every note by one shared line. Those notes are
+  now hidden, or the shared lines ignored. On copies of 220 films' dialogue broken in those ways, notes at the wrong
+  moment went from 3,999 to 7, and one more right one was lost. `sync` takes an optional `live`, for dialogue that
+  is still arriving, which a session sets itself. 8 new cases in `fit.json`, and one session.
+- Reading subtitles (SPEC 6.1): a junk line (a long run of `<`, `{\`, spaces or digits) took the square of its length,
+  so a damaged file could keep an app busy for minutes. It is read once now. A character reference with thousands of digits no longer raises an error. The cues are the same: 4 new cases in
+  `parse-timestamp-map.json`, 1 in `render`.
+
 ## 0.2.2
 
+- Wrapping a note into subtitle lines is about four times faster for text with nothing double-width in it, which is
+  most of it. The lines are the same as before.
 - Finding the title (SPEC Appendix D): a file named by date (`The Daily Show - 2024-03-05.mkv`) or by a number with
   no season (`[Group] One Piece - 1071.mkv`) is now an episode of its show, with no key, where it was a film to search
   for by the show's name. A bare number needs one more sign of a show (3 digits, a `[group]` tag, a season folder or
