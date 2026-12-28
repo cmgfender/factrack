@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "damage-aluminum",
+  "start_ms": 5046959,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Aft torpedoes, fire!",
+    "cue_start_ms": 5046959,
+    "near": [
+      {
+        "text": "-Phaser lock inoperative, sir. -Best guess, Mr. Sulu. Fire when ready.",
+        "cue_start_ms": 5034029
+      },
+      {
+        "text": "Hold your course.",
+        "cue_start_ms": 5057553
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "No model was harmed in this fight. Damage to the Enterprise is colored aluminum pieces peeled off; phaser hits are stop motion.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+      "quote": "Damage to the Enterprise was cosmetic, and simulated with pieces of aluminum that were colored or peeled off. Phaser damage was created using stop motion.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
