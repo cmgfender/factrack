@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "cashier",
+  "start_ms": 396774,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "You splash it, you buy it.",
+    "cue_start_ms": 395774,
+    "near": [
+      {
+        "text": "Water. Keep an eye on them.",
+        "cue_start_ms": 390352
+      },
+      {
+        "text": "Nobody waters down Fire.",
+        "cue_start_ms": 403032
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Sohn grew up in that shop. His mother ran the register, and his father worked from 4 in the morning till 11 at night, seven days a week.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "'Elemental' director draws inspiration from his childhood | NPR (2023)",
+      "url": "https://www.npr.org/transcripts/1182941029",
+      "quote": "And my mother was the cashier. And my father kept working this, like, you know, 4 in the morning till 11 o'clock at night job, you know, seven days a week.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
