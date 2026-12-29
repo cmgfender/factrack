@@ -2,22 +2,18 @@
   "format": "factrack-note/0.2",
   "id": "script",
   "start_ms": 2996822,
-  "duration_ms": 10300,
+  "duration_ms": 10000,
   "anchor": {
     "text": "Joffrey, what is it?",
-    "cue_start_ms": 2994367,
+    "cue_start_ms": 2994360,
     "near": [
       {
-        "text": "Don't touch him!",
-        "cue_start_ms": 2982229
-      },
-      {
         "text": "Please, Joffrey.",
-        "cue_start_ms": 2991822
+        "cue_start_ms": 2991840
       },
       {
         "text": "Help him!",
-        "cue_start_ms": 2997870
+        "cue_start_ms": 2997880
       }
     ]
   },
@@ -29,9 +25,10 @@
       "name": "Game of Thrones: The Secrets of George R.R. Martin’s Final Script | Vanity Fair",
       "url": "https://www.vanityfair.com/hollywood/2018/12/game-of-thrones-george-rr-martin-last-script-the-lion-and-the-rose",
       "quote": "An early version of the last script Martin wrote is available to the public, along with many others, at the Writers Guild of America Library in Los Angeles, though—and unlike the versions of his earlier scripts in the archive there, this Martin draft of “The Lion and the Rose” differs wildly from what ended up airing on HBO.",
-      "retrieved": "2026-12-22"
+      "retrieved": "2026-12-23"
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true,
+  "spoiler": true
 }
