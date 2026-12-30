@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Fitting is about twice as fast: a fact's line is looked for only among the lines near where it is expected. Every
+  note lands where it did before.
 - `quality` and `proof_issues` no longer raise on a source whose address isn't one (`http://[`).
 - Fitting (SPEC 6.3, "Settled offsets"): when a copy's subtitles break a line up another way, its note was matched but
   placed up to a few seconds early or late. Such a note now takes the time the lines beside it, or the notes around
