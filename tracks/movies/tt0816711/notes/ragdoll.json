@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ragdoll",
+  "start_ms": 4137840,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Come on. Go, go, go.",
+    "cue_start_ms": 4137840,
+    "near": [
+      {
+        "text": "Stay calm, please. Stay calm.",
+        "cue_start_ms": 4124920
+      },
+      {
+        "text": "What's your destination?",
+        "cue_start_ms": 4146720
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "MPC upgraded its crowd software so a running zombie could turn partly limp on impact, then recover and keep crawling.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide • Zombie warfare: World War Z (Ian Failes, 2013)",
+      "url": "https://www.fxguide.com/?p=44318",
+      "quote": "We also improved ALICE to create a rag-doll system where you could have a partial rag-doll on an agent",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -2,22 +2,18 @@
   "format": "factrack-note/0.2",
   "id": "fire",
   "start_ms": 1514115,
-  "duration_ms": 7800,
+  "duration_ms": 10000,
   "anchor": {
     "text": "Mangkwan raiders. Weapons up.",
-    "cue_start_ms": 1512115,
+    "cue_start_ms": 1511840,
     "near": [
       {
-        "text": "[♪ suspenseful music plays]",
-        "cue_start_ms": 1510780
+        "text": "Mangkwan!",
+        "cue_start_ms": 1509240
       },
       {
         "text": "Sound the alarm!",
-        "cue_start_ms": 1513216
-      },
-      {
-        "text": "-[Jake] Weapons up! -Kiri, go.",
-        "cue_start_ms": 1521591
+        "cue_start_ms": 1513180
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

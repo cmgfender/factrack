@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "not-in-novel",
+  "start_ms": 1334249,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Hi, hi, hi, Mr. Deltoid.",
+    "cue_start_ms": 1334249,
+    "near": [
+      {
+        "text": "...here and there, as it might be.",
+        "cue_start_ms": 1289955
+      },
+      {
+        "text": "Funny surprise, seeing you here.",
+        "cue_start_ms": 1336501
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Alex's pet snake isn't in the novel at all.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia • A Clockwork Orange (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+      "quote": "In the film, Alex has a pet snake. There is no mention of this in the novel.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

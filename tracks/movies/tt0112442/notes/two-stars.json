@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "two-stars",
+  "start_ms": 5683000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Go upstairs and take this. Take it!",
+    "cue_start_ms": 5681969,
+    "near": [
+      {
+        "text": "911? Chet here.",
+        "cue_start_ms": 5680009
+      },
+      {
+        "text": "I'll keep everybody calm until my backup arrive.",
+        "cue_start_ms": 5686515
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "On At the Movies, Siskel and Ebert each gave it two stars out of four.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Bad Boys (1995 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388001661",
+      "quote": "Ebert gave the film 2 out of 4 stars.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Bad Boys (1995 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388001661",
+      "quote": "Siskel gave the film 2 out of 4.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

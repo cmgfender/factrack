@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "box-office",
+  "start_ms": 8497880,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I thought you'd gone.",
+    "cue_start_ms": 8437880,
+    "near": [
+      {
+        "text": "What are you doing here? Good morning, Q.",
+        "cue_start_ms": 8428000
+      },
+      {
+        "text": "I have.",
+        "cue_start_ms": 8439200
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Spectre grossed $880.7 million, second among Bonds only to Skyfall.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia • Spectre (2015 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389092840",
+      "quote": "Spectre grossed $880.7 million worldwide",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Spectre (2015 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389092840",
+      "quote": "this made it the second-highest-grossing James Bond film after Skyfall",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

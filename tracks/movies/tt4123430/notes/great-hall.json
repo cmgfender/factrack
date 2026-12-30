@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "great-hall",
+  "start_ms": 3741823,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I'm the Head of Magical Law Enforcement.",
+    "cue_start_ms": 3741823,
+    "near": [
+      {
+        "text": "This is a school. You've no right.",
+        "cue_start_ms": 3739028
+      },
+      {
+        "text": "I have the right to go wherever I please.",
+        "cue_start_ms": 3743783
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Hogwarts Great Hall was rebuilt digitally for a single shot, from scans of the set on the Warner Bros. studio tour.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Computer Graphics World",
+      "url": "https://www.cgw.com/Press-Center/In-Focus/2019/Fantastic-Beasts-2-Magic-in-the-Real-World.aspx",
+      "quote": "Framestore re-created the great hall at Hogwarts with all the candles",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Computer Graphics World",
+      "url": "https://www.cgw.com/Press-Center/In-Focus/2019/Fantastic-Beasts-2-Magic-in-the-Real-World.aspx",
+      "quote": "With only one shot there, there was no appetite to rebuild the set, so we scanned the set on the Warner Bros. tour",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

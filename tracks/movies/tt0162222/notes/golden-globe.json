@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "golden-globe",
+  "start_ms": 2620326,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Hello?",
+    "cue_start_ms": 2620326,
+    "near": [
+      {
+        "text": "Anybody?",
+        "cue_start_ms": 2366155
+      },
+      {
+        "text": "Get! Go, go. Go! Go!",
+        "cue_start_ms": 2856062
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This role won Hanks the Golden Globe for Best Actor in a drama, and an Oscar nomination.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Cast Away",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389772922",
+      "quote": "Hanks won Best Actor – Motion Picture Drama at the 58th Golden Globe Awards and was nominated for Best Actor in a Leading Role at the 73rd Academy Awards.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "reception",
+  "start_ms": 9965000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Told you I'm never going back.",
+    "cue_start_ms": 9862102,
+    "near": [
+      {
+        "text": "Yeah.",
+        "cue_start_ms": 9868192
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Rotten Tomatoes has it at 84% positive, and audiences polled by CinemaScore gave it an A−.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Heat (1995 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392907361",
+      "quote": "On Rotten Tomatoes, Heat holds an approval rating of 84%",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Heat (1995 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392907361",
+      "quote": "Audiences polled by CinemaScore gave the film an average grade of \"A−\" on a scale of A+ to F.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

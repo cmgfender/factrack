@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "flight-19-lost",
+  "start_ms": 340000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- It's flight number 19! - Nineteen what?",
+    "cue_start_ms": 307517,
+    "near": [
+      {
+        "text": "Tell me something. What the hell is happening here?",
+        "cue_start_ms": 304847
+      },
+      {
+        "text": "It's that training mission from the naval air station at Fort Lauderdale.",
+        "cue_start_ms": 310103
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "In real life the planes were never found. A flying boat sent to search for them also disappeared, and 27 airmen were lost in all.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia • Flight 19",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389761418",
+      "quote": "no trace of the five TBM Avengers or the PBM Mariner and the 27 missing aviators have been found",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

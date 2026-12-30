@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "london-fog",
+  "start_ms": 1157533,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "A baby whom everyone thought lost.",
+    "cue_start_ms": 1157533,
+    "near": [
+      {
+        "text": "The pure-bloods think he's the last of an important French line.",
+        "cue_start_ms": 1150901
+      },
+      {
+        "text": "Not Leta's brother?",
+        "cue_start_ms": 1160327
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This foggy London was shot on greenscreen. Framestore scanned St Paul's, added the mist, and smeared soot on every building.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Computer Graphics World",
+      "url": "https://www.cgw.com/Press-Center/In-Focus/2019/Fantastic-Beasts-2-Magic-in-the-Real-World.aspx",
+      "quote": "Then we filmed on greenscreen for foggy London and put the world in afterwards, digitally scanning St. Paul’s Cathedral",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Computer Graphics World",
+      "url": "https://www.cgw.com/Press-Center/In-Focus/2019/Fantastic-Beasts-2-Magic-in-the-Real-World.aspx",
+      "quote": "We added soot and dirt to all the buildings",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

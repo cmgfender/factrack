@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "square-mile",
+  "start_ms": 5538264,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Listen up! Did anybody see a sniper? Did anybody see anything?",
+    "cue_start_ms": 5538264,
+    "near": [
+      {
+        "text": "Cool it, goddamn it! Cease fire!",
+        "cue_start_ms": 5532466
+      },
+      {
+        "text": "Negative!",
+        "cue_start_ms": 5544353
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Days of fighting through Huế were all shot within one square mile of gasworks.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia • Beckton Gas Works",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390186474",
+      "quote": "in reality the action took place within just 1 square mile (2.5 square kilometres).",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

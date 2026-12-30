@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sentinel-sound",
+  "start_ms": 389265,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- How deep are they? - Almost 2000 meters.",
+    "cue_start_ms": 389265,
+    "near": [
+      {
+        "text": "Control estimates their descent at 100 meters an hour.",
+        "cue_start_ms": 385720
+      },
+      {
+        "text": "- What about the scans from the Osiris? - They can't be accurate.",
+        "cue_start_ms": 391893
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Every Sentinel carries eight motor and gear sound tracks plus about four of live Foley, all panned as it moves.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Mix",
+      "url": "https://www.mixonline.com/sfp/matrix-reloaded-369031",
+      "quote": "Each one has eight motor and gear tracks, plus about four Foley tracks that aredone live",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

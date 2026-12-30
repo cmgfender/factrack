@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "two-km",
+  "start_ms": 4986190,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "The Orcs have taken Stone Street!",
+    "cue_start_ms": 4986190,
+    "near": [
+      {
+        "text": "Archers! This way!",
+        "cue_start_ms": 4983937
+      },
+      {
+        "text": "The market's overrun!",
+        "cue_start_ms": 4988650
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Nobody knew where Jackson would point the camera, so Weta built the battlefield at real scale: a two-kilometer square.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Computer Graphics World (Barbara Robertson)",
+      "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+      "quote": "We didn't know where Peter would point the camera.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Computer Graphics World (Barbara Robertson)",
+      "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+      "quote": "So, we had to develop a 3D environment at real scale for a two-kilometer-square area.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

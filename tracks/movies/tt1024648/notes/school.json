@@ -2,22 +2,18 @@
   "format": "factrack-note/0.2",
   "id": "school",
   "start_ms": 5130790,
-  "duration_ms": 8600,
+  "duration_ms": 10000,
   "anchor": {
     "text": "Yes, this is Mr. Murphy from Pace Academy calling for Mr. Jordan.",
     "cue_start_ms": 5128790,
     "near": [
       {
         "text": "White House.",
-        "cue_start_ms": 5127581
+        "cue_start_ms": 5127580
       },
       {
         "text": "Yeah, I'm afraid it is an emergency.",
         "cue_start_ms": 5133545
-      },
-      {
-        "text": "Hold for the chief of staff's office.",
-        "cue_start_ms": 5136048
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

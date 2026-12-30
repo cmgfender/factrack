@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "asteroid",
+  "start_ms": 3280440,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Were you worried?",
+    "cue_start_ms": 3280440,
+    "near": [
+      {
+        "text": "The train was late and I missed the bus.",
+        "cue_start_ms": 3276520
+      },
+      {
+        "text": "We met him, Dad! He was here!",
+        "cue_start_ms": 3282650
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "There's also an asteroid named 10160 Totoro.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia • My Neighbor Totoro",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+      "quote": "A main-belt asteroid that was discovered on December 31, 1994, was named 10160 Totoro.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

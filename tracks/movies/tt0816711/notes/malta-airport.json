@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "malta-airport",
+  "start_ms": 3258520,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Jerusalem tower, Reach 394.",
+    "cue_start_ms": 3258520,
+    "near": [
+      {
+        "text": "You are in a restricted airspace and not clear for landing.",
+        "cue_start_ms": 3254840
+      },
+      {
+        "text": "Pan, pan, pan. Request immediate landing.",
+        "cue_start_ms": 3260920
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Every \"Jerusalem\" airport shot was filmed at Luqa, home of Malta's main international airport.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: World War Z (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392849245",
+      "quote": "The scenes involving the plane taking off from Israel were shot at Malta International Airport in Luqa, Malta, which would stand in for Jerusalem International Airport.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

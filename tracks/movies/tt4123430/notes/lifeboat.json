@@ -1,0 +1,40 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "lifeboat",
+  "start_ms": 6030526,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "All hands to station!",
+    "cue_start_ms": 6030526,
+    "near": [
+      {
+        "text": "Do you have any news?",
+        "cue_start_ms": 6029066
+      },
+      {
+        "text": "- Run to station! -",
+        "cue_start_ms": 6032945
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The actors were filmed in a water tank, and the real water was swapped for a fully simulated stormy ocean.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Computer Graphics World",
+      "url": "https://www.cgw.com/Press-Center/In-Focus/2019/Fantastic-Beasts-2-Magic-in-the-Real-World.aspx",
+      "quote": "a capsizing lifeboat in a fully simulated ocean during a storm",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Computer Graphics World",
+      "url": "https://www.cgw.com/Press-Center/In-Focus/2019/Fantastic-Beasts-2-Magic-in-the-Real-World.aspx",
+      "quote": "the filmmakers shot people in a water tank and then the artists replaced that real water with simulated water",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true,
+  "spoiler": true
+}

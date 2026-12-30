@@ -1,23 +1,19 @@
 {
   "format": "factrack-note/0.2",
   "id": "breath",
-  "start_ms": 389560,
-  "duration_ms": 8100,
+  "start_ms": 389543,
+  "duration_ms": 10000,
   "anchor": {
     "text": "This is not a drill.",
-    "cue_start_ms": 390240,
+    "cue_start_ms": 390223,
     "near": [
       {
-        "text": "We both want to find a way out.",
-        "cue_start_ms": 386320
-      },
-      {
         "text": "The king approaches!",
-        "cue_start_ms": 388560
+        "cue_start_ms": 388555
       },
       {
         "text": "His Majesty has requested an audience.",
-        "cue_start_ms": 391800
+        "cue_start_ms": 391825
       }
     ]
   },
@@ -39,5 +35,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

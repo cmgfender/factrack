@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "spy-satellite",
+  "start_ms": 449074,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "So, doc, now that you work for NASA, how do you like us?",
+    "cue_start_ms": 448074,
+    "near": [
+      {
+        "text": "Aah.",
+        "cue_start_ms": 446822
+      },
+      {
+        "text": "Kind of like winning the lottery, huh?",
+        "cue_start_ms": 451494
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The trigger is real-world physics: the Kessler syndrome, where orbital collisions spawn debris that sets off a chain reaction.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Science Museum blog • Alfonso Cuarón on the making of Gravity (Roger Highfield, 2014)",
+      "url": "https://blog.sciencemuseum.org.uk/alfonso-cuaron-on-the-making-of-gravity/",
+      "quote": "an accident with a Russian satellite that triggers the Kessler syndrome",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Science Museum blog • Alfonso Cuarón on the making of Gravity (Roger Highfield, 2014)",
+      "url": "https://blog.sciencemuseum.org.uk/alfonso-cuaron-on-the-making-of-gravity/",
+      "quote": "Kessler proposed that collisions between man-made objects in orbit could spawn swarms of junk, sparking a chain reaction",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

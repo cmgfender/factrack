@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "eight",
+  "start_ms": 4965500,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Alan. Alan. We need to confirm those seven tickets out of Tehran on Swissair.",
+    "cue_start_ms": 4963875,
+    "near": [
+      {
+        "text": "- I'm taking them through. - Tony?",
+        "cue_start_ms": 4951363
+      },
+      {
+        "text": "- N.E. shut that down. - I say it's back on.",
+        "cue_start_ms": 4968463
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real party flying out numbered eight: the diplomats plus both CIA officers.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Canadian Caper",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392453932",
+      "quote": "On the morning of Sunday, January 27, 1980, the full eight-person party passed through passport control at Mehrabad Airport in Tehran, boarded a Swissair flight to Zürich and escaped Iran.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

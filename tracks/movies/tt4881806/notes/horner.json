@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "horner",
+  "start_ms": 5391000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Holy cow!",
+    "cue_start_ms": 5389960,
+    "near": [
+      {
+        "text": "I want my bonus!",
+        "cue_start_ms": 5381540
+      },
+      {
+        "text": "What are you?",
+        "cue_start_ms": 5391920
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Paleontologist Jack Horner was surprised by Stygimoloch. Many experts think it's just a young Pachycephalosaurus.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Dinosaurs in Jurassic Park",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389178980",
+      "quote": "Horner was surprised by the inclusion of Stygimoloch, whose existence was considered doubtful by him and other paleontologists; they believed the animal to actually be a juvenile form of Pachycephalosaurus rather than a separate dinosaur.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

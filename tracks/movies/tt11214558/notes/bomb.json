@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "bomb",
+  "start_ms": 1171533,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "You're going to speak to your headquarters.",
+    "cue_start_ms": 1170533,
+    "near": [
+      {
+        "text": "I talk to my headquarters. Not you.",
+        "cue_start_ms": 1165525
+      },
+      {
+        "text": "- Yeah. - Okay.",
+        "cue_start_ms": 1172067
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The film was a box office bomb: $21 million on a $50 million budget.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: The Smashing Machine (2025 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388541802",
+      "quote": "The film was a box office bomb, grossing $21 million against a $50 million budget.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

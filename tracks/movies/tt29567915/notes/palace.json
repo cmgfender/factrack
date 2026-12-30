@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "palace",
+  "start_ms": 1839887,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Nuremberg.",
+    "cue_start_ms": 1838887,
+    "near": [
+      {
+        "text": "If I were to tell you, it would not be a trick.",
+        "cue_start_ms": 1832981
+      },
+      {
+        "text": "\"Do you see what the Allies are capable of?",
+        "cue_start_ms": 1846194
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Palace of Justice survived the bombing mostly intact, and it came with its own attached prison.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Nuremberg trials",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392796121",
+      "quote": "The Palace of Justice was relatively intact but needed to be renovated for the trial due to bomb damage; it had an attached prison where the defendants could be held.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

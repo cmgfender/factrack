@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sell-car",
+  "start_ms": 2494033,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Look, you want to buy the car?",
+    "cue_start_ms": 2494033,
+    "near": [
+      {
+        "text": "No, I don't need no hand-out, Paulie.",
+        "cue_start_ms": 2491406
+      },
+      {
+        "text": "Sure. Why don't you be smart and fight again?",
+        "cue_start_ms": 2496411
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Out of work and short of cash, Rocky ends up selling the Pontiac to Paulie.",
+  "category": "continuity",
+  "sources": [
+    {
+      "name": "Wikipedia • Adrian Pennino",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392867718",
+      "quote": "eventually prompting him to sell his Pontiac to Paulie",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

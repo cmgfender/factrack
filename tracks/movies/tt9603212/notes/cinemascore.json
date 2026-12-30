@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "cinemascore",
+  "start_ms": 3043460,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Her lawyer is here.",
+    "cue_start_ms": 3043460,
+    "near": [
+      {
+        "text": "Okay.",
+        "cue_start_ms": 3038705
+      },
+      {
+        "text": "My lawyer?",
+        "cue_start_ms": 3045087
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Audiences gave it an A CinemaScore.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Mission: Impossible – Dead Reckoning Part One",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389833307",
+      "quote": "Audiences polled by CinemaScore gave the film an average grade of \"A\" on an A+ to F scale",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

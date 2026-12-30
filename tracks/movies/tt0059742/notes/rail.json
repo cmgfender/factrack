@@ -2,18 +2,14 @@
   "format": "factrack-note/0.2",
   "id": "rail",
   "start_ms": 9038945,
-  "duration_ms": 12100,
+  "duration_ms": 10000,
   "anchor": {
-    "text": "[ Gretl ] Are Father and Uncle Max going to push the car...",
+    "text": "Are Father and Uncle Max going to push the car...",
     "cue_start_ms": 9034401,
     "near": [
       {
-        "text": "They didn't know anything about it if anyone asks them.",
-        "cue_start_ms": 9027435
-      },
-      {
-        "text": "- Will we be coming back here? - Someday, Liesl.",
-        "cue_start_ms": 9029604
+        "text": "I do hope someday.",
+        "cue_start_ms": 9032315
       },
       {
         "text": "- all the way to Switzerland? - Shh!",
@@ -23,7 +19,7 @@
   },
   "lang": "en",
   "text": "The real escape started with a walk to the station and a train to Italy. Georg’s birthplace had become Italian territory, giving the family a claim to Italian citizenship.",
-  "category": "factual-error",
+  "category": "history",
   "sources": [
     {
       "name": "Wikipedia • The Sound of Music (film)",
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

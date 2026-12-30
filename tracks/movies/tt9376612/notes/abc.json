@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "abc",
+  "start_ms": 1765765,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- I speak A-B-C. - Oh, great.",
+    "cue_start_ms": 1765765,
+    "near": [
+      {
+        "text": "Oh, all good.",
+        "cue_start_ms": 1764681
+      },
+      {
+        "text": "- I'm Jon Jon. - Jon Jon.",
+        "cue_start_ms": 1767559
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "\"A-B-C\" means American-born Chinese. The film deliberately gives its characters varying command of Asian languages.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia • Shang-Chi and the Legend of the Ten Rings",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389986928",
+      "quote": "when Jon Jon says he speaks \"ABC\" (American-born Chinese)",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Shang-Chi and the Legend of the Ten Rings",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389986928",
+      "quote": "portraying its characters as having varied knowledge of Asian languages",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

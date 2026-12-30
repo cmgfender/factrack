@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "dogo-onsen",
+  "start_ms": 669335,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "A train!",
+    "cue_start_ms": 669335,
+    "near": [
+      {
+        "text": "What a weird building.",
+        "cue_start_ms": 637804
+      },
+      {
+        "text": "You can't be here. Go now!",
+        "cue_start_ms": 681514
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The bathhouse draws on a bathhouse in Miyazaki's hometown, and on Dōgo Onsen.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Spirited Away",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392956706",
+      "quote": "The three stories revolved around a bathhouse that was inspired by one in Miyazaki's hometown.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Spirited Away",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392956706",
+      "quote": "The Dōgo Onsen was also an inspiration for the film's bathhouse.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

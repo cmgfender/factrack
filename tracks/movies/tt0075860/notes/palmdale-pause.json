@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "palmdale-pause",
+  "start_ms": 520000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Indianapolis Center, you have traffic for Air East 31?",
+    "cue_start_ms": 479063,
+    "near": [
+      {
+        "text": "I'll be right back.",
+        "cue_start_ms": 475768
+      },
+      {
+        "text": "Air East 31, negative.",
+        "cue_start_ms": 484569
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "After those two days in the control room, cameras didn't roll again until May 16, 1976.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "TCM • Behind the Camera: Close Encounters of the Third Kind (Rob Nixon, 2011)",
+      "url": "https://www.tcm.com/articles/467313/behind-the-camera-close-encounters-of-the-third-kind",
+      "quote": "That shoot wrapped after two days and filming would not resume again until the following May.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Close Encounters of the Third Kind",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392465515",
+      "quote": "Principal photography began on May 16, 1976",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

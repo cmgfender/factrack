@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "mask-trick",
+  "start_ms": 3200000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Quiet. Read this.",
+    "cue_start_ms": 3168832,
+    "near": [
+      {
+        "text": "He's going in.",
+        "cue_start_ms": 3140304
+      },
+      {
+        "text": "Slowly.",
+        "cue_start_ms": 3171543
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The mask switch: Cruise put on a prosthetic of Hoffman's face, Hoffman repeated his moves, and a CG mask blends the pair. The shot took five months.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "AWN VFXWorld (Alain Bielik, 2006)",
+      "url": "https://www.awn.com/vfxworld/miiii-vfx-go-undercover",
+      "quote": "In a shot that required no less than five months of work, Cruise puts on a mask and becomes villain Philip Seymour Hoffman.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Computer Graphics World (Roger Guyett interview, 2006)",
+      "url": "https://www.cgw.com/Publications/CGW/2006/Volume-29-Issue-5-May-2006-/Mission-Possible.aspx",
+      "quote": "Then we filmed Philip Seymour Hoffman doing the same motions, and used a CG mask to blend the two.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

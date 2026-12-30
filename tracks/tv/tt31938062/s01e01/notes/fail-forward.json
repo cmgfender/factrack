@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "fail-forward",
+  "start_ms": 3100000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Dr. Adamson just went down",
+    "cue_start_ms": 3075533,
+    "near": [
+      {
+        "text": "Robby, we need to intubate here.",
+        "cue_start_ms": 3072364
+      },
+      {
+        "text": "with a pulse ox of 65.",
+        "cue_start_ms": 3076910
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The closing music, \"Fail Forward\", was written by Brivik and singer-songwriter Taji to express Robby's feelings.",
+  "category": "music",
+  "sources": [
+    {
+      "name": "Wikipedia • The Pitt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393054848",
+      "quote": "The first season featured an instrumental closing song, \"Fail Forward\", written by Brivik and singer-songwriter Taji with the aim of expressing Robby's feelings",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

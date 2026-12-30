@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "alexa-film",
+  "start_ms": 973240,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Get out of here.",
+    "cue_start_ms": 972240,
+    "near": [
+      {
+        "text": "Are you fucking kidding me?",
+        "cue_start_ms": 970000
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Night scenes were shot digitally on an Alexa, but day scenes went on 35mm film so they'd look different.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "American Cinematographer • Breaking the News in Nightcrawler (Jon Witmer, 2014)",
+      "url": "https://theasc.com/articles/breaking-news-nightcrawler",
+      "quote": "except for the day interiors and exteriors, which we shot on Kodak [Vision3 200T] 5213 because we wanted them to look a little different",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "The Playlist • Interview: 'Nightcrawler' Director Dan Gilroy (2014)",
+      "url": "https://theplaylist.net/interview-nightcrawler-director-dan-gilroy-talks-jake-gyllenhaal-robert-elswit-sociopaths-20141029/",
+      "quote": "but we shot our daytime scenes on [35mm] film.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ambulances",
+  "start_ms": 7526728,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- Bye, Father. - I hope I see you again.",
+    "cue_start_ms": 7526728,
+    "near": [
+      {
+        "text": "Bye.",
+        "cue_start_ms": 7520805
+      },
+      {
+        "text": "I hope so too.",
+        "cue_start_ms": 7528647
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Audiences fainted. Some theaters kept ambulances on call.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: The Exorcist (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392491968",
+      "quote": "Many viewers fainted, vomited, or had heart palpitations",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: The Exorcist (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392491968",
+      "quote": "Some theaters arranged for ambulances to be on call.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -2,22 +2,18 @@
   "format": "factrack-note/0.2",
   "id": "caravan",
   "start_ms": 1215615,
-  "duration_ms": 8900,
+  "duration_ms": 10000,
   "anchor": {
     "text": "Cast off below!",
-    "cue_start_ms": 1213615,
+    "cue_start_ms": 1213610,
     "near": [
       {
-        "text": "Oh, Tsireya! Tsireya!",
-        "cue_start_ms": 1222891
+        "text": "Cast off!",
+        "cue_start_ms": 1210040
       },
       {
-        "text": "Ready about!",
-        "cue_start_ms": 1227295
-      },
-      {
-        "text": "[crew member 1] Ready about! On all lines.",
-        "cue_start_ms": 1229898
+        "text": "Lo'ak! Lo'ak!",
+        "cue_start_ms": 1220750
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

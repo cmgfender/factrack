@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "box-office",
+  "start_ms": 6674345,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Hello, my dears!",
+    "cue_start_ms": 6674345,
+    "near": [
+      {
+        "text": "She isn't real! We have to stop referring to her as if she were a real person.",
+        "cue_start_ms": 6669406
+      },
+      {
+        "text": "We have a wonderful show today.",
+        "cue_start_ms": 6678382
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "It grossed $441.3 million worldwide, second only to Jurassic Park in 1993.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Mrs. Doubtfire",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391369587",
+      "quote": "It grossed $441.3 million on a $25 million budget, making it the second-highest-grossing film of 1993.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Mrs. Doubtfire",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391369587",
+      "quote": "It became the second-highest-grossing film of 1993, behind Jurassic Park.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

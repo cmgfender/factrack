@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "empty-house",
+  "start_ms": 2000000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Benji, do you see that?",
+    "cue_start_ms": 1967600,
+    "near": [
+      {
+        "text": "He should be right in front of you.",
+        "cue_start_ms": 1924280
+      },
+      {
+        "text": "See what?",
+        "cue_start_ms": 1968960
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real auditorium was filmed empty from eight camera positions. The 2,500-strong crowd was built digitally from 50 extras.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide (Ian Failes, 2015)",
+      "url": "https://www.fxguide.com/?p=59879",
+      "quote": "It’s around 2500 seats and we shot it empty from eight different camera positions",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "fxguide (Ian Failes, 2015)",
+      "url": "https://www.fxguide.com/?p=59879",
+      "quote": "new plates of 50 extras filmed with multiple passes were acquired at Leavesden for DNeg to fill the auditorium with 2,500 applauding people",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

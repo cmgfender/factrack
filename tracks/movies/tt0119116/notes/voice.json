@@ -1,21 +1,12 @@
 {
   "format": "factrack-note/0.2",
   "id": "voice",
-  "start_ms": 5256700,
-  "duration_ms": 8700,
+  "start_ms": 5256197,
+  "duration_ms": 10000,
   "anchor": {
-    "text": "Show time.",
-    "cue_start_ms": 5244700,
-    "near": [
-      {
-        "text": "Commercial! Commercial!",
-        "cue_start_ms": 5223900
-      },
-      {
-        "text": "Break for 30 seconds.",
-        "cue_start_ms": 5226500
-      }
-    ]
+    "text": "Showtime.",
+    "cue_start_ms": 5244197,
+    "near": []
   },
   "lang": "en",
   "text": "The diva splits the job. You’re watching French actress Maïwenn and hearing Albanian soprano Inva Mula sing Donizetti.",
@@ -35,5 +26,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

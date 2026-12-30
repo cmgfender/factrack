@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "windmills",
+  "start_ms": 1389889,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Guys, their missiles are hot!",
+    "cue_start_ms": 1389889,
+    "near": [
+      {
+        "text": "Please, Ethan.",
+        "cue_start_ms": 1377209
+      },
+      {
+        "text": "Incoming! Hold on.",
+        "cue_start_ms": 1396896
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This chase was shot at a wind farm in Palm Springs. Flying real helicopters between the turbines was dangerous, so much of it is miniatures and CG.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Computer Graphics World (Roger Guyett interview, 2006)",
+      "url": "https://www.cgw.com/Publications/CGW/2006/Volume-29-Issue-5-May-2006-/Mission-Possible.aspx",
+      "quote": "We shot footage in a windmill farm in Palm Springs, but it was dangerous flying helicopters around the windmills, so we did a lot of miniature work and CG helicopters.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

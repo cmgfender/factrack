@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "decay-rate",
+  "start_ms": 747747,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "\"Zero, zero, decay rate algorithm.\"",
+    "cue_start_ms": 747747,
+    "near": [
+      {
+        "text": "What is this?",
+        "cue_start_ms": 743535
+      },
+      {
+        "text": "Yeah, one sec, one sec.",
+        "cue_start_ms": 752627
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The \"decay rate algorithm\" was inspired by a real formula: the Gompertz–Makeham law of mortality.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: The Amazing Spider-Man (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+      "quote": "The \"decay rate algorithm\" featured in the film was inspired by the real-life Gompertz–Makeham law of mortality.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "wing-jump",
+  "start_ms": 209760,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "I'm on the plane. Open the door.",
+    "cue_start_ms": 209760,
+    "near": [
+      {
+        "text": "Open the door when I tell you!",
+        "cue_start_ms": 193280
+      },
+      {
+        "text": "How did you get in the plane?",
+        "cue_start_ms": 211480
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "His leap onto the wing a moment ago was shot on green screen: Cruise jumped from a structure onto a set-built section of wing.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide (Ian Failes, 2015)",
+      "url": "https://www.fxguide.com/?p=59879",
+      "quote": "Tom leapt off a structure onto a set-built section of the wing of the plane.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
