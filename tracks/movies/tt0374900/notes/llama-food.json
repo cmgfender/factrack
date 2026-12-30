@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "llama-food",
+  "start_ms": 782681,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Tina, eat. Eat the food.",
+    "cue_start_ms": 782681,
+    "near": [
+      {
+        "text": "Tina, you fat lard. Come get some dinner.",
+        "cue_start_ms": 774740
+      },
+      {
+        "text": "Eat the food!",
+        "cue_start_ms": 786285
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Tina wouldn't eat the casserole, so Napoleon's actor improvised: he just started throwing the food at the llama.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "BYU Magazine: It's Still Dynamite (2018)",
+      "url": "https://magazine.byu.edu/article/its-still-dynamite",
+      "quote": "But when the llama would not eat the casserole, I just start throwing the food at it.",
+      "retrieved": "2026-12-30"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
