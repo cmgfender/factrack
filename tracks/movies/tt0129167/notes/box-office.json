@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "box-office",
+  "start_ms": 3626874,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "For some reason, the Army is in our front yard, Mr. Mansley.",
+    "cue_start_ms": 3626874,
+    "near": [
+      {
+        "text": "Morning, Kent.",
+        "cue_start_ms": 3617364
+      },
+      {
+        "text": "Please, call me Kent.",
+        "cue_start_ms": 3631545
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "It flopped: $23.2 million in the US and $31.3 million worldwide, far short of its $50 million cost.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: The Iron Giant",
+      "url": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+      "quote": "gross $23.2 million domestically and $8.1 million internationally for a total of $31.3 million worldwide.",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "name": "Wikipedia: The Iron Giant",
+      "url": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+      "quote": "cost $50 million to produce with an additional $30 million going towards marketing",
+      "retrieved": "2026-12-30"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
