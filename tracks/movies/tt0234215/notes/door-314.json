@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "door-314",
+  "start_ms": 6564142,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "You will know which door. Hurry, Neo.",
+    "cue_start_ms": 6564142,
+    "near": [
+      {
+        "text": "Morpheus, that door will take you home.",
+        "cue_start_ms": 6550003
+      },
+      {
+        "text": "Trinity, I got some serious activity headed your way.",
+        "cue_start_ms": 6573985
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Keymaker says the door opens for exactly 314 seconds. TIME wondered whether that's pi.",
+  "category": "other",
+  "sources": [
+    {
+      "name": "TIME",
+      "url": "https://time.com/archive/6596479/unlocking-the-matrix/",
+      "quote": "he adds that the door will be accessible for exactly 314 seconds.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "TIME",
+      "url": "https://time.com/archive/6596479/unlocking-the-matrix/",
+      "quote": "That strange number, 314: Could it refer to pi (3.14)",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

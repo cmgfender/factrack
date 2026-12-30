@@ -2,22 +2,18 @@
   "format": "factrack-note/0.2",
   "id": "leaving",
   "start_ms": 3501579,
-  "duration_ms": 9900,
+  "duration_ms": 10000,
   "anchor": {
     "text": "We've got orders to close the embassy and go back. There's nowhere for them to stay.",
     "cue_start_ms": 3499579,
     "near": [
       {
-        "text": "I know there are risks involved. Serious risks.",
-        "cue_start_ms": 3491113
-      },
-      {
         "text": "But it is time to go.",
-        "cue_start_ms": 3495409
+        "cue_start_ms": 3495408
       },
       {
         "text": "We will never make it through immigration at the airport. I'm serious.",
-        "cue_start_ms": 3505711
+        "cue_start_ms": 3505710
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "searchlight",
+  "start_ms": 1445000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Okay. That was lucky. We only get one of those.",
+    "cue_start_ms": 1410075,
+    "near": [
+      {
+        "text": "Incoming! Hold on.",
+        "cue_start_ms": 1396896
+      },
+      {
+        "text": "Do we have a defibrillator?",
+        "cue_start_ms": 1421962
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The cockpit shots are green screen. The trick that sells them is light: a searchlight from the other chopper sweeping across the actors.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "AWN VFXWorld (Alain Bielik, 2006)",
+      "url": "https://www.awn.com/vfxworld/miiii-vfx-go-undercover",
+      "quote": "We also did all the green screen composites featuring the actors in the helicopters",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "AWN VFXWorld (Alain Bielik, 2006)",
+      "url": "https://www.awn.com/vfxworld/miiii-vfx-go-undercover",
+      "quote": "One of the helicopters had a searchlight that we used to dramatically change the lighting conditions in the other helicopter.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

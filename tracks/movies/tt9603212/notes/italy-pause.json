@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "italy-pause",
+  "start_ms": 4711378,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Buy you a drink?",
+    "cue_start_ms": 4711378,
+    "near": [
+      {
+        "text": "It's mine, too.",
+        "cue_start_ms": 4648315
+      },
+      {
+        "text": "I'm waiting for someone.",
+        "cue_start_ms": 4713589
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Production in Italy stopped in October 2020 after 12 people on set tested positive.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Mission: Impossible – Dead Reckoning Part One",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389833307",
+      "quote": "On October 26, 2020, production was suspended in Italy after 12 people tested positive for COVID-19 on set.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

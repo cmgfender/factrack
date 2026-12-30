@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "eastwood-pay",
+  "start_ms": 1146145,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "That's right, $2,000.",
+    "cue_start_ms": 1146145,
+    "near": [
+      {
+        "text": "$2,000!",
+        "cue_start_ms": 1142016
+      },
+      {
+        "text": "Yeah, $2,000.",
+        "cue_start_ms": 1148230
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Eastwood held out for $250,000, two Ferraris and 10% of the US profits.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia • The Good, the Bad and the Ugly",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393034718",
+      "quote": "inflating his earnings up to $250,000, two Ferraris, and 10% of the profits in the United States",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

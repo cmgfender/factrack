@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "catbus",
+  "start_ms": 3130000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Are you Totoro?",
+    "cue_start_ms": 3079160,
+    "near": [
+      {
+        "text": "Come on.",
+        "cue_start_ms": 2994450
+      },
+      {
+        "text": "Wait a minute.",
+        "cue_start_ms": 3090380
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Catbus is a twelve-legged, grinning cat with fur-covered seats.",
+  "category": "other",
+  "sources": [
+    {
+      "name": "Wikipedia • Catbus",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381925246",
+      "quote": "It is a large, grinning, twelve-legged cat with a large bushy tail and a hollow body that serves as a bus, with windows and seats covered with fur.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

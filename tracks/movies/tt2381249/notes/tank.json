@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "tank",
+  "start_ms": 4085000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "All systems normal.",
+    "cue_start_ms": 3986920,
+    "near": [
+      {
+        "text": "The cooling system's rebooting by itself.",
+        "cue_start_ms": 3898160
+      },
+      {
+        "text": "Cooling system's at full power.",
+        "cue_start_ms": 3988560
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The torus was a tank at Leavesden Studios, about 40 feet square, with circular tracks for the camera and for Cruise.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "fxguide (Ian Failes, 2015)",
+      "url": "https://www.fxguide.com/?p=59879",
+      "quote": "The Leavesden tank was approximately 40 feet square.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "fxguide (Ian Failes, 2015)",
+      "url": "https://www.fxguide.com/?p=59879",
+      "quote": "we built two circular tracks",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

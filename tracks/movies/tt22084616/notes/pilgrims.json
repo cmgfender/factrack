@@ -2,22 +2,18 @@
   "format": "factrack-note/0.2",
   "id": "pilgrims",
   "start_ms": 656922,
-  "duration_ms": 10900,
+  "duration_ms": 10000,
   "anchor": {
     "text": "The hell, Frank? You just hit me with the van!",
-    "cue_start_ms": 654922,
+    "cue_start_ms": 654988,
     "near": [
       {
+        "text": "Hey.",
+        "cue_start_ms": 652486
+      },
+      {
         "text": "Quit your whimpering.",
-        "cue_start_ms": 656957
-      },
-      {
-        "text": "We're not doing that again, Frank.",
-        "cue_start_ms": 658259
-      },
-      {
-        "text": "You're goddamn right we're not.",
-        "cue_start_ms": 659960
+        "cue_start_ms": 657032
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

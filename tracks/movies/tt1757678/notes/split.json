@@ -2,22 +2,18 @@
   "format": "factrack-note/0.2",
   "id": "split",
   "start_ms": 151783,
-  "duration_ms": 11500,
+  "duration_ms": 10000,
   "anchor": {
     "text": "You got shot.",
-    "cue_start_ms": 148783,
+    "cue_start_ms": 148780,
     "near": [
       {
+        "text": "How did I die?",
+        "cue_start_ms": 140870
+      },
+      {
         "text": "We could have escaped, but I made us go back for Spider.",
-        "cue_start_ms": 151786
-      },
-      {
-        "text": "Then we had to go back.",
-        "cue_start_ms": 155288
-      },
-      {
-        "text": "That's not your fault.",
-        "cue_start_ms": 157391
+        "cue_start_ms": 151610
       }
     ]
   },
@@ -39,5 +35,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

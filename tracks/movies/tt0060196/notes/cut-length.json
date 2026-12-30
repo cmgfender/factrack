@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "cut-length",
+  "start_ms": 500000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "You're...",
+    "cue_start_ms": 596805,
+    "near": [
+      {
+        "text": "From baker?",
+        "cue_start_ms": 598681
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This is the 161-minute version shown in the US. The Italian premiere ran 177 minutes.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia • The Good, the Bad and the Ugly",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393034718",
+      "quote": "most prints, specifically those shown in the United States, had a runtime of 161 minutes",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • The Good, the Bad and the Ugly",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393034718",
+      "quote": "The Italian premiere version was 177 minutes long.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

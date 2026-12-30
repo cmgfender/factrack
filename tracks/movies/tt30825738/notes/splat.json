@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "splat",
+  "start_ms": 3209000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Grogu, I need you to go to the control panel.",
+    "cue_start_ms": 3208333,
+    "near": [
+      {
+        "text": "and I can't even fit in the cockpit.",
+        "cue_start_ms": 3200117
+      },
+      {
+        "text": "Remember the buttons I told you never to touch?",
+        "cue_start_ms": 3211795
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The Razor Crest cockpit set was captured with Gaussian splatting, an ILM first: about 20,000 images in a 15 to 20 minute shoot.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "ILM.com • Something Old, Something New: John Knoll on the Visual Effects of 'Star Wars: The Mandalorian and Grogu' (Jamie Benning, 2026)",
+      "url": "https://www.ilm.com/john-knoll-interview-star-wars-mandalorian-grogu-ilm-vfx/",
+      "quote": "first production use of Gaussian Splatting",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "ILM.com • Something Old, Something New: John Knoll on the Visual Effects of 'Star Wars: The Mandalorian and Grogu' (Jamie Benning, 2026)",
+      "url": "https://www.ilm.com/john-knoll-interview-star-wars-mandalorian-grogu-ilm-vfx/",
+      "quote": "It was only a 15, maybe 20-minute shoot to capture around 20,000 images of the inside there",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

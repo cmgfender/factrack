@@ -1,23 +1,19 @@
 {
   "format": "factrack-note/0.2",
   "id": "arrival",
-  "start_ms": 3082703,
-  "duration_ms": 6500,
+  "start_ms": 3082702,
+  "duration_ms": 10000,
   "anchor": {
     "text": "The captain has informed us that we have entered Iranian airspace.",
-    "cue_start_ms": 3080703,
+    "cue_start_ms": 3080702,
     "near": [
       {
-        "text": "Your guy better get them...",
-        "cue_start_ms": 3075406
-      },
-      {
-        "text": "and get the hell out.",
+        "text": "...and get the hell out.",
         "cue_start_ms": 3078033
       },
       {
         "text": "We'll be coming through to collect any remaining alcoholic beverages.",
-        "cue_start_ms": 3083831
+        "cue_start_ms": 3083830
       }
     ]
   },
@@ -39,5 +35,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

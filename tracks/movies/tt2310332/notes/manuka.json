@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "manuka",
+  "start_ms": 235944,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "My gold! My gold!",
+    "cue_start_ms": 235944,
+    "near": [
+      {
+        "text": "Come on! Faster!",
+        "cue_start_ms": 233900
+      },
+      {
+        "text": "We're carrying too much.",
+        "cue_start_ms": 237988
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Weta rendered 90 percent of this film in its brand-new Manuka renderer. The Lake-town fires were the exception, still done in RenderMan.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Computer Graphics World (Barbara Robertson)",
+      "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+      "quote": "they rendered 90 percent of the film in Manuka, relying on RenderMan only for the fire elements in Lake-town because they hadn't yet optimized Manuka for volumetrics",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

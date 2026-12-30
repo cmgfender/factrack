@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ebert",
+  "start_ms": 6176045,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "He stole my balloons!",
+    "cue_start_ms": 6176045,
+    "near": [
+      {
+        "text": "Those are my balloons.",
+        "cue_start_ms": 6147558
+      },
+      {
+        "text": "Why didn't somebody tell me that he had one of those things?",
+        "cue_start_ms": 6179090
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Roger Ebert called it \"a triumph of design over story, style over substance.\" Gene Siskel disagreed.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Batman (1989 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+      "quote": "\"Batman is a triumph of design over story, style over substance, a great-looking movie with a plot you can't care much about.\"",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: Batman (1989 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+      "quote": "his reviewing partner Gene Siskel disagreed",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

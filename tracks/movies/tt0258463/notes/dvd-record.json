@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "dvd-record",
+  "start_ms": 6790000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "You have ID?",
+    "cue_start_ms": 6667570,
+    "near": [
+      {
+        "text": "Think I could rent a scooter?",
+        "cue_start_ms": 6661730
+      },
+      {
+        "text": "Not really.",
+        "cue_start_ms": 6670620
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "On DVD it beat Harry Potter's rental record, and held it for seven months until The Two Towers.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: The Bourne Identity (2002 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392754235",
+      "quote": "It surpassed Harry Potter and the Sorcerer's Stone to have the highest DVD rentals, making $22.7 million.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: The Bourne Identity (2002 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392754235",
+      "quote": "The film would hold this record for seven months until it was taken by The Lord of the Rings: The Two Towers in August of the same year.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

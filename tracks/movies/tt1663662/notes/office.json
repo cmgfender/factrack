@@ -1,12 +1,17 @@
 {
   "format": "factrack-note/0.2",
   "id": "office",
-  "start_ms": 5085327,
-  "duration_ms": 9400,
+  "start_ms": 5087270,
+  "duration_ms": 10000,
   "anchor": {
-    "text": "Torque engaged.",
-    "cue_start_ms": 5065327,
-    "near": []
+    "text": "Torque...",
+    "cue_start_ms": 5067270,
+    "near": [
+      {
+        "text": "...engaged.",
+        "cue_start_ms": 5068479
+      }
+    ]
   },
   "lang": "en",
   "text": "The office that takes a punch was built at quarter scale. The effects team put the robot’s fist on a separate rig powered by compressed air.",
@@ -16,13 +21,13 @@
       "name": "Wikipedia: Pacific Rim (film)",
       "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
       "quote": "The film also features extensive miniature effect shots provided by 32TEN Studios, under the supervision of ILM VFX Producer Susan Greenhow and ILM VFX Supervisors John Knoll and Lindy DeQuattro.",
-      "retrieved": "2026-12-21"
+      "retrieved": "2026-12-23"
     },
     {
       "name": "Wikipedia: Pacific Rim (film)",
       "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
       "quote": "Shot using RED Epic cameras on 3D rigs, the scenes produced by 32TEN involved the creation of a quarter-scale office building interior which was destroyed by the fist of a Jaeger robot which was on a separate pneumatically controlled rig",
-      "retrieved": "2026-12-21"
+      "retrieved": "2026-12-23"
     }
   ],
   "origin": "ai",

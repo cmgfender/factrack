@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "pay",
+  "start_ms": 1097000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Can I buy you a beer?",
+    "cue_start_ms": 1096130,
+    "near": [
+      {
+        "text": "Back for more, huh?",
+        "cue_start_ms": 1093880
+      },
+      {
+        "text": "Did you bring them, or do we gotta, like, go somewhere?",
+        "cue_start_ms": 1098590
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Claire is the bigger payday here. Bryce Dallas Howard was paid $10 million for the sequel, Chris Pratt $8 million.",
+  "category": "cast",
+  "sources": [
+    {
+      "name": "Wikipedia: Jurassic World: Fallen Kingdom",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393282427",
+      "quote": "Pratt and Howard were paid $8 and $10 million for their involvement, respectively.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

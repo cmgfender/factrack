@@ -2,22 +2,18 @@
   "format": "factrack-note/0.2",
   "id": "stinger",
   "start_ms": 290523,
-  "duration_ms": 10900,
+  "duration_ms": 10000,
   "anchor": {
     "text": "You sure you wanna do this, Scorpion?",
-    "cue_start_ms": 288523,
+    "cue_start_ms": 288580,
     "near": [
       {
         "text": "I mean, you look like an assistant coach.",
-        "cue_start_ms": 281682
+        "cue_start_ms": 281782
       },
       {
         "text": "Did you miss me, Spidey?",
-        "cue_start_ms": 290625
-      },
-      {
-        "text": "If I drop you from here,",
-        "cue_start_ms": 297932
+        "cue_start_ms": 290707
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

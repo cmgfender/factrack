@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "airbus",
+  "start_ms": 4493440,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "We made contact with Cardiff Airport, Wales.",
+    "cue_start_ms": 4493440,
+    "near": [
+      {
+        "text": "Your battery is dead.",
+        "cue_start_ms": 4490520
+      },
+      {
+        "text": "Your people directed us.",
+        "cue_start_ms": 4496200
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The jet is a real Hi Fly Airbus A310, registered CS-TEX, digitally repainted in \"Belarus Airways\" colors.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: World War Z (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392849245",
+      "quote": "was an Airbus A310-304, it operated by Hi Fly and was registered as CS-TEX, and painted into a white livery.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia: World War Z (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392849245",
+      "quote": "the shots of the plane taking off were digitally altered to have the aircraft be painted with the \"Belarus Airways\" livery",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

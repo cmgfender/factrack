@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "sunset",
+  "start_ms": 4000000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "What's wrong with you? The samurai are here!",
+    "cue_start_ms": 4094842,
+    "near": [
+      {
+        "text": "The samurai are here!",
+        "cue_start_ms": 4088169
+      },
+      {
+        "text": "Hey, what's wrong?",
+        "cue_start_ms": 4104643
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "For the arrival, Kurosawa wanted a mountaintop shot of the village at sunset. The crew spent all day on it, debated the light too long, and missed it.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia • Seven Samurai",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390801770",
+      "quote": "The crew spent the entire day setting up for a single shot to be filmed just before sunset",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Wikipedia • Seven Samurai",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390801770",
+      "quote": "Nakai's hesitation delayed filming till the sun had set, and the scene was not shot.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

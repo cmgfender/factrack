@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "webster-tube",
+  "start_ms": 5048962,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Straight here. You'll hit a connecting tunnel to the 101.",
+    "cue_start_ms": 5048962,
+    "near": [
+      {
+        "text": "- Turn right. - Right, now.",
+        "cue_start_ms": 5039494
+      },
+      {
+        "text": "- Got it. - You sure about this? The freeway, I mean.",
+        "cue_start_ms": 5051965
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That connecting tunnel is real: the Webster Tube, which links Oakland and Alameda.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: The Matrix Reloaded",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392110441",
+      "quote": "the tunnel shown briefly is the Webster Tube, which connects Oakland and Alameda.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

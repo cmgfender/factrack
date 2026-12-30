@@ -1,0 +1,35 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "cluedo",
+  "start_ms": 251000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "- Is everything ready? - Oui, monsieur.",
+    "cue_start_ms": 249374,
+    "near": [
+      {
+        "text": "You have your instructions?",
+        "cue_start_ms": 251418
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The game started out in England in 1949 as Cluedo. It has since sold more than 100 million copies.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "TCM • Clue (1985) (Frank Miller, 2021)",
+      "url": "https://www.tcm.com/articles/020900/clue-1985",
+      "quote": "The game Clue debuted in England as Cluedo in 1949, followed soon after by the American version with its better-known title.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "TCM • Clue (1985) (Frank Miller, 2021)",
+      "url": "https://www.tcm.com/articles/020900/clue-1985",
+      "quote": "eventually selling more than 100 million units and earning in excess of $1 billion",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

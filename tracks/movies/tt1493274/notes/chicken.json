@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "chicken",
+  "start_ms": 657823,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Hey, Bud. It's not for you.",
+    "cue_start_ms": 656823,
+    "near": [
+      {
+        "text": "You want a fork? I got a fork for you, you f...",
+        "cue_start_ms": 651902
+      },
+      {
+        "text": "That's human food.",
+        "cue_start_ms": 659535
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Tonic's favorite treat: grilled chicken breast in crab-flavored broth.",
+  "category": "cast",
+  "sources": [
+    {
+      "name": "NPR • Tonic the cat is 'Caught Stealing' the show in a new action comedy (Mandalit del Barco, 2025)",
+      "url": "https://www.npr.org/transcripts/nx-s1-5281413",
+      "quote": "a grilled chicken breast fillet in crab-flavored broth",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

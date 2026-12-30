@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "makeup-hours",
+  "start_ms": 156388,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Yes, you was in a fight. How did it go?",
+    "cue_start_ms": 155388,
+    "near": [
+      {
+        "text": "In a fight.",
+        "cue_start_ms": 154053
+      },
+      {
+        "text": "- You know what happened? -I... lost.",
+        "cue_start_ms": 157189
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Johnson's daily makeup took three to four hours and used 21 prosthetic pieces.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "ESPN • How The Rock transformed into Mark Kerr for The Smashing Machine (Anthony Gharib, 2025)",
+      "url": "https://africa.espn.com/mma/story/_/id/46467056/the-smashing-machine-rock-dwayne-johnson-transformation-mark-kerr",
+      "quote": "Each day on set required makeup that took three to four hours to complete and 21 prosthetics",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

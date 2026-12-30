@@ -1,23 +1,19 @@
 {
   "format": "factrack-note/0.2",
   "id": "coaster",
-  "start_ms": 2666484,
-  "duration_ms": 10700,
+  "start_ms": 2665618,
+  "duration_ms": 10000,
   "anchor": {
-    "text": "Franklin, move.",
-    "cue_start_ms": 2685756,
+    "text": "Franklin, move!",
+    "cue_start_ms": 2684890,
     "near": [
       {
-        "text": "- CLAIRE: We got to get out. - We just fell from the cliff.",
-        "cue_start_ms": 2680484
+        "text": "We're alive!",
+        "cue_start_ms": 2683590
       },
       {
-        "text": "We're alive. We're alive.",
-        "cue_start_ms": 2682953
-      },
-      {
-        "text": "No. Claire, we're gonna sink! Water's leaking!",
-        "cue_start_ms": 2691495
+        "text": "No, no, no!",
+        "cue_start_ms": 2687010
       }
     ]
   },
@@ -33,5 +29,5 @@
     }
   ],
   "origin": "ai",
-  "reviewed": false
+  "reviewed": true
 }

@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "glasgow",
+  "start_ms": 335000,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "It's a new New York.",
+    "cue_start_ms": 334668,
+    "near": [
+      {
+        "text": "Hey, you guys are the professionals, I'm just a volunteer.",
+        "cue_start_ms": 321905
+      },
+      {
+        "text": "Thanks to Spider-Man, crime rates have dropped to a record low.",
+        "cue_start_ms": 336753
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This New York is partly Glasgow. Scenes were shot in Merchant City, George Square and Trongate, including the opening tank chase.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Spider-Man: Brand New Day",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393298932",
+      "quote": "Production for Brand New Day was scheduled for around two weeks throughout Glasgow city centre—including Merchant City, George Square, and Trongate—for scenes set in New York, including the film's opening action sequence with the tank.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

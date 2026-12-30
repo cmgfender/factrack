@@ -7,8 +7,47 @@
   "episode": null,
   "reference": {
     "runtime_ms": 10084898,
-    "release": "Avengers.Endgame.2019.1080p.BluRay.x264-SPARKS"
+    "release": "Avengers.Endgame.2019.1080p.BluRay.x264-SPARKS",
+    "edition": "Theatrical"
   },
+  "editions": [
+    {
+      "edition": "Encore",
+      "runtime_ms": 11072000,
+      "map": [
+        [
+          3587,
+          1132896,
+          -1324
+        ],
+        [
+          1132896,
+          1142160,
+          -3822
+        ],
+        [
+          1142160,
+          3524988,
+          -3009
+        ],
+        [
+          3524988,
+          3531358,
+          -6106
+        ],
+        [
+          3531358,
+          3746065,
+          -4277
+        ],
+        [
+          3748498,
+          10093354,
+          -6710
+        ]
+      ]
+    }
+  ],
   "license": "CC-BY-SA-4.0",
   "official": [
     "love-3000",
@@ -79,7 +118,13 @@
     "portman-footage",
     "cheadle",
     "football-improv",
-    "gorman"
+    "gorman",
+    "howard-duck",
+    "iron-man-line",
+    "assemble",
+    "on-your-left",
+    "sanada-consolation",
+    "community-guard"
   ],
   "checks": {
     "timing": {

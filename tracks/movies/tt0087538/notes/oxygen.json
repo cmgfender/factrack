@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "oxygen",
+  "start_ms": 2258341,
+  "duration_ms": 10000,
+  "anchor": {
+    "text": "Johnny!",
+    "cue_start_ms": 2258341,
+    "near": [
+      {
+        "text": "Johnny!",
+        "cue_start_ms": 2252544
+      },
+      {
+        "text": "- Got that number rolled? - In a minute.",
+        "cue_start_ms": 2263555
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "For this chase the Cobra Kai jumped a fence and ran at least 150 yards, over and over, in the cold. They had oxygen tanks at the start line.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Sports Illustrated",
+      "url": "https://www.si.com/media/2018/05/01/karate-kid-movie-oral-history-cobra-kai",
+      "quote": "we jumped the fence and ran at least 150 yards. Multiple times. In the cold.",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "name": "Sports Illustrated",
+      "url": "https://www.si.com/media/2018/05/01/karate-kid-movie-oral-history-cobra-kai",
+      "quote": "They actually had little oxygen tanks for us at the starting line.",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
