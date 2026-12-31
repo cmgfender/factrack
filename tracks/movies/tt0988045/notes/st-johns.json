@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "st-johns",
+  "start_ms": 5143780,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Mr. Holmes, we have an order for your arrest, sir.",
+    "cue_start_ms": 5143780,
+    "near": [
+      {
+        "text": "Mr. Holmes.",
+        "cue_start_ms": 5133170
+      },
+      {
+        "text": "Sir!",
+        "cue_start_ms": 5151622
+      },
+      {
+        "text": "Lord Coward has issued a warrant for your arrest, sir.",
+        "cue_start_ms": 5152889
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Locals on St John's Street were tired of moving their cars, so that shoot was cut from 13 days to nine.",
+  "category": "production",
+  "sources": [
+    {
+      "name": "Wikipedia: Sherlock Holmes (2009 film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393978075",
+      "quote": "When filming at St John's Street in December, the schedule had to be shortened from 13 to nine days because locals complained",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
