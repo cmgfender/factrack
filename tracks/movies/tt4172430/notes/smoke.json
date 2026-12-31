@@ -1,0 +1,43 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "smoke",
+  "start_ms": 3856087,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Shit, I got to do more cardio.",
+    "cue_start_ms": 3856087,
+    "near": [
+      {
+        "text": "- Ambo! - Chris!",
+        "cue_start_ms": 3847687
+      },
+      {
+        "text": "- Chris! - Chris!",
+        "cue_start_ms": 3850447
+      },
+      {
+        "text": "- Should be bad guys coming out here. - Maybe they already came through.",
+        "cue_start_ms": 3865927
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real Stevens died of smoke inhalation. A doctor gave him CPR for 90 minutes.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: 2012 Benghazi attack",
+      "url": "https://en.wikipedia.org/w/index.php?title=2012_Benghazi_attack&oldid=1391412010",
+      "quote": "he was administered CPR for 90 minutes by Dr. Ziad Abu Zeid",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "name": "Wikipedia: 2012 Benghazi attack",
+      "url": "https://en.wikipedia.org/w/index.php?title=2012_Benghazi_attack&oldid=1391412010",
+      "quote": "Stevens died from asphyxiation caused by smoke inhalation",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
