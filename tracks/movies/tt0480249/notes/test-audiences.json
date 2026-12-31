@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "test-audiences",
+  "start_ms": 5306134,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "I think this is why you're here.",
+    "cue_start_ms": 5306134,
+    "near": [
+      {
+        "text": "What are you doing?",
+        "cue_start_ms": 5311640
+      },
+      {
+        "text": "I'm listening.",
+        "cue_start_ms": 5313517
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "That ending was cut after test audiences reacted badly. It came out later on home video.",
+  "category": "reference",
+  "sources": [
+    {
+      "name": "Wikipedia: I Am Legend (film)",
+      "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+      "quote": "which had been removed from the theatrical cut due to negative response from initial test screening audiences",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
