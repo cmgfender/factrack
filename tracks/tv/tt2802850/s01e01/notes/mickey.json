@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "mickey",
+  "start_ms": 2313400,
+  "duration_ms": 6325,
+  "anchor": {
+    "text": "Mr. Mickey, you have a phone call.",
+    "cue_start_ms": 2313400,
+    "near": [
+      {
+        "text": "She said me, you doofus.",
+        "cue_start_ms": 2317680
+      },
+      {
+        "text": "Can I come? No.",
+        "cue_start_ms": 2320960
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This call is Malvo posing as an attorney, telling Mickey that Moe inherited everything. Mickey is Atticus Mitchell.",
+  "category": "continuity",
+  "sources": [
+    {
+      "name": "Wikipedia: The Crocodile's Dilemma",
+      "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+      "quote": "Malvo calls Mickey pretending to be an attorney, and claims Moe inherited everything",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "name": "Wikipedia: The Crocodile's Dilemma",
+      "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+      "quote": "Atticus Mitchell as Mickey Hess",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
