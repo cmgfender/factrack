@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "replica",
+  "start_ms": 5714125,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Observation deck? Sorry, ma'am, but it's too late.",
+    "cue_start_ms": 5714125,
+    "near": [
+      {
+        "text": "Oh. No, please. I really need to get up there.",
+        "cue_start_ms": 5717504
+      },
+      {
+        "text": "We're closing up. No more runs tonight.",
+        "cue_start_ms": 5721007
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This observation deck is a replica, built in a hangar at Seattle's Sand Point Naval Base.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Sleepless in Seattle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Sleepless_in_Seattle&oldid=1394130902",
+      "quote": "The observatory of the Empire State Building on which Sam and Annie finally meet during the film's climax was actually a replica built in Hangar 27 of the Sand Point Naval Base, instead of New York City.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
