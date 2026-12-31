@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "mayday",
+  "start_ms": 2075540,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Mayday, mayday, mayday. This is Cactus 1549.",
+    "cue_start_ms": 2075540,
+    "near": [
+      {
+        "text": "-<font color=\" - SULLY; G82 out the QRH.",
+        "cue_start_ms": 2071770
+      },
+      {
+        "text": "Loss of thrust on both engines.",
+        "cue_start_ms": 2073038
+      },
+      {
+        "text": "We hit birds.",
+        "cue_start_ms": 2077842
+      },
+      {
+        "text": "Maintain 1-5000, Delta 3-3-1.",
+        "cue_start_ms": 2079010
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "In the real mayday call, Sully slipped and said \"fifteen thirty nine\" instead of 1549.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: US Airways Flight 1549",
+      "url": "https://en.wikipedia.org/w/index.php?title=US_Airways_Flight_1549&oldid=1393298393",
+      "quote": "this is Cactus fifteen thirty nine [sic]",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "name": "Wikipedia: US Airways Flight 1549",
+      "url": "https://en.wikipedia.org/w/index.php?title=US_Airways_Flight_1549&oldid=1393298393",
+      "quote": "US Airways Flight 1549 was a regularly scheduled",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

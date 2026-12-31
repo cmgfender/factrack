@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "athena",
+  "start_ms": 3382412,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Give me your hand.",
+    "cue_start_ms": 3382412,
+    "near": [
+      {
+        "text": "I was sure I was gonna die.",
+        "cue_start_ms": 3373704
+      },
+      {
+        "text": "Hey, no one dies today.",
+        "cue_start_ms": 3375973
+      },
+      {
+        "text": "Here you go, Captain. This way.",
+        "cue_start_ms": 3390220
+      },
+      {
+        "text": "Give us your hand, sir.",
+        "cue_start_ms": 3393991
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Sully and 18 others were picked up by the ferry Athena.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: US Airways Flight 1549",
+      "url": "https://en.wikipedia.org/w/index.php?title=US_Airways_Flight_1549&oldid=1393298393",
+      "quote": "Sullenberger and 18 passengers and crew were rescued by the Block Island high speed ferry Athena.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "walked-twice",
+  "start_ms": 3582379,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "There's no way to get a real count out here, Sully.",
+    "cue_start_ms": 3582379,
+    "near": [
+      {
+        "text": "Jeff.",
+        "cue_start_ms": 3579042
+      },
+      {
+        "text": "Jeff, I need a count. We've gotta have a count.",
+        "cue_start_ms": 3580210
+      },
+      {
+        "text": "Sully, Jeff's right.",
+        "cue_start_ms": 3584247
+      },
+      {
+        "text": "Let's get you in some dry clothes before you freeze to death.",
+        "cue_start_ms": 3585415
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Before leaving, the real Sully walked the cabin twice to make sure it was empty.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: US Airways Flight 1549",
+      "url": "https://en.wikipedia.org/w/index.php?title=US_Airways_Flight_1549&oldid=1393298393",
+      "quote": "Finally, Sullenberger walked the cabin twice to confirm it was empty.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

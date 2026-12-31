@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "geese",
+  "start_ms": 2046144,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "I'm starting the APU.",
+    "cue_start_ms": 2046144,
+    "near": [
+      {
+        "text": "<font color=\"",
+        "cue_start_ms": 2039337
+      },
+      {
+        "text": "Oh, my God.",
+        "cue_start_ms": 2043375
+      },
+      {
+        "text": "Just double-check your seat belts, please.",
+        "cue_start_ms": 2051650
+      },
+      {
+        "text": "Seat belt. Relax.",
+        "cue_start_ms": 2053485
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The plane hit a flock of Canada geese at 2,818 feet, about 4.5 miles from LaGuardia.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: US Airways Flight 1549",
+      "url": "https://en.wikipedia.org/w/index.php?title=US_Airways_Flight_1549&oldid=1393298393",
+      "quote": "the plane struck a flock of Canada geese at an altitude of 2,818 feet (859 m) about 4.5 miles (7.2 km) north-northwest of LaGuardia",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

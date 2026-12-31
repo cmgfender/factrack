@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "on-board",
+  "start_ms": 197297,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "The on board count, 150 passengers,",
+    "cue_start_ms": 197297,
+    "near": [
+      {
+        "text": "three flight attendants and two pilots, one of whom,",
+        "cue_start_ms": 200167
+      },
+      {
+        "text": "the senior pilot, drew on all of his experience and skill,",
+        "cue_start_ms": 202536
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real flight carried 150 passengers and 3 flight attendants. Counting the pilots, all 155 people survived.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: US Airways Flight 1549",
+      "url": "https://en.wikipedia.org/w/index.php?title=US_Airways_Flight_1549&oldid=1393298393",
+      "quote": "There were 150 passengers and 3 flight attendants",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "name": "Wikipedia: US Airways Flight 1549",
+      "url": "https://en.wikipedia.org/w/index.php?title=US_Airways_Flight_1549&oldid=1393298393",
+      "quote": "All 155 people on board survived",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
