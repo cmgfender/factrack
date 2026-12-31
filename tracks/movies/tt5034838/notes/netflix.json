@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "netflix",
+  "start_ms": 739080,
+  "duration_ms": 6380,
+  "anchor": {
+    "text": "This is CNN breaking news.",
+    "cue_start_ms": 739080,
+    "near": [
+      {
+        "text": "The United States Navy's Fourth Fleet is deployed",
+        "cue_start_ms": 741640
+      },
+      {
+        "text": "off the southeastern seaboard of the U. S.",
+        "cue_start_ms": 744120
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Netflix offered $200–250 million to stream the film, but WarnerMedia blocked the deal and put it on HBO Max instead.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Godzilla vs. Kong",
+      "url": "https://en.wikipedia.org/w/index.php?title=Godzilla_vs._Kong&oldid=1391165227",
+      "quote": "Netflix had offered $200–250 million but WarnerMedia blocked the deal in favor of their own offer to release the film on HBO Max.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
