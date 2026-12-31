@@ -1,0 +1,39 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "star-wars",
+  "start_ms": 2866440,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Kai.",
+    "cue_start_ms": 2866440,
+    "near": [
+      {
+        "text": "Nice.",
+        "cue_start_ms": 2872440
+      },
+      {
+        "text": "Very tacky.",
+        "cue_start_ms": 2874240
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The release was once set for December 2015, then moved to dodge Star Wars: The Force Awakens.",
+  "category": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Kung Fu Panda 3",
+      "url": "https://en.wikipedia.org/w/index.php?title=Kung_Fu_Panda_3&oldid=1393469974",
+      "quote": "the film's release date was moved up to December 23, 2015",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "name": "Wikipedia: Kung Fu Panda 3",
+      "url": "https://en.wikipedia.org/w/index.php?title=Kung_Fu_Panda_3&oldid=1393469974",
+      "quote": "to avoid competition with Star Wars: The Force Awakens",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
