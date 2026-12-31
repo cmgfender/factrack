@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "viaduct",
+  "start_ms": 207832,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Please leave a message.",
+    "cue_start_ms": 207832,
+    "near": [
+      {
+        "text": "You've reached 310-555-0148.",
+        "cue_start_ms": 203035
+      },
+      {
+        "text": "Hey. It's me.",
+        "cue_start_ms": 209792
+      },
+      {
+        "text": "I...",
+        "cue_start_ms": 214422
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Jack's bridge in this storyline is the Sixth Street Viaduct.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Through the Looking Glass (Lost)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Through_the_Looking_Glass_(Lost)&oldid=1388668222",
+      "quote": "Jack prepares to commit suicide by jumping off the Sixth Street Viaduct bridge.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
