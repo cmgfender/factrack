@@ -1,0 +1,47 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "ribs-first",
+  "start_ms": 2092120,
+  "duration_ms": 7205,
+  "anchor": {
+    "text": "It will be lighter and carry a bigger sail.",
+    "cue_start_ms": 2092120,
+    "near": [
+      {
+        "text": "Do you imagine ships are just dead things?",
+        "cue_start_ms": 2080680
+      },
+      {
+        "text": "So, what about our boat?",
+        "cue_start_ms": 2084720
+      },
+      {
+        "text": "The construction is different.",
+        "cue_start_ms": 2094520
+      },
+      {
+        "text": "It's built with a strong central plank.",
+        "cue_start_ms": 2095920
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "A noted inaccuracy: Floki fits the ribs before the planking. Real longships were built shell-first, with ribs added after the hull.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Vikings (TV series)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Vikings_(TV_series)&oldid=1386632435",
+      "quote": "In the first episode, \"Rites of Passage\", Floki is seen building a longship out of sequence for Viking shipmakers. The internal frames (ribs) are shown in place before the hull planking is completed.",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "name": "Wikipedia: Vikings (TV series)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Vikings_(TV_series)&oldid=1386632435",
+      "quote": "Only then were the internal ribs fitted to the contours of the completed hull.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
