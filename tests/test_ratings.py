@@ -1,4 +1,5 @@
 """tools/ratings.py: one "Rate the notes" issue per title, a bot comment per note, counts published for apps."""
+import datetime
 import json
 import urllib.parse
 import sys
@@ -49,7 +50,7 @@ class FakeGitHub(ratings.GitHub):
         if method == "GET" and path.startswith("/users/"):
             u = urllib.parse.unquote(path.rsplit("/", 1)[1])
             return {"login": u, "type": "Bot" if u.endswith("[bot]") else "User",
-                    "created_at": "2026-12-01T00:00:00Z" if u.startswith("new") else "2015-01-01T00:00:00Z"}
+                    "created_at": (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ") if u.startswith("new") else "2015-01-01T00:00:00Z"}
         if method == "PATCH" and "/issues/comments/" in path:
             cid = int(path.rsplit("/", 1)[1])
             for cs in self.comments.values():
