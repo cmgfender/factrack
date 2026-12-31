@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "leucistic",
+  "start_ms": 1548760,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Yeah, he's an albino.",
+    "cue_start_ms": 1548760,
+    "near": [
+      {
+        "text": "This morning, he was almost nine feet, pushing 1,000.",
+        "cue_start_ms": 1542720
+      },
+      {
+        "text": "His hair?",
+        "cue_start_ms": 1547240
+      },
+      {
+        "text": "As far as I know, he's the only living gorilla of his kind.",
+        "cue_start_ms": 1550000
+      },
+      {
+        "text": "He can sign?",
+        "cue_start_ms": 1556360
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Technically George isn't an albino: he's a leucistic western lowland gorilla, like the famous Snowflake.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: Rampage (2018 film)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Rampage_(2018_film)&oldid=1387979357",
+      "quote": "George, a leucistic western lowland gorilla, comparable to Snowflake",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
