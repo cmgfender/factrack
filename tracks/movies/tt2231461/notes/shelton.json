@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "shelton",
+  "start_ms": 92080,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "we are showing LOS in the command module. Please verify. Over.",
+    "cue_start_ms": 92080,
+    "near": [
+      {
+        "text": "Athena-1. Athena-1, come in.",
+        "cue_start_ms": 84040
+      },
+      {
+        "text": "Athena-1, this is Control. We have negative copy on that last transmission.",
+        "cue_start_ms": 87720
+      },
+      {
+        "text": "Mission Control, this is Atkins.",
+        "cue_start_ms": 95240
+      },
+      {
+        "text": "Something went wrong with the test.",
+        "cue_start_ms": 97600
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The astronaut is Marley Shelton.",
+  "category": "cast",
+  "sources": [
+    {
+      "name": "Wikipedia: Rampage (2018 film)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Rampage_(2018_film)&oldid=1387979357",
+      "quote": "Marley Shelton as Kerry Atkins, a scientist and astronaut.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
