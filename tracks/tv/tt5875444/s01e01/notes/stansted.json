@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "stansted",
+  "start_ms": 9134,
+  "duration_ms": 6160,
+  "anchor": {
+    "text": "This is the pre-boarding announcement",
+    "cue_start_ms": 9134,
+    "near": [
+      {
+        "text": "for Lusit Airways flight LLT154 to Marrakech.",
+        "cue_start_ms": 11178
+      },
+      {
+        "text": "We are now inviting those classified as small children…",
+        "cue_start_ms": 15766
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This botched chase is a training exercise at Stansted Airport. River gets the blame and is sent to Slough House.",
+  "category": "continuity",
+  "sources": [
+    {
+      "name": "Wikipedia: Slow Horses",
+      "url": "https://en.wikipedia.org/w/index.php?title=Slow_Horses&oldid=1394210572",
+      "quote": "After being scapegoated for a colleague's mistake during a training exercise at Stansted Airport, MI5 agent River Cartwright is demoted to Slough House",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
