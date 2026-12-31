@@ -1,0 +1,33 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "mario",
+  "start_ms": 3270000,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "I'm told you wish to talk.",
+    "cue_start_ms": 3270000,
+    "near": [
+      {
+        "text": "I am King Llane.",
+        "cue_start_ms": 3267560
+      },
+      {
+        "text": "Ask him if they plan to return to their home.",
+        "cue_start_ms": 3278080
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "It stayed the highest-grossing video game movie until The Super Mario Bros. Movie in 2023.",
+  "category": "reception",
+  "sources": [
+    {
+      "name": "Wikipedia: Warcraft (film)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Warcraft_(film)&oldid=1394143325",
+      "quote": "it became the highest-grossing film based on a video game until it was surpassed by The Super Mario Bros. Movie in 2023.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
