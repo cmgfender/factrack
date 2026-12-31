@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "alice-eve",
+  "start_ms": 4155560,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "I'm Alice Eve, and I think you got a bit confused.",
+    "cue_start_ms": 4155560,
+    "near": [
+      {
+        "text": "Sorry. I'm sorry.",
+        "cue_start_ms": 4152720
+      },
+      {
+        "text": "I'm not actually Guinevere.",
+        "cue_start_ms": 4154360
+      },
+      {
+        "text": "Maybe you saw me on stage... Your voice is like music...",
+        "cue_start_ms": 4158000
+      },
+      {
+        "text": "but I have no idea what you're saying.",
+        "cue_start_ms": 4160000
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "Alice Eve plays herself, uncredited.",
+  "category": "cast",
+  "sources": [
+    {
+      "name": "Wikipedia: Night at the Museum: Secret of the Tomb",
+      "url": "https://en.wikipedia.org/w/index.php?title=Night_at_the_Museum:_Secret_of_the_Tomb&oldid=1393458397",
+      "quote": "Alice Eve (uncredited) as herself",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
