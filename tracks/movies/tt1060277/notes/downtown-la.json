@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "downtown-la",
+  "start_ms": 1854720,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "Excuse me. Hey, Rob! The store's closed, man!",
+    "cue_start_ms": 1854720,
+    "near": [
+      {
+        "text": "Rob! Dude! I can't take all this running, man!",
+        "cue_start_ms": 1846190
+      },
+      {
+        "text": "Hey, Rob.",
+        "cue_start_ms": 1852560
+      },
+      {
+        "text": "- Rob, Rob! ...burning right now.",
+        "cue_start_ms": 1857430
+      },
+      {
+        "text": "The bridge was filled with pedestrians traveling across.",
+        "cue_start_ms": 1860060
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This \"Manhattan\" electronics store, like the Sephora outside, was shot in Downtown Los Angeles.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Cloverfield",
+      "url": "https://en.wikipedia.org/w/index.php?title=Cloverfield&oldid=1390615046",
+      "quote": "The outside scenes of Sephora and the electronics store were taped in Downtown Los Angeles.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
