@@ -1,0 +1,37 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "vancouver-airport",
+  "start_ms": 298130,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "is for immediate loading and unloading of passengers only.",
+    "cue_start_ms": 298130,
+    "near": [
+      {
+        "text": "The white zone...",
+        "cue_start_ms": 296380
+      },
+      {
+        "text": "No parking.",
+        "cue_start_ms": 301260
+      },
+      {
+        "text": "Yeah, I've been sitting here for over an hour.",
+        "cue_start_ms": 303010
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "This is meant to be John F. Kennedy International, but the crew filmed at Vancouver International Airport.",
+  "category": "location",
+  "sources": [
+    {
+      "name": "Wikipedia: Final Destination (film)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1394242910",
+      "quote": "For the airport, the crew used Vancouver International Airport as a stand-in for John F. Kennedy International Airport, the airport mentioned in the film.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
