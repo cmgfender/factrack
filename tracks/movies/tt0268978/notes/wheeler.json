@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "wheeler",
+  "start_ms": 1514300,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "General, this is Wheeler team leader, Dr. John Nash.",
+    "cue_start_ms": 1514300,
+    "near": [
+      {
+        "text": "Dr. Nash, your coat?",
+        "cue_start_ms": 1509290
+      },
+      {
+        "text": "Thank you, sir.",
+        "cue_start_ms": 1511130
+      },
+      {
+        "text": "- Glad you could come, Doctor. - Hello.",
+        "cue_start_ms": 1517090
+      },
+      {
+        "text": "Right this way.",
+        "cue_start_ms": 1520800
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "There is no Wheeler Laboratory at MIT. Nash was appointed a C. L. E. Moore instructor there.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: A Beautiful Mind",
+      "url": "https://en.wikipedia.org/w/index.php?title=A_Beautiful_Mind&oldid=1392006091",
+      "quote": "Nash is shown to join Wheeler Laboratory at MIT, but no such lab exists. Instead, he was appointed as C. L. E. Moore instructor at MIT",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}

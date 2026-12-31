@@ -1,0 +1,41 @@
+{
+  "format": "factrack-note/0.2",
+  "id": "nobel-speech",
+  "start_ms": 7540280,
+  "duration_ms": 6000,
+  "anchor": {
+    "text": "But after a lifetime of such pursuits...",
+    "cue_start_ms": 7540280,
+    "near": [
+      {
+        "text": "I've always believed in numbers.",
+        "cue_start_ms": 7532640
+      },
+      {
+        "text": "In the equations and logics that lead to reason.",
+        "cue_start_ms": 7535940
+      },
+      {
+        "text": "...I ask, what truly is logic?",
+        "cue_start_ms": 7543610
+      },
+      {
+        "text": "Who decides reason?",
+        "cue_start_ms": 7548740
+      }
+    ]
+  },
+  "lang": "en",
+  "text": "The real Nash never gave a Nobel acceptance speech.",
+  "category": "factual-error",
+  "sources": [
+    {
+      "name": "Wikipedia: A Beautiful Mind",
+      "url": "https://en.wikipedia.org/w/index.php?title=A_Beautiful_Mind&oldid=1392006091",
+      "quote": "Nash never gave an acceptance speech for his Nobel prize.",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "origin": "ai",
+  "reviewed": true
+}
