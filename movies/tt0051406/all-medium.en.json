@@ -1,0 +1,98 @@
+{
+  "format": "factrack/0.2",
+  "title": "Bell, Book and Candle",
+  "ids": {
+    "imdb": "tt0051406"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6091177,
+    "release": "Bell Book And Candle 1958.1080p.BluRay.x264.DTS-KESH"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "trial",
+      "start_ms": 148480,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Oh, Pye, Pye, Pyewacket.",
+        "cue_start_ms": 146480,
+        "near": [
+          {
+            "text": "What's the matter with me?",
+            "cue_start_ms": 149941
+          },
+          {
+            "text": "Why do I feel this way?",
+            "cue_start_ms": 153737
+          },
+          {
+            "text": "It's such a rut.",
+            "cue_start_ms": 157407
+          },
+          {
+            "text": "The same old thing day after day. The same old people.",
+            "cue_start_ms": 160494
+          }
+        ]
+      },
+      "text": "That cat’s name turns up in the testimony from a real English witch trial. Pyewacket was the name of a witch’s familiar in the 17th century.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Bell, Book and Candle",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384276388",
+          "quote": "Pyewacket's name was derived from testimony given in a 17th-century witch trial in England, and referred to a witch's familiar.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cat",
+      "start_ms": 1782485,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "What's his name? Pyewacket.",
+        "cue_start_ms": 1778485,
+        "near": [
+          {
+            "text": "Oh, is that your cat?",
+            "cue_start_ms": 1772187
+          },
+          {
+            "text": "I've seen him in the stairs lately, watching me come in and out.",
+            "cue_start_ms": 1775482
+          },
+          {
+            "text": "- How's that? - Pyewacket.",
+            "cue_start_ms": 1781446
+          },
+          {
+            "text": "Pyewacket. Well, well, well. Mm-hmm.",
+            "cue_start_ms": 1783824
+          }
+        ]
+      },
+      "text": "Pyewacket had a whole team of doubles. The trainer reportedly gave Kim Novak the cat who did the close-ups after seeing how attached they’d become.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Bell, Book and Candle",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384276388",
+          "quote": "Early in 1957, producers also launched a somewhat promotional search for Siamese cats to play Pyewacket. According to one release, as many as 12 cats were needed to perform the number of stunts in the film. The primary cat used for the role in close-ups was owned by animal trainer Frank Inn, who reportedly gave the cat to Novak when he saw she'd formed a close bond with him.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

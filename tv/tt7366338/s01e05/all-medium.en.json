@@ -1,0 +1,344 @@
+{
+  "format": "factrack/0.2",
+  "title": "Chernobyl: Vichnaya Pamyat",
+  "ids": {
+    "imdb": "tt7366338"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 5
+  },
+  "reference": {
+    "runtime_ms": 4337232,
+    "release": "Chernobyl.S01E05.1080p.AMZN-WEBRip.x265-PGW-eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "vienna-truth",
+      "start_ms": 472441,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "It says, \"At last a Soviet scientist who tells the truth.\"",
+        "cue_start_ms": 472441,
+        "near": [
+          {
+            "text": "From Vienna.",
+            "cue_start_ms": 467775
+          },
+          {
+            "text": "Do you read German?",
+            "cue_start_ms": 469399
+          },
+          {
+            "text": "Obviously, I resent the insinuation,",
+            "cue_start_ms": 478024
+          },
+          {
+            "text": "but I think it's fair to say, you made an excellent impression at the conference.",
+            "cue_start_ms": 479941
+          }
+        ]
+      },
+      "text": "The real Vienna report did reveal RBMK flaws such as the positive void coefficient. Legasov later said he hadn't lied there, but hadn't told all of it.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Valery Legasov",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385461195",
+          "quote": "His report was noted for its great detail and relative openness in discussing the extent and consequences of the tragedy, disclosed to Western media some defects in the RBMK reactor design such as the positive void coefficient",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Valery Legasov",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385461195",
+          "quote": "\"I did not lie in Vienna... but I did not tell the full truth.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "execution-threats",
+      "start_ms": 792232,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "They will shoot me, Khomyuk.",
+        "cue_start_ms": 792232,
+        "near": [
+          {
+            "text": "-(scoffs) -I'd like to think that if I spoke out, it would be enough.",
+            "cue_start_ms": 782066
+          },
+          {
+            "text": "But I know how the world works.",
+            "cue_start_ms": 787024
+          },
+          {
+            "text": "You told me to find out what happened.",
+            "cue_start_ms": 798358
+          },
+          {
+            "text": "I spoke to dozens of people.",
+            "cue_start_ms": 801650
+          }
+        ]
+      },
+      "text": "Masha Gessen faulted the show's execution threats as out of date: she says such killings had long since stopped being part of Soviet life.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "The occasional threats of execution from government officials were also seen by some as anachronistic: Russian-American journalist Masha Gessen argues that \"summary executions, or even delayed executions on orders of a single apparatchik, were not a feature of Soviet life after the nineteen-thirties\".",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "diesel-gap",
+      "start_ms": 1153733,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "The backup generators took approximately one minute",
+        "cue_start_ms": 1153733,
+        "near": [
+          {
+            "text": "So, problem solved?",
+            "cue_start_ms": 1147066
+          },
+          {
+            "text": "Bryukhanov knew that the problem was not solved at all.",
+            "cue_start_ms": 1151107
+          },
+          {
+            "text": "to reach the speed required",
+            "cue_start_ms": 1157232
+          },
+          {
+            "text": "to power the pumps and prevent a meltdown,",
+            "cue_start_ms": 1159608
+          }
+        ]
+      },
+      "text": "The real gap was 60 to 75 seconds: that is how long Chernobyl's three backup diesel generators needed to reach full load.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "each of Chernobyl's reactors had three backup diesel generators to power the main pumps, but they took 60–75 seconds to reach full load capability.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "toptunov-fate",
+      "start_ms": 1579191,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "the operator responsible for controlling and stabilizing",
+        "cue_start_ms": 1579191,
+        "near": [
+          {
+            "text": "The night shift had not been trained to perform the experiment.",
+            "cue_start_ms": 1571024
+          },
+          {
+            "text": "They hadn't even been warned it was happening.",
+            "cue_start_ms": 1574483
+          },
+          {
+            "text": "the reactor that night was... all of 25 years old.",
+            "cue_start_ms": 1582816
+          },
+          {
+            "text": "And his total experience on the job?",
+            "cue_start_ms": 1589232
+          }
+        ]
+      },
+      "text": "Toptunov and his shift supervisor Akimov both died in hospital within a few weeks of the explosion.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Den of Geek: Chernobyl: Fact, Fiction, and Historical Accuracy (2019)",
+          "url": "https://www.denofgeek.com/tv/chernobyl-fact-fiction-historical-accuracy",
+          "quote": "Several of the people most closely involved – Alexander Akimov and Leonid Toptunov in particular – died in hospital a few weeks later.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ar2-fault",
+      "start_ms": 1956733,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "-What is this? -I'm not even touching it.",
+        "cue_start_ms": 1956733,
+        "near": [
+          {
+            "text": "Okay, very slow now.",
+            "cue_start_ms": 1935982
+          },
+          {
+            "text": "Let's ease it down to 700.",
+            "cue_start_ms": 1937816
+          },
+          {
+            "text": "-Whoa, whoa, whoa. Slow. -I-I didn't move any rods there.",
+            "cue_start_ms": 1943775
+          }
+        ]
+      },
+      "text": "Most accounts blame this power crash on an operator mistake by Toptunov. Dyatlov's own version blamed a fault in the AR-2 control system.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "Most reports attribute the power drop to Toptunov's error, but Dyatlov reported that it was due to a fault in the AR-2 system.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lunar-robots",
+      "start_ms": 2391358,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Men, material, lunar rovers.",
+        "cue_start_ms": 2391358,
+        "near": [
+          {
+            "text": "But you...",
+            "cue_start_ms": 2383775
+          },
+          {
+            "text": "Everything we asked for, everything we needed.",
+            "cue_start_ms": 2386024
+          },
+          {
+            "text": "Who else could have done these things?",
+            "cue_start_ms": 2397483
+          },
+          {
+            "text": "They heard me, but they listened to you.",
+            "cue_start_ms": 2401733
+          }
+        ]
+      },
+      "text": "The lunar rovers were real: about 60 remote-controlled robots were used in the cleanup, most built for moon exploration or police work.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "Approximately 60 remote-controlled robots were involved, primarily designed for use in lunar exploration or policing work.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "graphite-tips",
+      "start_ms": 3050733,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "The fully-withdrawn control rods",
+        "cue_start_ms": 3050733,
+        "near": [
+          {
+            "text": "At 1:23:40, Akimov engages AZ-5.",
+            "cue_start_ms": 3037775
+          },
+          {
+            "text": "(alarm buzzes)",
+            "cue_start_ms": 3045650
+          },
+          {
+            "text": "begin moving back into the reactor.",
+            "cue_start_ms": 3052566
+          },
+          {
+            "text": "These rods are made of boron, which reduces reactivity,",
+            "cue_start_ms": 3054775
+          }
+        ]
+      },
+      "text": "Each RBMK control rod carried a graphite extension. Going in, it first pushed out neutron-absorbing water, which raised reactivity before lowering it.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "As the control rods moved downward into the reactor, their extensions initially displaced neutron-absorbing water with neutron-moderating graphite.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "In the RBMK design, each control rod had attached to its end a graphite neutron moderator extension",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ostracized",
+      "start_ms": 3606441,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "but no duties, no authority, no friends.",
+        "cue_start_ms": 3606441,
+        "near": [
+          {
+            "text": "however long you have,",
+            "cue_start_ms": 3596149
+          },
+          {
+            "text": "but not as a scientist, not anymore.",
+            "cue_start_ms": 3598024
+          },
+          {
+            "text": "You'll keep your title and your office,",
+            "cue_start_ms": 3601816
+          },
+          {
+            "text": "Other men, lesser men,",
+            "cue_start_ms": 3617483
+          }
+        ]
+      },
+      "text": "The real Legasov did lose ground: in spring 1987 his own Kurchatov Institute voted against seating him on its scientific council.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Valery Legasov",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385461195",
+          "quote": "In spring 1987, a vote was held by the Kurchatov Institute to their Scientific-Technical Council with Legasov standing at the insistence of his mentor Anatoly Alexandrov. The institute members denied Legasov the position",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

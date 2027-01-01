@@ -1,0 +1,282 @@
+{
+  "format": "factrack/0.2",
+  "title": "Hugo",
+  "ids": {
+    "imdb": "tt0970179"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7560000,
+    "release": "Hugo.2011.720p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "toy-stall",
+      "start_ms": 305013,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Got you at last!",
+        "cue_start_ms": 305013,
+        "near": [
+          {
+            "text": "Not the first time you've stolen from me, is it, my little thief?!",
+            "cue_start_ms": 307057
+          }
+        ]
+      },
+      "text": "The real Méliès ended up behind a counter like this one: he and his wife scraped by selling sweets and toys at a little stand in the main hall of Gare Montparnasse.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Georges Méliès",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390289432",
+          "quote": "The couple scraped together a living by working at a small candy and toy stand d'Alcy owned in the main hall of the Gare Montparnasse.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "maillardet",
+      "start_ms": 1080746,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's called an automaton.",
+        "cue_start_ms": 1080746,
+        "near": [
+          {
+            "text": "What is it?",
+            "cue_start_ms": 1079370
+          },
+          {
+            "text": "An aut... An automaton?",
+            "cue_start_ms": 1082999
+          }
+        ]
+      },
+      "text": "This machine is modeled on a real one: Maillardet's automaton, which Brian Selznick saw at the Franklin Institute in Philadelphia.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Hugo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390802924",
+          "quote": "The automaton's design was inspired by the Maillardet's automaton made by the Swiss watchmaker Henri Maillardet, which Selznick had seen in the Franklin Institute, Philadelphia",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "moon-eye",
+      "start_ms": 2507338,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "he saw a rocket fly into the eye of the man in the moon.",
+        "cue_start_ms": 2507338,
+        "near": [
+          {
+            "text": "He went into a dark room, and on a white screen,",
+            "cue_start_ms": 2504127
+          },
+          {
+            "text": "- It went straight in. - Really?",
+            "cue_start_ms": 2512135
+          }
+        ]
+      },
+      "text": "That's A Trip to the Moon (1902). Méliès pulled the Moon actor toward the camera on a chair on a ramp, then used a splice to drop the capsule into his eye.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: A Trip to the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390513124",
+          "quote": "is a 1902 French science-fiction adventure trick film written, directed and produced by Georges Méliès",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: A Trip to the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390513124",
+          "quote": "he set a pulley-operated chair upon a rail-fitted ramp, placed the actor (covered up to the neck in black velvet) on the chair, and pulled him toward the camera",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: A Trip to the Moon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390513124",
+          "quote": "A substitution splice allowed a model capsule to suddenly appear in the eye of the actor playing the Moon, completing the shot.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "melies-real",
+      "start_ms": 3294500,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Georges Méliès?",
+        "cue_start_ms": 3294500,
+        "near": [
+          {
+            "text": "That's Papa Georges' name",
+            "cue_start_ms": 3298003
+          }
+        ]
+      },
+      "text": "Georges Méliès was real: a magician, toymaker and film pioneer who popularized tricks like multiple exposures, dissolves and hand-painted colour.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Georges Méliès",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390289432",
+          "quote": "was a French filmmaker, actor, magician, and toymaker",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Georges Méliès",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390289432",
+          "quote": "popularizing such techniques as substitution splices, multiple exposures, time-lapse photography, dissolves, and hand-painted colour",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "train-panic",
+      "start_ms": 4167705,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "was called A Train Arrives in the Station,",
+        "cue_start_ms": 4167705,
+        "near": [
+          {
+            "text": "\"In 1895, one of the very first films ever shown",
+            "cue_start_ms": 4163284
+          },
+          {
+            "text": "which had nothing more than a train coming into the station.\"",
+            "cue_start_ms": 4170208
+          }
+        ]
+      },
+      "text": "The famous screaming audience is probably a myth. No reports from the time describe people panicking at the Lumières' 1895 train film.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Hugo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390802924",
+          "quote": "Several viewings of the 1895 film L'Arrivée d'un train en gare de La Ciotat are portrayed",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: L'Arrivée d'un train en gare de La Ciotat",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387484872",
+          "quote": "Martin Loiperdinger notes that there are no contemporary reports of audiences panicking at the sight",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "derailment",
+      "start_ms": 5010964,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Boy on the track! There's a boy on the track!",
+        "cue_start_ms": 5010964,
+        "near": [
+          {
+            "text": "Get out of the way! There's a boy!",
+            "cue_start_ms": 5013926
+          }
+        ]
+      },
+      "text": "Hugo's nightmare restages a real crash. In 1895 an express overran the buffers at Gare Montparnasse, crossed the concourse and burst through the station wall.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Montparnasse derailment",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384974286",
+          "quote": "derailed at its Gare Montparnasse terminus at 16:00 on 22 October 1895",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Montparnasse derailment",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384974286",
+          "quote": "After running through the buffer stop, the train crossed the station concourse and crashed through the station wall.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shoe-heels",
+      "start_ms": 6090835,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "These chemicals were used to make shoe heels.",
+        "cue_start_ms": 6090835,
+        "near": [
+          {
+            "text": "that melted them down into chemicals.",
+            "cue_start_ms": 6084537
+          },
+          {
+            "text": "With the little money I had from selling my films, I bought the toy booth...",
+            "cue_start_ms": 6099760
+          }
+        ]
+      },
+      "text": "The shoe heels are real, but it wasn't a sale. The French Army seized over four hundred of his prints in the war and melted them for silver and celluloid.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Georges Méliès",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390289432",
+          "quote": "the French Army confiscated over four hundred of Star Films' original prints and melted them down to recover silver and celluloid, the latter of which the army used to make shoe heels.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gala",
+      "start_ms": 6830699,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "celebrating the life and work of Georges Méliès!",
+        "cue_start_ms": 6830699,
+        "near": [
+          {
+            "text": "to welcome you to this gala",
+            "cue_start_ms": 6827946
+          }
+        ]
+      },
+      "text": "There really was a gala. A December 1929 retrospective at the Salle Pleyel gave Méliès, in his words, one of the most brilliant moments of his life.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Georges Méliès",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390289432",
+          "quote": "in December 1929, a gala retrospective of his work was held at the Salle Pleyel. In his memoirs, Méliès said that at the event he \"experienced one of the most brilliant moments of his life.\"",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

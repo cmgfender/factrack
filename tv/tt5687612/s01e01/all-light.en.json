@@ -1,0 +1,81 @@
+{
+  "format": "factrack/0.2",
+  "title": "Fleabag: Episode 1",
+  "ids": {
+    "imdb": "tt5687612"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1560000,
+    "release": "Fleabag S01E01 (1080p x265 10bit Joy)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "talks-to-us",
+      "start_ms": 17720,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You know that feeling when a guy you like",
+        "cue_start_ms": 17720,
+        "near": [
+          {
+            "text": "sends you a text at two o'clock on a Tuesday night",
+            "cue_start_ms": 19680
+          }
+        ]
+      },
+      "text": "Fleabag talks straight to us from the very first line. She keeps breaking the fourth wall all series, with asides and running commentary.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Fleabag",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387282820",
+          "quote": "The protagonist frequently breaks the fourth wall, providing exposition, internal monologues, and running commentary to the audience.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "use-your-vote",
+      "start_ms": 869040,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Please raise your hands",
+        "cue_start_ms": 869040,
+        "near": [
+          {
+            "text": "So I pose the question to the women in this room today.",
+            "cue_start_ms": 863680
+          },
+          {
+            "text": "if you would trade five years of your life",
+            "cue_start_ms": 872440
+          }
+        ]
+      },
+      "text": "Clifford had played this sister before, in a Waller-Bridge sketch called Use Your Vote: two sisters attending a feminist lecture.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Sian Clifford",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391932881",
+          "quote": "Clifford had previously played the role of Claire in a sketch of Waller-Bridge's called \"Use Your Vote\", which consisted of two sisters attending a feminist lecture",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

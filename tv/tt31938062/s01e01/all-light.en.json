@@ -1,0 +1,149 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Pitt: 7:00 A.M.",
+  "ids": {
+    "imdb": "tt31938062"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 3240000,
+    "release": "The.Pitt.S01E01.7.00.A.M.1080p.AMZN.WEB-DL.DDP5.1.H.264-RGzsRutracker"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "set",
+      "start_ms": 650984,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Got to rule out aspiration.",
+        "cue_start_ms": 650984,
+        "near": [
+          {
+            "text": "Cancel the discharge. - Order a chest X-ray.",
+            "cue_start_ms": 648440
+          },
+          {
+            "text": "Incoming!",
+            "cue_start_ms": 652485
+          }
+        ]
+      },
+      "text": "This ER is a set: 25 beds over 20,000 square feet on a Warner Bros. soundstage in Burbank, built by about 125 people in ten weeks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Pitt",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393054848",
+          "quote": "A team of about 125 people built the 25-bed ER, occupying over 20,000 square feet (1,900 m2), on a sound stage owned by Warner Bros. in Burbank, California, in ten weeks.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pay",
+      "start_ms": 1393518,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "High potassium and renal failure.",
+        "cue_start_ms": 1393518,
+        "near": [
+          {
+            "text": "Creatinine, 5.6.",
+            "cue_start_ms": 1391224
+          },
+          {
+            "text": "Just what you thought.",
+            "cue_start_ms": 1395228
+          }
+        ]
+      },
+      "text": "Regulars were offered a fixed two-tier pay scale: $50,000 or $35,000 per episode.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Pitt",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393054848",
+          "quote": "a two-tier fixed salary system, with per-episode fees of $50,000 and $35,000 depending on the role",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brivik",
+      "start_ms": 2179429,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yeah, I don't... I don't doubt that for a minute.",
+        "cue_start_ms": 2179429,
+        "near": [
+          {
+            "text": "I... I was actually wondering if Dr. Eileen Shamsi from surgery",
+            "cue_start_ms": 2181431
+          }
+        ]
+      },
+      "text": "Composer Gavin Brivik's score is meant to be nearly imperceptible, and at times evokes Robby's tinnitus.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • The Pitt",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393054848",
+          "quote": "The team asked Brivik to create an imperceptible score",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Pitt",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393054848",
+          "quote": "they meant to capture the sensation of Robby's tinnitus at times",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fail-forward",
+      "start_ms": 3100000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Dr. Adamson just went down",
+        "cue_start_ms": 3075533,
+        "near": [
+          {
+            "text": "Robby, we need to intubate here.",
+            "cue_start_ms": 3072364
+          },
+          {
+            "text": "with a pulse ox of 65.",
+            "cue_start_ms": 3076910
+          }
+        ]
+      },
+      "text": "The closing music, \"Fail Forward\", was written by Brivik and singer-songwriter Taji to express Robby's feelings.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • The Pitt",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393054848",
+          "quote": "The first season featured an instrumental closing song, \"Fail Forward\", written by Brivik and singer-songwriter Taji with the aim of expressing Robby's feelings",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

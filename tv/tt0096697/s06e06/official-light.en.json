@@ -1,0 +1,97 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: Treehouse of Horror V",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 6,
+    "episode": 6
+  },
+  "reference": {
+    "runtime_ms": 1373413,
+    "release": "The.Simpsons.S06E06.Treehouse.of.Horror.V.FULLSCREEN.MULTI.720p.DSNP.WEB-DL.AAC2.0.x264-AndreMor"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "kubrick",
+      "start_ms": 125708,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Homer, did you remember to lock",
+        "cue_start_ms": 125708,
+        "near": [
+          {
+            "text": "Well, it was a long trip, but we're almost there.",
+            "cue_start_ms": 121830
+          },
+          {
+            "text": "the front door of the house?",
+            "cue_start_ms": 126751
+          },
+          {
+            "text": "Well, it's been two long trips",
+            "cue_start_ms": 131506
+          }
+        ]
+      },
+      "text": "For showrunner David Mirkin, this trip up the mountain was personal. Stanley Kubrick was one of the reasons he wanted to direct in the first place.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Treehouse of Horror V",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392281637",
+          "quote": "The first segment, \"The Shinning\", is a parody of  The Shining (1980). Filmmaker Stanley Kubrick had been a big influence on Mirkin and was \"one of the main reason[s] [he] wanted to be a director\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cafe",
+      "start_ms": 1111276,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "and suddenly they're serving us this mysterious food",
+        "cue_start_ms": 1111276,
+        "near": [
+          {
+            "text": "Okay, I got your German grub right here.",
+            "cue_start_ms": 1104019
+          },
+          {
+            "text": "Bart, does it strike you as odd that Uter disappeared",
+            "cue_start_ms": 1107856
+          },
+          {
+            "text": "called \"Uterbraten\"?",
+            "cue_start_ms": 1114363
+          },
+          {
+            "text": "Oh, relax, kids.",
+            "cue_start_ms": 1115739
+          }
+        ]
+      },
+      "text": "“Nightmare Cafeteria” gets its name from a TV series called Nightmare Cafe. For an earlier take on the menu, try the film Soylent Green.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Treehouse of Horror V",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392281637",
+          "quote": "The title \"Nightmare Cafeteria\" is a riff on the television series Nightmare Cafe, while the plot bears resemblance to Soylent Green.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

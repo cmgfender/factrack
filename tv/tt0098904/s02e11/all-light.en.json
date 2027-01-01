@@ -1,0 +1,99 @@
+{
+  "format": "factrack/0.2",
+  "title": "Seinfeld: The Chinese Restaurant",
+  "ids": {
+    "imdb": "tt0098904"
+  },
+  "episode": {
+    "season": 2,
+    "episode": 11
+  },
+  "reference": {
+    "runtime_ms": 1328396,
+    "release": "Seinfeld.S02E11.The.Chinese.Restaurant.720p.WEBrip.AAC.EN-SUB.x264-.MULVAcoded"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "clock",
+      "start_ms": 162638,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Plan 9 from Outer Space.",
+        "cue_start_ms": 159638,
+        "near": [
+          {
+            "text": "I couldn't have dinner with him.",
+            "cue_start_ms": 157385
+          },
+          {
+            "text": "One night only. The big screen.",
+            "cue_start_ms": 161432
+          },
+          {
+            "text": "You know, it's a public phone. You're not supposed to just chitchat.",
+            "cue_start_ms": 166312
+          }
+        ]
+      },
+      "text": "The movie was a concession to NBC. Writer Larry Charles gave the gang a screening they could miss so the wait would have a deadline.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "NBC disagreed and objected to the broadcast of the episode. To satisfy the executives, staff writer Larry Charles suggested a storyline that entailed the group heading to a one-night screening of Plan 9 from Outer Space, thus introducing a \"ticking clock\" scenario to the story.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cartwright",
+      "start_ms": 1257045,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "Well, me either. I'm going to Sky Burger.",
+        "cue_start_ms": 1262180,
+        "near": [
+          {
+            "text": "I missed her.",
+            "cue_start_ms": 1244910
+          },
+          {
+            "text": "Who's Cartwright?",
+            "cue_start_ms": 1246579
+          },
+          {
+            "text": "- You're not Cartwright. - Of course I'm not Cartwright!",
+            "cue_start_ms": 1253045
+          }
+        ]
+      },
+      "text": "Spike Feresten later explained the host’s leap from Costanza to Cartwright. Costanza rhymes with Bonanza, and the family on Bonanza are the Cartwrights.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "Staff writer Spike Feresten later said that the host's calling George \"Cartwright\" instead of \"Costanza\" referenced Bonanza; \"Bonanza\" rhymes with \"Costanza\" and the show's main characters are the Cartwright family.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Classic 'Seinfeld' Joke Is Revealed To Be A Huge Easter Egg | HuffPost Entertainment",
+          "url": "https://www.huffpost.com/entry/seinfeld-easter-egg_n_7426388",
+          "quote": "The Big Reveal: \"Costanza (sounds like) 'Bonanza' = Cartwright\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

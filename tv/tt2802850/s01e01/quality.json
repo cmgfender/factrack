@@ -1,0 +1,27 @@
+{
+  "en": {
+    "tier": "silver",
+    "next": [
+      {
+        "need": "master-coverage",
+        "window_ms": 300000,
+        "have": 0.71,
+        "want": 0.8
+      },
+      {
+        "need": "gap",
+        "from_ms": 2921000,
+        "to_ms": 3830360,
+        "longest_ms": 900000
+      },
+      {
+        "need": "proof",
+        "notes": {
+          "carradine": [
+            "unproven-number"
+          ]
+        }
+      }
+    ]
+  }
+}

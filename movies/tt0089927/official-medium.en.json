@@ -1,0 +1,434 @@
+{
+  "format": "factrack/0.2",
+  "title": "Rocky IV",
+  "ids": {
+    "imdb": "tt0089927"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5460000,
+    "release": "Rocky.IV.1985.1080p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "sico",
+      "start_ms": 323200,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Happy birthday, Paulie.",
+        "cue_start_ms": 323200,
+        "near": [
+          {
+            "text": "I feel like I'm going into a big fight.",
+            "cue_start_ms": 308520
+          },
+          {
+            "text": "What the hell is this?",
+            "cue_start_ms": 335480
+          }
+        ]
+      },
+      "text": "Paulie's robot was a real machine, built by International Robotics in New York. Its engineers called it SICO, and it was even a member of the Screen Actors Guild.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "was created by International Robotics Inc. in New York City",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "The robot is identified by its engineers as \"SICO\" and is/was a member of the Screen Actors Guild.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "apollo-43",
+      "start_ms": 965240,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I know we can't be born again, but we have to change sometime.",
+        "cue_start_ms": 965240,
+        "near": [
+          {
+            "text": "Where do we go? We sure can't be born again.",
+            "cue_start_ms": 961400
+          },
+          {
+            "text": "I don't want to change! I like who I am!",
+            "cue_start_ms": 970410
+          }
+        ]
+      },
+      "text": "Apollo is now 43, and itching to come out of retirement.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • Ivan Drago",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390586544",
+          "quote": "Former champion Apollo Creed (Carl Weathers), now 43 years old, comes out of retirement to challenge Drago to an exhibition match",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "living-in-america",
+      "start_ms": 1420000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Enjoy the fight.",
+        "cue_start_ms": 1381620,
+        "near": [
+          {
+            "text": "They're sportsmen, not soldiers.",
+            "cue_start_ms": 1375580
+          },
+          {
+            "text": "Good evening, everyone.",
+            "cue_start_ms": 1581760
+          }
+        ]
+      },
+      "text": "That's James Brown himself performing 'Living in America' for Apollo's patriotic entrance.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Living in America (James Brown song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390433634",
+          "quote": "In the film, Brown sings the song during Apollo Creed’s ring entrance, in reference to the character's patriotic image.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "weathers-quit",
+      "start_ms": 1828270,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now the Russian throws Creed across the ring!",
+        "cue_start_ms": 1828270,
+        "near": [
+          {
+            "text": "Tie him up now!",
+            "cue_start_ms": 1825700
+          },
+          {
+            "text": "Move!",
+            "cue_start_ms": 1831470
+          }
+        ]
+      },
+      "text": "This throw nearly cost the film its Apollo. After Lundgren tossed him into the corner, Carl Weathers stormed off saying he was calling his agent and quitting, and filming stopped for four days.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "At one point in the filming of the scene, Lundgren tossed Weathers into the corner of the boxing ring.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "Weathers shouted profanities at Lundgren while leaving the ring and announced that he was calling his agent and quitting the movie.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "The event caused a four-day work stoppage",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "christmas",
+      "start_ms": 2169310,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "December 25.",
+        "cue_start_ms": 2169310,
+        "near": [
+          {
+            "text": "Has the fight date been set yet?",
+            "cue_start_ms": 2167040
+          },
+          {
+            "text": "Why Christmas?",
+            "cue_start_ms": 2170610
+          }
+        ]
+      },
+      "text": "Rocky gives up his title to make this fight happen: an unsanctioned bout in Moscow on Christmas Day.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • Ivan Drago",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390586544",
+          "quote": "Rocky surrenders his World Heavyweight Title to fight Drago in an unsanctioned bout, arranged to take place on Drago's home turf in Moscow on Christmas Day.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "four-hits",
+      "start_ms": 2500000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I don't know if he's ready to do that",
+        "cue_start_ms": 2465470,
+        "near": [
+          {
+            "text": "he has to be willing to die himself",
+            "cue_start_ms": 2461700
+          },
+          {
+            "text": "I don't know",
+            "cue_start_ms": 2468740
+          }
+        ]
+      },
+      "text": "Hit-heavy soundtrack: four of its songs became US chart hits, and two reached the top five.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "Four of these songs became U.S. chart hits, two of which reached the top five of the Billboard Hot 100.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wyoming",
+      "start_ms": 2956430,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What a horrendous flight.",
+        "cue_start_ms": 2956430,
+        "near": [
+          {
+            "text": "Come on! The meter's running!",
+            "cue_start_ms": 2880520
+          },
+          {
+            "text": "This is Russia? Don't look so tough.",
+            "cue_start_ms": 2958670
+          }
+        ]
+      },
+      "text": "This 'Russia' is mostly Wyoming, which doubled for the frozen Soviet Union.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "Wyoming doubled for the frozen expanse of Russia.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "conti-busy",
+      "start_ms": 3564340,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm with you no matter what.",
+        "cue_start_ms": 3564340,
+        "near": [
+          {
+            "text": "I missed you",
+            "cue_start_ms": 3561000
+          },
+          {
+            "text": "\"No matter what\"?",
+            "cue_start_ms": 3567570
+          }
+        ]
+      },
+      "text": "Bill Conti was tied up with the first two Karate Kid films. Until Creed, this is the only entry in the series without his original score.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "Rocky IV is the only film in the series prior to Creed not to feature original music by Bill Conti",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "Conti, who was too busy with the first two Karate Kid films at the time, would return for Rocky V and Rocky Balboa.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "agrodome",
+      "start_ms": 3977750,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "One of the fighters is starting to make his way toward the ring.",
+        "cue_start_ms": 3977750,
+        "near": [
+          {
+            "text": "I'll try.",
+            "cue_start_ms": 3959970
+          },
+          {
+            "text": "Listen to this crowd!",
+            "cue_start_ms": 3982520
+          }
+        ]
+      },
+      "text": "Moscow's arena is really the PNE Agrodome in Vancouver.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "The PNE Agrodome at Hastings Park in Vancouver, British Columbia served as the location of Rocky's Moscow bout.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "icu",
+      "start_ms": 4316590,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Get out of there! Let's go!",
+        "cue_start_ms": 4316590,
+        "near": [
+          {
+            "text": "The Russian way back into Balboa's corner now.",
+            "cue_start_ms": 4308280
+          },
+          {
+            "text": "Once more, it's Drago backing up Rocky with a jab.",
+            "cue_start_ms": 4323660
+          }
+        ]
+      },
+      "text": "One Lundgren punch slammed Stallone's heart against his breastbone. With blood pressure over 200, he was flown to Santa Monica and spent eight days in intensive care.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "One particularly forceful punch to Stallone's chest slammed his heart against his breastbone, causing the heart to swell.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "Stallone, suffering from labored breathing and a blood pressure over 200, was flown from the set in Vancouver, British Columbia to Saint John's Regional Medical Center in Santa Monica, California and was forced into intensive care for eight days.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rocky-v-plan",
+      "start_ms": 4900000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Suddenly Moscow is pro Rocky!",
+        "cue_start_ms": 4783490,
+        "near": [
+          {
+            "text": "A few cheers now for Balboa.",
+            "cue_start_ms": 4780520
+          },
+          {
+            "text": "No pain.",
+            "cue_start_ms": 4798640
+          }
+        ]
+      },
+      "text": "Stallone thought about a sequel about Drago's life after boxing. Instead he made Rocky V a warning about boxing's damage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "once had him envisioning another Rocky movie, devoted to Drago and his post-boxing life",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "thus instead planned Rocky V as a showcase of the dangers of boxing",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "aspect",
+      "start_ms": 5330000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "who should be home sleeping. Merry Christmas, kid!",
+        "cue_start_ms": 5197140,
+        "near": [
+          {
+            "text": "I just want to say one thing to my kid",
+            "cue_start_ms": 5193600
+          },
+          {
+            "text": "I love you!",
+            "cue_start_ms": 5202040
+          }
+        ]
+      },
+      "text": "The director's cut runs 93 minutes to this cut's 91, and is wider: 2.39:1 against the original 1.85:1.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "as the director's cut runs 93 minutes compared to the original cut's 91 minutes",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Rocky IV",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390488180",
+          "quote": "The new cut is also presented in an aspect ratio of 2.39:1 compared to the original's 1.85:1.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

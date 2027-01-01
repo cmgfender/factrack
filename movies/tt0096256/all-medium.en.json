@@ -1,0 +1,565 @@
+{
+  "format": "factrack/0.2",
+  "title": "They Live",
+  "ids": {
+    "imdb": "tt0096256"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5455792,
+    "release": "They.Live.1988.REMASTERED.720p.BluRay.X264-AMIABLE-HI"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "train-twice",
+      "start_ms": 222876,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Last place of employment?",
+        "cue_start_ms": 222876,
+        "near": [
+          {
+            "text": "'All applicants for work wages now report to window D.",
+            "cue_start_ms": 214459
+          },
+          {
+            "text": "'Thank you.'",
+            "cue_start_ms": 218501
+          },
+          {
+            "text": "Denver, Colorado.",
+            "cue_start_ms": 225626
+          },
+          {
+            "text": "Worked there for ten years. Then things just seemed to dry up.",
+            "cue_start_ms": 227542
+          }
+        ]
+      },
+      "text": "The opening shot of the train was among the costliest in the film at $12,000, and a technical fault meant it had to be filmed again for the same amount.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "One of the most expensive shots was the opening train sequence, which cost $12,000 to film. A technical problem forced the crew to film it a second time at the same cost.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "justiceville",
+      "start_ms": 561042,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "This here is Gilbert. Anything you need, he knows where to find it.",
+        "cue_start_ms": 561042,
+        "near": [
+          {
+            "text": "Hey Frank, how's it going?",
+            "cue_start_ms": 553667
+          },
+          {
+            "text": "You may get a chance to meet some of the folk.",
+            "cue_start_ms": 558834
+          },
+          {
+            "text": "Hi. - Hi.",
+            "cue_start_ms": 565126
+          },
+          {
+            "text": "What you got in that pack? Tools? - Yes, sir.",
+            "cue_start_ms": 567084
+          }
+        ]
+      },
+      "text": "This camp is Justiceville. Carpenter filled the shantytown scenes with real homeless people as extras, who were paid with food as well as wages.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Variety: They Live (review)",
+          "url": "https://variety.com/1987/film/reviews/they-live-1200427396/",
+          "quote": "His leading character, pretentiously named Nada (Roddy Piper), is a heavily muscled working Joe, a wanderer who makes his way to Justiceville, a shantytown settlement for the homeless in the shadows of downtown’s skyscrapers.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "Carpenter hired real homeless people as extras for the shantytown scenes, paying them with both food and wages.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eight-weeks",
+      "start_ms": 922292,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Choir practice went a little late last night, didn't it?",
+        "cue_start_ms": 922292,
+        "near": [
+          {
+            "text": "The church lets us use their kitchen.",
+            "cue_start_ms": 925626
+          },
+          {
+            "text": "Till four in the morning?",
+            "cue_start_ms": 930376
+          },
+          {
+            "text": "Hey, we take care of a lot of people here.",
+            "cue_start_ms": 932209
+          }
+        ]
+      },
+      "text": "Shooting took eight weeks in March and April 1988, mostly on location in downtown Los Angeles, on a budget of roughly $4 million.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "They Live was shot in eight weeks during March and April 1988, principally on location in downtown Los Angeles, on a budget of approximately $4 million.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "frank-armitage",
+      "start_ms": 1235709,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "I was talking to one old boy who's from San Anselmo.",
+        "cue_start_ms": 1235709,
+        "near": [
+          {
+            "text": "Weird stuff.",
+            "cue_start_ms": 1230917
+          },
+          {
+            "text": "Some sort of epidemic of violence is what they've been saying.",
+            "cue_start_ms": 1232501
+          },
+          {
+            "text": "He told me they got some sort of cult up there.",
+            "cue_start_ms": 1240042
+          },
+          {
+            "text": "End-of-the-world kind of stuff.",
+            "cue_start_ms": 1244167
+          }
+        ]
+      },
+      "text": "The credited writer, Frank Armitage, is Carpenter himself. The pen name nods to H. P. Lovecraft, whose story The Dunwich Horror has a character named Henry Armitage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "Carpenter decided to use the pseudonym \"Frank Armitage\", an allusion to one of the filmmaker's favorite writers, H. P. Lovecraft (Henry Armitage is a character in Lovecraft's The Dunwich Horror).",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "world-underneath",
+      "start_ms": 1725251,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "Come on in and join the party, man.",
+        "cue_start_ms": 1725251,
+        "near": [
+          {
+            "text": "You go with him.",
+            "cue_start_ms": 1728334
+          },
+          {
+            "text": "Somebody start World War III?",
+            "cue_start_ms": 1749626
+          }
+        ]
+      },
+      "text": "Carpenter says Lovecraft wrote about a hidden 'world underneath', an idea he ties directly to this film.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "\"Lovecraft wrote about the hidden world, the 'world underneath'. His stories were about gods who are repressed, who were once on Earth and are now coming back. The world underneath has a great deal to do with They Live.\"",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lethem-ten-minutes",
+      "start_ms": 2157584,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Look buddy, I don't want no hassle today.",
+        "cue_start_ms": 2157584,
+        "near": [
+          {
+            "text": "Hey, buddy.",
+            "cue_start_ms": 2147834
+          },
+          {
+            "text": "You gonna pay for that or what?",
+            "cue_start_ms": 2150292
+          },
+          {
+            "text": "Either pay for it or put it back.",
+            "cue_start_ms": 2160334
+          }
+        ]
+      },
+      "text": "Novelist Jonathan Lethem, a big fan, has praised ten minutes of the film as cognitive dissonance to rival anything in paranoid cinema.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Rolling Stone: Empire of the Sunglasses: How 'They Live' Took on Republicans and Won (2014)",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/empire-of-the-sunglasses-how-they-live-took-on-republicans-and-won-173344/2/",
+          "quote": "Brooklyn author Jonathan Lethem, a huge They Live fan, has called it “10 minutes of cognitive dissonance as sublime as anything in the history of paranoid cinema.”",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bubblegum",
+      "start_ms": 2511376,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "I have come here to chew bubble gum and kick ass.",
+        "cue_start_ms": 2511376,
+        "near": [
+          {
+            "text": "My goodness!",
+            "cue_start_ms": 2495876
+          },
+          {
+            "text": "And I'm all out of bubble gum.",
+            "cue_start_ms": 2518959
+          },
+          {
+            "text": "Near the entrance. Has a shotgun.",
+            "cue_start_ms": 2536959
+          }
+        ]
+      },
+      "text": "Piper made up the film's most famous line on set. A similar boast about bubblegum turns up in the 1973 film Five on the Black Hand Side.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "The line, described as the film's most famous, was improvised by Piper on set. A similar phrase appeared in the 1973 film Five on the Black Hand Side",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Rolling Stone: Empire of the Sunglasses: How 'They Live' Took on Republicans and Won (2014)",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/empire-of-the-sunglasses-how-they-live-took-on-republicans-and-won-173344/3/",
+          "quote": "He even has his own Schwarzeneggerian catchphrase, improvised on the day",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blues-score",
+      "start_ms": 3021042,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They're sending some kind of signals out of TV sets.",
+        "cue_start_ms": 3021042,
+        "near": [
+          {
+            "text": "Assistant programme director.",
+            "cue_start_ms": 3013126
+          },
+          {
+            "text": "Cable 54.",
+            "cue_start_ms": 3015751
+          },
+          {
+            "text": "A TV station? - Yes.",
+            "cue_start_ms": 3018042
+          },
+          {
+            "text": "No, no...",
+            "cue_start_ms": 3038376
+          }
+        ]
+      },
+      "text": "Carpenter composed and performed the score with Alan Howarth, trading his usual synth sound for slow, downbeat blues. Enigma Records released it in 1988.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "The music for the film was composed and performed by John Carpenter and Alan Howarth. The soundtrack was released in 1988 through Enigma Records.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "name": "Rolling Stone: Empire of the Sunglasses: How 'They Live' Took on Republicans and Won (2014)",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/empire-of-the-sunglasses-how-they-live-took-on-republicans-and-won-173344/3/",
+          "quote": "he shifted his signature musical palette away from his tingling sequencers and toward They Live‘s plodding downtrodden blues",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "they-fight",
+      "start_ms": 3426542,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "I don't want to fight you. - Come on!",
+        "cue_start_ms": 3426542,
+        "near": [
+          {
+            "text": "Okay. - Come on.",
+            "cue_start_ms": 3403292
+          },
+          {
+            "text": "Come on.",
+            "cue_start_ms": 3405917
+          },
+          {
+            "text": "I don't want to fight you. Stop it. - No!",
+            "cue_start_ms": 3428876
+          },
+          {
+            "text": "Oh, fuck!",
+            "cue_start_ms": 3431542
+          }
+        ]
+      },
+      "text": "The script said only 'They fight', leaving the moves to the actors and stunt coordinator. Inspired by The Quiet Man, it took a month to plan and three days to shoot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "The original script only marked the scene with the words \"They fight\", leaving the choreography to the actors and stunt coordinator. The fight was inspired by the classic brawl between John Wayne and Victor McLaglen in the 1952 film The Quiet Man. The scene took a month to plan and three days to shoot.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "zizek",
+      "start_ms": 3976126,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Maybe they've always been with us, those things out there.",
+        "cue_start_ms": 3976126,
+        "near": [
+          {
+            "text": "He just kept moving back and forth...",
+            "cue_start_ms": 3963709
+          },
+          {
+            "text": "like he was sawing down a little tree.",
+            "cue_start_ms": 3968542
+          },
+          {
+            "text": "Maybe they love it, seeing us hate each other.",
+            "cue_start_ms": 3981709
+          },
+          {
+            "text": "Watching us kill each other off.",
+            "cue_start_ms": 3987334
+          }
+        ]
+      },
+      "text": "Slavoj Žižek opens his 2012 documentary The Pervert's Guide to Ideology with this film, using the sunglasses to explain what he means by ideology.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "The 2012 documentary film The Pervert's Guide to Ideology, presented by the Slovene philosopher and psychoanalyst Slavoj Žižek, begins with an analysis of They Live. Žižek uses the film's concept of wearing special sunglasses that reveal truth to explain his definition of ideology.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sequel-wish",
+      "start_ms": 4343251,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "We don't stand a chance with a few guns and grenades.",
+        "cue_start_ms": 4343251,
+        "near": [
+          {
+            "text": "No! - Wait a minute, wait a minute!",
+            "cue_start_ms": 4339751
+          },
+          {
+            "text": "It's not working!",
+            "cue_start_ms": 4341459
+          },
+          {
+            "text": "So, what are we supposed to do?",
+            "cue_start_ms": 4346959
+          },
+          {
+            "text": "We bide our time.",
+            "cue_start_ms": 4348751
+          }
+        ]
+      },
+      "text": "Promoting Escape from L.A. in 1996, Carpenter said he had always wanted a sequel to this, one of his favorites of his own films, but could never get it funded.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "In 1996, while promoting Escape from L.A., Carpenter revealed that he had always wanted to make a sequel to They Live as it is one of his favorite films, but was never able to get interest or financial backing for the project.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "box-office",
+      "start_ms": 4713751,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "The gains have been substantial...",
+        "cue_start_ms": 4713751,
+        "near": [
+          {
+            "text": "not only America, but the entire planet",
+            "cue_start_ms": 4706417
+          },
+          {
+            "text": "will be under the protection and the dominion of this power alliance.",
+            "cue_start_ms": 4709542
+          },
+          {
+            "text": "both for ourselves and for you, the human power-elite.",
+            "cue_start_ms": 4716167
+          },
+          {
+            "text": "You have given us entree to the resources we need",
+            "cue_start_ms": 4732126
+          }
+        ]
+      },
+      "text": "Released November 4, 1988, it opened at number one with $4.8 million. It had been moved back from October 21 to avoid Halloween 4.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "They Live was theatrically released in North America on November 4, 1988, and debuted at #1 at the box office, grossing $4.8 million during its opening weekend from 1,463 theaters. The film spent two weeks in the top ten. The film's original release date, advertised in promotional material as October 21, 1988, had been pushed back two weeks to avoid direct competition with Halloween 4",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "complete-capitalist",
+      "start_ms": 5020751,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "I thought you boys understood. It's business, that's all it is.",
+        "cue_start_ms": 5020751,
+        "near": [
+          {
+            "text": "Then we can go to the roof and break that signal.",
+            "cue_start_ms": 5011667
+          },
+          {
+            "text": "Wait boys, wait, you're making a big mistake.",
+            "cue_start_ms": 5013792
+          },
+          {
+            "text": "You made the mistake. - No, you gotta listen to me.",
+            "cue_start_ms": 5017417
+          },
+          {
+            "text": "There ain't no countries anymore, no more good guys.",
+            "cue_start_ms": 5029584
+          }
+        ]
+      },
+      "text": "Carpenter told American Cinematographer he had made a lot of money in film and was a complete capitalist, just advocating a little more humanity.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "He stated in American Cinematographer, \"I've made a lot of money in the film business the way it is run today, and I am a complete capitalist. I'm just advocating a little humanity in the world.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "reeves-remake",
+      "start_ms": 5434459,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "'Film makers like George Romero and John Carpenter",
+        "cue_start_ms": 5434459,
+        "near": [
+          {
+            "text": "'All the sex and violence on the screen has gone too far for me",
+            "cue_start_ms": 5428167
+          },
+          {
+            "text": "'I'm fed up with it.",
+            "cue_start_ms": 5433042
+          },
+          {
+            "text": "'have to show some restraint. They're simply...'",
+            "cue_start_ms": 5437417
+          },
+          {
+            "text": "'You're filled with lightning.",
+            "cue_start_ms": 5440501
+          }
+        ]
+      },
+      "text": "Matt Reeves signed on in 2011 to write and direct a new version, which later turned into a fresh take on Ray Nelson's story without the satire.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: They Live",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384701157",
+          "quote": "In 2011, Matt Reeves signed on to direct and write the screenplay. The project eventually shifted away from being a direct remake of They Live, to a new adaptation of the original Ray Nelson story \"8 O'Clock in the Morning\" with the intent of abandoning the satirical and political elements of the movie.",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "en": {
+    "tier": "gold",
+    "next": [
+      {
+        "need": "coverage",
+        "window_ms": 180000,
+        "have": 0.38,
+        "want": 0.8,
+        "spoilers": false
+      },
+      {
+        "need": "gap",
+        "from_ms": 2215755,
+        "to_ms": 2925297,
+        "longest_ms": 480000,
+        "spoilers": false
+      },
+      {
+        "need": "facts",
+        "have": 14,
+        "want": 20
+      },
+      {
+        "need": "timing",
+        "notes": [
+          "black-dinner",
+          "castamere-song",
+          "catelyn-last",
+          "hardest-thing",
+          "hound-ransom",
+          "martin-robb",
+          "morocco",
+          "nightfort-chapters",
+          "slaughter-under-trust",
+          "soliloquy",
+          "talisa-madden",
+          "tormund-ygritte",
+          "wiffen",
+          "will-champion"
+        ]
+      },
+      {
+        "need": "signoff"
+      },
+      {
+        "need": "people",
+        "have": 0,
+        "want": 10
+      }
+    ]
+  }
+}

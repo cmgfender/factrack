@@ -1,0 +1,429 @@
+{
+  "format": "factrack/0.2",
+  "title": "My Neighbor Totoro",
+  "ids": {
+    "imdb": "tt0096283"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5220000,
+    "release": "My.Neighbor.Totoro.1988.1080p.BluRay.x264.AAC-[YTS.MX]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "inoue",
+      "start_ms": 90000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Thanks. Aren't you tired?",
+        "cue_start_ms": 153940,
+        "near": [
+          {
+            "text": "Dad, do you want a caramel?",
+            "cue_start_ms": 152150
+          },
+          {
+            "text": "All right.",
+            "cue_start_ms": 156860
+          }
+        ]
+      },
+      "text": "The opening song, Stroll, is sung by Azumi Inoue, who sings all five vocal songs.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "except for five vocal pieces that were performed by Azumi Inoue, including \"Stroll\", \"A Lost Child\", and \"My Neighbor Totoro\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "susuwatari",
+      "start_ms": 556300,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "When you walk into a dark room from outside,",
+        "cue_start_ms": 556300,
+        "near": [
+          {
+            "text": "'Dustbunnies'? Like in my picture book?",
+            "cue_start_ms": 544710
+          },
+          {
+            "text": "your eyes dim and so the dustbunnies come out.",
+            "cue_start_ms": 559180
+          }
+        ]
+      },
+      "text": "The soot sprites are susuwatari, house spirits that show up when you step from bright light into the dark.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "The house is inhabited by small, dark, dust-like house spirits called susuwatari that can be seen when moving from bright places to dark ones.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eight-months",
+      "start_ms": 923840,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What happens if a huge one comes out, like this?",
+        "cue_start_ms": 923840,
+        "near": [
+          {
+            "text": "That's no fun.",
+            "cue_start_ms": 922840
+          },
+          {
+            "text": "I wouldn't be scared.",
+            "cue_start_ms": 926840
+          }
+        ]
+      },
+      "text": "Just eight animators made the film, in eight months.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "Eight animators worked on the film, which was completed in eight months.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tickets",
+      "start_ms": 1533740,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's burning!",
+        "cue_start_ms": 1533740,
+        "near": [
+          {
+            "text": "It's all right. I've made something for all of us.",
+            "cue_start_ms": 1531110
+          }
+        ]
+      },
+      "text": "On first release in Japan it sold just 801,680 tickets.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "My Neighbor Totoro initially sold 801,680 tickets",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "independent",
+      "start_ms": 1920000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Got no bottom.",
+        "cue_start_ms": 1679430,
+        "near": [
+          {
+            "text": "You be the flower shop, Daddy.",
+            "cue_start_ms": 1640850
+          },
+          {
+            "text": "Gotcha!",
+            "cue_start_ms": 1695570
+          }
+        ]
+      },
+      "text": "The Independent called Totoro one of the greatest cartoon characters: \"At once innocent and awe-inspiring\".",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "The Independent said Totoro is one of the greatest cartoon characters",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "At once innocent and awe-inspiring, King Totoro captures the innocence and magic of childhood",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "billy-goats",
+      "start_ms": 2225260,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You mean that troll in your picture book?",
+        "cue_start_ms": 2225260,
+        "near": [
+          {
+            "text": "Totoro was here.",
+            "cue_start_ms": 2223430
+          },
+          {
+            "text": "Yeah. He was all hairy with a big mouth like this.",
+            "cue_start_ms": 2228430
+          }
+        ]
+      },
+      "text": "Mei's picture-book troll is from Three Billy Goats Gruff.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "Mei thinks Totoro is the troll from her illustrated book Three Billy Goats Gruff",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "umbrella",
+      "start_ms": 2783990,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What idiot forgets his umbrella on a rainy day?",
+        "cue_start_ms": 2783990,
+        "near": [
+          {
+            "text": "I said I forgot it!",
+            "cue_start_ms": 2782070
+          },
+          {
+            "text": "Ouch!",
+            "cue_start_ms": 2787740
+          }
+        ]
+      },
+      "text": "The bus stop scene is why there are two girls: Miyazaki needed someone to meet her father there.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "If she was a little girl who plays around in the yard, she wouldn't be meeting her father at a bus stop, so we had to come up with two girls instead.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "catbus",
+      "start_ms": 3130000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Are you Totoro?",
+        "cue_start_ms": 3079160,
+        "near": [
+          {
+            "text": "Come on.",
+            "cue_start_ms": 2994450
+          },
+          {
+            "text": "Wait a minute.",
+            "cue_start_ms": 3090380
+          }
+        ]
+      },
+      "text": "The Catbus is a twelve-legged, grinning cat with fur-covered seats.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia • Catbus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381925246",
+          "quote": "It is a large, grinning, twelve-legged cat with a large bushy tail and a hollow body that serves as a bus, with windows and seats covered with fur.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hisaishi",
+      "start_ms": 3465710,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's where we planted the seeds.",
+        "cue_start_ms": 3465710,
+        "near": [
+          {
+            "text": "Wow, we did it!",
+            "cue_start_ms": 3559930
+          }
+        ]
+      },
+      "text": "Joe Hisaishi's score was inspired by minimalists like Philip Glass and Steve Reich. He played much of it on a Fairlight.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "Hisaishi was inspired by the contemporary composers Terry Riley, Philip Glass, Steve Reich",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "primarily used a Fairlight instrument",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pixar-auction",
+      "start_ms": 3786240,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Your garden's a treasure house.",
+        "cue_start_ms": 3786240,
+        "near": [
+          {
+            "text": "That's good, too.",
+            "cue_start_ms": 3778520
+          },
+          {
+            "text": "Let's take a little break.",
+            "cue_start_ms": 3790080
+          }
+        ]
+      },
+      "text": "In 2008, Pixar hosted an auction of over 210 Totoro-inspired artworks for that fund.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "held an auction in August 2008 at Pixar Animation Studios to sell over 210 original paintings, illustrations, and sculptures inspired by My Neighbor Totoro",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "china",
+      "start_ms": 4274140,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I was nasty to her, 'cause she was being silly...",
+        "cue_start_ms": 4274140,
+        "near": [
+          {
+            "text": "That's strange. Where has she gone?",
+            "cue_start_ms": 4270600
+          },
+          {
+            "text": "Maybe she's heading for the hospital!",
+            "cue_start_ms": 4277980
+          }
+        ]
+      },
+      "text": "Totoro only reached Chinese cinemas in 2018, thirty years late, and opened at number two behind Aquaman.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "Thirty years after its original release in Japan, My Neighbor Totoro received a Chinese theatrical release in December 2018",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "entering the box-office charts at number two behind Hollywood film Aquaman",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "situation",
+      "start_ms": 4742320,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They can't see the bus.",
+        "cue_start_ms": 4742320,
+        "near": [
+          {
+            "text": "I don't know what to do...",
+            "cue_start_ms": 4681180
+          }
+        ]
+      },
+      "text": "Ebert noted the film runs on a situation rather than a plot, with no villain or real threat.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "is based on experience, situation and exploration—not on conflict and threat",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ghibli-park",
+      "start_ms": 5060000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Maybe they were. Look.",
+        "cue_start_ms": 5001950,
+        "near": [
+          {
+            "text": "I could swear I just saw Satsuki and Mei laughing up in that tree.",
+            "cue_start_ms": 4995490
+          },
+          {
+            "text": "For Mother",
+            "cue_start_ms": 5004220
+          }
+        ]
+      },
+      "text": "A replica of the family's house, built for Expo 2005, now stands in Ghibli Park.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • My Neighbor Totoro",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392568965",
+          "quote": "A reproduction of the house from the film was built for Expo 2005, and remains at the site as part of Ghibli Park.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

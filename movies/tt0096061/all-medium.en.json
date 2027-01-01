@@ -1,0 +1,545 @@
+{
+  "format": "factrack/0.2",
+  "title": "Scrooged",
+  "ids": {
+    "imdb": "tt0096061"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5707659,
+    "release": "Scrooged.1988.720p.BluRay.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "real-budget",
+      "start_ms": 292583,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "We have spent $40 million on a live TV show.",
+        "cue_start_ms": 292583,
+        "near": [
+          {
+            "text": "My kids.",
+            "cue_start_ms": 281197
+          },
+          {
+            "text": "- Yeah. - Children love an acrobat.",
+            "cue_start_ms": 283032
+          },
+          {
+            "text": "You guys have got an ad with America's favorite old fart",
+            "cue_start_ms": 297046
+          },
+          {
+            "text": "reading a book in front of a fireplace!",
+            "cue_start_ms": 301259
+          }
+        ]
+      },
+      "text": "The real film cost $32 million, shot over three and a half months. Bill Murray alone was paid $6 million.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "Scrooged was filmed on a $32 million budget over three-and-a-half months on sets in Hollywood.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "Murray was paid $6 million for his role.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "glover-sleaze",
+      "start_ms": 801842,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Hey, it's Brice Cummings. We met at Spago.",
+        "cue_start_ms": 801842,
+        "near": [
+          {
+            "text": "Hey, Frank! Hold that door, will you, pops?",
+            "cue_start_ms": 797379
+          },
+          {
+            "text": "Wait for me a minute, will you? You don't mind?",
+            "cue_start_ms": 800132
+          },
+          {
+            "text": "Have you seen Preston?",
+            "cue_start_ms": 804386
+          },
+          {
+            "text": "Preston just went back upstairs.",
+            "cue_start_ms": 806388
+          }
+        ]
+      },
+      "text": "The Hollywood Reporter praised John Glover's Brice as a believable slimy executive.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "The Hollywood Reporter also praised Woodard, Mitchum, and John Glover's credible portrayal of a sleazy executive.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lew-makeup",
+      "start_ms": 1205037,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "Lew Hayward. Your old boss and your best friend.",
+        "cue_start_ms": 1205037,
+        "near": [
+          {
+            "text": "To old times, my friend.",
+            "cue_start_ms": 1190272
+          },
+          {
+            "text": "But you're...",
+            "cue_start_ms": 1209041
+          },
+          {
+            "text": "...dead. - Seven years.",
+            "cue_start_ms": 1215088
+          },
+          {
+            "text": "Has it been that long? Jeez, I...",
+            "cue_start_ms": 1218175
+          }
+        ]
+      },
+      "text": "Lew's rotting look is by makeup artists Thomas R. Burman and Bari Dreiband-Burman. It earned the film's only Academy Award nomination, which went to Beetlejuice.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "Make up artists Thomas R. Burman and Bari Dreiband-Burman were responsible for the film's single nomination at the 61st Academy Awards for Best Makeup, losing to Beetlejuice.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "script-lawn",
+      "start_ms": 1904986,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "So, how's everything going, Frank?",
+        "cue_start_ms": 1904986,
+        "near": [
+          {
+            "text": "Oh, shit!",
+            "cue_start_ms": 1899689
+          },
+          {
+            "text": "I'm going to lunch.",
+            "cue_start_ms": 1902817
+          },
+          {
+            "text": "Couldn't be better, Preston.",
+            "cue_start_ms": 1907906
+          },
+          {
+            "text": "Mr. Rhinelander, hello. Mr. Cross.",
+            "cue_start_ms": 1910116
+          }
+        ]
+      },
+      "text": "Murray and the writers rebuilt the script from scratch. He said they tore it up so badly that pieces were all over the lawn.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: Before Filming Scrooged, Bill Murray Tore The Script To Shreds (2022)",
+          "url": "https://www.slashfilm.com/817250/before-filming-scrooged-bill-murray-tore-the-script-to-shreds/",
+          "quote": "After Murray and writers Mitch Glazer and Michael O'Donoghue \"tore up the [original] script so badly that we had parts all over the lawn,\" as Murray colorfully put it, the film was put back together by the three starting from scratch",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "murray-brothers",
+      "start_ms": 2386467,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Hello, Earl.",
+        "cue_start_ms": 2386467,
+        "near": [
+          {
+            "text": "to help give us what we need for rocket power.",
+            "cue_start_ms": 2368199
+          },
+          {
+            "text": "The Lone Ranger!",
+            "cue_start_ms": 2372745
+          },
+          {
+            "text": "That's the...",
+            "cue_start_ms": 2379293
+          },
+          {
+            "text": "Here, Francis.",
+            "cue_start_ms": 2396060
+          }
+        ]
+      },
+      "text": "Frank's dad is Brian Doyle-Murray, one of three Murray brothers in the film. John plays brother James, and Joel turns up as a party guest.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "The film also features three of Murray's brothers; Joel Murray cameos as a party guest, Brian Doyle-Murray plays Frank's father, and John Murray plays his on-screen brother James.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pet-tv",
+      "start_ms": 2906320,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Hey, Frisbee!",
+        "cue_start_ms": 2906320,
+        "near": [
+          {
+            "text": "I think I should give you a bath every week.",
+            "cue_start_ms": 2893140
+          },
+          {
+            "text": "Good morning, kiddos!",
+            "cue_start_ms": 2901857
+          },
+          {
+            "text": "This is Mike the Mailman!",
+            "cue_start_ms": 2903901
+          },
+          {
+            "text": "Come on. Oh, there he is.",
+            "cue_start_ms": 2911283
+          }
+        ]
+      },
+      "text": "PopMatters argued the film's jokes about TV for pets predicted real marketing, making it more relevant now than on release.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "PopMatters said that their view of the ongoing commercialization of Christmas, and the film's anticipation of marketing tactics aimed at pets watching television, made the film more relevant now than at the time of its release.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ramseys",
+      "start_ms": 3284781,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Hi, Dick. Herman.",
+        "cue_start_ms": 3284781,
+        "near": [
+          {
+            "text": "And now you sit right there, I'll bring it to you.",
+            "cue_start_ms": 3281528
+          },
+          {
+            "text": "Robert, get up!",
+            "cue_start_ms": 3283363
+          },
+          {
+            "text": "I'm Billy.",
+            "cue_start_ms": 3287659
+          },
+          {
+            "text": "Eva. Eva. That's me.",
+            "cue_start_ms": 3288910
+          }
+        ]
+      },
+      "text": "Two of the shelter's homeless are played by Anne Ramsey and her husband Logan Ramsey.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "Anne Ramsey and her husband Logan Ramsey as two homeless people in the shelter.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kane-real-hits",
+      "start_ms": 3657195,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Hello, Frank. I'm the Ghost of Christmas Present.",
+        "cue_start_ms": 3657195,
+        "near": [
+          {
+            "text": "Seven, eight.",
+            "cue_start_ms": 3638384
+          },
+          {
+            "text": "Oh, I'm so relieved. It's been so long.",
+            "cue_start_ms": 3642847
+          },
+          {
+            "text": "I had a funny feeling.",
+            "cue_start_ms": 3660698
+          },
+          {
+            "text": "Why did you do that?",
+            "cue_start_ms": 3664077
+          }
+        ]
+      },
+      "text": "Murray insisted Kane really hit him. Once she pulled his lip so hard that it tore inside.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "Murray also endured some physical pain during his encounters with Kane's character, insisting that she actually hit him during their scenes together, and at one point tearing the inside of his lip when Kane pulled his lip too hard.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "toaster",
+      "start_ms": 4108854,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "The bitch hit me with a toaster.",
+        "cue_start_ms": 4108854,
+        "near": [
+          {
+            "text": "It's a toaster!",
+            "cue_start_ms": 4101055
+          },
+          {
+            "text": "The answer is Mackerel.",
+            "cue_start_ms": 4103182
+          },
+          {
+            "text": "Oh, I love a girl with spirit. Right!",
+            "cue_start_ms": 4111107
+          },
+          {
+            "text": "Well, this is nice.",
+            "cue_start_ms": 4115569
+          }
+        ]
+      },
+      "text": "Kane remembers hitting Murray with the toaster and her wings, and kicking him: fun for her, less so for \"the victim\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "Kane herself said \"I hit Bill Murray with a toaster, and with my wings, and I kicked him in areas that weren't pleasant for him. I had fun. I don't think it was as fun for Bill, because he was the victim!",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "houseman-hackett",
+      "start_ms": 4416203,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "Oh, you've got Houseman. I think he's wonderful.",
+        "cue_start_ms": 4416203,
+        "near": [
+          {
+            "text": "It was a cold, bleak Christmas Eve.",
+            "cue_start_ms": 4409988
+          },
+          {
+            "text": "The fog-draped streets of London...",
+            "cue_start_ms": 4413492
+          },
+          {
+            "text": "- Give me the beer. - Yes, sir.",
+            "cue_start_ms": 4418914
+          },
+          {
+            "text": "...a phantom through the dingy mist.",
+            "cue_start_ms": 4421208
+          }
+        ]
+      },
+      "text": "Cameo check: John Houseman narrates as himself, and comedian Buddy Hackett is the TV Scrooge.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "Scrooged features several cameo appearances, including Lee Majors, John Houseman, and Robert Goulet portraying themselves, Miles Davis, Paul Shaffer, David Sanborn, the Solid Gold Dancers, Buddy Hackett as Scrooge",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "elevator-knockout",
+      "start_ms": 4963625,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "- Don't hurt me. - We're alive! Pink side! Coming back!",
+        "cue_start_ms": 4963625,
+        "near": [
+          {
+            "text": "You glad to see me, or is this a shotgun in your pocket?",
+            "cue_start_ms": 4954783
+          },
+          {
+            "text": "OK. You've heard it. Come on.",
+            "cue_start_ms": 4958536
+          },
+          {
+            "text": "Long sole!",
+            "cue_start_ms": 4967504
+          },
+          {
+            "text": "You know this one?",
+            "cue_start_ms": 4969005
+          }
+        ]
+      },
+      "text": "Murray ad-libbed this twirl. Goldthwait hit the elevator wall and briefly passed out, while the crew was already saying \"That's the one\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film: Bobcat Goldthwait Bore The Brunt Of Bill Murray's Improv On Scrooged (2022)",
+          "url": "https://www.slashfilm.com/1114134/bobcat-goldthwait-bore-the-brunt-of-bill-murrays-improv-on-scrooged/",
+          "quote": "I remember there was an ad-libbed scene where he twirled me around and then lets me go; I go flying. But when I went flying, my head hit the back of the elevator, and I passed out briefly! When I came to, I thought 'I've got to let them know I'm OK,' but they were already walking away from me going, 'That's the one, Bill — you killed it.'",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "/Film: Bobcat Goldthwait Bore The Brunt Of Bill Murray's Improv On Scrooged (2022)",
+          "url": "https://www.slashfilm.com/1114134/bobcat-goldthwait-bore-the-brunt-of-bill-murrays-improv-on-scrooged/",
+          "quote": "In a 2018 career retrospective for Yahoo!, Bobcat Goldthwait recalls working on the film",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jim-jones",
+      "start_ms": 5267095,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Hey! I don't hear any partying in that booth, Eliot!",
+        "cue_start_ms": 5267095,
+        "near": [
+          {
+            "text": "you can call, you know, an old army buddy.",
+            "cue_start_ms": 5261798
+          },
+          {
+            "text": "Keep that tape rolling.",
+            "cue_start_ms": 5263967
+          },
+          {
+            "text": "You can call your personal banker.",
+            "cue_start_ms": 5265343
+          },
+          {
+            "text": "You heard him! Party!",
+            "cue_start_ms": 5274769
+          }
+        ]
+      },
+      "text": "When the crew applauded the speech, O'Donoghue sneered about a \"Jim Jones hour\". Donner punched him in the arm, leaving him bruised for a week.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "After he was finished, the crew applauded Murray, but O'Donoghue remarked \"What was that? The Jim Jones hour?\" Donner turned and punched O'Donoghue in the arm, leaving him bruised for a week.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "masterpiece",
+      "start_ms": 5580825,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "And they lived happily ever after.",
+        "cue_start_ms": 5580825,
+        "near": [
+          {
+            "text": "You're like boating a marlin.",
+            "cue_start_ms": 5568020
+          },
+          {
+            "text": "Claire, the whole world. Whole world, Claire.",
+            "cue_start_ms": 5571857
+          },
+          {
+            "text": "Think of your fellow man",
+            "cue_start_ms": 5590209
+          },
+          {
+            "text": "Lend him a helping hand",
+            "cue_start_ms": 5592587
+          }
+        ]
+      },
+      "text": "O'Donoghue hated the result. He said they had written a masterpiece, and guessed only 40% of their script made it to the screen.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "O'Donoghue was very critical of the finished film. He said, \"We wrote a fucking masterpiece.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Scrooged",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388765822",
+          "quote": "He estimated that only 40% of his and Glazer's original script made it into the final film and the surviving content was \"twisted\".",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

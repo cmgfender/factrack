@@ -1,0 +1,175 @@
+{
+  "format": "factrack/0.2",
+  "title": "Chernobyl: Vichnaya Pamyat",
+  "ids": {
+    "imdb": "tt7366338"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 5
+  },
+  "reference": {
+    "runtime_ms": 4337232,
+    "release": "Chernobyl.S01E05.1080p.AMZN-WEBRip.x265-PGW-eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "pripyat-opening",
+      "start_ms": 209066,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "I hear they might promote Bryukhanov.",
+        "cue_start_ms": 209066,
+        "near": [
+          {
+            "text": "This little problem we have with the safety test...",
+            "cue_start_ms": 212274
+          },
+          {
+            "text": "if it's completed successfully,",
+            "cue_start_ms": 216358
+          },
+          {
+            "text": "yes, I think promotion's very likely.",
+            "cue_start_ms": 220191
+          }
+        ]
+      },
+      "text": "The finale deliberately opens on a calm, ordinary day in Pripyat before the disaster, a reminder of what was about to be lost.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "IndieWire: 'Chernobyl': Ending at the Beginning Helped Give the Show a Powerful Farewell Message (2019)",
+          "url": "https://www.indiewire.com/features/general/chernobyl-episode-5-trial-explosion-ending-hbo-1202146849/",
+          "quote": "opens with a calm, serene look at life in Pripyat before the biological tumult arrived. It's both a reminder of what was lost and an effective beginning of the end.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "diesel-gap",
+      "start_ms": 1153733,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "The backup generators took approximately one minute",
+        "cue_start_ms": 1153733,
+        "near": [
+          {
+            "text": "So, problem solved?",
+            "cue_start_ms": 1147066
+          },
+          {
+            "text": "Bryukhanov knew that the problem was not solved at all.",
+            "cue_start_ms": 1151107
+          },
+          {
+            "text": "to reach the speed required",
+            "cue_start_ms": 1157232
+          },
+          {
+            "text": "to power the pumps and prevent a meltdown,",
+            "cue_start_ms": 1159608
+          }
+        ]
+      },
+      "text": "The real gap was 60 to 75 seconds: that is how long Chernobyl's three backup diesel generators needed to reach full load.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "each of Chernobyl's reactors had three backup diesel generators to power the main pumps, but they took 60–75 seconds to reach full load capability.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lunar-robots",
+      "start_ms": 2391358,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Men, material, lunar rovers.",
+        "cue_start_ms": 2391358,
+        "near": [
+          {
+            "text": "But you...",
+            "cue_start_ms": 2383775
+          },
+          {
+            "text": "Everything we asked for, everything we needed.",
+            "cue_start_ms": 2386024
+          },
+          {
+            "text": "Who else could have done these things?",
+            "cue_start_ms": 2397483
+          },
+          {
+            "text": "They heard me, but they listened to you.",
+            "cue_start_ms": 2401733
+          }
+        ]
+      },
+      "text": "The lunar rovers were real: about 60 remote-controlled robots were used in the cleanup, most built for moon exploration or police work.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "Approximately 60 remote-controlled robots were involved, primarily designed for use in lunar exploration or policing work.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ostracized",
+      "start_ms": 3606441,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "but no duties, no authority, no friends.",
+        "cue_start_ms": 3606441,
+        "near": [
+          {
+            "text": "however long you have,",
+            "cue_start_ms": 3596149
+          },
+          {
+            "text": "but not as a scientist, not anymore.",
+            "cue_start_ms": 3598024
+          },
+          {
+            "text": "You'll keep your title and your office,",
+            "cue_start_ms": 3601816
+          },
+          {
+            "text": "Other men, lesser men,",
+            "cue_start_ms": 3617483
+          }
+        ]
+      },
+      "text": "The real Legasov did lose ground: in spring 1987 his own Kurchatov Institute voted against seating him on its scientific council.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Valery Legasov",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385461195",
+          "quote": "In spring 1987, a vote was held by the Kurchatov Institute to their Scientific-Technical Council with Legasov standing at the insistence of his mentor Anatoly Alexandrov. The institute members denied Legasov the position",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

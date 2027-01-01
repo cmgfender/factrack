@@ -1,0 +1,587 @@
+{
+  "format": "factrack/0.2",
+  "title": "Pacific Rim",
+  "ids": {
+    "imdb": "tt1663662"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7860000,
+    "release": "Pacific.Rim.2013.1080p.BluRay.x264.DTS-HD.MA.7.1-HDWinG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "same-robot",
+      "start_ms": 178803,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "A two-pilot system was implemented.",
+        "cue_start_ms": 178803,
+        "near": [
+          {
+            "text": "...with a Jaeger proved too much for a single pilot.",
+            "cue_start_ms": 174882
+          },
+          {
+            "text": "Left-hemisphere, right-hemisphere pilot control.",
+            "cue_start_ms": 181138
+          }
+        ]
+      },
+      "text": "Del Toro saw the pilots' shared drift as the film's message: we're all in the same robot, and either we get along or we die.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "The pilots' smaller stories actually make a bigger point, which is that we're all together in the same robot [in life] ... Either we get along or we die.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wave",
+      "start_ms": 536534,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There are things you can't fight, acts of God.",
+        "cue_start_ms": 535534,
+        "near": [
+          {
+            "text": "Worry about yourself, kiddo!",
+            "cue_start_ms": 522896
+          },
+          {
+            "text": "You see a hurricane coming...",
+            "cue_start_ms": 538704
+          }
+        ]
+      },
+      "text": "Guillermo del Toro called for a “Hokusai wave” in the ocean battles. He timed the water so precisely he could specify the frame when a robot should emerge.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "The classic Japanese woodblock print The Great Wave off Kanagawa by Hokusai was a common motif in the ocean battles; Del Toro recalled, \"I would say 'Give me a Hokusai wave' ... we use the waves and weather in the movie very operatically.\"",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "We agreed on making the water become almost another character. We would time the water very precisely. I'd say 'Get out of the wave [on this frame].'\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "marshal-rank",
+      "start_ms": 1068483,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Jaeger program is dead, marshal.",
+        "cue_start_ms": 1068483,
+        "near": [
+          {
+            "text": "One final assault with everything we've got.",
+            "cue_start_ms": 1065605
+          },
+          {
+            "text": "On the other hand, the coastal wall...",
+            "cue_start_ms": 1070485
+          }
+        ]
+      },
+      "text": "Del Toro, a pacifist, gave everyone Western titles like \"marshal\" and \"ranger\" instead of captain or general.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Del Toro, a self-described pacifist, avoided what he termed \"car commercial aesthetics\" or \"army recruitment video aesthetics\", and gave the characters Western ranks including \"marshal\" and \"ranger\" rather than military ranks",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "luu-triplets",
+      "start_ms": 1614445,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Crimson Typhoon, China. One of the greatest.",
+        "cue_start_ms": 1614445,
+        "near": [
+          {
+            "text": "It is that bad.",
+            "cue_start_ms": 1612652
+          },
+          {
+            "text": "Assembled in Changzhou. Full titanium core, no alloys.",
+            "cue_start_ms": 1617865
+          }
+        ]
+      },
+      "text": "Crimson Typhoon's triplet pilots are real triplets: Charles, Lance and Mark Luu.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Additional Jaeger pilots include Charles Luu, Lance Luu and Mark Luu as the Wei Tang triplets (China)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "collins",
+      "start_ms": 2024730,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Tendo. It's good to see you, buddy.",
+        "cue_start_ms": 2024730,
+        "near": [
+          {
+            "text": "Come here.",
+            "cue_start_ms": 2023395
+          },
+          {
+            "text": "It's good to see you too, brother. It's just like old times.",
+            "cue_start_ms": 2027942
+          }
+        ]
+      },
+      "text": "Tendo is Clifton Collins Jr., who calls him the \"brains\" behind the Jaegers.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Collins described his character as the \"brains\" behind the Jaegers.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "courtship",
+      "start_ms": 2392180,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's a dialogue, not a fight.",
+        "cue_start_ms": 2392180,
+        "near": [
+          {
+            "text": "Remember, it's about compatibility.",
+            "cue_start_ms": 2389177
+          },
+          {
+            "text": "But I'm not gonna dial down my moves.",
+            "cue_start_ms": 2393599
+          }
+        ]
+      },
+      "text": "Del Toro shot this sparring match like a courtship scene at a dance.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Del Toro emphasized the characters' transition from mutual indifference to emotional intimacy by filming their training fight scene the way he would a courtship scene at a dance.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gummi-bears",
+      "start_ms": 2805969,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Okay. We're not in the simulator now, Mako.",
+        "cue_start_ms": 2805969,
+        "near": [
+          {
+            "text": "...neural handshake.",
+            "cue_start_ms": 2797627
+          },
+          {
+            "text": "Remember, don't chase the rabbit.",
+            "cue_start_ms": 2808555
+          }
+        ]
+      },
+      "text": "The cockpit harnesses wore the cast out. Only Kikuchi never complained; her secret was thinking of gummi bears and flowers.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "The only one that didn't break was Rinko Kikuchi, the girl. She never complained ... I asked Rinko her secret and she said 'I think of gummi bears and flowers.'",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "onibaba",
+      "start_ms": 3182261,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is just a memory.",
+        "cue_start_ms": 3182261,
+        "near": [
+          {
+            "text": "Mako.",
+            "cue_start_ms": 3180343
+          },
+          {
+            "text": "None of this is real.",
+            "cue_start_ms": 3184597
+          }
+        ]
+      },
+      "text": "Onibaba, the Kaiju that orphaned Mako, looks like a fusion of a Japanese temple and a crustacean.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Onibaba, the Kaiju that orphans Mako Mori, resembles a fusion of a Japanese temple and a crustacean.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "martini-age",
+      "start_ms": 3530818,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "One of you bitches needs a leash.",
+        "cue_start_ms": 3530818,
+        "near": [
+          {
+            "text": "You just hold back your little girlfriend.",
+            "cue_start_ms": 3528024
+          },
+          {
+            "text": "Apologise to her.",
+            "cue_start_ms": 3539243
+          }
+        ]
+      },
+      "text": "Max Martini hated being cast as Chuck's dad, since he's only 13 years older than Robert Kazinsky.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Kazinsky stated Martini hated the fact that he was cast as Chuck's father, being only 13 years Kazinsky's senior.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "silent-seas",
+      "start_ms": 3956160,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Movement in the Breach.",
+        "cue_start_ms": 3956160,
+        "near": [
+          {
+            "text": "Not in a long time.",
+            "cue_start_ms": 3948235
+          },
+          {
+            "text": "Double event.",
+            "cue_start_ms": 3958537
+          }
+        ]
+      },
+      "text": "Filming ran in Toronto from November 2011 to April 2012, under the code names Silent Seas and Still Seas.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Filming began on November 14, 2011, and continued in Toronto into April 2012.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "The film was referred to as Silent Seas and Still Seas during production.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "103-days",
+      "start_ms": 4460080,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The blast. It jumbled all the Jaegers' electrical circuits.",
+        "cue_start_ms": 4460080,
+        "near": [
+          {
+            "text": "What's going on? What happened?",
+            "cue_start_ms": 4458620
+          },
+          {
+            "text": "What the hell was that?",
+            "cue_start_ms": 4462749
+          }
+        ]
+      },
+      "text": "Del Toro had never shot a film in under 115 days. This one got 103, so he worked 17 to 18 hours a day, seven days a week.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Del Toro had never shot a film in fewer than 115 days, but had only 103 to shoot Pacific Rim.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "The director worked 17 to 18 hours a day, seven days a week, for much of the schedule.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "office",
+      "start_ms": 5087270,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Torque...",
+        "cue_start_ms": 5067270,
+        "near": [
+          {
+            "text": "...engaged.",
+            "cue_start_ms": 5068479
+          }
+        ]
+      },
+      "text": "The office that takes a punch was built at quarter scale. The effects team put the robot’s fist on a separate rig powered by compressed air.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "The film also features extensive miniature effect shots provided by 32TEN Studios, under the supervision of ILM VFX Producer Susan Greenhow and ILM VFX Supervisors John Knoll and Lindy DeQuattro.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Shot using RED Epic cameras on 3D rigs, the scenes produced by 32TEN involved the creation of a quarter-scale office building interior which was destroyed by the fist of a Jaeger robot which was on a separate pneumatically controlled rig",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ibsen",
+      "start_ms": 5498617,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We lost two crews.",
+        "cue_start_ms": 5498617,
+        "near": [
+          {
+            "text": "...there is no time to celebrate.",
+            "cue_start_ms": 5493654
+          },
+          {
+            "text": "No time to grieve.",
+            "cue_start_ms": 5502287
+          }
+        ]
+      },
+      "text": "Del Toro cut about an hour of character material: \"We cannot pretend this is Ibsen with monsters and giant robots.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Del Toro cut approximately an hour of material from the film.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "\"We cannot pretend this is Ibsen with monsters and giant robots.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "romney",
+      "start_ms": 5813390,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You know, them Mark 1s, we scraped them bad boys together in 14 months.",
+        "cue_start_ms": 5813390,
+        "near": [
+          {
+            "text": "What's to tell?",
+            "cue_start_ms": 5808927
+          },
+          {
+            "text": "Last thing we were thinking about was radiation shielding.",
+            "cue_start_ms": 5821315
+          }
+        ]
+      },
+      "text": "Del Toro first refused 3D, then changed his mind; the conversion took 40 weeks longer than usual. \"I can do a Romney,\" he joked.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "It was later announced that the film would be converted to 3D, with the conversion taking 40 weeks longer than most.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "I'm not running for office. I can do a Romney.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "father-son",
+      "start_ms": 6219963,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's my son you got there.",
+        "cue_start_ms": 6219963,
+        "near": [
+          {
+            "text": "Stacker.",
+            "cue_start_ms": 6216584
+          },
+          {
+            "text": "My son.",
+            "cue_start_ms": 6224551
+          }
+        ]
+      },
+      "text": "Kazinsky says this goodbye was easy to play: he'd grown to genuinely love Max Martini as a friend.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "The emotional scene toward the end with the father-son parting, it was very easy for me to play because I had grown to actually genuinely love Max as a man and as a friend.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "djawadi",
+      "start_ms": 6732183,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...eighty percent. -Unh.",
+        "cue_start_ms": 6732183,
+        "near": [
+          {
+            "text": "Structural damage... -Now.",
+            "cue_start_ms": 6730932
+          },
+          {
+            "text": "Mako.",
+            "cue_start_ms": 6734352
+          }
+        ]
+      },
+      "text": "Ramin Djawadi scored the film after Iron Man and Game of Thrones, with Tom Morello as a guest soloist.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Del Toro selected Djawadi based on his works on Prison Break, Iron Man and Game of Thrones",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Guest musicians Tom Morello and Priscilla Ahn also feature as soloists on the score.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "special-thanks",
+      "start_ms": 7420000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Uh, guys?",
+        "cue_start_ms": 7318352,
+        "near": [
+          {
+            "text": "Do you copy?",
+            "cue_start_ms": 7315474
+          }
+        ]
+      },
+      "text": "Alejandro González Iñárritu and Alfonso Cuarón helped edit, and are thanked in the credits. Iñárritu cut ten minutes himself.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Alejandro González Iñárritu and Alfonso Cuarón helped with the editing; Iñárritu removed ten minutes of footage",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Pacific Rim (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390153464",
+          "quote": "Iñárritu and Cuarón receive a \"special thanks\" in the film's end credits",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

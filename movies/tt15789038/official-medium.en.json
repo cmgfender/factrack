@@ -1,0 +1,382 @@
+{
+  "format": "factrack/0.2",
+  "title": "Elemental",
+  "ids": {
+    "imdb": "tt15789038"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6060000,
+    "release": "Elemental.2023.1080p.BluRay.x264-OFT"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "bronx-store",
+      "start_ms": 335380,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This shop is dream of our family.",
+        "cue_start_ms": 334380,
+        "near": [
+          {
+            "text": "- Welcome. - Welcome.",
+            "cue_start_ms": 344139
+          }
+        ]
+      },
+      "text": "The Fireplace stands in for Sohn's Fruits & Vegetables, the Bronx grocery his Korean parents opened after arriving in the early 1970s.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Elemental (2023 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389483080",
+          "quote": "My parents emigrated from Korea in the early 1970s and built a bustling grocery store in the Bronx.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Elemental Is a First for the Studio | Den of Geek (Boo, 2023)",
+          "url": "https://www.denofgeek.com/movies/pixar-elemental-peter-sohn/",
+          "quote": "the Korean grocery store they opened in the Bronx, Sohn’s Fruits & Vegetables",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "del-carmen",
+      "start_ms": 832543,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If you can do that without losing your temper,",
+        "cue_start_ms": 831543,
+        "near": [
+          {
+            "text": "Seriously? By myself?",
+            "cue_start_ms": 829624
+          },
+          {
+            "text": "You got it, Àshfá.",
+            "cue_start_ms": 837716
+          }
+        ]
+      },
+      "text": "Bernie is voiced by Ronnie del Carmen, a Pixar veteran who co-directed Inside Out. He was the first Filipino nominated for a screenwriting Oscar.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Ronnie del Carmen",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382553355",
+          "quote": "He co-directed and co-wrote the story for the Pixar film Inside Out (2015), for which he was nominated for an Academy Award for Best Original Screenplay, the first Filipino to",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "both-parents",
+      "start_ms": 1479814,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Your father understood we had to leave everything.",
+        "cue_start_ms": 1478814,
+        "near": [
+          {
+            "text": "Our home. It was the only way to create a better life.",
+            "cue_start_ms": 1483986
+          }
+        ]
+      },
+      "text": "Elemental is about thanking your parents. Sohn's mother and father both died while he was making it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Elemental (2023 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389483080",
+          "quote": "is about thanking your parents and understanding their sacrifices. My parents both passed away during the making of this thing.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "periodic",
+      "start_ms": 1908034,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now that the water's back,",
+        "cue_start_ms": 1907034,
+        "near": [
+          {
+            "text": "How could it be worse?",
+            "cue_start_ms": 1905782
+          },
+          {
+            "text": "Well, I was in the canals",
+            "cue_start_ms": 1915542
+          }
+        ]
+      },
+      "text": "The idea started in middle school science. Sohn saw the periodic table as apartment buildings full of families, like copper living next to gassy helium.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "'Elemental' director draws inspiration from his childhood | NPR (2023)",
+          "url": "https://www.npr.org/transcripts/1182941029",
+          "quote": "All I saw were apartment buildings.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "'Elemental' director draws inspiration from his childhood | NPR (2023)",
+          "url": "https://www.npr.org/transcripts/1182941029",
+          "quote": "oh, copper lives next to helium, but don't trust helium 'cause they're gassy",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ralphs",
+      "start_ms": 2318652,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Don't worry. This whole problem is going away.",
+        "cue_start_ms": 2317652,
+        "near": [
+          {
+            "text": "Tomorrow, I'll be at the Alkali Theater. 3:00!",
+            "cue_start_ms": 2307434
+          },
+          {
+            "text": "I can feel it.",
+            "cue_start_ms": 2321448
+          }
+        ]
+      },
+      "text": "The film is dedicated to Pixar colleagues it lost, among them Ralph Eggleston. A city sign reading Eat at Ralph's - Two cents honors him.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Elemental (2023 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389483080",
+          "quote": "As a tribute to Eggleston, a sign reading \"Eat at Ralph's - Two cents\" can be seen in Element City.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Elemental (2023 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389483080",
+          "quote": "The film is dedicated to Pixar animators Ralph Eggleston",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dark-reels",
+      "start_ms": 2886469,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Or what they've had to endure.",
+        "cue_start_ms": 2885469,
+        "near": [
+          {
+            "text": "You have no idea how hard they've worked.",
+            "cue_start_ms": 2881340
+          },
+          {
+            "text": "Family they left behind.",
+            "cue_start_ms": 2887888
+          }
+        ]
+      },
+      "text": "After his father died early in development, Sohn's first story reels came out dark and angry. No one on the team connected with them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Elemental Is a First for the Studio | Den of Geek (Boo, 2023)",
+          "url": "https://www.denofgeek.com/movies/pixar-elemental-peter-sohn/",
+          "quote": "I had [presented] a set of reels that were really dark, and no one on the team was connecting with it.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lake",
+      "start_ms": 3237362,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yeah. Following in Mom's wake.",
+        "cue_start_ms": 3236362,
+        "near": [
+          {
+            "text": "Anyway, that's my little sib, Lake,",
+            "cue_start_ms": 3230022
+          },
+          {
+            "text": "The real artist is my brother, Harold.",
+            "cue_start_ms": 3239948
+          }
+        ]
+      },
+      "text": "Wade's younger sibling Lake, voiced by Ava Kai Hauser, is the first non-binary character in a Pixar film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Elemental (2023 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389483080",
+          "quote": "Ava Kai Hauser as Lake Ripple, Wade and Alan's younger sibling",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Elemental (2023 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389483080",
+          "quote": "Lake is Pixar's first non-binary character.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rom-coms",
+      "start_ms": 3685226,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fire and Water cannot be together.",
+        "cue_start_ms": 3684226,
+        "near": [
+          {
+            "text": "You're smelling love on me?",
+            "cue_start_ms": 3678512
+          },
+          {
+            "text": "I prove it. Come with me.",
+            "cue_start_ms": 3688522
+          }
+        ]
+      },
+      "text": "Sohn's rom-com touchstones include Guess Who's Coming to Dinner, Moonstruck, Amélie and The Big Sick.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Elemental (2023 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389483080",
+          "quote": "Sohn cited romantic films like Guess Who's Coming to Dinner (1967), Moonstruck (1987), You've Got Mail (1998), Amélie (2001), My Big Fat Greek Wedding (2002), and The Big Sick (2017)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ember-wade",
+      "start_ms": 4383006,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And this whole time, I thought you were so strong,",
+        "cue_start_ms": 4382006,
+        "near": [
+          {
+            "text": "Why not? Just tell your father how you feel.",
+            "cue_start_ms": 4372538
+          },
+          {
+            "text": "but turns out you're just afraid.",
+            "cue_start_ms": 4384967
+          }
+        ]
+      },
+      "text": "Pete Docter says Sohn is both leads: Ember in his family's pressure and lineage, and Wade in being gregarious with no filter.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Meet Mr. Pixar | The Ringer (Greiving, 2023)",
+          "url": "https://www.theringer.com/movies/2023/6/15/23761540/elemental-pixar-peter-sohn",
+          "quote": "Is Pete Ember? Yeah, he is. Oh no, he’s also Wade",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Meet Mr. Pixar | The Ringer (Greiving, 2023)",
+          "url": "https://www.theringer.com/movies/2023/6/15/23761540/elemental-pixar-peter-sohn",
+          "quote": "He’s so gregarious, no filter",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cores",
+      "start_ms": 4832580,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Get to higher ground! -",
+        "cue_start_ms": 4831580,
+        "near": [
+          {
+            "text": "Mom, water!",
+            "cue_start_ms": 4830204
+          }
+        ]
+      },
+      "text": "Elemental needed over 151,000 processor cores to render. The original Toy Story used 294.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Elemental (2023 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389483080",
+          "quote": "For Elemental, over 151,000 cores were used across three large rooms on the Pixar campus",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Elemental (2023 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389483080",
+          "quote": "Toy Story (1995) employed 294 cores",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "up-house",
+      "start_ms": 5318899,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If you were a vegetable, you'd be a cute-cumber.",
+        "cue_start_ms": 5317899,
+        "near": []
+      },
+      "text": "Sohn storyboarded the house lifting off in Up. Pete Docter says the final scene is almost shot for shot what Sohn boarded.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "'Elemental' director draws inspiration from his childhood | NPR (2023)",
+          "url": "https://www.npr.org/transcripts/1182941029",
+          "quote": "That's almost shot for shot what Pete boarded.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Meet Mr. Pixar | The Ringer (Greiving, 2023)",
+          "url": "https://www.theringer.com/movies/2023/6/15/23761540/elemental-pixar-peter-sohn",
+          "quote": "it’s almost shot for shot what he drew",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

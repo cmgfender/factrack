@@ -1,0 +1,79 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Rise of the Guardians",
+  "ids": {
+    "imdb": "tt1446192"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5290828,
+    "release": "720p.BluRay.x264-SPARKS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "dedication"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 5290828,
+      "notes": {
+        "dedication": 5191283
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953375684,
+        "release": "Rise.of.the.Guardians.2012.720p.BluRay.x264-SPARKS.eng.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "dedication",
+      "start_ms": 5191283,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Happy Easter, you little ankle-biter.",
+        "cue_start_ms": 5205283,
+        "near": [
+          {
+            "text": "Time to go.",
+            "cue_start_ms": 5190769
+          },
+          {
+            "text": "It's beautiful.",
+            "cue_start_ms": 5201196
+          },
+          {
+            "text": "I'm gonna miss you.",
+            "cue_start_ms": 5207494
+          },
+          {
+            "text": "Bye-bye, Bunny.",
+            "cue_start_ms": 5208829
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "A question from William Joyce’s daughter Mary Katherine inspired the Guardians. Director Peter Ramsey put a dedication to her at the end of the film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Rise of the Guardians",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391257643",
+          "quote": "Rise of the Guardians is a 2012 American animated fantasy action film directed by Peter Ramsey and written by David Lindsay-Abaire, based on the book series The Guardians of Childhood and the short film The Man in the Moon by William Joyce.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "'Rise of the Guardians' Among Animated Oscar Contenders (Analysis)",
+          "url": "https://www.hollywoodreporter.com/race/rise-guardians-animated-oscar-contenders-379165",
+          "quote": "For the next 4 1/2 years, leading up to the present, he was. (Tragically, his daughter Mary Katherine, who as a child asked him a question that inspired him to concoct the story of “the guardians,” died two years ago, at just 18, from a brain tumor. Ramsey included a dedication to her at the end of the film, a gesture for which Joyce said he is very appreciative.)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

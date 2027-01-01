@@ -1,0 +1,103 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: Last Exit to Springfield",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 4,
+    "episode": 17
+  },
+  "reference": {
+    "runtime_ms": 1382464,
+    "release": "The.Simpsons.S04E17.Last.Exit.to.Springfield.1080p.DSNP.WEB-DL.DDP5.1.H.264-MZABI"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "title-brooklyn",
+      "start_ms": 207165,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "If only we had listened to that boy",
+        "cue_start_ms": 207165,
+        "near": [
+          {
+            "text": "Those sandal-wearing goldfish tenders?",
+            "cue_start_ms": 199616
+          },
+          {
+            "text": "Ha ha! Bosh. Flimshaw.",
+            "cue_start_ms": 202452
+          },
+          {
+            "text": "instead of walling him up in the abandoned coke oven.",
+            "cue_start_ms": 209250
+          },
+          {
+            "text": "Well, I am going to avenge my grandfather.",
+            "cue_start_ms": 212629
+          }
+        ]
+      },
+      "text": "The title borrows from Hubert Selby Jr.'s novel Last Exit to Brooklyn, in which a union leader is corrupted and brought down during a strike.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Last Exit to Springfield",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385367134",
+          "quote": "The title of the episode is an homage to Hubert Selby Jr.'s novel Last Exit to Brooklyn, one subplot of which involves the corruption and downfall of a union leader during a strike.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "twenty-twenty",
+      "start_ms": 1089296,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Why, you and I can run this plant ourselves.",
+        "cue_start_ms": 1089296,
+        "near": [
+          {
+            "text": "Ooh, look at him strutting around like he's cock of the walk.",
+            "cue_start_ms": 1081580
+          },
+          {
+            "text": "Well, let me tell you.",
+            "cue_start_ms": 1084833
+          },
+          {
+            "text": "Homer Simpson is cock of nothing.",
+            "cue_start_ms": 1086001
+          }
+        ]
+      },
+      "text": "A 20/20 crew filmed the writers' room while it worked on this montage. Al Jean says they looked like uncreative idiots, and the crew was never let back in.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TheWrap: 'The Simpsons' Oral History of 'Last Exit to Springfield,' The Best Episode Ever (2018)",
+          "url": "https://www.thewrap.com/the-simpsons-oral-history-of-last-exit-to-springfield-the-best-episode-ever",
+          "quote": "Jean: To show you how things surprise you, “20/20” came and filmed the writer’s room once, and once only, because we never let them back in. It was working on that episode. We were working late, we were unshaven, and they kept filming us just not thinking of ideas. It was really depressing. It made us look like completely uncreative idiots.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "TheWrap: 'The Simpsons' Oral History of 'Last Exit to Springfield,' The Best Episode Ever (2018)",
+          "url": "https://www.thewrap.com/the-simpsons-oral-history-of-last-exit-to-springfield-the-best-episode-ever",
+          "quote": "That was when we were working on the montage for that episode",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

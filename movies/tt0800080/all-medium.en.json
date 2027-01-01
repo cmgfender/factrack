@@ -1,0 +1,495 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Incredible Hulk",
+  "ids": {
+    "imdb": "tt0800080"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6720000,
+    "release": "The.Incredible.Hulk.2008.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "gracie",
+      "start_ms": 255714,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hey! That's a great punch.",
+        "cue_start_ms": 255714,
+        "near": [
+          {
+            "text": "Fear no good. So emotion and control.",
+            "cue_start_ms": 302719
+          }
+        ]
+      },
+      "text": "Banner's martial arts teacher is jiu-jitsu legend Rickson Gracie. He's credited as an Aikido instructor because of Norton's background.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Brazilian Jiu-Jitsu artist Rickson Gracie as Bruce Banner's martial arts instructor, credited as an Aikido instructor due to Norton's background with that style",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stan-lee",
+      "start_ms": 781864,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "A man drank one of those guarana sodas.",
+        "cue_start_ms": 781864,
+        "near": [
+          {
+            "text": "It's a possible gamma sickness. Milwaukee.",
+            "cue_start_ms": 777026
+          },
+          {
+            "text": "Guess it had a little more kick than he was looking for.",
+            "cue_start_ms": 785535
+          }
+        ]
+      },
+      "text": "The Milwaukee man who gets gamma sickness from the soda is Hulk co-creator Stan Lee.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Hulk co-creator Stan Lee cameos as a man who becomes ill when drinking soda that is poisoned with Banner's blood.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thailand",
+      "start_ms": 1101517,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Clear everyone out!",
+        "cue_start_ms": 1101517,
+        "near": [
+          {
+            "text": "Go! Go!",
+            "cue_start_ms": 1097179
+          },
+          {
+            "text": "Do not lose him!",
+            "cue_start_ms": 1104562
+          }
+        ]
+      },
+      "text": "The first act was once going to be set in Thailand, not Brazil.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "There were previous discussions to set the first act in Thailand.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nine-feet",
+      "start_ms": 1420711,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We've got a bogey of some kind. Please advise.",
+        "cue_start_ms": 1420711,
+        "near": [
+          {
+            "text": "Anybody else seeing this?",
+            "cue_start_ms": 1385593
+          },
+          {
+            "text": "That is the target! Use every tranq you've got!",
+            "cue_start_ms": 1422713
+          }
+        ]
+      },
+      "text": "The Hulk is nine feet tall, built like a linebacker, not a bodybuilder. Any taller would feel too inhuman.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Visual effects supervisor Kurt Williams envisioned the Hulk's physique as a linebacker rather than a bodybuilder.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "A height of nine feet was chosen for the character as they did not want him to be too inhuman.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "2500-takes",
+      "start_ms": 1767266,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Where am I?",
+        "cue_start_ms": 1767266,
+        "near": [
+          {
+            "text": "Please.",
+            "cue_start_ms": 1758799
+          },
+          {
+            "text": "I've run into bad situations on crap missions before.",
+            "cue_start_ms": 1804177
+          }
+        ]
+      },
+      "text": "Norton and Roth filmed 2500 takes of monster movements, with glowing face paint and strobe lights catching every twitch.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Norton and Roth filmed 2500 takes of different movements the monsters would make",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Phosphorescent face paint applied to the actors' faces and strobe lighting would help record the most subtle mannerisms into the computer.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ferrigno-guard",
+      "start_ms": 2270518,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'll tell you what. I got an extra medium. Take it on the house.",
+        "cue_start_ms": 2270518,
+        "near": [
+          {
+            "text": "I'm gonna catch hell if I don't collect. You got to let me try.",
+            "cue_start_ms": 2265680
+          },
+          {
+            "text": "You are the man.",
+            "cue_start_ms": 2281029
+          }
+        ]
+      },
+      "text": "The security guard Banner bribes with a pizza is Lou Ferrigno himself.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Ferrigno also has a cameo appearance in the film as a security guard whom Banner bribes with a pizza.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-action",
+      "start_ms": 2909365,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They're here.",
+        "cue_start_ms": 2909365,
+        "near": [
+          {
+            "text": "What?",
+            "cue_start_ms": 2907279
+          },
+          {
+            "text": "Betty, look at me, look at me! Bruce!",
+            "cue_start_ms": 2910616
+          }
+        ]
+      },
+      "text": "The Culver University battle was the first action shot, at the University of Toronto and Morningside Park.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "The first action sequence shot was the Culver University battle, which was filmed at the University of Toronto and Morningside Park.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blonsky-speed",
+      "start_ms": 3230728,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Remember me?",
+        "cue_start_ms": 3230728,
+        "near": [
+          {
+            "text": "Cover me.",
+            "cue_start_ms": 3211333
+          },
+          {
+            "text": "My god, he's doing it.",
+            "cue_start_ms": 3252207
+          }
+        ]
+      },
+      "text": "Blonsky's enhanced sprint, about 30 to 40 mph, was shot by pulling Roth on a harness.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "This made it difficult to film some stunts, including being pulled by a harness to show Blonsky's enhanced 30–40 mile-per-hour running speed.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mcgee",
+      "start_ms": 3883463,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sophomores Jack McGee and Jim Wilson witnessed some of the battle.",
+        "cue_start_ms": 3883463,
+        "near": [
+          {
+            "text": "on the campus of culver university earlier today.",
+            "cue_start_ms": 3880460
+          },
+          {
+            "text": "It was so big.",
+            "cue_start_ms": 3886800
+          }
+        ]
+      },
+      "text": "The students on the news, Jack McGee and Jim Wilson, are played by P. J. Kerr and Nicholas Rose.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "P. J. Kerr and Nicholas Rose portray respective Culver University students Jim Wilson and Jack McGee.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nyc",
+      "start_ms": 4343631,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I think the subway's probably quickest.",
+        "cue_start_ms": 4343631,
+        "near": [
+          {
+            "text": "It is a long way uptown.",
+            "cue_start_ms": 4341963
+          },
+          {
+            "text": "Me in a metal tube, deep underground,",
+            "cue_start_ms": 4347176
+          }
+        ]
+      },
+      "text": "New York got only a week-long shoot. Most of the film was shot in Toronto.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Afterwards, there was a week-long shoot in New York City",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Shooting primarily took place in Toronto",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "runtime-fight",
+      "start_ms": 4924211,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- ...three of us! This is promethean fire! - It's just...",
+        "cue_start_ms": 4924211,
+        "near": [
+          {
+            "text": "At your discretion, shooter.",
+            "cue_start_ms": 4922668
+          },
+          {
+            "text": "No shot.",
+            "cue_start_ms": 4926755
+          }
+        ]
+      },
+      "text": "Norton and Leterrier wanted a cut near 135 minutes. The producers wanted under two hours.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "they wanted it to be near 135 minutes, while the producers wanted the film to be under two hours",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "yonge",
+      "start_ms": 5262007,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "General, you should hear this!",
+        "cue_start_ms": 5262007,
+        "near": [
+          {
+            "text": "Something big just went off down here!",
+            "cue_start_ms": 5259546
+          },
+          {
+            "text": "The hulk is in the street! I repeat, the hulk is in the street!",
+            "cue_start_ms": 5264176
+          }
+        ]
+      },
+      "text": "\"Harlem\" is Toronto's Yonge Street, closed four nights in September. Mayor David Miller was a Hulk fan.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "because mayor David Miller was a Hulk fan and promised to be helpful to the crew when closing Yonge Street for four nights in September",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "animators",
+      "start_ms": 5672584,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Help the green one, damn it! Which one do you think?",
+        "cue_start_ms": 5672584,
+        "near": [
+          {
+            "text": "Which one?",
+            "cue_start_ms": 5671249
+          },
+          {
+            "text": "Cut the other one in half!",
+            "cue_start_ms": 5675003
+          }
+        ]
+      },
+      "text": "Leterrier and many of the animators filmed themselves as video reference for this final fight.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Many of the animators and Leterrier himself provided video reference for the climactic fight.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tyson",
+      "start_ms": 5990000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hulk smash!",
+        "cue_start_ms": 5972175,
+        "near": [
+          {
+            "text": "Any last words?",
+            "cue_start_ms": 5966752
+          },
+          {
+            "text": "Stop!",
+            "cue_start_ms": 6023100
+          }
+        ]
+      },
+      "text": "Leterrier tried to give the Abomination his comics' pointy ears, but decided the Hulk would just bite them off, Tyson-style.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Leterrier tried to work in the character's pointed ears, but realized the Hulk would bite them off (using the example of Mike Tyson when he fought Evander Holyfield)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "green-seal",
+      "start_ms": 6400000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Who's \"we\"?",
+        "cue_start_ms": 6327279,
+        "near": [
+          {
+            "text": "What if I told you we were putting a team together?",
+            "cue_start_ms": 6323734
+          }
+        ]
+      },
+      "text": "It was the first blockbuster to earn the Environmental Media Association's Green Seal, shown in these end credits.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "It became the first blockbuster film to receive the Environmental Media Association's Green Seal, which is displayed during the end credits.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

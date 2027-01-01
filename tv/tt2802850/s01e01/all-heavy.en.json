@@ -1,0 +1,635 @@
+{
+  "format": "factrack/0.2",
+  "title": "Fargo: The Crocodile's Dilemma",
+  "ids": {
+    "imdb": "tt2802850"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 4080000,
+    "release": "Fargo.S01E01.720p.BluRay.x264-DEMAND"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "true-story",
+      "start_ms": 50920,
+      "duration_ms": 6270,
+      "anchor": {
+        "text": "They won't...",
+        "cue_start_ms": 50920,
+        "near": [
+          {
+            "text": "She won't stop, you know?",
+            "cue_start_ms": 52120
+          },
+          {
+            "text": "Day after...",
+            "cue_start_ms": 54880
+          }
+        ]
+      },
+      "text": "Like the original film, the show opens by claiming \"This is a true story\". As with the film, that claim is untrue.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "As with the original film, each episode begins with the superimposed text: This is a true story.",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "As with the film, this claim is untrue.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "title",
+      "start_ms": 158920,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "She said that I gotta make a meatloaf.",
+        "cue_start_ms": 158920,
+        "near": [
+          {
+            "text": "I said we'd bring Jell-O salad,",
+            "cue_start_ms": 161920
+          },
+          {
+            "text": "but Kitty said meatloaf, so...",
+            "cue_start_ms": 163600
+          }
+        ]
+      },
+      "text": "The episode's title refers to the crocodile dilemma, a paradox in logic.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "The title refers to the paradox in logic known as the crocodile dilemma.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "freeman",
+      "start_ms": 473840,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "How you been, Lester?",
+        "cue_start_ms": 473840,
+        "near": [
+          {
+            "text": "Yeah, Dad, did you?",
+            "cue_start_ms": 470360
+          },
+          {
+            "text": "Shut up.",
+            "cue_start_ms": 471440
+          },
+          {
+            "text": "Yeah, real good.",
+            "cue_start_ms": 475560
+          },
+          {
+            "text": "Yeah? Yeah.",
+            "cue_start_ms": 476760
+          }
+        ]
+      },
+      "text": "Lester Nygaard is Martin Freeman.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "insecure insurance salesman Lester Nygaard (Martin Freeman)",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thornton",
+      "start_ms": 702960,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "What happened to your nose?",
+        "cue_start_ms": 702960,
+        "near": [
+          {
+            "text": "Obliged. Mmm.",
+            "cue_start_ms": 697240
+          },
+          {
+            "text": "It was...",
+            "cue_start_ms": 705440
+          },
+          {
+            "text": "it was just a misunderstanding.",
+            "cue_start_ms": 708360
+          }
+        ]
+      },
+      "text": "The stranger is Lorne Malvo, played by Billy Bob Thornton.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "a strange man named Lorne Malvo (Billy Bob Thornton) arrives in Bemidji, Minnesota",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "calgary",
+      "start_ms": 1072040,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I was thinking maybe a deer, but couldn't find the evidence, so...",
+        "cue_start_ms": 1072040,
+        "near": [
+          {
+            "text": "There's blood here. Hair, too.",
+            "cue_start_ms": 1067440
+          },
+          {
+            "text": "Yeah, saw that.",
+            "cue_start_ms": 1070000
+          }
+        ]
+      },
+      "text": "Snowbound Minnesota here is really Calgary, Alberta, where the show's first season was filmed.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "Calgary, Alberta (seasons 1–3, 5)",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "The first season, set primarily in Minnesota and North Dakota",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tolman",
+      "start_ms": 1206600,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Molly found a wreck out on 71.",
+        "cue_start_ms": 1206600,
+        "near": [
+          {
+            "text": "How's she doing?",
+            "cue_start_ms": 1208640
+          },
+          {
+            "text": "Molly? Yeah, good.",
+            "cue_start_ms": 1210040
+          }
+        ]
+      },
+      "text": "Deputy Molly Solverson is Allison Tolman.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "zealous police Deputy Molly Solverson (Allison Tolman)",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "doyle",
+      "start_ms": 1270680,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You're a good man, Vern Thurman.",
+        "cue_start_ms": 1270680,
+        "near": [
+          {
+            "text": "Well... I'm ready to get painting.",
+            "cue_start_ms": 1264240
+          },
+          {
+            "text": "Soon as you decide.",
+            "cue_start_ms": 1268360
+          },
+          {
+            "text": "My sister was crazy telling me not to marry you.",
+            "cue_start_ms": 1273120
+          },
+          {
+            "text": "Your sister is crazy.",
+            "cue_start_ms": 1278720
+          }
+        ]
+      },
+      "text": "Chief Vern Thurman is Shawn Doyle, and his wife Ida is Julie Ann Emery.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Shawn Doyle as Vern Thurman Julie Ann Emery as Ida Thurman",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "odenkirk",
+      "start_ms": 1916640,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You okay there, Bill?",
+        "cue_start_ms": 1916640,
+        "near": [
+          {
+            "text": "What do you want me to write for cause of death?",
+            "cue_start_ms": 1907320
+          },
+          {
+            "text": "Put \"self-explanatory.\"",
+            "cue_start_ms": 1911160
+          },
+          {
+            "text": "Oh, yeah.",
+            "cue_start_ms": 1918760
+          },
+          {
+            "text": "Threw up a bit ago.",
+            "cue_start_ms": 1920120
+          }
+        ]
+      },
+      "text": "Deputy Bill Oswalt is Bob Odenkirk.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Bob Odenkirk as Bill Oswalt",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hess",
+      "start_ms": 1945560,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "That's Sam Hess.",
+        "cue_start_ms": 1945560,
+        "near": [
+          {
+            "text": "Heck.",
+            "cue_start_ms": 1941800
+          },
+          {
+            "text": "Hess that owns the trucking company?",
+            "cue_start_ms": 1947840
+          },
+          {
+            "text": "Yeah, with the two boys. Both dumb as a dog's foot.",
+            "cue_start_ms": 1949840
+          }
+        ]
+      },
+      "text": "Sam Hess is Kevin O'Grady; his widow Gina is Kate Walsh.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Kate Walsh as Gina Hess Kevin O'Grady as Sam Hess",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "carradine",
+      "start_ms": 2166880,
+      "duration_ms": 6765,
+      "anchor": {
+        "text": "Hey there, Molly. Lou.",
+        "cue_start_ms": 2166880,
+        "near": [
+          {
+            "text": "Knife in the head.",
+            "cue_start_ms": 2159240
+          },
+          {
+            "text": "You didn't hear that from me.",
+            "cue_start_ms": 2162400
+          },
+          {
+            "text": "Coffee? Sure.",
+            "cue_start_ms": 2168920
+          },
+          {
+            "text": "Eggs over medium?",
+            "cue_start_ms": 2170240
+          }
+        ]
+      },
+      "text": "Lou Solverson is Keith Carradine. Lou's references to Sioux Falls set up season two, played by Patrick Wilson as young Lou.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Keith Carradine as Lou Solverson",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "the second season would take place in 1979 and focus on Sioux Falls, South Dakota, as referred to by Lou Solverson and others in the first season",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mickey",
+      "start_ms": 2313400,
+      "duration_ms": 6325,
+      "anchor": {
+        "text": "Mr. Mickey, you have a phone call.",
+        "cue_start_ms": 2313400,
+        "near": [
+          {
+            "text": "She said me, you doofus.",
+            "cue_start_ms": 2317680
+          },
+          {
+            "text": "Can I come? No.",
+            "cue_start_ms": 2320960
+          }
+        ]
+      },
+      "text": "This call is Malvo posing as an attorney, telling Mickey that Moe inherited everything. Mickey is Atticus Mitchell.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Malvo calls Mickey pretending to be an attorney, and claims Moe inherited everything",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Atticus Mitchell as Mickey Hess",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rotten",
+      "start_ms": 2419320,
+      "duration_ms": 6380,
+      "anchor": {
+        "text": "voted Bemidji Businessman of the Year, 1996 and '98.",
+        "cue_start_ms": 2419320,
+        "near": [
+          {
+            "text": "Her husband being a pillar of the community and all.",
+            "cue_start_ms": 2415320
+          },
+          {
+            "text": "I mean, heck,",
+            "cue_start_ms": 2418200
+          },
+          {
+            "text": "Who... who was it?",
+            "cue_start_ms": 2422240
+          },
+          {
+            "text": "I'll tell you there.",
+            "cue_start_ms": 2423600
+          }
+        ]
+      },
+      "text": "The pilot holds a perfect 100% on Rotten Tomatoes. Entertainment Weekly named it the second best TV episode of 2014.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "it currently holds a perfect 100% rating on Rotten Tomatoes",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Dan Snierson of Entertainment Weekly named it the second best television episode of 2014.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pearl",
+      "start_ms": 2921000,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You killed my washing machine. No, I was...",
+        "cue_start_ms": 2921000,
+        "near": [
+          {
+            "text": "You killed it.",
+            "cue_start_ms": 2918720
+          },
+          {
+            "text": "It was the... the tide, you know?",
+            "cue_start_ms": 2923160
+          },
+          {
+            "text": "I was standing up to the... I was...",
+            "cue_start_ms": 2926680
+          }
+        ]
+      },
+      "text": "Pearl Nygaard is Kelly Holden Bashar.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Kelly Holden Bashar as Pearl Nygaard",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hanks",
+      "start_ms": 3830360,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You step out of the car, please, sir?",
+        "cue_start_ms": 3830360,
+        "near": [
+          {
+            "text": "But that don't mean the dragons aren't there.",
+            "cue_start_ms": 3821600
+          },
+          {
+            "text": "Dad, come in, Dad. Over.",
+            "cue_start_ms": 3824400
+          },
+          {
+            "text": "How old's your kid?",
+            "cue_start_ms": 3833400
+          },
+          {
+            "text": "I said, step out of the car.",
+            "cue_start_ms": 3837680
+          }
+        ]
+      },
+      "text": "Officer Gus Grimly is Colin Hanks. The daughter on his radio, Greta, is voiced by Joey King.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "police officer and single father Gus Grimly (Colin Hanks)",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Joey King as Greta Grimly (voice)",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "coens",
+      "start_ms": 3983200,
+      "duration_ms": 6545,
+      "anchor": {
+        "text": "You know, I've been looking for more help in the restaurant.",
+        "cue_start_ms": 3983200,
+        "near": [
+          {
+            "text": "Tuna's for the fish...",
+            "cue_start_ms": 3977760
+          },
+          {
+            "text": "unless you think they'd think that's cannibalism.",
+            "cue_start_ms": 3979760
+          },
+          {
+            "text": "You know, someone to seat customers and answer the phone.",
+            "cue_start_ms": 3986720
+          },
+          {
+            "text": "A hostess?",
+            "cue_start_ms": 3991320
+          }
+        ]
+      },
+      "text": "Joel and Ethan Coen weren't involved at first, but signed on as executive producers after reading Noah Hawley's script.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "Based on Fargo by Joel and Ethan Coen",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "were originally uninvolved but joined as executive producers after being impressed by Hawley's script for the first season",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "emmys",
+      "start_ms": 4042120,
+      "duration_ms": 6380,
+      "anchor": {
+        "text": "Love you too, hon.",
+        "cue_start_ms": 4042120,
+        "near": [
+          {
+            "text": "Sounds good.",
+            "cue_start_ms": 4037800
+          },
+          {
+            "text": "Love you, Dad.",
+            "cue_start_ms": 4039760
+          }
+        ]
+      },
+      "text": "About 2.65 million watched this premiere on FX. It earned seven Emmy nominations, including writing for Noah Hawley.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "was seen by 2.65 million viewers. It received seven Primetime Emmy Award nominations",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Noah Hawley was nominated for Outstanding Writing",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

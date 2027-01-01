@@ -1,0 +1,667 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Last Samurai",
+  "ids": {
+    "imdb": "tt0325710"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8618036
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "hans-zimmer-wrote-the-score-which",
+      "start_ms": 58000,
+      "duration_ms": 6134,
+      "anchor": {
+        "text": "for what seems to have become a forgotten word:",
+        "cue_start_ms": 58000
+      },
+      "text": "Hans Zimmer wrote the score, which earned a Golden Globe nomination for Best Original Score.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Golden Globes: The Last Samurai (awards database)",
+          "url": "https://www.goldenglobes.com/film/last-samurai",
+          "quote": "2004 Nominee Best Original Score - Motion Picture The Last Samurai Hans Zimmer",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Last Samurai",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386983817",
+          "quote": "It was nominated for several awards, including four Academy Awards, three Golden Globe Awards, and two National Board of Review Awards.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "omuras-look-was-designed-to-call",
+      "start_ms": 390000,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "I'd like you to meet Mr. Omura from Japan...",
+        "cue_start_ms": 390000
+      },
+      "text": "Omura's look was designed to call to mind Ōkubo Toshimichi, a leading reformer of the Meiji Restoration.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Last Samurai",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386983817",
+          "quote": "His appearance is designed to evoke the image of Ōkubo Toshimichi, a leading reformer during the Meiji Restoration.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "emperor-meiji-is-played-by-kabuki",
+      "start_ms": 810000,
+      "duration_ms": 8867,
+      "anchor": {
+        "text": "The divine Emperor Meiji bids you welcome.",
+        "cue_start_ms": 810000
+      },
+      "text": "Emperor Meiji is played by kabuki actor Nakamura Shichinosuke II. It was his first film, made the year after he finished high school.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Nakamura Shichinosuke II",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1360158463",
+          "quote": "Nakamura graduated from high school in March 2002 and the following year he played the role of Emperor Meiji in Edward Zwick's movie The Last Samurai. The Last Samurai marks his film debut.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-thousand-miles",
+      "start_ms": 1405756,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "A thousand miles of rail track laid in less than two years.",
+        "cue_start_ms": 1405756,
+        "near": [
+          {
+            "text": "lt's astonishing.",
+            "cue_start_ms": 1409844
+          },
+          {
+            "text": "And Omura owns all of it?",
+            "cue_start_ms": 1411679
+          },
+          {
+            "text": "As soon as he can get rid of the Samurai, he will, yes.",
+            "cue_start_ms": 1413931
+          }
+        ]
+      },
+      "text": "Real Meiji rail was far shorter. Japan's first line ran just 23.8 km from Shinbashi to Yokohama; Kobe–Osaka followed in 1874 and Osaka–Kyoto only in 1877.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Nippon.com: Express Train to Industrialization: Japan's First Railway Line (2022)",
+          "url": "https://nippon.com/en/japan-topics/b06911",
+          "quote": "After the ceremony, he boarded the train, which traveled 23.8 kilometers from Shinbashi to Yokohama before returning.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Nippon.com: Express Train to Industrialization: Japan's First Railway Line (2022)",
+          "url": "https://nippon.com/en/japan-topics/b06911",
+          "quote": "In 1874, a new line connected Kobe to Osaka, and a route between Osaka and Kyoto opened in 1877.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "katsumotos-village-was-built-in-the",
+      "start_ms": 1977447,
+      "duration_ms": 12667,
+      "anchor": {
+        "text": "We are deep in the mountains and winter is coming. You cannot escape.",
+        "cue_start_ms": 1977447
+      },
+      "text": "Katsumoto's village was built on hillsides of Taranaki's Uruti Valley, reshaped slightly to look like rural Japan in the 1860s.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Tourism New Zealand (newzealand.com): The Last Samurai Filming Locations",
+          "url": "https://www.newzealand.com/nz/feature/the-last-samurai-filming-locations/",
+          "quote": "Much of the filming centered on the hillsides of the Uruti Valley, which was remodelled slightly to imitate Japanese rural life in the 1860s.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "American Cinematographer: Envisioning an Empire (John Toll interview, Jan 2004)",
+          "url": "https://theasc.com/magazine/jan04/cover/index.html",
+          "quote": "Lilly had found a great location for the samurai village in New Zealand's Taranaki region, on the west side of the North Island, and we also saw various locations for the battles there.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-3000-costumes",
+      "start_ms": 2470314,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "You don't know what l'm saying, do you?",
+        "cue_start_ms": 2470314,
+        "near": [
+          {
+            "text": "Go. You, go.",
+            "cue_start_ms": 2458053
+          },
+          {
+            "text": "What's your name?",
+            "cue_start_ms": 2462182
+          },
+          {
+            "text": "You got a name, don't you?",
+            "cue_start_ms": 2464392
+          },
+          {
+            "text": "l know why you don't talk.",
+            "cue_start_ms": 2474068
+          }
+        ]
+      },
+      "text": "Ngila Dickson's department dressed about 3,000 actors and extras, from Civil War soldiers and two Japanese armies to the Imperial Court, with six months to make it all.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "California Apparel News: Fashioning Film's Look (Feb 27, 2004)",
+          "url": "https://www.apparelnews.net/news/2004/feb/27/fashioning-films-look/",
+          "quote": "We dressed about 3,000 actors and extras. The costume for every member of the cast was documented in sketches, including American Civil War soldiers, two Japanese armies, samurai soldiers, the Imperial Court of Japan, Tokyo street people and village sequences. We had six months to create the costumes and detail them.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "California Apparel News: Fashioning Film's Look (Feb 27, 2004)",
+          "url": "https://www.apparelnews.net/news/2004/feb/27/fashioning-films-look/",
+          "quote": "Born in Dunedin, New Zealand, Ngila Dickson began her career with “The Rainbow Warrior Conspiracy” in 1989 and was immediately drawn to fantasy costume design.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-cruise-no-sword",
+      "start_ms": 2784060,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "They may be children, but they are strong.",
+        "cue_start_ms": 2784060,
+        "near": [
+          {
+            "text": "Nicely done.",
+            "cue_start_ms": 2779431
+          },
+          {
+            "text": "You try.",
+            "cue_start_ms": 2786687
+          }
+        ]
+      },
+      "text": "According to Zwick, Cruise had never held a sword before he signed on. His training was about looking right with a blade and about not getting hurt in his fight scenes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Harvard Gazette: Zwick '74 premieres 'Samurai' in Cambridge (2003)",
+          "url": "https://news.harvard.edu/gazette/story/2003/11/zwick-74-premieres-samurai-in-cambridge/",
+          "quote": "And Cruise, whose character learns samurai-style combat in the film, had never held a sword prior to signing on to “The Last Samurai.” He trained for a year and a half, said Zwick, learning not only to look good wielding a sword but also to avoid injury in the several fight scenes he’s in.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "algrens-numbers-hold-up-custers-own",
+      "start_ms": 3106000,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Two hundred and eleven.",
+        "cue_start_ms": 3106000
+      },
+      "text": "Algren's numbers hold up. Custer led 210 men of the Seventh Cavalry to their deaths, against a camp with about 2,000 warriors.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Encyclopedia of the Great Plains: Little Bighorn, Battle of the",
+          "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.025.html",
+          "quote": "On Sunday, June 25, 1876, Lt. Col. George Armstrong Custer led 210 men of the U.S. Seventh Cavalry to their deaths at the Battle of the Little Bighorn.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Encyclopedia of the Great Plains: Little Bighorn, Battle of the",
+          "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.025.html",
+          "quote": "Instead he found a camp of 5,000 to 8,000 Indians, with about 2,000 of them warriors.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-journals-1854",
+      "start_ms": 3628959,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "What does it mean to be Samurai?",
+        "cue_start_ms": 3628959,
+        "near": [
+          {
+            "text": "Winter, 1877.",
+            "cue_start_ms": 3625997
+          },
+          {
+            "text": "To devote yourself utterly to a set of moral principles...",
+            "cue_start_ms": 3631767
+          },
+          {
+            "text": "... to seek a stillness of your mind...",
+            "cue_start_ms": 3635958
+          },
+          {
+            "text": "... and to master the way of the sword.",
+            "cue_start_ms": 3639478
+          }
+        ]
+      },
+      "text": "Zwick gave his hero a journal because it was an 'epistolary age': he says sixty percent of West Point's class of 1854 published journals of what they had done.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Harvard Crimson: Constructing Ed Zwick (2003)",
+          "url": "https://www.thecrimson.com/article/2003/11/14/constructing-ed-zwick-the-screening-room/",
+          "quote": "But in the case of The Last Samurai and in others like Glory, it was an epistolary age,” Zwick says. “People did write their thoughts; they kept journals. Sixty percent of the West Point class of 1854 published journals, nonfiction accounts of what they had done.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-ninja-invented",
+      "start_ms": 4324750,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Who sent those men to kill you?",
+        "cue_start_ms": 4324750,
+        "near": [
+          {
+            "text": "The perfect blossom is a rare thing.",
+            "cue_start_ms": 4315449
+          },
+          {
+            "text": "You could spend your life looking for one, and it would not be a wasted life.",
+            "cue_start_ms": 4318911
+          },
+          {
+            "text": "l'm writing a poem about a dream l had.",
+            "cue_start_ms": 4326919
+          },
+          {
+            "text": "The tiger's eyes are like my own",
+            "cue_start_ms": 4330504
+          }
+        ]
+      },
+      "text": "The ninja raid is pure drama. Zwick admitted the assassins serve the story only, as a way to bond Algren and Katsumoto, the two former enemies.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Harvard Gazette: Zwick '74 premieres 'Samurai' in Cambridge (2003)",
+          "url": "https://news.harvard.edu/gazette/story/2003/11/zwick-74-premieres-samurai-in-cambridge/",
+          "quote": "Zwick admitted that history sometimes took a backseat to drama, however. The ninja-like assassins that descend upon Algren and Katsumoto at one point serve the story exclusively, helping to forge a bond between the two former adversaries.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-gatling-boshin",
+      "start_ms": 4776637,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "lncluding this particular item. Two hundred rounds a minute.",
+        "cue_start_ms": 4776637,
+        "near": [
+          {
+            "text": "As soon as the Emperor signs the trade agreement...",
+            "cue_start_ms": 4771423
+          },
+          {
+            "text": "... he gets the whole package.",
+            "cue_start_ms": 4774384
+          },
+          {
+            "text": "And the new cartridges cut down on jamming.",
+            "cue_start_ms": 4780599
+          },
+          {
+            "text": "l need a bath.",
+            "cue_start_ms": 4783976
+          }
+        ]
+      },
+      "text": "Gatling guns weren't new to Japan. In 1868 the Nagaoka domain bought two, when only one other existed in the country, and they cost imperial troops heavily.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Battle of Hokuetsu",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370443124",
+          "quote": "With the assistance of two Prussian businessmen (the brothers Edward and Henry Schnell) as military advisors, he purchased two Gatling guns (only one other existed in Japan at the time), 2,000 French rifles, and various other armaments.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Battle of Hokuetsu",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1370443124",
+          "quote": "In the ensuing campaign, Imperial troops suffered heavy losses on land, especially due to the action of Nagaoka's Gatling guns. In the meantime, a small commando team reached Nagaoka Castle by sea, and set it on fire. The castle fell on July 8, 1868.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "the-topknot-had-real-political-weight",
+      "start_ms": 5093000,
+      "duration_ms": 11134,
+      "anchor": {
+        "text": "Cut off his top knot.",
+        "cue_start_ms": 5093000
+      },
+      "text": "The topknot had real political weight. The 1871 Danpatsurei (Cropped Hair Edict) allowed and encouraged samurai to cut theirs and wear their hair in the Western style.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Haitō Edict",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1292018559",
+          "quote": "In 1871, the government issued the Danpatsurei Edict, allowing samurai to cut their top-knots and wear their hair in the Western manner. However, this was not required, simply allowed and encouraged.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Haijō Edict",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1288888125",
+          "quote": "This edict was done in conjunction with the Haitō Edict (Sword Abolishment Edict) of 1876, which aimed to abolish the ownership of swords in Japan and the Danpatsurei (Cropped Hair Edict) of 1871, which concerned the relaxing of traditional samurai hairstyles.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-street-silk",
+      "start_ms": 5404853,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What is it about your own people that you hate so much?",
+        "cue_start_ms": 5404853,
+        "near": [
+          {
+            "text": "... even without you.",
+            "cue_start_ms": 5388589
+          },
+          {
+            "text": "Especially without you.",
+            "cue_start_ms": 5394677
+          },
+          {
+            "text": "Just tell me one thing.",
+            "cue_start_ms": 5401975
+          }
+        ]
+      },
+      "text": "The Tokyo street was built on the Warners backlot's New York Street. A diffusion 'silk' nearly 500 feet long could be pulled over it in 15 to 20 minutes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Envisioning an Empire, page 2 (John Toll interview, Jan 2004)",
+          "url": "https://theasc.com/magazine/jan04/cover/page2.html",
+          "quote": "The final design was nearly 500 feet long. Al and Kent designed the silk to be pulled out and back very quickly, and with a little practice their crew was getting it out in 15 to 20 minutes.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "American Cinematographer: Envisioning an Empire, page 2 (John Toll interview, Jan 2004)",
+          "url": "https://theasc.com/magazine/jan04/cover/page2.html",
+          "quote": "In L.A., Lilly built a Tokyo street set on Warners' New York Street.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-meiji-photographs",
+      "start_ms": 5744050,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "This is Mr. Simon Graham. He'd like very much to take your photograph.",
+        "cue_start_ms": 5744050,
+        "near": [
+          {
+            "text": "How's your poem coming?",
+            "cue_start_ms": 5736334
+          },
+          {
+            "text": "The end is proving difficult.",
+            "cue_start_ms": 5741005
+          },
+          {
+            "text": "l thought you returned to America.",
+            "cue_start_ms": 5749514
+          },
+          {
+            "text": "l decided to stay. See if l could convince you to escape.",
+            "cue_start_ms": 5751848
+          }
+        ]
+      },
+      "text": "Zwick says the camera reached Japan about five years before the story, and everything was photographed. Those pictures let the crew recreate streets, costumes and armor.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "BBC Films: Ed Zwick, The Last Samurai, interviewed by Alana Lee (2003)",
+          "url": "http://www.bbc.co.uk/films/2003/12/15/ed_zwick_the_last_samurai_interview.shtml",
+          "quote": "The camera had been introduced into Japan about five years before this film is set and they went crazy for it. Everything was photographed: the streets, the costumes, the armour, every bit of it.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "katsumotos-numbers-are-the-legend-not",
+      "start_ms": 6321000,
+      "duration_ms": 11334,
+      "anchor": {
+        "text": "Three hundred brave Greeks held off a Persian army of a million men.",
+        "cue_start_ms": 6321000
+      },
+      "text": "Katsumoto's numbers are the legend, not the history. The Greek force at the pass numbered more than 7,000, and modern estimates put the Persian army at 120,000 to 300,000.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Battle of Thermopylae",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389029031",
+          "quote": "The Spartan force was reinforced en route to Thermopylae by contingents from various cities and numbered more than 7,000 by the time it arrived at the pass.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Battle of Thermopylae",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389029031",
+          "quote": "Modern scholarly estimates are generally in the range 120,000 to 300,000.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Battle of Thermopylae",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389029031",
+          "quote": "During two full days of battle, the Greeks blocked the only road by which the massive Persian army could traverse the narrow pass.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-five-week-battle",
+      "start_ms": 6904150,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Are we ready?",
+        "cue_start_ms": 6904150,
+        "near": [
+          {
+            "text": "Well they won't surrender.",
+            "cue_start_ms": 6895766
+          },
+          {
+            "text": "Get into your positions!",
+            "cue_start_ms": 6908988
+          }
+        ]
+      },
+      "text": "The final battle took five weeks to film, using every hour of daylight. A 30-by-40-foot diffusion frame hung from a crane arm helped keep the light matching.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Envisioning an Empire, page 2 (John Toll interview, Jan 2004)",
+          "url": "https://theasc.com/magazine/jan04/cover/page2.html",
+          "quote": "It took five weeks to shoot the final battle, and we shot through all of our daylight hours to make that schedule.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "American Cinematographer: Envisioning an Empire, page 2 (John Toll interview, Jan 2004)",
+          "url": "https://theasc.com/magazine/jan04/cover/page2.html",
+          "quote": "By the time we filmed the battles, the UFO had arrived, and we used it to hang an overhead 30-by-40-foot frame covered in Silent Light Grid that Mick and Dave had built.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-kendo-extras",
+      "start_ms": 7261488,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "What happened to the warriors at Thermopylae?",
+        "cue_start_ms": 7261488,
+        "near": [
+          {
+            "text": "The attack has been stopped. - Send in the rest of the regiment.",
+            "cue_start_ms": 7253189
+          },
+          {
+            "text": "Dead to the last man.",
+            "cue_start_ms": 7264157
+          }
+        ]
+      },
+      "text": "Zwick found 600 to 700 extras by scouring kendo clubs, police forces and other martial arts groups. They still spent long hours drilling so no one got hurt.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Harvard Gazette: Zwick '74 premieres 'Samurai' in Cambridge (2003)",
+          "url": "https://news.harvard.edu/gazette/story/2003/11/zwick-74-premieres-samurai-in-cambridge/",
+          "quote": "He recruited between 600 and 700 extras by scouring kendo clubs, police forces, and other likely sources of martial arts experts. Still, he said, they logged long, repetitive hours with a fight director and choreographer.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-melted-statues",
+      "start_ms": 7567319,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "They'll bring two more regiments up here soon.",
+        "cue_start_ms": 7567319,
+        "near": [
+          {
+            "text": "We won't be able to stop them again.",
+            "cue_start_ms": 7571407
+          },
+          {
+            "text": "You do not have to die here.",
+            "cue_start_ms": 7574451
+          },
+          {
+            "text": "l should have died so many times before.",
+            "cue_start_ms": 7579582
+          }
+        ]
+      },
+      "text": "In the last stand, Saigō's men had rifles and artillery but almost no ammunition. They melted down metal statues to make bullets.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Battle of Shiroyama",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1372934772",
+          "quote": "Saigō defended his position with limited support from Snider-Enfield breechloaders and artillery, but had a critical lack of ammunition for both. He had to resort to melting down metal statues to produce bullets and tending to injuries with a carpenter's saw.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ls-saigo-pardoned",
+      "start_ms": 8331670,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "This is Katsumoto's sword.",
+        "cue_start_ms": 8331670,
+        "near": [
+          {
+            "text": "He would have wanted you to have it...",
+            "cue_start_ms": 8335839
+          },
+          {
+            "text": "... that the strength of the Samurai be with you always.",
+            "cue_start_ms": 8339718
+          },
+          {
+            "text": "Enlightened One, we all weep for Katsumoto, but--",
+            "cue_start_ms": 8343680
+          }
+        ]
+      },
+      "text": "History forgave the rebel too. Just 12 years after his failed uprising, the Meiji government pardoned Saigō, restoring his reputation.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Nippon.com: The Life of Japan's \"Last Samurai\" Saigō Takamori (2018)",
+          "url": "https://www.nippon.com/en/views/b07204/",
+          "quote": "Just 12 years after his failed rebellion, he was pardoned by the Meiji government, and in 1898 a famous statue of Saigō and his dog was erected in Tokyo’s Ueno Park.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Nippon.com: The Life of Japan's \"Last Samurai\" Saigō Takamori (2018)",
+          "url": "https://www.nippon.com/en/views/b07204/",
+          "quote": "Although he died a renegade, a government pardon rehabilitated his reputation.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

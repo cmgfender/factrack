@@ -1,0 +1,311 @@
+{
+  "format": "factrack/0.2",
+  "title": "There Will Be Blood",
+  "ids": {
+    "imdb": "tt0469494"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9480000,
+    "release": "There.Will.Be.Blood.2007.1080p.BluRay.x264-[YTS.AM]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "wordless-opening",
+      "start_ms": 40000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "There she is. There she is.",
+        "cue_start_ms": 331357,
+        "near": []
+      },
+      "text": "Daniel Day-Lewis carries the opening of the film almost without a word: a near-silent stretch of about 20 minutes before Plainview makes his first speech.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The List",
+          "url": "https://list.co.uk/news/there-will-be-blood-daniel-day-lewis-interview-36321",
+          "quote": "In a near-wordless 20-minute opening sequence",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "voice-first",
+      "start_ms": 873132,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ladies and gentlemen,",
+        "cue_start_ms": 873132,
+        "near": [
+          {
+            "text": "I've traveled over half our state to be here tonight.",
+            "cue_start_ms": 875267
+          }
+        ]
+      },
+      "text": "Day-Lewis built Plainview from the voice out. Anderson sent him recordings spanning the late 19th century to 1927.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: There Will Be Blood",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391282592",
+          "quote": "To build his character, Day-Lewis started with the voice.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: There Will Be Blood",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391282592",
+          "quote": "Anderson sent him recordings from the late 19th century to 1927",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oneill-recast",
+      "start_ms": 1735293,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My name is Eli.",
+        "cue_start_ms": 1735293,
+        "near": [
+          {
+            "text": "Yes, you're Eli Sunday.",
+            "cue_start_ms": 1738263
+          }
+        ]
+      },
+      "text": "Dano wasn't the first Eli. Two weeks into the shoot, Anderson replaced Kel O'Neill with him, and those two weeks of scenes were shot again.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: There Will Be Blood",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391282592",
+          "quote": "Two weeks in, Anderson replaced the actor playing Eli Sunday (Kel O'Neill) with Paul Dano",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: There Will Be Blood",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391282592",
+          "quote": "The previous two weeks of scenes with Sunday and Plainview had to be re-shot with Dano instead of O'Neill.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "doheny-1892",
+      "start_ms": 2709466,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Just follow the new road right to the church.",
+        "cue_start_ms": 2709466,
+        "near": [
+          {
+            "text": "The new road will lead you there.",
+            "cue_start_ms": 2711435
+          }
+        ]
+      },
+      "text": "Doheny struck it big in 1892, drilling the first successful well in the Los Angeles City Oil Field.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Edward L. Doheny",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389939315",
+          "quote": "in 1892, drilled the first successful oil well in the Los Angeles City Oil Field",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "giant-gusher",
+      "start_ms": 3644701,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Gas, gas, gas!",
+        "cue_start_ms": 3644701,
+        "near": []
+      },
+      "text": "The gusher was inspired by one of Anderson's favourite films, Giant, where a much gentler spout of oil bursts out of the ground.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Far Out",
+          "url": "https://faroutmagazine.co.uk/oil-explosion-scene-there-will-be-blood-story/",
+          "quote": "comes from one of his favourite films, the old epic western Giant",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Far Out",
+          "url": "https://faroutmagazine.co.uk/oil-explosion-scene-there-will-be-blood-story/",
+          "quote": "where a similar, albeit far less ferocious spring of oil comes bursting out of the ground",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fond-du-lac",
+      "start_ms": 4648804,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm Henry Plainview. I'm from Fond du Lac.",
+        "cue_start_ms": 4648804,
+        "near": [
+          {
+            "text": "What can I do for you?",
+            "cue_start_ms": 4643899
+          }
+        ]
+      },
+      "text": "Henry says he's from Fond du Lac, Wisconsin. That's the real birthplace of Edward Doheny, the oilman behind the novel.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Edward L. Doheny",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389939315",
+          "quote": "Doheny was born in 1856 in Fond du Lac, Wisconsin",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "silver-bear",
+      "start_ms": 5469924,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "H.M. Tilford. Pleasure.",
+        "cue_start_ms": 5469924,
+        "near": [
+          {
+            "text": "This is my brother, Henry Plainview from Fond du Lac.",
+            "cue_start_ms": 5467522
+          },
+          {
+            "text": "Henry Plainview. J.J. Carter.",
+            "cue_start_ms": 5471693
+          }
+        ]
+      },
+      "text": "Greenwood's score won the Silver Bear for music at the 2008 Berlin International Film Festival.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: There Will Be Blood",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391282592",
+          "quote": "Greenwood's score was awarded the Silver Bear for Outstanding Artistic Contribution (music) at the 58th Berlin International Film Festival in 2008.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "doheny-bribe",
+      "start_ms": 6652205,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Be baptized.",
+        "cue_start_ms": 6652205,
+        "near": [
+          {
+            "text": "I'll pay you $5,000.",
+            "cue_start_ms": 6649202
+          },
+          {
+            "text": "Be forgiven for the sin that you've done.",
+            "cue_start_ms": 6655042
+          }
+        ]
+      },
+      "text": "Doheny himself was caught up in the Teapot Dome scandal, accused of offering a $100,000 bribe to Interior Secretary Albert Fall.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Edward L. Doheny",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389939315",
+          "quote": "In the 1920s, Doheny was implicated in the Teapot Dome scandal and accused of offering a $100,000 bribe to United States Secretary of the Interior Albert Fall.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "opening-weekend",
+      "start_ms": 7440426,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I told you what I was going to do.",
+        "cue_start_ms": 7440426,
+        "near": []
+      },
+      "text": "It opened in just New York and Los Angeles, taking $190,739 in its first weekend.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: There Will Be Blood",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391282592",
+          "quote": "in New York City and Los Angeles where it grossed US$190,739 on its opening weekend",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "drainage-word",
+      "start_ms": 8660612,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's called drainage, Eli.",
+        "cue_start_ms": 8660612,
+        "near": [
+          {
+            "text": "- No, they haven't. - Yes, it's...",
+            "cue_start_ms": 8656975
+          },
+          {
+            "text": "See, I own everything around it, so, of course, I get what's underneath it.",
+            "cue_start_ms": 8662080
+          }
+        ]
+      },
+      "text": "Anderson loved finding the word milkshake in dry official testimony explaining how oil drainage works.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: There Will Be Blood",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391282592",
+          "quote": "to see that word [milkshake] among all this official testimony and terminology",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: There Will Be Blood",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391282592",
+          "quote": "to explain the complicated process of oil drainage",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

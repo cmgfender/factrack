@@ -1,0 +1,455 @@
+{
+  "format": "factrack/0.2",
+  "title": "Oppenheimer",
+  "ids": {
+    "imdb": "tt15398776"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10404279,
+    "release": "Oppenheimer.2023.1080p.BluRay.x264.AAC5.1-[YTS.MX].eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "poisoned-apple",
+      "start_ms": 253253,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "It's Niels Bohr.",
+        "cue_start_ms": 253253,
+        "near": [
+          {
+            "text": "Start again.",
+            "cue_start_ms": 247956
+          },
+          {
+            "text": "I need to go to the lecture, sir.",
+            "cue_start_ms": 249333
+          },
+          {
+            "text": "Damn, completely forgot.",
+            "cue_start_ms": 258050
+          },
+          {
+            "text": "All right. Let's go.",
+            "cue_start_ms": 259676
+          }
+        ]
+      },
+      "text": "The poisoned apple comes from Oppenheimer's own accounts and may not have happened. And there's no evidence Bohr was ever near it.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "The scene where Oppenheimer poisons his tutor's apple at university is based on accounts that Oppenheimer gave of the incident, but it is unclear whether it occurred in real life.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "There is no evidence that Niels Bohr nearly ate the apple or had any involvement in the incident.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chevalier",
+      "start_ms": 1246997,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Robert. I want you to meet Chevalier.",
+        "cue_start_ms": 1246997,
+        "near": [
+          {
+            "text": "Let's go. Come.",
+            "cue_start_ms": 1241533
+          },
+          {
+            "text": "Right over there, right over there.",
+            "cue_start_ms": 1243535
+          },
+          {
+            "text": "Dr. Haakon Chevalier, Dr. Robert Oppenheimer.",
+            "cue_start_ms": 1250042
+          },
+          {
+            "text": "-Pleasure. -Pleasure.",
+            "cue_start_ms": 1253670
+          }
+        ]
+      },
+      "text": "The real Haakon Chevalier was a writer and translator who taught French literature at Berkeley. In 1945 he worked as a translator at the Nuremberg Trials.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Haakon Chevalier",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387279301",
+          "quote": "was an American writer, translator, and professor of French literature at the University of California, Berkeley perhaps best known for his friendship with physicist J. Robert Oppenheimer",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Haakon Chevalier",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387279301",
+          "quote": "In 1945, Chevalier served as a translator for the Nuremberg Trials.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blunt-cast",
+      "start_ms": 2136887,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "we can get married before she starts showing.",
+        "cue_start_ms": 2136887,
+        "near": [
+          {
+            "text": "We talked, um,",
+            "cue_start_ms": 2133425
+          },
+          {
+            "text": "they're getting a divorce, so...",
+            "cue_start_ms": 2134927
+          },
+          {
+            "text": "How civilized.",
+            "cue_start_ms": 2140516
+          },
+          {
+            "text": "You idiot.",
+            "cue_start_ms": 2143977
+          }
+        ]
+      },
+      "text": "Emily Blunt met Nolan in Los Angeles and jumped at Kitty. She says she'd have said yes if he'd asked her to play a janitor.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "Blunt met Nolan in Los Angeles and, when she was offered the role of Katherine \"Kitty\" Oppenheimer, she enthusiastically accepted; she also contacted Murphy to get an expectation of what working with Nolan would be like.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "The Hollywood Reporter: Making of Oppenheimer: Christopher Nolan, Cillian Murphy Talk Film (2024)",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/making-of-oppenheimer-christopher-nolan-cillian-murphy-1235783146/",
+          "quote": "\"I would have said yes if he wanted me to play a janitor,\" she says.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ghost-ranch-town",
+      "start_ms": 2994077,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "You know, it really would be quicker to take a plane.",
+        "cue_start_ms": 2994077,
+        "near": [
+          {
+            "text": "Is he that important?",
+            "cue_start_ms": 2988363
+          },
+          {
+            "text": "How many people do you know who proved Einstein wrong?",
+            "cue_start_ms": 2989823
+          },
+          {
+            "text": "No, plane's too risky.",
+            "cue_start_ms": 2996246
+          },
+          {
+            "text": "Country needs us.",
+            "cue_start_ms": 2997873
+          }
+        ]
+      },
+      "text": "Real Los Alamos has changed too much (its Main Street has a Starbucks), so a 1940s town was built on a mesa at Ghost Ranch and used for just six shooting days.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "the town's equivalent of a Main Street has a Starbucks. Instead, the production team constructed a version of 1940s-era Los Alamos on top of a similar plateau at Ghost Ranch.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "It took three months to build the set, which was used for only six shooting days.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "still-in-love",
+      "start_ms": 4515516,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Because she had indicated a great desire",
+        "cue_start_ms": 4515516,
+        "near": [
+          {
+            "text": "Because you're a Communist.",
+            "cue_start_ms": 4509259
+          },
+          {
+            "text": "Why did you have to see her?",
+            "cue_start_ms": 4513430
+          },
+          {
+            "text": "to see me before we left.",
+            "cue_start_ms": 4518435
+          },
+          {
+            "text": "At that time, I couldn't,",
+            "cue_start_ms": 4520229
+          }
+        ]
+      },
+      "text": "Asked at the real hearing why he went to see Tatlock in 1943, Oppenheimer answered: 'Because she was still in love with me.'",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "such as his decision to spend a night with his communist ex-fiancée, Tatlock, in the summer of 1943, while he was working at Los Alamos, six months before she died by suicide in 1944. Why did he have to see her? The committee asked. \"Because she was still in love with me,\" Oppenheimer responded.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tatlock-death",
+      "start_ms": 5258217,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "but there was chloral hydrate in her blood.",
+        "cue_start_ms": 5258217,
+        "near": [
+          {
+            "text": "Left a note, not signed.",
+            "cue_start_ms": 5254087
+          },
+          {
+            "text": "She took barbiturates,",
+            "cue_start_ms": 5256965
+          },
+          {
+            "text": "There was a note.",
+            "cue_start_ms": 5263430
+          },
+          {
+            "text": "Jean Tatlock?",
+            "cue_start_ms": 5264723
+          }
+        ]
+      },
+      "text": "Jean Tatlock died on January 4, 1944. She had suffered from clinical depression.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Jean Tatlock",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387844289",
+          "quote": "Tatlock experienced clinical depression, and died by suicide on January 4, 1944.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Jean Tatlock",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387844289",
+          "quote": "Jean Frances Tatlock (February 21, 1914 – January 4, 1944)",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "betting-pool",
+      "start_ms": 6479897,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Oppie's taken a very modest three kilotons.",
+        "cue_start_ms": 6479897,
+        "near": [
+          {
+            "text": "-Teller's in with 45. -20.",
+            "cue_start_ms": 6483150
+          },
+          {
+            "text": "Twenty thousand tons of TNT,",
+            "cue_start_ms": 6485485
+          },
+          {
+            "text": "and does anyone want the side action",
+            "cue_start_ms": 6487863
+          }
+        ]
+      },
+      "text": "In the real betting pool Oppenheimer picked just 0.3 kilotons. Teller guessed highest at 45; Rabi, last to arrive, took 18 and won.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Trinity (nuclear test)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388770820",
+          "quote": "Ramsey chose zero (a complete dud), Robert Oppenheimer chose 0.3 kilotons of TNT (1.3 TJ), Kistiakowsky 1.4 kilotons of TNT (5.9 TJ), and Bethe chose 8 kilotons of TNT (33 TJ). Rabi, the last to arrive, took the only remaining choice – 18 kilotons of TNT (75 TJ), which turned out to be the winner.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Trinity (nuclear test)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388770820",
+          "quote": "Teller was the most optimistic, predicting 45 kilotons of TNT (190 TJ).",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crybaby-letter",
+      "start_ms": 7952995,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Don't let that crybaby back in here.",
+        "cue_start_ms": 7952995,
+        "near": [
+          {
+            "text": "I did.",
+            "cue_start_ms": 7927261
+          },
+          {
+            "text": "Hiroshima isn't about you.",
+            "cue_start_ms": 7930681
+          },
+          {
+            "text": "Robert saw that hand-wringing got him nowhere.",
+            "cue_start_ms": 7960878
+          },
+          {
+            "text": "By the time I'd met him, he'd fully embraced",
+            "cue_start_ms": 7964006
+          }
+        ]
+      },
+      "text": "Oppenheimer did tell Truman he felt he had blood on his hands. But Truman's 'crybaby' jab came a year later, in a letter to Dean Acheson.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "Truman did call Oppenheimer a \"crybaby\" but in a letter to Dean Acheson one year later, not immediately after meeting Oppenheimer.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "In October 1945, he told President Harry S. Truman (played by Gary Oldman in Nolan's film), \"Mr. President, I feel I have blood on my hands.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "genocide-report",
+      "start_ms": 8918210,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "unalterably opposed to the H-bomb?",
+        "cue_start_ms": 8918210,
+        "near": [
+          {
+            "text": "Well, I fully intend to.",
+            "cue_start_ms": 8913914
+          },
+          {
+            "text": "Would you say that Dr. Oppenheimer was",
+            "cue_start_ms": 8915541
+          },
+          {
+            "text": "No, he-he thought that a fusion program",
+            "cue_start_ms": 8920295
+          },
+          {
+            "text": "would come at the expense of our awfully good fission program.",
+            "cue_start_ms": 8923257
+          }
+        ]
+      },
+      "text": "In 1949 Oppenheimer's advisory committee did warn against the hydrogen bomb. He wrote that a super bomb might become a weapon of genocide and should never be produced.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "In 1949, as the head of an advisory committee for the newly formed Atomic Energy Commission (AEC), he delivered a report warning against developing a hydrogen bomb",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "\"A super bomb might become a weapon of genocide,\" Oppenheimer wrote. \"A super bomb should never be produced.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "death-toll",
+      "start_ms": 9863071,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "110,000 at both.",
+        "cue_start_ms": 9863071,
+        "near": [
+          {
+            "text": "Oh. Well, how many were killed or injured?",
+            "cue_start_ms": 9858025
+          },
+          {
+            "text": "-70,000. -70,000",
+            "cue_start_ms": 9860110
+          },
+          {
+            "text": "at both Hiroshima and...",
+            "cue_start_ms": 9861904
+          },
+          {
+            "text": "On the day of each bombing?",
+            "cue_start_ms": 9864531
+          }
+        ]
+      },
+      "text": "Death estimates for the two bombings vary widely: from around 110,000 at the time to closer to 210,000 in later estimates.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "Estimates of deaths from the two bombings vary widely, from a contemporary figure of around 110,000 to a later estimate of closer to 210,000.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

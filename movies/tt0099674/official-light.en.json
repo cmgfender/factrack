@@ -1,0 +1,345 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Godfather Part III",
+  "ids": {
+    "imdb": "tt0099674"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10200000,
+    "edition": "final director's cut",
+    "release": "The.Godfather.Part.III.1990.1080p.BluRay.x264-[YTS.MX]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "money",
+      "start_ms": 113906,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It is now better than several years since I moved to New York",
+        "cue_start_ms": 113906,
+        "near": [
+          {
+            "text": "HAVE A GOOD TIME.",
+            "cue_start_ms": 11000
+          },
+          {
+            "text": "and I haven't seen you as much as I would like to.",
+            "cue_start_ms": 119119
+          }
+        ]
+      },
+      "text": "Coppola only came back because he needed the money. After flops like One from the Heart and The Cotton Club, he said, he had almost lost everything.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Irish Times / New York Times (Dave Itzkoff, 2020)",
+          "url": "https://www.irishtimes.com/culture/film/a-film-he-couldn-t-refuse-francis-ford-coppola-s-new-version-of-godfather-part-iii-1.4429904",
+          "quote": "Frankly, I needed the money, and I was coming out of a real financial doldrum where I had almost lost everything.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lear",
+      "start_ms": 1620494,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. Corleone, all bastards are liars. Shakespeare wrote poems about it.",
+        "cue_start_ms": 1620494,
+        "near": [
+          {
+            "text": "Say it to his face, one time!",
+            "cue_start_ms": 1616323
+          },
+          {
+            "text": "What am I going to do with this guy?",
+            "cue_start_ms": 1625749
+          }
+        ]
+      },
+      "text": "Vincent invokes Shakespeare, and fittingly so: Coppola drew on King Lear for this film, his epilogue to the first two.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • The Godfather Part III",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392537879",
+          "quote": "Coppola intended Part III to be an epilogue to the first two films, and was also inspired by William Shakespeare's King Lear.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "caprarola",
+      "start_ms": 2431137,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "769 million...",
+        "cue_start_ms": 2431137,
+        "near": [
+          {
+            "text": "If only prayer could pay off our 700 million dollar deficit.",
+            "cue_start_ms": 2424214
+          },
+          {
+            "text": "The Church owns 25 percent of a large corporation. Immobiliare.",
+            "cue_start_ms": 2439229
+          }
+        ]
+      },
+      "text": "The archbishop's office is the Room of the World Map in the Villa Farnese at Caprarola, with frescoes of the known world as of 1574.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "The Worldwide Guide to Movie Locations",
+          "url": "https://www.movie-locations.com/movies/g/Godfather-3.php",
+          "quote": "The archbishop’s office is in the pentagonal Villa Farnese, at Caprarola",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Worldwide Guide to Movie Locations",
+          "url": "https://www.movie-locations.com/movies/g/Godfather-3.php",
+          "quote": "displaying frescoes of the whole known world as it was in 1574",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "genco",
+      "start_ms": 3219967,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Genco Olive Oil. That's where our grandfather started as a delivery boy.",
+        "cue_start_ms": 3219967,
+        "near": [
+          {
+            "text": "-Recognize it? -Yeah.",
+            "cue_start_ms": 3216130
+          },
+          {
+            "text": "Three years later he owned it.",
+            "cue_start_ms": 3225973
+          }
+        ]
+      },
+      "text": "Genco is a callback. In the first film, the Genco Olive Oil company was the Mietz Building at 128 Mott Street, and this film shot there too.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "The Worldwide Guide to Movie Locations",
+          "url": "https://www.movie-locations.com/movies/g/Godfather-3.php",
+          "quote": "more filming took place at the Mietz Building, 128 Mott Street, which served as the ‘Genco Olive Oil company’ in Part 1",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "feast",
+      "start_ms": 4607853,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You in the press and the police use words like \"Mafia\", \"Cosa Nostra\".",
+        "cue_start_ms": 4607853,
+        "near": [
+          {
+            "text": "Hold me.",
+            "cue_start_ms": 4569649
+          },
+          {
+            "text": "This is a fantasy. We Italian-Americans laid the bricks that built this city.",
+            "cue_start_ms": 4612483
+          }
+        ]
+      },
+      "text": "The street festival was filmed on Elizabeth Street in Little Italy, parallel to Mott Street, where Vito was shot in the first film.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "The Worldwide Guide to Movie Locations",
+          "url": "https://www.movie-locations.com/movies/g/Godfather-3.php",
+          "quote": "is on Elizabeth Street, which runs parallel to Mott Street, the Little Italy location where Don Corleone was shot in the first film",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cavalleria",
+      "start_ms": 5379166,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...in the opera \"Cavallaria Rusticana\".",
+        "cue_start_ms": 5379166,
+        "near": [
+          {
+            "text": "Seven cards. Two down, four up. Deuces and one-eyed jacks are wild.",
+            "cue_start_ms": 5374870
+          },
+          {
+            "text": "-It's \"Cavalleria Rusticana,\" Dad. -\"Cavalleria.\"",
+            "cue_start_ms": 5381835
+          }
+        ]
+      },
+      "text": "Cavalleria rusticana is a one-act opera by Pietro Mascagni, premiered in Rome on 17 May 1890.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Cavalleria rusticana",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393024173",
+          "quote": "is an opera in one act by Pietro Mascagni",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Cavalleria rusticana",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393024173",
+          "quote": "it premiered on 17 May 1890 at the Teatro Costanzi in Rome",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "palermo-hall",
+      "start_ms": 6620000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Kay!",
+        "cue_start_ms": 6593003,
+        "near": [
+          {
+            "text": "To death.",
+            "cue_start_ms": 6576612
+          },
+          {
+            "text": "-Connie! -How are you?",
+            "cue_start_ms": 6594672
+          }
+        ]
+      },
+      "text": "For Michael's return to Sicily, the crew reopened and restored Palermo's Town Hall, which had long stood unused.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "The Worldwide Guide to Movie Locations",
+          "url": "https://www.movie-locations.com/movies/g/Godfather-3.php",
+          "quote": "Long-disused Palermo Town Hall was opened up and refurbished for Michael’s return to Sicily.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "john-paul",
+      "start_ms": 7438932,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Lamberto, 99 votes.",
+        "cue_start_ms": 7438932,
+        "near": [
+          {
+            "text": "Siri, 11 votes.",
+            "cue_start_ms": 7435220
+          },
+          {
+            "text": "Do you accept your election as supreme pontiff?",
+            "cue_start_ms": 7447524
+          }
+        ]
+      },
+      "text": "The real John Paul I became pope on 26 August 1978 and died 33 days later, one of the shortest reigns in papal history.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Pope John Paul I",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392001616",
+          "quote": "from 26 August 1978 until his death 33 days later. His reign is among the shortest in papal history",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "calvi-bridge",
+      "start_ms": 8864439,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Light a candle for the Archbishop.",
+        "cue_start_ms": 8864439,
+        "near": [
+          {
+            "text": "Neri, take a train to Rome.",
+            "cue_start_ms": 8859559
+          },
+          {
+            "text": "Tea, Your Holiness? It will help you sleep.",
+            "cue_start_ms": 8901393
+          }
+        ]
+      },
+      "text": "Keinszig hanging under a bridge mirrors Roberto Calvi, found hanging under Blackfriars Bridge in London in 1982. London courts later ruled it murder.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • The Godfather Part III",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392537879",
+          "quote": "mirrors the fate and physical appearance of Roberto Calvi, the Italian head of the Banco Ambrosiano who was found hanging under Blackfriars Bridge in London in 1982",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Godfather Part III",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392537879",
+          "quote": "in 2002 courts in London ruled the latter",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "willis",
+      "start_ms": 10040000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No! Mary!",
+        "cue_start_ms": 9554754,
+        "near": [
+          {
+            "text": "God, no!",
+            "cue_start_ms": 9559967
+          }
+        ]
+      },
+      "text": "Gordon Willis shot all three films and finally got an Oscar nomination for this one.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "BFI (2014)",
+          "url": "https://bfi.org.uk/features/behind-scenes-godfather-trilogy",
+          "quote": "Willis shot all three parts of the Godfather trilogy, finally receiving an overdue Oscar nomination for his work on the final part.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

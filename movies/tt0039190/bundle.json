@@ -1,0 +1,79 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Bishop's Wife",
+  "ids": {
+    "imdb": "tt0039190"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6474048,
+    "release": "The.Bishops.Wife.1947.1080p.BluRay.X264-AMIABLE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "swap"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6474048,
+      "notes": {
+        "swap": 1128206
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953767518,
+        "release": "The.Bishops.Wife.1947.1080p.BluRay.X264-AMIABLE.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "swap",
+      "start_ms": 1128206,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "- I beg your pardon? - I'm an angel.",
+        "cue_start_ms": 1124206,
+        "near": [
+          {
+            "text": "I was instructed to come here in answer to your prayer.",
+            "cue_start_ms": 1117199
+          },
+          {
+            "text": "- Who are you? - I'm an angel.",
+            "cue_start_ms": 1120536
+          },
+          {
+            "text": "No wings at the moment, but...",
+            "cue_start_ms": 1127668
+          },
+          {
+            "text": "You're an angel.",
+            "cue_start_ms": 1129378
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "David Niven was supposed to be the angel. When Cary Grant came aboard and wanted the wings, Niven got promoted to bishop.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Bishop's Wife",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388677256",
+          "quote": "Niven was originally cast as the angel, Dana Andrews as the bishop, and Teresa Wright as his wife.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Bishop's Wife",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388677256",
+          "quote": "Koster then brought in Cary Grant, but he wanted to play the angel, so the role of the bishop was given to Niven.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

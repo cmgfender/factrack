@@ -1,0 +1,101 @@
+{
+  "format": "factrack/0.2",
+  "title": "Mindhunter: Episode 1",
+  "ids": {
+    "imdb": "tt5290382"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 3600000,
+    "release": "Mindhunter.S01E01.WEBRip.x264-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "house-of-cards",
+      "start_ms": 691683,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "San Antonio's chief of police arrives and starts using a bullhorn,",
+        "cue_start_ms": 691683,
+        "near": [
+          {
+            "text": "Now we must focus on one thing:",
+            "cue_start_ms": 686803
+          },
+          {
+            "text": "de-escalation.",
+            "cue_start_ms": 689389
+          },
+          {
+            "text": "which more than effectively intimidates our hostage-taker.",
+            "cue_start_ms": 695437
+          },
+          {
+            "text": "Coming at anyone with an attitude of \"I'm right, you're wrong\"",
+            "cue_start_ms": 700234
+          }
+        ]
+      },
+      "text": "Fincher found TV \"completely foreign\" until he directed the first two episodes of House of Cards.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Mindhunter (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Mindhunter_(TV_series)&oldid=1392555055",
+          "quote": "felt at that time that television was \"completely foreign\" until he worked on the political drama House of Cards, for which he co-produced and directed the first two episodes.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "timeline",
+      "start_ms": 2578193,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "But it's 1977, and suddenly motive is elusive.",
+        "cue_start_ms": 2578193,
+        "near": [
+          {
+            "text": "Motive, means, opportunity.",
+            "cue_start_ms": 2571937
+          },
+          {
+            "text": "The three pillars of criminal investigation for the last century.",
+            "cue_start_ms": 2574231
+          },
+          {
+            "text": "What, why, who.",
+            "cue_start_ms": 2583406
+          },
+          {
+            "text": "\"What happened?\" \"Why did it happen that way?\"",
+            "cue_start_ms": 2585325
+          }
+        ]
+      },
+      "text": "Season one runs from 1977 to 1980, in the earliest days of FBI criminal profiling.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Mindhunter (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Mindhunter_(TV_series)&oldid=1392555055",
+          "quote": "The first season takes place from 1977 to 1980, in the early days of criminal psychology and criminal profiling at the FBI.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "format": "factrack/0.2",
+  "title": "A Christmas Carol",
+  "ids": {
+    "imdb": "tt1067106"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5760000,
+    "release": "A.Christmas.Carol.2009.720p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "candle",
+      "start_ms": 213000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Tuppence is tuppence.",
+        "cue_start_ms": 212145,
+        "near": [
+          {
+            "text": "Back away, praddock.",
+            "cue_start_ms": 198531
+          }
+        ]
+      },
+      "text": "Zemeckis was thrilled to light the whole film with candlelight. In Dickens's day there was only overcast sun and flame.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "CBS News • Jim Carrey Gives Scrooge New Life (AP, 2009)",
+          "url": "https://www.cbsnews.com/news/jim-carrey-gives-scrooge-new-life",
+          "quote": "being able to light the whole movie with candlelight",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "CBS News • Jim Carrey Gives Scrooge New Life (AP, 2009)",
+          "url": "https://www.cbsnews.com/news/jim-carrey-gives-scrooge-new-life",
+          "quote": "There was overcast sunlight and candlelight, firelight.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "father",
+      "start_ms": 558500,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "A time for finding yourself a year older and not a penny richer.",
+        "cue_start_ms": 557790,
+        "near": [
+          {
+            "text": "What's Christmastime to you but a time for paying bills without money.",
+            "cue_start_ms": 554086
+          },
+          {
+            "text": "every idiot who goes about with \"Merry Christmas\" on his lips",
+            "cue_start_ms": 563329
+          }
+        ]
+      },
+      "text": "Seeing the first close-up, Carrey joked his relatives would have a heart attack. The old miser's face is his dad's.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "ABC7 • Carrey challenged by 'Christmas Carol' (2009)",
+          "url": "https://abc7.com/archive/7103104/",
+          "quote": "my family is going to have a heart attack because that is my father",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shadow",
+      "start_ms": 990000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bugger it!",
+        "cue_start_ms": 1021520,
+        "near": [
+          {
+            "text": "Where are you? Here!",
+            "cue_start_ms": 1034433
+          }
+        ]
+      },
+      "text": "fxguide's favorite shot is Scrooge walking toward his front gate. The trick is his shadow on the wall, lit in a way live action can't fake.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide • Happy Christmas Mr. Zemeckis (Ian Failes, 2010)",
+          "url": "https://www.fxguide.com/?p=21841",
+          "quote": "Scrooge walking down the road towards his front gate",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "fxguide • Happy Christmas Mr. Zemeckis (Ian Failes, 2010)",
+          "url": "https://www.fxguide.com/?p=21841",
+          "quote": "That shot was all about the shadow on the wall as he’s walking down the sidewalk.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "protos",
+      "start_ms": 1547000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "never roved beyond the narrow limits of our money-changing hole.",
+        "cue_start_ms": 1546378,
+        "near": [
+          {
+            "text": "Mark me, in life, my spirit never walked beyond our countinghouse,",
+            "cue_start_ms": 1541206
+          },
+          {
+            "text": "Now endless journeys lie before me.",
+            "cue_start_ms": 1551783
+          }
+        ]
+      },
+      "text": "The team had just two weeks to turn a mock-up head-cam into a working prototype.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide • Happy Christmas Mr. Zemeckis (Ian Failes, 2010)",
+          "url": "https://www.fxguide.com/?p=21841",
+          "quote": "We had two weeks from seeing a mock-up prototype to when we had to have a working proto-type.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ages",
+      "start_ms": 2083000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "A solitary child...",
+        "cue_start_ms": 2082380,
+        "near": [
+          {
+            "text": "This school is not quite deserted.",
+            "cue_start_ms": 2077442
+          },
+          {
+            "text": "...neglected by his friends...",
+            "cue_start_ms": 2084949
+          }
+        ]
+      },
+      "text": "Carrey plays Scrooge at every age, starting with this lonely 7-year-old.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Computer Graphics World • Disney's A Christmas Carol (2009)",
+          "url": "https://www.cgw.com/Press-Center/Web-Exclusives/2009/-Disney-s-A-Christmas-Carol-.aspx",
+          "quote": "Carrey is able to portray Scrooge at every age—from a young 7-year-old, alone and friendless, sitting quietly at school",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "belle",
+      "start_ms": 2475500,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Another idol has replaced me. - Another idol? What idol?",
+        "cue_start_ms": 2474772,
+        "near": [
+          {
+            "text": "A golden one.",
+            "cue_start_ms": 2482179
+          }
+        ]
+      },
+      "text": "As in the book, Belle breaks off the engagement once she sees money will always come first for him.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: A Christmas Carol",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393317325",
+          "quote": "Scrooge's neglected fiancée Belle is shown ending their relationship, as she realises that he will never love her as much as he loves money.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "year",
+      "start_ms": 2829500,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "1,842, to be exact.",
+        "cue_start_ms": 2828659,
+        "near": [
+          {
+            "text": "More than 1,800.",
+            "cue_start_ms": 2825722
+          },
+          {
+            "text": "I see you wear a scabbard, but no sword.",
+            "cue_start_ms": 2840604
+          }
+        ]
+      },
+      "text": "His brothers are all the Christmases before this one. Marley died in 1836, so this is 1843, the year Dickens published the story.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: A Christmas Carol (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393015536",
+          "quote": "On Christmas Eve of 1836, Ebenezer Scrooge's business partner and friend Jacob Marley dies. Seven years later",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: A Christmas Carol",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393317325",
+          "quote": "published in London by Chapman & Hall in 1843",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bocelli",
+      "start_ms": 3394000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "God bless us, everyone.",
+        "cue_start_ms": 3392555,
+        "near": [
+          {
+            "text": "God bless us.",
+            "cue_start_ms": 3390653
+          },
+          {
+            "text": "- Merry Christmas and happy New Year. - God bless.",
+            "cue_start_ms": 3396626
+          }
+        ]
+      },
+      "text": "The theme song, God Bless Us Everyone, is by Glen Ballard and Alan Silvestri, sung by Andrea Bocelli.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: A Christmas Carol (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393015536",
+          "quote": "The film's theme song, titled \"God Bless Us Everyone\", was written by Glen Ballard and Alan Silvestri and performed by Italian classical crossover tenor Andrea Bocelli.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "finalled",
+      "start_ms": 4022000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm... I'm on Lime Street.",
+        "cue_start_ms": 4021283,
+        "near": []
+      },
+      "text": "The first finished shot took about a year. By the end, shots came out in as little as four days.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide • Happy Christmas Mr. Zemeckis (Ian Failes, 2010)",
+          "url": "https://www.fxguide.com/?p=21841",
+          "quote": "It took us maybe a year to get the first shot finalled, but by the end we were able to get shots out in as little as four days.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "darkness",
+      "start_ms": 4658000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm not the man I was!",
+        "cue_start_ms": 4657252,
+        "near": [
+          {
+            "text": "Am I that man who lay upon the bed?",
+            "cue_start_ms": 4647209
+          },
+          {
+            "text": "Why show me this if I'm past all hope?",
+            "cue_start_ms": 4659688
+          }
+        ]
+      },
+      "text": "Zemeckis on the scary bits: for Scrooge to see the light, he has to be plunged into darkness.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Den of Geek • Interview: Robert Zemeckis talks A Christmas Carol (Simon Brew, 2009)",
+          "url": "https://www.denofgeek.com/movies/15029/interview-robert-zemeckis-talks-a-christmas-carol",
+          "quote": "for Scrooge to actually see the light, he has to be plunged into the darkness",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mcfly",
+      "start_ms": 4966000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Drive on, my good man!",
+        "cue_start_ms": 4964592,
+        "near": [
+          {
+            "text": "Why, it's impossible to carry that to Camden Town. You must have a cab.",
+            "cue_start_ms": 4958586
+          },
+          {
+            "text": "Hilly-ho! Chirrup!",
+            "cue_start_ms": 4976438
+          }
+        ]
+      },
+      "text": "Scrooge sliding along on the back of a carriage looks a lot like Marty McFly. Zemeckis laughed it off: if so, it was very subconscious.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Den of Geek • Interview: Robert Zemeckis talks A Christmas Carol (Simon Brew, 2009)",
+          "url": "https://www.denofgeek.com/movies/15029/interview-robert-zemeckis-talks-a-christmas-carol",
+          "quote": "Was there a little tip of the hat to Marty McFly in there?",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Den of Geek • Interview: Robert Zemeckis talks A Christmas Carol (Simon Brew, 2009)",
+          "url": "https://www.denofgeek.com/movies/15029/interview-robert-zemeckis-talks-a-christmas-carol",
+          "quote": "If it was, it was very subconscious!",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "starkey",
+      "start_ms": 5386000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And it was always said of him that he knew how to keep Christmas well.",
+        "cue_start_ms": 5384879,
+        "near": [
+          {
+            "text": "and as good a man as the good old city ever knew.",
+            "cue_start_ms": 5381376
+          },
+          {
+            "text": "And so, as Tiny Tim observed...",
+            "cue_start_ms": 5390518
+          }
+        ]
+      },
+      "text": "Producer Steve Starkey said this was the first film to live up to what he imagined when the story was read to him as a child.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "CBS News • Jim Carrey Gives Scrooge New Life (AP, 2009)",
+          "url": "https://www.cbsnews.com/news/jim-carrey-gives-scrooge-new-life",
+          "quote": "this is the first time that a movie has lived up to what went on in my poor little child's mind from the time it was first read to me",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

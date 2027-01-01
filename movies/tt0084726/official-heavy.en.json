@@ -1,0 +1,2272 @@
+{
+  "format": "factrack/0.2",
+  "title": "Star Trek II: The Wrath of Khan",
+  "ids": {
+    "imdb": "tt0084726"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6780000,
+    "release": "Star Trek II The Wrath of Khan 1982 1080p BluRay DTS x264-CtrlHD",
+    "edition": "Theatrical Cut"
+  },
+  "editions": [
+    {
+      "edition": "Director's Edition",
+      "runtime_ms": 6990000,
+      "map": [
+        [
+          0,
+          589504,
+          750
+        ],
+        [
+          597391,
+          1648812,
+          12135
+        ],
+        [
+          1706624,
+          1990945,
+          59974
+        ],
+        [
+          1991450,
+          2225138,
+          72903
+        ],
+        [
+          2242326,
+          2743656,
+          81620
+        ],
+        [
+          2744160,
+          3353432,
+          97968
+        ],
+        [
+          3425341,
+          3443814,
+          117486
+        ],
+        [
+          3446278,
+          4685554,
+          182051
+        ],
+        [
+          4703659,
+          4868904,
+          192603
+        ],
+        [
+          4874288,
+          6780000,
+          208576
+        ]
+      ]
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "horner-28",
+      "start_ms": 25000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain's Log, Stardate 8130.3.",
+        "cue_start_ms": 181098,
+        "near": [
+          {
+            "text": "Starship Enterprise on training mission to Gamma Hydra,",
+            "cue_start_ms": 185853
+          }
+        ]
+      },
+      "text": "The score is by James Horner, then 28. Paramount's music chief picked him because his demo tapes stood out from generic film music.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Paramount's vice-president of music Joel Sill took a liking to a 28-year-old composer named James Horner, feeling that his demo tapes stood out from generic film music.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "courage-fanfare",
+      "start_ms": 70000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain's Log, Stardate 8130.3.",
+        "cue_start_ms": 181098,
+        "near": [
+          {
+            "text": "Starship Enterprise on training mission to Gamma Hydra,",
+            "cue_start_ms": 185853
+          }
+        ]
+      },
+      "text": "Horner was told not to use any of Jerry Goldsmith's music from the first film. That fanfare comes from Alexander Courage's TV theme instead.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Horner was expressly told to not use any of Goldsmith's score. Instead Horner adapted the opening fanfare of Alexander Courage's Star Trek television theme.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "undiscovered-title",
+      "start_ms": 120000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain's Log, Stardate 8130.3.",
+        "cue_start_ms": 181098,
+        "near": [
+          {
+            "text": "Starship Enterprise on training mission to Gamma Hydra,",
+            "cue_start_ms": 185853
+          }
+        ]
+      },
+      "text": "Meyer wanted to call it The Undiscovered Country. Paramount changed it to Vengeance of Khan, until Lucasfilm objected because of its own Revenge of the Jedi.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Meyer wanted to call the film The Undiscovered Country, in reference to Prince Hamlet's description of death in William Shakespeare's Hamlet.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "it was later changed to Wrath of Khan at Lucasfilm's request due to a conflict with their forthcoming Revenge of the Jedi",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kobayashi-invented",
+      "start_ms": 181098,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain's Log, Stardate 8130.3.",
+        "cue_start_ms": 181098,
+        "near": [
+          {
+            "text": "Starship Enterprise on training mission to Gamma Hydra,",
+            "cue_start_ms": 185853
+          }
+        ]
+      },
+      "text": "This is the debut of the Kobayashi Maru, Starfleet's unwinnable test. It was invented for this film and has been part of Star Trek ever since.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Kobayashi Maru",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381206698",
+          "quote": "The Kobayashi Maru test was invented for the 1982 film Star Trek II: The Wrath of Khan, and it has since been referred to and depicted in numerous other Star Trek media.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "one-set",
+      "start_ms": 225309,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Our hull is penetrated and we have sustained many causalities...",
+        "cue_start_ms": 225309,
+        "near": [
+          {
+            "text": "We have struck a gravitic mine and have lost all power.",
+            "cue_start_ms": 221805
+          },
+          {
+            "text": "This is the Starship Enterprise. Your message is breaking up.",
+            "cue_start_ms": 227978
+          }
+        ]
+      },
+      "text": "This simulator is the Enterprise bridge, redressed. To save money, most of the film was shot on that one set; Reliant's bridge is a redress too.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Sixty-five percent of the film was shot on the same set; the bridge of the Reliant and the \"bridge simulator\" from the opening scene were redresses of the Enterprise's bridge.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "forty-five-million",
+      "start_ms": 306390,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Inform the Klingons we are on a rescue mission.",
+        "cue_start_ms": 306390,
+        "near": [
+          {
+            "text": "Shields activated.",
+            "cue_start_ms": 304888
+          },
+          {
+            "text": "They're jamming all the frequencies, Captain.",
+            "cue_start_ms": 308266
+          }
+        ]
+      },
+      "text": "When producer Harve Bennett was hired, the studio chief asked if he could make it for less than the first film cost. Bennett said he could make five movies for that.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Can you make it for less than forty-five-fucking-million-dollars?\" Bennett replied that \"Where I come from, I can make five movies for that.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "twelve-million",
+      "start_ms": 336753,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Shields collapsing, Captain.",
+        "cue_start_ms": 336753,
+        "near": [
+          {
+            "text": "Engage auxiliary power. Prepare to return fire.",
+            "cue_start_ms": 330497
+          },
+          {
+            "text": "-Fire all phasers. -No power to the weapons, Captain.",
+            "cue_start_ms": 342592
+          }
+        ]
+      },
+      "text": "It cost $12 million, a fraction of The Motion Picture. The budget began at $8.5 million and rose when executives liked the first two weeks of footage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "made The Wrath of Khan on a budget of $12",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The budget was initially lower at $8.5",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "but it rose when the producers were impressed by the first two weeks of footage.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alley-debut",
+      "start_ms": 410827,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, Mr. Saavik, are you gonna stay with the sinking ship?",
+        "cue_start_ms": 410827,
+        "near": [
+          {
+            "text": "-What about my performance? -I'm not a drama critic.",
+            "cue_start_ms": 405363
+          },
+          {
+            "text": "-Permission to speak candidly, sir? -Granted.",
+            "cue_start_ms": 413163
+          }
+        ]
+      },
+      "text": "This was Kirstie Alley's first feature film role. She loved her Vulcan ears so much she took them home at the end of each day.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The movie was Alley's first feature film role.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Alley was so fond of her Vulcan ears that she would take them home with her at the end of each day.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "male-saavik",
+      "start_ms": 431139,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How we deal with death is at least as important as how we deal with life,",
+        "cue_start_ms": 431139,
+        "near": [
+          {
+            "text": "-Has that never occurred to you? -No, sir. It has not.",
+            "cue_start_ms": 426843
+          },
+          {
+            "text": "wouldn't you say?",
+            "cue_start_ms": 435102
+          }
+        ]
+      },
+      "text": "Saavik began life as a man: the character was male in an earlier draft by Sowards.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Sowards' draft introduced a male character named Saavik.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "arent-you-dead",
+      "start_ms": 465882,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Aren't you dead?",
+        "cue_start_ms": 465882,
+        "near": [
+          {
+            "text": "Now, what is that supposed to mean?",
+            "cue_start_ms": 456790
+          },
+          {
+            "text": "I assume you're loitering around here",
+            "cue_start_ms": 470512
+          }
+        ]
+      },
+      "text": "\"Aren't you dead?\" is a wink at the audience: Sowards wrote it knowing fans had heard about Spock's fate.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Kobayashi Maru",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381206698",
+          "quote": "Kirk's quip afterward to Spock—\"Aren't you dead?\"—was Sowards' way of playing on that knowledge with the audience.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true,
+      "spoiler": true
+    },
+    {
+      "id": "kirk-49",
+      "start_ms": 595470,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "For most patients your age, I usually recommend Retinax V.",
+        "cue_start_ms": 595470,
+        "near": [
+          {
+            "text": "-No. -Bones, this is charming.",
+            "cue_start_ms": 588838
+          },
+          {
+            "text": "-I'm allergic to Retinax. -Exactly. Cheers.",
+            "cue_start_ms": 599391
+          }
+        ]
+      },
+      "text": "The script said Kirk was 49. William Shatner was hesitant to play his age; Bennett won him over by citing Spencer Tracy, not knowing Shatner had acted with Tracy.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The script stated that Kirk was 49, but Shatner was unsure about being specific about Kirk's age.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Bennett convinced Shatner that he could age gracefully like Spencer Tracy; the producer did not know that Shatner had worked with Tracy",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "upside-down",
+      "start_ms": 719928,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Starship Reliant on orbital approach to Ceti Alpha VI",
+        "cue_start_ms": 719928,
+        "near": [
+          {
+            "text": "Log entry by First Officer Pavel Chekov.",
+            "cue_start_ms": 717175
+          },
+          {
+            "text": "in connection with Project Genesis.",
+            "cue_start_ms": 723598
+          }
+        ]
+      },
+      "text": "Reliant's design is upside down. Bennett accidentally opened the preliminary drawings upside down and approved them that way.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The ship's design was flipped after Bennett accidentally opened and approved the preliminary Reliant designs upside-down.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stage-eight",
+      "start_ms": 879003,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain, this is the garden spot of Ceti Alpha VI.",
+        "cue_start_ms": 879003,
+        "near": [
+          {
+            "text": "Chekov, are you sure these are the correct coordinates?",
+            "cue_start_ms": 874791
+          },
+          {
+            "text": "I can barely see it.",
+            "cue_start_ms": 884759
+          }
+        ]
+      },
+      "text": "This desert is Stage 8, Paramount's largest sound stage, raised 25 feet and covered with tons of colored sand. Industrial fans made the sandstorm.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The barren desert surface of Ceti Alpha V was simulated on stage 8, the largest sound stage at Paramount's studio. The set was elevated 25 feet off the ground and covered in wooden mats",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "massive industrial fans created a sandstorm",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spandex-suits",
+      "start_ms": 914831,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Chekov, over here.",
+        "cue_start_ms": 914831,
+        "near": [
+          {
+            "text": "There's nothing here. The tricorder must be broken.",
+            "cue_start_ms": 896062
+          },
+          {
+            "text": "Those look like cargo carriers.",
+            "cue_start_ms": 924674
+          }
+        ]
+      },
+      "text": "Koenig and Winfield's spandex suits had no ventilation. The actors had to signal by microphone when they needed air.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The spandex environmental suits Koenig and Winfield wore were unventilated, and the actors had to signal by microphone when they needed air.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bennett-space-seed",
+      "start_ms": 1012428,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Botany Bay.",
+        "cue_start_ms": 1012428,
+        "near": [
+          {
+            "text": "What the hell is that?",
+            "cue_start_ms": 996537
+          },
+          {
+            "text": "Botany Bay?",
+            "cue_start_ms": 1015473
+          }
+        ]
+      },
+      "text": "Bennett had never seen Star Trek. He watched episodes, decided the first film lacked a real villain, and found one in Khan from the episode \"Space Seed\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Watching episodes of the show convinced Bennett that what the first picture lacked was a real villain; after seeing the episode \"Space Seed\", he decided that the character of Khan Noonien Singh was the perfect enemy",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "winfield-sounder",
+      "start_ms": 1056472,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain Terrell. Respond, please.",
+        "cue_start_ms": 1056472,
+        "near": [
+          {
+            "text": "This is Commander Kyle. Will you please respond, Captain?",
+            "cue_start_ms": 1051384
+          },
+          {
+            "text": "Let's give them a little more time.",
+            "cue_start_ms": 1065106
+          }
+        ]
+      },
+      "text": "Meyer cast Paul Winfield as Captain Terrell for one reason: he admired his work in films like Sounder and wanted to direct him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Meyer had seen Winfield's work in films such as Sounder and thought highly of him; there was no reason for casting the actor as the Reliant's captain other than Meyer's desire to direct him.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chekov-goof",
+      "start_ms": 1117200,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I don't know you.",
+        "cue_start_ms": 1117200,
+        "near": [
+          {
+            "text": "Khan.",
+            "cue_start_ms": 1100767
+          },
+          {
+            "text": "But you...",
+            "cue_start_ms": 1126542
+          }
+        ]
+      },
+      "text": "Khan knows Chekov, but Chekov wasn't in \"Space Seed\"; Walter Koenig hadn't joined the show yet. Meyer pointed out that Arthur Conan Doyle made slips like this too.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Kelley noted that Chekov never met Khan in \"Space Seed\" (Koenig had not yet joined the cast)",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Meyer defended the mistake by noting that Arthur Conan Doyle made similar oversights in his Sherlock Holmes stories.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-chest",
+      "start_ms": 1155071,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You are in a position to demand nothing, sir.",
+        "cue_start_ms": 1155071,
+        "near": [
+          {
+            "text": "What do you want with us? Sir, I demand to be...",
+            "cue_start_ms": 1152777
+          },
+          {
+            "text": "I, on the other hand, am in a position to grant nothing.",
+            "cue_start_ms": 1160910
+          }
+        ]
+      },
+      "text": "That chest is real. Asked for years about a prosthetic, Meyer said Montalbán, 61 during filming, was \"one strong cookie\" and nothing was added.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Khan Noonien Singh",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388274065",
+          "quote": "Meyer replied in audio commentary for the film that Montalbán (who was 61 during filming) is \"one strong cookie\" and that no prosthetics were applied to the actor's sizeable frame.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fantasy-island",
+      "start_ms": 1187228,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Save your strength, Captain.",
+        "cue_start_ms": 1187228,
+        "near": [
+          {
+            "text": "-Listen to me. You men and women... -Captain, Captain, Captain.",
+            "cue_start_ms": 1179428
+          },
+          {
+            "text": "These people have sworn",
+            "cue_start_ms": 1190982
+          }
+        ]
+      },
+      "text": "The film was nearly greenlit before anyone thought to ask whether Montalbán could leave his TV series Fantasy Island to make it.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "it occurred to the producers that no one had asked Montalbán if he could take a break from filming the television series Fantasy Island to take part",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "upholstery",
+      "start_ms": 1236319,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "sent 70 of us into exile on this barren sand heap,",
+        "cue_start_ms": 1236319,
+        "near": [
+          {
+            "text": "Never told you how Admiral Kirk",
+            "cue_start_ms": 1231939
+          },
+          {
+            "text": "with only the contents of these cargo bays to sustain us?",
+            "cue_start_ms": 1241824
+          }
+        ]
+      },
+      "text": "Costume designer Robert Fletcher dressed the exiles in salvage: pieces of upholstery and electrical gear stripped from their ship.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Designer Robert Fletcher was brought in to redesign existing costumes and create new ones.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Therefore, I tried to make it look as if they had dressed themselves out of pieces of upholstery and electrical equipment that composed the ship.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "right-glove",
+      "start_ms": 1275983,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Admiral Kirk never bothered to check on our progress.",
+        "cue_start_ms": 1275983,
+        "near": [
+          {
+            "text": "The shock shifted the orbit of this planet and everything was laid waste.",
+            "cue_start_ms": 1269727
+          },
+          {
+            "text": "It was only the fact of my genetically engineered intellect",
+            "cue_start_ms": 1285368
+          }
+        ]
+      },
+      "text": "Khan never takes off that right glove. Meyer had Montalbán keep it on throughout, a little mystery for the audience to chew on.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Khan Noonien Singh",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388274065",
+          "quote": "Director Nicholas Meyer told Montalbán to keep Khan's right glove on at all times in order to give viewers a puzzle about which they could form their own opinions",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "moby-dick-shelf",
+      "start_ms": 1361360,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Allow me to introduce you to Ceti Alpha V's",
+        "cue_start_ms": 1361360,
+        "near": [
+          {
+            "text": "only remaining indigenous life form.",
+            "cue_start_ms": 1364238
+          }
+        ]
+      },
+      "text": "Look for Moby-Dick on Khan's shelf. Meyer put the book there so viewers would catch the parallel with Captain Ahab.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "To make the parallels clear to viewers, Meyer added a visible copy of Moby-Dick to Khan's dwelling.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eel-string",
+      "start_ms": 1411410,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and not instantly, to be sure.",
+        "cue_start_ms": 1411410,
+        "near": [
+          {
+            "text": "Not all at once",
+            "cue_start_ms": 1405821
+          },
+          {
+            "text": "You see, their young enter through the ears",
+            "cue_start_ms": 1427176
+          }
+        ]
+      },
+      "text": "Effects supervisor Ken Ralston, fresh from creature work on Return of the Jedi, moved these eels with a string, inching the models toward the actors' ears.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "overseen by visual effects supervisor Ken Ralston, who had just finished creature design for Return of the Jedi. He tied a string to the eels to inch the models across the actors' faces",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fangoria-shot",
+      "start_ms": 1436852,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This has the effect of rendering the victim",
+        "cue_start_ms": 1436852,
+        "near": [
+          {
+            "text": "and wrap themselves around the cerebral cortex.",
+            "cue_start_ms": 1433057
+          },
+          {
+            "text": "extremely susceptible to suggestion.",
+            "cue_start_ms": 1438813
+          }
+        ]
+      },
+      "text": "The eel scene was shot three ways; Ralston called them a dry shot, one with blood, and \"the Fangoria shot\". A giant model ear was cut after test audiences recoiled.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The scene was filmed with three variations, which Ralston described as \"a dry shot, one with some blood, and the Fangoria shot, with a lot of gore.\"",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Footage of a giant model of Koenig's ear was discarded from the theatrical release due to the visceral reaction it elicited in test audiences.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chekov-screams",
+      "start_ms": 1472179,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Not quite domesticated.",
+        "cue_start_ms": 1472179,
+        "near": [
+          {
+            "text": "These are pets, of course.",
+            "cue_start_ms": 1466006
+          },
+          {
+            "text": "Khan, Captain Kirk was only doing his duty.",
+            "cue_start_ms": 1476892
+          }
+        ]
+      },
+      "text": "Walter Koenig joked that the film should be called Star Trek II: Chekov Screams Again, since he screamed in The Motion Picture too.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Chekov's screaming while being infested by the Ceti eel caused Koenig to jokingly dub the film Star Trek II: Chekov Screams Again",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spacedock-reuse",
+      "start_ms": 1527610,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Enterprise to Admiral Kirk's shuttle.",
+        "cue_start_ms": 1527610,
+        "near": [
+          {
+            "text": "And tell me where I may find James Kirk.",
+            "cue_start_ms": 1518184
+          },
+          {
+            "text": "You're cleared for docking. Approach portside torpedo bay.",
+            "cue_start_ms": 1529653
+          }
+        ]
+      },
+      "text": "To stretch the budget, these spacedock shots of the Enterprise are reused footage from The Motion Picture.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The filmmakers stretched The Wrath of Khan's budget by reusing models and footage from the first film, including footage of Enterprise in spacedock.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ship-bell",
+      "start_ms": 1599348,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Permission to come aboard, Captain. -Welcome, Admiral.",
+        "cue_start_ms": 1599348,
+        "near": [
+          {
+            "text": "Open the airlock.",
+            "cue_start_ms": 1596303
+          },
+          {
+            "text": "I think you know my training crew. Certainly they have come to know you.",
+            "cue_start_ms": 1601684
+          }
+        ]
+      },
+      "text": "Meyer pictured \"Hornblower in outer space\", so the Enterprise got naval touches like a ship's bell and a boatswain's call.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Meyer described his script as \"'Hornblower' in outer space\"",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The Enterprise, for example, was given a ship's bell, boatswain's call, and more blinking lights and signage.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "preston-nephew",
+      "start_ms": 1631964,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "First training voyage, Mr. Preston?",
+        "cue_start_ms": 1631964,
+        "near": [
+          {
+            "text": "Midshipman, first class, Peter Preston, engineer's mate, sir!",
+            "cue_start_ms": 1628502
+          },
+          {
+            "text": "-Yes, sir! -I see.",
+            "cue_start_ms": 1633590
+          }
+        ]
+      },
+      "text": "Cadet Preston is Scotty's nephew, but the scene saying so was cut from the theatrical release. It is back in the director's edition.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "had many of his lines cut from the original theatrical release, including a scene that explains he is Scott's relative. These scenes were reintroduced in a television edit and in the director's edition",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "red-uniforms",
+      "start_ms": 1702826,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, Mr. Scott, are your cadets capable of handling a minor training cruise?",
+        "cue_start_ms": 1702826,
+        "near": [
+          {
+            "text": "I'll see you on the Bridge, Admiral. Company dismissed.",
+            "cue_start_ms": 1646812
+          },
+          {
+            "text": "-Give the word, Admiral. -Mr. Scott, the word is given.",
+            "cue_start_ms": 1708624
+          }
+        ]
+      },
+      "text": "Robert Fletcher recolored the old uniforms dark red for contrast. The naval look stayed in Star Trek films until First Contact.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Fletcher decided to use the dark red due to the strong contrast it provided with the background. The resulting naval-inspired designs would be used in Star Trek films until First Contact (1996).",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "one-needle",
+      "start_ms": 1803051,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Aft thrusters, Mr. Sulu. -Aft thrusters.",
+        "cue_start_ms": 1803051,
+        "near": [
+          {
+            "text": "Don't you agree, Admiral?",
+            "cue_start_ms": 1800716
+          },
+          {
+            "text": "-Would you like a tranquillizer? -Ahead one-quarter impulse power.",
+            "cue_start_ms": 1808223
+          }
+        ]
+      },
+      "text": "The quilted collars needed a rare needle, and wardrobe could find only one. A worker took it home each night to keep it safe.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Fletcher was only able to find one needle for the wardrobe department. The crew was so worried about losing or breaking the needle that one of the department's workers took it home with him as a security measure",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "forklift-model",
+      "start_ms": 1884633,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We are free and clear to navigate.",
+        "cue_start_ms": 1884633,
+        "near": [
+          {
+            "text": "Ahead one-quarter impulse power.",
+            "cue_start_ms": 1811768
+          },
+          {
+            "text": "Course heading, Captain?",
+            "cue_start_ms": 1886677
+          }
+        ]
+      },
+      "text": "The effects crews hated the Enterprise model: it took eight people to mount it and a forklift to move it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "the Enterprise was hated by the effects artists and cameramen; it took eight people to mount the model, and a forklift truck to move it.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "besch-cast",
+      "start_ms": 2133215,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Dr Carol Marcus.",
+        "cue_start_ms": 2133215,
+        "near": [
+          {
+            "text": "I have an urgent comm-pic from Space Lab Regula I for you, sir.",
+            "cue_start_ms": 2129711
+          },
+          {
+            "text": "-I'll take it in my quarters, Uhura. -Aye, sir.",
+            "cue_start_ms": 2138678
+          }
+        ]
+      },
+      "text": "For Carol Marcus, Meyer wanted an actress you'd believe Kirk fell for who could also project real intelligence; he cast Bibi Besch.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Bibi Besch as Carol Marcus, the lead scientist working on Project Genesis",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Meyer wanted an actress for the role who was beautiful enough that it was plausible a womanizer such as Kirk would fall for her, yet who could also project a sense of intelligence.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "butrick-hair",
+      "start_ms": 2215130,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-I know that, but... -David, you were right.",
+        "cue_start_ms": 2215130,
+        "near": [
+          {
+            "text": "It seems clear Starfleet never intended...",
+            "cue_start_ms": 2213712
+          },
+          {
+            "text": "I tried to tell you before.",
+            "cue_start_ms": 2216965
+          }
+        ]
+      },
+      "text": "Merritt Butrick got the part of David partly for his hair: blond like Besch's and curly like Shatner's.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Meyer liked that Butrick's hair was blond like Besch's and curly like Shatner's, making him a plausible child of the two.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "good-villain",
+      "start_ms": 2479519,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and round the Antares maelstrom",
+        "cue_start_ms": 2479519,
+        "near": [
+          {
+            "text": "I'll chase him round the moons of Nibia",
+            "cue_start_ms": 2476141
+          },
+          {
+            "text": "and round perdition's flames before I give him up.",
+            "cue_start_ms": 2482564
+          }
+        ]
+      },
+      "text": "Montalbán believed a good villain thinks he is in the right. His Khan justifies this hunt with his wife's death.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Montalbán said that he believed all good villains do villainous things, but think that they are acting for the \"right\" reasons",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Khan uses his anger at the death of his wife to justify his pursuit of Kirk",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-cg",
+      "start_ms": 2587001,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Project Genesis. A proposal to the Federation.",
+        "cue_start_ms": 2587001,
+        "near": [
+          {
+            "text": "-Security Scan approved. -Summary, please?",
+            "cue_start_ms": 2578743
+          },
+          {
+            "text": "-Carol Marcus. -Yes.",
+            "cue_start_ms": 2590672
+          }
+        ]
+      },
+      "text": "This Genesis demo is cinema's first sequence made entirely with computer graphics, animated by ILM.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "cinema's first entirely computer-generated sequence, ILM's animation for the demonstration of the effects of the Genesis Device on a barren planet.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-stars",
+      "start_ms": 2633548,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The device is delivered,",
+        "cue_start_ms": 2633548,
+        "near": [
+          {
+            "text": "a moon or other dead form.",
+            "cue_start_ms": 2630712
+          },
+          {
+            "text": "instantaneously causing what we call the Genesis Effect.",
+            "cue_start_ms": 2635008
+          }
+        ]
+      },
+      "text": "The animators made sure the stars behind the planet matched what you'd really see from a star light-years from Earth.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "the graphics team paid attention to detail such as ensuring that the stars visible in the background matched those visible from a real star light-years from Earth",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "saved-star-trek",
+      "start_ms": 2764804,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Admiral, sensors indicate a vessel in our area, closing fast.",
+        "cue_start_ms": 2764804,
+        "near": [
+          {
+            "text": "-You green-blooded, inhuman... -Bridge to Admiral Kirk.",
+            "cue_start_ms": 2761342
+          },
+          {
+            "text": "-What do you make of her? -It's one of ours, Admiral. It's Reliant.",
+            "cue_start_ms": 2769392
+          }
+        ]
+      },
+      "text": "Genesis began as \"the Omega system\", a weapon. Art director Michael Minor suggested a terraforming tool, and Bennett hugged him and said he'd saved Star Trek.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Minor suggested to Bennett that the device be turned into a terraforming tool instead. At the story conference the next day, Bennett hugged Minor and declared that he had saved Star Trek.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Sowards' draft, The Omega Syndrome, involved the theft of the Federation's ultimate weapon, the \"Omega system\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "never-meet",
+      "start_ms": 2851807,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Kirk, my old friend.",
+        "cue_start_ms": 2851807,
+        "near": [
+          {
+            "text": "Of course. We are one big happy fleet.",
+            "cue_start_ms": 2846427
+          },
+          {
+            "text": "Do you know the Klingon proverb that tells us,",
+            "cue_start_ms": 2855311
+          }
+        ]
+      },
+      "text": "Kirk and Khan never share a room in the film. Their scenes were shot four months apart, and Montalbán said his lines to the script girl.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Kirk and Khan never confront each other face-to-face during the film; all of their interactions are over a viewscreen or through communicators, and their scenes were filmed four months apart.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "\"I had to do my lines with the script girl, who, as you might imagine, sounded nothing like Bill [Shatner]\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "khan-theme",
+      "start_ms": 2919083,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fire!",
+        "cue_start_ms": 2919083,
+        "near": [
+          {
+            "text": "-They're locking phasers. -Raise shields.",
+            "cue_start_ms": 2916831
+          },
+          {
+            "text": "-Sulu, get those shields up. -Trying, sir.",
+            "cue_start_ms": 2935433
+          }
+        ]
+      },
+      "text": "Khan's seven-note brass theme has only hinted until now. It plays in full for the first time with Reliant's attack.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The seven-note brass theme was echoplexed to emphasize the character's ruminations about the past while on Ceti Alpha V, but does not play fully until Reliant's attack on the Enterprise.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wolfen",
+      "start_ms": 2953326,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I need air! I need air!",
+        "cue_start_ms": 2953326,
+        "near": [
+          {
+            "text": "I can't breathe. I can't breathe.",
+            "cue_start_ms": 2939979
+          },
+          {
+            "text": "I can't get power, sir.",
+            "cue_start_ms": 2960750
+          }
+        ]
+      },
+      "text": "The rhythm under the surprise attack is lifted from an attack theme in Wolfen, which itself owed a debt to Goldsmith's Alien.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "a rhythm that accompanies Khan's theme during the surprise attack borrows from an attack theme from Wolfen, in turn influenced by Goldsmith's score for Alien",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "regula-office",
+      "start_ms": 3448278,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Approaching Regula and Space Lab Regula I.",
+        "cue_start_ms": 3448278,
+        "near": [
+          {
+            "text": "I'm sorry, Scotty.",
+            "cue_start_ms": 3444441
+          },
+          {
+            "text": "Space Station Regula I, this is the Starship Enterprise.",
+            "cue_start_ms": 3451865
+          }
+        ]
+      },
+      "text": "Space station Regula I is the orbital office complex model from The Motion Picture, turned upside down and retouched.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The orbital office complex from The Motion Picture was inverted and retouched to become the Regula I space station.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "klingon-bridge",
+      "start_ms": 3588001,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Move out.",
+        "cue_start_ms": 3588001,
+        "near": [
+          {
+            "text": "Phasers on stun.",
+            "cue_start_ms": 3582663
+          }
+        ]
+      },
+      "text": "Regula's transporter room is the Klingon bridge set from The Motion Picture, redressed. It also serves as the Enterprise torpedo bay.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The Klingon bridge from The Motion Picture was redressed as the Regula I transporter room and the Enterprise's torpedo bay.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "winfield-gravity",
+      "start_ms": 3736775,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Made us say lies, do things.",
+        "cue_start_ms": 3736775,
+        "near": [
+          {
+            "text": "It's all right. You're safe now.",
+            "cue_start_ms": 3734314
+          },
+          {
+            "text": "But we beat him.",
+            "cue_start_ms": 3740904
+          }
+        ]
+      },
+      "text": "Meyer later worried the eel scenes were corny, but felt Paul Winfield's performance gave them weight.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Meyer thought in retrospect that the Ceti eel scenes might have been corny, but felt that Winfield's performance helped add gravity.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-freeze",
+      "start_ms": 3908822,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Go? Where are we going? -Where they went.",
+        "cue_start_ms": 3908822,
+        "near": [
+          {
+            "text": "Right. Let's go. Saavik?",
+            "cue_start_ms": 3904526
+          },
+          {
+            "text": "Suppose they went nowhere?",
+            "cue_start_ms": 3914369
+          }
+        ]
+      },
+      "text": "Meyer refused the old TV trick of freezing the actors during beaming. Scenes were shot so characters could keep talking mid-transport.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Meyer and the production staff were adamant about not using freeze frames for the transporter, as had been done in the original television series.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Scenes were shot so that conversations would continue while characters were in mid-transport",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jedda-phaser",
+      "start_ms": 4121201,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What is it?",
+        "cue_start_ms": 4121201,
+        "near": [
+          {
+            "text": "God's sakes!",
+            "cue_start_ms": 4117906
+          },
+          {
+            "text": "Khan, you bloodsucker!",
+            "cue_start_ms": 4143056
+          }
+        ]
+      },
+      "text": "Jedda's vaporizing took two takes: one with the cast, then actor John Vargas reacting alone in front of a blue screen, dissolved into an airbrushed effect.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The scene in which Terrell kills Jedda, a Regula scientist, by vaporizing him with a phaser was filmed in two takes.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "A blue screen was wheeled onto the set and actor John Vargas, the recipient of the phaser blast, acted out his response to being hit with the energy weapon.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cave-draft",
+      "start_ms": 4314769,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-We thought this was Genesis. -This?",
+        "cue_start_ms": 4314769,
+        "near": [
+          {
+            "text": "Enough to last a lifetime, if necessary.",
+            "cue_start_ms": 4309097
+          },
+          {
+            "text": "It took the Starfleet Corps of Engineers 10 months in spacesuits",
+            "cue_start_ms": 4320775
+          }
+        ]
+      },
+      "text": "One early draft had a twelve-page face-to-face fight between Kirk and Khan right here, inside the Genesis cave.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "This draft had a twelve-page face-to-face confrontation between Kirk and Khan inside the Genesis cave.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rebel-son",
+      "start_ms": 4445817,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My son.",
+        "cue_start_ms": 4445817,
+        "near": [
+          {
+            "text": "You show me a son that'd be happy to help him.",
+            "cue_start_ms": 4439685
+          },
+          {
+            "text": "My life that could have been",
+            "cue_start_ms": 4451489
+          }
+        ]
+      },
+      "text": "In the very first treatment, The War of the Generations, Kirk's son led a rebellion, with Khan behind it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "In his version, titled The War of the Generations, Kirk investigates a rebellion on a distant world and discovers that his son is the leader of the rebels.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "third-try",
+      "start_ms": 4604100,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I reprogrammed the simulation so it was possible to rescue the ship.",
+        "cue_start_ms": 4604100,
+        "near": [
+          {
+            "text": "-What? -He cheated.",
+            "cue_start_ms": 4608312
+          }
+        ]
+      },
+      "text": "Kirk's cheat came on his third attempt at the test.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Kobayashi Maru",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381206698",
+          "quote": "Kirk reveals that he beat the Kobayashi Maru as a cadet on his third attempt by reprogramming the simulation to make it possible to rescue the ship",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cloud-tank",
+      "start_ms": 4721258,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "but there is the Mutara Nebula at 1-5-3 mark 4.",
+        "cue_start_ms": 4721258,
+        "near": [
+          {
+            "text": "She can still outrun us and outgun us,",
+            "cue_start_ms": 4717755
+          },
+          {
+            "text": "Scotty, can we make it inside?",
+            "cue_start_ms": 4724637
+          }
+        ]
+      },
+      "text": "The Mutara Nebula is latex and ammonia injected into a tank of fresh and salt water, lit with colored gels.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The swirling nebula was created by injecting a latex rubber and ammonia mixture into a cloud tank filled with fresh and salt water.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The vibrant abstract colors of the nebula were simulated by lighting the tank using colored gels.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-fps",
+      "start_ms": 4849386,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If they go in there, we'll lose them.",
+        "cue_start_ms": 4849386,
+        "near": [
+          {
+            "text": "Reliant is closing.",
+            "cue_start_ms": 4837917
+          },
+          {
+            "text": "Explain it to them.",
+            "cue_start_ms": 4852515
+          }
+        ]
+      },
+      "text": "The nebula footage was shot at two frames per second, so it seems to swirl faster on screen.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "All the footage was shot at two frames per second to give the illusion of faster movement.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pickup-session",
+      "start_ms": 4927548,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'll say this for him, he's consistent.",
+        "cue_start_ms": 4927548,
+        "near": [
+          {
+            "text": "Full power! Damn you!",
+            "cue_start_ms": 4918789
+          },
+          {
+            "text": "We are now entering the Mutara Nebula.",
+            "cue_start_ms": 4931427
+          }
+        ]
+      },
+      "text": "The music for this nebula battle came late: it was recorded at a separate pickup session on April 30.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "A pickup session was held on April 30 to record music for the Mutara nebula battle",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "damage-aluminum",
+      "start_ms": 5046959,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Aft torpedoes, fire!",
+        "cue_start_ms": 5046959,
+        "near": [
+          {
+            "text": "-Phaser lock inoperative, sir. -Best guess, Mr. Sulu. Fire when ready.",
+            "cue_start_ms": 5034029
+          },
+          {
+            "text": "Hold your course.",
+            "cue_start_ms": 5057553
+          }
+        ]
+      },
+      "text": "No model was harmed in this fight. Damage to the Enterprise is colored aluminum pieces peeled off; phaser hits are stop motion.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Damage to the Enterprise was cosmetic, and simulated with pieces of aluminum that were colored or peeled off. Phaser damage was created using stop motion.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bigger-reliant",
+      "start_ms": 5451404,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They're on a build-up to detonation.",
+        "cue_start_ms": 5451404,
+        "near": [
+          {
+            "text": "-It's the Genesis wave. -What?",
+            "cue_start_ms": 5448985
+          },
+          {
+            "text": "-How soon? -We encoded four minutes.",
+            "cue_start_ms": 5455283
+          }
+        ]
+      },
+      "text": "Larger versions of the Reliant model were built just so they could be blown up.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The script called for large-scale damage to the Reliant, so larger versions of the ship's model were created to be blown up.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ahab-verbatim",
+      "start_ms": 5660322,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"For hate's sake I spit my last breath at thee.\"",
+        "cue_start_ms": 5660322,
+        "near": [
+          {
+            "text": "\"From hell's heart I stab at thee.",
+            "cue_start_ms": 5654232
+          },
+          {
+            "text": "-Sir, the mains are back online. -Bless you, Scotty. Go, Sulu!",
+            "cue_start_ms": 5680216
+          }
+        ]
+      },
+      "text": "These final lines come straight out of Herman Melville: Ahab's last tirade, verbatim.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Khan quotes Ahab's tirade at the end of the novel verbatim with his final lines",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "deliberately borrows heavily from Herman Melville's Moby-Dick",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dead-already",
+      "start_ms": 5799377,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's too late.",
+        "cue_start_ms": 5799377,
+        "near": [
+          {
+            "text": "-He'll die. -Sir, he's dead already.",
+            "cue_start_ms": 5792078
+          },
+          {
+            "text": "Spock!",
+            "cue_start_ms": 5823776
+          }
+        ]
+      },
+      "text": "DeForest Kelley felt \"He's dead, Jim\" would ruin the moment, so Scotty says \"he's dead already\" instead.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Kelley felt that McCoy speaking his catchphrase \"he's dead, Jim\" during Spock's death scene would ruin the moment's seriousness, so Doohan instead says the line \"he's dead already\" to Kirk.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "three-days",
+      "start_ms": 5876079,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The needs of the many outweigh...",
+        "cue_start_ms": 5876079,
+        "near": [
+          {
+            "text": "It is logical.",
+            "cue_start_ms": 5871032
+          },
+          {
+            "text": "-The needs of the few. -Or the one.",
+            "cue_start_ms": 5881709
+          }
+        ]
+      },
+      "text": "Spock's death was shot over three days with no visitors allowed. Shatner wanted a frosted divider here instead of clear glass, and was overruled.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Spock's death was shot over three days, during which no visitors were allowed on set.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Shatner disagreed with having a clear glass separation between Spock and Kirk during the death scene",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nimoy-return",
+      "start_ms": 5922917,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I have been, and always shall be, your friend.",
+        "cue_start_ms": 5922917,
+        "near": [
+          {
+            "text": "Spock.",
+            "cue_start_ms": 5909821
+          },
+          {
+            "text": "Live long and prosper.",
+            "cue_start_ms": 5934721
+          }
+        ]
+      },
+      "text": "Nimoy came back only for a blaze-of-glory death. He enjoyed filming so much he asked for a way for Spock to return later.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Nimoy had such a positive experience during filming that he asked if he could add a way for Spock to return in a later film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "torpedo-dolly",
+      "start_ms": 5998534,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "this death takes place in the shadow of new life,",
+        "cue_start_ms": 5998534,
+        "near": [
+          {
+            "text": "And yet it should be noted that, in the midst of our sorrow,",
+            "cue_start_ms": 5994530
+          },
+          {
+            "text": "the sunrise of a new world,",
+            "cue_start_ms": 6001954
+          }
+        ]
+      },
+      "text": "To track the coffin into the launcher, producer Robert Sallin put a dolly in the trough and steered it from above, sparing a set rebuild.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Sallin suggested putting a dolly into the trough and controlling it from above with an offset arm",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "amazing-grace",
+      "start_ms": 6041244,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Honors!",
+        "cue_start_ms": 6041244,
+        "near": [
+          {
+            "text": "human.",
+            "cue_start_ms": 6038199
+          },
+          {
+            "text": "Come.",
+            "cue_start_ms": 6127872
+          }
+        ]
+      },
+      "text": "The bagpipe lament was actor James Doohan's own suggestion.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Scott's rendition of \"Amazing Grace\" on the bagpipes was James Doohan's idea.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vulcans-cry",
+      "start_ms": 6070000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Honors!",
+        "cue_start_ms": 6041244,
+        "near": [
+          {
+            "text": "human.",
+            "cue_start_ms": 6038199
+          },
+          {
+            "text": "Come.",
+            "cue_start_ms": 6127872
+          }
+        ]
+      },
+      "text": "Saavik's tears at the funeral worried the crew. Meyer said that's what makes this such an interesting Vulcan.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "'But Vulcans don't cry', and I said, 'Well, that's what makes this such an interesting Vulcan.'",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "death-threats",
+      "start_ms": 6308552,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"It's a far, far better thing I do than I have ever done before.",
+        "cue_start_ms": 6308552,
+        "near": [
+          {
+            "text": "He's really not dead, as long as we remember him.",
+            "cue_start_ms": 6297124
+          },
+          {
+            "text": "\"A far better resting place I go to",
+            "cue_start_ms": 6315518
+          }
+        ]
+      },
+      "text": "Word of Spock's death leaked during production. Fans protested, one bought trade ads urging Paramount to change it, and Nimoy got death threats.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "\"Trekkies\" wrote letters to protest, one paid for trade press advertisements urging Paramount to change the plot, and Nimoy even received death threats.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "golden-gate",
+      "start_ms": 6338499,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Young.",
+        "cue_start_ms": 6338499,
+        "near": [
+          {
+            "text": "You okay, Jim? How do you feel?",
+            "cue_start_ms": 6331617
+          },
+          {
+            "text": "I feel young.",
+            "cue_start_ms": 6343921
+          }
+        ]
+      },
+      "text": "Test audiences found the ending too dark, so the casket scene was added. It was shot in a corner of Golden Gate Park with smoke machines.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Test audiences reacted badly to Spock's death and the film's ending's dark tone",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "the casket scene was filmed in an overgrown corner of San Francisco's Golden Gate Park, using smoke machines to add a primal atmosphere",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nimoy-surprise",
+      "start_ms": 6422333,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "These are the continuing voyages of the Starship Enterprise.",
+        "cue_start_ms": 6422333,
+        "near": [
+          {
+            "text": "Space, the final frontier.",
+            "cue_start_ms": 6418329
+          },
+          {
+            "text": "Her ongoing mission, to explore strange new worlds,",
+            "cue_start_ms": 6429423
+          }
+        ]
+      },
+      "text": "Nimoy didn't know about this closing monologue or the casket scene until he saw the finished film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The scene of Spock's casket on the planet and Nimoy's closing monologue were added",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Nimoy did not know about the scene until he saw the film",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "opening-record",
+      "start_ms": 6470000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to boldly go where no man has gone before.",
+        "cue_start_ms": 6441852,
+        "near": [
+          {
+            "text": "to seek out new life forms and new civilizations,",
+            "cue_start_ms": 6436013
+          }
+        ]
+      },
+      "text": "Its opening weekend took $14,347,221, at the time the biggest opening weekend in history.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "It made $14,347,221 in its opening weekend, at the time the largest opening weekend gross in history.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cheap-vhs",
+      "start_ms": 6520000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to boldly go where no man has gone before.",
+        "cue_start_ms": 6441852,
+        "near": [
+          {
+            "text": "to seek out new life forms and new civilizations,",
+            "cue_start_ms": 6436013
+          }
+        ]
+      },
+      "text": "Paramount sold the tape for $39.95, $40 under the going price, and sold a record 120,000 copies. It helped move video from rentals to sales.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The studio sold the VHS for $39.95, $40 below contemporary movie cassette prices and it sold a record 120,000 copies.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "saved-franchise",
+      "start_ms": 6570000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to boldly go where no man has gone before.",
+        "cue_start_ms": 6441852,
+        "near": [
+          {
+            "text": "to seek out new life forms and new civilizations,",
+            "cue_start_ms": 6436013
+          }
+        ]
+      },
+      "text": "Entertainment Weekly's Marc Bernardin went as far as crediting it with saving Star Trek.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Marc Bernardin of Entertainment Weekly went further, calling The Wrath of Khan \"the film that, by most accounts, saved Star Trek as we know it\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "into-darkness",
+      "start_ms": 6620000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to boldly go where no man has gone before.",
+        "cue_start_ms": 6441852,
+        "near": [
+          {
+            "text": "to seek out new life forms and new civilizations,",
+            "cue_start_ms": 6436013
+          }
+        ]
+      },
+      "text": "J. J. Abrams counts it as a favorite, and his Star Trek Into Darkness borrows heavily from it. Bryan Singer cited it as an influence on X2.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Abrams' second entry in the relaunched film series, Star Trek Into Darkness, drew significantly from Wrath of Khan.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Director Bryan Singer cited the film as an influence on X2",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "registry",
+      "start_ms": 6670000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to boldly go where no man has gone before.",
+        "cue_start_ms": 6441852,
+        "near": [
+          {
+            "text": "to seek out new life forms and new civilizations,",
+            "cue_start_ms": 6436013
+          }
+        ]
+      },
+      "text": "In December 2024 the Library of Congress added it to the National Film Registry.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "In December 2024, the film was deemed \"culturally, historically, or aesthetically significant\" by the United States Library of Congress",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

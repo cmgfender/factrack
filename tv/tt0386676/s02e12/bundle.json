@@ -1,0 +1,579 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Office: The Injury",
+  "ids": {
+    "imdb": "tt0386676"
+  },
+  "episode": {
+    "season": 2,
+    "episode": 12
+  },
+  "reference": {
+    "runtime_ms": 1237134,
+    "release": "The.Office.US.S02E12.1080p.WEB-DL.DD5.1.H.264-XEON.en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "sunshine",
+    "hinge",
+    "bumper",
+    "name",
+    "player",
+    "butter",
+    "boxes",
+    "hanks",
+    "merchant",
+    "ryan",
+    "spray",
+    "kaling",
+    "record"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-20",
+      "runtime_ms": 1237134,
+      "notes": {
+        "boxes": 648248,
+        "bumper": 160494,
+        "butter": 408976,
+        "hanks": 712012,
+        "hinge": 66500,
+        "kaling": 1101835,
+        "merchant": 749416,
+        "name": 227127,
+        "player": 351318,
+        "record": 1214080,
+        "ryan": 892959,
+        "spray": 1052619,
+        "sunshine": 43411
+      },
+      "quiet": []
+    }
+  },
+  "notes": [
+    {
+      "id": "boxes",
+      "start_ms": 648248,
+      "duration_ms": 6200,
+      "anchor": {
+        "text": "Mail Boxes, Etc.",
+        "cue_start_ms": 648248,
+        "near": [
+          {
+            "text": "I'm not disabled, and neither are you.",
+            "cue_start_ms": 641041
+          },
+          {
+            "text": "Okay, what does this look like to you, Stanley?",
+            "cue_start_ms": 643877
+          },
+          {
+            "text": "Well, you know what?",
+            "cue_start_ms": 654554
+          },
+          {
+            "text": "are not things to be laughed at",
+            "cue_start_ms": 658058
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Stanley’s comparing the bandages to a shipping store. UPS took over Mail Boxes Etc. in 2001.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "When Michael asks the office what his foot looks like, Stanley replies, \"Mail Boxes Etc.\", a reference to the name of a company absorbed by UPS in 2001.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bumper",
+      "start_ms": 160494,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "You forgot your bumper!",
+        "cue_start_ms": 160494,
+        "near": [
+          {
+            "text": "Oh, my God. Oh, my gosh. Is he okay?",
+            "cue_start_ms": 153120
+          },
+          {
+            "text": "He's still driving.",
+            "cue_start_ms": 156957
+          },
+          {
+            "text": "Please don't send Dwight.",
+            "cue_start_ms": 164064
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Dwight’s parking lot disaster made IGN’s list of the best moments from the opening two seasons. It landed in seventh place.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "IGN ranked the scene with Dwight getting in a car accident as its seventh-best moment in the first two seasons, noting that \"[t]he fact that this show can get such inspired and unusual comedy from what is essentially a puke joke is a testament to how clever The Office is.\" Rolling Stone named the same scene as the twentieth-funniest in The Office's first three seasons.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "butter",
+      "start_ms": 408976,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "I want you to rub butter on my foot.",
+        "cue_start_ms": 408976,
+        "near": [
+          {
+            "text": "Come here, please.",
+            "cue_start_ms": 405172
+          },
+          {
+            "text": "Tell me before I come there.",
+            "cue_start_ms": 406673
+          },
+          {
+            "text": "I have Country Crock.",
+            "cue_start_ms": 413280
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In a deleted scene, Angela catches a whiff of the butter on Michael’s foot and thinks someone’s making popcorn.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "Cut scenes from the episode include Ryan forging a handicapped parking permit at Michael's orders, Angela mistaking the smell of Michael applying butter to his burn for freshly made popcorn, and Dwight running the photocopy machine with the lid raised and the document he intended to copy still clutched in his hands.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hanks",
+      "start_ms": 712012,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "I think that's from Big.",
+        "cue_start_ms": 712012,
+        "near": [
+          {
+            "text": "Forrest Gump, mentally challenged.",
+            "cue_start_ms": 706573
+          },
+          {
+            "text": "Philadelphia... AIDS.",
+            "cue_start_ms": 709543
+          },
+          {
+            "text": "I don't think so, no.",
+            "cue_start_ms": 713780
+          },
+          {
+            "text": "Yeah, he's dancing on a piano with Robert Loggia.",
+            "cue_start_ms": 716116
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Michael has Tom Hanks on the wall twice. The photo he thinks is from Philadelphia actually comes from Big.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "During Michael's seminar on famous disabled people, two pictures on the wall are of Tom Hanks: one from the 1994 film Forrest Gump, and one from the 1988 film Big, which Michael confuses for the 1993 film Philadelphia.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hinge",
+      "start_ms": 66500,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Then I wake up to the smell of crackling bacon.",
+        "cue_start_ms": 66500,
+        "near": [
+          {
+            "text": "When I wake up, I plug in the grill.",
+            "cue_start_ms": 62129
+          },
+          {
+            "text": "I go back to sleep again.",
+            "cue_start_ms": 64865
+          },
+          {
+            "text": "It is delicious. It's good for me.",
+            "cue_start_ms": 70471
+          },
+          {
+            "text": "It's a perfect way to start the day.",
+            "cue_start_ms": 72840
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The grill’s top sits on a floating hinge to fit different thicknesses of food. The slope underneath lets the fat run off.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: George Foreman Grill",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391063361",
+          "quote": "The original intention was to create an indoor grill that cooked on both sides at once.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: George Foreman Grill",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391063361",
+          "quote": "Boehm designed the product with a floating hinge and slanted grilling surface to accommodate foods of differing thicknesses and drain fat away from the food.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kaling",
+      "start_ms": 1101835,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "a head injury or a foot injury?",
+        "cue_start_ms": 1101835,
+        "near": [
+          {
+            "text": "Come on, Dwight.",
+            "cue_start_ms": 1090590
+          },
+          {
+            "text": "Doctor, what is more serious,",
+            "cue_start_ms": 1099466
+          },
+          {
+            "text": "A head injury.",
+            "cue_start_ms": 1103770
+          },
+          {
+            "text": "Well, you don't have all the information.",
+            "cue_start_ms": 1105105
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The person who put Michael and Dwight through all this also plays Kelly Kapoor. Mindy Kaling wrote the episode.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "\"The Injury\" was written by Mindy Kaling, who also acts for the show as customer service representative Kelly Kapoor.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "merchant",
+      "start_ms": 749416,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "Hey, everyone. I'm Billy Merchant.",
+        "cue_start_ms": 749416,
+        "near": [
+          {
+            "text": "Sorry I'm late.",
+            "cue_start_ms": 743577
+          },
+          {
+            "text": "Somebody parked in the handicapped parking space.",
+            "cue_start_ms": 744845
+          },
+          {
+            "text": "You may have seen me around here before.",
+            "cue_start_ms": 751418
+          },
+          {
+            "text": "I'm the properties manager of this office park.",
+            "cue_start_ms": 753019
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Marcus York says he went blank on his lines the first time through this scene. Being around the cast made him nervous.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "The episode guest starred Marcus York as Billy Merchant.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "York recalls being nervous during filming, and \"drawing a blank\" on his lines during the first 'run-through', because of his anxiousness around the cast members, but soon Marcus \"smoothed-out\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "name",
+      "start_ms": 227127,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Burned my foot, Pam.",
+        "cue_start_ms": 227127,
+        "near": [
+          {
+            "text": "Oh, did you explain... why?",
+            "cue_start_ms": 221155
+          },
+          {
+            "text": "No, I didn't mention that you cooked your foot.",
+            "cue_start_ms": 224458
+          },
+          {
+            "text": "Please stop popping my cast.",
+            "cue_start_ms": 229830
+          },
+          {
+            "text": "So where are you shipping your foot?",
+            "cue_start_ms": 235602
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The working title was “My Grilled Foot.” Mindy Kaling worried people would see that in the listings and skip it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "According to BJ Novak, the episode was originally going to be called \"My Grilled Foot\", but writer Mindy Kaling thought it was \"too weird for people to tune in and watch that\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "player",
+      "start_ms": 351318,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Yeah, they're like an iPod, only they're better.",
+        "cue_start_ms": 351318,
+        "near": [
+          {
+            "text": "Oh, man, is that a Prism Duro Sport?",
+            "cue_start_ms": 346212
+          },
+          {
+            "text": "You've seen one of these?",
+            "cue_start_ms": 349717
+          },
+          {
+            "text": "'Cause they're chunkier and more solid.",
+            "cue_start_ms": 354054
+          },
+          {
+            "text": "Roy gave it to me for Christmas.",
+            "cue_start_ms": 356590
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The music player Roy gave Pam is the show’s answer to the iPod. Its wonderfully awkward name is the Prism DuroSport.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "The \"Prism DuroSport\" that Pam received from Roy as a Christmas present serves as a knock off of the popular music device, the iPod.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "record",
+      "start_ms": 1214080,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "for a concussion, so he'll probably even",
+        "cue_start_ms": 1214080,
+        "near": [
+          {
+            "text": "that Dwight's gonna be okay.",
+            "cue_start_ms": 1210843
+          },
+          {
+            "text": "The doctor said there's a really simple treatment",
+            "cue_start_ms": 1212245
+          },
+          {
+            "text": "be back at work tomorrow.",
+            "cue_start_ms": 1216349
+          },
+          {
+            "text": "I just, uh, thought you'd wanna know that.",
+            "cue_start_ms": 1219252
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The grilled foot brought in 10.3 million viewers. The episode beat the pilot to set a new audience record for the show.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "The episode was viewed by 10.3 million viewers, making it the highest-rated episode of The Office at the time, beating the series' pilot, which received a Nielsen rating of only 5.0.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ryan",
+      "start_ms": 892959,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Ryan brought me some chocolate pudding,",
+        "cue_start_ms": 892959,
+        "near": [
+          {
+            "text": "- You sure? - Yeah.",
+            "cue_start_ms": 888555
+          },
+          {
+            "text": "You know what? I feel better.",
+            "cue_start_ms": 890757
+          },
+          {
+            "text": "and his kindness healed my foot.",
+            "cue_start_ms": 894761
+          },
+          {
+            "text": "I am feelin' better.",
+            "cue_start_ms": 900033
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ryan’s errands got even stranger in a deleted scene. Michael had him fake a parking permit for people with disabilities.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "Cut scenes from the episode include Ryan forging a handicapped parking permit at Michael's orders, Angela mistaking the smell of Michael applying butter to his burn for freshly made popcorn, and Dwight running the photocopy machine with the lid raised and the document he intended to copy still clutched in his hands.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spray",
+      "start_ms": 1052619,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "Stop spraying! Give me the bottle!",
+        "cue_start_ms": 1052619,
+        "near": [
+          {
+            "text": "- Michael, stop! - Just give it!",
+            "cue_start_ms": 1049883
+          },
+          {
+            "text": "- Michael, stop! - Just... stop it!",
+            "cue_start_ms": 1051151
+          },
+          {
+            "text": "- Stop! - Stop spraying me!",
+            "cue_start_ms": 1054821
+          },
+          {
+            "text": "Give me the bottle!",
+            "cue_start_ms": 1056523
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Of everything John Krasinski got to film for this episode, the ride in the van was his favorite.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "John Krasinski said that the van scene was his favorite to shoot, and that it \"will go down in history as one of the most fun moments I've ever been a part of\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sunshine",
+      "start_ms": 43411,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "You burned your foot on a Foreman Grill?",
+        "cue_start_ms": 43411,
+        "near": [
+          {
+            "text": "Very badly, on my Foreman Grill,",
+            "cue_start_ms": 37638
+          },
+          {
+            "text": "and I now need someone to come and bring me into work.",
+            "cue_start_ms": 40207
+          },
+          {
+            "text": "I enjoy having breakfast in bed.",
+            "cue_start_ms": 46881
+          },
+          {
+            "text": "I like waking up to the smell of bacon.",
+            "cue_start_ms": 48449
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Michael originally fell asleep in the sun. He’d remembered sunscreen everywhere except his foot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "The original plan was for Michael to have fallen asleep in the sun, while having sunblock all over him, except for his foot.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "format": "factrack/0.2",
+  "title": "Star Trek: The City on the Edge of Forever",
+  "ids": {
+    "imdb": "tt0060028"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 28
+  },
+  "reference": {
+    "runtime_ms": 2960000,
+    "release": "Star.trek.TOS.s01e28.The.City.on.the.Edge.of.Forever"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "ten-months",
+      "start_ms": 16959,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Stay on top of it, Sulu. - We're holding orbit.",
+        "cue_start_ms": 16959,
+        "near": [
+          {
+            "text": "The helm is sluggish.",
+            "cue_start_ms": 20296
+          }
+        ]
+      },
+      "text": "Getting this script right took over ten months, from Harlan Ellison's pitch to Gene Roddenberry's final rewrite. Ellison and Roddenberry feuded over it for the rest of Roddenberry's life.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The City on the Edge of Forever",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382946733",
+          "quote": "The writing of this episode took over ten months, from the initial pitch by Harlan Ellison to the final re-write by Gene Roddenberry.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: The City on the Edge of Forever",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382946733",
+          "quote": "The experience led to animosity between Ellison and Roddenberry for the rest of the latter's life",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mayberry",
+      "start_ms": 879929,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We seem to be costumed a little out of step with the time.",
+        "cue_start_ms": 879929,
+        "near": [
+          {
+            "text": "It was called ''Depression'', circa 1 930. Quite barbaric.",
+            "cue_start_ms": 866036
+          },
+          {
+            "text": "I'm going to be difficult to explain in any case.",
+            "cue_start_ms": 884226
+          }
+        ]
+      },
+      "text": "This street is the Desilu Forty Acres backlot, also used for The Andy Griffith Show. Floyd's barbershop is in some shots.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The City on the Edge of Forever",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382946733",
+          "quote": "The shoot began on location at the Desilu Forty Acres",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: The City on the Edge of Forever",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382946733",
+          "quote": "on the set that had been used for other series such as The Andy Griffith Show, with Floyd's barbershop appearing in some of the shots",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-nazi",
+      "start_ms": 1966683,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Edith Keeler is the focal point in time we've been looking for,",
+        "cue_start_ms": 1966683,
+        "near": [
+          {
+            "text": "You must be mistaken. They both can't be true.",
+            "cue_start_ms": 1960926
+          },
+          {
+            "text": "the point in time that we and Dr McCoy have been drawn to.",
+            "cue_start_ms": 1970938
+          }
+        ]
+      },
+      "text": "Joan Collins later remembered Edith as a Nazi sympathizer. She isn't, and Ellison said it was never meant as part of her.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The City on the Edge of Forever",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382946733",
+          "quote": "Collins later incorrectly recalled Keeler as a Nazi sympathiser",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: The City on the Edge of Forever",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382946733",
+          "quote": "Ellison said in response that this was not an intended character trait.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hugo",
+      "start_ms": 2911090,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We were successful.",
+        "cue_start_ms": 2911090,
+        "near": [
+          {
+            "text": "What happened, sir? You only left a moment ago.",
+            "cue_start_ms": 2905041
+          },
+          {
+            "text": "Time has resumed its shape. All is as it was before.",
+            "cue_start_ms": 2920269
+          }
+        ]
+      },
+      "text": "It won the 1968 Hugo for Best Dramatic Presentation. No Star Trek episode won again for 25 years, until TNG's \"The Inner Light\".",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The City on the Edge of Forever",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382946733",
+          "quote": "was awarded the Hugo Award in 1968 for the \"Best Dramatic Presentation\"",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: The City on the Edge of Forever",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382946733",
+          "quote": "It was 25 years before another Star Trek television program won that award again, the next occasion being for the episode \"The Inner Light\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

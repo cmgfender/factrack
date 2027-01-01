@@ -1,0 +1,153 @@
+{
+  "format": "factrack/0.2",
+  "title": "Game of Thrones: The Rains of Castamere",
+  "ids": {
+    "imdb": "tt0944947"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 9
+  },
+  "reference": {
+    "runtime_ms": 2925297,
+    "release": "Game.of.Thrones.S03E09.1080p.BluRay.x265-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "slaughter-under-trust",
+      "start_ms": 268685,
+      "duration_ms": 12000,
+      "anchor": {
+        "text": "I extend to you my hospitality",
+        "cue_start_ms": 268685,
+        "near": [
+          {
+            "text": "Walder: My honored guests,",
+            "cue_start_ms": 258341
+          },
+          {
+            "text": "be welcome within my walls and at my table.",
+            "cue_start_ms": 262387
+          },
+          {
+            "text": "and protection in the light of the seven.",
+            "cue_start_ms": 271188
+          }
+        ]
+      },
+      "text": "Scotland once had a law, \"slaughter under trust\", against killing people who had accepted your hospitality. It came up after the Massacre of Glencoe, one of Martin's inspirations here.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Massacre of Glencoe",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383704394",
+          "quote": "A Commission was set up to determine whether there was a case to answer under 'Slaughter under trust', a Scottish act introduced in 1587 to reduce endemic feuding. The law applied to murder committed in \"cold blood\", when articles of surrender had been agreed, or hospitality accepted.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Massacre of Glencoe",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383704394",
+          "quote": "George R. R. Martin, cites the Glencoe Massacre and the Black Dinner as his two historical inspirations for the infamous Red Wedding",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hardest-thing",
+      "start_ms": 1836710,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Lord edmure,",
+        "cue_start_ms": 1836710,
+        "near": [
+          {
+            "text": "I hope I'm not a disappointment to you.",
+            "cue_start_ms": 1840797
+          },
+          {
+            "text": "You're a delight to me, my lady.",
+            "cue_start_ms": 1852142
+          },
+          {
+            "text": "You may now cloak the bride and bring her under your protection.",
+            "cue_start_ms": 1855937
+          }
+        ]
+      },
+      "text": "Martin calls what follows the hardest thing he ever wrote. He skipped the chapter and only returned to it once the rest of the book was done.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Rains of Castamere",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388381544",
+          "quote": "Martin has said the Red Wedding was the hardest thing he has ever written.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Rains of Castamere",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388381544",
+          "quote": "It was so painful for him that he skipped the chapter and continued writing, and only when the rest of the book was finished, he \"forced himself\" to come back to the dreaded scene.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "castamere-song",
+      "start_ms": 2590046,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "Hound: Doesn't sound like it's over.",
+        "cue_start_ms": 2590046,
+        "near": [
+          {
+            "text": "Got salt pork for the feast.",
+            "cue_start_ms": 2585541
+          },
+          {
+            "text": "The feast is over.",
+            "cue_start_ms": 2587251
+          },
+          {
+            "text": "If I tell you it's over, it's over.",
+            "cue_start_ms": 2592090
+          },
+          {
+            "text": "Turn this cart around and get the hell out of here.",
+            "cue_start_ms": 2595718
+          }
+        ]
+      },
+      "text": "The band is playing \"The Rains of Castamere\", Martin's song about Tywin Lannister wiping out a rebel house. Ramin Djawadi wrote the tune in 2011.",
+      "category": "music",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Rains of Castamere (song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386290568",
+          "quote": "The lyrics were written by George R. R. Martin in the novel A Storm of Swords, published in 2000, and the song was composed by Ramin Djawadi in 2011",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: The Rains of Castamere (song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386290568",
+          "quote": "The song recounts the ruthlessness of the character Tywin Lannister in destroying House Reyne",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

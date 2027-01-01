@@ -1,0 +1,101 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Office: The Injury",
+  "ids": {
+    "imdb": "tt0386676"
+  },
+  "episode": {
+    "season": 2,
+    "episode": 12
+  },
+  "reference": {
+    "runtime_ms": 1237134,
+    "release": "The.Office.US.S02E12.1080p.WEB-DL.DD5.1.H.264-XEON.en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "sunshine",
+      "start_ms": 43411,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "You burned your foot on a Foreman Grill?",
+        "cue_start_ms": 43411,
+        "near": [
+          {
+            "text": "Very badly, on my Foreman Grill,",
+            "cue_start_ms": 37638
+          },
+          {
+            "text": "and I now need someone to come and bring me into work.",
+            "cue_start_ms": 40207
+          },
+          {
+            "text": "I enjoy having breakfast in bed.",
+            "cue_start_ms": 46881
+          },
+          {
+            "text": "I like waking up to the smell of bacon.",
+            "cue_start_ms": 48449
+          }
+        ]
+      },
+      "text": "Michael originally fell asleep in the sun. He’d remembered sunscreen everywhere except his foot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "The original plan was for Michael to have fallen asleep in the sun, while having sunblock all over him, except for his foot.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ryan",
+      "start_ms": 892959,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Ryan brought me some chocolate pudding,",
+        "cue_start_ms": 892959,
+        "near": [
+          {
+            "text": "- You sure? - Yeah.",
+            "cue_start_ms": 888555
+          },
+          {
+            "text": "You know what? I feel better.",
+            "cue_start_ms": 890757
+          },
+          {
+            "text": "and his kindness healed my foot.",
+            "cue_start_ms": 894761
+          },
+          {
+            "text": "I am feelin' better.",
+            "cue_start_ms": 900033
+          }
+        ]
+      },
+      "text": "Ryan’s errands got even stranger in a deleted scene. Michael had him fake a parking permit for people with disabilities.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Office: The Injury",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387313700",
+          "quote": "Cut scenes from the episode include Ryan forging a handicapped parking permit at Michael's orders, Angela mistaking the smell of Michael applying butter to his burn for freshly made popcorn, and Dwight running the photocopy machine with the lid raised and the document he intended to copy still clutched in his hands.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

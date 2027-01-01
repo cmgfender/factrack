@@ -1,0 +1,331 @@
+{
+  "format": "factrack/0.2",
+  "title": "Star Trek II: The Wrath of Khan",
+  "ids": {
+    "imdb": "tt0084726"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6780000,
+    "release": "Star Trek II The Wrath of Khan 1982 1080p BluRay DTS x264-CtrlHD",
+    "edition": "Theatrical Cut"
+  },
+  "editions": [
+    {
+      "edition": "Director's Edition",
+      "runtime_ms": 6990000,
+      "map": [
+        [
+          0,
+          589504,
+          750
+        ],
+        [
+          597391,
+          1648812,
+          12135
+        ],
+        [
+          1706624,
+          1990945,
+          59974
+        ],
+        [
+          1991450,
+          2225138,
+          72903
+        ],
+        [
+          2242326,
+          2743656,
+          81620
+        ],
+        [
+          2744160,
+          3353432,
+          97968
+        ],
+        [
+          3425341,
+          3443814,
+          117486
+        ],
+        [
+          3446278,
+          4685554,
+          182051
+        ],
+        [
+          4703659,
+          4868904,
+          192603
+        ],
+        [
+          4874288,
+          6780000,
+          208576
+        ]
+      ]
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "kobayashi-invented",
+      "start_ms": 181098,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain's Log, Stardate 8130.3.",
+        "cue_start_ms": 181098,
+        "near": [
+          {
+            "text": "Starship Enterprise on training mission to Gamma Hydra,",
+            "cue_start_ms": 185853
+          }
+        ]
+      },
+      "text": "This is the debut of the Kobayashi Maru, Starfleet's unwinnable test. It was invented for this film and has been part of Star Trek ever since.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Kobayashi Maru",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381206698",
+          "quote": "The Kobayashi Maru test was invented for the 1982 film Star Trek II: The Wrath of Khan, and it has since been referred to and depicted in numerous other Star Trek media.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-chest",
+      "start_ms": 1155071,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You are in a position to demand nothing, sir.",
+        "cue_start_ms": 1155071,
+        "near": [
+          {
+            "text": "What do you want with us? Sir, I demand to be...",
+            "cue_start_ms": 1152777
+          },
+          {
+            "text": "I, on the other hand, am in a position to grant nothing.",
+            "cue_start_ms": 1160910
+          }
+        ]
+      },
+      "text": "That chest is real. Asked for years about a prosthetic, Meyer said Montalbán, 61 during filming, was \"one strong cookie\" and nothing was added.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Khan Noonien Singh",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388274065",
+          "quote": "Meyer replied in audio commentary for the film that Montalbán (who was 61 during filming) is \"one strong cookie\" and that no prosthetics were applied to the actor's sizeable frame.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "forklift-model",
+      "start_ms": 1884633,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We are free and clear to navigate.",
+        "cue_start_ms": 1884633,
+        "near": [
+          {
+            "text": "Ahead one-quarter impulse power.",
+            "cue_start_ms": 1811768
+          },
+          {
+            "text": "Course heading, Captain?",
+            "cue_start_ms": 1886677
+          }
+        ]
+      },
+      "text": "The effects crews hated the Enterprise model: it took eight people to mount it and a forklift to move it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "the Enterprise was hated by the effects artists and cameramen; it took eight people to mount the model, and a forklift truck to move it.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "never-meet",
+      "start_ms": 2851807,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Kirk, my old friend.",
+        "cue_start_ms": 2851807,
+        "near": [
+          {
+            "text": "Of course. We are one big happy fleet.",
+            "cue_start_ms": 2846427
+          },
+          {
+            "text": "Do you know the Klingon proverb that tells us,",
+            "cue_start_ms": 2855311
+          }
+        ]
+      },
+      "text": "Kirk and Khan never share a room in the film. Their scenes were shot four months apart, and Montalbán said his lines to the script girl.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Kirk and Khan never confront each other face-to-face during the film; all of their interactions are over a viewscreen or through communicators, and their scenes were filmed four months apart.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "\"I had to do my lines with the script girl, who, as you might imagine, sounded nothing like Bill [Shatner]\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jedda-phaser",
+      "start_ms": 4121201,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What is it?",
+        "cue_start_ms": 4121201,
+        "near": [
+          {
+            "text": "God's sakes!",
+            "cue_start_ms": 4117906
+          },
+          {
+            "text": "Khan, you bloodsucker!",
+            "cue_start_ms": 4143056
+          }
+        ]
+      },
+      "text": "Jedda's vaporizing took two takes: one with the cast, then actor John Vargas reacting alone in front of a blue screen, dissolved into an airbrushed effect.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The scene in which Terrell kills Jedda, a Regula scientist, by vaporizing him with a phaser was filmed in two takes.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "A blue screen was wheeled onto the set and actor John Vargas, the recipient of the phaser blast, acted out his response to being hit with the energy weapon.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pickup-session",
+      "start_ms": 4927548,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'll say this for him, he's consistent.",
+        "cue_start_ms": 4927548,
+        "near": [
+          {
+            "text": "Full power! Damn you!",
+            "cue_start_ms": 4918789
+          },
+          {
+            "text": "We are now entering the Mutara Nebula.",
+            "cue_start_ms": 4931427
+          }
+        ]
+      },
+      "text": "The music for this nebula battle came late: it was recorded at a separate pickup session on April 30.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "A pickup session was held on April 30 to record music for the Mutara nebula battle",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dead-already",
+      "start_ms": 5799377,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's too late.",
+        "cue_start_ms": 5799377,
+        "near": [
+          {
+            "text": "-He'll die. -Sir, he's dead already.",
+            "cue_start_ms": 5792078
+          },
+          {
+            "text": "Spock!",
+            "cue_start_ms": 5823776
+          }
+        ]
+      },
+      "text": "DeForest Kelley felt \"He's dead, Jim\" would ruin the moment, so Scotty says \"he's dead already\" instead.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "Kelley felt that McCoy speaking his catchphrase \"he's dead, Jim\" during Spock's death scene would ruin the moment's seriousness, so Doohan instead says the line \"he's dead already\" to Kirk.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cheap-vhs",
+      "start_ms": 6520000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to boldly go where no man has gone before.",
+        "cue_start_ms": 6441852,
+        "near": [
+          {
+            "text": "to seek out new life forms and new civilizations,",
+            "cue_start_ms": 6436013
+          }
+        ]
+      },
+      "text": "Paramount sold the tape for $39.95, $40 under the going price, and sold a record 120,000 copies. It helped move video from rentals to sales.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Star Trek II: The Wrath of Khan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392656392",
+          "quote": "The studio sold the VHS for $39.95, $40 below contemporary movie cassette prices and it sold a record 120,000 copies.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

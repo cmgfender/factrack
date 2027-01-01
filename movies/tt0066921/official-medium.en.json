@@ -1,0 +1,643 @@
+{
+  "format": "factrack/0.2",
+  "title": "A Clockwork Orange",
+  "ids": {
+    "imdb": "tt0066921"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8220000,
+    "release": "A.Clockwork.Orange.1971.iNTERNAL.1080p.BluRay.x264-MHQ"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "stare",
+      "start_ms": 60000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That is, Alex, and my three droogs.",
+        "cue_start_ms": 102685,
+        "near": [
+          {
+            "text": "There was me.",
+            "cue_start_ms": 100517
+          },
+          {
+            "text": "That is, Pete, Georgie and Dim.",
+            "cue_start_ms": 105688
+          }
+        ]
+      },
+      "text": "That glare has a name: cinematographer Douglas Milsome dubbed it the \"Kubrick stare\". Kubrick liked it enough to put it on the poster.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • Kubrick stare",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386095086",
+          "quote": "The term was coined by cinematographer Douglas Milsome to describe one of Alex's facial expressions in the Kubrick film A Clockwork Orange (1971).",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Kubrick stare",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386095086",
+          "quote": "Kubrick found McDowell's gaze compelling enough to put on the poster for A Clockwork Orange.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "singin",
+      "start_ms": 650000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Excuse me, can you please help? There's been a terrible accident!",
+        "cue_start_ms": 612069,
+        "near": [
+          {
+            "text": "Yes, who is it?",
+            "cue_start_ms": 610109
+          },
+          {
+            "text": "My friend's bleeding to death! Can I please use your telephone?",
+            "cue_start_ms": 617199
+          }
+        ]
+      },
+      "text": "\"Singin' in the Rain\" isn't in the novel. McDowell improvised it on the fifth day of shooting, when Kubrick asked if he could dance; it was the only song he half knew.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "The song does not appear at all in the book, as it was an improvisation by actor Malcolm McDowell when Kubrick asked him if he could dance on the fifth day of filming the scene",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "McDowell picked 'Singin' in the Rain' because it was the only song he \"sort of knew half the lyrics to\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pink-floyd",
+      "start_ms": 1200000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...was a bit of the old Ludwig van.",
+        "cue_start_ms": 1112528,
+        "near": [
+          {
+            "text": "And what I needed now to give it the perfect ending...",
+            "cue_start_ms": 1108774
+          },
+          {
+            "text": "Oh, bliss!",
+            "cue_start_ms": 1165581
+          }
+        ]
+      },
+      "text": "Kubrick wanted Pink Floyd's \"Atom Heart Mother\". The band said no.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "Kubrick wanted to use the Pink Floyd song \"Atom Heart Mother\" in the film, but they refused.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flat-block",
+      "start_ms": 1540000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You got a good home here. Good, loving parents.",
+        "cue_start_ms": 1494409,
+        "near": [
+          {
+            "text": "But we get no farther with our studies.",
+            "cue_start_ms": 1492073
+          },
+          {
+            "text": "You've got not too bad of a brain.",
+            "cue_start_ms": 1497204
+          }
+        ]
+      },
+      "text": "McDowell notes the flats were failed council housing, and the name \"Municipal Flat Block 18A, Linear North\" nods to socialist estates.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "As Malcolm McDowell points out on the DVD commentary, Alex's residence was shot on failed municipal architecture and the name \"Municipal Flat Block 18A, Linear North\" alludes to socialist-style housing.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "meeting",
+      "start_ms": 1960000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All right, no more picking on Dim, brother.",
+        "cue_start_ms": 1891514,
+        "near": [
+          {
+            "text": "What does that great big horsey gape of a grin portend?",
+            "cue_start_ms": 1885383
+          },
+          {
+            "text": "That's part of the new way.",
+            "cue_start_ms": 1895518
+          }
+        ]
+      },
+      "text": "Kubrick met McDowell over his lunch hour and only reluctantly handed him the book. McDowell read it three times.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Yahoo (Ben Falk, 2021)",
+          "url": "https://au.news.yahoo.com/a-clockwork-orange-50-malcolm-mcdowell-separates-fact-fiction-125603863.html",
+          "quote": "\"I just got a call to go and meet with Stanley in my lunch hour,\"",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Yahoo (Ben Falk, 2021)",
+          "url": "https://au.news.yahoo.com/a-clockwork-orange-50-malcolm-mcdowell-separates-fact-fiction-125603863.html",
+          "quote": "I took a week to read it. I read it three times.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dates",
+      "start_ms": 2402066,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...in connection with the writer and his wife who were assaulted.",
+        "cue_start_ms": 2402066,
+        "near": [
+          {
+            "text": "His words sounded like those quoted in the papers this morning...",
+            "cue_start_ms": 2397937
+          },
+          {
+            "text": "When did this take place, ma'am?",
+            "cue_start_ms": 2405820
+          }
+        ]
+      },
+      "text": "Filming ran from September 1970 to February 1971.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "Filming took place between September 1970 and February 1971.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bates",
+      "start_ms": 2948528,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You are now 655321.",
+        "cue_start_ms": 2948528,
+        "near": [
+          {
+            "text": "Right. Take the cuffs off him, mister.",
+            "cue_start_ms": 2934306
+          },
+          {
+            "text": "It is your duty to memorize that number.",
+            "cue_start_ms": 2951198
+          }
+        ]
+      },
+      "text": "The chief guard is Michael Bates, who'd just played Montgomery in Patton.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Michael Bates (actor)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388632666",
+          "quote": "Field Marshall Sir Bernard Law Montgomery in Patton (1970), Guard Barnes in A Clockwork Orange (1971)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chaplain-theme",
+      "start_ms": 3420000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Quiet! All right, you lot! We'll end by singing hymn 258...",
+        "cue_start_ms": 3275855,
+        "near": [
+          {
+            "text": "I know. Yes, I know!",
+            "cue_start_ms": 3267097
+          },
+          {
+            "text": "...in the prisoner's hymnal.",
+            "cue_start_ms": 3280068
+          }
+        ]
+      },
+      "text": "The chaplain carries the film's argument: goodness that isn't chosen isn't real goodness.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "the chaplain criticises his new attitude as false, arguing that true goodness must come from within.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brunel",
+      "start_ms": 3808888,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Cram criminals together and what do you get?",
+        "cue_start_ms": 3808888,
+        "near": [
+          {
+            "text": "Four in this block, sir.",
+            "cue_start_ms": 3806177
+          },
+          {
+            "text": "Concentrated criminality. Crime in the midst of punishment.",
+            "cue_start_ms": 3811390
+          }
+        ]
+      },
+      "text": "Many of the institutional interiors were shot at Brunel University's brutalist Uxbridge campus.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Brunel University of London",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1381876637",
+          "quote": "large parts of which were filmed on campus, particularly in the Grade II listed lecture centre",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "skinner",
+      "start_ms": 4196650,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My name is Dr. Branom. I'm Dr. Brodsky's assistant.",
+        "cue_start_ms": 4196650,
+        "near": [
+          {
+            "text": "Good morning, Alex.",
+            "cue_start_ms": 4195399
+          },
+          {
+            "text": "Good morning, missus. Lovely day.",
+            "cue_start_ms": 4199528
+          }
+        ]
+      },
+      "text": "The Ludovico technique parodies aversion therapy. Burgess called B. F. Skinner's behaviourist book \"one of the most dangerous books ever written\".",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "The film's Ludovico technique is widely perceived as a parody of aversion therapy",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "\"one of the most dangerous books ever written\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eyes-myth",
+      "start_ms": 4615319,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It was Ludwig van.",
+        "cue_start_ms": 4615319,
+        "near": [
+          {
+            "text": "...what music it was that, like, cracked and boomed.",
+            "cue_start_ms": 4610480
+          },
+          {
+            "text": "Ninth Symphony.",
+            "cue_start_ms": 4618363
+          }
+        ]
+      },
+      "text": "McDowell calls the eye-damage legend overblown: corneas heal in 24 hours and he was back after a day. Kubrick kept him off longer to scout locations.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo (Ben Falk, 2021)",
+          "url": "https://au.news.yahoo.com/a-clockwork-orange-50-malcolm-mcdowell-separates-fact-fiction-125603863.html",
+          "quote": "Yes, I scratched the corneas, the eye takes 24 hours to repair itself and I was basically back after a day.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Yahoo (Ben Falk, 2021)",
+          "url": "https://au.news.yahoo.com/a-clockwork-orange-50-malcolm-mcdowell-separates-fact-fiction-125603863.html",
+          "quote": "I need to look at a few more locations.'",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "small-price",
+      "start_ms": 5050000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I want you to lick it.",
+        "cue_start_ms": 4983228,
+        "near": [
+          {
+            "text": "You see that shoe?",
+            "cue_start_ms": 4980475
+          },
+          {
+            "text": "Go on!",
+            "cue_start_ms": 4984980
+          }
+        ]
+      },
+      "text": "His take on the injuries: \"really a small price to pay.\"",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Den of Geek (Rosie Fletcher, 2021)",
+          "url": "https://www.denofgeek.com/movies/a-clockwork-orange-malcolm-mcdowell-revisits-kubricks-film-50/",
+          "quote": "They were fairly painful, but it was really a small price to pay.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ebert",
+      "start_ms": 5550127,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Where's my snake?",
+        "cue_start_ms": 5550127,
+        "near": [
+          {
+            "text": "What about Basil?",
+            "cue_start_ms": 5545540
+          },
+          {
+            "text": "Well...",
+            "cue_start_ms": 5557677
+          }
+        ]
+      },
+      "text": "Roger Ebert gave it two stars of four, calling it an \"ideological mess\".",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "Roger Ebert gave A Clockwork Orange two stars out of four, calling it an \"ideological mess\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bovril",
+      "start_ms": 6037740,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And don't call me Dim no more, either.",
+        "cue_start_ms": 6037740,
+        "near": [
+          {
+            "text": "I don't remember them days too horrorshow.",
+            "cue_start_ms": 6035237
+          },
+          {
+            "text": "\"Officer,\" call me.",
+            "cue_start_ms": 6040075
+          }
+        ]
+      },
+      "text": "The trough water was dyed with Bovril and stank. It was so cold McDowell could last only seconds, hunting for a bobbing oxygen mouthpiece.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Den of Geek (Rosie Fletcher, 2021)",
+          "url": "https://www.denofgeek.com/movies/a-clockwork-orange-malcolm-mcdowell-revisits-kubricks-film-50/",
+          "quote": "That water was cold and they coloured it with Bovril.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Den of Geek (Rosie Fletcher, 2021)",
+          "url": "https://www.denofgeek.com/movies/a-clockwork-orange-malcolm-mcdowell-revisits-kubricks-film-50/",
+          "quote": "I could only literally last three to five seconds before I had to come up for air. And so he put a tank of oxygen in there with a mouthpiece, and I spent my time trying to find the mouthpiece, which was bobbing around.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "left-right",
+      "start_ms": 6462789,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Recruiting young roughs into the police...",
+        "cue_start_ms": 6462789,
+        "near": [
+          {
+            "text": "...is the way they have dealt with crime:",
+            "cue_start_ms": 6459828
+          },
+          {
+            "text": "...proposing will-sapping techniques of conditioning.",
+            "cue_start_ms": 6464875
+          }
+        ]
+      },
+      "text": "Kubrick on the Minister and the writer: \"They differ only in their dogma.\"",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "The Minister, played by Anthony Sharp, is clearly a figure of the Right. The writer, Patrick Magee, is a lunatic of the Left... They differ only in their dogma.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "magee-best",
+      "start_ms": 6880000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My wife...",
+        "cue_start_ms": 6778980,
+        "near": [
+          {
+            "text": "Thank you, sir.",
+            "cue_start_ms": 6774142
+          },
+          {
+            "text": "...used to do everything for me and leave me to my writing.",
+            "cue_start_ms": 6781816
+          }
+        ]
+      },
+      "text": "The tortured writer is Magee's best-known role.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Patrick Magee (actor)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389756363",
+          "quote": "He is perhaps best known for his role as the victimised writer Frank Alexander, who tortures Alex DeLarge with Beethoven's music",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "camera-drop",
+      "start_ms": 7281190,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I jumped, O my brothers...",
+        "cue_start_ms": 7281190,
+        "near": [
+          {
+            "text": "...and I fell hard.",
+            "cue_start_ms": 7283276
+          }
+        ]
+      },
+      "text": "For Alex's fall, a clockwork camera in a box was dropped lens-first from the third storey of a hotel. It survived six takes.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "This effect was achieved by dropping a Newman-Sinclair clockwork camera in a box, lens-first, from the third storey of the Corus Hotel. To Kubrick's surprise, the camera survived six takes.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "x-rating",
+      "start_ms": 7600000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Just part of hospital routine.",
+        "cue_start_ms": 7472256,
+        "near": [
+          {
+            "text": "Psychiatrist! Do I need one?",
+            "cue_start_ms": 7470171
+          },
+          {
+            "text": "Are we going to talk about me sex life?",
+            "cue_start_ms": 7474091
+          }
+        ]
+      },
+      "text": "In the US it was first rated X. Kubrick swapped about 30 seconds of footage to get an R.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "Kubrick replaced approximately 30 seconds of sexually explicit footage from two scenes with less explicit action to obtain an R rating",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cured",
+      "start_ms": 8033442,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I was cured, all right.",
+        "cue_start_ms": 8033442,
+        "near": [
+          {
+            "text": "An understanding between two friends.",
+            "cue_start_ms": 7950150
+          }
+        ]
+      },
+      "text": "Kubrick said he never seriously considered using that missing chapter, calling it unconvincing.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "Kubrick called the missing chapter \"an extra chapter\"",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • A Clockwork Orange (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392607522",
+          "quote": "the final chapter was unconvincing and inconsistent with the book.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

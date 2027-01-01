@@ -1,0 +1,179 @@
+{
+  "format": "factrack/0.2",
+  "title": "Game of Thrones: Blackwater",
+  "ids": {
+    "imdb": "tt0944947"
+  },
+  "episode": {
+    "season": 2,
+    "episode": 9
+  },
+  "reference": {
+    "runtime_ms": 3354016,
+    "release": "Game.of.Thrones.S02E09.720p.HDTV.DD5.1.x264-EbP"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "ship",
+      "start_ms": 323336,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "This is the Royal Fleet.",
+        "cue_start_ms": 323336,
+        "near": [
+          {
+            "text": "I spent most of my life dodging the Royal Fleet.",
+            "cue_start_ms": 314160
+          },
+          {
+            "text": "And now I'm sailing right at them.",
+            "cue_start_ms": 320766
+          },
+          {
+            "text": "And you're not a smuggler anymore, you're the high captain.",
+            "cue_start_ms": 325505
+          },
+          {
+            "text": "Of course there are several Royal Fleets at the moment.",
+            "cue_start_ms": 327507
+          }
+        ]
+      },
+      "text": "Stannis’s entire fleet had one physical ship. The crew built it at full size in a quarry parking lot.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Game of Thrones: Blackwater",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380244521",
+          "quote": "For Stannis's fleet, the crew built a full-size battleship in the parking lot of the quarry, modeled after battleships used in the 14th century. It was the only physical ship the crew had for filming.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "night",
+      "start_ms": 1049764,
+      "duration_ms": 6100,
+      "anchor": {
+        "text": "- Do you know how to use that? - I chopped wood once.",
+        "cue_start_ms": 1049764,
+        "near": [
+          {
+            "text": "They must be far enough in so they won't be--",
+            "cue_start_ms": 1046760
+          },
+          {
+            "text": "I know what \"in\" means.",
+            "cue_start_ms": 1048138
+          },
+          {
+            "text": "No, I watched my brother chopping wood.",
+            "cue_start_ms": 1052166
+          },
+          {
+            "text": "I saw you kill a man with a shield.",
+            "cue_start_ms": 1054635
+          }
+        ]
+      },
+      "text": "Darkness did double duty for the producers. It hid mistakes and kept the effects bill down.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Game of Thrones: Blackwater",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380244521",
+          "quote": "Producers decided to set the battle at night to make it easier to hide any production errors and to save money on special effects.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chapters",
+      "start_ms": 1904424,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "Tears aren't a woman's only weapon.",
+        "cue_start_ms": 1904424,
+        "near": [
+          {
+            "text": "I'd have a better chance of seducing his horse.",
+            "cue_start_ms": 1895382
+          },
+          {
+            "text": "Have I shocked you, little dove?",
+            "cue_start_ms": 1902188
+          },
+          {
+            "text": "The best one's between your legs.",
+            "cue_start_ms": 1909428
+          },
+          {
+            "text": "Learn how to use it. Drink.",
+            "cue_start_ms": 1911764
+          }
+        ]
+      },
+      "text": "Martin adapted chapters 58 through 63 of A Clash of Kings for this episode. Half of them belong to Sansa.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Game of Thrones: Blackwater",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380244521",
+          "quote": "For the episode, Martin adapted material from chapters 58 to 63 (Sansa V, Davos III, Tyrion XIII, Sansa VI, Tyrion XIV, and Sansa VII) of his novel A Clash of Kings.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "helms-deep",
+      "start_ms": 2653615,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "I'll lead the attack!",
+        "cue_start_ms": 2653615,
+        "near": [
+          {
+            "text": "- Why isn't he with us? - Who are we fighting for?",
+            "cue_start_ms": 2644605
+          },
+          {
+            "text": "I'll lead the attack.",
+            "cue_start_ms": 2651112
+          },
+          {
+            "text": "- Yes? - What are you talking about?",
+            "cue_start_ms": 2655317
+          },
+          {
+            "text": "Pod, my helmet.",
+            "cue_start_ms": 2658688
+          }
+        ]
+      },
+      "text": "Marshall steered clear of watching Helm’s Deep. He studied The Vikings and Kingdom of Heaven instead.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Game of Thrones: Blackwater",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380244521",
+          "quote": "Marshall avoided watching the Battle of Helm's Deep in The Lord of the Rings: The Two Towers (2002) because it was, according to him, \"an obvious comparison\"; instead, he studied films such as The Vikings (1958) and Kingdom of Heaven (2005).",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

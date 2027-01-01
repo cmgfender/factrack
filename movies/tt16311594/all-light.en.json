@@ -1,0 +1,378 @@
+{
+  "format": "factrack/0.2",
+  "title": "F1",
+  "ids": {
+    "imdb": "tt16311594"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9300000,
+    "release": "F1.The.Movie.2025.1080p.BluRay.x265-YAWNTiC (English SDH)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "chiron",
+      "start_ms": 593018,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Louis Chiron was 57 years old when he won the Monaco Grand Prix.",
+        "cue_start_ms": 593018,
+        "near": [
+          {
+            "text": "Yes, you can if you've done it before. That's the whole point.",
+            "cue_start_ms": 590349
+          },
+          {
+            "text": "- Louis who? - Philippe Étancelin, 56 years old.",
+            "cue_start_ms": 597147
+          }
+        ]
+      },
+      "text": "Rubén's trivia is off: Louis Chiron won Monaco in 1931. His real record is the oldest driver to start a World Championship race, sixth at the 1955 Monaco Grand Prix aged 55.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Louis Chiron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386712776",
+          "quote": "He won the 1931 Monaco Grand Prix and 1931 French Grand Prix in a Bugatti T51.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Louis Chiron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386712776",
+          "quote": "He is still the oldest driver ever to have started a race in the Formula One World Championship, having taken sixth place in the 1955 Monaco Grand Prix when he was 55.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "raf-silverstone",
+      "start_ms": 1327502,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All right, pull up Joshua's sector times.",
+        "cue_start_ms": 1327502,
+        "near": [
+          {
+            "text": "♪ I'm just as bad as I used to be ♪",
+            "cue_start_ms": 1323248
+          }
+        ]
+      },
+      "text": "Silverstone sits on the old RAF Silverstone bomber station, in use from 1943 to 1946. Its first race was an impromptu 1947 run by a group of friends, one of whom hit a sheep.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Silverstone Circuit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388359052",
+          "quote": "The Silverstone Circuit is on the site of a Royal Air Force bomber station, RAF Silverstone, which was operational between 1943 and 1946.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Silverstone Circuit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388359052",
+          "quote": "Silverstone was first used for motorsport by an ad hoc group of friends who set up an impromptu race in September 1947.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Silverstone Circuit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388359052",
+          "quote": "Geoghegan himself ran over a sheep that had wandered onto the airfield",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "back-of-grid",
+      "start_ms": 2288629,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's Hayes in P22. His car hasn't moved.",
+        "cue_start_ms": 2288629,
+        "near": [
+          {
+            "text": "Oh, no. There's a problem for Apex.",
+            "cue_start_ms": 2285959
+          },
+          {
+            "text": "Hang on. I got power trouble.",
+            "cue_start_ms": 2291965
+          }
+        ]
+      },
+      "text": "At the real British Grand Prix, the two APXGP cars lined up at the back of the grid, and stunt drivers drove part of the formation lap.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "Their two cars were placed at the back of the grid with stunt drivers driving a part of the formation lap.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spain-1993",
+      "start_ms": 3280703,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "At the Spanish Grand Prix, the American rookie Sonny Hayes",
+        "cue_start_ms": 3280703,
+        "near": [
+          {
+            "text": "had just signed a new contract, and his future looked very bright.",
+            "cue_start_ms": 3284248
+          }
+        ]
+      },
+      "text": "The real 1993 Spanish Grand Prix, on 9 May at the Circuit de Catalunya, was won from pole by Alain Prost, with Senna second and Michael Schumacher third, their only shared podium.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: 1993 Spanish Grand Prix",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1346088619",
+          "quote": "The 1993 Spanish Grand Prix was a Formula One motor race held on 9 May 1993 at the Circuit de Catalunya.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: 1993 Spanish Grand Prix",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1346088619",
+          "quote": "This was the only time Prost, Senna and Schumacher shared the podium together.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: 1993 Spanish Grand Prix",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1346088619",
+          "quote": "won from pole position by Alain Prost, driving a Williams-Renault, with Ayrton Senna second in a McLaren-Ford and Michael Schumacher third in a Benetton-Ford.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "monza-silverstone",
+      "start_ms": 4228191,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and with rain potentially forecast, anything can happen.",
+        "cue_start_ms": 4228191,
+        "near": [
+          {
+            "text": "But there's still a long way to go in this race,",
+            "cue_start_ms": 4225939
+          },
+          {
+            "text": "Tires are gone. Coming in.",
+            "cue_start_ms": 4232738
+          }
+        ]
+      },
+      "text": "The strike kept the cast from filming at Monza, and a repaving ruled out a return, so their Monza scenes were shot at Silverstone with digital Monza backgrounds from scans made in Italy.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "The SAG-AFTRA strike was underway when production first began shooting for the Monza scenes in Italy, which meant the cast could not film.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "However, scheduling of the Monza race and a re-paving of the entire track meant that a second round of filming there could not take place.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: F1 (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390669298",
+          "quote": "We shot Silverstone for Monza and then relied on the array vehicle and scanning done in Italy to create a digital version of the Monza backgrounds.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brundle-spa",
+      "start_ms": 5201330,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and everyone keeping it clean as into La Source we go.",
+        "cue_start_ms": 5201330,
+        "near": [
+          {
+            "text": "And it's a decent start,",
+            "cue_start_ms": 5199745
+          },
+          {
+            "text": "Ferrari ahead of Red Bull,",
+            "cue_start_ms": 5204375
+          }
+        ]
+      },
+      "text": "Commentator Martin Brundle took the last podium of his own F1 career here at Spa.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Martin Brundle",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385777866",
+          "quote": "what would be his last F1 podium, at Spa, being the highlights",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vegas",
+      "start_ms": 6285955,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...blasting along Las Vegas Boulevard, 210 miles an hour.",
+        "cue_start_ms": 6285955,
+        "near": [
+          {
+            "text": "Hard on the brakes now, and into the chicane.",
+            "cue_start_ms": 6290460
+          }
+        ]
+      },
+      "text": "The Las Vegas Grand Prix is a night race on a street circuit along the Strip. Its first running, November 18, 2023, was the first Formula One race in the city since 1982's Caesars Palace Grand Prix.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Las Vegas Grand Prix",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387058996",
+          "quote": "It is conducted as a night race on a temporary street circuit that includes parts of the Las Vegas Strip.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Las Vegas Grand Prix",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387058996",
+          "quote": "The inaugural Las Vegas Grand Prix, held on November 18, 2023, marked the first Formula One race in Las Vegas since the 1982 Caesars Palace Grand Prix",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "yas-marina",
+      "start_ms": 7214800,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All set for our season finale here in Abu Dhabi where it's lights out.",
+        "cue_start_ms": 7214800,
+        "near": [
+          {
+            "text": "Elbows out.",
+            "cue_start_ms": 7212005
+          },
+          {
+            "text": "And away we go. Good start there for Joshua Pearce.",
+            "cue_start_ms": 7220431
+          }
+        ]
+      },
+      "text": "Yas Marina has hosted the season-ending Abu Dhabi Grand Prix since 2009, and the track runs under the W Abu Dhabi hotel.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Yas Marina Circuit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389974687",
+          "quote": "It has hosted the season-ending Formula One Abu Dhabi Grand Prix since 2009.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Yas Marina Circuit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389974687",
+          "quote": "The circuit goes under the W Abu Dhabi – Yas Island hotel.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leclerc-chiron",
+      "start_ms": 8099767,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And Leclerc's in danger from Sonny Hayes. Round the outside, he's up into P3.",
+        "cue_start_ms": 8099767,
+        "near": [
+          {
+            "text": "and Pearce rockets past Leclerc and up into second.",
+            "cue_start_ms": 8095305
+          },
+          {
+            "text": "Perfect teamwork.",
+            "cue_start_ms": 8105315
+          }
+        ]
+      },
+      "text": "Back to the Monaco talk: in 2024 Leclerc matched a feat Chiron alone had held, a Monegasque winning the Monaco Grand Prix.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Louis Chiron",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386712776",
+          "quote": "Until 2024, when Charles Leclerc matched his achievement, he was the only Monegasque driver to have won the Monaco Grand Prix.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "baja-1000",
+      "start_ms": 8847097,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm told you're looking for a driver.",
+        "cue_start_ms": 8847097,
+        "near": [
+          {
+            "text": "Buenas.",
+            "cue_start_ms": 8842092
+          },
+          {
+            "text": "What's your name?",
+            "cue_start_ms": 8849850
+          }
+        ]
+      },
+      "text": "The Baja 1000 is an off-road race down Mexico's Baja California Peninsula. Its first official race started in Tijuana on October 31, 1967, as the NORRA Mexican 1000 Rally.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Baja 1000",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391891921",
+          "quote": "Off-road race on Mexico's Baja California Peninsula",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Baja 1000",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391891921",
+          "quote": "The first official race started in Tijuana, Baja California, on October 31, 1967, and was named the NORRA Mexican 1000 Rally.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

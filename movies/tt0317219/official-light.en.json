@@ -1,0 +1,249 @@
+{
+  "format": "factrack/0.2",
+  "title": "Cars",
+  "ids": {
+    "imdb": "tt0317219"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7020000,
+    "release": "Cars.2006.720p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "motor-oil",
+      "start_ms": 41840,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Speed. I am speed.",
+        "cue_start_ms": 41840,
+        "near": [
+          {
+            "text": "OK... Here we go. Focus.",
+            "cue_start_ms": 38637
+          },
+          {
+            "text": "One winner, 42 losers.",
+            "cue_start_ms": 46912
+          }
+        ]
+      },
+      "text": "Director John Lasseter is a lifelong car lover. As he puts it, one of his veins runs with Disney blood and the other with motor oil.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Cars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392578261",
+          "quote": "\"I have always loved cars. In one vein, I have Disney blood, and in the other, there's motor oil.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "car-talk",
+      "start_ms": 844575,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And I use Rust-eze Medicated Bumper Ointment, new rear end formula!",
+        "cue_start_ms": 844575,
+        "near": [
+          {
+            "text": "Yes, yes, yes! Lightning McQueen here.",
+            "cue_start_ms": 842106
+          },
+          {
+            "text": "Nothing soothes a rusty bumper like Rust-eze.",
+            "cue_start_ms": 848279
+          }
+        ]
+      },
+      "text": "The Rust-eze brothers are voiced by Tom and Ray Magliozzi, hosts of the radio show Car Talk.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Cars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392578261",
+          "quote": "Tom and Ray Magliozzi as Rusty and Dusty Rust-eze",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "doc-hudson",
+      "start_ms": 1803033,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All rise! The Honorable Doc Hudson presiding.",
+        "cue_start_ms": 1803033,
+        "near": [
+          {
+            "text": "Shoot, I'll do it, Sheriff!",
+            "cue_start_ms": 1800630
+          },
+          {
+            "text": "Show-off.",
+            "cue_start_ms": 1807137
+          }
+        ]
+      },
+      "text": "Doc is Paul Newman. The character was based on real Hudson Hornet drivers Marshall Teague and Herb Thomas.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Cars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392578261",
+          "quote": "Paul Newman as Doc Hudson, a navy-blue 1951 Hudson Hornet",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: List of Cars characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390735068",
+          "quote": "He was based on Hudson Hornet drivers Marshall Teague and Herb Thomas.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wigwam",
+      "start_ms": 3159488,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Do you want to stay at the Cozy Cone? - Huh?",
+        "cue_start_ms": 3159488,
+        "near": [
+          {
+            "text": "What was that for?",
+            "cue_start_ms": 3158153
+          },
+          {
+            "text": "If you do, you gotta be clean.",
+            "cue_start_ms": 3161690
+          }
+        ]
+      },
+      "text": "The Cozy Cone motel is modeled on a real roadside stop, the Wigwam Motel.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Cars characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390735068",
+          "quote": "Sally is also the hotel manager of the Cozy Cone Motel, which is based on the Wigwam Motel.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "newman",
+      "start_ms": 3914225,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You're The Fabulous Hudson Hornet!",
+        "cue_start_ms": 3914225,
+        "near": [
+          {
+            "text": "Of course. I can't believe I didn't see it before.",
+            "cue_start_ms": 3911622
+          },
+          {
+            "text": "You used to hold the record for most wins in a season. Oh, we gotta talk.",
+            "cue_start_ms": 3916026
+          }
+        ]
+      },
+      "text": "Paul Newman died in 2008. Doc returned in Cars 3 only in flashbacks, using archival recordings of Newman.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Cars characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390735068",
+          "quote": "Paul Newman, his voice actor, died in September 2008",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: List of Cars characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390735068",
+          "quote": "Doc appeared in Cars 3 in flashbacks, being voiced by archival recordings of Newman.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ghost-towns",
+      "start_ms": 5340149,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- You know Route 66? It's still here! - Yeah, that's great, kid.",
+        "cue_start_ms": 5340149,
+        "near": [
+          {
+            "text": "I'm in this little town called Radiator Springs.",
+            "cue_start_ms": 5337513
+          },
+          {
+            "text": "Playtime is over, pal.",
+            "cue_start_ms": 5343386
+          }
+        ]
+      },
+      "text": "Radiator Springs is fictional, but it's inspired by real ghost towns and landmarks along Route 66.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Cars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392578261",
+          "quote": "Real-life ghost towns and landmarks along historic Route 66 inspire the fictional town of Radiator Springs.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "schumacher",
+      "start_ms": 6399407,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Guido! There is a real Michael Schumacher Ferrari in my store.",
+        "cue_start_ms": 6399407,
+        "near": [
+          {
+            "text": "How 'bout setting me and my friends up with three or four sets each?",
+            "cue_start_ms": 6395136
+          },
+          {
+            "text": "A real Ferrari!",
+            "cue_start_ms": 6404679
+          }
+        ]
+      },
+      "text": "That really is Michael Schumacher, voicing his own red Ferrari F430.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Cars (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392578261",
+          "quote": "Michael Schumacher as Michael Schumacher Ferrari, a red Ferrari F430",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

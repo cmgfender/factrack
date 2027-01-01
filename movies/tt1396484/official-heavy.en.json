@@ -1,0 +1,1825 @@
+{
+  "format": "factrack/0.2",
+  "title": "It",
+  "ids": {
+    "imdb": "tt1396484"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8100000,
+    "release": "It.2017.RERiP.720p.BluRay.x264"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "two-part",
+      "start_ms": 79330,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Sure I won't get in trouble, Bill?",
+        "cue_start_ms": 79330,
+        "near": [
+          {
+            "text": "Don't be a wuss.",
+            "cue_start_ms": 82876
+          },
+          {
+            "text": "I'd come with you if I weren't dying.",
+            "cue_start_ms": 84836
+          }
+        ]
+      },
+      "text": "This is the first half of a two-part adaptation of Stephen King's 1986 novel, after the 1990 miniseries.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "It is the first of a two-part adaptation of the 1986 novel of the same name by Stephen King, as well as the second adaptation following Tommy Lee Wallace's 1990 miniseries.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "toronto",
+      "start_ms": 178930,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Okay. I'm brave.",
+        "cue_start_ms": 178930,
+        "near": [
+          {
+            "text": "Georgie.",
+            "cue_start_ms": 168378
+          },
+          {
+            "text": "Hurry up.",
+            "cue_start_ms": 170088
+          }
+        ]
+      },
+      "text": "Shot in and around Toronto from June 27 to September 21, 2016.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Principal photography began in Toronto on June 27, 2016, and ended on September 21, 2016.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "georgie",
+      "start_ms": 263932,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Thanks, Billy.",
+        "cue_start_ms": 263932,
+        "near": [
+          {
+            "text": "You always call boats \"she.\"",
+            "cue_start_ms": 258593
+          },
+          {
+            "text": "\"She.\"",
+            "cue_start_ms": 262555
+          },
+          {
+            "text": "See you later. Bye.",
+            "cue_start_ms": 273399
+          }
+        ]
+      },
+      "text": "Georgie is Jackson Robert Scott.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Jackson Robert Scott as Georgie Denbrough",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "skarsgard",
+      "start_ms": 369579,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Hiya, Georgie.",
+        "cue_start_ms": 369579,
+        "near": [
+          {
+            "text": "Oh, Bill's gonna kill me.",
+            "cue_start_ms": 358109
+          },
+          {
+            "text": "What a nice boat.",
+            "cue_start_ms": 374042
+          },
+          {
+            "text": "Do you want it back?",
+            "cue_start_ms": 376544
+          }
+        ]
+      },
+      "text": "Pennywise is Bill Skarsgård. Will Poulter was cast first, under the earlier director Cary Joji Fukunaga.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Bill Skarsgård as It / Pennywise The Dancing Clown",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Will Poulter was previously cast in the role",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "initially with Cary Joji Fukunaga from 2009 to 2015",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "considered",
+      "start_ms": 410119,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "\"Pennywise?\" \"Yes.\" \"Meet Georgie.",
+        "cue_start_ms": 410119,
+        "near": [
+          {
+            "text": "I'm not supposed to take stuff from strangers.",
+            "cue_start_ms": 400777
+          },
+          {
+            "text": "Oh... Well, I'm Pennywise the Dancing Clown.",
+            "cue_start_ms": 404155
+          },
+          {
+            "text": "\"Georgie, meet Pennywise.\"",
+            "cue_start_ms": 414123
+          },
+          {
+            "text": "Now we aren't strangers, are we?",
+            "cue_start_ms": 418461
+          }
+        ]
+      },
+      "text": "Also considered for Pennywise: Mark Rylance, Ben Mendelsohn, Hugo Weaving and Tilda Swinton.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Mark Rylance, Ben Mendelsohn, Kirk Acevedo, Hugo Weaving, Jenny Slate, and Tilda Swinton were considered for the role",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "swedish",
+      "start_ms": 451953,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Can you smell the circus, Georgie?",
+        "cue_start_ms": 451953,
+        "near": [
+          {
+            "text": "A storm blew me away.",
+            "cue_start_ms": 443319
+          },
+          {
+            "text": "Blew the whole circus away.",
+            "cue_start_ms": 446531
+          },
+          {
+            "text": "There's peanuts, cotton candy,",
+            "cue_start_ms": 455915
+          },
+          {
+            "text": "hot dogs,",
+            "cue_start_ms": 460378
+          }
+        ]
+      },
+      "text": "Muschietti on Skarsgård in character: a wiry man, \"snotting, drooling, speaking in Swedish sometimes.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "He's a wiry man, crouching, making sounds, snotting, drooling, speaking in Swedish sometimes.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lieberher",
+      "start_ms": 630965,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Your dad was younger than you when he took--",
+        "cue_start_ms": 630965,
+        "near": [
+          {
+            "text": "Here, reload it.",
+            "cue_start_ms": 626585
+          },
+          {
+            "text": "You need to start taking more responsibility around here, Mike.",
+            "cue_start_ms": 627837
+          },
+          {
+            "text": "I'm not my dad, okay?",
+            "cue_start_ms": 632633
+          },
+          {
+            "text": "Yeah.",
+            "cue_start_ms": 635553
+          }
+        ]
+      },
+      "text": "Bill is Jaeden Lieberher.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Jaeden Lieberher as Bill Denbrough",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stan-rabbi",
+      "start_ms": 674383,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "And Stan has to take this super Jewy test.",
+        "cue_start_ms": 674383,
+        "near": [
+          {
+            "text": "So, there's this church full of Jews, right?",
+            "cue_start_ms": 673174
+          },
+          {
+            "text": "But how's it work?",
+            "cue_start_ms": 676510
+          },
+          {
+            "text": "They slice the tip of his dick off.",
+            "cue_start_ms": 678429
+          }
+        ]
+      },
+      "text": "Making Stan a rabbi's son was Muschietti's change from the novel.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Muschietti made Stanley the son of a rabbi, which is a change from the novel",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wolfhard",
+      "start_ms": 701952,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "\"More fun\" you mean.",
+        "cue_start_ms": 701952,
+        "near": [
+          {
+            "text": "and then I make a speech and suddenly, I become a man.",
+            "cue_start_ms": 697656
+          },
+          {
+            "text": "I could think of funner ways to become a man.",
+            "cue_start_ms": 700201
+          },
+          {
+            "text": "Think they'll sign my yearbook?",
+            "cue_start_ms": 710461
+          },
+          {
+            "text": "\"Dear Richie,",
+            "cue_start_ms": 712755
+          }
+        ]
+      },
+      "text": "Finn Wolfhard (Richie) was the only actor cast in both Fukunaga's and Muschietti's versions.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Finn Wolfhard as Richie Tozier",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "the only actor cast in both Muschietti and Fukanaga's version",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hamilton",
+      "start_ms": 734235,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I know you're in there, little shit. I can smell you.",
+        "cue_start_ms": 734235,
+        "near": [
+          {
+            "text": "Are you in there by yourself, Beaver-ly?",
+            "cue_start_ms": 728938
+          },
+          {
+            "text": "Or do you have half the guys in the school with you, huh, slut?",
+            "cue_start_ms": 730731
+          },
+          {
+            "text": "No wonder you don't have any friends.",
+            "cue_start_ms": 736987
+          },
+          {
+            "text": "Which is it, Gretta? Am I a slut or a little shit?",
+            "cue_start_ms": 738989
+          }
+        ]
+      },
+      "text": "Nicholas Hamilton studied Jarred Blancard's Henry Bowers from the 1990 version, and Blancard gave him advice.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Hamilton prepared for the role by studying Jarred Blancard's portrayal of the character in It (1990)",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Blancard spoke to Hamilton, with Blancard giving him advice",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "grazer",
+      "start_ms": 809518,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Smelling like Eddie's mom's underwear.",
+        "cue_start_ms": 809518,
+        "near": [
+          {
+            "text": "Sure.",
+            "cue_start_ms": 805681
+          },
+          {
+            "text": "In a ditch. All decomposed, covered in worms and maggots.",
+            "cue_start_ms": 806891
+          },
+          {
+            "text": "Shut up! That's freaking disgusting.",
+            "cue_start_ms": 810728
+          },
+          {
+            "text": "She's not dead. She's missing.",
+            "cue_start_ms": 812313
+          }
+        ]
+      },
+      "text": "Eddie is Jack Dylan Grazer.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Jack Dylan Grazer as Eddie Kaspbrak",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "taylor",
+      "start_ms": 935853,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Wait. You're the new kid, right? Now I get it.",
+        "cue_start_ms": 935853,
+        "near": [
+          {
+            "text": "New Kids on the Block.",
+            "cue_start_ms": 932975
+          },
+          {
+            "text": "I don't even like them. I was just--",
+            "cue_start_ms": 934351
+          },
+          {
+            "text": "There's nothing to get.",
+            "cue_start_ms": 939523
+          },
+          {
+            "text": "I'm just messing with you.",
+            "cue_start_ms": 941233
+          }
+        ]
+      },
+      "text": "Ben is Jeremy Ray Taylor.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Jeremy Ray Taylor as Ben Hanscom",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "barrens",
+      "start_ms": 1065149,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "The Barrens.",
+        "cue_start_ms": 1065149,
+        "near": [
+          {
+            "text": "It's the only place that Georgie could have ended up.",
+            "cue_start_ms": 1066942
+          },
+          {
+            "text": "He's gone, Bill.",
+            "cue_start_ms": 1070237
+          }
+        ]
+      },
+      "text": "The Barrens come from King's real Bangor, Maine: the land along the Kenduskeag Stream.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "went to Bangor, Maine, to scope out locations",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "the land running alongside the Kenduskeag Stream that in It is called The Barrens",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jacobs",
+      "start_ms": 1235819,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Mike?",
+        "cue_start_ms": 1235819,
+        "near": [
+          {
+            "text": "Stay the fuck outta my town!",
+            "cue_start_ms": 1226602
+          },
+          {
+            "text": "Are you okay?",
+            "cue_start_ms": 1237154
+          }
+        ]
+      },
+      "text": "Mike is Chosen Jacobs.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Chosen Jacobs as Mike Hanlon",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "library",
+      "start_ms": 1397647,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "We're the public, aren't we?",
+        "cue_start_ms": 1397647,
+        "near": [
+          {
+            "text": "I mean, what if we get caught?",
+            "cue_start_ms": 1392142
+          },
+          {
+            "text": "We won't, Eds. The sewers are public works.",
+            "cue_start_ms": 1394895
+          },
+          {
+            "text": "Hey, Eddie, these your birth control pills?",
+            "cue_start_ms": 1399441
+          },
+          {
+            "text": "Yeah, and I'm saving it for your sister. This is private stuff.",
+            "cue_start_ms": 1402486
+          }
+        ]
+      },
+      "text": "Derry Public Library is really Port Hope's municipal hall.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Port Hope Municipal hall is now Derry Public Library",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "single-film",
+      "start_ms": 1497289,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I would think you'd be ready to take a break from the books.",
+        "cue_start_ms": 1497289,
+        "near": [
+          {
+            "text": "Found it.",
+            "cue_start_ms": 1494161
+          },
+          {
+            "text": "Isn't it summer vacation?",
+            "cue_start_ms": 1495412
+          },
+          {
+            "text": "I like it in here.",
+            "cue_start_ms": 1500333
+          },
+          {
+            "text": "A boy should be spending his summer outside with friends.",
+            "cue_start_ms": 1502544
+          }
+        ]
+      },
+      "text": "Kajganich's early draft tried to fit the whole novel, both time periods, into one film of about 120 pages.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Kajganich began to attempt to try to find a structure that would accommodate such a large number of characters in two different time periods, around 120 pages",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fears",
+      "start_ms": 1772647,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "It's famous for two things. Sucking face,",
+        "cue_start_ms": 1772647,
+        "near": [
+          {
+            "text": "Okay, new kid.",
+            "cue_start_ms": 1768685
+          },
+          {
+            "text": "This is what us locals call the Kissing Bridge.",
+            "cue_start_ms": 1770395
+          },
+          {
+            "text": "and carving names.",
+            "cue_start_ms": 1777026
+          },
+          {
+            "text": "Henry, please.",
+            "cue_start_ms": 1778278
+          }
+        ]
+      },
+      "text": "The novel's kids feared classic movie monsters. Muschietti swapped them for fears rooted in childhood trauma.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "In the book they're children in the 50s, so the incarnations of the monsters are mainly from movies",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "I wanted to bring out deeper fears, based not only on movie monsters but on childhood traumas.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eighties",
+      "start_ms": 1873498,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "That's poison ivy. And that's poison ivy.",
+        "cue_start_ms": 1873498,
+        "near": [
+          {
+            "text": "I don't know. I guess.",
+            "cue_start_ms": 1869744
+          },
+          {
+            "text": "And that's poison ivy.",
+            "cue_start_ms": 1877585
+          },
+          {
+            "text": "Where? Where's the poison ivy?",
+            "cue_start_ms": 1879003
+          }
+        ]
+      },
+      "text": "Muschietti drew on 1980s films: The Howling, The Thing, The Goonies, Stand by Me and Near Dark.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "He drew inspiration from 1980s films including The Howling (1981), The Thing (1982), The Goonies (1985), Stand by Me (1986) and Near Dark (1987)",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "keaton",
+      "start_ms": 1988946,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Georgie too.",
+        "cue_start_ms": 1988946,
+        "near": [
+          {
+            "text": "Bill?",
+            "cue_start_ms": 1980063
+          },
+          {
+            "text": "If... If I was Betty Ripsom, I would want us to find me.",
+            "cue_start_ms": 1983232
+          },
+          {
+            "text": "What if I don't want to find them?",
+            "cue_start_ms": 1992158
+          },
+          {
+            "text": "I mean, no offense, Bill, but I don't want to end up like...",
+            "cue_start_ms": 1995203
+          }
+        ]
+      },
+      "text": "Early screenwriter David Kajganich's dream Pennywise was Buster Keaton.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "David Kajganich to adapt King's novel",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "He said that his dream choice for Pennywise would be Buster Keaton if he were still alive",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "teague",
+      "start_ms": 2101225,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You found us, Patrick.",
+        "cue_start_ms": 2101225,
+        "near": [
+          {
+            "text": "You found us, Patrick.",
+            "cue_start_ms": 2103853
+          },
+          {
+            "text": "Patrick.",
+            "cue_start_ms": 2108941
+          }
+        ]
+      },
+      "text": "Patrick Hockstetter is Owen Teague.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Owen Teague as Patrick Hockstetter",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bogaert",
+      "start_ms": 2232982,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "See you later, Dad.",
+        "cue_start_ms": 2232982,
+        "near": [
+          {
+            "text": "You okay?",
+            "cue_start_ms": 2241866
+          },
+          {
+            "text": "I'm fine. What's wrong with you?",
+            "cue_start_ms": 2244827
+          }
+        ]
+      },
+      "text": "Beverly's father is Stephen Bogaert.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Stephen Bogaert as Alvin Marsh",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "batman-1989",
+      "start_ms": 2489238,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "A deep fly ball to the left. His last at bat.",
+        "cue_start_ms": 2489238,
+        "near": [
+          {
+            "text": "Yes, Daddy.",
+            "cue_start_ms": 2483691
+          },
+          {
+            "text": "Good.",
+            "cue_start_ms": 2487820
+          },
+          {
+            "text": "He scratched the foul pole.",
+            "cue_start_ms": 2491991
+          },
+          {
+            "text": "Wade Boggs, of course, leads the league in hitting so far.",
+            "cue_start_ms": 2494243
+          }
+        ]
+      },
+      "text": "Port Hope's Capitol Theatre was dressed to show Batman and Lethal Weapon 2, placing the film in 1989.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Port Hope Capitol Theatre had appeared to be showing Batman (1989) and Lethal Weapon 2 (1989), thus confirming the film's setting of 1989",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fukunaga",
+      "start_ms": 2570402,
+      "duration_ms": 6215,
+      "anchor": {
+        "text": "What is mass?",
+        "cue_start_ms": 2570402,
+        "near": [
+          {
+            "text": "- Did you see my loogie? - That went the farthest!",
+            "cue_start_ms": 2566482
+          },
+          {
+            "text": "- It's by distance. - Mass. It's always been mass.",
+            "cue_start_ms": 2568692
+          },
+          {
+            "text": "Who cares how far it goes?",
+            "cue_start_ms": 2571904
+          },
+          {
+            "text": "It matters how cool it looks, like it's green or it's white or juicy and fat.",
+            "cue_start_ms": 2573364
+          }
+        ]
+      },
+      "text": "Fukunaga left the project. New Line had greenlit the film at $30 million, and he wanted something unconventional.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "budget cuts by New Line, which greenlit the first film at $30 million",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "I was trying to make an unconventional horror film.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stranger-things",
+      "start_ms": 2844760,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Ninety-one people signed the charter that made Derry.",
+        "cue_start_ms": 2844760,
+        "near": [
+          {
+            "text": "Derry started as a beaver trapping camp.",
+            "cue_start_ms": 2840547
+          },
+          {
+            "text": "Still is, am I right, boys?",
+            "cue_start_ms": 2842424
+          },
+          {
+            "text": "But later that winter, they all disappeared without a trace.",
+            "cue_start_ms": 2847596
+          },
+          {
+            "text": "The entire camp?",
+            "cue_start_ms": 2851600
+          }
+        ]
+      },
+      "text": "Producer Dan Lin compared it to Stranger Things: an homage to '80s movies.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "I think a great analogy is actually Stranger Things",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "It's very much an homage to '80s movies",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lillis",
+      "start_ms": 3154903,
+      "duration_ms": 6270,
+      "anchor": {
+        "text": "Come closer.",
+        "cue_start_ms": 3154903,
+        "near": [
+          {
+            "text": "- I'm Veronica. - Betty Ripsom.",
+            "cue_start_ms": 3150440
+          },
+          {
+            "text": "Patrick Hockstetter.",
+            "cue_start_ms": 3152692
+          },
+          {
+            "text": "- Wanna see? - We float.",
+            "cue_start_ms": 3156112
+          },
+          {
+            "text": "We change.",
+            "cue_start_ms": 3158490
+          }
+        ]
+      },
+      "text": "Sophia Lillis (Beverly) says the kids weren't allowed to see Skarsgård until their scenes, so the horror was real.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Sophia Lillis as Beverly Marsh",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "We actually weren't allowed to see him until our scenes, because we wanted the horror to be real.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "poverty",
+      "start_ms": 3300924,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You worry me, Bevvie.",
+        "cue_start_ms": 3300924,
+        "near": [
+          {
+            "text": "There was blood.",
+            "cue_start_ms": 3291039
+          },
+          {
+            "text": "You worry me a lot.",
+            "cue_start_ms": 3303927
+          },
+          {
+            "text": "But don't you see?",
+            "cue_start_ms": 3306054
+          }
+        ]
+      },
+      "text": "Muschietti saw Beverly as a Loser because of her poverty, not her abuse.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Beverly's Losership wasn't defined by the fact she was abused but by her poverty.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pennywise-theme",
+      "start_ms": 3507213,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I lost it, Billy. Don't be mad.",
+        "cue_start_ms": 3507213,
+        "near": [
+          {
+            "text": "I'm not mad at you.",
+            "cue_start_ms": 3512886
+          }
+        ]
+      },
+      "text": "Benjamin Wallfisch's Pennywise theme is a quiet, whispered childlike tune on very high strings.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "the Pennywise score is a very quiet and whispered childlike tune using very high strings",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kept-apart",
+      "start_ms": 3538286,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You'll float, too. You'll float, too.",
+        "cue_start_ms": 3538286,
+        "near": [
+          {
+            "text": "you'll float, too.",
+            "cue_start_ms": 3533615
+          },
+          {
+            "text": "Georgie.",
+            "cue_start_ms": 3535950
+          },
+          {
+            "text": "You'll float, too.",
+            "cue_start_ms": 3540288
+          },
+          {
+            "text": "- You'll float, too. - You'll float, too.",
+            "cue_start_ms": 3542457
+          }
+        ]
+      },
+      "text": "By design, Skarsgård didn't meet the young actors until they shot Pennywise's first scene with them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "the actor wasn't introduced to the young cast until Pennywise's first encounter with the children",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "extras",
+      "start_ms": 3660575,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Well, if you're crazy, then we're all crazy.",
+        "cue_start_ms": 3660575,
+        "near": [
+          {
+            "text": "What happened in here?",
+            "cue_start_ms": 3654569
+          },
+          {
+            "text": "My dad couldn't see it. I thought I might be crazy.",
+            "cue_start_ms": 3655903
+          },
+          {
+            "text": "We can't leave it like this.",
+            "cue_start_ms": 3664078
+          }
+        ]
+      },
+      "text": "360 extras from Port Hope, from adults to tiny kids, appear in the film.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "360 extras from the area, from adults to tiny kids, had been involved",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oranges-lemons",
+      "start_ms": 3880795,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "It seemed so real.",
+        "cue_start_ms": 3880795,
+        "near": [
+          {
+            "text": "Not blood.",
+            "cue_start_ms": 3872286
+          },
+          {
+            "text": "I saw Georgie.",
+            "cue_start_ms": 3875248
+          },
+          {
+            "text": "I mean, it seemed like him, but there was this...",
+            "cue_start_ms": 3883047
+          },
+          {
+            "text": "The clown.",
+            "cue_start_ms": 3885967
+          }
+        ]
+      },
+      "text": "Pennywise's second theme uses \"Oranges and Lemons\", a children's song that disturbed Wallfisch as a kid.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "in which he used the old children's song \"Oranges and Lemons\", which had always disturbed him as a child",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flashlight",
+      "start_ms": 4164286,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Or maybe It knows what scares us most and that's what we see.",
+        "cue_start_ms": 4164286,
+        "near": [
+          {
+            "text": "We all saw something different.",
+            "cue_start_ms": 4160741
+          },
+          {
+            "text": "Maybe.",
+            "cue_start_ms": 4163077
+          },
+          {
+            "text": "I saw a leper.",
+            "cue_start_ms": 4167081
+          },
+          {
+            "text": "He was like a walking infection.",
+            "cue_start_ms": 4170084
+          }
+        ]
+      },
+      "text": "Cinematographer Chung Chung-hoon lit Pennywise's eyes with a very powerful flashlight.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "We did several tests on Pennywise's eyes during camera tests and in the end, I used a flashlight.",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "— Chung Chung-hoon, on the visual power of lighting eyes in It.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "judith",
+      "start_ms": 4192606,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Her face is all messed up.",
+        "cue_start_ms": 4192606,
+        "near": [
+          {
+            "text": "No, Richie.",
+            "cue_start_ms": 4189103
+          },
+          {
+            "text": "She's not hot.",
+            "cue_start_ms": 4190938
+          },
+          {
+            "text": "None of this makes any sense.",
+            "cue_start_ms": 4196527
+          },
+          {
+            "text": "They're all like bad dreams.",
+            "cue_start_ms": 4199697
+          }
+        ]
+      },
+      "text": "Judith, the painting woman, is Tatum Lee.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Tatum Lee as Judith, one of It's horrifying creations",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "r-rated",
+      "start_ms": 4376665,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Georgie.",
+        "cue_start_ms": 4376665,
+        "near": [
+          {
+            "text": "I got it. Hold on.",
+            "cue_start_ms": 4366280
+          },
+          {
+            "text": "Guys.",
+            "cue_start_ms": 4369283
+          },
+          {
+            "text": "Bill?",
+            "cue_start_ms": 4379293
+          }
+        ]
+      },
+      "text": "Producer Dan Lin said an R rating came with the territory for a story about a killer clown hunting children.",
+      "category": "quote",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "It is a scary clown that's trying to kill kids.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "neibolt",
+      "start_ms": 4469675,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Neibolt.",
+        "cue_start_ms": 4469675,
+        "near": [
+          {
+            "text": "Go?",
+            "cue_start_ms": 4466713
+          },
+          {
+            "text": "Go where?",
+            "cue_start_ms": 4468423
+          },
+          {
+            "text": "That's where Georgie is.",
+            "cue_start_ms": 4471260
+          },
+          {
+            "text": "After that?",
+            "cue_start_ms": 4474680
+          }
+        ]
+      },
+      "text": "The Neibolt house exterior was a facade built in Oshawa. Interiors were shot in a former hospice.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "The exterior of 29 Neibolt Street was built in Oshawa, Ontario, with the interior scenes being filmed in a former hospice.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "too-far",
+      "start_ms": 4686266,
+      "duration_ms": 6545,
+      "anchor": {
+        "text": "No, it says it! What the fuck?",
+        "cue_start_ms": 4686266,
+        "near": [
+          {
+            "text": "That's my name. That's my age! That's the date!",
+            "cue_start_ms": 4683680
+          },
+          {
+            "text": "It can't be real, Richie.",
+            "cue_start_ms": 4685098
+          },
+          {
+            "text": "- Am I missing? Am I gonna go missing? - Calm down. Calm down.",
+            "cue_start_ms": 4687934
+          },
+          {
+            "text": "Look at me, Richie. Look at me.",
+            "cue_start_ms": 4690687
+          }
+        ]
+      },
+      "text": "One scene from the book was judged too horrific even for this R-rated film: a kid's back broken and thrown in a toilet.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "you won't find the scene where a kid has his back broken and is thrown in the toilets",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "score-influences",
+      "start_ms": 4975889,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Let's get outta here.",
+        "cue_start_ms": 4975889,
+        "near": [
+          {
+            "text": "Beep-beep, Richie.",
+            "cue_start_ms": 4969215
+          },
+          {
+            "text": "You wanna play loogie?",
+            "cue_start_ms": 4984022
+          }
+        ]
+      },
+      "text": "Wallfisch's influences: Jerry Goldsmith, John Williams, Alan Silvestri and Dave Grusin's Goonies score.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Jerry Goldsmith, John Williams, Alan Silvestri, as well as Dave Grusin's composition for The Goonies (1985) were largely influential",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cinemascore",
+      "start_ms": 5290119,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "We can't pretend it's gonna go away.",
+        "cue_start_ms": 5290119,
+        "near": [
+          {
+            "text": "Eddie was nearly killed! And look at this motherfucker.",
+            "cue_start_ms": 5285615
+          },
+          {
+            "text": "He's leaking Hamburger Helper!",
+            "cue_start_ms": 5288076
+          },
+          {
+            "text": "Ben, you said it yourself, It comes back every 27 years.",
+            "cue_start_ms": 5291371
+          },
+          {
+            "text": "Fine! I'll be 40 and far away from here.",
+            "cue_start_ms": 5294374
+          }
+        ]
+      },
+      "text": "Audiences gave it a \"B+\" CinemaScore.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Audiences polled by CinemaScore gave the film an average grade of \"B+\" on an A+ to F scale",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sewers",
+      "start_ms": 5519515,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "What's placebo mean?",
+        "cue_start_ms": 5519515,
+        "near": [
+          {
+            "text": "Your medication.",
+            "cue_start_ms": 5516429
+          },
+          {
+            "text": "They're placebos.",
+            "cue_start_ms": 5518014
+          },
+          {
+            "text": "Placebo means bullshit.",
+            "cue_start_ms": 5520683
+          },
+          {
+            "text": "No friends, huh?",
+            "cue_start_ms": 5525188
+          }
+        ]
+      },
+      "text": "Muschietti and designer Claude Paré spent around three months of mornings planning the sewers and cistern.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "worked every morning for roughly three months",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "experience",
+      "start_ms": 5649770,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "We all float.",
+        "cue_start_ms": 5649770,
+        "near": [
+          {
+            "text": "You did? Me too.",
+            "cue_start_ms": 5645224
+          },
+          {
+            "text": "I just love watching things float.",
+            "cue_start_ms": 5647310
+          },
+          {
+            "text": "That's right.",
+            "cue_start_ms": 5650938
+          },
+          {
+            "text": "And you will, too, Henry.",
+            "cue_start_ms": 5652356
+          }
+        ]
+      },
+      "text": "Warner later built a haunted house attraction: The IT Experience: Neibolt House.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "The IT Experience: Neibolt House",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "imax",
+      "start_ms": 5959496,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "It got Beverly.",
+        "cue_start_ms": 5959496,
+        "near": [
+          {
+            "text": "- Richie. - What do you want?",
+            "cue_start_ms": 5953032
+          },
+          {
+            "text": "See that guy I'm hitting? I'm pretending it's you.",
+            "cue_start_ms": 5955909
+          },
+          {
+            "text": "What are you talking about?",
+            "cue_start_ms": 5960831
+          },
+          {
+            "text": "It, Richie.",
+            "cue_start_ms": 5963751
+          }
+        ]
+      },
+      "text": "It opened on 615 IMAX screens worldwide, IMAX's best September opening ever.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "It opened in a total of 615 IMAX openings globally",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "IMAX's best opening in any September in history",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "record-opening",
+      "start_ms": 6174419,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Hey, Eddie, you got a quarter?",
+        "cue_start_ms": 6174419,
+        "near": [
+          {
+            "text": "I wouldn't want to make a wish in that fucking thing.",
+            "cue_start_ms": 6178590
+          },
+          {
+            "text": "Beverly?",
+            "cue_start_ms": 6185848
+          }
+        ]
+      },
+      "text": "It set records for the biggest September and fall opening weekends.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "setting the records for largest opening weekend for both a September and a fall release",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "irma",
+      "start_ms": 6443188,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You should've stayed out of Derry.",
+        "cue_start_ms": 6443188,
+        "near": [
+          {
+            "text": "Leave him alone!",
+            "cue_start_ms": 6436515
+          },
+          {
+            "text": "You didn't listen to what I told you, did you?",
+            "cue_start_ms": 6439643
+          },
+          {
+            "text": "Your parents didn't and look what happened to them.",
+            "cue_start_ms": 6446024
+          },
+          {
+            "text": "I still get sad every time I pass by that pile of ashes.",
+            "cue_start_ms": 6449945
+          }
+        ]
+      },
+      "text": "Hurricane Irma shut almost half of Florida's theaters that weekend, or the opening would've been bigger.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Hurricane Irma shutting down nearly 50% of Florida's theaters",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "reel",
+      "start_ms": 6555550,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Oh, shit. Greywater.",
+        "cue_start_ms": 6555550,
+        "near": [
+          {
+            "text": "Stanley!",
+            "cue_start_ms": 6551379
+          },
+          {
+            "text": "Stan!",
+            "cue_start_ms": 6552756
+          },
+          {
+            "text": "Stan?",
+            "cue_start_ms": 6560013
+          },
+          {
+            "text": "Stan?",
+            "cue_start_ms": 6562057
+          }
+        ]
+      },
+      "text": "A month before release, a four-minute reel introduced by Stephen King played with Annabelle: Creation.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "a four-minute extended footage reel of It was attached to prints of Annabelle: Creation (2017)",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "which included an introduction by Stephen King",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tim-curry",
+      "start_ms": 6786865,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "How is she in the air?",
+        "cue_start_ms": 6786865,
+        "near": [
+          {
+            "text": "- Beverly? - Holy shit.",
+            "cue_start_ms": 6777272
+          },
+          {
+            "text": "Bev.",
+            "cue_start_ms": 6779774
+          },
+          {
+            "text": "Guys.",
+            "cue_start_ms": 6790743
+          },
+          {
+            "text": "Are those...",
+            "cue_start_ms": 6793580
+          }
+        ]
+      },
+      "text": "Kajganich wanted a Pennywise less aware of his own irony than Tim Curry's in the miniseries.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "I think the Pennywise in this adaptation is a less self-conscious of his own irony and surreality than was Tim Curry's Pennywise.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "highest-horror",
+      "start_ms": 6974677,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "But you're not Georgie.",
+        "cue_start_ms": 6974677,
+        "near": [
+          {
+            "text": "I love you, too.",
+            "cue_start_ms": 6964292
+          }
+        ]
+      },
+      "text": "It became the highest-grossing horror film ever, unadjusted for inflation.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "Unadjusted for inflation, it became the highest-grossing horror film of all time.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rotten",
+      "start_ms": 7318396,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "\"and still insists he sees the ghosts",
+        "cue_start_ms": 7318396,
+        "near": [
+          {
+            "text": "Because you're gonna starve.",
+            "cue_start_ms": 7307051
+          },
+          {
+            "text": "\"He thrusts his fists against the posts",
+            "cue_start_ms": 7315685
+          },
+          {
+            "text": "\"He thrusts his fists against the posts\"",
+            "cue_start_ms": 7322149
+          }
+        ]
+      },
+      "text": "Critics liked it: 85% on Rotten Tomatoes.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "the film holds an approval rating of 85% based on 387 reviews",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chapter-two",
+      "start_ms": 7457827,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I can only remember parts,",
+        "cue_start_ms": 7457827,
+        "near": [
+          {
+            "text": "I thought I was dead.",
+            "cue_start_ms": 7461413
+          },
+          {
+            "text": "That's what it felt like.",
+            "cue_start_ms": 7464542
+          }
+        ]
+      },
+      "text": "The rest of the book became It Chapter Two in 2019.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "The second film, It Chapter Two, was released in 2019, covering the remainder of the book.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chapter-one",
+      "start_ms": 7720000,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Bye.",
+        "cue_start_ms": 7713040,
+        "near": []
+      },
+      "text": "Watch the end title: onscreen, the film is called It Chapter One.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: It (2017 film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=It_(2017_film)&oldid=1388593726",
+          "quote": "It (titled onscreen as It Chapter One)",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

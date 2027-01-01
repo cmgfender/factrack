@@ -1,0 +1,607 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Simpsons: You Only Move Twice",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 8,
+    "episode": 2
+  },
+  "reference": {
+    "runtime_ms": 1365663,
+    "release": "The.Simpsons.S08E02.INTERNAL.DVDRip.XviD-TOPAZ"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "smithers",
+    "daniels",
+    "goodbyes",
+    "pets",
+    "scorpio",
+    "homer",
+    "website",
+    "hair",
+    "hammocks",
+    "bont",
+    "marge",
+    "spy",
+    "broncos",
+    "bassey"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-20",
+      "runtime_ms": 1365663,
+      "notes": {
+        "bassey": 1323689,
+        "bont": 1065330,
+        "broncos": 1306938,
+        "daniels": 194527,
+        "goodbyes": 277143,
+        "hair": 720586,
+        "hammocks": 875374,
+        "homer": 524290,
+        "marge": 1122955,
+        "pets": 327694,
+        "scorpio": 406539,
+        "smithers": 67867,
+        "spy": 1209308,
+        "website": 620519
+      },
+      "quiet": []
+    }
+  },
+  "notes": [
+    {
+      "id": "bassey",
+      "start_ms": 1323689,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "## [Woman Singing]",
+        "cue_start_ms": 1323689,
+        "near": [
+          {
+            "text": "- Yeah, yeah. - Well, explain to me why it isn't.",
+            "cue_start_ms": 1310275
+          },
+          {
+            "text": "[Sighs] You just don't understand football, Marge.",
+            "cue_start_ms": 1313412
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The producers tried to land an actual Bond singer for Scorpio’s theme. Shirley Bassey was their pick.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "\"Scorpio\", the song played over the end credits, is a parody of various Bond themes.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "The writers wanted the song to be sung by Shirley Bassey, who sang several Bond themes, but they could not get her to record the part.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bont",
+      "start_ms": 1065330,
+      "duration_ms": 6300,
+      "anchor": {
+        "text": "Ingenious, isn't it, Mr. Bont?",
+        "cue_start_ms": 1065330,
+        "near": [
+          {
+            "text": "Scorpio, you're totally mad.",
+            "cue_start_ms": 1068000
+          },
+          {
+            "text": "[Laughs] I wouldn't point fingers, you jerk.",
+            "cue_start_ms": 1070669
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Why “Bont”? Fox worried about lawsuits, so the writers changed just the last letter of “Bond.”",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "Mr. Bont, the man Homer tackles, was initially supposed to be James Bond, but Fox would not let the writers use the name because of concerns over possible lawsuits. They finally decided on \"Bont\" because it was the most similar name they could legally use.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "broncos",
+      "start_ms": 1306938,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "I think owning the Denver Broncos is pretty good.",
+        "cue_start_ms": 1306938,
+        "near": [
+          {
+            "text": "Drop me a line if you're on the East Coast. Hank Scorpio.\"",
+            "cue_start_ms": 1298130
+          },
+          {
+            "text": "Aw, the Denver Broncos!",
+            "cue_start_ms": 1304569
+          },
+          {
+            "text": "- Yeah, yeah. - Well, explain to me why it isn't.",
+            "cue_start_ms": 1310275
+          },
+          {
+            "text": "[Sighs] You just don't understand football, Marge.",
+            "cue_start_ms": 1313412
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Denver had never won a Super Bowl when this aired. The Broncos have won three since Homer took over.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "When the episode was aired, the Cowboys had won a then-record five Super Bowls (a tie with the San Francisco 49ers) and were the defending Super Bowl champions while the Broncos had yet to win a league title; moreover, the American Football Conference of which the Broncos were part had not won the Super Bowl since the 1983 season.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "Ironically, in real life the Broncos have been the far more successful team since the episode was aired, appearing in four Super Bowls and winning three.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "daniels",
+      "start_ms": 194527,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "It's called Cypress Creek-",
+        "cue_start_ms": 194527,
+        "near": [
+          {
+            "text": "- Somebody ought to build a town that works. - [Announcer] Somebody did.",
+            "cue_start_ms": 180547
+          },
+          {
+            "text": "a planned community designed for the workers of the Globex Corporation.",
+            "cue_start_ms": 196663
+          },
+          {
+            "text": "Cypress Creek, where dreams come true.",
+            "cue_start_ms": 200500
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This whole move started with a story idea from Greg Daniels.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "The episode, based on a story idea by Greg Daniels, has the family move to a new town.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "The episode's original concept came from a story idea by Greg Daniels.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goodbyes",
+      "start_ms": 277143,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Uh, Homer, uh, about those things you borrowed from me over the years-",
+        "cue_start_ms": 277143,
+        "near": [
+          {
+            "text": "Uh, a little help here?",
+            "cue_start_ms": 261194
+          },
+          {
+            "text": "Even if we sell the house, we still don't come close to paying off the mortgage.",
+            "cue_start_ms": 263196
+          },
+          {
+            "text": "you know, the TV trays, the power sander...",
+            "cue_start_ms": 281981
+          },
+          {
+            "text": "the downstairs bathtub-",
+            "cue_start_ms": 284384
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Count the familiar faces saying goodbye. The writers crowded them in so we might believe the Simpsons were leaving for good.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "The writers initially hoped the audience would be fooled into thinking the move was permanent. As a result, they tried to work in as many characters during the episode's first act to make it seem that the family was really leaving.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hair",
+      "start_ms": 720586,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I moved here from Canada, and they think I'm slow, eh?",
+        "cue_start_ms": 720586,
+        "near": [
+          {
+            "text": "Everything's perfect here.",
+            "cue_start_ms": 706539
+          },
+          {
+            "text": "So, what are you in for?",
+            "cue_start_ms": 718451
+          },
+          {
+            "text": "I fell off the jungle gym, and when I woke up I was in here.",
+            "cue_start_ms": 725725
+          },
+          {
+            "text": "I start fires.",
+            "cue_start_ms": 730062
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "In the early designs, every kid in Bart’s class had Ralph Wiggum’s haircut.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "All the students in Bart's remedial class were initially given hair modeled on Ralph Wiggum's, but the staff felt that the children looked \"kinda troubled\", so their designs were altered.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hammocks",
+      "start_ms": 875374,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Homer, there's four places. There's the Hammock Hut. That's on Third.",
+        "cue_start_ms": 875374,
+        "near": [
+          {
+            "text": "Hammocks? My goodness, what an idea.",
+            "cue_start_ms": 870236
+          },
+          {
+            "text": "Why didn't I think of that? Hammocks!",
+            "cue_start_ms": 873138
+          },
+          {
+            "text": "- Uh-huh. - There's Hammocks-R-Us. That's on Third too.",
+            "cue_start_ms": 878143
+          },
+          {
+            "text": "- You got Put-Your-Butt-There. - Mm-hmm.",
+            "cue_start_ms": 881146
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The hammock district belongs to Albert Brooks. That whole sales pitch came from him.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "Entire sections of Scorpio's dialogue such as his hammock speech are Brooks's lines, not the writers'.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "homer",
+      "start_ms": 524290,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "[Chuckles] Don't do that. My butt is for sitting, not for kissing.",
+        "cue_start_ms": 524290,
+        "near": [
+          {
+            "text": "Having a place like this has always been my dream, Homer.",
+            "cue_start_ms": 518651
+          },
+          {
+            "text": "- What's your dream? - Um, to work for you?",
+            "cue_start_ms": 521387
+          },
+          {
+            "text": "Now, you tell me the truth. What's your real dream? Your real dream!",
+            "cue_start_ms": 527994
+          },
+          {
+            "text": "Um, someday I'd like to own the Dallas Cowboys.",
+            "cue_start_ms": 530997
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Dan Castellaneta would have Homer’s answer all figured out. Then Brooks would change Scorpio’s line on the very next take.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "Dan Castellaneta described how, after he prepared something for Homer to say in response to Brooks's new Scorpio lines, Brooks would deliver totally different lines on the next take.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "marge",
+      "start_ms": 1122955,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "I found myself drinking a glass of wine every day.",
+        "cue_start_ms": 1122955,
+        "near": [
+          {
+            "text": "My nose is so stuffed up, I can't even taste Mom's delicious boiled celery.",
+            "cue_start_ms": 1115647
+          },
+          {
+            "text": "I've been so bored since we moved here...",
+            "cue_start_ms": 1120786
+          },
+          {
+            "text": "I know doctors say you should drink a glass and a half, but I just can't drink that much.",
+            "cue_start_ms": 1125424
+          },
+          {
+            "text": "Well, the Simpson men are doing fine, right, Bart?",
+            "cue_start_ms": 1129795
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Marge’s glass of wine survived a debate in the writers’ room. They worried a drinking problem would be too bleak a turn for her.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "They spent some time arguing over whether to include the depressing idea of Marge becoming an alcoholic in the episode.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pets",
+      "start_ms": 327694,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "I'm gonna miss Springfield.",
+        "cue_start_ms": 327694,
+        "near": [
+          {
+            "text": "- Bye! - See ya!",
+            "cue_start_ms": 323856
+          },
+          {
+            "text": "- Bye! - Bye-bye!",
+            "cue_start_ms": 325124
+          },
+          {
+            "text": "This town's been awfully good to us.",
+            "cue_start_ms": 329696
+          },
+          {
+            "text": "- No, it hasn't, Dad. That's why we're leaving. - Oh, yeah.",
+            "cue_start_ms": 332298
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The first animated draft left the pets behind. The crew went back to add Snowball II and Santa’s Little Helper.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "In the original animatic, Santa's Little Helper and Snowball II were not present, so the animators went back and added them, even though they are not a part of the story.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scorpio",
+      "start_ms": 406539,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "I don't like things that elevate me above the other people. I'm just like you.",
+        "cue_start_ms": 406539,
+        "near": [
+          {
+            "text": "Uh, forget it. How are you? I'm Hank Scorpio.",
+            "cue_start_ms": 401167
+          },
+          {
+            "text": "- Wow, my boss. - Don't call me that word.",
+            "cue_start_ms": 403369
+          },
+          {
+            "text": "Sure, I come later in the day, I get paid a lot more and I take longer vacations...",
+            "cue_start_ms": 410076
+          },
+          {
+            "text": "but I don't like the word \"boss.\" Look at my feet.",
+            "cue_start_ms": 413679
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The writers knew Albert Brooks would make up so much of Scorpio’s dialogue that they stopped polishing his lines.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "The show's writers did not worry too much about perfecting Scorpio's lines because they knew Albert Brooks, who was voice acting the character, would rewrite or ad lib most of them.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "smithers",
+      "start_ms": 67867,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "Mr. Smithers, may we offer you a ride to work?",
+        "cue_start_ms": 67867,
+        "near": [
+          {
+            "text": "[Chuckles] No, thank you.",
+            "cue_start_ms": 70470
+          },
+          {
+            "text": "We're from Globex Corporation.",
+            "cue_start_ms": 74641
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Recognize the tune Smithers is humming? It’s “Hooray for Hollywood,” with Monty Burns getting top billing.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "At the beginning of the episode, Waylon Smithers hums \"I work for Monty Burns, M-M-M-M-M-M-Monty Burns\" to the tune of \"Hooray for Hollywood\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spy",
+      "start_ms": 1209308,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "- Well, my family wants to move back to Springfield. - [Screaming]",
+        "cue_start_ms": 1209308,
+        "near": [
+          {
+            "text": "Don't get me started about the government.",
+            "cue_start_ms": 1205571
+          },
+          {
+            "text": "What's the problem?",
+            "cue_start_ms": 1207573
+          },
+          {
+            "text": "Let 'em go. You'll stay here with me. We'll go bowling. What's bothering 'em?",
+            "cue_start_ms": 1211910
+          },
+          {
+            "text": "Nothing big. It's just a lot of little things.",
+            "cue_start_ms": 1215480
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The title gives away the spy movie hiding inside Homer’s new job. It’s a play on You Only Live Twice.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "The episode's title and many references are from the Bond film You Only Live Twice, as well as an allusion to A View to a Kill.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "website",
+      "start_ms": 620519,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "You got a fresh sound.",
+        "cue_start_ms": 620519,
+        "near": [
+          {
+            "text": "Sure thing, boss.",
+            "cue_start_ms": 605671
+          },
+          {
+            "text": "Hey, call me Homer.",
+            "cue_start_ms": 607673
+          },
+          {
+            "text": "It'll play well at this school.",
+            "cue_start_ms": 622521
+          },
+          {
+            "text": "Hey, Bart, do you have a best friend yet?",
+            "cue_start_ms": 624557
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The school sign has a web address. In 1996, a school having a website at all was enough of a novelty to make that a joke.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Simpsons: You Only Move Twice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388348923",
+          "quote": "The sign at the elementary school displays http://www.studynet.edu. Weinstein called it \"one of the show's most obviously dated jokes\" because the idea of a school having its own website was almost a novelty in 1996.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

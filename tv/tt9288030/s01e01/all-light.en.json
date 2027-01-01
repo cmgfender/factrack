@@ -1,0 +1,107 @@
+{
+  "format": "factrack/0.2",
+  "title": "Reacher: Welcome to Margrave",
+  "ids": {
+    "imdb": "tt9288030"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 3300000,
+    "release": "Reacher.S01E01.Welcome.to.Margrave.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "killing-floor",
+      "start_ms": 266642,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Had a passport on him, though.",
+        "cue_start_ms": 266642,
+        "near": [
+          {
+            "text": "So, first things first, what is your name?",
+            "cue_start_ms": 262221
+          },
+          {
+            "text": "Sasquatch don't talk.",
+            "cue_start_ms": 264098
+          },
+          {
+            "text": "Jack Reacher.",
+            "cue_start_ms": 269103
+          },
+          {
+            "text": "- No middle name. - Zip ties?",
+            "cue_start_ms": 270813
+          }
+        ]
+      },
+      "text": "Season one adapts Killing Floor, the very first of Lee Child's Reacher novels.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "a TV series adaptation of Lee Child's Jack Reacher novels was announced by Amazon",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "The first season, based on the first novel in the series, Killing Floor",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mcgill",
+      "start_ms": 2610984,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "That statue out there? Casper Teale?",
+        "cue_start_ms": 2610984,
+        "near": [
+          {
+            "text": "You name it, Kliner do it.",
+            "cue_start_ms": 2602434
+          },
+          {
+            "text": "Real estate, trucking, chemicals, machine parts.",
+            "cue_start_ms": 2605562
+          },
+          {
+            "text": "His grandson's our mayor.",
+            "cue_start_ms": 2614279
+          },
+          {
+            "text": "He gave Kliner a sweetheart land deal for his factory.",
+            "cue_start_ms": 2616281
+          }
+        ]
+      },
+      "text": "Mayor Grover Teale is Bruce McGill.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "Bruce McGill as Mayor Grover Teale, a crooked politician in league with the Kliner family",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

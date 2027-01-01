@@ -1,0 +1,555 @@
+{
+  "format": "factrack/0.2",
+  "title": "La La Land",
+  "ids": {
+    "imdb": "tt3783958"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7680000,
+    "release": "La.La.Land.2016.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "three-cuts",
+      "start_ms": 100000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's another hot, sunny day today here in Southern California.",
+        "cue_start_ms": 26320,
+        "near": [
+          {
+            "text": "Temperature is 84 for downtown Los Angeles,",
+            "cue_start_ms": 29040
+          }
+        ]
+      },
+      "text": "It plays as one shot but is really three, joined by hidden cuts on the fast whip pans. A crane that could do it all in one wasn't practical.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/2016/12/la-la-lands-choreographer-puts-pep-musicals-steps/",
+          "quote": "There are three hidden cuts, whenever there is a whip",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Inverse",
+          "url": "https://www.inverse.com/article/24970-damien-chazelle-interview-la-la-land-how-was-la-la-land-shot",
+          "quote": "We just wanted it to feel like a single take, so it’s three shots stitched together to look like one shot.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phone-call",
+      "start_ms": 488240,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- What, Ruby? - Jessica's on the phone.",
+        "cue_start_ms": 488240,
+        "near": [
+          {
+            "text": "- I don't know, I guess I thought... - One second.",
+            "cue_start_ms": 483800
+          },
+          {
+            "text": "Um, tell her I'll call her back.",
+            "cue_start_ms": 490960
+          }
+        ]
+      },
+      "text": "This humiliation happened to Gosling: a casting director took a call about her lunch plans while he was doing a crying scene.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "Gosling was performing a crying scene in an audition and the casting director took a phone call during it, talking about her lunch plans while he was emoting.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jazz-past",
+      "start_ms": 1124440,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "When I unpack them in my own club.",
+        "cue_start_ms": 1124440,
+        "near": [
+          {
+            "text": "When are you gonna unpack these boxes?",
+            "cue_start_ms": 1121720
+          },
+          {
+            "text": "Oh, Sebastian! It's like a girl broke up with you and you're stalking her.",
+            "cue_start_ms": 1126200
+          }
+        ]
+      },
+      "text": "Seb's belief that old jazz was better came from Chazelle himself, a reflection of his own relationship with the past.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "Chazelle wrote this character trait as a reflection of \"[his] own relationship with the past and with jazz, too\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-hands",
+      "start_ms": 1460000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I hear what you're saying,",
+        "cue_start_ms": 1512840,
+        "near": [
+          {
+            "text": "but I don't think you're saying what you mean.",
+            "cue_start_ms": 1514240
+          }
+        ]
+      },
+      "text": "That's really Gosling playing. He had never played piano before and learned for the role; no hand doubles were used.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "Gosling, with no previous experience, had to learn how to play the piano; no hand models were used.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "twilight",
+      "start_ms": 1945000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Weirdo. That was the word. - Okay.",
+        "cue_start_ms": 1921800,
+        "near": [
+          {
+            "text": "\"Knight in shining armor\"?",
+            "cue_start_ms": 1920120
+          }
+        ]
+      },
+      "text": "No green screen behind them. The sky is real: they filmed in true twilight, roughly between 7:20 and 7:25 in the evening.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/?p=7408",
+          "quote": "Damien wanted to shoot that scene at the most dramatic time possible, which was twilight between 7:20 and 7:25.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Motion Picture Association",
+          "url": "https://www.motionpictures.org/?p=7408",
+          "quote": "A lot of people ask me, is that like green screen back there? It’s not.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fifteen",
+      "start_ms": 2516760,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and my last audition was for a teen show",
+        "cue_start_ms": 2516760,
+        "near": [
+          {
+            "text": "So anyway, I left college after two years to come here",
+            "cue_start_ms": 2513640
+          },
+          {
+            "text": "pitched as \"Dangerous Minds meets The O. C.\"",
+            "cue_start_ms": 2519680
+          }
+        ]
+      },
+      "text": "Like Mia, Stone came to Hollywood young: she moved with her mother at fifteen and struggled even to get auditions that first year.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "She moved to Hollywood with her mother at age fifteen to pursue a career, and struggled constantly to get an audition during her first year.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "greg",
+      "start_ms": 2971600,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Hey. - Greg's here.",
+        "cue_start_ms": 2971600,
+        "near": [
+          {
+            "text": "Oh, hey, Mia?",
+            "cue_start_ms": 2969640
+          },
+          {
+            "text": "- What do you mean... - Hey, babe. Got a space out front.",
+            "cue_start_ms": 2973680
+          }
+        ]
+      },
+      "text": "Mia's boyfriend Greg is Finn Wittrock.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "Finn Wittrock as Greg, Mia's ex-boyfriend",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "minolta",
+      "start_ms": 3380000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What is that? Is it a script?",
+        "cue_start_ms": 3547640,
+        "near": [
+          {
+            "text": "It's a play.",
+            "cue_start_ms": 3549520
+          }
+        ]
+      },
+      "text": "The star projector is a 1950s Minolta found on eBay. It doesn't actually work; the stars are movie magic.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Yahoo Movies",
+          "url": "https://www.yahoo.com/movies/la-la-land-how-ryan-gosling-and-emma-stone-soared-among-the-stars-at-the-griffith-observatory-160926876.html",
+          "quote": "We found a vintage Minolta projector from the 1950s on eBay",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Yahoo Movies",
+          "url": "https://www.yahoo.com/movies/la-la-land-how-ryan-gosling-and-emma-stone-soared-among-the-stars-at-the-griffith-observatory-160926876.html",
+          "quote": "the Minolta's starry projections are all movie magic — the projector didn't actually work",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "legend",
+      "start_ms": 3754840,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hi, Mia. Nice to meet you.",
+        "cue_start_ms": 3754840,
+        "near": [
+          {
+            "text": "This is Mia. Mia, Keith.",
+            "cue_start_ms": 3753000
+          },
+          {
+            "text": "- Nice to meet you. - I used to play with this guy.",
+            "cue_start_ms": 3756160
+          }
+        ]
+      },
+      "text": "Keith is John Legend, who also co-wrote the band's song \"Start a Fire\".",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "John Legend as Keith, Seb's friend and musician who invites him to join his band",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "except for \"Start a Fire\", which was written by John Legend, Hurwitz, Marius de Vries and Angelique Cinelu",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lighthouse",
+      "start_ms": 4062720,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You're playin' to 90-year-old at The Lighthouse.",
+        "cue_start_ms": 4062720,
+        "near": [
+          {
+            "text": "Jazz is dying because of people like you.",
+            "cue_start_ms": 4060200
+          },
+          {
+            "text": "Where are the kids? Where are the young people?",
+            "cue_start_ms": 4067040
+          }
+        ]
+      },
+      "text": "Keith's jab names a genuine jazz spot, Hermosa Beach's Lighthouse Café, which the crew also used.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "Hermosa Beach's Lighthouse Café",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "start-fire",
+      "start_ms": 4420000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Uh, I'm not sure where you are right now.",
+        "cue_start_ms": 4599880,
+        "near": [
+          {
+            "text": "Hey, it's me.",
+            "cue_start_ms": 4598120
+          },
+          {
+            "text": "I think Boston? Maybe Dallas, I don't know.",
+            "cue_start_ms": 4601280
+          }
+        ]
+      },
+      "text": "\"Start a Fire\" is the one song not written by lyricists Pasek and Paul.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "The lyrics were written by Pasek and Paul, except for \"Start a Fire\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dinner-actors",
+      "start_ms": 4841920,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I think it matters that you like what you're playing on the road for years.",
+        "cue_start_ms": 4841920,
+        "near": [
+          {
+            "text": "Well, it matters, because if you're gonna give up your dream,",
+            "cue_start_ms": 4838760
+          }
+        ]
+      },
+      "text": "Gosling and Stone helped write this argument so it would feel real in a film full of fantasy.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "Gosling and Stone also helped create the dialogue of the scene to get it to be one of the more realistic scenes in a film filled with fantasy and fantastical elements.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ideals",
+      "start_ms": 5232200,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You're a pianist, aren't you? Play something.",
+        "cue_start_ms": 5232200,
+        "near": [
+          {
+            "text": "Play something. You know? Anything.",
+            "cue_start_ms": 5230000
+          }
+        ]
+      },
+      "text": "Seb's compromise is a debate Chazelle has had in his own head: ideals against practicalities.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Inverse",
+          "url": "https://www.inverse.com/article/24970-damien-chazelle-interview-la-la-land-how-was-la-la-land-shot",
+          "quote": "It’s ideals versus practicalities.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Inverse",
+          "url": "https://www.inverse.com/article/24970-damien-chazelle-interview-la-la-land-how-was-la-la-land-shot",
+          "quote": "It’s a debate I’ve had in my own head.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "older",
+      "start_ms": 5656720,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "you change your dreams, and then you grow up.",
+        "cue_start_ms": 5656720,
+        "near": [
+          {
+            "text": "And then, you said it,",
+            "cue_start_ms": 5655200
+          },
+          {
+            "text": "Maybe I'm one of those people, and I'm not supposed to.",
+            "cue_start_ms": 5659640
+          }
+        ]
+      },
+      "text": "After the original leads left, Chazelle made Mia and Seb a little older: people who have already struggled for their dreams, not newcomers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "Chazelle subsequently decided to make his characters somewhat older, with experience in struggling to make their dreams, rather than younger newcomers just arriving in Los Angeles.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sixty-locations",
+      "start_ms": 6299680,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Not doin' too bad, Seb.",
+        "cue_start_ms": 6299680,
+        "near": [
+          {
+            "text": "- \"Not too bad\" is great. - See ya tonight.",
+            "cue_start_ms": 6301720
+          }
+        ]
+      },
+      "text": "The whole film was shot in 40 days across more than 60 locations in and around Los Angeles.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "filming took place in more than 60 locations both in and near Los Angeles",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "It took 40 days to complete shooting",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "home-movies",
+      "start_ms": 6950000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Do you want to stay for another?",
+        "cue_start_ms": 7110960,
+        "near": []
+      },
+      "text": "The home movies here were shot on 16mm. The little jump in the picture is real: the camera jammed, and Chazelle kept it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Kodak",
+          "url": "https://www.kodak.com/en/motion/blog-post/la-la-land/",
+          "quote": "they shot 16mm anamorphic on the KODAK VISION3 250D Color Negative Film 7207",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Kodak",
+          "url": "https://www.kodak.com/en/motion/blog-post/la-la-land/",
+          "quote": "And that really happened when the camera accidentally jammed. And Damien used the jammed part in the film.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gaffe",
+      "start_ms": 7330000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "One, two. One, two, three, four.",
+        "cue_start_ms": 7183080,
+        "near": []
+      },
+      "text": "At the Oscars it was wrongly announced as Best Picture from a duplicate Best Actress card. The real winner was Moonlight.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "During the Oscars ceremony, presenter Faye Dunaway incorrectly announced that La La Land had won Best Picture",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "which was actually a duplicate of the Best Actress card for Emma Stone",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: La La Land",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154199",
+          "quote": "The actual winner was Moonlight.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

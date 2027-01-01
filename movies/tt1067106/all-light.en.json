@@ -1,0 +1,209 @@
+{
+  "format": "factrack/0.2",
+  "title": "A Christmas Carol",
+  "ids": {
+    "imdb": "tt1067106"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5760000,
+    "release": "A.Christmas.Carol.2009.720p.BrRip.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "candle",
+      "start_ms": 213000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Tuppence is tuppence.",
+        "cue_start_ms": 212145,
+        "near": [
+          {
+            "text": "Back away, praddock.",
+            "cue_start_ms": 198531
+          }
+        ]
+      },
+      "text": "Zemeckis was thrilled to light the whole film with candlelight. In Dickens's day there was only overcast sun and flame.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "CBS News • Jim Carrey Gives Scrooge New Life (AP, 2009)",
+          "url": "https://www.cbsnews.com/news/jim-carrey-gives-scrooge-new-life",
+          "quote": "being able to light the whole movie with candlelight",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "CBS News • Jim Carrey Gives Scrooge New Life (AP, 2009)",
+          "url": "https://www.cbsnews.com/news/jim-carrey-gives-scrooge-new-life",
+          "quote": "There was overcast sunlight and candlelight, firelight.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shadow",
+      "start_ms": 990000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bugger it!",
+        "cue_start_ms": 1021520,
+        "near": [
+          {
+            "text": "Where are you? Here!",
+            "cue_start_ms": 1034433
+          }
+        ]
+      },
+      "text": "fxguide's favorite shot is Scrooge walking toward his front gate. The trick is his shadow on the wall, lit in a way live action can't fake.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide • Happy Christmas Mr. Zemeckis (Ian Failes, 2010)",
+          "url": "https://www.fxguide.com/?p=21841",
+          "quote": "Scrooge walking down the road towards his front gate",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "fxguide • Happy Christmas Mr. Zemeckis (Ian Failes, 2010)",
+          "url": "https://www.fxguide.com/?p=21841",
+          "quote": "That shot was all about the shadow on the wall as he’s walking down the sidewalk.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "belle",
+      "start_ms": 2475500,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Another idol has replaced me. - Another idol? What idol?",
+        "cue_start_ms": 2474772,
+        "near": [
+          {
+            "text": "A golden one.",
+            "cue_start_ms": 2482179
+          }
+        ]
+      },
+      "text": "As in the book, Belle breaks off the engagement once she sees money will always come first for him.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: A Christmas Carol",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393317325",
+          "quote": "Scrooge's neglected fiancée Belle is shown ending their relationship, as she realises that he will never love her as much as he loves money.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tim",
+      "start_ms": 3242000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Somehow he gets thoughtful sitting by himself so much,",
+        "cue_start_ms": 3241338,
+        "near": [
+          {
+            "text": "- How did little Timmy behave? - As good as gold. And better.",
+            "cue_start_ms": 3235332
+          },
+          {
+            "text": "and he thinks the strangest things you ever heard.",
+            "cue_start_ms": 3244074
+          }
+        ]
+      },
+      "text": "Tiny Tim moves with Gary Oldman's motion capture, plus extra capture from Sage Ryan.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: A Christmas Carol (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393015536",
+          "quote": "Oldman also provides the motion-capture for Tiny Tim, Cratchit's youngest son.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: A Christmas Carol (2009 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393015536",
+          "quote": "Tiny Tim (additional motion-capture)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "finalled",
+      "start_ms": 4022000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm... I'm on Lime Street.",
+        "cue_start_ms": 4021283,
+        "near": []
+      },
+      "text": "The first finished shot took about a year. By the end, shots came out in as little as four days.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide • Happy Christmas Mr. Zemeckis (Ian Failes, 2010)",
+          "url": "https://www.fxguide.com/?p=21841",
+          "quote": "It took us maybe a year to get the first shot finalled, but by the end we were able to get shots out in as little as four days.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mcfly",
+      "start_ms": 4966000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Drive on, my good man!",
+        "cue_start_ms": 4964592,
+        "near": [
+          {
+            "text": "Why, it's impossible to carry that to Camden Town. You must have a cab.",
+            "cue_start_ms": 4958586
+          },
+          {
+            "text": "Hilly-ho! Chirrup!",
+            "cue_start_ms": 4976438
+          }
+        ]
+      },
+      "text": "Scrooge sliding along on the back of a carriage looks a lot like Marty McFly. Zemeckis laughed it off: if so, it was very subconscious.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Den of Geek • Interview: Robert Zemeckis talks A Christmas Carol (Simon Brew, 2009)",
+          "url": "https://www.denofgeek.com/movies/15029/interview-robert-zemeckis-talks-a-christmas-carol",
+          "quote": "Was there a little tip of the hat to Marty McFly in there?",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Den of Geek • Interview: Robert Zemeckis talks A Christmas Carol (Simon Brew, 2009)",
+          "url": "https://www.denofgeek.com/movies/15029/interview-robert-zemeckis-talks-a-christmas-carol",
+          "quote": "If it was, it was very subconscious!",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

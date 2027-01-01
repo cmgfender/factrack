@@ -1,0 +1,653 @@
+{
+  "format": "factrack/0.2",
+  "title": "Zodiac",
+  "ids": {
+    "imdb": "tt0443706"
+  },
+  "episode": null,
+  "reference": {
+    "edition": "director's cut",
+    "runtime_ms": 9720000,
+    "release": "Zodiac.2007.1080p.BluRay.x264.AAC5.1-[YTS.MX] (Director's Cut)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "police-reports",
+      "start_ms": 357550,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Vallejo Police Department. -I want to report a double murder.",
+        "cue_start_ms": 356550,
+        "near": [
+          {
+            "text": "May I have your name and where you are calling...",
+            "cue_start_ms": 359350
+          }
+        ]
+      },
+      "text": "Witness memories often clashed, so whenever there was doubt, Fincher went with the original police reports.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "So when there was any doubt we always went with the police reports.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cipher-408",
+      "start_ms": 893590,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The cipher's broken into three sections, each with eight lines and 17 symbols.",
+        "cue_start_ms": 892590,
+        "near": [
+          {
+            "text": "All right, people, listen up.",
+            "cue_start_ms": 890680
+          },
+          {
+            "text": "No breaks between the symbols denoting different words.",
+            "cue_start_ms": 897760
+          }
+        ]
+      },
+      "text": "This first cipher, mailed in pieces to the papers, was cracked in 1969. Of the Zodiac's four cryptograms, two remain unsolved.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac Killer",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391766958",
+          "quote": "Two of the Zodiac's four cryptograms were decrypted in 1969 and 2020, and the other two remain unsolved.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-steadicam",
+      "start_ms": 1195150,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They might be on the blanket. Is it okay if...",
+        "cue_start_ms": 1194150,
+        "near": [
+          {
+            "text": "You know, I'm sorry, I don't know exactly where I put my keys.",
+            "cue_start_ms": 1191920
+          },
+          {
+            "text": "Here's the keys.",
+            "cue_start_ms": 1201900
+          }
+        ]
+      },
+      "text": "The camera rarely moves, and there's no Steadicam anywhere in the film. Savides: are we showing how clever we are, or telling a story?",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer • Zodiac: Cold Case File (David E. Williams, 2007)",
+          "url": "https://theasc.com/articles/flashback-zodiac",
+          "quote": "we rarely moved the camera and never used a Steadicam",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "American Cinematographer • Zodiac: Cold Case File (David E. Williams, 2007)",
+          "url": "https://theasc.com/articles/flashback-zodiac",
+          "quote": "Are we trying to show how clever we are, or are we trying to tell a story?",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "19-houses",
+      "start_ms": 1639200,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-I always wanted to try it. -So, why don't you?",
+        "cue_start_ms": 1638200,
+        "near": [
+          {
+            "text": "-Raw fish. -I'm eating here, Bill.",
+            "cue_start_ms": 1634460
+          },
+          {
+            "text": "Haven't got around to it.",
+            "cue_start_ms": 1641270
+          }
+        ]
+      },
+      "text": "The intersection around this cab is digital: Digital Domain modeled 19 houses matching the real ones, plus period streets and a fire truck.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "AWN VFXWorld • 'Zodiac': Recreating a Nightmare in CG (Alain Bielik, 2007)",
+          "url": "https://www.awn.com/vfxworld/zodiac-recreating-nightmare-cg",
+          "quote": "we modeled 19 houses matching the real ones",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "AWN VFXWorld • 'Zodiac': Recreating a Nightmare in CG (Alain Bielik, 2007)",
+          "url": "https://www.awn.com/vfxworld/zodiac-recreating-nightmare-cg",
+          "quote": "and also built streets, sidewalk of the late '60s and early '70s, cars and a fire truck",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bullitt",
+      "start_ms": 2014370,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Dude, he wears his gun like Bullitt.",
+        "cue_start_ms": 2013370,
+        "near": [
+          {
+            "text": "Whoa.",
+            "cue_start_ms": 2010940
+          },
+          {
+            "text": "No, McQueen got that from Toschi.",
+            "cue_start_ms": 2014840
+          }
+        ]
+      },
+      "text": "It's true: Steve McQueen copied Toschi's upside-down shoulder holster for Bullitt.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Dave Toschi",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393009207",
+          "quote": "Steve McQueen specifically copied Toschi's distinctive style of quick-draw shoulder-holster (wearing his gun upside down) for the 1968 movie Bullitt.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oldman",
+      "start_ms": 2553910,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He wants Melvin Belli on to counsel him.",
+        "cue_start_ms": 2552910,
+        "near": [
+          {
+            "text": "On television?",
+            "cue_start_ms": 2551740
+          },
+          {
+            "text": "All right. All right. Let's go wake up Melvin.",
+            "cue_start_ms": 2555080
+          }
+        ]
+      },
+      "text": "Gary Oldman was first set to play Melvin Belli, with prosthetics, but didn't have the girth. Brian Cox took over.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "Originally, Gary Oldman was to play Melvin Belli",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "he just didn't have the girth",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "Brian Cox was cast instead.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "z340",
+      "start_ms": 3043830,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Another cipher.",
+        "cue_start_ms": 3042830,
+        "near": [
+          {
+            "text": "science experiment could actually work.",
+            "cue_start_ms": 3040000
+          },
+          {
+            "text": "-When did these arrive? -They arrived this morning.",
+            "cue_start_ms": 3046610
+          }
+        ]
+      },
+      "text": "This 340-character cipher defeated everyone for 51 years, until amateur codebreakers cracked it in December 2020.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac Killer",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391766958",
+          "quote": "For 51 years, the Z340 cryptogram remained unsolved until it was deciphered by an international team of private citizens on December 5, 2020.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "56-takes",
+      "start_ms": 3591950,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm gonna throw your baby out the window.",
+        "cue_start_ms": 3590950,
+        "near": [
+          {
+            "text": "Before I kill you,",
+            "cue_start_ms": 3588850
+          }
+        ]
+      },
+      "text": "Fincher's perfectionism was legendary here. On the first day in San Francisco, the 56th take of Ruffalo and Gyllenhaal is the one in the film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "the first day of production in San Francisco we shot 56 takes of Mark and Jake – and it's the 56th take that's in the movie",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-day",
+      "start_ms": 3990310,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I got the leads coming out of the woodwork.",
+        "cue_start_ms": 3989310,
+        "near": [
+          {
+            "text": "It's been a windfall, since they published the threat on my life.",
+            "cue_start_ms": 3986580
+          },
+          {
+            "text": "There's one guy down in Riverside.",
+            "cue_start_ms": 3991080
+          }
+        ]
+      },
+      "text": "Cameras rolled on September 12, 2005.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "Principal photography began on September 12, 2005.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "twelve-tones",
+      "start_ms": 4301420,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "that Avery now believes was the Zodiac's first victim.",
+        "cue_start_ms": 4300420,
+        "near": [
+          {
+            "text": "a 1966 Southern California murder,",
+            "cue_start_ms": 4297150
+          },
+          {
+            "text": "What?",
+            "cue_start_ms": 4303490
+          }
+        ]
+      },
+      "text": "Shire built the score on 12 tones, one for each sign of the Zodiac, never repeating any.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "There are 12 signs of the Zodiac and there is a way of using atonal and tonal music. So we used 12 tones, never repeating any of them but manipulating them",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eggleston",
+      "start_ms": 4800360,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hi. I talked to Sherwood. He got the samples.",
+        "cue_start_ms": 4799360,
+        "near": [
+          {
+            "text": "So, let's pull some handwriting samples.",
+            "cue_start_ms": 4795720
+          },
+          {
+            "text": "-What are you having? -BLT.",
+            "cue_start_ms": 4802360
+          }
+        ]
+      },
+      "text": "The look came from William Eggleston's photos, Stephen Shore's early-Seventies work and real Zodiac case-file photos. Savides called them the bible.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer • Zodiac: Cold Case File (David E. Williams, 2007)",
+          "url": "https://theasc.com/articles/flashback-zodiac",
+          "quote": "as documented in the photography of Stephen Shore and William Eggleston — “became our bible.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "American Cinematographer • Zodiac: Cold Case File (David E. Williams, 2007)",
+          "url": "https://theasc.com/articles/flashback-zodiac",
+          "quote": "We also worked from a lot of photos in the actual Zodiac police files.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dangerous-game",
+      "start_ms": 5171460,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Most Dangerous Game.",
+        "cue_start_ms": 5170460,
+        "near": [
+          {
+            "text": "I used to work there when...",
+            "cue_start_ms": 5164650
+          },
+          {
+            "text": "What?",
+            "cue_start_ms": 5173830
+          }
+        ]
+      },
+      "text": "The real Allen did talk about loving The Most Dangerous Game in high school, a story the Zodiac referenced in his first solved cipher.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Arthur Leigh Allen",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391924739",
+          "quote": "Allen also talked about a book he enjoyed reading in high school called \"The Most Dangerous Game\", which Zodiac referenced in his first solved cipher.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mgm",
+      "start_ms": 5598950,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "-Because of patient confidentiality... -The man said yes.",
+        "cue_start_ms": 5597950,
+        "near": [
+          {
+            "text": "if he thought Leigh was capable of killing people.",
+            "cue_start_ms": 5595690
+          },
+          {
+            "text": "Why hadn't you seen him in nine months?",
+            "cue_start_ms": 5603030
+          }
+        ]
+      },
+      "text": "MGM passed because it wanted the running time fixed at two hours and fifteen minutes. Warner Bros. and Paramount split the cost instead.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "MGM wanted the running time fixed at two hours and fifteen minutes",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "Warner Bros. Pictures and Paramount Pictures agreed to share the production costs",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "duffy",
+      "start_ms": 6237560,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm Duffy Jennings.",
+        "cue_start_ms": 6236560,
+        "near": [
+          {
+            "text": "I'm Robert Graysmith.",
+            "cue_start_ms": 6234490
+          },
+          {
+            "text": "-Nice to meet you. -Good to meet you, man.",
+            "cue_start_ms": 6238530
+          }
+        ]
+      },
+      "text": "Duffy Jennings was a real Chronicle crime reporter. He wrote that whatever Hollywood borrowed, Toschi's real working style was by the book.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Dave Toschi",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393009207",
+          "quote": "San Francisco Chronicle crime reporter Duffy Jennings",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Dave Toschi",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393009207",
+          "quote": "his professional style \"was by the book, efficient and thorough.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "quit-cartooning",
+      "start_ms": 6798950,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm sorry, Mr. Graysmith, but we don't cooperate with writers.",
+        "cue_start_ms": 6797950,
+        "near": [
+          {
+            "text": "N-A-R-L-O-W.",
+            "cue_start_ms": 6786570
+          },
+          {
+            "text": "Well, I'm not a writer, I'm a cartoonist.",
+            "cue_start_ms": 6802720
+          }
+        ]
+      },
+      "text": "The real Graysmith got so caught up in the case that he quit cartooning to write his books.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "NPR All Things Considered • Obsession Drives Fincher's Look at 'Zodiac' Killer (Bob Mondello, 2007)",
+          "url": "https://www.npr.org/transcripts/7687059",
+          "quote": "The real Robert Graysmith got so caught up in the Zodiac murders that he quit cartooning to write the two books that this movie is based on.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "book-1986",
+      "start_ms": 7324410,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"Robert Graysmith has quietly been shopping his book about the Zodiac. \"",
+        "cue_start_ms": 7323410,
+        "near": [
+          {
+            "text": "Oh, that's that article.",
+            "cue_start_ms": 7320680
+          },
+          {
+            "text": "Yeah.",
+            "cue_start_ms": 7327080
+          }
+        ]
+      },
+      "text": "Graysmith published Zodiac in 1986. It connected scattered clues for the first time.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "American Cinematographer • Zodiac: Cold Case File (David E. Williams, 2007)",
+          "url": "https://theasc.com/articles/flashback-zodiac",
+          "quote": "In 1986, Graysmith published his true-crime book Zodiac, which connected disparate clues for the first time",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "aniston",
+      "start_ms": 8001520,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yeah. How can I help?",
+        "cue_start_ms": 8000520,
+        "near": [
+          {
+            "text": "Oh, Captain Narlow. Thank you for calling me back.",
+            "cue_start_ms": 7996150
+          },
+          {
+            "text": "I called you because we've been cross-referencing lunar cycles",
+            "cue_start_ms": 8002490
+          }
+        ]
+      },
+      "text": "One of Fincher's first casting talks was with Jennifer Aniston. The co-stars she praised were Jake Gyllenhaal and Mark Ruffalo.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "One of Fincher's earliest conversations on the film's casting was with Jennifer Aniston.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "they were Jake Gyllenhaal (The Good Girl) and Mark Ruffalo (Rumor Has It)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "black-dahlia",
+      "start_ms": 8699250,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sounds right.",
+        "cue_start_ms": 8698250,
+        "near": [
+          {
+            "text": "-Leigh? -Yeah, Leigh.",
+            "cue_start_ms": 8694380
+          },
+          {
+            "text": "Officer! I need you to let me in.",
+            "cue_start_ms": 8704390
+          }
+        ]
+      },
+      "text": "Fincher came to Zodiac after his version of The Black Dahlia, imagined as a five-hour, $80 million miniseries, fell through.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "envisioned a five-hour, $80 million mini-series with film stars",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "When that failed to materialize, Fincher left that project and moved on to Zodiac.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-mageaus",
+      "start_ms": 9406760,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. Mageau.",
+        "cue_start_ms": 9405760,
+        "near": [
+          {
+            "text": "Thanks for coming to see me.",
+            "cue_start_ms": 9407790
+          }
+        ]
+      },
+      "text": "Lee Norris played Mike Mageau in 1969. The older Mageau here is played by Jimmi Simpson.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Zodiac (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388831909",
+          "quote": "Lee Norris played the 1969 Mike Mageau, and Jimmi Simpson played the character's older version.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true,
+      "spoiler": true
+    }
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "format": "factrack/0.2",
+  "title": "Gremlins",
+  "ids": {
+    "imdb": "tt0087363"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6369820,
+    "release": "Gremlins.1984.1080p.BluRay.x265-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "axton-narrator",
+      "start_ms": 23273,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "RAND: Friends, let me introduce myself.",
+        "cue_start_ms": 23273,
+        "near": [
+          {
+            "text": "Peltzer's the name. Rand Peltzer.",
+            "cue_start_ms": 26276
+          },
+          {
+            "text": "That's me there on the corner.",
+            "cue_start_ms": 29070
+          }
+        ]
+      },
+      "text": "Hoyt Axton was only meant to play Rand. When the film's opening scene was cut, his voice was used to narrate instead.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "Rand was played by Hoyt Axton, who was always the filmmakers' preferred choice for the role even though it was widely contested by other actors.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "After an introductory scene to Gremlins was cut, Axton's voice earned him the added role of the narrator to establish some context.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "three-rules",
+      "start_ms": 326451,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "...never, never feed him after midnight. Got it?",
+        "cue_start_ms": 326451,
+        "near": [
+          {
+            "text": "But the most important rule, the rule you can never forget...",
+            "cue_start_ms": 318943
+          },
+          {
+            "text": "...no matter how much he cries or how much he begs...",
+            "cue_start_ms": 322947
+          },
+          {
+            "text": "RAND: Sure. Whatever you say.",
+            "cue_start_ms": 330496
+          },
+          {
+            "text": "Thanks. And have a merry Christmas.",
+            "cue_start_ms": 332081
+          }
+        ]
+      },
+      "text": "A Warner Bros. executive was asked whether 6 in the morning still counts as after midnight. Her answer: you don't have to understand.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Ringer: Creature Feature: The Oral History of 'Gremlins' (2024)",
+          "url": "https://www.theringer.com/2024/06/06/movies/gremlins-movie-oral-history-gizmo",
+          "quote": "He would go, \"Well, what does that mean, after midnight? If it's 6 in the morning, is that still after midnight? I don't understand the rules.\" I go, \"You don't have to.\"",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "The Ringer: Creature Feature: The Oral History of 'Gremlins' (2024)",
+          "url": "https://www.theringer.com/2024/06/06/movies/gremlins-movie-oral-history-gizmo",
+          "quote": "Lucy Fisher (executive vice president of worldwide production, Warner Bros.): It was below the studio's radar.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chuck-jones",
+      "start_ms": 803844,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "JONES: The old bat never looked better.",
+        "cue_start_ms": 803844,
+        "near": [
+          {
+            "text": "I must apologize for this most unusual....",
+            "cue_start_ms": 794877
+          },
+          {
+            "text": "You putz.",
+            "cue_start_ms": 797963
+          },
+          {
+            "text": "It's great. You're doing fine.",
+            "cue_start_ms": 806138
+          },
+          {
+            "text": "BlLLY: Thanks.",
+            "cue_start_ms": 808474
+          }
+        ]
+      },
+      "text": "Mr. Jones is Chuck Jones, the famed Warner animator. He later shaped the Looney Tunes scenes of the sequel.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "Animator Chuck Jones plays Mr. Jones, Billy's drawing mentor; he would later conceive the Looney Tunes-centric segments for the sequel, Gremlins 2: The New Batch (1990).",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gizmo-puppeteers",
+      "start_ms": 1315105,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "Good night, Giz. I'll see you in the morning.",
+        "cue_start_ms": 1315105,
+        "near": [
+          {
+            "text": "Sorry. Sorry.",
+            "cue_start_ms": 1285158
+          },
+          {
+            "text": "Try not to move so much, okay?",
+            "cue_start_ms": 1294668
+          }
+        ]
+      },
+      "text": "Gizmo shots rarely show the star below the waist: up to 12 puppeteers crouched down there with joysticks and cables.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Empire: Gremlins: The Empire Reunion (2014)",
+          "url": "https://www.empireonline.com/movies/features/gremlins-empire-reunion/",
+          "quote": "If you look at the film, the camera almost never pans below my waist. That's because there were 12 people down there, duck-walking around with joysticks, while cables ran up my body.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gizmo-was-stripe",
+      "start_ms": 1624205,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "PETE: Look, that one's got a cute stripe on its head.",
+        "cue_start_ms": 1624205,
+        "near": [
+          {
+            "text": "Now can l have one?",
+            "cue_start_ms": 1620994
+          },
+          {
+            "text": "Isn't that incredible, Pete?",
+            "cue_start_ms": 1631546
+          },
+          {
+            "text": "PETE: Yeah, great.",
+            "cue_start_ms": 1633340
+          },
+          {
+            "text": "Don't you think this--? This is incredible!",
+            "cue_start_ms": 1635842
+          }
+        ]
+      },
+      "text": "Gizmo was once meant to turn into Stripe himself. Spielberg vetoed it: Gizmo was cute, and audiences would want him around.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "At one point in development Gizmo was supposed to transform into the main villain of Stripe. Spielberg overruled this plot element as he felt Gizmo was cute and that audiences would want him to be present throughout the film.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "raf-gremlins",
+      "start_ms": 2021019,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "The same gremlins brought down our planes in the big one.",
+        "cue_start_ms": 2021019,
+        "near": [
+          {
+            "text": "You gotta watch out for foreigners.",
+            "cue_start_ms": 2016180
+          },
+          {
+            "text": "They plant gremlins in their machinery.",
+            "cue_start_ms": 2018516
+          },
+          {
+            "text": "That's right.",
+            "cue_start_ms": 2025606
+          },
+          {
+            "text": "World War II.",
+            "cue_start_ms": 2027316
+          }
+        ]
+      },
+      "text": "The legend is real: RAF crews blamed gremlins for failures, and RAF pilot Roald Dahl wrote The Gremlins in 1943.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "The term \"gremlins\" also entered popular culture as children's author and RAF pilot Roald Dahl published a book called The Gremlins in 1943, based on the mischievous creatures.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "Joe Dante had read The Gremlins and said that the book was of some influence on his film.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "food-props",
+      "start_ms": 2359648,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You guys are really hungry.",
+        "cue_start_ms": 2359648,
+        "near": [
+          {
+            "text": "Here we go.",
+            "cue_start_ms": 2344133
+          },
+          {
+            "text": "Now maybe you guys will be quiet.",
+            "cue_start_ms": 2345801
+          },
+          {
+            "text": "Giz, you want some?",
+            "cue_start_ms": 2364278
+          },
+          {
+            "text": "Do you want some chicken?",
+            "cue_start_ms": 2369950
+          }
+        ]
+      },
+      "text": "For close-ups of this feast, the crew needed oversized fake food to match big mogwai faces.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "Consequently, large props simulating food were needed for the close-ups in the scene in which the mogwai feast after midnight.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "Other effects required large mogwai faces and ears to be produced for close-ups, as the puppets were less capable of conveying emotion.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "monkey",
+      "start_ms": 2923337,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Come on out. Take a bite. Let me see you.",
+        "cue_start_ms": 2923337,
+        "near": [
+          {
+            "text": "Come on, now.",
+            "cue_start_ms": 2916580
+          },
+          {
+            "text": "You're not still angry about that little blood test, are you?",
+            "cue_start_ms": 2918832
+          },
+          {
+            "text": "I just wanna see you.",
+            "cue_start_ms": 2926089
+          },
+          {
+            "text": "You try some of this now. I know you gotta be hungry.",
+            "cue_start_ms": 2931678
+          }
+        ]
+      },
+      "text": "The first plan was monkeys in gremlin costumes. The test monkey panicked in its gremlin head, so puppets were used.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "An earlier attempt to use monkeys to interpret the gremlins was abandoned because the test monkey panicked when made to wear a gremlin head. Puppets and marionettes were used instead",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "walas-kitchen",
+      "start_ms": 3309180,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "Get out of my kitchen!",
+        "cue_start_ms": 3309180
+      },
+      "text": "For the creature designer, this was the shot that mattered. After the first take, he knew they could make the movie.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Ringer: Creature Feature: The Oral History of 'Gremlins' (2024)",
+          "url": "https://www.theringer.com/2024/06/06/movies/gremlins-movie-oral-history-gizmo",
+          "quote": "I think that the most critical shot for me as the Gremlin creator and supervisor was the shot in the kitchen with Billy's mom.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "The Ringer: Creature Feature: The Oral History of 'Gremlins' (2024)",
+          "url": "https://www.theringer.com/2024/06/06/movies/gremlins-movie-oral-history-gizmo",
+          "quote": "We shoot the first take and I'm going, \"We can make this movie. I know we can make this movie now.\"",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pg13",
+      "start_ms": 3731769,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Does your father always give you vicious little monsters?",
+        "cue_start_ms": 3731769,
+        "near": [
+          {
+            "text": "All right.",
+            "cue_start_ms": 3726723
+          },
+          {
+            "text": "My father gave me one as a present.",
+            "cue_start_ms": 3727974
+          },
+          {
+            "text": "No, they don't start out vicious at first!",
+            "cue_start_ms": 3735314
+          },
+          {
+            "text": "Of course not.",
+            "cue_start_ms": 3738317
+          }
+        ]
+      },
+      "text": "Complaints about scenes like the microwave one, and about Temple of Doom, led the MPAA to create the PG-13 rating.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "In response to this and to similar complaints about Indiana Jones and the Temple of Doom, Spielberg suggested that the Motion Picture Association of America (MPAA) revise its rating system, which it did within two months of the film's release, creating a new PG-13 rating.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "The Ringer: Creature Feature: The Oral History of 'Gremlins' (2024)",
+          "url": "https://www.theringer.com/2024/06/06/movies/gremlins-movie-oral-history-gizmo",
+          "quote": "Stuff like the [Gremlin exploding in the] microwave got us in big trouble.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "carolers",
+      "start_ms": 4121200,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "I hate Christmas carolers.",
+        "cue_start_ms": 4121200,
+        "near": [
+          {
+            "text": "[CAROLERS SlNG]",
+            "cue_start_ms": 4115444
+          },
+          {
+            "text": "Christmas carolers.",
+            "cue_start_ms": 4118489
+          },
+          {
+            "text": "Screechy-voiced little glue-sniffers.",
+            "cue_start_ms": 4124120
+          },
+          {
+            "text": "I warned you brats!",
+            "cue_start_ms": 4129166
+          }
+        ]
+      },
+      "text": "Shooting these carolers was when the effects crew saw the gremlins could be Warner Bros. cartoon characters. After that, anything went.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Ringer: Creature Feature: The Oral History of 'Gremlins' (2024)",
+          "url": "https://www.theringer.com/2024/06/06/movies/gremlins-movie-oral-history-gizmo",
+          "quote": "And then the light really went on when we were shooting the [Gremlin] carolers outside in the snow, because they're all dressed up and suddenly they become these Warner Bros. cartoon characters that Joe always wanted in a movie.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "The Ringer: Creature Feature: The Oral History of 'Gremlins' (2024)",
+          "url": "https://www.theringer.com/2024/06/06/movies/gremlins-movie-oral-history-gizmo",
+          "quote": "And from then on, all hell broke loose.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tavern-smell",
+      "start_ms": 4441019,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "Please don't bite me!",
+        "cue_start_ms": 4441019,
+        "near": [
+          {
+            "text": "Wait a minute.",
+            "cue_start_ms": 4444356
+          }
+        ]
+      },
+      "text": "The bar was dressed with real beer and popcorn. After a couple of weeks of shooting, it really smelled bad.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Ringer: Creature Feature: The Oral History of 'Gremlins' (2024)",
+          "url": "https://www.theringer.com/2024/06/06/movies/gremlins-movie-oral-history-gizmo",
+          "quote": "Well, after a couple of weeks of beer and popcorn, it really smelled bad.",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "The Ringer: Creature Feature: The Oral History of 'Gremlins' (2024)",
+          "url": "https://www.theringer.com/2024/06/06/movies/gremlins-movie-oral-history-gizmo",
+          "quote": "We had real beer, we had real peanuts, popcorn.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "speech-fight",
+      "start_ms": 4749327,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "I was 9 years old.",
+        "cue_start_ms": 4749327,
+        "near": [
+          {
+            "text": "Oh, God. lt was so horrible.",
+            "cue_start_ms": 4740986
+          },
+          {
+            "text": "It was Christmas Eve.",
+            "cue_start_ms": 4746825
+          },
+          {
+            "text": "Me and Mom were decorating the tree...",
+            "cue_start_ms": 4752497
+          },
+          {
+            "text": "...waiting for Dad to come home from work.",
+            "cue_start_ms": 4756001
+          }
+        ]
+      },
+      "text": "Studio executives wanted this speech cut. Dante refused, and Spielberg, who didn't like it, let him keep it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "After the film was completed, studio executives insisted upon its removal, because they felt it was too ambiguous as to whether it was supposed to be funny or sad. Dante refused to take the scene out",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "Spielberg did not like the scene but, despite his creative control, he viewed Gremlins as Dante's project and allowed him to leave it in.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "skate-stripe",
+      "start_ms": 5286823,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "That's Stripe. He's the leader.",
+        "cue_start_ms": 5286823,
+        "near": [
+          {
+            "text": "If he gets to water, it'll start all over again.",
+            "cue_start_ms": 5292036
+          },
+          {
+            "text": "Take Giz, go back and try and find some kind of light switch.",
+            "cue_start_ms": 5311806
+          }
+        ]
+      },
+      "text": "Many gremlin puppets did one thing only, such as crawl, skateboard or hang from lights. Walas kept the skateboard Stripe.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "including specialized puppets that only did one action such as crawl, skateboard, and hang from the lights",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "name": "Empire: Gremlins: The Empire Reunion (2014)",
+          "url": "https://www.empireonline.com/movies/features/gremlins-empire-reunion/",
+          "quote": "Walas: Mine is the skateboard Stripe from the first film. I kept him for a long time.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "barbie-car",
+      "start_ms": 5674168,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "DJ OVER RADIO: It's been a rough night for Rockin' Ricky...",
+        "cue_start_ms": 5674168,
+        "near": [
+          {
+            "text": "...but he's still on the air!",
+            "cue_start_ms": 5677672
+          },
+          {
+            "text": "The Marines are standing by with fire hoses.",
+            "cue_start_ms": 5680925
+          }
+        ]
+      },
+      "text": "Gizmo driving a toy car was a late idea. The next morning, the prop man arrived with three Barbie Corvettes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Ringer: Creature Feature: The Oral History of 'Gremlins' (2024)",
+          "url": "https://www.theringer.com/2024/06/06/movies/gremlins-movie-oral-history-gizmo",
+          "quote": "There was the whole thing of \"Well, we can have Gizmo drive a toy car.\" And I'm like, \"Wait, we can? How do we do it?\" And then I'm like, \"We'll figure this out.\" The prop guy's there the next morning with three Barbie Corvettes.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "warner-record",
+      "start_ms": 6173959,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "There just might be a gremlin in your house.",
+        "cue_start_ms": 6173959,
+        "near": [
+          {
+            "text": "...turn on the lights, check the closets and cupboards...",
+            "cue_start_ms": 6164992
+          },
+          {
+            "text": "...look under all the beds.",
+            "cue_start_ms": 6168787
+          },
+          {
+            "text": "Because you never can tell.",
+            "cue_start_ms": 6171081
+          }
+        ]
+      },
+      "text": "After a 1985 re-release, Gremlins was Warner Bros.' most successful film so far. Batman beat it in 1989.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Gremlins",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388458824",
+          "quote": "The film became available to audiences again when it was returned to theaters on August 30, 1985. This additional release brought its gross up to $153,083,102, making it Warner Bros.' most successful film at the time, a record that stood until Batman surpassed it in 1989.",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

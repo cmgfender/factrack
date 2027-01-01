@@ -1,0 +1,923 @@
+{
+  "format": "factrack/0.2",
+  "title": "Oppenheimer",
+  "ids": {
+    "imdb": "tt15398776"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10404279,
+    "release": "Oppenheimer.2023.1080p.BluRay.x264.AAC5.1-[YTS.MX].eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "poisoned-apple",
+      "start_ms": 253253,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "It's Niels Bohr.",
+        "cue_start_ms": 253253,
+        "near": [
+          {
+            "text": "Start again.",
+            "cue_start_ms": 247956
+          },
+          {
+            "text": "I need to go to the lecture, sir.",
+            "cue_start_ms": 249333
+          },
+          {
+            "text": "Damn, completely forgot.",
+            "cue_start_ms": 258050
+          },
+          {
+            "text": "All right. Let's go.",
+            "cue_start_ms": 259676
+          }
+        ]
+      },
+      "text": "The poisoned apple comes from Oppenheimer's own accounts and may not have happened. And there's no evidence Bohr was ever near it.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "The scene where Oppenheimer poisons his tutor's apple at university is based on accounts that Oppenheimer gave of the incident, but it is unclear whether it occurred in real life.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "There is no evidence that Niels Bohr nearly ate the apple or had any involvement in the incident.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "new-york-roots",
+      "start_ms": 863488,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "We're a couple of New York Jews. How do you know Dutch?",
+        "cue_start_ms": 863488,
+        "near": [
+          {
+            "text": "I caught your lecture on molecules.",
+            "cue_start_ms": 859401
+          },
+          {
+            "text": "Caught some of it.",
+            "cue_start_ms": 861445
+          },
+          {
+            "text": "Well, I thought I'd better learn it",
+            "cue_start_ms": 865949
+          },
+          {
+            "text": "when I got here this semester.",
+            "cue_start_ms": 867618
+          }
+        ]
+      },
+      "text": "Oppenheimer was born in 1904 to a secular Jewish family in New York City, and finished Harvard summa cum laude in just three years.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "Born into a secular Jewish family in New York City in 1904 and educated at Manhattan's Ethical Culture School, Oppenheimer graduated summa cum laude from Harvard University in just three years.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chevalier",
+      "start_ms": 1246997,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Robert. I want you to meet Chevalier.",
+        "cue_start_ms": 1246997,
+        "near": [
+          {
+            "text": "Let's go. Come.",
+            "cue_start_ms": 1241533
+          },
+          {
+            "text": "Right over there, right over there.",
+            "cue_start_ms": 1243535
+          },
+          {
+            "text": "Dr. Haakon Chevalier, Dr. Robert Oppenheimer.",
+            "cue_start_ms": 1250042
+          },
+          {
+            "text": "-Pleasure. -Pleasure.",
+            "cue_start_ms": 1253670
+          }
+        ]
+      },
+      "text": "The real Haakon Chevalier was a writer and translator who taught French literature at Berkeley. In 1945 he worked as a translator at the Nuremberg Trials.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Haakon Chevalier",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387279301",
+          "quote": "was an American writer, translator, and professor of French literature at the University of California, Berkeley perhaps best known for his friendship with physicist J. Robert Oppenheimer",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Haakon Chevalier",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387279301",
+          "quote": "In 1945, Chevalier served as a translator for the Nuremberg Trials.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sting-russians",
+      "start_ms": 1668210,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "They've done it. They've done it.",
+        "cue_start_ms": 1668210,
+        "near": [
+          {
+            "text": "What? What is it?",
+            "cue_start_ms": 1666166
+          },
+          {
+            "text": "Hahn and Strassmann in Germany.",
+            "cue_start_ms": 1669920
+          },
+          {
+            "text": "They split the uranium nucleus.",
+            "cue_start_ms": 1671088
+          }
+        ]
+      },
+      "text": "Nolan first heard of Oppenheimer as a boy, through a line in Sting's 1985 song 'Russians' about 'Oppenheimer's deadly toy.'",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "Nolan became aware of Oppenheimer as a youth, after hearing the lyric \"How can I save my little boy from Oppenheimer's deadly toy?\" in the Sting song \"Russians\" (1985).",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blunt-cast",
+      "start_ms": 2136887,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "we can get married before she starts showing.",
+        "cue_start_ms": 2136887,
+        "near": [
+          {
+            "text": "We talked, um,",
+            "cue_start_ms": 2133425
+          },
+          {
+            "text": "they're getting a divorce, so...",
+            "cue_start_ms": 2134927
+          },
+          {
+            "text": "How civilized.",
+            "cue_start_ms": 2140516
+          },
+          {
+            "text": "You idiot.",
+            "cue_start_ms": 2143977
+          }
+        ]
+      },
+      "text": "Emily Blunt met Nolan in Los Angeles and jumped at Kitty. She says she'd have said yes if he'd asked her to play a janitor.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "Blunt met Nolan in Los Angeles and, when she was offered the role of Katherine \"Kitty\" Oppenheimer, she enthusiastically accepted; she also contacted Murphy to get an expectation of what working with Nolan would be like.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "The Hollywood Reporter: Making of Oppenheimer: Christopher Nolan, Cillian Murphy Talk Film (2024)",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/making-of-oppenheimer-christopher-nolan-cillian-murphy-1235783146/",
+          "quote": "\"I would have said yes if he wanted me to play a janitor,\" she says.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pentagon-groves",
+      "start_ms": 2609860,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "-Why? -I built the Pentagon.",
+        "cue_start_ms": 2609860,
+        "near": [
+          {
+            "text": "Theaters of combat all over the world,",
+            "cue_start_ms": 2606190
+          },
+          {
+            "text": "but I have to stay in Washington.",
+            "cue_start_ms": 2607941
+          },
+          {
+            "text": "The brass likes it so much they made me take over",
+            "cue_start_ms": 2612696
+          },
+          {
+            "text": "the Manhattan Engineer District.",
+            "cue_start_ms": 2615157
+          }
+        ]
+      },
+      "text": "True: Leslie Groves was an Army engineer who had overseen building the Pentagon before he took charge of the Manhattan Project.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "That September, General Leslie Groves (played by Matt Damon in the new film), an Army engineer who'd previously overseen construction of the Pentagon, took over as head of what was by then called the Manhattan Project",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ghost-ranch-town",
+      "start_ms": 2994077,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "You know, it really would be quicker to take a plane.",
+        "cue_start_ms": 2994077,
+        "near": [
+          {
+            "text": "Is he that important?",
+            "cue_start_ms": 2988363
+          },
+          {
+            "text": "How many people do you know who proved Einstein wrong?",
+            "cue_start_ms": 2989823
+          },
+          {
+            "text": "No, plane's too risky.",
+            "cue_start_ms": 2996246
+          },
+          {
+            "text": "Country needs us.",
+            "cue_start_ms": 2997873
+          }
+        ]
+      },
+      "text": "Real Los Alamos has changed too much (its Main Street has a Starbucks), so a 1940s town was built on a mesa at Ghost Ranch and used for just six shooting days.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "the town's equivalent of a Main Street has a Starbucks. Instead, the production team constructed a version of 1940s-era Los Alamos on top of a similar plateau at Ghost Ranch.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "It took three months to build the set, which was used for only six shooting days.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wb29-detection",
+      "start_ms": 3819403,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "One of our B-29s over the North Pacific",
+        "cue_start_ms": 3819403,
+        "near": [
+          {
+            "text": "Well, here we are.",
+            "cue_start_ms": 3815816
+          },
+          {
+            "text": "Catch me up. What do we know?",
+            "cue_start_ms": 3817359
+          },
+          {
+            "text": "has detected radiation.",
+            "cue_start_ms": 3822030
+          },
+          {
+            "text": "Do we have the filter papers?",
+            "cue_start_ms": 3823574
+          }
+        ]
+      },
+      "text": "Real history: days after the first Soviet test in August 1949, a WB-29 flight found the evidence, using long-range detection that Strauss had pushed for.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Lewis Strauss",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389725143",
+          "quote": "Several days after the first atomic bomb test by the Soviet Union in August 1949, a WB-29 flight did, in fact, find evidence of the test.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Lewis Strauss",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389725143",
+          "quote": "Oppenheimer had tried to stop the long-range airborne detection system that Strauss had championed and that had worked in discovering the Soviet Union's first atomic weapon test.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "still-in-love",
+      "start_ms": 4515516,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "Because she had indicated a great desire",
+        "cue_start_ms": 4515516,
+        "near": [
+          {
+            "text": "Because you're a Communist.",
+            "cue_start_ms": 4509259
+          },
+          {
+            "text": "Why did you have to see her?",
+            "cue_start_ms": 4513430
+          },
+          {
+            "text": "to see me before we left.",
+            "cue_start_ms": 4518435
+          },
+          {
+            "text": "At that time, I couldn't,",
+            "cue_start_ms": 4520229
+          }
+        ]
+      },
+      "text": "Asked at the real hearing why he went to see Tatlock in 1943, Oppenheimer answered: 'Because she was still in love with me.'",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "such as his decision to spend a night with his communist ex-fiancée, Tatlock, in the summer of 1943, while he was working at Los Alamos, six months before she died by suicide in 1944. Why did he have to see her? The committee asked. \"Because she was still in love with me,\" Oppenheimer responded.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tatlock-death",
+      "start_ms": 5258217,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "but there was chloral hydrate in her blood.",
+        "cue_start_ms": 5258217,
+        "near": [
+          {
+            "text": "Left a note, not signed.",
+            "cue_start_ms": 5254087
+          },
+          {
+            "text": "She took barbiturates,",
+            "cue_start_ms": 5256965
+          },
+          {
+            "text": "There was a note.",
+            "cue_start_ms": 5263430
+          },
+          {
+            "text": "Jean Tatlock?",
+            "cue_start_ms": 5264723
+          }
+        ]
+      },
+      "text": "Jean Tatlock died on January 4, 1944. She had suffered from clinical depression.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Jean Tatlock",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387844289",
+          "quote": "Tatlock experienced clinical depression, and died by suicide on January 4, 1944.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Jean Tatlock",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387844289",
+          "quote": "Jean Frances Tatlock (February 21, 1914 – January 4, 1944)",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "million-casualties",
+      "start_ms": 5723891,
+      "duration_ms": 12500,
+      "anchor": {
+        "text": "Not if you're a G.I. preparing to invade.",
+        "cue_start_ms": 5723891,
+        "near": [
+          {
+            "text": "But the Japanese fight on.",
+            "cue_start_ms": 5720470
+          },
+          {
+            "text": "Their defeat seems assured.",
+            "cue_start_ms": 5722055
+          },
+          {
+            "text": "We can end this war.",
+            "cue_start_ms": 5728061
+          },
+          {
+            "text": "But how do we justify",
+            "cue_start_ms": 5729104
+          }
+        ]
+      },
+      "text": "The famous claim that invading Japan would cost a million American casualties came from a postwar article under Stimson's name. His ghostwriter later admitted they'd pulled it out of thin air.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "It introduced the argument—repeated often since—that the bomb prevented an Allied land invasion of Japan that would have cost \"over a million casualties, to American forces alone.\"",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "As for that figure of one million projected American casualties, Bird later asked Stimson's ghostwriter, Mac Bundy, where he got it. \"He looked at me,\" Bird recalls, \"and he says, 'Oh, we pulled it out of thin air.'\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kyoto-honeymoon",
+      "start_ms": 6076535,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "Also, my wife and I honeymooned there.",
+        "cue_start_ms": 6076535,
+        "near": [
+          {
+            "text": "I've taken Kyoto off the list",
+            "cue_start_ms": 6070946
+          },
+          {
+            "text": "due to its cultural significance to the Japanese people.",
+            "cue_start_ms": 6072823
+          },
+          {
+            "text": "It's a magnificent city.",
+            "cue_start_ms": 6079329
+          },
+          {
+            "text": "Let me make this simple for you, gentlemen.",
+            "cue_start_ms": 6084418
+          }
+        ]
+      },
+      "text": "The honeymoon line wasn't scripted: actor James Remar improvised it on set. Historian Alex Wellerstein calls the honeymoon story a myth.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "the line about Stimson honeymooning there was improvised on set by actor James Remar, based on his own research as he was preparing to play Stimson.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "Historian of science and nuclear weapons Alex Wellerstein confirmed that the portrayal is a myth.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "betting-pool",
+      "start_ms": 6479897,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Oppie's taken a very modest three kilotons.",
+        "cue_start_ms": 6479897,
+        "near": [
+          {
+            "text": "-Teller's in with 45. -20.",
+            "cue_start_ms": 6483150
+          },
+          {
+            "text": "Twenty thousand tons of TNT,",
+            "cue_start_ms": 6485485
+          },
+          {
+            "text": "and does anyone want the side action",
+            "cue_start_ms": 6487863
+          }
+        ]
+      },
+      "text": "In the real betting pool Oppenheimer picked just 0.3 kilotons. Teller guessed highest at 45; Rabi, last to arrive, took 18 and won.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Trinity (nuclear test)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388770820",
+          "quote": "Ramsey chose zero (a complete dud), Robert Oppenheimer chose 0.3 kilotons of TNT (1.3 TJ), Kistiakowsky 1.4 kilotons of TNT (5.9 TJ), and Bethe chose 8 kilotons of TNT (33 TJ). Rabi, the last to arrive, took the only remaining choice – 18 kilotons of TNT (75 TJ), which turned out to be the winner.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Trinity (nuclear test)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388770820",
+          "quote": "Teller was the most optimistic, predicting 45 kilotons of TNT (190 TJ).",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-real-bomb",
+      "start_ms": 6900526,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Detonators charged.",
+        "cue_start_ms": 6900526,
+        "near": [
+          {
+            "text": "Sixty seconds to detonation.",
+            "cue_start_ms": 6873749
+          },
+          {
+            "text": "These things are hard on your heart.",
+            "cue_start_ms": 6891433
+          },
+          {
+            "text": "Thirty seconds.",
+            "cue_start_ms": 6893769
+          },
+          {
+            "text": "Seventeen, sixteen,",
+            "cue_start_ms": 6912120
+          }
+        ]
+      },
+      "text": "Some fans thought Nolan set off a real atomic bomb. The blast was TNT, gasoline, magnesium and aluminum powder; Nolan called the rumor gallows humor.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: Making of Oppenheimer: Christopher Nolan, Cillian Murphy Talk Film (2024)",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/making-of-oppenheimer-christopher-nolan-cillian-murphy-1235783146/",
+          "quote": "he and his team fired off tons of TNT, set flame to gallons of gasoline, and burned up mountains of magnesium and aluminum powder.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "The Hollywood Reporter: Making of Oppenheimer: Christopher Nolan, Cillian Murphy Talk Film (2024)",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/making-of-oppenheimer-christopher-nolan-cillian-murphy-1235783146/",
+          "quote": "\"It's gallows humor, a very dark joke,\" Nolan says with a laugh about those fan rumors that he was planning on setting off an actual nuclear blast in the New Mexico desert.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "japan-release",
+      "start_ms": 7406281,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "an American airplane dropped one bomb on Hiroshima...",
+        "cue_start_ms": 7406281,
+        "near": [
+          {
+            "text": "Truman's on the radio.",
+            "cue_start_ms": 7400817
+          },
+          {
+            "text": "Sixteen hours ago,",
+            "cue_start_ms": 7403403
+          },
+          {
+            "text": "...and destroyed its usefulness to the enemy.",
+            "cue_start_ms": 7413038
+          },
+          {
+            "text": "The bomb had more power than 20,000 tons of TNT.",
+            "cue_start_ms": 7418335
+          }
+        ]
+      },
+      "text": "Japan got the film eight months late. Toho-Towa passed on it, and independent distributor Bitters End released it in March 2024.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "In December 2023, independent Japanese film distributor Bitters End announced that it would theatrically release the film in 2024, as Universal's distributor in Japan Toho-Towa opted against releasing it. The film was later released by Bitters End in Japan on March 29",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "The film was not released in Japan until eight months after its initial global release.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "veep-oval-office",
+      "start_ms": 7771021,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Dr. Oppenheimer. It's an honor.",
+        "cue_start_ms": 7771021,
+        "near": [
+          {
+            "text": "-Nice picture. -Oh.",
+            "cue_start_ms": 7753170
+          },
+          {
+            "text": "President Truman will see you now.",
+            "cue_start_ms": 7754963
+          },
+          {
+            "text": "-Mr. President. -Please.",
+            "cue_start_ms": 7773857
+          },
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 7775817
+          }
+        ]
+      },
+      "text": "The Nixon Library location fell through a week out, so this Oval Office is the redressed set from HBO's Veep. Gary Oldman had one day for the scene.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "The original choice for Oval Office location in the Nixon Presidential Library fell through a week before filming, and since Oldman's dates were unmovable, the production design team redressed the Oval Office set from the HBO series Veep (2012–2019)",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "Oldman said he would be on set for a day in May for \"one scene, a page and a half\".",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "indictment-by-silence",
+      "start_ms": 8238697,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "was instantly and seriously burned.",
+        "cue_start_ms": 8238697,
+        "near": [
+          {
+            "text": "Virtually everyone in the street,",
+            "cue_start_ms": 8233650
+          },
+          {
+            "text": "for nearly a mile around,",
+            "cue_start_ms": 8236570
+          },
+          {
+            "text": "The, uh, Japanese spoke of people who wore striped clothing",
+            "cue_start_ms": 8243243
+          },
+          {
+            "text": "upon whom the skin was burned in stripes.",
+            "cue_start_ms": 8247664
+          }
+        ]
+      },
+      "text": "The film never shows Hiroshima or Nagasaki. Critic Justin Chang called that absence 'an indictment by silence' and won the 2024 Pulitzer for criticism.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "Chang wrote that instead of satisfying \"representational completists\" by detouring to Hiroshima and Nagasaki, \"Nolan treats them instead as a profound absence, an indictment by silence\". Chang later won the 2024 Pulitzer Prize for Criticism for that article.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Oppenheimer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389693272",
+          "quote": "Writing for the Los Angeles Times, Justin Chang defended Nolan's accurate depiction",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "genocide-report",
+      "start_ms": 8918210,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "unalterably opposed to the H-bomb?",
+        "cue_start_ms": 8918210,
+        "near": [
+          {
+            "text": "Well, I fully intend to.",
+            "cue_start_ms": 8913914
+          },
+          {
+            "text": "Would you say that Dr. Oppenheimer was",
+            "cue_start_ms": 8915541
+          },
+          {
+            "text": "No, he-he thought that a fusion program",
+            "cue_start_ms": 8920295
+          },
+          {
+            "text": "would come at the expense of our awfully good fission program.",
+            "cue_start_ms": 8923257
+          }
+        ]
+      },
+      "text": "In 1949 Oppenheimer's advisory committee did warn against the hydrogen bomb. He wrote that a super bomb might become a weapon of genocide and should never be produced.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "In 1949, as the head of an advisory committee for the newly formed Atomic Energy Commission (AEC), he delivered a report warning against developing a hydrogen bomb",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "\"A super bomb might become a weapon of genocide,\" Oppenheimer wrote. \"A super bomb should never be produced.\"",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "schoolboy-attitude",
+      "start_ms": 9372623,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "I would not clear him today,",
+        "cue_start_ms": 9372623,
+        "near": [
+          {
+            "text": "of the Atomic Energy Act,",
+            "cue_start_ms": 9364489
+          },
+          {
+            "text": "which did not exist",
+            "cue_start_ms": 9366700
+          },
+          {
+            "text": "when I hired Dr. Oppenheimer in 1942...",
+            "cue_start_ms": 9368535
+          },
+          {
+            "text": "uh, if I were on the commission.",
+            "cue_start_ms": 9376001
+          }
+        ]
+      },
+      "text": "Groves's real answer was close to this. He also called Oppenheimer's refusal to name Chevalier 'the typical American school boy attitude.'",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Oppenheimer security clearance hearing",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389727882",
+          "quote": "Groves said that Oppenheimer's refusal to report Chevalier was \"the typical American school boy attitude that there is something wicked about telling on a friend.\" Under questioning from Robb, Groves said that under the security criteria in effect in 1954, he \"would not clear Dr. Oppenheimer today\".",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "death-toll",
+      "start_ms": 9863071,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "110,000 at both.",
+        "cue_start_ms": 9863071,
+        "near": [
+          {
+            "text": "Oh. Well, how many were killed or injured?",
+            "cue_start_ms": 9858025
+          },
+          {
+            "text": "-70,000. -70,000",
+            "cue_start_ms": 9860110
+          },
+          {
+            "text": "at both Hiroshima and...",
+            "cue_start_ms": 9861904
+          },
+          {
+            "text": "On the day of each bombing?",
+            "cue_start_ms": 9864531
+          }
+        ]
+      },
+      "text": "Death estimates for the two bombings vary widely: from around 110,000 at the time to closer to 210,000 in later estimates.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "Estimates of deaths from the two bombings vary widely, from a contemporary figure of around 110,000 to a later estimate of closer to 210,000.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fermi-award",
+      "start_ms": 10338881,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "...give you a medal.",
+        "cue_start_ms": 10338881,
+        "near": [
+          {
+            "text": "...they'll serve you salmon and potato salad.",
+            "cue_start_ms": 10328328
+          },
+          {
+            "text": "Make speeches...",
+            "cue_start_ms": 10335752
+          },
+          {
+            "text": "Hello, Frank.",
+            "cue_start_ms": 10341925
+          },
+          {
+            "text": "You're happy, I'm happy.",
+            "cue_start_ms": 10344219
+          }
+        ]
+      },
+      "text": "Lyndon Johnson gave Oppenheimer the Enrico Fermi Award in 1963. For that scene Murphy wore full silicone aging pieces on his neck, cheeks and under the eyes.",
+      "category": "history",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Smithsonian Magazine: The Real History Behind Christopher Nolan's 'Oppenheimer' (2023)",
+          "url": "https://www.smithsonianmag.com/history/the-real-history-behind-christopher-nolans-oppenheimer-180982529/",
+          "quote": "Johnson presented Oppenheimer with the Enrico Fermi Award, the AEC's highest honor, in 1963.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "The Hollywood Reporter: Making of Oppenheimer: Christopher Nolan, Cillian Murphy Talk Film (2024)",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/making-of-oppenheimer-christopher-nolan-cillian-murphy-1235783146/",
+          "quote": "For his final look, where he receives an award from President Lyndon B. Johnson, she applied full silicone pieces in the neck, cheek, nasal labial and under the eye.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Office: Niagara",
+  "ids": {
+    "imdb": "tt0386676"
+  },
+  "episode": {
+    "season": 6,
+    "episode": 4
+  },
+  "reference": {
+    "runtime_ms": 2564015,
+    "release": "The.Office.S06E04+E05.Niagara.1080p.BluRay.x264-WAVEY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "hotel",
+      "start_ms": 459590,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "Is there another wedding at the hotel this weekend?",
+        "cue_start_ms": 458590,
+        "near": [
+          {
+            "text": "Can we take a look at the suite now?",
+            "cue_start_ms": 454920
+          },
+          {
+            "text": "Oh, no. Just an individual. That man there.",
+            "cue_start_ms": 461026
+          },
+          {
+            "text": "Hey, I got the room the night before you guys.",
+            "cue_start_ms": 464430
+          }
+        ]
+      },
+      "text": "Walking into the hotel takes you across the country. The exteriors are in Niagara Falls, New York. Inside, you’re at the Sportsmen’s Lodge in Los Angeles.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Niagara (The Office)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1360917674",
+          "quote": "The exteriors were all filmed on location in Niagara Falls, New York (the episode's setting), while the interiors of the hotel were shot in the Sportsmen's Lodge in Los Angeles.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wolves",
+      "start_ms": 1300863,
+      "duration_ms": 7900,
+      "anchor": {
+        "text": "No, they're howling at the moon.",
+        "cue_start_ms": 1297462,
+        "near": [
+          {
+            "text": "Come on. It's a casual, social outfit.",
+            "cue_start_ms": 1293291
+          },
+          {
+            "text": "Looks like you're going to a fish fry, Dwight.",
+            "cue_start_ms": 1295727
+          },
+          {
+            "text": "It's suggestive to women because of howling during sex.",
+            "cue_start_ms": 1298863
+          }
+        ]
+      },
+      "text": "Dwight’s shirt is the real Three Wolf Moon. A flood of joke reviews on Amazon had already made it famous.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Niagara (The Office)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1360917674",
+          "quote": "Dwight is shown wearing the Three Wolf Moon T-shirt, made famous by humorous reviews on Amazon, before going out to the hotel bar with Michael to pick up women, commenting that \"it's suggestive to women, because of howling during sex.\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jk",
+      "start_ms": 2340535,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "Hey, Pam? Did you see this? It was on YouTube.",
+        "cue_start_ms": 2338535,
+        "near": [
+          {
+            "text": "Yeah, I'm okay.",
+            "cue_start_ms": 2334264
+          },
+          {
+            "text": "Okay, then.",
+            "cue_start_ms": 2335999
+          },
+          {
+            "text": "Saw it.",
+            "cue_start_ms": 2341171
+          }
+        ]
+      },
+      "text": "The original couple behind the YouTube dance were Jill and Kevin. Even the song came straight from their wedding entrance.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Niagara (The Office)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1360917674",
+          "quote": "The dance down the church aisle to Chris Brown's \"Forever\" is based on the 2009 YouTube viral video, \"JK Wedding Entrance Dance\", in which a young couple (JK, standing for \"Jill and Kevin\") dance down the aisle to the song along with their wedding party.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

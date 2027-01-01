@@ -1,0 +1,161 @@
+{
+  "format": "factrack/0.2",
+  "title": "Cheers: Give Me a Ring Sometime",
+  "ids": {
+    "imdb": "tt0083399"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1496000,
+    "release": "Cheers.S01E01.1080p.Amazon.WEB-DL.DD+.2.0.H.264-TrollHD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "theme-stack",
+      "start_ms": 95000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is the thanks we get.",
+        "cue_start_ms": 82459,
+        "near": [
+          {
+            "text": "I'm sorry, soldier.",
+            "cue_start_ms": 78719
+          }
+        ]
+      },
+      "text": "The theme was recorded at Paramount on August 13, 1982. That sing-along chorus is all Gary Portnoy, his own vocal stacked six times.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Where Everybody Knows Your Name",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391541778",
+          "quote": "The finalized version of the Cheers theme song was recorded on August 13, 1982, at Paramount Pictures in Los Angeles, California.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Where Everybody Knows Your Name",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391541778",
+          "quote": "The chorus of the song is six of Portnoy's vocals that he recorded one on top of the other",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "norm-entrance",
+      "start_ms": 543309,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Afternoon, everybody. - Norm!",
+        "cue_start_ms": 543309,
+        "near": [
+          {
+            "text": "Well, tell Her Nibs I'm sorry.",
+            "cue_start_ms": 539873
+          },
+          {
+            "text": "- Norm, what do you know? - Not enough.",
+            "cue_start_ms": 546309
+          }
+        ]
+      },
+      "text": "Here's the very first \"Norm!\" The whole bar greeting him as he walks in became a running gag for the rest of the series.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: Norm Peterson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385269123",
+          "quote": "Norm's entrance into the bar is a running gag on Cheers",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cliff",
+      "start_ms": 849120,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Women have fewer sweat glands than men, but they're larger, more active.",
+        "cue_start_ms": 844511,
+        "near": [
+          {
+            "text": "- The human body. - Consequently, they sweat more.",
+            "cue_start_ms": 849120
+          },
+          {
+            "text": "Really?",
+            "cue_start_ms": 854861
+          }
+        ]
+      },
+      "text": "Cliff's first \"little-known fact.\" He wasn't scripted: after Wendt won the part of George, Ratzenberger pitched the producers a bar know-it-all.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Cliff Clavin",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1360272512",
+          "quote": "Since Wendt was cast as George (who evolved into Norm Peterson), Ratzenberger suggested to the producers that a know-it-all character should be added; this led to the creation of Cliff Clavin before the pilot was filmed.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "george-beer",
+      "start_ms": 1392424,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hello. Welcome to Cheers.",
+        "cue_start_ms": 1392424,
+        "near": [
+          {
+            "text": "- Wish me luck. - Luck.",
+            "cue_start_ms": 1388380
+          },
+          {
+            "text": "My name is Diane. I will be serving you. Why don't you sit down here?",
+            "cue_start_ms": 1394469
+          }
+        ]
+      },
+      "text": "In the first script, Diane's first customer was a character named George whose only line was \"Beer!\" Wendt won that part, and it grew into Norm.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Give Me a Ring Sometime",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383490745",
+          "quote": "In the original script, George was Diane's first customer at the end of the episode.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Give Me a Ring Sometime",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383490745",
+          "quote": "he delivered his one-word line: \"Beer!\"",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Norm Peterson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385269123",
+          "quote": "George Wendt and John Ratzenberger auditioned for the same role, originally named George, and Wendt was hired for that role.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

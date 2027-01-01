@@ -1,0 +1,390 @@
+{
+  "format": "factrack/0.2",
+  "title": "Blade Runner",
+  "ids": {
+    "imdb": "tt0083658"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6735150,
+    "edition": "Final Cut",
+    "release": "Blade.Runner.1982.Final.Cut.1080p.BluRay.x264.anoXmous_eng"
+  },
+  "editions": [
+    {
+      "edition": "Theatrical Cut",
+      "runtime_ms": 6751434,
+      "map": [
+        [
+          0,
+          428761,
+          958
+        ],
+        [
+          428761,
+          472659,
+          924
+        ],
+        [
+          472659,
+          2534226,
+          25703
+        ],
+        [
+          2545394,
+          2859739,
+          14535
+        ],
+        [
+          2876579,
+          2924800,
+          -2305
+        ],
+        [
+          2950216,
+          5519937,
+          -27721
+        ],
+        [
+          5532859,
+          6008396,
+          -40643
+        ],
+        [
+          6013540,
+          6223285,
+          -45787
+        ],
+        [
+          6223285,
+          6737150,
+          -35033
+        ]
+      ]
+    },
+    {
+      "edition": "Director's Cut",
+      "runtime_ms": 6737580,
+      "map": [
+        [
+          0,
+          472659,
+          13676
+        ],
+        [
+          472659,
+          2584234,
+          39323
+        ],
+        [
+          2592424,
+          2859816,
+          31133
+        ],
+        [
+          2876502,
+          2924800,
+          14447
+        ],
+        [
+          2948364,
+          6013262,
+          -9117
+        ],
+        [
+          6013262,
+          6223285,
+          -9374
+        ],
+        [
+          6223285,
+          6737150,
+          2422
+        ]
+      ]
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "theatrical-vo",
+      "start_ms": 657323,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "Now on glide path. Mark course.",
+        "cue_start_ms": 657323,
+        "near": [
+          {
+            "text": "Final descent.",
+            "cue_start_ms": 655030
+          },
+          {
+            "text": "Over the landing threshold.",
+            "cue_start_ms": 660452
+          },
+          {
+            "text": "Hiya, Deck.",
+            "cue_start_ms": 681181
+          }
+        ]
+      },
+      "text": "Only in the 1982 theatrical versions does Deckard narrate the story. Ford objected strongly to being brought back by the backers to record the voice-over.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Versions of Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388275948",
+          "quote": "The 1982 American theatrical released by the studio included the \"happy ending\" as well as the addition of Harrison Ford's voiceover.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "TCM: Blade Runner (1982)",
+          "url": "https://www.tcm.com/articles/afi-top-100/021386/blade-runner-1982",
+          "quote": "Scott had no control over this, and Harrison Ford, who plays Deckard, strongly objected to being called back by the film’s backers to record the narration.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blake",
+      "start_ms": 1646771,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Fiery the angels fell.",
+        "cue_start_ms": 1646771,
+        "near": [
+          {
+            "text": "Deep thunder rolled around their shores.",
+            "cue_start_ms": 1650275
+          },
+          {
+            "text": "Burning with the fires of Orc.",
+            "cue_start_ms": 1653862
+          },
+          {
+            "text": "You not come here! Illegal!",
+            "cue_start_ms": 1660076
+          }
+        ]
+      },
+      "text": "Batty's first words here are a deliberate misquote of William Blake, casting him as the fallen angel of Milton's Paradise Lost.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "BFI: Blade Runner: anatomy of a classic",
+          "url": "https://www.bfi.org.uk/features/blade-runner-anatomy-classic",
+          "quote": "The film first presents Batty (Rutger Hauer) as a Luciferian fallen angel straight out of Milton’s Paradise Lost, drawing the parallel himself by mischievously misquoting William Blake",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mead-60",
+      "start_ms": 2396604,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "No housing shortage around here.",
+        "cue_start_ms": 2396604,
+        "near": [
+          {
+            "text": "Do you live in this building all by yourself?",
+            "cue_start_ms": 2390473
+          },
+          {
+            "text": "Yeah, I live here pretty much alone right now.",
+            "cue_start_ms": 2392684
+          },
+          {
+            "text": "Plenty of room for everybody.",
+            "cue_start_ms": 2401151
+          },
+          {
+            "text": "Watch out for the water.",
+            "cue_start_ms": 2412787
+          }
+        ]
+      },
+      "text": "In the designers' back story for the city, respectable people live no lower than 60 floors up, and street level is just an access corridor.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Discussing the Set Design of Blade Runner (1982)",
+          "url": "https://theasc.com/article/blade-runner-set-design/",
+          "quote": "Then you start to build an entire elevated network of connections because decent people don’t live below 60 stories above the ground. So the street level becomes an access corridor and really nothing more.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "zhora-fc",
+      "start_ms": 3285243,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "- Me. - You're a dedicated man. Dry me.",
+        "cue_start_ms": 3285243,
+        "near": [
+          {
+            "text": "- Is this a real snake? - Of course it's not real.",
+            "cue_start_ms": 3260260
+          },
+          {
+            "text": "Think I'd be working in a place like this if I could afford a real snake?",
+            "cue_start_ms": 3263638
+          },
+          {
+            "text": "So if somebody does try to exploit me, who do I go to about it?",
+            "cue_start_ms": 3282282
+          }
+        ]
+      },
+      "text": "In the Final Cut, Zhora's coming death scene was redone with Joanna Cassidy herself, at her suggestion. Before, an obvious stuntman stood in for her.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Versions of Blade Runner",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388275948",
+          "quote": "and the filming of new scenes for the Final Cut. According to the documentary, Joanna Cassidy made the suggestion to re-film Zhora's death scene",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Empire: Blade Runner: The Final Cut Review (2007)",
+          "url": "https://www.empireonline.com/movies/blade-runner-final-cut/review/",
+          "quote": "digital technology ensures that this time round she does not put on five stone, grow a couple of feet taller and transform into a lumbering stuntman.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scott-file",
+      "start_ms": 4047297,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "did you ever take that test yourself?",
+        "cue_start_ms": 4047297,
+        "near": [
+          {
+            "text": "didn't look at them.",
+            "cue_start_ms": 4039622
+          },
+          {
+            "text": "You know, that Voight-Kampff test of yours ...",
+            "cue_start_ms": 4043793
+          }
+        ]
+      },
+      "text": "Scott reads Gaff's parting origami unicorn as a message to Deckard, who never told anyone his unicorn dream: 'I've read your file.'",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wired: Q&A: Ridley Scott Has Finally Created the Blade Runner He Always Imagined (2007)",
+          "url": "https://www.wired.com/2007/09/ff-bladerunner/",
+          "quote": "Now, the unicorn in Deckard's daydream tells me that Deckard wouldn't normally talk about such a thing to anyone. If Gaff knew about that, it's Gaff's message to say, \"I've read your file, mate.\"",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wired: Q&A: Ridley Scott Has Finally Created the Blade Runner He Always Imagined (2007)",
+          "url": "https://www.wired.com/2007/09/ff-bladerunner/",
+          "quote": "Gaff, at the very end, leaves an origami, which is a piece of silver paper you might find in a cigarette packet, and it's a unicorn.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bradbury",
+      "start_ms": 5255255,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Address: Bradbury Apartments, Ninth Sector, NF46751.",
+        "cue_start_ms": 5255255,
+        "near": [
+          {
+            "text": "Body identified with Tyrell is a 25-year-old male Caucasian.",
+            "cue_start_ms": 5247664
+          },
+          {
+            "text": "Name: Sebastian, J.F. Sebastian.",
+            "cue_start_ms": 5252335
+          },
+          {
+            "text": "I want you to go down there and --",
+            "cue_start_ms": 5260593
+          },
+          {
+            "text": "This sector's closed to ground traffic. What're you doing here?",
+            "cue_start_ms": 5265849
+          }
+        ]
+      },
+      "text": "Sebastian's home is the real Bradbury Building, designed by George Wyman in 1893. It also hosts the film's final showdown.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "American Cinematographer: Blade Runner: Cronenweth's Photography (1982)",
+          "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+          "quote": "The Bradbury Building, designed by George Wyman in 1893, is used for the final showdown, as well as for a scene in which Sebastian takes Pris to his apartment.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rooftop-set",
+      "start_ms": 6116533,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "That was irrational of you.",
+        "cue_start_ms": 6116533,
+        "near": [
+          {
+            "text": "That hurt.",
+            "cue_start_ms": 6111194
+          },
+          {
+            "text": "Not to mention ...",
+            "cue_start_ms": 6120745
+          },
+          {
+            "text": "Where are you going?",
+            "cue_start_ms": 6128920
+          }
+        ]
+      },
+      "text": "The rooftops were planned for real downtown buildings but built on Warner's backlot instead, as movable units about 30 feet tall.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Cinematographer: Blade Runner: Cronenweth's Photography (1982)",
+          "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+          "quote": "We decided to film the sequence on Warner’s backlot. This required building a couple of movable rooftop units approximately 30 feet high.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "American Cinematographer: Blade Runner: Cronenweth's Photography (1982)",
+          "url": "https://theasc.com/article/blade-runner-cronenweths-photography/",
+          "quote": "“The rooftop sequence at the end of the picture was originally planned to be photographed on real rooftops in downtown Los Angeles,” says Cronenweth.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

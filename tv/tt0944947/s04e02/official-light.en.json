@@ -1,0 +1,130 @@
+{
+  "format": "factrack/0.2",
+  "title": "Game of Thrones: The Lion and the Rose",
+  "ids": {
+    "imdb": "tt0944947"
+  },
+  "episode": {
+    "season": 4,
+    "episode": 2
+  },
+  "reference": {
+    "runtime_ms": 3063226,
+    "release": "Game.of.Thrones.S04E02.720p.BluRay.x264-DEMAND.en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "rheon-jon",
+      "start_ms": 786920,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Who the fuck is Jon Snow?",
+        "cue_start_ms": 785920,
+        "near": [
+          {
+            "text": "Jon Snow is at Castle Black.",
+            "cue_start_ms": 782680
+          },
+          {
+            "text": "Their bastard brother.",
+            "cue_start_ms": 787920
+          }
+        ]
+      },
+      "text": "A nice irony in Ramsay's question: Iwan Rheon originally auditioned for Jon Snow. The part went to Kit Harington, who became a close friend.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Iwan Rheon",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383652528",
+          "quote": "Rheon previously auditioned for the role of Jon Snow, but lost to Kit Harington, with whom Rheon maintains a close friendship",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "necklace",
+      "start_ms": 1932960,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I haven't had the opportunity to tell you",
+        "cue_start_ms": 1931960,
+        "near": [
+          {
+            "text": "The wind has been at you, though.",
+            "cue_start_ms": 1928800
+          },
+          {
+            "text": "how sorry I was to hear about your brother.",
+            "cue_start_ms": 1934760
+          }
+        ]
+      },
+      "text": "Watch Olenna fuss with Sansa's necklace. The poison Littlefinger smuggled in was carried on Sansa, and Olenna is the one who uses it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Olenna Tyrell",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386701828",
+          "quote": "using a poison Petyr arranged to have smuggled into the wedding on Sansa's person",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Olenna Tyrell",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386701828",
+          "quote": "it is Olenna who actually does the deed",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true,
+      "spoiler": true
+    },
+    {
+      "id": "plain-sight",
+      "start_ms": 2931440,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mmm, good.",
+        "cue_start_ms": 2930440,
+        "near": [
+          {
+            "text": "Hurry up. This pie is dry.",
+            "cue_start_ms": 2919360
+          },
+          {
+            "text": "Needs washing down.",
+            "cue_start_ms": 2932560
+          }
+        ]
+      },
+      "text": "The murder happens on camera. Graves says you see the killer act without knowing it, though you won't spot it on a casual rewatch.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "'Game Of Thrones' Director Says Episode 2 Is Smallest One This Season | HuffPost",
+          "url": "https://www.huffpost.com/entry/game-of-thrones-joffrey_n_5135715",
+          "quote": "you’re seeing the murderer do it and you don’t know it",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "'Game Of Thrones' Director Says Episode 2 Is Smallest One This Season | HuffPost",
+          "url": "https://www.huffpost.com/entry/game-of-thrones-joffrey_n_5135715",
+          "quote": "No, if you watch it again you won’t catch it.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true,
+      "spoiler": true
+    }
+  ]
+}

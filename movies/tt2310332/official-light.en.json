@@ -1,0 +1,442 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Hobbit: The Battle of the Five Armies",
+  "ids": {
+    "imdb": "tt2310332"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9840000,
+    "release": "The.Hobbit.The.Battle.of.the.Five.Armies.2014.EXTENDED.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT",
+    "edition": "Extended Edition"
+  },
+  "editions": [
+    {
+      "edition": "Theatrical Cut",
+      "runtime_ms": 8676788,
+      "map": [
+        [
+          7,
+          240989,
+          -7
+        ],
+        [
+          438190,
+          1624287,
+          -20814
+        ],
+        [
+          1799883,
+          1864444,
+          -77564
+        ],
+        [
+          2051176,
+          2144515,
+          -103397
+        ],
+        [
+          2160077,
+          2170667,
+          -101554
+        ],
+        [
+          2204621,
+          2633462,
+          -134257
+        ],
+        [
+          2675675,
+          3563933,
+          -141640
+        ],
+        [
+          3765347,
+          3801921,
+          -278897
+        ],
+        [
+          3802676,
+          4257251,
+          -252251
+        ],
+        [
+          4318858,
+          4342044,
+          -309618
+        ],
+        [
+          4387719,
+          4475219,
+          -313848
+        ],
+        [
+          4501207,
+          4507626,
+          -329906
+        ],
+        [
+          4696360,
+          4716501,
+          -447539
+        ],
+        [
+          4862777,
+          5090166,
+          -486489
+        ],
+        [
+          5139136,
+          5706490,
+          -516970
+        ],
+        [
+          5807387,
+          5815850,
+          -521090
+        ],
+        [
+          5927132,
+          5954029,
+          -607102
+        ],
+        [
+          6000455,
+          6025100,
+          -624044
+        ],
+        [
+          6321901,
+          6350092,
+          -545373
+        ],
+        [
+          6437058,
+          6776643,
+          -1021477
+        ],
+        [
+          6835372,
+          6902811,
+          -1018892
+        ],
+        [
+          7933886,
+          8285525,
+          -1064666
+        ],
+        [
+          8548667,
+          9840000,
+          -1163212
+        ]
+      ]
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "cold-open",
+      "start_ms": 73490,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I warned you.",
+        "cue_start_ms": 73490,
+        "near": [
+          {
+            "text": "Did I not warn you what would come of dealing with Dwarves?",
+            "cue_start_ms": 74825
+          }
+        ]
+      },
+      "text": "No slow build-up this time: the dragon's assault is already under way before the title card.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Ian Failes)",
+          "url": "https://www.fxguide.com/?p=56314",
+          "quote": "The dragon Smaug is shown attacking Lake-town eve before the opening title.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tauriel-role",
+      "start_ms": 859984,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You make me feel alive.",
+        "cue_start_ms": 859984,
+        "near": [
+          {
+            "text": "I know how I feel. I'm not afraid.",
+            "cue_start_ms": 857273
+          },
+          {
+            "text": "I can't.",
+            "cue_start_ms": 861611
+          }
+        ]
+      },
+      "text": "Back when this was planned as the last of two films, Tauriel reportedly had a bigger part in it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Tauriel",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392866384",
+          "quote": "Prior to the decision to have three films instead of two, Tauriel was described as having a more substantial role in what was then the final film",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gamelan",
+      "start_ms": 2124581,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Take her to Lothlórien.",
+        "cue_start_ms": 2124581,
+        "near": [
+          {
+            "text": "Her strength is failing.",
+            "cue_start_ms": 2122495
+          }
+        ]
+      },
+      "text": "Shore's score for this film adds two gamelan orchestras alongside the New Zealand Symphony Orchestra.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Conrad Pope (who conducted the orchestra) and James Sizemore orchestrated the music for the New Zealand Symphony Orchestra and for two Gamelan orchestra",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sea-of-spears",
+      "start_ms": 3001332,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We are, in fact, outnumbered.",
+        "cue_start_ms": 3001332,
+        "near": [
+          {
+            "text": "Not to mention several hundred angry fishermen.",
+            "cue_start_ms": 2997661
+          },
+          {
+            "text": "Not for much longer.",
+            "cue_start_ms": 3005461
+          }
+        ]
+      },
+      "text": "Jackson wanted these battles to look designed: a sea of spears and ranks, not one dwarf trading blows with one Orc.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "Peter wanted to see a sea of spears and ranks of people. He didn't want a whole battle with one dwarf fighting an Orc.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "share-book",
+      "start_ms": 3861608,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I took it as my 14th share of the treasure.",
+        "cue_start_ms": 3861608,
+        "near": [
+          {
+            "text": "...yours to give?",
+            "cue_start_ms": 3860231
+          },
+          {
+            "text": "Why would you do this?",
+            "cue_start_ms": 3865236
+          }
+        ]
+      },
+      "text": "Straight from the book: Bilbo gives up the Arkenstone, and most of his share, to help those in greater need.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389764634",
+          "quote": "In the end Bilbo gives up the precious stone and most of his share of the treasure to help those in greater need.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thirty-thousand",
+      "start_ms": 4682094,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The hordes of hell are upon us!",
+        "cue_start_ms": 4682094,
+        "near": [
+          {
+            "text": "Oh, come on.",
+            "cue_start_ms": 4650896
+          },
+          {
+            "text": "Fight to the death!",
+            "cue_start_ms": 4685306
+          }
+        ]
+      },
+      "text": "The Orc horde pouring out here is about 30,000 strong.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Ian Failes)",
+          "url": "https://www.fxguide.com/?p=56314",
+          "quote": "pitching dwarves against orcs (30,000 of them!)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rankin-bass",
+      "start_ms": 5414743,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...Oakenshield.",
+        "cue_start_ms": 5414743,
+        "near": [
+          {
+            "text": "...Thorin...",
+            "cue_start_ms": 5412532
+          },
+          {
+            "text": "- I am your king! - You were always my king.",
+            "cue_start_ms": 5418622
+          }
+        ]
+      },
+      "text": "Armitage isn't the first Thorin: the character is also in the Rankin/Bass cartoon and a 1982 Hobbit game.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia • Thorin Oakenshield",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373322387",
+          "quote": "Thorin appears in Peter Jackson's The Hobbit film series, in the Rankin/Bass animated version, and in the 1982 game of the same name.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rated-r",
+      "start_ms": 6814850,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "By Durin, you've lost your ax.",
+        "cue_start_ms": 6814850,
+        "near": [
+          {
+            "text": "Push!",
+            "cue_start_ms": 6798792
+          },
+          {
+            "text": "No, he's not.",
+            "cue_start_ms": 6819646
+          }
+        ]
+      },
+      "text": "The theatrical cut is PG-13, but this extended cut was rated R for violence: the only Middle-earth film with that rating.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Unlike the theatrical version's PG-13 rating, the Extended Edition was rated R by the MPAA for \"some violence\", which makes it the only Middle Earth film to have a restricted rating",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-need",
+      "start_ms": 8066225,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If more people...",
+        "cue_start_ms": 8066225,
+        "near": [
+          {
+            "text": "Watch them grow.",
+            "cue_start_ms": 8059510
+          },
+          {
+            "text": "...valued home...",
+            "cue_start_ms": 8069019
+          }
+        ]
+      },
+      "text": "Bilbo lives by this: in the book he takes only a small part of his share, having no want or need for more.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389764634",
+          "quote": "Bilbo accepts only a small portion of his share of the treasure, having no want or need for more",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-goodbye",
+      "start_ms": 9070000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome. Welcome.",
+        "cue_start_ms": 9049374,
+        "near": [
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "The end-credits song, 'The Last Goodbye', was written and sung by Billy Boyd, Pippin in The Lord of the Rings.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Billy Boyd, who played Peregrin Took in The Lord of the Rings, wrote and recorded the song \"The Last Goodbye\" for the end credits of the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

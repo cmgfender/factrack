@@ -1,0 +1,59 @@
+{
+  "format": "factrack/0.2",
+  "title": "Prancer",
+  "ids": {
+    "imdb": "tt0098115"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6189647,
+    "release": "Prancer.1989.1080p.BluRay.x264-SADPANDA"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "boo",
+      "start_ms": 1024063,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "(reindeer groaning)",
+        "cue_start_ms": 1022063,
+        "near": [
+          {
+            "text": "You're not afraid of me.",
+            "cue_start_ms": 1001751
+          },
+          {
+            "text": "(gentle music)",
+            "cue_start_ms": 1004629
+          },
+          {
+            "text": "(footsteps echoing)",
+            "cue_start_ms": 1030404
+          },
+          {
+            "text": "Dad, I just saw a deer in the woods.",
+            "cue_start_ms": 1044794
+          }
+        ]
+      },
+      "text": "Prancer was played by a reindeer named Boo. She was pregnant during filming.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Prancer (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387230713",
+          "quote": "The reindeer used for the film was a pregnant reindeer named Boo.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

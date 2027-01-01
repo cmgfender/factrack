@@ -1,0 +1,2054 @@
+{
+  "format": "factrack/0.2",
+  "title": "Alien: Covenant",
+  "ids": {
+    "imdb": "tt2316204"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7320000,
+    "release": "Alien.Covenant.2017.BDREMUX.2160p.4K.UltraHD.HDR"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "statue",
+      "start_ms": 80874,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How do you feel?",
+        "cue_start_ms": 80874,
+        "near": [
+          {
+            "text": "Alive.",
+            "cue_start_ms": 83084
+          }
+        ]
+      },
+      "text": "The android is about to name himself after the statue in this room: Michelangelo's David, carved in marble from 1501 to 1504.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • David (Michelangelo)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391902826",
+          "quote": "David is  a masterpiece of Italian Renaissance sculpture in marble created from 1501 to 1504 by Michelangelo.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fassbender",
+      "start_ms": 105000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How do you feel?",
+        "cue_start_ms": 80874,
+        "near": [
+          {
+            "text": "Alive.",
+            "cue_start_ms": 83084
+          }
+        ]
+      },
+      "text": "Michael Fassbender plays both androids in this film, David and the newer Walter, after playing David in Prometheus.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Michael Fassbender",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391351248",
+          "quote": "David 8/Walter One in two installments of the Alien film series (2012–2017)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wagner-act",
+      "start_ms": 192610,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Entry of the Gods into Valhalla...",
+        "cue_start_ms": 192610,
+        "near": [
+          {
+            "text": "Dealer's choice.",
+            "cue_start_ms": 173758
+          },
+          {
+            "text": "A little anemic without the orchestra.",
+            "cue_start_ms": 196656
+          }
+        ]
+      },
+      "text": "David's choice is Wagner's Das Rheingold, the first of the four Ring operas. In the soundtrack he calls it Act II, but the opera has only one act.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Das Rheingold",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390593392",
+          "quote": "is the first of the four epic music dramas that constitute Richard Wagner's cycle Der Ring des Nibelungen",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "incorrectly called by David as 'Das Rheingold, Act II' - the opera has only one act",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "david-hates",
+      "start_ms": 274859,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You seek your creator. I am looking at mine.",
+        "cue_start_ms": 274859,
+        "near": [
+          {
+            "text": "Allow me, then, a moment to consider.",
+            "cue_start_ms": 270939
+          },
+          {
+            "text": "I will serve you. Yet, you are human.",
+            "cue_start_ms": 280198
+          }
+        ]
+      },
+      "text": "Scott on where David goes from here: he hates his makers, with no respect for Engineers or for humans.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "\"He hates them. He has no respect for Engineers and no respect for human beings.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ship",
+      "start_ms": 393853,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "it's time to recharge the energy grid.",
+        "cue_start_ms": 393853,
+        "near": [
+          {
+            "text": "Walter,",
+            "cue_start_ms": 392643
+          },
+          {
+            "text": "Please report to the bridge.",
+            "cue_start_ms": 396189
+          }
+        ]
+      },
+      "text": "The Covenant is three-quarters of a mile long. Framestore built it from a kit of repeating parts and fitted it with roughly 18,000 lights.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Graham Edwards (Cinefex 153 extract)",
+          "url": "https://graham-edwards.com/dark-materials-extract-from-alien-covenant-article-in-cinefex-153/",
+          "quote": "Three-quarters of a mile long, the Covenant transports its sleeping crew through space",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Graham Edwards (Cinefex 153 extract)",
+          "url": "https://graham-edwards.com/dark-materials-extract-from-alien-covenant-article-in-cinefex-153/",
+          "quote": "Framestore installed retractable antennae and plugged in roughly 18,000 lights.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sails",
+      "start_ms": 457208,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Seven bells and all's well.",
+        "cue_start_ms": 457208,
+        "near": [
+          {
+            "text": "Sails deployed. Recharge commencing now.",
+            "cue_start_ms": 434727
+          },
+          {
+            "text": "Crew checks complete.",
+            "cue_start_ms": 465883
+          }
+        ]
+      },
+      "text": "The energy sails cover ten million square feet. Framestore researched how a thin, mylar-like sheet would unfurl in zero gravity.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Graham Edwards (Cinefex 153 extract)",
+          "url": "https://graham-edwards.com/dark-materials-extract-from-alien-covenant-article-in-cinefex-153/",
+          "quote": "the Covenant deploys ten million square feet of energy sails",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Graham Edwards (Cinefex 153 extract)",
+          "url": "https://graham-edwards.com/dark-materials-extract-from-alien-covenant-article-in-cinefex-153/",
+          "quote": "Framestore undertook technical R&D to determine how the flimsy, mylar-like material would unfurl in zero gravity",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shockwave",
+      "start_ms": 516809,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "A neutrino burst was detected in Sector 106.",
+        "cue_start_ms": 516809,
+        "near": [
+          {
+            "text": "Walter, we have a problem.",
+            "cue_start_ms": 513639
+          },
+          {
+            "text": "This could trigger a destructive event.",
+            "cue_start_ms": 520813
+          }
+        ]
+      },
+      "text": "The shockwave was designed to bend the background the way light warps around a black hole.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Graham Edwards (Cinefex 153 extract)",
+          "url": "https://graham-edwards.com/dark-materials-extract-from-alien-covenant-article-in-cinefex-153/",
+          "quote": "Framestore executed the shockwave as a distortion effect that echoed the way light warps around black holes.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "franco",
+      "start_ms": 590007,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain! Captain!",
+        "cue_start_ms": 590007,
+        "near": [
+          {
+            "text": "Hey. Come on up. Come on.",
+            "cue_start_ms": 572949
+          },
+          {
+            "text": "Jacob! Wake up!",
+            "cue_start_ms": 591676
+          }
+        ]
+      },
+      "text": "Captain Branson is James Franco, cast in December 2016. His part became a cameo as the dead captain, and the creature shop built a dummy for his death.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "In December 2016, it was announced James Franco had been cast in the role of Captain Branson, husband to Daniels and captain of the Covenant.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "The role of Branson in the film was limited to a cameo appearance of the deceased captain.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "This dummy was made for James Franco’s death scene.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-supper",
+      "start_ms": 734318,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hey! Where are you? I miss you.",
+        "cue_start_ms": 734318,
+        "near": [
+          {
+            "text": "Stay back!",
+            "cue_start_ms": 619578
+          },
+          {
+            "text": "Would you take a look at this?",
+            "cue_start_ms": 738364
+          }
+        ]
+      },
+      "text": "Fox released short prologues before the film. One, Last Supper, shows this crew's final meal before cryosleep, directed by Ridley's son Luke Scott.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "The first, called Prologue: Last Supper, was directed by Ridley Scott's son Luke Scott and features the crew of the Covenant having a last meal before they enter cryosleep.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crudup",
+      "start_ms": 799383,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sorry I'm late, sir.",
+        "cue_start_ms": 799383,
+        "near": [
+          {
+            "text": "You believe in me, right?",
+            "cue_start_ms": 774275
+          },
+          {
+            "text": "No, it's okay.",
+            "cue_start_ms": 801218
+          }
+        ]
+      },
+      "text": "Oram is Billy Crudup, of Almost Famous, who later won Emmys for The Morning Show.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Billy Crudup",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392882622",
+          "quote": "Inventing the Abbotts (1997), Almost Famous (2000), Big Fish (2003)",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Billy Crudup",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392882622",
+          "quote": "the Apple TV+ drama series The Morning Show (2019–present) for which he won Primetime Emmy Awards",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "waterston",
+      "start_ms": 1040666,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Cabin on a lake.",
+        "cue_start_ms": 1040666,
+        "near": [
+          {
+            "text": "Like pioneers.",
+            "cue_start_ms": 1036787
+          },
+          {
+            "text": "There's a lake in the terraforming zone",
+            "cue_start_ms": 1045629
+          }
+        ]
+      },
+      "text": "Katherine Waterston landed the lead role of Daniels. It was her second film with Fassbender, after Steve Jobs. She's also Tina in Fantastic Beasts.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "That December, Katherine Waterston was cast in the lead role of Daniels; it was Waterston's second film alongside Fassbender, after Steve Jobs.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Katherine Waterston",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393040280",
+          "quote": "went on to star as Tina Goldstein in Fantastic Beasts and Where to Find Them (2016)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mcbride",
+      "start_ms": 1277945,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All good, Tee?",
+        "cue_start_ms": 1277945,
+        "near": [
+          {
+            "text": "Contact.",
+            "cue_start_ms": 1268060
+          },
+          {
+            "text": "All right. We're clear.",
+            "cue_start_ms": 1279780
+          }
+        ]
+      },
+      "text": "Pilot Tennessee is Danny McBride, Kenny Powers on HBO's Eastbound & Down.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Danny McBride",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392581582",
+          "quote": "He had his breakout with a lead role as Kenny Powers on the HBO television series Eastbound & Down",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "logan",
+      "start_ms": 1329329,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Please have a cold beer ready for the weary traveler.",
+        "cue_start_ms": 1329329,
+        "near": [
+          {
+            "text": "All right. I'm following you in.",
+            "cue_start_ms": 1327536
+          },
+          {
+            "text": "You got it, darlin'.",
+            "cue_start_ms": 1332040
+          }
+        ]
+      },
+      "text": "Gladiator writer John Logan did the big rewrite. He wanted to recapture the horror of the original Alien, which he called one of the great events of his youth.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "an extensive rewrite was performed by screenwriter John Logan. Logan had previously worked with Scott on Gladiator.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "seeing that movie was one of the great events of my youth",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "country-roads",
+      "start_ms": 1422881,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "To the place I belong...",
+        "cue_start_ms": 1422881,
+        "near": [
+          {
+            "text": "ever since we got here.",
+            "cue_start_ms": 1406031
+          },
+          {
+            "text": "West Virginia, mountain momma...",
+            "cue_start_ms": 1427761
+          }
+        ]
+      },
+      "text": "The signal is John Denver's Take Me Home, Country Roads, written with Bill Danoff and Taffy Nivert. It reached number two in 1971.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Take Me Home, Country Roads",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390394087",
+          "quote": "is a song written by Bill Danoff, Taffy Nivert, and John Denver",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Take Me Home, Country Roads",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390394087",
+          "quote": "Denver released it as a single on April 12, 1971, and the song peaked at number two",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "paradise-lost",
+      "start_ms": 1505130,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "projections for Origae-6.",
+        "cue_start_ms": 1505130,
+        "near": [
+          {
+            "text": "It's beyond your most optimistic",
+            "cue_start_ms": 1503670
+          },
+          {
+            "text": "How did we miss this? We scanned the entire sector.",
+            "cue_start_ms": 1507007
+          }
+        ]
+      },
+      "text": "Scott first announced the film as Alien: Paradise Lost. It became Alien: Covenant in November 2015.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "On September 24, 2015, Scott disclosed the film's title as Alien: Paradise Lost. In November 2015, he revealed the new title was Alien: Covenant",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "milford",
+      "start_ms": 1890640,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We've got smooth water over there.",
+        "cue_start_ms": 1890640,
+        "near": [
+          {
+            "text": "I don't like this terrain.",
+            "cue_start_ms": 1888638
+          },
+          {
+            "text": "I'm gonna put us down amphib. Okay.",
+            "cue_start_ms": 1892642
+          }
+        ]
+      },
+      "text": "The landing was filmed at Milford Sound in New Zealand's Fiordland, where shooting began on April 4, 2016. Kipling called it the eighth wonder of the world.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Principal photography for the film began on April 4, 2016, at Milford Sound in Fiordland National Park, New Zealand",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Milford Sound",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387984707",
+          "quote": "Rudyard Kipling called it the eighth Wonder of the World.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "potts-hill",
+      "start_ms": 2058141,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Jake would have loved this.",
+        "cue_start_ms": 2058141,
+        "near": [
+          {
+            "text": "Nice place for a log cabin.",
+            "cue_start_ms": 2055930
+          },
+          {
+            "text": "Hey, Danny...",
+            "cue_start_ms": 2059475
+          }
+        ]
+      },
+      "text": "Other exteriors were built at Potts Hill, a former reservoir near Sydney, with interiors on stages at Fox Studios Australia.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Graham Edwards (Cinefex 153 extract)",
+          "url": "https://graham-edwards.com/dark-materials-extract-from-alien-covenant-article-in-cinefex-153/",
+          "quote": "on stages at Fox Studios Australia, and on exterior sets at Potts Hill, a former reservoir near Sydney",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "grants",
+      "start_ms": 2205121,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something passed overhead here.",
+        "cue_start_ms": 2205121,
+        "near": [
+          {
+            "text": "Come on.",
+            "cue_start_ms": 2185226
+          },
+          {
+            "text": "Cut the tops off the trees.",
+            "cue_start_ms": 2208541
+          }
+        ]
+      },
+      "text": "Australia won this production, and Thor: Ragnarok, with AU$47.25 million in grants.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "the Australian government attracted the production of this film, and of Thor: Ragnarok, to Australia by providing AU$47.25 million in grants",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "o-sullivan",
+      "start_ms": 2348723,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ledward?",
+        "cue_start_ms": 2348723,
+        "near": [
+          {
+            "text": "Don't be long.",
+            "cue_start_ms": 2292792
+          },
+          {
+            "text": "Coming.",
+            "cue_start_ms": 2350016
+          }
+        ]
+      },
+      "text": "Creature designer Conor O'Sullivan joined just three months before filming. He was told everything was designed and there would be no men in suits.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Inverse (Eric Francisco, 2017)",
+          "url": "https://inverse.com/article/31921-alien-covenant-interview-conor-o-sullivan-xenomorph-latex-silicon",
+          "quote": "O’Sullivan wound up overseeing the creature design for Alien: Covenant just three months before filming",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Inverse (Eric Francisco, 2017)",
+          "url": "https://inverse.com/article/31921-alien-covenant-interview-conor-o-sullivan-xenomorph-latex-silicon",
+          "quote": "I was told by the studio that everything had been designed, and there was never going to be any men in suits.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hundred-designs",
+      "start_ms": 2459917,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, keep up.",
+        "cue_start_ms": 2459917,
+        "near": [
+          {
+            "text": "All right, I'm coming.",
+            "cue_start_ms": 2461085
+          }
+        ]
+      },
+      "text": "When O'Sullivan arrived there were 100-odd creature designs going back 10 years, and Scott still hadn't committed to one.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Graham Edwards (Cinefex 153 extract)",
+          "url": "https://graham-edwards.com/dark-materials-extract-from-alien-covenant-article-in-cinefex-153/",
+          "quote": "I finally saw 100-odd designs for the creature going back 10 years, and Ridley still hadn’t committed",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shaw-rapace",
+      "start_ms": 2515973,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "She was Chief Science Officer...",
+        "cue_start_ms": 2515973,
+        "near": [
+          {
+            "text": "Dr. Elizabeth Shaw.",
+            "cue_start_ms": 2512469
+          },
+          {
+            "text": "of the Prometheus.",
+            "cue_start_ms": 2518017
+          }
+        ]
+      },
+      "text": "Noomi Rapace shot a week's worth of new scenes as Shaw, but none of her new footage made the final film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Rapace would shoot a week's worth of scenes (though no new footage of hers appeared in the final film)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goblin-shark",
+      "start_ms": 2721887,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, I need your help!",
+        "cue_start_ms": 2721887,
+        "near": [
+          {
+            "text": "Faris! Get over here!",
+            "cue_start_ms": 2718967
+          },
+          {
+            "text": "Fucking help me!",
+            "cue_start_ms": 2734525
+          }
+        ]
+      },
+      "text": "The neomorph's design came partly from the goblin shark, whose jaw shoots out and dislocates. The shop built a head that could do the same.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "The goblin shark has a jaw that sort of comes out and dislocates, and so we built an animatronic puppet close-up head which could do that.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "back-burster",
+      "start_ms": 2745000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, I need your help!",
+        "cue_start_ms": 2721887,
+        "near": [
+          {
+            "text": "Faris! Get over here!",
+            "cue_start_ms": 2718967
+          },
+          {
+            "text": "Fucking help me!",
+            "cue_start_ms": 2734525
+          }
+        ]
+      },
+      "text": "For the back burster, actor Ben Rigby and a contortionist stunt double wore back prosthetics. Johansen had never seen so much blood on a set.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "We also had a contortionist stunt guy who was throwing himself around.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "We had prosthetics on Ben Rigby’s back and also the stunt double’s back",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "I’ve never been on a set with so much blood.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "practical-births",
+      "start_ms": 2890180,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let me the fuck out! Let me the fuck out!",
+        "cue_start_ms": 2890180,
+        "near": [
+          {
+            "text": "I can't do that. I have to keep the infection local.",
+            "cue_start_ms": 2872454
+          },
+          {
+            "text": "Faris!",
+            "cue_start_ms": 2896144
+          }
+        ]
+      },
+      "text": "The early creature births stayed practical because they worked so well in camera.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Cartoon Brew (Ian Failes, 2017)",
+          "url": "https://www.cartoonbrew.com/feature-film/alien-covenant-set-suit-performances-mo-cap-vfx-played-role-production-150881.html",
+          "quote": "for the earlier birth of the creatures we kept it practical because it just worked in camera so well",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mouth-burster",
+      "start_ms": 3034282,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fucker!",
+        "cue_start_ms": 3034282,
+        "near": [
+          {
+            "text": "No! Karine!",
+            "cue_start_ms": 2972679
+          },
+          {
+            "text": "- Oh, my God! - Karine! Hold on!",
+            "cue_start_ms": 3044459
+          }
+        ]
+      },
+      "text": "The creature team's very first shot was a mouth burster, on location at Milford Sound at night: freezing, insects everywhere, four people puppeteering.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "The mouth burster was the first shot/effect we had as the creature department.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "it was at night, freezing, lots of insects eating you alive",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "four of us puppeteering this slippery little Neomorph",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "four-stages",
+      "start_ms": 3266348,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Follow me.",
+        "cue_start_ms": 3266348,
+        "near": [
+          {
+            "text": "Get off!",
+            "cue_start_ms": 3237944
+          },
+          {
+            "text": "I'll get the captain.",
+            "cue_start_ms": 3271102
+          }
+        ]
+      },
+      "text": "The neomorph has four stages of life, from baby to adult. MPC had to blend each into the next to show how fast it grows.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Mike Seymour, 2017)",
+          "url": "https://www.fxguide.com/?p=190880",
+          "quote": "It has four stages of life; baby, toddler, teen and adult.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "fxguide (Mike Seymour, 2017)",
+          "url": "https://www.fxguide.com/?p=190880",
+          "quote": "We needed to be able to blend and transform each stage from one to another to show its fast growth",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "necropolis",
+      "start_ms": 3333957,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What is this?",
+        "cue_start_ms": 3333957,
+        "near": [
+          {
+            "text": "Through here.",
+            "cue_start_ms": 3317482
+          },
+          {
+            "text": "Let's go.",
+            "cue_start_ms": 3343591
+          }
+        ]
+      },
+      "text": "The square was filled with over a hundred mummified Engineers, each eight feet tall, Pompeii-style. The full digital city holds 250,000 of them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "We had in excess of a hundred mummified Engineers, which were Pompeii-esque, and they all had to be eight feet tall",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "fxguide (Mike Seymour, 2017)",
+          "url": "https://www.fxguide.com/?p=190880",
+          "quote": "the full CG city and mountain environment of the 250,000 dead engineers",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ten-years",
+      "start_ms": 3417290,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My name is David.",
+        "cue_start_ms": 3417290,
+        "near": [
+          {
+            "text": "Let's go, let's go.",
+            "cue_start_ms": 3366614
+          },
+          {
+            "text": "May I ask who's in charge here?",
+            "cue_start_ms": 3419250
+          }
+        ]
+      },
+      "text": "About ten years have passed since the events of Prometheus.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "fxguide (Mike Seymour, 2017)",
+          "url": "https://www.fxguide.com/?p=190880",
+          "quote": "Covenant picks up the story about ten years after Prometheus",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crossing",
+      "start_ms": 3438520,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ten years ago,",
+        "cue_start_ms": 3438520,
+        "near": [
+          {
+            "text": "I'll explain as best I can.",
+            "cue_start_ms": 3434682
+          },
+          {
+            "text": "Dr. Elizabeth Shaw and I arrived here...",
+            "cue_start_ms": 3440021
+          }
+        ]
+      },
+      "text": "A prologue short, The Crossing, directed by Ridley Scott, shows what happened to Shaw and David after Prometheus.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "The second prologue, called The Crossing and directed by Ridley Scott, reveals what happened to Elizabeth Shaw (Noomi Rapace) and the android David (Michael Fassbender) following the ending of Prometheus.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "monte-carlo",
+      "start_ms": 3760633,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Whistle, and I'll come.",
+        "cue_start_ms": 3760633,
+        "near": [
+          {
+            "text": "At the man who broke the bank in Monte Carlo",
+            "cue_start_ms": 3694442
+          },
+          {
+            "text": "You have a light step.",
+            "cue_start_ms": 3765930
+          }
+        ]
+      },
+      "text": "The song David was singing is the music-hall number The Man Who Broke the Bank at Monte Carlo, by Fred Gilbert.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "\"The Man Who Broke the Bank at Monte Carlo\" by Fred Gilbert",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fassbender-career",
+      "start_ms": 3792874,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hold it like so. Nice and easy.",
+        "cue_start_ms": 3792874,
+        "near": [
+          {
+            "text": "Nonsense. Sit down.",
+            "cue_start_ms": 3777358
+          },
+          {
+            "text": "Now compress your lips to create your embouchure...",
+            "cue_start_ms": 3796169
+          }
+        ]
+      },
+      "text": "Fassbender opposite himself. He's also Magneto in the X-Men films, and was Oscar-nominated for 12 Years a Slave and Steve Jobs.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Michael Fassbender",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391351248",
+          "quote": "He gained mainstream success for playing Erik Lehnsherr / Magneto in the X-Men film series",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Michael Fassbender",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391351248",
+          "quote": "His portrayals of Edwin Epps in the historical drama 12 Years a Slave (2013) and the title role in the biographical drama Steve Jobs (2015), respectively, earned him Academy Award nominations",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "china-cut",
+      "start_ms": 3940000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bravo!",
+        "cue_start_ms": 3927633,
+        "near": [
+          {
+            "text": "Now, raise your fingers as I put pressure on them.",
+            "cue_start_ms": 3892598
+          },
+          {
+            "text": "You have symphonies in you, brother.",
+            "cue_start_ms": 3929510
+          }
+        ]
+      },
+      "text": "In China, six minutes were cut, including most alien scenes and the kiss between Fassbender's two characters.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "was six minutes shorter than the version released elsewhere due to censorship with most of the scenes involving the aliens and a scene where the two characters played by Michael Fassbender kiss having been cut",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ozymandias",
+      "start_ms": 4069483,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"'My name is Ozymandias, King of Kings...\"",
+        "cue_start_ms": 4069483,
+        "near": [
+          {
+            "text": "Thank you, Danny.",
+            "cue_start_ms": 4054677
+          },
+          {
+            "text": "\"Look on my works, ye Mighty...\"",
+            "cue_start_ms": 4074864
+          }
+        ]
+      },
+      "text": "Ozymandias is a sonnet first published in January 1818. It came out of a friendly contest with fellow poet Horace Smith, about the pharaoh Ramesses II.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Ozymandias",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392828087",
+          "quote": "first published in the 11 January 1818 issue of The Examiner of London",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Ozymandias",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392828087",
+          "quote": "The poem was the result of a friendly competition between Shelley and fellow poet Horace Smith, using the subject of Egyptian pharaoh Ramesses II",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rapace-cut",
+      "start_ms": 4221844,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I was badly injured on our mission, you see.",
+        "cue_start_ms": 4221844,
+        "near": [
+          {
+            "text": "Among living things.",
+            "cue_start_ms": 4218173
+          },
+          {
+            "text": "She put me back together.",
+            "cue_start_ms": 4225556
+          }
+        ]
+      },
+      "text": "Creature designer Carlos Huante said in 2019 that he believed the studio decided to remove Shaw from the film.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Creature designer Carlos Huantes said in a 2019 interview that he believed it was the studio's decision to remove her from the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-xenos",
+      "start_ms": 4462626,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and gather my stray flock.",
+        "cue_start_ms": 4462626,
+        "near": [
+          {
+            "text": "No, I'll go. I need to think...",
+            "cue_start_ms": 4459081
+          },
+          {
+            "text": "Move.",
+            "cue_start_ms": 4516180
+          }
+        ]
+      },
+      "text": "Early on, Scott said there would be no xenomorphs here, so the film could focus on David. He changed his mind, mainly because of feedback to Prometheus.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Early on, Scott stated the film would feature no xenomorphs as he wanted to phase the xenomorph out to focus on David 8",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "He later made statements confirming the xenomorph's presence in the film, mainly due to feedback to Prometheus.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lab",
+      "start_ms": 4710540,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to particles when exposed to the air.",
+        "cue_start_ms": 4710540,
+        "near": [
+          {
+            "text": "The original liquid atomized...",
+            "cue_start_ms": 4708622
+          },
+          {
+            "text": "Ten years on, all that remains outside...",
+            "cue_start_ms": 4714294
+          }
+        ]
+      },
+      "text": "David's lab was filmed at the end of the shoot. As a reward, everyone in the creature department got to add an experiment of their own.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "It was shot at the end of the shoot",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "we wanted everyone in our department to try and do their own little piece that we could get in there",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flayed-david",
+      "start_ms": 4778275,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "by the lack of an essential ingredient.",
+        "cue_start_ms": 4778275,
+        "near": [
+          {
+            "text": "...my work has been frustrated...",
+            "cue_start_ms": 4776565
+          },
+          {
+            "text": "Are they alive?",
+            "cue_start_ms": 4797419
+          }
+        ]
+      },
+      "text": "Look for the flayed Engineer in the lab: it's posed like Michelangelo's David.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "This is the flayed engineer in a Michelangelo’s David pose.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "la-specola",
+      "start_ms": 4950196,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Commencing TC burn. Guidance to LVLH.",
+        "cue_start_ms": 4950196,
+        "near": [
+          {
+            "text": "Docking clamps released.",
+            "cue_start_ms": 4947902
+          },
+          {
+            "text": "Walter.",
+            "cue_start_ms": 4983229
+          }
+        ]
+      },
+      "text": "Scott gave the creature team anatomical wax models from La Specola, a natural history museum in Florence, as inspiration.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Scott provided anatomical studies and references from La Specola, a natural history museum in Florence, to O'Sullivan as inspiration.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "waxworks",
+      "start_ms": 5113526,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Masterful.",
+        "cue_start_ms": 5113526,
+        "near": [
+          {
+            "text": "Creation.",
+            "cue_start_ms": 5000872
+          }
+        ]
+      },
+      "text": "The new xenomorph followed flayed waxworks: exposed ribs, impossibly thin proportions, and about nine feet tall.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "Ridley was always referencing flayed waxworks as reference for the Xenomorph",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "impossibly thin proportions, but keeping the scale at around nine foot",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shelley",
+      "start_ms": 5196025,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Shelley.",
+        "cue_start_ms": 5196025,
+        "near": [
+          {
+            "text": "Byron.",
+            "cue_start_ms": 5192063
+          },
+          {
+            "text": "When one note is off...",
+            "cue_start_ms": 5198278
+          }
+        ]
+      },
+      "text": "Walter is right: Ozymandias is by Percy Bysshe Shelley, not Byron.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Ozymandias",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392828087",
+          "quote": "is a sonnet written by the English Romantic poet Percy Bysshe Shelley",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "egg",
+      "start_ms": 5330000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You're such a disappointment to me.",
+        "cue_start_ms": 5281319,
+        "near": [
+          {
+            "text": "No one will ever love you like I do.",
+            "cue_start_ms": 5247493
+          },
+          {
+            "text": "Captain Oram!",
+            "cue_start_ms": 5299170
+          }
+        ]
+      },
+      "text": "The egg is a classic Giger-style piece by Rob Trenton. The facehugger barely changed: no humanoid nails, slightly different fingers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "Rob Trenton also did a classic sort of Giger artwork of the split egg with the face hugger in it.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "The fingers are slightly different, there are no humanoid nails on it, but essentially they’re the same.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "botet",
+      "start_ms": 5434806,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Quite the little busybody.",
+        "cue_start_ms": 5434806,
+        "near": [
+          {
+            "text": "Remind me. What is that about...",
+            "cue_start_ms": 5437183
+          }
+        ]
+      },
+      "text": "Tall, thin actor Javier Botet, who has Marfan syndrome, recorded movement studies that shaped the creatures' motion.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Cartoon Brew (Ian Failes, 2017)",
+          "url": "https://www.cartoonbrew.com/feature-film/alien-covenant-set-suit-performances-mo-cap-vfx-played-role-production-150881.html",
+          "quote": "The actor suffers from Marfan syndrome and has exceptionally long fingers and a tall, thin build",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Cartoon Brew (Ian Failes, 2017)",
+          "url": "https://www.cartoonbrew.com/feature-film/alien-covenant-set-suit-performances-mo-cap-vfx-played-role-production-150881.html",
+          "quote": "We got him to do some performance videos which gave us some really great inspiration",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chestburster",
+      "start_ms": 5494031,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Is that how it's done?",
+        "cue_start_ms": 5494031,
+        "near": [
+          {
+            "text": "Alas, he's left this vale of tears.",
+            "cue_start_ms": 5477306
+          },
+          {
+            "text": "Get out!",
+            "cue_start_ms": 5498911
+          }
+        ]
+      },
+      "text": "The chestburster is a rod puppet about a foot and a half tall, cast in translucent silicone over polished aluminium bones. It took six people to work.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "At full extension, it stood maybe a foot and a half.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "The armature is made out of polished aluminium which was sanded and sculpted to look like bones.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "that took about six of us to operate",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crawford",
+      "start_ms": 5607853,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sending the beacon now.",
+        "cue_start_ms": 5607853,
+        "near": [
+          {
+            "text": "Send me your location.",
+            "cue_start_ms": 5604767
+          },
+          {
+            "text": "Tee, do you have a visual?",
+            "cue_start_ms": 5631836
+          }
+        ]
+      },
+      "text": "On set, the xenomorph was dancer Andrew Crawford in a suit, running with limited vision on carbon fiber blades. The whole crew held its breath.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "Andrew, who is a dancer actually, is about 6” 4’, slim build with a fantastic sense of movement.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "on these carbon fiber blades, running down an angle",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "The whole crew were holding their breath during the takes.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "xeno-motion",
+      "start_ms": 5668372,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hurry! I can't hold this for long.",
+        "cue_start_ms": 5668372,
+        "near": [
+          {
+            "text": "I'm comin' in hot!",
+            "cue_start_ms": 5648352
+          },
+          {
+            "text": "Open the door, Tee.",
+            "cue_start_ms": 5680217
+          }
+        ]
+      },
+      "text": "The animators gave the xenomorph a greyhound's sprint, a tiger's leap and an ape's canter, with a praying mantis's head flicks.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Mike Seymour, 2017)",
+          "url": "https://www.fxguide.com/?p=190880",
+          "quote": "switching between greyhound when at full speed, tiger when leaping and running, and ape when cantering",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "fxguide (Mike Seymour, 2017)",
+          "url": "https://www.fxguide.com/?p=190880",
+          "quote": "“Praying mantis” with its clicking fast motion",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tiger",
+      "start_ms": 5834455,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hold tight!",
+        "cue_start_ms": 5834455,
+        "near": [
+          {
+            "text": "Shit!",
+            "cue_start_ms": 5810681
+          },
+          {
+            "text": "Compensating!",
+            "cue_start_ms": 5835748
+          }
+        ]
+      },
+      "text": "One key reference for the attacks: a video of a real tiger leaping at tourists on an elephant.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Mike Seymour, 2017)",
+          "url": "https://www.fxguide.com/?p=190880",
+          "quote": "One particularly interesting reference was video of an actual tiger jumping at tourist on an elephant.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cg-final",
+      "start_ms": 5942563,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Door!",
+        "cue_start_ms": 5942563,
+        "near": [
+          {
+            "text": "Get her inside. We're getting out of here.",
+            "cue_start_ms": 5921709
+          },
+          {
+            "text": "Well done, Tee.",
+            "cue_start_ms": 5944565
+          }
+        ]
+      },
+      "text": "Despite all the suits and puppets, both creatures are finally CG, made by MPC, using the practical builds as reference.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Cartoon Brew (Ian Failes, 2017)",
+          "url": "https://www.cartoonbrew.com/feature-film/alien-covenant-set-suit-performances-mo-cap-vfx-played-role-production-150881.html",
+          "quote": "Both species were ultimately realized in cg by visual effects shop MPC for the film",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mpc",
+      "start_ms": 5964376,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I gave him a pretty heavy sedative.",
+        "cue_start_ms": 5964376,
+        "near": [
+          {
+            "text": "Walk in the park.",
+            "cue_start_ms": 5946650
+          },
+          {
+            "text": "Ugh! Jesus. Poor Lope.",
+            "cue_start_ms": 5967588
+          }
+        ]
+      },
+      "text": "MPC was the biggest effects house on the film, working on about 700 shots, 650 of them in the final cut.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Mike Seymour, 2017)",
+          "url": "https://www.fxguide.com/?p=190880",
+          "quote": "MPC was the largest vendor on the film,  working on around 700 shots – of which 650 made the final edit.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shower",
+      "start_ms": 6140000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain Daniels, please report to the Med Bay.",
+        "cue_start_ms": 6126163,
+        "near": [
+          {
+            "text": "Attention.",
+            "cue_start_ms": 6124578
+          },
+          {
+            "text": "Attention.",
+            "cue_start_ms": 6133712
+          }
+        ]
+      },
+      "text": "In the shower scene coming up, the tail you see is the real, practical tail.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Cartoon Brew (Ian Failes, 2017)",
+          "url": "https://www.cartoonbrew.com/feature-film/alien-covenant-set-suit-performances-mo-cap-vfx-played-role-production-150881.html",
+          "quote": "There’s a tail that you see in the shower scene that is the practical tail",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-cut",
+      "start_ms": 6524311,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I got you, you son of a bitch!",
+        "cue_start_ms": 6524311,
+        "near": [
+          {
+            "text": "Fuck!",
+            "cue_start_ms": 6498410
+          }
+        ]
+      },
+      "text": "Scott's first cut ran two hours 23 minutes. Test screenings helped him get it to two hours 3.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Scott said the first cut of the film was two hours and 23 minutes long, which was eventually edited down to 2 hours and 3 minutes",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Scott used test screenings to decide what to cut.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goldsmith",
+      "start_ms": 6594839,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Daniels! Heads up!",
+        "cue_start_ms": 6594839,
+        "near": [
+          {
+            "text": "Here it comes!",
+            "cue_start_ms": 6568480
+          },
+          {
+            "text": "Daniels!",
+            "cue_start_ms": 6617195
+          }
+        ]
+      },
+      "text": "Jed Kurzel's score weaves in Jerry Goldsmith's themes from the original Alien. He replaced Harry Gregson-Williams.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Themes from Jerry Goldsmith's original score for Alien were incorporated",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Initially, Harry Gregson-Williams was selected as the film's composer.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "foster",
+      "start_ms": 6696066,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "When you wake up, we'll be at Origae-6.",
+        "cue_start_ms": 6696066,
+        "near": [
+          {
+            "text": "You're next, Captain.",
+            "cue_start_ms": 6675879
+          },
+          {
+            "text": "What do you think it's gonna be like?",
+            "cue_start_ms": 6701946
+          }
+        ]
+      },
+      "text": "The novelization is by Alan Dean Foster, who also wrote the novel of the original Alien.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "accompanied by the release of a novelization by Alan Dean Foster, who also authored the novelization of the original Alien film",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wagner-again",
+      "start_ms": 6807844,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yes, David. As you wish.",
+        "cue_start_ms": 6807844,
+        "near": [
+          {
+            "text": "The Entry of the Gods into Valhalla.",
+            "cue_start_ms": 6803715
+          },
+          {
+            "text": "This is colony ship Covenant,",
+            "cue_start_ms": 6898518
+          }
+        ]
+      },
+      "text": "The film ends where David began, with Wagner's Entry of the Gods into Valhalla.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "\"Das Rheingold, Scene 4: Entrance of the Gods into Valhalla\" composed by Richard Wagner",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "premiere",
+      "start_ms": 6898518,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is colony ship Covenant,",
+        "cue_start_ms": 6898518,
+        "near": [
+          {
+            "text": "Yes, David. As you wish.",
+            "cue_start_ms": 6807844
+          },
+          {
+            "text": "reporting.",
+            "cue_start_ms": 6900103
+          }
+        ]
+      },
+      "text": "Its world premiere was in London's Leicester Square, at the Odeon, on May 4, 2017.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Alien: Covenant premiered on May 4, 2017, at the Odeon Leicester Square in London.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "box-office",
+      "start_ms": 6935000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is colony ship Covenant,",
+        "cue_start_ms": 6898518,
+        "near": [
+          {
+            "text": "Yes, David. As you wish.",
+            "cue_start_ms": 6807844
+          },
+          {
+            "text": "reporting.",
+            "cue_start_ms": 6900103
+          }
+        ]
+      },
+      "text": "It earned $242.4 million worldwide, a disappointment next to Prometheus's $403.4 million.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Alien: Covenant grossed a worldwide total of $242.4 million",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "it was still considered a disappointment at the box office compared to Prometheus which had grossed a worldwide total of $403.4 million",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "reviews",
+      "start_ms": 6965000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is colony ship Covenant,",
+        "cue_start_ms": 6898518,
+        "near": [
+          {
+            "text": "Yes, David. As you wish.",
+            "cue_start_ms": 6807844
+          },
+          {
+            "text": "reporting.",
+            "cue_start_ms": 6900103
+          }
+        ]
+      },
+      "text": "It holds 65% on Rotten Tomatoes, and audiences gave it a B CinemaScore, the same as Prometheus.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "The film has a 65% approval from 408 reviews",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Audiences polled by CinemaScore gave the film an average grade of \"B\" on an A+ to F scale, the same score earned by its predecessor.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "deleted",
+      "start_ms": 6995000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is colony ship Covenant,",
+        "cue_start_ms": 6898518,
+        "near": [
+          {
+            "text": "Yes, David. As you wish.",
+            "cue_start_ms": 6807844
+          },
+          {
+            "text": "reporting.",
+            "cue_start_ms": 6900103
+          }
+        ]
+      },
+      "text": "The home release added a director's commentary and 22 minutes of deleted scenes from the first cut.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "The home release includes an audio commentary by the director and 22 minutes of deleted scenes and unused footage from the first cut of the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "in-utero",
+      "start_ms": 7025000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is colony ship Covenant,",
+        "cue_start_ms": 6898518,
+        "near": [
+          {
+            "text": "Yes, David. As you wish.",
+            "cue_start_ms": 6807844
+          },
+          {
+            "text": "reporting.",
+            "cue_start_ms": 6900103
+          }
+        ]
+      },
+      "text": "A VR teaser, Alien: Covenant In Utero, let viewers experience being a neomorph.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "The trailer is a first-person experience in which the viewer plays the role of a neomorph.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nature-boy",
+      "start_ms": 7055000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is colony ship Covenant,",
+        "cue_start_ms": 6898518,
+        "near": [
+          {
+            "text": "Yes, David. As you wish.",
+            "cue_start_ms": 6807844
+          },
+          {
+            "text": "reporting.",
+            "cue_start_ms": 6900103
+          }
+        ]
+      },
+      "text": "The first trailer used Aurora's version of Nature Boy.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "A version of \"Nature Boy\" sung by Norwegian singer and songwriter Aurora was used in the first trailer",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scott-third",
+      "start_ms": 7085000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is colony ship Covenant,",
+        "cue_start_ms": 6898518,
+        "near": [
+          {
+            "text": "Yes, David. As you wish.",
+            "cue_start_ms": 6807844
+          },
+          {
+            "text": "reporting.",
+            "cue_start_ms": 6900103
+          }
+        ]
+      },
+      "text": "This is the third Alien film Ridley Scott has directed, after Alien and Prometheus.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "It is the third Alien film to be directed by Ridley Scott.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

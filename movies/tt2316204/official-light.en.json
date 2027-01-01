@@ -1,0 +1,222 @@
+{
+  "format": "factrack/0.2",
+  "title": "Alien: Covenant",
+  "ids": {
+    "imdb": "tt2316204"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7320000,
+    "release": "Alien.Covenant.2017.BDREMUX.2160p.4K.UltraHD.HDR"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "statue",
+      "start_ms": 80874,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How do you feel?",
+        "cue_start_ms": 80874,
+        "near": [
+          {
+            "text": "Alive.",
+            "cue_start_ms": 83084
+          }
+        ]
+      },
+      "text": "The android is about to name himself after the statue in this room: Michelangelo's David, carved in marble from 1501 to 1504.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • David (Michelangelo)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391902826",
+          "quote": "David is  a masterpiece of Italian Renaissance sculpture in marble created from 1501 to 1504 by Michelangelo.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "paradise-lost",
+      "start_ms": 1505130,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "projections for Origae-6.",
+        "cue_start_ms": 1505130,
+        "near": [
+          {
+            "text": "It's beyond your most optimistic",
+            "cue_start_ms": 1503670
+          },
+          {
+            "text": "How did we miss this? We scanned the entire sector.",
+            "cue_start_ms": 1507007
+          }
+        ]
+      },
+      "text": "Scott first announced the film as Alien: Paradise Lost. It became Alien: Covenant in November 2015.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "On September 24, 2015, Scott disclosed the film's title as Alien: Paradise Lost. In November 2015, he revealed the new title was Alien: Covenant",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mouth-burster",
+      "start_ms": 3034282,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fucker!",
+        "cue_start_ms": 3034282,
+        "near": [
+          {
+            "text": "No! Karine!",
+            "cue_start_ms": 2972679
+          },
+          {
+            "text": "- Oh, my God! - Karine! Hold on!",
+            "cue_start_ms": 3044459
+          }
+        ]
+      },
+      "text": "The creature team's very first shot was a mouth burster, on location at Milford Sound at night: freezing, insects everywhere, four people puppeteering.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "The mouth burster was the first shot/effect we had as the creature department.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "it was at night, freezing, lots of insects eating you alive",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "vfxblog (Adam Johansen, 2017)",
+          "url": "https://vfxblog.com/2017/06/09/practical-creature-effects-alien-covenant",
+          "quote": "four of us puppeteering this slippery little Neomorph",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ozymandias",
+      "start_ms": 4069483,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"'My name is Ozymandias, King of Kings...\"",
+        "cue_start_ms": 4069483,
+        "near": [
+          {
+            "text": "Thank you, Danny.",
+            "cue_start_ms": 4054677
+          },
+          {
+            "text": "\"Look on my works, ye Mighty...\"",
+            "cue_start_ms": 4074864
+          }
+        ]
+      },
+      "text": "Ozymandias is a sonnet first published in January 1818. It came out of a friendly contest with fellow poet Horace Smith, about the pharaoh Ramesses II.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Ozymandias",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392828087",
+          "quote": "first published in the 11 January 1818 issue of The Examiner of London",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Ozymandias",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392828087",
+          "quote": "The poem was the result of a friendly competition between Shelley and fellow poet Horace Smith, using the subject of Egyptian pharaoh Ramesses II",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shelley",
+      "start_ms": 5196025,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Shelley.",
+        "cue_start_ms": 5196025,
+        "near": [
+          {
+            "text": "Byron.",
+            "cue_start_ms": 5192063
+          },
+          {
+            "text": "When one note is off...",
+            "cue_start_ms": 5198278
+          }
+        ]
+      },
+      "text": "Walter is right: Ozymandias is by Percy Bysshe Shelley, not Byron.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Ozymandias",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392828087",
+          "quote": "is a sonnet written by the English Romantic poet Percy Bysshe Shelley",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-cut",
+      "start_ms": 6524311,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I got you, you son of a bitch!",
+        "cue_start_ms": 6524311,
+        "near": [
+          {
+            "text": "Fuck!",
+            "cue_start_ms": 6498410
+          }
+        ]
+      },
+      "text": "Scott's first cut ran two hours 23 minutes. Test screenings helped him get it to two hours 3.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Scott said the first cut of the film was two hours and 23 minutes long, which was eventually edited down to 2 hours and 3 minutes",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Alien: Covenant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390549435",
+          "quote": "Scott used test screenings to decide what to cut.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

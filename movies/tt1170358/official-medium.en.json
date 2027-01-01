@@ -1,0 +1,952 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Hobbit: The Desolation of Smaug",
+  "ids": {
+    "imdb": "tt1170358"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 11160000,
+    "release": "The.Hobbit.The.Desolation.of.Smaug.2013.EXTENDED.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT",
+    "edition": "Extended Edition"
+  },
+  "editions": [
+    {
+      "edition": "Theatrical Cut",
+      "runtime_ms": 9645822,
+      "map": [
+        [
+          0,
+          207080,
+          335
+        ],
+        [
+          286789,
+          296920,
+          -81372
+        ],
+        [
+          330916,
+          712001,
+          -108941
+        ],
+        [
+          1257675,
+          1329284,
+          -368951
+        ],
+        [
+          1329284,
+          1395267,
+          -362444
+        ],
+        [
+          1571405,
+          1760298,
+          -505921
+        ],
+        [
+          1768143,
+          1852349,
+          -513554
+        ],
+        [
+          2200826,
+          2209247,
+          -836210
+        ],
+        [
+          2244953,
+          5211246,
+          -820193
+        ],
+        [
+          5294333,
+          5310470,
+          -898397
+        ],
+        [
+          5431511,
+          5901811,
+          -1007088
+        ],
+        [
+          5903942,
+          5948190,
+          -1010717
+        ],
+        [
+          5999370,
+          6154647,
+          -1042499
+        ],
+        [
+          6200822,
+          6442726,
+          -1086543
+        ],
+        [
+          6509630,
+          6522556,
+          -1148605
+        ],
+        [
+          6599178,
+          6715457,
+          -1185934
+        ],
+        [
+          7185389,
+          7743067,
+          -1514303
+        ],
+        [
+          8001329,
+          11160000,
+          -1514178
+        ]
+      ]
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "carrot-cameo",
+      "start_ms": 111612,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm dying of thirst over here. Come on! Come on!",
+        "cue_start_ms": 111612,
+        "near": [
+          {
+            "text": "- Here you are. Thank you kindly.",
+            "cue_start_ms": 116116
+          }
+        ]
+      },
+      "text": "The man munching a carrot in the rainy Bree street that opens the film is Peter Jackson, back in his old cameo role.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "Peter Jackson makes a cameo appearance in the film, reprising his role as the man eating a carrot in Bree",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-trees",
+      "start_ms": 725000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You'll be safe here tonight.",
+        "cue_start_ms": 710001,
+        "near": [
+          {
+            "text": "All right, now get some sleep. All of you.",
+            "cue_start_ms": 706873
+          },
+          {
+            "text": "I hope.",
+            "cue_start_ms": 716466
+          }
+        ]
+      },
+      "text": "Weta first hid Beorn's change from bear to man behind trees. Jackson had the trees stripped out to see it clearly, and they never went back in.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "So we initially staged it as a series of glimpses between the trees.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "Peter told us to strip all the trees back to see it clearly.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "But the creature department did such a fantastic job, we didn’t add the trees.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ten-feet",
+      "start_ms": 1205204,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And do you call six a \"troop\"?",
+        "cue_start_ms": 1205204,
+        "near": [
+          {
+            "text": "Oh, and here are some more of our, uh, happy troop.",
+            "cue_start_ms": 1202076
+          },
+          {
+            "text": "What are you, a traveling circus?",
+            "cue_start_ms": 1208499
+          }
+        ]
+      },
+      "text": "As a man Beorn is about 10 feet tall. The dwarves sat in giant chairs on an oversized set while Persbrandt was filmed next door with a scaled-down camera.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "When he’s a man, he’s 10-feet-tall.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "We had the actors playing the dwarves on an overscale set with giant chairs, so they looked small around the table",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "we filmed Mikael [Persbrandt] with a scaled-down camera, so all his moves are smaller",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shoot-dates",
+      "start_ms": 1573405,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Elven Gate.",
+        "cue_start_ms": 1573405,
+        "near": [
+          {
+            "text": "Your hunters are not far behind.",
+            "cue_start_ms": 1540080
+          },
+          {
+            "text": "Here lies our path...",
+            "cue_start_ms": 1576825
+          }
+        ]
+      },
+      "text": "Most of this film was shot by July 2012. The cast came back in May 2013 for 10 more weeks of filming for this and the final film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "Most of the filming was finished during 2012, ending in July 2012.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "During May 2013, additional shooting for the film and The Hobbit: The Battle of the Five Armies began in New Zealand, lasting 10 weeks.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "48fps",
+      "start_ms": 1958790,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Something is not right.",
+        "cue_start_ms": 1958790,
+        "near": [
+          {
+            "text": "...fine.",
+            "cue_start_ms": 1926466
+          },
+          {
+            "text": "This is not right at all.",
+            "cue_start_ms": 1961585
+          }
+        ]
+      },
+      "text": "The film was shot in stereo at 48 frames per second on Red Epic cameras, and has about 2,000 visual effects shots.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "Filmed in stereo at 48 fps on Red Epic cameras, the two-hour-and-41-minute film had approximately 2,000 visual effects shots",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vere-jones",
+      "start_ms": 2500248,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The meat's alive and kicking!",
+        "cue_start_ms": 2500248,
+        "near": [
+          {
+            "text": "Stick it again. Finish it off.",
+            "cue_start_ms": 2497078
+          },
+          {
+            "text": "Kill him.",
+            "cue_start_ms": 2502166
+          }
+        ]
+      },
+      "text": "This was Peter Vere-Jones's last performance. He died in January 2021.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "This was the final performance of Vere-Jones before his death in January 2021.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gimli",
+      "start_ms": 2821360,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's my wee lad, Gimli.",
+        "cue_start_ms": 2821360,
+        "near": [
+          {
+            "text": "A Goblin-mutant?",
+            "cue_start_ms": 2819984
+          },
+          {
+            "text": "Where did you get this?",
+            "cue_start_ms": 2855186
+          }
+        ]
+      },
+      "text": "The 'goblin mutant' in Glóin's locket is his son Gimli, who grows up to go with Frodo on the quest to destroy the One Ring.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "Peter Hambleton as Glóin: Óin's brother and father of Gimli, the noble Dwarf who accompanies Frodo on his quest to destroy the One Ring.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lilly-fan",
+      "start_ms": 3452282,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...and the white light of forever fill the air.",
+        "cue_start_ms": 3452282,
+        "near": [
+          {
+            "text": "I have seen the world fall away...",
+            "cue_start_ms": 3448028
+          },
+          {
+            "text": "I saw a fire moon once.",
+            "cue_start_ms": 3458455
+          }
+        ]
+      },
+      "text": "Lilly had loved Tolkien since she was 13. The woodland elves were her favourite characters in the book.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Tauriel",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392866384",
+          "quote": "Lilly had been a fan of Tolkien's books since she was 13.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "UPI",
+          "url": "https://www.upi.com/Entertainment_News/Movies/2013/12/31/Lilly-explains-why-Smaug-needed-a-new-female-elf-character/28451388525311/",
+          "quote": "The sylvan elves were my favorite characters in the book and it would be a dream come true to play one.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gopro",
+      "start_ms": 3772143,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Watch out! There's Orcs!",
+        "cue_start_ms": 3772143,
+        "near": [
+          {
+            "text": "Get under the bridge!",
+            "cue_start_ms": 3793790
+          }
+        ]
+      },
+      "text": "Some of the barrel ride was filmed on GoPro cameras. Weta cleaned the footage up, added a CG dwarf in one shot and converted it to stereo.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Pocket-lint",
+          "url": "https://www.pocket-lint.com/tv/news/126079-the-new-hobbit-movie-saw-weta-digital-make-smaug-larger-than-a-747-in-one-scene-yet-use-gopros-in-another",
+          "quote": "Jackson even used GoPro action cameras to shoot part of the barrel river escape.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Pocket-lint",
+          "url": "https://www.pocket-lint.com/tv/news/126079-the-new-hobbit-movie-saw-weta-digital-make-smaug-larger-than-a-747-in-one-scene-yet-use-gopros-in-another",
+          "quote": "There was some GoPro footage. We cleaned it up in Paint, in one case added a CG dwarf and post converted the shots to stereo.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-look",
+      "start_ms": 4231310,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is not a nice place to meet.",
+        "cue_start_ms": 4231310,
+        "near": [
+          {
+            "text": "I would not have called you here without good reason.",
+            "cue_start_ms": 4223803
+          }
+        ]
+      },
+      "text": "This tombs scene was among the first footage fans saw. Jackson revealed it at a live event in March 2013, using a code from the first film's DVD.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "Peter Jackson provided the first details about the second film in the series at a live event held on 24 March 2013.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "The access code was attached to the DVD editions of The Hobbit: An Unexpected Journey.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "he revealed a scene from the film in which Gandalf and Radagast the Brown search for the Necromancer fortress",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "narzug",
+      "start_ms": 4598511,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Answer the question, filth.",
+        "cue_start_ms": 4598511,
+        "near": [
+          {
+            "text": "...choking on it soon.",
+            "cue_start_ms": 4596675
+          },
+          {
+            "text": "I would not antagonize her.",
+            "cue_start_ms": 4605726
+          }
+        ]
+      },
+      "text": "The captured Orc being questioned is Narzug, played by Ben Mitchell.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "Ben Mitchell as Narzug: An orc who gets interrogated by Thranduil after the ambush at the River Gate.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stilts",
+      "start_ms": 4980893,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Papers, please!",
+        "cue_start_ms": 4980893,
+        "near": [
+          {
+            "text": "Goods inspection!",
+            "cue_start_ms": 4978807
+          },
+          {
+            "text": "Oh, it's you, Bard.",
+            "cue_start_ms": 4983520
+          }
+        ]
+      },
+      "text": "Tolkien based Lake-town on real Neolithic pile dwellings found near the Alps in the 19th century.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Esgaroth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1339123042",
+          "quote": "Tolkien modelled the town closely on the real Neolithic pile dwellings that were discovered near the Alps in the 19th century.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nesbitt-girls",
+      "start_ms": 5481351,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Here, Sigrid.",
+        "cue_start_ms": 5481351,
+        "near": [
+          {
+            "text": "Father! There you are! I was worried.",
+            "cue_start_ms": 5478014
+          },
+          {
+            "text": "Bain, get them in.",
+            "cue_start_ms": 5483311
+          }
+        ]
+      },
+      "text": "Bard's daughters Sigrid and Tilda are played by Peggy and Mary Nesbitt, real-life daughters of Bofur actor James Nesbitt.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "James Nesbitt's daughters Peggy and Mary portray Sigrid and Tilda, the daughters of Bard",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "James Nesbitt as Bofur: Bombur's brother and Bifur's cousin.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kleinig",
+      "start_ms": 5789158,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...you cannot hunt 30 Orcs...",
+        "cue_start_ms": 5789158,
+        "near": [
+          {
+            "text": "Tauriel...",
+            "cue_start_ms": 5787365
+          },
+          {
+            "text": "...on your own.",
+            "cue_start_ms": 5791452
+          }
+        ]
+      },
+      "text": "Some of Tauriel's stunt work was done by Australian stuntwoman Ingrid Kleinig.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Tauriel",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392866384",
+          "quote": "with some of the stunt work performed by Australian stuntwoman Ingrid Kleinig",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "old-town",
+      "start_ms": 6090918,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I remember this town in the great days of old.",
+        "cue_start_ms": 6090918,
+        "near": [
+          {
+            "text": "We have come to reclaim our homeland.",
+            "cue_start_ms": 6083035
+          },
+          {
+            "text": "Fleets of boats lay at harbor...",
+            "cue_start_ms": 6095214
+          }
+        ]
+      },
+      "text": "Tolkien hinted at this lost glory too: an older, larger Lake-town once stood on piles whose stumps still show in droughts.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Esgaroth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1339123042",
+          "quote": "It had been preceded by a larger town, also built over the lake on piles that could still be seen during droughts",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crowd-library",
+      "start_ms": 6451236,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Masterfully handled, sire.",
+        "cue_start_ms": 6451236,
+        "near": [
+          {
+            "text": "Get out of there. Go on.",
+            "cue_start_ms": 6447650
+          },
+          {
+            "text": "Your popularity has never been so high.",
+            "cue_start_ms": 6453238
+          }
+        ]
+      },
+      "text": "Many townsfolk are digital extras built from motion capture of everyday actions. In busy shots animators placed as many as 50 or 60 by hand.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "the crew motion-captured actors doing everyday actions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "But in others, they might place as many as 50 or 60 characters by hand.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "antony-sher",
+      "start_ms": 6971548,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Son of Thror?",
+        "cue_start_ms": 6971548,
+        "near": [
+          {
+            "text": "Thrain?",
+            "cue_start_ms": 6968462
+          },
+          {
+            "text": "My old friend.",
+            "cue_start_ms": 6976511
+          }
+        ]
+      },
+      "text": "Thorin's lost father Thráin is played by Antony Sher.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "Antony Sher as Thrain: Thorin's father who is held captive in Sauron's stronghold of Dol Guldur.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "only-glimpses",
+      "start_ms": 7741067,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...don't waken it.",
+        "cue_start_ms": 7741067,
+        "near": [
+          {
+            "text": "...down there...",
+            "cue_start_ms": 7736979
+          },
+          {
+            "text": "He is waiting for them.",
+            "cue_start_ms": 7762505
+          }
+        ]
+      },
+      "text": "So far we've only had glimpses: the first film showed just Smaug's legs, wings, tail and finally his eye.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392224378",
+          "quote": "In the first film, The Hobbit: An Unexpected Journey, the audience sees only his legs, wings, and tail, and his eye",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-legs",
+      "start_ms": 8281690,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Step into the light.",
+        "cue_start_ms": 8281690,
+        "near": [
+          {
+            "text": "...don't be shy.",
+            "cue_start_ms": 8279313
+          }
+        ]
+      },
+      "text": "Smaug started with four legs. He was redesigned with two, and his wings got a thumb and fingers so he can use them like hands.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation World Network (Bill Desowitz)",
+          "url": "https://www.awn.com/vfxworld/weta-breathes-fire-menacing-dragon-hobbit",
+          "quote": "Smaug necessitated a quick redesign from four legs to two allowing him to gesture with his wings as forearms.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "we put a thumb and forefingers on his wing that he can use like a hand",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hand-drawn",
+      "start_ms": 8594753,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No blade can pierce me.",
+        "cue_start_ms": 8594753,
+        "near": [
+          {
+            "text": "My armor is iron.",
+            "cue_start_ms": 8582282
+          },
+          {
+            "text": "All right.",
+            "cue_start_ms": 8600342
+          }
+        ]
+      },
+      "text": "Five texture artists spent a good year on Smaug's skin, drawing scales by hand for months.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "We had a team of five texture artists led by [Senior Texture Artist] Myriam Catrin working on Smaug for a good year",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "Myriam and the team were hand-drawing scales for months and months.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "belly-glow",
+      "start_ms": 8930088,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...how do you choose to die?",
+        "cue_start_ms": 8930088,
+        "near": [
+          {
+            "text": "...thief...",
+            "cue_start_ms": 8928336
+          }
+        ]
+      },
+      "text": "Watch his chest light up before he breathes fire. A glowing sphere inside his belly shines out through bone, muscle and scales.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "When the dragon is angry, he glows from within thanks to a sphere inside his belly.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "it glows through the bones, muscles, subsurface, and scales",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "24-hours",
+      "start_ms": 9392174,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We've given him the slip.",
+        "cue_start_ms": 9392174,
+        "near": [
+          {
+            "text": "Shh, shh, shh!",
+            "cue_start_ms": 9383165
+          }
+        ]
+      },
+      "text": "Rendering here was brutal: about 12 hours for a dragon frame plus 12 for the cavern, at 48 frames a second, in stereo.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "A dragon frame probably took on the order of 12 hours each. The environment, another 12 hours. So, it was close to 24 hours per frame, 48 frames per second. Stereo.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gold-river",
+      "start_ms": 10120000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Where's the sulfur?",
+        "cue_start_ms": 10041198,
+        "near": [
+          {
+            "text": "We don't have a jiffy.",
+            "cue_start_ms": 10027768
+          },
+          {
+            "text": "You sure you know what...",
+            "cue_start_ms": 10042699
+          }
+        ]
+      },
+      "text": "The river of molten gold is Weta's water solver, given the thick, viscous properties of gold.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2014/Volume-37-Issue-1-Jan-Feb-2014-/The-Hobbit-Habit.aspx",
+          "quote": "It was a water simulation but with different properties that represent the viscous quality of gold.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "katie-pick",
+      "start_ms": 10580000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What have we done?",
+        "cue_start_ms": 10557505,
+        "near": [
+          {
+            "text": "...death.",
+            "cue_start_ms": 10547454
+          }
+        ]
+      },
+      "text": "'I See Fire' exists because Jackson's daughter Katie suggested Ed Sheeran for the end-credits song.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • I See Fire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390779231",
+          "quote": "The Hobbit director, Peter Jackson, asked Sheeran to write a song for the movie after Jackson's daughter, Katie, suggested Sheeran.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "extended-25",
+      "start_ms": 11060000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What have we done?",
+        "cue_start_ms": 10557505,
+        "near": [
+          {
+            "text": "...death.",
+            "cue_start_ms": 10547454
+          }
+        ]
+      },
+      "text": "The extended edition, released in 2014, adds 25 minutes of new material and original music.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "An extended edition of The Desolation of Smaug was released digitally on 21 October 2014",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Desolation of Smaug",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390210231",
+          "quote": "with 25 minutes of new material and original music",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

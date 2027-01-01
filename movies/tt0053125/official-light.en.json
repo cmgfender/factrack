@@ -1,0 +1,328 @@
+{
+  "format": "factrack/0.2",
+  "title": "North by Northwest",
+  "ids": {
+    "imdb": "tt0053125"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8167408,
+    "release": "North.by.Northwest.1959.1080p.BluRay.AAC.5.1.x265-RARBG.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "expedient-exaggeration",
+      "start_ms": 211294,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "There's only the expedient exaggeration. You ought to know that.",
+        "cue_start_ms": 211294,
+        "near": [
+          {
+            "text": "I made him feel like a good Samaritan. -He knew you were lying.",
+            "cue_start_ms": 203578
+          },
+          {
+            "text": "Ah, in the world of advertising, there's no such thing as a lie.",
+            "cue_start_ms": 207957
+          },
+          {
+            "text": "Say, do I look heavyish to you? -What?",
+            "cue_start_ms": 215423
+          },
+          {
+            "text": "I feel heavyish.",
+            "cue_start_ms": 218426
+          }
+        ]
+      },
+      "text": "Thornhill's phrase stuck. A history journal article on how the film fooled officials over Mount Rushmore takes its title from his 'expedient exaggerations.'",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "SDPB / South Dakota History: Alfred Hitchcock's \"Expedient Exaggerations\" and the Filming of North by Northwest at Mount Rushmore (Todd David Epp)",
+          "url": "https://www.sdpb.org/rural-life-and-history/2023-10-30/alfred-hitchcocks-expedient-exaggerations-and-the-filming-of-north-by-northwest-at-mount-rushmore",
+          "quote": "Plenty of \"expedient exaggerations\" surrounded the filming of scenes for Hitchcock's acclaimed thriller North by Northwest at Mount Rushmore in 1958.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "corn-return",
+      "start_ms": 1422754,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "And here's the sofa where they held me down.",
+        "cue_start_ms": 1422754,
+        "near": [
+          {
+            "text": "This is the room.",
+            "cue_start_ms": 1419084
+          },
+          {
+            "text": "I'll call madam. You do that.",
+            "cue_start_ms": 1420585
+          },
+          {
+            "text": "They spilled bourbon all over it. I'll show you the stains.",
+            "cue_start_ms": 1424965
+          },
+          {
+            "text": "Well, they must've cleaned them off.",
+            "cue_start_ms": 1430929
+          }
+        ]
+      },
+      "text": "A logic hole the film admits to: a real spy would never return to the house, and the gang had no reason to expect him back, yet they were clearly ready.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: North by Northwest",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387932246",
+          "quote": "If Thornhill was indeed a spy, he would have had no reason to return to the estate after his escape the previous night, nor would the criminals be expecting him to return as they obviously did.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jesslyn-fax",
+      "start_ms": 2709164,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "Seven parking tickets. -Oh.",
+        "cue_start_ms": 2709164,
+        "near": [
+          {
+            "text": "He went that way. I think he got off.",
+            "cue_start_ms": 2698612
+          },
+          {
+            "text": "All aboard!",
+            "cue_start_ms": 2701448
+          },
+          {
+            "text": "Thank you. -It's quite all right.",
+            "cue_start_ms": 2706829
+          }
+        ]
+      },
+      "text": "Some viewers think Hitchcock makes a second cameo on the train in drag, as a woman in a turquoise dress. That woman is actually Jesslyn Fax.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: North by Northwest",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387932246",
+          "quote": "There has been some speculation as to whether he made one of his rare second appearances, this time at around the 45-minute mark in drag as a woman in a turquoise dress on the train, but the woman was played by Jesslyn Fax",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wasco",
+      "start_ms": 3940311,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "You know, you better go before the police run out of redcaps.",
+        "cue_start_ms": 3940311,
+        "near": [
+          {
+            "text": "What's the matter? -Matter?",
+            "cue_start_ms": 3934847
+          },
+          {
+            "text": "Yes, you seem.... I don't know. You seem tense.",
+            "cue_start_ms": 3937850
+          },
+          {
+            "text": "We'll see each other again, won't we?",
+            "cue_start_ms": 3943356
+          },
+          {
+            "text": "Sometime, I'm sure.",
+            "cue_start_ms": 3946067
+          }
+        ]
+      },
+      "text": "The 'Indiana' bus stop was really near Wasco, California. Hitchcock put up copies of square Indiana highway signs to sell the illusion.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: North by Northwest",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387932246",
+          "quote": "The famous \"crop duster scene\", which the film sets in rural Indiana, was actually filmed near Wasco, California. Hitchcock added square signs to the location to replicate those found in Indiana.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "auction-room",
+      "start_ms": 5150728,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "How much may I say to start? What am I bid?",
+        "cue_start_ms": 5150728,
+        "near": [
+          {
+            "text": "This magnificent pair of Louis XVI fauteuils.",
+            "cue_start_ms": 5144097
+          },
+          {
+            "text": "Original gilt finish. Upholstered in pure silk damask.",
+            "cue_start_ms": 5146933
+          },
+          {
+            "text": "One hundred. - One hundred is bid. Thank you.",
+            "cue_start_ms": 5153857
+          },
+          {
+            "text": "One-fifty is bid here. Say the 200?",
+            "cue_start_ms": 5156901
+          }
+        ]
+      },
+      "text": "Hitchcock used this scene to teach AFI students in 1970: if your hero is trapped in an auction room, the only way out must come from the auction room itself.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Film (AFI): Hitchcock's Stifled Sneeze (AFI Conservatory master class, 1970)",
+          "url": "http://americanfilm.afi.com/issue/2012/7/conservatory",
+          "quote": "In NORTH BY NORTHWEST, Cary Grant is trapped in an auction room. He can't get out except one way, and that is bidding, crazy bidding, and he gets himself thrown out. But the essential point is that he is in an auction room and you must use the auction room.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "American Film (AFI): Hitchcock's Stifled Sneeze (AFI Conservatory master class, 1970)",
+          "url": "http://americanfilm.afi.com/issue/2012/7/conservatory",
+          "quote": "Alfred Hitchcock conducted a Master Class with AFI Conservatory Fellows on February 3, 1970.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rushmore-soundstage",
+      "start_ms": 6054840,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "I don't like the way Teddy Roosevelt is looking at me.",
+        "cue_start_ms": 6054840,
+        "near": [
+          {
+            "text": "And much more than her life is at stake.",
+            "cue_start_ms": 6032943
+          },
+          {
+            "text": "Suppose they don't come? -They'll come.",
+            "cue_start_ms": 6049960
+          },
+          {
+            "text": "Perhaps he's trying to give you one last word of caution, Mr. Kaplan.",
+            "cue_start_ms": 6058302
+          },
+          {
+            "text": "Speak soft, and carry a big stick.",
+            "cue_start_ms": 6062347
+          }
+        ]
+      },
+      "text": "Only the establishing shots and the car-park scenes were filmed at the real monument in South Dakota. The rest of the Rushmore sequence was shot on an MGM soundstage.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "BFI: Behind the scenes on Hitchcock's North by Northwest",
+          "url": "https://www.bfi.org.uk/features/alfred-hitchcock-north-by-northwest",
+          "quote": "Apart from the initial establishing shots and footage in the car park, which were shot on location at the historic monument in South Dakota, the rest of the Rushmore scene was filmed on an MGM soundstage.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flw-house",
+      "start_ms": 6918828,
+      "duration_ms": 10700,
+      "anchor": {
+        "text": "You don't want me to take you up there? -No, thanks. Never mind.",
+        "cue_start_ms": 6918828,
+        "near": [
+          {
+            "text": "Stop. -Oh, excuse me.",
+            "cue_start_ms": 6890466
+          },
+          {
+            "text": "Oh, thanks.",
+            "cue_start_ms": 6921998
+          }
+        ]
+      },
+      "text": "Vandamm's clifftop house never existed. Hitchcock asked for a Frank Lloyd Wright look; Robert Boyle designed it, with matte paintings outside and an MGM set inside.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: North by Northwest",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387932246",
+          "quote": "Hitchcock asked the set designers to make the house in the style of Frank Lloyd Wright—at the time the most popular architect in the United States—using the materials, form, and interiors associated with him. Set designer Robert F. Boyle planned the house",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: North by Northwest",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387932246",
+          "quote": "Exterior shots were done using matte paintings, while interior shots were filmed on a set in a soundstage at MGM in Culver City, California.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lincolns-nose",
+      "start_ms": 7814139,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "This is no good. We're on top of the monument.",
+        "cue_start_ms": 7814139,
+        "near": [
+          {
+            "text": "What do we do? - Climb down.",
+            "cue_start_ms": 7835327
+          },
+          {
+            "text": "We can't.",
+            "cue_start_ms": 7837287
+          },
+          {
+            "text": "Here they come. We have no choice.",
+            "cue_start_ms": 7838705
+          }
+        ]
+      },
+      "text": "Hitchcock wanted Grant to hide in Lincoln's nostril and have a sneezing fit. Officials ruled the actors could only slide down between the heads.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "American Film (AFI): Hitchcock's Stifled Sneeze (AFI Conservatory master class, 1970)",
+          "url": "http://americanfilm.afi.com/issue/2012/7/conservatory",
+          "quote": "We were told very definitely that you could only have the figures slide down between the heads. They said this is the shrine of democracy. What I wanted to do, and was prevented from doing, was to have Cary Grant slide down Lincoln's nose and hide in the nostril. Then I wanted Cary Grant to have a sneezing fit.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

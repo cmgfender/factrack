@@ -1,0 +1,901 @@
+{
+  "format": "factrack/0.2",
+  "title": "Apocalypse Now",
+  "ids": {
+    "imdb": "tt0078788"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10980000,
+    "edition": "final cut",
+    "release": "Apocalypse.Now.1979.Final.Cut.2160p.UHD.BluRay.X265.10bit.HDR.TrueHD.7.1.Atmos"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "the-end",
+      "start_ms": 20000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Saigon.",
+        "cue_start_ms": 260511,
+        "near": [
+          {
+            "text": "Shit.",
+            "cue_start_ms": 263681
+          }
+        ]
+      },
+      "text": "That's The Doors' \"The End\" over the opening.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "\"The End\" – performed by The Doors",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mirror",
+      "start_ms": 380000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain Willard, are you in there?",
+        "cue_start_ms": 473558,
+        "near": [
+          {
+            "text": "Brought it up to me like room service.",
+            "cue_start_ms": 470221
+          },
+          {
+            "text": "Yeah, I'm coming.",
+            "cue_start_ms": 476561
+          }
+        ]
+      },
+      "text": "Sheen really was drunk, on his 36th birthday. The mirror he punches was real glass, and he kept going with his hand bleeding.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "was filmed on Sheen's 36th birthday when he was heavily intoxicated. The mirror that he broke was not a prop and caused his hand to bleed profusely, but he insisted on continuing the scene, despite Coppola's concerns.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kurtz-bio",
+      "start_ms": 860000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I watched a snail",
+        "cue_start_ms": 776944,
+        "near": [
+          {
+            "text": "This has been verified as Colonel Kurtz's voice.",
+            "cue_start_ms": 774525
+          },
+          {
+            "text": "crawl along the edge",
+            "cue_start_ms": 781157
+          }
+        ]
+      },
+      "text": "Kurtz is a decorated Special Forces officer, 5th Special Forces Group, now running his own unit in Cambodia.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "a highly decorated United States Army Special Forces officer with the 5th Special Forces Group who goes rogue. He runs his own military unit based in Cambodia",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lucas-plan",
+      "start_ms": 1400000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Then there was Phillips, the Chief.",
+        "cue_start_ms": 1300425,
+        "near": [
+          {
+            "text": "really put the zap on his head.",
+            "cue_start_ms": 1295253
+          },
+          {
+            "text": "It might have been my mission, but it sure as shit was the Chief's boat.",
+            "cue_start_ms": 1302886
+          }
+        ]
+      },
+      "text": "Lucas's version would have been shot in Vietnam during the war itself: a $2 million budget, 16 mm cameras and real soldiers.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "on a $2 million budget, cinéma vérité style, using 16 mm cameras, and real soldiers, while the war was still going on",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kilgore-real",
+      "start_ms": 1818151,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm Bill Kilgore. I'm a goofy foot.",
+        "cue_start_ms": 1818151,
+        "near": [
+          {
+            "text": "- Thank you, sir. - You can cut out the \"sir\" crap, Lance.",
+            "cue_start_ms": 1815356
+          },
+          {
+            "text": "- This guy with you? - Yeah.",
+            "cue_start_ms": 1820236
+          }
+        ]
+      },
+      "text": "Kilgore is a composite of real officers, including David Hackworth and George Patton IV.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "His character is a composite of several real-life officers, including Colonels David Hackworth and John Stockton",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "and George Patton IV, also a West Point officer",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "valkyries",
+      "start_ms": 2243492,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Big Duke Six to Eagle Thrust, put on psy war op, make it loud.",
+        "cue_start_ms": 2243492,
+        "near": [
+          {
+            "text": "So we don't get our balls blown off.",
+            "cue_start_ms": 2229687
+          },
+          {
+            "text": "This is a Romeo Foxtrot. Shall we dance?",
+            "cue_start_ms": 2248623
+          }
+        ]
+      },
+      "text": "Empire magazine named this Ride of the Valkyries attack the most memorable film scene ever.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "The helicopter attack scene with the Ride of the Valkyries soundtrack was chosen as the most memorable film scene ever by Empire magazine.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "philippines",
+      "start_ms": 2600000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I want some 20 Mike-Mike Vulcan right along those tree lines.",
+        "cue_start_ms": 2495452,
+        "near": [
+          {
+            "text": "- I'm gonna check it out. - Well done, hawks. Well done.",
+            "cue_start_ms": 2492074
+          },
+          {
+            "text": "Ripple the shit out of them.",
+            "cue_start_ms": 2498831
+          }
+        ]
+      },
+      "text": "The US Army wouldn't help. Coppola chose the Philippines for access to American military gear and cheap labor.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "but the Army was not interested",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "He decided to make the film in the Philippines for its access to American military equipment and cheap labor.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "napalm",
+      "start_ms": 2961585,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I love the smell of napalm in the morning.",
+        "cue_start_ms": 2961585,
+        "near": [
+          {
+            "text": "Come on. Move it! Move it! Move it!",
+            "cue_start_ms": 2957789
+          },
+          {
+            "text": "You know, one time we had a hill bombed for 12 hours.",
+            "cue_start_ms": 2964755
+          }
+        ]
+      },
+      "text": "Milius says the napalm line just came to him. It's No. 12 on the AFI's 100 greatest movie quotes.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "He says the line \"I love the smell of napalm in the morning\" just came to him.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "was number 12 on the AFI's 100 Years ... 100 Movie Quotes list",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "redux",
+      "start_ms": 3537285,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's a tiger!",
+        "cue_start_ms": 3537285,
+        "near": [
+          {
+            "text": "Charlie?",
+            "cue_start_ms": 3524898
+          },
+          {
+            "text": "Tiger, man! It's a tiger!",
+            "cue_start_ms": 3542123
+          }
+        ]
+      },
+      "text": "Coppola's 2001 Redux put back 49 minutes cut from the original. The Final Cut you're watching is shorter than Redux, longer than the original.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "In 2001, Coppola released Apocalypse Now Redux in cinemas",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "This is an extended version that restores 49 minutes of scenes cut from the original film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wood",
+      "start_ms": 4034740,
+      "duration_ms": 9960,
+      "anchor": {
+        "text": "And the Playmate of the Year, Miss Carrie Foster! Yeah!",
+        "cue_start_ms": 4034740,
+        "near": [
+          {
+            "text": "Miss May, Miss Terry Teray! Yeah!",
+            "cue_start_ms": 4029902
+          },
+          {
+            "text": "What's the matter?",
+            "cue_start_ms": 4091922
+          }
+        ]
+      },
+      "text": "The Playmate of the Year is Cynthia Wood, who really was the 1974 Playmate of the Year.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "Wood was the 1974 Playmate of the Year",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "satisfaction",
+      "start_ms": 4463585,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- The Rolling Stones, Satisfaction. - All right!",
+        "cue_start_ms": 4463585,
+        "near": [
+          {
+            "text": "and dedicated by the fire team at An Khe to their groovy CO...",
+            "cue_start_ms": 4459164
+          },
+          {
+            "text": "Work out, Clean!",
+            "cue_start_ms": 4468173
+          }
+        ]
+      },
+      "text": "On the radio: The Rolling Stones' (I Can't Get No) Satisfaction.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "\"(I Can't Get No) Satisfaction\" – performed by The Rolling Stones",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "khe-sanh",
+      "start_ms": 4792706,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We're going upriver about 75 klicks above the Do Luong bridge.",
+        "cue_start_ms": 4792706,
+        "near": [
+          {
+            "text": "But one look at you, and I know it's gonna be hot, wherever it is.",
+            "cue_start_ms": 4778608
+          },
+          {
+            "text": "- That's Cambodia, Captain. - That's classified.",
+            "cue_start_ms": 4800881
+          }
+        ]
+      },
+      "text": "Milius drew on Michael Herr's article on Khe Sanh: drugs, rock 'n' roll, and soldiers calling airstrikes onto their own positions.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "He was influenced by an article by Michael Herr, \"The Battle for Khe Sanh\", which referred to drugs, rock 'n' roll, and people calling airstrikes down on themselves.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "over-budget",
+      "start_ms": 5267180,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Bring her up. - Is she breathing, Chef?",
+        "cue_start_ms": 5267180,
+        "near": [
+          {
+            "text": "All right, Chef, just wait a minute. Wait a minute, Chef.",
+            "cue_start_ms": 5265219
+          },
+          {
+            "text": "- She's hurt. She's bleeding. - Man.",
+            "cue_start_ms": 5268848
+          }
+        ]
+      },
+      "text": "After the typhoon, the film was six weeks behind and $2 million over. Coppola's loan made him personally liable if rentals fell short of $40 million.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "the film was six weeks behind schedule and $2 million over budget",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "if the film did not generate theatrical rentals of over $40 million, he would be liable for the overruns",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "four-months",
+      "start_ms": 5870000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "do you know who's in command here?",
+        "cue_start_ms": 5786615,
+        "near": [
+          {
+            "text": "Hey, soldier,",
+            "cue_start_ms": 5780734
+          },
+          {
+            "text": "Yeah.",
+            "cue_start_ms": 5791370
+          }
+        ]
+      },
+      "text": "Coppola gave Walter Murch four months to assemble the film's sound.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "Coppola told Walter Murch that he had four months to assemble the sound",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "plantation",
+      "start_ms": 6490902,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My name is Hubert de Marais.",
+        "cue_start_ms": 6490902,
+        "near": [
+          {
+            "text": "You are all welcome.",
+            "cue_start_ms": 6486356
+          },
+          {
+            "text": "This is my family's plantation.",
+            "cue_start_ms": 6494531
+          }
+        ]
+      },
+      "text": "This French plantation sequence was cut from the original release, restored in Redux, and trimmed again for the Final Cut.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "The longest section of added footage in the Redux version is the \"French Plantation\" sequence",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "parts of the plantation sequence",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "plantation-cost",
+      "start_ms": 6839501,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You don't understand our mentality, the French Officer mentality.",
+        "cue_start_ms": 6839501,
+        "near": [
+          {
+            "text": "- Sooner or later you're gonna... - No!",
+            "cue_start_ms": 6835622
+          },
+          {
+            "text": "At first, we lose in Second World War.",
+            "cue_start_ms": 6844130
+          }
+        ]
+      },
+      "text": "The sequence cost hundreds of thousands of dollars. On set Coppola raged at its technical limits, caused by a lack of money; digital tools fixed it for Redux.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "A major sequence in a French plantation cost hundreds of thousands of dollars but was cut from the final film.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "Coppola expresses his anger, on the set, at the technical limitations of the scenes, the result of shortage of money. At the time of the Redux version, it was possible to digitally enhance the footage",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "final-cut",
+      "start_ms": 7150000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You don't understand our mentality, the French Officer mentality.",
+        "cue_start_ms": 6839501,
+        "near": [
+          {
+            "text": "- Sooner or later you're gonna... - No!",
+            "cue_start_ms": 6835622
+          },
+          {
+            "text": "At first, we lose in Second World War.",
+            "cue_start_ms": 6844130
+          }
+        ]
+      },
+      "text": "This is the Final Cut, Coppola's preferred version, first shown in 2019 and the first ever restored in 4K from the original camera negative.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "In April 2019, Coppola showed Apocalypse Now Final Cut",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "This new version is Coppola's preferred version of the film",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "It is also the first time the film has been restored from the original camera negative at 4K",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "heart-attack",
+      "start_ms": 7577988,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm in command here, God damn it. You'll do what I say.",
+        "cue_start_ms": 7577988,
+        "near": [
+          {
+            "text": "I ain't risking no more lives.",
+            "cue_start_ms": 7576320
+          },
+          {
+            "text": "You see anything, Chef?",
+            "cue_start_ms": 7583077
+          }
+        ]
+      },
+      "text": "Sheen suffered a near-fatal heart attack mid-shoot at just 36. He claimed heat stroke so investors wouldn't pull the money.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "Sheen, then only 36, had a near-fatal heart attack",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "Sheen worried that funding would be halted if word about his condition reached investors, and he claimed that he had suffered heat stroke instead",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-credits",
+      "start_ms": 8090000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm a photojournalist.",
+        "cue_start_ms": 8154689,
+        "near": [
+          {
+            "text": "- Who are you? - Who are you?",
+            "cue_start_ms": 8147724
+          },
+          {
+            "text": "I've covered the war since '64.",
+            "cue_start_ms": 8156983
+          }
+        ]
+      },
+      "text": "The 70 mm premiere had no credits at all. The title appears only scrawled on a temple wall in the last third.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "70 mm presentation without credits",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "The title appeared scrawled on a wall on a temple in the last third of the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "life-insurance",
+      "start_ms": 8650000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Are my methods unsound?",
+        "cue_start_ms": 8821981,
+        "near": [
+          {
+            "text": "and that your methods were unsound.",
+            "cue_start_ms": 8811804
+          },
+          {
+            "text": "I don't see any method at all, sir.",
+            "cue_start_ms": 8829989
+          }
+        ]
+      },
+      "text": "With so much riding on him, United Artists took no chances: it insured Coppola for $15 million.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "United Artists took out a $15 million life insurance policy on Coppola.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "genghis",
+      "start_ms": 8970000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Are my methods unsound?",
+        "cue_start_ms": 8821981,
+        "near": [
+          {
+            "text": "and that your methods were unsound.",
+            "cue_start_ms": 8811804
+          },
+          {
+            "text": "I don't see any method at all, sir.",
+            "cue_start_ms": 8829989
+          }
+        ]
+      },
+      "text": "To get a handle on Kurtz, Coppola read a book about Genghis Khan.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "He read a book about Genghis Khan to get a better handle on the character of Kurtz.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rewrite",
+      "start_ms": 9354638,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"We are the hollow men We are the stuffed men",
+        "cue_start_ms": 9354638,
+        "near": [
+          {
+            "text": "Christ!",
+            "cue_start_ms": 9205656
+          },
+          {
+            "text": "\"Leaning together Headpiece filled with straw. Alas!",
+            "cue_start_ms": 9359518
+          }
+        ]
+      },
+      "text": "Brando and Coppola reworked the ending together on location; Coppola admitted Brando was too heavy for the scenes as written.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "began working with Coppola to rewrite the ending",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "Coppola admitted that he had no ending because Brando was too fat to play the scenes as written in the original script.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rheault",
+      "start_ms": 9751243,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If I had 10 divisions of those men,",
+        "cue_start_ms": 9751243,
+        "near": [
+          {
+            "text": "the strength to do that.",
+            "cue_start_ms": 9743693
+          },
+          {
+            "text": "then our troubles here would be over very quickly.",
+            "cue_start_ms": 9756623
+          }
+        ]
+      },
+      "text": "Rexer's other claim: the real model for Kurtz was Robert B. Rheault, who commanded Special Forces in Vietnam.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "and that Kurtz was based on Robert B. Rheault, head of Special Forces in Vietnam",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "one-ending",
+      "start_ms": 10163071,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The horror.",
+        "cue_start_ms": 10163071,
+        "near": [
+          {
+            "text": "\"because it's obscene!\"",
+            "cue_start_ms": 10076860
+          },
+          {
+            "text": "The horror.",
+            "cue_start_ms": 10168660
+          }
+        ]
+      },
+      "text": "Rumors claimed five endings. Sound man Richard Beggs: \"There were never five endings, but just the one.\"",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "\"There were never five endings, but just the one, even if there were differently edited versions.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "budget",
+      "start_ms": 10471754,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Do you read me? Over.",
+        "cue_start_ms": 10471754,
+        "near": [
+          {
+            "text": "Calling PBR Street Gang. PBR Street Gang, this is Almighty.",
+            "cue_start_ms": 10466582
+          },
+          {
+            "text": "PBR Street Gang.",
+            "cue_start_ms": 10474465
+          }
+        ]
+      },
+      "text": "The budget doubled to over $25 million. Coppola put up his car, his house and his Godfather profits as security.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "The budget had doubled to over $25 million",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "Coppola had offered his car, house, and The Godfather profits as security to finish the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hearts",
+      "start_ms": 10900000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Do you read me? Over.",
+        "cue_start_ms": 10471754,
+        "near": [
+          {
+            "text": "Calling PBR Street Gang. PBR Street Gang, this is Almighty.",
+            "cue_start_ms": 10466582
+          },
+          {
+            "text": "PBR Street Gang.",
+            "cue_start_ms": 10474465
+          }
+        ]
+      },
+      "text": "The chaos of the shoot is chronicled in the 1991 documentary Hearts of Darkness: A Filmmaker's Apocalypse.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Apocalypse Now",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392154967",
+          "quote": "Many of these difficulties are chronicled in the documentary Hearts of Darkness: A Filmmaker's Apocalypse (1991).",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

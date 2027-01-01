@@ -1,0 +1,922 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Doctor Who: Vincent and the Doctor",
+  "ids": {
+    "imdb": "tt0436992"
+  },
+  "episode": {
+    "season": 5,
+    "episode": 10
+  },
+  "reference": {
+    "runtime_ms": 2724421,
+    "release": "Doctor.Who.2005.S05E10.720p.BluRay.x264.Hun.Eng-AXIOME.en"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "stars",
+    "painting",
+    "speech",
+    "bedroom",
+    "research",
+    "cast",
+    "legacy",
+    "spoof",
+    "cobalt",
+    "flowers",
+    "expert",
+    "darkness",
+    "cathedral",
+    "paris",
+    "paths",
+    "venice",
+    "eyes",
+    "limits",
+    "chances",
+    "cafe",
+    "room",
+    "verdict"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 2724421,
+      "notes": {
+        "bedroom": 828434,
+        "cafe": 360125,
+        "cast": 481488,
+        "cathedral": 1803859,
+        "chances": 2520400,
+        "cobalt": 1460919,
+        "darkness": 125925,
+        "expert": 2413523,
+        "eyes": 1925010,
+        "flowers": 1083636,
+        "legacy": 2615311,
+        "limits": 1335268,
+        "painting": 32409,
+        "paris": 2313992,
+        "paths": 1641711,
+        "research": 1221593,
+        "room": 2662349,
+        "speech": 967948,
+        "spoof": 244244,
+        "stars": 2057765,
+        "venice": 618494,
+        "verdict": 2163391
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1952960656,
+        "release": "Doctor.Who.2005.S05E10.720p.BluRay.x264.Hun.Eng-AXIOME.en.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "bedroom",
+      "start_ms": 828434,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Amy, make Mr Van Gogh comfortable.",
+        "cue_start_ms": 828434,
+        "near": [
+          {
+            "text": "Don't let any invisible monsters in through the front door.",
+            "cue_start_ms": 831231
+          },
+          {
+            "text": "But it could be outside, waiting.",
+            "cue_start_ms": 833613
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The bedroom is part of the exhibition too. The designers used Vincent’s paintings as references for the rooms he moves through.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "Some of the sets were intended to reference paintings, such as van Gogh's bedroom.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cafe",
+      "start_ms": 360125,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "I would like a bottle of wine, please,",
+        "cue_start_ms": 360125,
+        "near": [
+          {
+            "text": "- Or? - Just shut up,",
+            "cue_start_ms": 355177
+          },
+          {
+            "text": "the pair of you!",
+            "cue_start_ms": 358019
+          },
+          {
+            "text": "which I will then share with whomever I choose.",
+            "cue_start_ms": 362014
+          },
+          {
+            "text": "That could be good.",
+            "cue_start_ms": 366262
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The team found a Croatian building and worked backward from Café Terrace at Night. They changed the windows and added an awning and a platform for the tables.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "One such set was the café where the Doctor and Amy first meet van Gogh, which was modelled after the painting Café Terrace at Night.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "Once the artists found the one they wanted, they had to redesign it to look like the painting; this involved putting an awning up, changing the windows, and adding a platform with tables and chairs.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cast",
+      "start_ms": 481488,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Giselle.",
+        "cue_start_ms": 481488,
+        "near": [
+          {
+            "text": "- Please, let me look. I'm a doctor. - Who is it?",
+            "cue_start_ms": 469299
+          },
+          {
+            "text": "Away, all of you vultures! This is my daughter.",
+            "cue_start_ms": 478018
+          },
+          {
+            "text": "What monster could have done this?",
+            "cue_start_ms": 483179
+          },
+          {
+            "text": "- Get away from her! - OK.",
+            "cue_start_ms": 485823
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Curtis thought Tony Curran looked uncannily like Vincent. He said the actor “really could not look more like” the painter.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "Tony Curran was ultimately cast as the part; Curtis called him a \"wonderful actor\" who \"really could not look more like\" van Gogh.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cathedral",
+      "start_ms": 1803859,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "Here's the plan. Amy, Rory.",
+        "cue_start_ms": 1803859,
+        "near": [
+          {
+            "text": "- Who? - Sorry.",
+            "cue_start_ms": 1806003
+          },
+          {
+            "text": "- What is the plan? - I don't know.",
+            "cue_start_ms": 1808401
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The trip to a French church took the production to Wales. The crew filmed the church scenes at Llandaff Cathedral.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "The scenes at the church were filmed at Llandaff Cathedral in Wales, while the National Museum Cardiff doubled for the interior of the Musée d'Orsay.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chances",
+      "start_ms": 2520400,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "How embarrassing.",
+        "cue_start_ms": 2520400,
+        "near": [
+          {
+            "text": "I'll step out tomorrow with my easel on my back a different man.",
+            "cue_start_ms": 2513597
+          },
+          {
+            "text": "I still can't believe that one haystacks was in the museum.",
+            "cue_start_ms": 2517521
+          },
+          {
+            "text": "It's been a great adventure and a great",
+            "cue_start_ms": 2521159
+          },
+          {
+            "text": "You've turned out to be the first doctor ever",
+            "cue_start_ms": 2525361
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The song carrying Vincent out of the gallery is “Chances” by the British band Athlete.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "The song played during the ending scene is \"Chances\" by the British rock band Athlete.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cobalt",
+      "start_ms": 1460919,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Paint.",
+        "cue_start_ms": 1460919,
+        "near": [
+          {
+            "text": "not sure about mad either.",
+            "cue_start_ms": 1446339
+          },
+          {
+            "text": "It seems to me depression is a very complex...",
+            "cue_start_ms": 1448427
+          },
+          {
+            "text": "I remember watching Michelangelo painting the Sistine Chapel.",
+            "cue_start_ms": 1465761
+          },
+          {
+            "text": "What a whinger.",
+            "cue_start_ms": 1470102
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Vincent described the church to his sister Wilhelmina in a letter dated 5 June 1890. His recipe for the sky was “pure cobalt.”",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Church at Auvers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1365869127",
+          "quote": "He specifically refers to similar work done back at Nuenen when he describes this painting in a letter to his sister Wilhelmina on 5 June 1890:",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: The Church at Auvers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1365869127",
+          "quote": "I have a larger picture of the village church — an effect in which the building appears to be violet-hued against a sky of simple deep blue colour, pure cobalt; the stained-glass windows appear as ultramarine blotches, the roof is violet and partly orange.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "darkness",
+      "start_ms": 125925,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "- Something very not good. - What's very not good?",
+        "cue_start_ms": 125925,
+        "near": [
+          {
+            "text": "- Wait a minute. - What?",
+            "cue_start_ms": 119645
+          },
+          {
+            "text": "Well, just look at that.",
+            "cue_start_ms": 121659
+          },
+          {
+            "text": "In the window of the church.",
+            "cue_start_ms": 128211
+          },
+          {
+            "text": "And not a nice face at all.",
+            "cue_start_ms": 136990
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Van Gogh described exactly what he saw in those church windows. He called the stained glass “ultramarine blotches.”",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Church at Auvers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1365869127",
+          "quote": "I have a larger picture of the village church — an effect in which the building appears to be violet-hued against a sky of simple deep blue colour, pure cobalt; the stained-glass windows appear as ultramarine blotches, the roof is violet and partly orange.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "expert",
+      "start_ms": 2413523,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "where do you think Van Gogh rates in the history of art?",
+        "cue_start_ms": 2413523,
+        "near": [
+          {
+            "text": "And today is another cracker if I may say so. But I just wondered,",
+            "cue_start_ms": 2406096
+          },
+          {
+            "text": "between you and me, in 100 words,",
+            "cue_start_ms": 2409739
+          },
+          {
+            "text": "big question. But,",
+            "cue_start_ms": 2420062
+          },
+          {
+            "text": "to me, Van Gogh is the finest painter of them all.",
+            "cue_start_ms": 2422816
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "That’s Bill Nighy delivering the museum’s verdict. His name never appears in the credits.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "Bill Nighy appears uncredited as the Musée d'Orsay's expert on van Gogh.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eyes",
+      "start_ms": 1925010,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "It can't see, it's blind.",
+        "cue_start_ms": 1925010,
+        "near": [
+          {
+            "text": "Why was it abandoned by its pack and left here to die?",
+            "cue_start_ms": 1916819
+          },
+          {
+            "text": "Why is it feeling its way helplessly around the walls of the room?",
+            "cue_start_ms": 1919299
+          },
+          {
+            "text": "That of course explains why it has such perfect hearing!",
+            "cue_start_ms": 1926606
+          },
+          {
+            "text": "Which also explains",
+            "cue_start_ms": 1929629
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The discovery that the creature is blind gives Richard Curtis’s rejected title a twist. He wanted to call this “Eyes That See the Darkness.”",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "Curtis's original title for the episode was \"Eyes That See the Darkness\", but he said this was vetoed.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "flowers",
+      "start_ms": 1083636,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "I thought you might like, possibly to paint them or something?",
+        "cue_start_ms": 1083636,
+        "near": [
+          {
+            "text": "Amy's got a little surprise for you.",
+            "cue_start_ms": 1075807
+          },
+          {
+            "text": "I thought I'd brighten things up to thank you for saving me last night.",
+            "cue_start_ms": 1078219
+          },
+          {
+            "text": "Might be a thought.",
+            "cue_start_ms": 1087490
+          },
+          {
+            "text": "They're not my favourite flower.",
+            "cue_start_ms": 1088779
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Van Gogh made two series of Sunflowers. In Paris he laid the blooms on the ground. In Arles he stood them up in a vase.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunflowers (Van Gogh series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389610086",
+          "quote": "Sunflowers (original title, in French: Tournesols) is the title of two series of still life paintings by the Dutch painter Vincent van Gogh. The first series, executed in Paris in 1887, depicts the flowers lying on the ground, while the second set, made a year later in Arles, shows a bouquet of sunflowers in a vase.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "legacy",
+      "start_ms": 2615311,
+      "duration_ms": 6800,
+      "anchor": {
+        "text": "So, you were right.",
+        "cue_start_ms": 2615311,
+        "near": [
+          {
+            "text": "He is now acknowledged to be one of the foremost artists of all time.",
+            "cue_start_ms": 2605459
+          },
+          {
+            "text": "If you follow me now...",
+            "cue_start_ms": 2608759
+          },
+          {
+            "text": "No new paintings.",
+            "cue_start_ms": 2617222
+          },
+          {
+            "text": "We didn't make a difference at all.",
+            "cue_start_ms": 2621570
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The thought that started Curtis writing was that Vincent never got to know how famous he would become.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "He had the idea of a story centred on van Gogh for \"a long while\" and was particularly interested in the fact van Gogh never knew he would be famous, as well as his inspirational story.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "limits",
+      "start_ms": 1335268,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "If Amy Pond can soldier on, then so can Vincent Van Gogh.",
+        "cue_start_ms": 1335268,
+        "near": [
+          {
+            "text": "Sometimes these moods torture me for weeks, for months.",
+            "cue_start_ms": 1330550
+          },
+          {
+            "text": "But I'm good now.",
+            "cue_start_ms": 1333180
+          },
+          {
+            "text": "I'm not soldiering on. I'm fine.",
+            "cue_start_ms": 1338426
+          },
+          {
+            "text": "I hear the song of your sadness.",
+            "cue_start_ms": 1343282
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Curtis wanted to give the Doctor a very particular limit. He could rewrite time and still be unable to lift Vincent’s depression.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "He wanted to convey that the Doctor could rewrite time, but van Gogh's \"demons\" were out of his reach.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "painting",
+      "start_ms": 32409,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "So this is one of the last paintings Van Gogh ever painted.",
+        "cue_start_ms": 32409,
+        "near": [
+          {
+            "text": "Those final months of his life were probably",
+            "cue_start_ms": 36478
+          },
+          {
+            "text": "the most astonishing artistic outpouring in history.",
+            "cue_start_ms": 38967
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The real Church at Auvers hangs here in the Musée d’Orsay. Its subject stands just 27 kilometres northwest of Paris.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Church at Auvers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1365869127",
+          "quote": "The Church at Auvers is an oil painting created by Dutch Post-Impressionist artist Vincent van Gogh in June 1890 which now hangs in the Musée d'Orsay in Paris, France. The painting depicts the Église Notre-Dame-de-l'Assomption in Auvers-sur-Oise, France, 27 kilometres (17 mi) north-west of Paris.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "paris",
+      "start_ms": 2313992,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "2010 AD. And this is the...",
+        "cue_start_ms": 2313992,
+        "near": [
+          {
+            "text": "I'd like to show you first.",
+            "cue_start_ms": 2304198
+          },
+          {
+            "text": "- Where are we? - Paris.",
+            "cue_start_ms": 2312117
+          },
+          {
+            "text": "mighty Musée d'Orsay. Home to many of the greatest paintings in history.",
+            "cue_start_ms": 2316739
+          },
+          {
+            "text": "That's wonderful.",
+            "cue_start_ms": 2320579
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The TARDIS has landed in Cardiff again. The National Museum supplied the interior of the Musée d’Orsay.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "The scenes at the church were filmed at Llandaff Cathedral in Wales, while the National Museum Cardiff doubled for the interior of the Musée d'Orsay.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "paths",
+      "start_ms": 1641711,
+      "duration_ms": 7100,
+      "anchor": {
+        "text": "- Has he moved? - No.",
+        "cue_start_ms": 1641711,
+        "near": [
+          {
+            "text": "Just shifted to the next window.",
+            "cue_start_ms": 1643297
+          },
+          {
+            "text": "He's turning now.",
+            "cue_start_ms": 1648662
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Follow the fork in the path around the church. The same diverging paths turn up in Wheat Field with Crows.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: The Church at Auvers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1365869127",
+          "quote": "The motif of diverging paths also appears in his painting Wheat Field with Crows.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "research",
+      "start_ms": 1221593,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Vincent, can I help?",
+        "cue_start_ms": 1221593,
+        "near": [
+          {
+            "text": "It's so clear you cannot help.",
+            "cue_start_ms": 1224946
+          },
+          {
+            "text": "And when you leave, and everyone always leaves,",
+            "cue_start_ms": 1227725
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Curtis read a 200-page biography while writing. He also drew a line for himself as a comedy writer and ruled out jokes about Vincent’s ear.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "Though it was a subject he knew \"quite a lot\" about, Curtis still read a 200-page biography of van Gogh, which was more research than he normally would have done if working on other projects; he took van Gogh very seriously. As such, he wanted to be \"truthful rather than cruel\" and refused to write any jokes about van Gogh's ears after he famously cut one of them off.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "room",
+      "start_ms": 2662349,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "No Krafayis.",
+        "cue_start_ms": 2662349,
+        "near": [
+          {
+            "text": "maybe we did indeed make a couple",
+            "cue_start_ms": 2655139
+          },
+          {
+            "text": "of little changes.",
+            "cue_start_ms": 2657884
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Van Gogh meant the sunflowers to welcome another friend. He planned them as decorations for Paul Gauguin’s guest room in Arles.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Sunflowers (Van Gogh series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389610086",
+          "quote": "In the artist's mind, both sets were linked by the name of his friend Paul Gauguin, who acquired two of the Paris versions. About eight months later, van Gogh hoped to welcome and impress Gauguin again with Sunflowers, now part of the painted Décoration for the Yellow House that he prepared for the guestroom of his home in Arles, where Gauguin was supposed to stay.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "speech",
+      "start_ms": 967948,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "That's better, old girl.",
+        "cue_start_ms": 967948,
+        "near": [
+          {
+            "text": "Sorry, Vincent.",
+            "cue_start_ms": 955647
+          },
+          {
+            "text": "You'll just have to draw something better.",
+            "cue_start_ms": 957943
+          },
+          {
+            "text": "Time-delay, but you always get it right in the end.",
+            "cue_start_ms": 970068
+          },
+          {
+            "text": "Good. Let's find out who this is, then.",
+            "cue_start_ms": 973273
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Moffat sent Curtis back to watch the Doctor talk. He thought the script gave him too many words and wanted Curtis to hear how efficiently he spoke.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "He also noted that the Doctor did not talk as much as Curtis had written and recommended Curtis watch some episodes to see he was \"rather efficient in the way that he talked\".",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spoof",
+      "start_ms": 244244,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "No. I suspect nothing will be easy with Mr Van Gogh.",
+        "cue_start_ms": 244244,
+        "near": [
+          {
+            "text": "We find Vincent and he leads us straight to the church",
+            "cue_start_ms": 239893
+          },
+          {
+            "text": "and our nasty friend.",
+            "cue_start_ms": 241940
+          },
+          {
+            "text": "Now, he'll probably be in the local cafe,",
+            "cue_start_ms": 247179
+          },
+          {
+            "text": "orangey light, chairs and tables outside.",
+            "cue_start_ms": 251805
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Curtis and Steven Moffat had already worked together on Doctor Who. Their first outing was a Comic Relief spoof called The Curse of Fatal Death.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "Writer Richard Curtis was previously executive producer on the Doctor Who spoof The Curse of Fatal Death, a one-off comedy special written for Comic Relief by show-runner Steven Moffat. Based on this experience, Moffat asked Curtis to write an episode of Doctor Who.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stars",
+      "start_ms": 2057765,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "Look at the sky.",
+        "cue_start_ms": 2057765,
+        "near": [
+          {
+            "text": "Try to see what I see.",
+            "cue_start_ms": 2050682
+          },
+          {
+            "text": "We are so lucky we are still alive to see this beautiful world.",
+            "cue_start_ms": 2053691
+          },
+          {
+            "text": "It's not dark and black and without character.",
+            "cue_start_ms": 2060155
+          },
+          {
+            "text": "The black is in fact deep blue.",
+            "cue_start_ms": 2063539
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Van Gogh painted The Starry Night from the view out of his east-facing room at Saint-Rémy just before sunrise. He supplied the village from imagination.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Starry Night",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391444605",
+          "quote": "Painted in June 1889, it depicts the view from the east-facing window of his asylum room at Saint-Rémy-de-Provence, just before sunrise, with the addition of an imaginary village.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "venice",
+      "start_ms": 618494,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Right, so, this church, then. Near here, is it?",
+        "cue_start_ms": 618494,
+        "near": [
+          {
+            "text": "You're very kind.",
+            "cue_start_ms": 613727
+          },
+          {
+            "text": "And kindness is most welcome.",
+            "cue_start_ms": 615653
+          },
+          {
+            "text": "What is it with you and the church?",
+            "cue_start_ms": 621043
+          },
+          {
+            "text": "Just casually interested in it.",
+            "cue_start_ms": 624290
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "These streets did double duty. During the same filming block the Croatian town of Trogir also played Renaissance Venice in “The Vampires of Venice.”",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Vincent and the Doctor",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+          "quote": "The episode was filmed on location in Trogir, Croatia, in the same production block as \"The Vampires of Venice\", which sees Trogir depicting 16th-century Venice.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "verdict",
+      "start_ms": 2163391,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Doctor, my friend.",
+        "cue_start_ms": 2163391,
+        "near": [
+          {
+            "text": "I will. I will. And if you tire",
+            "cue_start_ms": 2154236
+          },
+          {
+            "text": "of this Doctor of yours, return. And we will have children by the dozen.",
+            "cue_start_ms": 2157419
+          },
+          {
+            "text": "We have fought monsters together",
+            "cue_start_ms": 2165558
+          },
+          {
+            "text": "and we have won.",
+            "cue_start_ms": 2167259
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Van Gogh once called The Starry Night a failure in letters to his brother Theo.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Starry Night",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391444605",
+          "quote": "Van Gogh himself was critical of the painting, referring to it as a \"failure\" in letters to his brother, Theo.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

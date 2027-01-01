@@ -1,0 +1,44 @@
+{
+  "en": {
+    "tier": "gold",
+    "next": [
+      {
+        "need": "coverage",
+        "window_ms": 180000,
+        "have": 0.77,
+        "want": 0.8,
+        "spoilers": false
+      },
+      {
+        "need": "gap",
+        "from_ms": 9029812,
+        "to_ms": 9672496,
+        "longest_ms": 480000,
+        "spoilers": false
+      },
+      {
+        "need": "timing",
+        "notes": [
+          "assemble",
+          "champion-kid",
+          "community-guard",
+          "fairburn-cabin",
+          "fuhrmann-audition",
+          "howard-duck",
+          "iron-man-line",
+          "on-your-left",
+          "sanada-consolation",
+          "tokyo-take"
+        ]
+      },
+      {
+        "need": "signoff"
+      },
+      {
+        "need": "people",
+        "have": 0,
+        "want": 10
+      }
+    ]
+  }
+}

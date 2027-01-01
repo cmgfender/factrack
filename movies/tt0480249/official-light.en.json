@@ -1,0 +1,238 @@
+{
+  "format": "factrack/0.2",
+  "title": "I Am Legend",
+  "ids": {
+    "imdb": "tt0480249"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6060000,
+    "release": "I.Am.Legend.2007.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "third-film",
+      "start_ms": 126251,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Yes, yes. Yes, we have.",
+        "cue_start_ms": 126251,
+        "near": [
+          {
+            "text": "So you have actually cured cancer?",
+            "cue_start_ms": 122956
+          }
+        ]
+      },
+      "text": "This is the third film of Matheson's novel, after The Last Man on Earth and The Omega Man.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: I Am Legend (film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+          "quote": "It is the third feature-film adaptation of Matheson's novel following 1964's The Last Man on Earth and 1971's The Omega Man.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "anamorphic",
+      "start_ms": 1530946,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Ooh.",
+        "cue_start_ms": 1530946,
+        "near": [
+          {
+            "text": "Keep your eye on this one for me.",
+            "cue_start_ms": 1524940
+          },
+          {
+            "text": "I'm getting good.",
+            "cue_start_ms": 1537453
+          }
+        ]
+      },
+      "text": "Most of the film is shot in anamorphic widescreen; the flashbacks are in Super 35.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: I Am Legend (film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+          "quote": "The film was shot primarily in the anamorphic format, with flashback scenes shot in Super 35.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-dialogue",
+      "start_ms": 2817732,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "What the hell are you doing out here, Fred?!",
+        "cue_start_ms": 2817732,
+        "near": [
+          {
+            "text": "What the--? What the hell are you--? No!",
+            "cue_start_ms": 2808014
+          },
+          {
+            "text": "How did you get out here?!",
+            "cue_start_ms": 2820943
+          },
+          {
+            "text": "Fred, if you're real, you better tell me right now!",
+            "cue_start_ms": 2823404
+          }
+        ]
+      },
+      "text": "Scott's version had no dialogue in the first hour and a sombre ending. The studio cancelled it in 1998.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: I Am Legend (film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+          "quote": "without dialogue in the first hour and with a sombre ending",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: I Am Legend (film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+          "quote": "in March 1998, the studio canceled the project due to budgetary concerns",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "washington-square",
+      "start_ms": 3790829,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "11 Washington square.",
+        "cue_start_ms": 3790829,
+        "near": [
+          {
+            "text": "Where do you live?",
+            "cue_start_ms": 3786116
+          },
+          {
+            "text": "Uh...",
+            "cue_start_ms": 3789411
+          },
+          {
+            "text": "They don't know where I live.",
+            "cue_start_ms": 3795542
+          },
+          {
+            "text": "Don't-- don't let them track us.",
+            "cue_start_ms": 3799212
+          }
+        ]
+      },
+      "text": "Neville's house really is on Washington Square.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: I Am Legend (film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+          "quote": "Washington Square during production in 2006. In the background is the house where Will Smith's character lives.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "28-days",
+      "start_ms": 4668414,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Come with us, Neville.",
+        "cue_start_ms": 4668414,
+        "near": [
+          {
+            "text": "To the colony.",
+            "cue_start_ms": 4671208
+          },
+          {
+            "text": "There's no colony, Anna.",
+            "cue_start_ms": 4676922
+          }
+        ]
+      },
+      "text": "The deserted London of 28 Days Later inspired the deserted New York here.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: I Am Legend (film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+          "quote": "as well as from the recently released 28 Days Later",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: I Am Legend (film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+          "quote": "Goldsman was inspired by the scenes of a deserted London in the British horror film to create the scenes of a deserted New York City",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "opening",
+      "start_ms": 5520000,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Light up the darkness.",
+        "cue_start_ms": 5504374,
+        "near": [
+          {
+            "text": "We are his legacy.",
+            "cue_start_ms": 5495740
+          },
+          {
+            "text": "This is his legend.",
+            "cue_start_ms": 5499285
+          }
+        ]
+      },
+      "text": "It opened to $77.2 million, a December record that stood until The Hobbit in 2012.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: I Am Legend (film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+          "quote": "I Am Legend collected $77.2 million during its opening weekend",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: I Am Legend (film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+          "quote": "It surpassed The Lord of the Rings: The Return of the King to have the highest December opening weekend.",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: I Am Legend (film)",
+          "url": "https://en.wikipedia.org/w/index.php?title=I_Am_Legend_(film)&oldid=1394145020",
+          "quote": "That record would be surpassed by The Hobbit: An Unexpected Journey five years later in 2012.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

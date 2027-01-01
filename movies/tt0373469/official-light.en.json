@@ -1,0 +1,245 @@
+{
+  "format": "factrack/0.2",
+  "title": "Kiss Kiss Bang Bang",
+  "ids": {
+    "imdb": "tt0373469"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5909867,
+    "release": "Kiss.Kiss.Bang.Bang.2005.BluRay.720p.AC3.x264-CHD"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "mansion",
+      "start_ms": 239486,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "Welcome to the party.",
+        "cue_start_ms": 237486,
+        "near": [
+          {
+            "text": "That's me there. My name's Harry Lockhart, I'll be your narrator.",
+            "cue_start_ms": 231522
+          },
+          {
+            "text": "Welcome to L.A.",
+            "cue_start_ms": 235985
+          },
+          {
+            "text": "The guy smoking, that's Dabney Shaw, my producer. He discovered me.",
+            "cue_start_ms": 252710
+          },
+          {
+            "text": "The man with him is Perry Van Shrike, a.k.a. Gay Perry.",
+            "cue_start_ms": 256255
+          }
+        ]
+      },
+      "text": "Welcome to Shane Black’s place. The director threw real Halloween parties here for crowds of 500 to 800.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Kiss Kiss Bang Bang",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390287220",
+          "quote": "The Hollywood party that opens the film was filmed in Black's own Los Angeles mansion.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "GQ • Shane Black interview",
+          "url": "https://www.gq.com/story/shot-callers-shane-black-the-nice-guys",
+          "quote": "I mean, the other thing that got people talking was that I used to have a spectacular Halloween party at this house.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "GQ • Shane Black interview",
+          "url": "https://www.gq.com/story/shot-callers-shane-black-the-nice-guys",
+          "quote": "And there would be 500 to 800 people here on Halloween, and it rivaled the Playboy mansion.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "romance",
+      "start_ms": 1324276,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "- Gossamer. - Jonny Gossamer. Right.",
+        "cue_start_ms": 1318276,
+        "near": [
+          {
+            "text": "...and a movie crew came to town?",
+            "cue_start_ms": 1311894
+          },
+          {
+            "text": "That mystery flick with the guy, Jonny what's-his-name?",
+            "cue_start_ms": 1315064
+          },
+          {
+            "text": "Your mom went nuts, and she bought all the books and stuff.",
+            "cue_start_ms": 1320361
+          },
+          {
+            "text": "- That was- God, that was forever ago. - Yeah, that was back in the day.",
+            "cue_start_ms": 1323823
+          }
+        ]
+      },
+      "text": "Black set out to write a romance. When James L. Brooks told him he’d lost the thread, Black found a way back in with a murder and a private eye.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "GQ • Shane Black interview",
+          "url": "https://www.gq.com/story/shot-callers-shane-black-the-nice-guys",
+          "quote": "So I sat down with my idol and mentor at the time, James Brooks, who had done Broadcast News, Terms of Endearment, all those films. And I started writing what I thought was going to be a heartfelt romance—a quirky story of two kids in L.A.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "GQ • Shane Black interview",
+          "url": "https://www.gq.com/story/shot-callers-shane-black-the-nice-guys",
+          "quote": "By 80 pages, where I was starting to feel like I'm really getting some girth to this thing, he read it one day and said, “Um, I really think you lost the thread here, man. I don't know where you’re going with this.”",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "GQ • Shane Black interview",
+          "url": "https://www.gq.com/story/shot-callers-shane-black-the-nice-guys",
+          "quote": "I have to put a murder in it.” And so I put in the gay detective that Val Kilmer eventually played, and I put in a murder. And it became Kiss Kiss Bang Bang.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sister",
+      "start_ms": 3050213,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "Repeat, the little sister.",
+        "cue_start_ms": 3047213,
+        "near": [
+          {
+            "text": "You have reached the offices of Sentron, Inc. Leave a message.",
+            "cue_start_ms": 3039080
+          },
+          {
+            "text": "Newsflash, Perry. Your client, Ames, it was the little sister.",
+            "cue_start_ms": 3044085
+          },
+          {
+            "text": "That's where Harmony's 2 grand went.",
+            "cue_start_ms": 3049090
+          },
+          {
+            "text": "It's in your bank, you overpriced bastard.",
+            "cue_start_ms": 3051175
+          }
+        ]
+      },
+      "text": "The Little Sister is a clue to the chapter titles. Black borrowed them all from Raymond Chandler, right down to Farewell, My Lovely.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Kiss Kiss Bang Bang",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390287220",
+          "quote": "The crime plot drew from Brett Halliday's Bodies Are Where You Find Them, and Black homaged Raymond Chandler by splitting the film into chapters named after Chandler's books (\"Trouble Is My Business\", \"The Lady in the Lake\", \"The Little Sister\", \"The Simple Art of Murder\", and for the epilogue: \"Farewell, My Lovely\").",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "book",
+      "start_ms": 4727807,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "- It's right out of a Gossamer book. - Of course...",
+        "cue_start_ms": 4724807,
+        "near": [
+          {
+            "text": "He needs someone who looks like her to withdraw the complaint.",
+            "cue_start_ms": 4719218
+          },
+          {
+            "text": "- It's been 10 years. - This is nuts.",
+            "cue_start_ms": 4722847
+          },
+          {
+            "text": "...because the guy who planned the crimes has all the books.",
+            "cue_start_ms": 4727435
+          },
+          {
+            "text": "He's read them all. They're in his house. Plus, he was in that piece of shit...",
+            "cue_start_ms": 4730480
+          }
+        ]
+      },
+      "text": "There’s a real mystery novel behind the plot. Black drew on Brett Halliday’s 1941 detective novel Bodies Are Where You Find Them.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Kiss Kiss Bang Bang",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390287220",
+          "quote": "The script is partially based on the 1941 Brett Halliday novel Bodies Are Where You Find Them and interprets the classic hardboiled literary genre in a tongue-in-cheek fashion.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Kiss Kiss Bang Bang",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390287220",
+          "quote": "The crime plot drew from Brett Halliday's Bodies Are Where You Find Them, and Black homaged Raymond Chandler by splitting the film into chapters named after Chandler's books (\"Trouble Is My Business\", \"The Lady in the Lake\", \"The Little Sister\", \"The Simple Art of Murder\", and for the epilogue: \"Farewell, My Lovely\").",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "iron",
+      "start_ms": 5897974,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "- And stop narrating. - Obviously.",
+        "cue_start_ms": 5891974,
+        "near": [
+          {
+            "text": "I've got a message for you. Get your feet off my fucking desk.",
+            "cue_start_ms": 5886511
+          },
+          {
+            "text": "Sorry. I work for Perry now.",
+            "cue_start_ms": 5889722
+          },
+          {
+            "text": "That's it. Please stay for the end credits.",
+            "cue_start_ms": 5893810
+          },
+          {
+            "text": "If you're wondering who the best boy is, it's someone's nephew.",
+            "cue_start_ms": 5896437
+          }
+        ]
+      },
+      "text": "Harry landed Downey an even bigger role. He says this performance caught Jon Favreau’s eye for Iron Man, and Black later directed Iron Man 3.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Kiss Kiss Bang Bang",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390287220",
+          "quote": "Downey was disappointed at the low box office intake, but said Kiss Kiss Bang Bang \"ended up being my calling card to Iron Man\", as his performance got the interest of director Jon Favreau. Iron Man would mark Downey's career resurrection, and Black was even brought in to co-write and direct the sequel Iron Man 3.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

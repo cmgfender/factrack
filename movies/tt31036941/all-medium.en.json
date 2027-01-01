@@ -1,0 +1,607 @@
+{
+  "format": "factrack/0.2",
+  "title": "Jurassic World Rebirth",
+  "ids": {
+    "imdb": "tt31036941"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8040000,
+    "release": "Jurassic.World.Rebirth.2025.1080p.BluRay.x264.AAC5.1-[YTS.MX]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "drex-design",
+      "start_ms": 227357,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- The D-Rex broke free! - We got to get out of here!",
+        "cue_start_ms": 227357,
+        "near": [
+          {
+            "text": "Run! Containment is locking down!",
+            "cue_start_ms": 223701
+          },
+          {
+            "text": "Seal the doors!",
+            "cue_start_ms": 229881
+          }
+        ]
+      },
+      "text": "The Distortus rex mixes Alien's xenomorph with Star Wars' rancor. Its gorilla-like arms were Edwards's own suggestion.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "The design of the Distortus rex was inspired by the xenomorphs in the Alien franchise and the rancors in the Star Wars franchise.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "Edwards was heavily involved in the design of the Distortus rex, whose traits include gorilla-like arms and movements at his suggestion.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mosasaurus-meuse",
+      "start_ms": 706575,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mosasaurus, which lives in the ocean,",
+        "cue_start_ms": 706575,
+        "near": [
+          {
+            "text": "Which means the three dinosaurs they need are",
+            "cue_start_ms": 701918
+          },
+          {
+            "text": "and Titanosaurus.",
+            "cue_start_ms": 711972
+          }
+        ]
+      },
+      "text": "The real Mosasaurus means \"lizard of the Meuse River\". Its largest species grew to about 12 meters long.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Mosasaurus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390060229",
+          "quote": "Mosasaurus (/ˌmoʊzəˈsɔːrəs/; \"lizard of the Meuse River\") is the type genus",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Mosasaurus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390060229",
+          "quote": "The largest species, M. hoffmanni, is estimated to measure up to 12 meters (39 ft) in maximum length.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "film-in-water",
+      "start_ms": 1337031,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "we’re moving at 30 knots, you got sweat running in your eyes,",
+        "cue_start_ms": 1337031,
+        "near": [
+          {
+            "text": "Now imagine the boat rocking at 15 to 20 degrees,",
+            "cue_start_ms": 1334158
+          },
+          {
+            "text": "and you’re close enough to look that thing right in the teeth.",
+            "cue_start_ms": 1339773
+          }
+        ]
+      },
+      "text": "Edwards shot on 35mm film for the first time. DP John Mathieson's pitch: a Panavision camera can be dropped in water and pulled out fine. Digital can't.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "shot the project using 35mm film, his first time doing so",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Motion Picture Association: The Credits",
+          "url": "https://www.motionpictures.org/2025/08/director-gareth-edwards-on-why-jurassic-world-rebirth-needed-real-locations-film-stock-to-capture-its-magic/",
+          "quote": "What my DOP, John Mathieson, kept saying was that you can drop a Panavision camera into the water, grab it, and pull it out, and everything will be fine. You can’t do that with a digital camera",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scuba",
+      "start_ms": 1665968,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We only carry 50 meters of anchor chain.",
+        "cue_start_ms": 1665968,
+        "near": [
+          {
+            "text": "Use the anchor. We haven’t done that yet.",
+            "cue_start_ms": 1663009
+          },
+          {
+            "text": "It’s 2,000 meters to the bottom.",
+            "cue_start_ms": 1669145
+          }
+        ]
+      },
+      "text": "Garcia-Rulfo did several of his own stunts, and he and David Iacono learned to scuba dive for the water scenes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "Garcia-Rulfo performed several of his own stunts, and he and Iacono learned scuba diving for the aquatic scenes.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-script",
+      "start_ms": 2022498,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You don’t hear that much in museum work.",
+        "cue_start_ms": 2022498,
+        "near": [
+          {
+            "text": "you should probably quit.",
+            "cue_start_ms": 2019800
+          },
+          {
+            "text": "You want to sit down?",
+            "cue_start_ms": 2026154
+          }
+        ]
+      },
+      "text": "Edwards says this was the first film he ever started with a finished script that everyone, from studio to writer, agreed to make.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "/Film",
+          "url": "https://www.slashfilm.com/1901847/gareth-edwards-jurassic-world-rebirth-star-wars-godzilla-difference",
+          "quote": "It is the first time I've ever started a film and started pre-production and there's a script that the producers, the studio, the writer, everyone else is pointing at and going, \"We're going to go do that.\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-halves",
+      "start_ms": 2521562,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Remember, don’t fire until it’s within ten meters.",
+        "cue_start_ms": 2521562,
+        "near": [
+          {
+            "text": "- The other side. - Okay.",
+            "cue_start_ms": 2517819
+          },
+          {
+            "text": "Got it.",
+            "cue_start_ms": 2524304
+          }
+        ]
+      },
+      "text": "With scary music the chase felt long, so Edwards split it in two: the first half fun and adventurous, the second half scary.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Emanuel Levy",
+          "url": "https://emanuellevy.com/interviews/jurassic-world-rebirth-director-gareth-edwards-about-changes-of-original-ending",
+          "quote": "We tried it with scary music, and it felt like long sequence, so we broke it into two. We made the first half about excitement, fun and adventure, and the second half scary, and, suddenly, it really worked.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Emanuel Levy",
+          "url": "https://emanuellevy.com/interviews/jurassic-world-rebirth-director-gareth-edwards-about-changes-of-original-ending",
+          "quote": "Edwards details how he and Ali were outvoted on the ending",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mosa-whale",
+      "start_ms": 3114807,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Zora! It can’t go in the shallows!",
+        "cue_start_ms": 3114807,
+        "near": [
+          {
+            "text": "Jump! Go! Jump!",
+            "cue_start_ms": 3116939
+          }
+        ]
+      },
+      "text": "The first Mosasaurus fossil, found in 1764, was a skull first identified as a whale.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Mosasaurus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390060229",
+          "quote": "The first Mosasaurus fossil known to science was discovered in 1764 in a chalk quarry near Maastricht in the Netherlands in the form of a skull, which was initially identified as a whale.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sets-360",
+      "start_ms": 3429426,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So, this island was a laboratory of sorts.",
+        "cue_start_ms": 3429426,
+        "near": [
+          {
+            "text": "- It’s fine. - Fine.",
+            "cue_start_ms": 3427902
+          },
+          {
+            "text": "They conducted experimental work here.",
+            "cue_start_ms": 3431950
+          }
+        ]
+      },
+      "text": "Production designer James Clyne, also on The Creator, built working 360-degree sets on real locations whenever he could.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide",
+          "url": "https://www.fxguide.com/?p=552181",
+          "quote": "the production designer was James Clyne who Edwards worked with on The Creator.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "fxguide",
+          "url": "https://www.fxguide.com/?p=552181",
+          "quote": "Clyne was asked to build working, 360-degree sets at real locations whenever possible",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "school-bus",
+      "start_ms": 3967137,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "and a pterosaur the size of a school bus with 30-foot wings.",
+        "cue_start_ms": 3967137,
+        "near": [
+          {
+            "text": "an 11-ton sauropod",
+            "cue_start_ms": 3965178
+          },
+          {
+            "text": "One of those little buses like for field trips",
+            "cue_start_ms": 3969748
+          }
+        ]
+      },
+      "text": "Real Quetzalcoatlus wingspan guesses have ranged from 17 to 85 feet. Recent estimates sit around 33 to 36 feet.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Quetzalcoatlus",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391268522",
+          "quote": "While wingspan estimates over the years have ranged from 5.2–25.8 m (17–85 ft), more recent estimates hover around 10–11 m (33–36 ft).",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "williams-theme",
+      "start_ms": 4405000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You’re a secret adrenaline junkie, Henry.",
+        "cue_start_ms": 4452273,
+        "near": [
+          {
+            "text": "This is our chance. They’re distracted.",
+            "cue_start_ms": 4457583
+          }
+        ]
+      },
+      "text": "Here is where John Williams's Jurassic theme plays: Edwards wanted its awe at the Titanosaurs, like the Brachiosaurs at the lake in the original.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Emanuel Levy",
+          "url": "https://emanuellevy.com/interviews/jurassic-world-rebirth-director-gareth-edwards-about-changes-of-original-ending",
+          "quote": "The Titanosaur became the obvious contender because that’s where you wanted the awe and majesty. That’s also where you remember and feel it in the original, when the Brachiosaurs are at the lake.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "raft-novel",
+      "start_ms": 4800970,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I see a boat.",
+        "cue_start_ms": 4800970,
+        "near": [
+          {
+            "text": "Uh, we’ll follow the river. That way.",
+            "cue_start_ms": 4798184
+          },
+          {
+            "text": "You can’t walk.",
+            "cue_start_ms": 4804190
+          }
+        ]
+      },
+      "text": "The raft chase is from Crichton's first novel, cut from the 1993 film. Koepp: in 1992, \"nobody knew if the CGI was going to work\".",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "Rebirth includes a sequence from the first novel that was cut from its film adaptation, in which characters in a raft must escape from a Tyrannosaurus rex.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/movies/news/jurassic-world-rebirth-best-scene-moment-t-rex-river-chase-original-book/",
+          "quote": "“It was 1992 and nobody knew if the CGI was going to work, much less be able to make a dinosaur swim,”",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "David Koepp co-wrote the original film, Jurassic Park (1993)",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cliff-set",
+      "start_ms": 5356655,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It’s probably a 5.13, 5.15.",
+        "cue_start_ms": 5356655,
+        "near": [
+          {
+            "text": "Looks like some overhang.",
+            "cue_start_ms": 5352695
+          },
+          {
+            "text": "Well, at least we’re going down.",
+            "cue_start_ms": 5361443
+          }
+        ]
+      },
+      "text": "This rock face is a 70-foot cliff wall built at Sky Studios Elstree, near London.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "Also built there was a 70-foot (21 m) cliff wall for when Zora's team rappels down to the temple.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "In August 2024, filming moved to London and Sky Studios Elstree in the United Kingdom.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "teleport-button",
+      "start_ms": 5821685,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Stop. Henry! It’s gonna split!",
+        "cue_start_ms": 5821685,
+        "near": [
+          {
+            "text": "I’ve got it!",
+            "cue_start_ms": 5825558
+          }
+        ]
+      },
+      "text": "Edwards admits that given a button to teleport off the film with no consequences, he'd have pressed it three or four times. He says that's true of every film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/entertainment/2025/0705/1521652-gareth-edwards-on-directing-jurassic-world-rebirth",
+          "quote": "I would've pressed that button about three or four times during making it. And I would have done that on every film I've ever done.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "atwater-traitor",
+      "start_ms": 6123682,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "And... I’ll keep it safe with me.",
+        "cue_start_ms": 6123682,
+        "near": [
+          {
+            "text": "It looks heavy.",
+            "cue_start_ms": 6117807
+          }
+        ]
+      },
+      "text": "Koepp first planned a bigger part for Atwater, who would eventually team up with Krebs to betray the others.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "Initially, Koepp planned to feature the character Atwater more heavily, having him eventually partner with Krebs to betray the others.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tunnels",
+      "start_ms": 6507849,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The tunnel leads to the ocean. There’s a boat.",
+        "cue_start_ms": 6507849,
+        "near": []
+      },
+      "text": "These tunnels, like the mini mart and the temple interiors, are sets on three sound stages at Sky Studios.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "The InGen facility, including research rooms and a network of tunnels, was constructed on three sound stages at Sky Studios.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "An artificial jungle, the gas station mini mart, and the interiors of Duncan's boat and the ancient temple were among other sets constructed at Sky Studios.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kill-him",
+      "start_ms": 7094261,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- What the hell are you doing? - I got it.",
+        "cue_start_ms": 7094261,
+        "near": [
+          {
+            "text": "Give me the flares!",
+            "cue_start_ms": 7092781
+          },
+          {
+            "text": "- I got it. Go! - No, no, no!",
+            "cue_start_ms": 7096045
+          }
+        ]
+      },
+      "text": "Duncan was written to die. Universal wanted the star to live, but Ali's main note on the script was: \"Can we kill him?\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "Ali's character, Duncan, was originally written to have been killed by the Distortus rex.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "Once Ali was cast, Universal believed that due to his star status, the character should live.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Emanuel Levy",
+          "url": "https://emanuellevy.com/interviews/jurassic-world-rebirth-director-gareth-edwards-about-changes-of-original-ending",
+          "quote": "But then Mahershala read it, and his only main note was, “Can we kill him?”",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "credits-theme",
+      "start_ms": 7485000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We’ll give it to everyone.",
+        "cue_start_ms": 7395692,
+        "near": []
+      },
+      "text": "Edwards wanted Williams's theme over the end credits. When it was recorded, Conrad Pope, orchestrator of the original Jurassic Park, was there.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Emanuel Levy",
+          "url": "https://emanuellevy.com/interviews/jurassic-world-rebirth-director-gareth-edwards-about-changes-of-original-ending",
+          "quote": "My problem was that I wanted it in the end credits.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Emanuel Levy",
+          "url": "https://emanuellevy.com/interviews/jurassic-world-rebirth-director-gareth-edwards-about-changes-of-original-ending",
+          "quote": "Conrad Pope, the orchestrator of the original “Jurassic Park,” was there, too.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "six-months",
+      "start_ms": 7785000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We’ll give it to everyone.",
+        "cue_start_ms": 7395692,
+        "near": []
+      },
+      "text": "Koepp and Spielberg spent six months on the screenplay, aiming for the tone of the original trilogy, especially the first film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Jurassic World Rebirth",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389759683",
+          "quote": "They worked closely to develop the screenplay over a six-month period, seeking to revive the tone of the original Jurassic Park trilogy, particularly the first film.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

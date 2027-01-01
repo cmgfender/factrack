@@ -1,0 +1,51 @@
+{
+  "format": "factrack/0.2",
+  "title": "Home Alone 3",
+  "ids": {
+    "imdb": "tt0119303"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5785360,
+    "release": "Home.Alone.3[1997]DvDrip[Eng]-Toxic3"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "terminal",
+      "start_ms": 230920,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Welcome to San Francisco International Airport.",
+        "cue_start_ms": 227920,
+        "near": [
+          {
+            "text": "Do not leave your bags unattended.",
+            "cue_start_ms": 231200
+          },
+          {
+            "text": "Please remove your jewelry.",
+            "cue_start_ms": 247480
+          }
+        ]
+      },
+      "text": "Welcome to San Francisco, by way of Chicago. The production used two different concourses at O’Hare for the opening airport scenes.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Home Alone 3",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391703600",
+          "quote": "Filming occurred in Chicago and Evanston, Illinois, with the airport scenes at the beginning of the film shot at two different concourses at O'Hare International Airport.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

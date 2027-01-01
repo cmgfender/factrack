@@ -1,0 +1,973 @@
+{
+  "format": "factrack/0.2",
+  "title": "Suits: Pilot",
+  "ids": {
+    "imdb": "tt1632701"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 4860000,
+    "release": "Suits.S01E01.1080p.BluRay.x265-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "korsh",
+      "start_ms": 74116,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Harvey, when are you going to leave Pearson and work for a man?",
+        "cue_start_ms": 74116,
+        "near": [
+          {
+            "text": "Trust me. I can handle Gerald Tate.",
+            "cue_start_ms": 62271
+          },
+          {
+            "text": "I'm sorry. You say the bet's to me?",
+            "cue_start_ms": 70571
+          },
+          {
+            "text": "I'll leave Jessica anytime you want.",
+            "cue_start_ms": 76827
+          },
+          {
+            "text": "You just have to formally ask.",
+            "cue_start_ms": 78954
+          }
+        ]
+      },
+      "text": "Kevin Bray directed this pilot from creator Aaron Korsh's script.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "The episode was written by series creator Aaron Korsh and was directed by Kevin Bray.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "macht",
+      "start_ms": 115282,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Gerald, this is Harvey specter.",
+        "cue_start_ms": 115282,
+        "near": [
+          {
+            "text": "And you're telling me I'm going to get screwed?",
+            "cue_start_ms": 110652
+          },
+          {
+            "text": "Jessica, have I come at a bad time?",
+            "cue_start_ms": 112821
+          },
+          {
+            "text": "He's our best closer.",
+            "cue_start_ms": 119536
+          },
+          {
+            "text": "Well, if you're the best closer,",
+            "cue_start_ms": 121121
+          }
+        ]
+      },
+      "text": "Harvey Specter is Gabriel Macht.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Harvey Specter (Gabriel Macht)",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wall-street",
+      "start_ms": 205330,
+      "duration_ms": 6435,
+      "anchor": {
+        "text": "Which is why, at 7:30,",
+        "cue_start_ms": 205330,
+        "near": [
+          {
+            "text": "which gave you everything you wanted,",
+            "cue_start_ms": 202119
+          },
+          {
+            "text": "our fee was due and payable.",
+            "cue_start_ms": 203495
+          },
+          {
+            "text": "I received confirmation of a wire transfer",
+            "cue_start_ms": 207040
+          },
+          {
+            "text": "from escrow indicating payment in full.",
+            "cue_start_ms": 209835
+          }
+        ]
+      },
+      "text": "Korsh first wrote it as a half-hour series in the vein of Entourage, drawn from his own years working on Wall Street.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "wrote a spec script intended to be a \"half-hour Entourage-type based on my experiences working on Wall Street.\"",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "adams",
+      "start_ms": 294920,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Time's up. Pencils down.",
+        "cue_start_ms": 294920,
+        "near": [
+          {
+            "text": "Excuse me. Do I know you from somewhere?",
+            "cue_start_ms": 299758
+          },
+          {
+            "text": "I don't think so. I have a pretty good memory for faces.",
+            "cue_start_ms": 303345
+          }
+        ]
+      },
+      "text": "Patrick J. Adams, who plays Mike Ross, was the very first actor cast, in July 2010.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "On July 7, 2010, Patrick J. Adams was the first actor to be cast and was given the role of Mike Ross",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lsat-premise",
+      "start_ms": 370579,
+      "duration_ms": 8250,
+      "anchor": {
+        "text": "You're a b-student. You got a 1,000 on your sats.",
+        "cue_start_ms": 370579,
+        "near": [
+          {
+            "text": "I told you I wanted a 175.",
+            "cue_start_ms": 365532
+          },
+          {
+            "text": "And I told you only one out of 100 people can score that.",
+            "cue_start_ms": 367367
+          },
+          {
+            "text": "If I get you a 175, they'll know you cheated.",
+            "cue_start_ms": 373039
+          },
+          {
+            "text": "So, only a genius loser can get a 175?",
+            "cue_start_ms": 375166
+          }
+        ]
+      },
+      "text": "In the first draft Mike never took tests for others. The fake law degree came later, since practising law needs qualifications that finance never did.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Originally, Mike did not take LSATs for others and only pretends to have attended Harvard",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Korsh noted that there is no degree or test needed to work on Wall Street",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lipinski",
+      "start_ms": 455497,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "This is a $2,000 suit, Mike.",
+        "cue_start_ms": 455497,
+        "near": [
+          {
+            "text": "Look, no one's going to suspect you're a dealer.",
+            "cue_start_ms": 452285
+          },
+          {
+            "text": "I mean, look at me.",
+            "cue_start_ms": 454412
+          },
+          {
+            "text": "I've got, like, 12 of them.",
+            "cue_start_ms": 457290
+          },
+          {
+            "text": "I take on real software projects. I have clients",
+            "cue_start_ms": 458875
+          }
+        ]
+      },
+      "text": "Trevor is played by Tom Lipinski.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Tom Lipinski as Trevor Evans",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ray",
+      "start_ms": 516641,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "That's terrific. Uh, who's the lucky girl?",
+        "cue_start_ms": 516641,
+        "near": [
+          {
+            "text": "What are you in the middle of?",
+            "cue_start_ms": 511469
+          },
+          {
+            "text": "Trevor's trying to set me up.",
+            "cue_start_ms": 515056
+          },
+          {
+            "text": "I'm trying to get him to work for me.",
+            "cue_start_ms": 520061
+          },
+          {
+            "text": "That's a great idea.",
+            "cue_start_ms": 522480
+          }
+        ]
+      },
+      "text": "Jenny is played by Vanessa Ray.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Trevor's girlfriend Jenny (Vanessa Ray)",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "torres",
+      "start_ms": 542542,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Because a charging bull always looks at the red cape,",
+        "cue_start_ms": 542542,
+        "near": [
+          {
+            "text": "- Goodnight. - Bye.",
+            "cue_start_ms": 535744
+          },
+          {
+            "text": "How did you know Gerald wouldn't look at that memo?",
+            "cue_start_ms": 540123
+          },
+          {
+            "text": "not at the man with the sword.",
+            "cue_start_ms": 545545
+          },
+          {
+            "text": "By the way, I've set up a meeting",
+            "cue_start_ms": 547088
+          }
+        ]
+      },
+      "text": "Gina Torres plays Jessica Pearson, a character first named Katherine.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Meghan Markle and Gina Torres were cast as paralegal Rachel Lane and senior partner Katherine Pearson, respectively; the characters were later renamed Rachel Zane and Jessica Pearson.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "schull",
+      "start_ms": 695945,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Dr. Shrager gave me her word she wouldn't poison you until January.",
+        "cue_start_ms": 695945,
+        "near": [
+          {
+            "text": "Because they're trying to poison me.",
+            "cue_start_ms": 691608
+          },
+          {
+            "text": "Grammy, that's crazy.",
+            "cue_start_ms": 693818
+          },
+          {
+            "text": "If she does it before then,",
+            "cue_start_ms": 699699
+          },
+          {
+            "text": "she can't count it towards next year's quota.",
+            "cue_start_ms": 700700
+          }
+        ]
+      },
+      "text": "Mike's grandmother Edith is Rebecca Schull.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Rebecca Schull as Edith Ross",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hoffman",
+      "start_ms": 750583,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "and, \"Louis, you can only handle this.\"",
+        "cue_start_ms": 750583,
+        "near": [
+          {
+            "text": "but it's just so patronizing when you say",
+            "cue_start_ms": 747538
+          },
+          {
+            "text": "that he can handle those things",
+            "cue_start_ms": 749290
+          },
+          {
+            "text": "Jessica, I could have handled Gerald Tate.",
+            "cue_start_ms": 752252
+          },
+          {
+            "text": "And I told you I disagree.",
+            "cue_start_ms": 754128
+          }
+        ]
+      },
+      "text": "Louis Litt, the envious rival who supervises the associates, is Rick Hoffman.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Rick Hoffman joined the series as Harvey's jealous rival Louis Litt",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rafferty",
+      "start_ms": 906197,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Donna. Clear my schedule tomorrow.",
+        "cue_start_ms": 906197,
+        "near": [
+          {
+            "text": "I'm paying you $25,000.",
+            "cue_start_ms": 900650
+          },
+          {
+            "text": "Okay.",
+            "cue_start_ms": 903027
+          },
+          {
+            "text": "You and I are hiring a new associate.",
+            "cue_start_ms": 908241
+          },
+          {
+            "text": "Done.",
+            "cue_start_ms": 910284
+          }
+        ]
+      },
+      "text": "Sarah Rafferty completes the main cast as Donna Paulsen.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Sarah Rafferty rounded off the main cast as Donna Paulsen, Harvey's assistant.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "new-york",
+      "start_ms": 1295169,
+      "duration_ms": 6380,
+      "anchor": {
+        "text": "It's 10:00 exactly. He's just walking by.",
+        "cue_start_ms": 1295169,
+        "near": [
+          {
+            "text": "Man: Oh, you think that's him?",
+            "cue_start_ms": 1285659
+          },
+          {
+            "text": "Matches the description. But he didn't go in the room.",
+            "cue_start_ms": 1292625
+          },
+          {
+            "text": "Go after him. Stay on the radio.",
+            "cue_start_ms": 1300674
+          }
+        ]
+      },
+      "text": "This is the only episode shot on location in New York City. The rest of the series used Toronto sets built to match.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "The episode was filmed in New York City, where the series is set, and is the only episode to be filmed on location. The rest of the series is filmed in Toronto, where the sets are built to be identical to the New York law offices seen in the pilot.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "twenty-minutes",
+      "start_ms": 1366907,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Harvey specter. Nice to meet you.",
+        "cue_start_ms": 1366907,
+        "near": [
+          {
+            "text": "Can I get you anything? A coffee or a bottle of water?",
+            "cue_start_ms": 1358440
+          },
+          {
+            "text": "Hi. Uh, Rick sorkin.",
+            "cue_start_ms": 1365364
+          },
+          {
+            "text": "Why don't you have a seat here?",
+            "cue_start_ms": 1368325
+          },
+          {
+            "text": "Whoa. What's this?",
+            "cue_start_ms": 1370703
+          }
+        ]
+      },
+      "text": "Critic Brian Ford Sullivan complained that Harvey and Mike don't meet until about twenty minutes in.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "The Futon Critic's Brian Ford Sullivan felt that the episode moves slowly as the lead characters do not meet until twenty minutes into the episode",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sepinwall",
+      "start_ms": 1433182,
+      "duration_ms": 6215,
+      "anchor": {
+        "text": "We should hire you.",
+        "cue_start_ms": 1433182,
+        "near": [
+          {
+            "text": "asks a cop what time it is",
+            "cue_start_ms": 1429428
+          },
+          {
+            "text": "when he's got a briefcase full of pot, right?",
+            "cue_start_ms": 1430930
+          },
+          {
+            "text": "Jesus, I'd give you the 25 grand as a signing bonus.",
+            "cue_start_ms": 1435184
+          },
+          {
+            "text": "I'll take it.",
+            "cue_start_ms": 1438604
+          }
+        ]
+      },
+      "text": "Even skeptic Alan Sepinwall said this first meeting was one of the moments where the show came close to clicking.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Alan Sepinwall of HitFix had a hard time sitting through the episode",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "he noted that the episode had moments where it came close to \"clicking\", such as Harvey and Mike's first meeting",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "markle",
+      "start_ms": 1874790,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Hi. I'm Rachel Zane.",
+        "cue_start_ms": 1874790,
+        "near": [
+          {
+            "text": "Mike Ross?",
+            "cue_start_ms": 1873080
+          },
+          {
+            "text": "I'll be giving you your orientation.",
+            "cue_start_ms": 1876833
+          },
+          {
+            "text": "Wow, you're pretty.",
+            "cue_start_ms": 1878627
+          }
+        ]
+      },
+      "text": "Rachel Zane is Meghan Markle. The character was called Rachel Lane when she was cast.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Meghan Markle and Gina Torres were cast as paralegal Rachel Lane and senior partner Katherine Pearson, respectively; the characters were later renamed Rachel Zane and Jessica Pearson.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "legal-mind",
+      "start_ms": 2211543,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "show that we care about more than just ourselves.",
+        "cue_start_ms": 2211543,
+        "near": [
+          {
+            "text": "- Pro bono. - Anything but that.",
+            "cue_start_ms": 2207247
+          },
+          {
+            "text": "Harvey, pro bono cases are how we as a firm",
+            "cue_start_ms": 2209040
+          },
+          {
+            "text": "I'm not saying we shouldn't do them.",
+            "cue_start_ms": 2214170
+          },
+          {
+            "text": "I'm saying I shouldn't do them.",
+            "cue_start_ms": 2216256
+          }
+        ]
+      },
+      "text": "The show was developed under the working title A Legal Mind.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "including A Legal Mind, which would later become Suits",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dominczyk",
+      "start_ms": 2263928,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Nancy?",
+        "cue_start_ms": 2263928,
+        "near": [
+          {
+            "text": "Five.",
+            "cue_start_ms": 2253126
+          },
+          {
+            "text": "What?",
+            "cue_start_ms": 2255211
+          },
+          {
+            "text": "Mike?",
+            "cue_start_ms": 2266097
+          },
+          {
+            "text": "Yeah, hi.",
+            "cue_start_ms": 2267265
+          }
+        ]
+      },
+      "text": "Nancy is played by Dagmara Dominczyk.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Dagmara Dominczyk as Nancy",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ninety-minutes",
+      "start_ms": 2645184,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "How's the new kid working out?",
+        "cue_start_ms": 2645184,
+        "near": [
+          {
+            "text": "You think you're the only one who can charm a client?",
+            "cue_start_ms": 2639470
+          },
+          {
+            "text": "Categorically stunning.",
+            "cue_start_ms": 2642223
+          },
+          {
+            "text": "Really hot.",
+            "cue_start_ms": 2646686
+          },
+          {
+            "text": "You're an idiot.",
+            "cue_start_ms": 2648813
+          }
+        ]
+      },
+      "text": "USA ordered this premiere as a 90-minute pilot, plus eleven one-hour episodes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "ordered eleven one-hour episodes in addition to the 90-minute pilot",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ratings",
+      "start_ms": 2799213,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I was wondering how the pro bono was coming.",
+        "cue_start_ms": 2799213,
+        "near": [
+          {
+            "text": "Then you're not as good as you think you are.",
+            "cue_start_ms": 2792832
+          },
+          {
+            "text": "Harvey! What a coincidence.",
+            "cue_start_ms": 2797003
+          },
+          {
+            "text": "- I'm all over it. - That makes me very happy.",
+            "cue_start_ms": 2800589
+          },
+          {
+            "text": "Because if I were to find out that you weren't",
+            "cue_start_ms": 2802717
+          }
+        ]
+      },
+      "text": "Airing after Burn Notice, the premiere drew an estimated 4.64 million viewers.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "\"Pilot\" originally aired on USA Network on June 23, 2011 at 10:00 pm after Burn Notice.",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "The series debuted to an estimated 4.64 million viewers",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ice-cream",
+      "start_ms": 3352808,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "So we have a week to corroborate Nancy's story.",
+        "cue_start_ms": 3352808,
+        "near": [
+          {
+            "text": "So the files are on their way.",
+            "cue_start_ms": 3348554
+          },
+          {
+            "text": "We won? That's fantastic.",
+            "cue_start_ms": 3350764
+          },
+          {
+            "text": "Listen, I couldn't have done it without you.",
+            "cue_start_ms": 3356520
+          },
+          {
+            "text": "You wouldn't even know where to look without me.",
+            "cue_start_ms": 3360816
+          }
+        ]
+      },
+      "text": "To launch the show, USA screened the pilot at Hudson River Park and gave away free Häagen-Dazs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "USA had an advance screening of the pilot on June 2, 2011 at the Hudson River Park and distributed free Häagen-Dazs Sundaes cones",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bush",
+      "start_ms": 3620659,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Joanna. This man is a predator.",
+        "cue_start_ms": 3620659,
+        "near": [
+          {
+            "text": "They'll put me on that stand and attack me, and I don't want that.",
+            "cue_start_ms": 3615112
+          },
+          {
+            "text": "Ms. Webster.",
+            "cue_start_ms": 3618698
+          },
+          {
+            "text": "And if you don't help stop him, he will do it again.",
+            "cue_start_ms": 3625872
+          },
+          {
+            "text": "All you have to do is give a deposition...",
+            "cue_start_ms": 3631336
+          }
+        ]
+      },
+      "text": "Joanna Webster is played by Kristen Bush.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Kristen Bush as Joanna Webster",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nyt",
+      "start_ms": 3737192,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Look, I closed the dockery case, okay?",
+        "cue_start_ms": 3737192,
+        "near": [
+          {
+            "text": "And I still hired you.",
+            "cue_start_ms": 3733104
+          },
+          {
+            "text": "And you've benefited from that ever since.",
+            "cue_start_ms": 3735357
+          },
+          {
+            "text": "You made a promise to me.",
+            "cue_start_ms": 3739361
+          },
+          {
+            "text": "You broke it, and then you lied to my face.",
+            "cue_start_ms": 3741321
+          }
+        ]
+      },
+      "text": "The New York Times review called the premise a \"Mount Vesuvius of absurdities\".",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Ginia Bellafante, writing for The New York Times, stated that the series \"erupts from a Mount Vesuvius of absurdities\"",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bianco",
+      "start_ms": 4363359,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Gary lipsky works in the mail room.",
+        "cue_start_ms": 4363359,
+        "near": [
+          {
+            "text": "You fired Gary lipsky in front of Mike Ross.",
+            "cue_start_ms": 4356227
+          },
+          {
+            "text": "What's so funny?",
+            "cue_start_ms": 4360857
+          },
+          {
+            "text": "What?",
+            "cue_start_ms": 4365653
+          },
+          {
+            "text": "I didn't fire anyone.",
+            "cue_start_ms": 4366988
+          }
+        ]
+      },
+      "text": "USA Today's Robert Bianco called the show \"ludicrous, ill-cast and ill-conceived\".",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Robert Bianco of USA Today praises USA's effort",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "\"ludicrous, ill-cast and ill-conceived, with a premise that's idiotic even in a medium used to skimming past idiotic premises.\"",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "newsday",
+      "start_ms": 4742988,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "And Nancy gets reinstated with back pay.",
+        "cue_start_ms": 4742988,
+        "near": [
+          {
+            "text": "An admission of guilt",
+            "cue_start_ms": 4735814
+          },
+          {
+            "text": "and a guarantee that you'll obtain treatment before working again.",
+            "cue_start_ms": 4737566
+          },
+          {
+            "text": "Fine.",
+            "cue_start_ms": 4746116
+          },
+          {
+            "text": "- And a raise. - Okay. All right. Are we done?",
+            "cue_start_ms": 4747493
+          }
+        ]
+      },
+      "text": "Newsday gave the pilot 4 out of 5 stars, likening the office banter to racquetball champs.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "Diane Wertis of Newsday gave the episode 4 out of 5 stars",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Pilot (Suits)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Suits)&oldid=1386910088",
+          "quote": "\"whipping banter around the office like racquetball champs\"",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

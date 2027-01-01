@@ -1,0 +1,99 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Simpsons: Homer's Enemy",
+  "ids": {
+    "imdb": "tt0096697"
+  },
+  "episode": {
+    "season": 8,
+    "episode": 23
+  },
+  "reference": {
+    "runtime_ms": 1361626,
+    "release": "The.Simpsons.S08E23.DVDRip.XviD-TOPAZ"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "experiment",
+      "start_ms": 438835,
+      "duration_ms": 10600,
+      "anchor": {
+        "text": "I'd say he eats more like a duck.",
+        "cue_start_ms": 437904,
+        "near": [
+          {
+            "text": "God, he eats like a pig.",
+            "cue_start_ms": 433800
+          },
+          {
+            "text": "I don't know. Pigs tend to chew.",
+            "cue_start_ms": 435835
+          },
+          {
+            "text": "Well, some kind of farm animal anyway.",
+            "cue_start_ms": 442809
+          }
+        ]
+      },
+      "text": "The writers tried to imagine a real person sharing a workspace with Homer. They considered making him love Homer before deciding hatred was funnier.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Homer's Enemy",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384651444",
+          "quote": "One of the goals of Oakley and Weinstein was to create several episodes in each season that would \"push the envelope conceptually.\" The idea for the episode was first conceived by Bill Oakley, who thought that Homer should have an enemy. The thought evolved into the concept of a \"real world\" co-worker who would either love or hate Homer.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Homer's Enemy",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384651444",
+          "quote": "The writers chose the latter as they thought it would have funnier results.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "takes",
+      "start_ms": 1216513,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "Insane, I tell you!",
+        "cue_start_ms": 1214513,
+        "near": [
+          {
+            "text": "I can't stand it any longer. This whole plant is insane.",
+            "cue_start_ms": 1211410
+          },
+          {
+            "text": "[Stammers, Screams]",
+            "cue_start_ms": 1216548
+          },
+          {
+            "text": "I can be lazy too. Look at me.",
+            "cue_start_ms": 1221753
+          }
+        ]
+      },
+      "text": "Azaria remembers Grimes as his hardest performance. He thinks the part took the most takes, too.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Homer's Enemy",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384651444",
+          "quote": "Azaria felt that it was the role on which he worked the hardest, adding \"I think it's the one we did the most takes on, the most emotional, it felt like the one I worked on the hardest from a performance point of view, in preparation and in execution.\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Boys: The Name of the Game",
+  "ids": {
+    "imdb": "tt1190634"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 3600000,
+    "release": "The.Boys.S01E01.The.Name.of.the.Game.1080p.10bit.BluRay.AAC5.1.HEVC-Vyndros"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "real-world-question",
+      "start_ms": 17268,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Yo, I am so psyched for Invisible Force 2.",
+        "cue_start_ms": 17268,
+        "near": [
+          {
+            "text": "Please. Invisible Force 1 was lame.",
+            "cue_start_ms": 20229
+          }
+        ]
+      },
+      "text": "Showrunner Eric Kripke steers the whole series by one question: what would superheroes actually be like if they existed in our world?",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Inverse",
+          "url": "https://www.inverse.com/entertainment/58078-amazon-the-boys-interview-eric-kripke",
+          "quote": "To me the guiding compass of the show is, What would happen if superheroes really existed in reality?",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "drawn-as-pegg",
+      "start_ms": 800384,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hughie, come sit with me. Dad, I'm not...",
+        "cue_start_ms": 800384,
+        "near": [
+          {
+            "text": "I just got to get Robin's parents to sign off on it.",
+            "cue_start_ms": 797422
+          }
+        ]
+      },
+      "text": "Hughie's dad is Simon Pegg, and that's a nod: comics artist Darick Robertson drew Hughie to look like Pegg after seeing him in the sitcom Spaced.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Hughie Campbell",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391845824",
+          "quote": "American artist Darick Robertson drew Hughie to resemble the British actor and writer Simon Pegg.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Hughie Campbell",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391845824",
+          "quote": "According to Robertson, he made the drawing after seeing Pegg in the sitcom Spaced",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cinemax",
+      "start_ms": 1771854,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is the only place where the Supes can scratch their filthy little itch",
+        "cue_start_ms": 1771854,
+        "near": [
+          {
+            "text": "Pick your jaw up off the floor and try to blend in.",
+            "cue_start_ms": 1767350
+          },
+          {
+            "text": "without the paps taking snaps.",
+            "cue_start_ms": 1776317
+          }
+        ]
+      },
+      "text": "This nearly became a Cinemax show. Cinemax revived the project in 2016, then passed, and Amazon took it over in November 2017.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Boys (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392324121",
+          "quote": "Eventually, development for The Boys was revived in 2016 by Cinemax, which announced it would be reworked as a television series.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: The Boys (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392324121",
+          "quote": "On November 8, 2017, Amazon Studios acquired the rights to the television adaptation after Cinemax chose not to move forward with it.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "duplicate-store",
+      "start_ms": 3231187,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "if it ain't the invisible cunt.",
+        "cue_start_ms": 3231187,
+        "near": [
+          {
+            "text": "Well, well, well,",
+            "cue_start_ms": 3228851
+          }
+        ]
+      },
+      "text": "The crew built a full duplicate of the store, rigged with a rail system and a green ball on wires to smash the real shelves.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "befores & afters",
+          "url": "https://beforesandafters.com/2019/08/22/four-of-the-most-batshit-crazy-vfx-moments-in-the-boys-happen-in-the-first-episode/",
+          "quote": "We built an entire duplicate set of the store and it was rigged by our stunt coordinator Tig Fong and special effects team with a special rail system and a camera that was matched to a green bowling ball-type thing on wires that smashed the real shelves.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

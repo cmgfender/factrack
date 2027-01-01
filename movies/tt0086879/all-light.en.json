@@ -1,0 +1,405 @@
+{
+  "format": "factrack/0.2",
+  "title": "Amadeus",
+  "ids": {
+    "imdb": "tt0086879"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 10823309,
+    "release": "Amadeus.1984.DC.PROPER.1080p.BluRay.DTS.x264-PerfectionHD.ENG",
+    "edition": "Director's Cut"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "vow",
+      "start_ms": 737543,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "...I will give you my chastity...",
+        "cue_start_ms": 735543,
+        "near": [
+          {
+            "text": "In return...",
+            "cue_start_ms": 732748
+          },
+          {
+            "text": "...my industry...",
+            "cue_start_ms": 739171
+          },
+          {
+            "text": "...my deepest humility, every hour of my life.",
+            "cue_start_ms": 743467
+          }
+        ]
+      },
+      "text": "Salieri’s vow would have surprised his wife and eight children.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Amadeus (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+          "quote": "Another significant departure in the film is the portrayal of Salieri as a pious loner trapped in a vow of chastity, when in reality he was a married family man with eight children and at least one mistress.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Amadeus: the fart jokes can't conceal how laughably wrong this is | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/oct/22/amadeus-reel-history",
+          "quote": "Salieri was not, as the film suggests, a sexually frustrated, dried-up old bachelor. He had eight children by his wife, and is reputed to have had at least one mistress.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "duet",
+      "start_ms": 1949541,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Herr Salieri composed this little march for you.",
+        "cue_start_ms": 1946541,
+        "near": [
+          {
+            "text": "A funny tune, but it yielded good things.",
+            "cue_start_ms": 1940116
+          },
+          {
+            "text": "And now he has returned the compliment.",
+            "cue_start_ms": 1943453
+          },
+          {
+            "text": "Down to business. We're going to commission an opera from you.",
+            "cue_start_ms": 1956050
+          }
+        ]
+      },
+      "text": "The rivals once shared a composing credit. A cantata they worked on together in 1785 resurfaced years after Amadeus reached theaters.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Amadeus (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+          "quote": "Schonberg wrote that \"medical men who have studied the reports of Mozart's final illness [were] almost unanimous in saying that Mozart died of kidney failure.\" In 1785, Mozart and Salieri co-wrote the cantata Per la ricuperata salute di Ofelia, which was rediscovered many years after the film's release; Mozart scholar Ulrich Leisinger admitted that the piece was \"not great\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wedding",
+      "start_ms": 3150570,
+      "duration_ms": 11300,
+      "anchor": {
+        "text": "Those whom God hath joined together...",
+        "cue_start_ms": 3148570,
+        "near": [
+          {
+            "text": "I now join you in the holy bonds of matrimony.",
+            "cue_start_ms": 3143649
+          },
+          {
+            "text": "...let no man put asunder.",
+            "cue_start_ms": 3151573
+          },
+          {
+            "text": "You say Vienna is the musicians ' city. To conquer here is to conquer Europe.",
+            "cue_start_ms": 3169758
+          }
+        ]
+      },
+      "text": "Restoring nearly 20 minutes for the director’s cut moved Amadeus from a PG rating to an R. The extra footage helps explain Constanze’s feelings about Salieri.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Amadeus (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+          "quote": "Amadeus premiered in 1984 with an MPAA rating of PG and a running time of 161 minutes. In 2002, director Miloš Forman assembled an R-rated version (marketed as the \"Director's Cut\") with nearly 20 minutes of restored footage.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Amadeus (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+          "quote": "Ebert and Robinson agreed that the added scenes better explained Constanze's hatred for Salieri, although Robinson questioned whether that subplot actually required a scene with the character topless.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "influence",
+      "start_ms": 4242736,
+      "duration_ms": 11600,
+      "anchor": {
+        "text": "He could do musical harm to the princess.",
+        "cue_start_ms": 4239736,
+        "near": [
+          {
+            "text": "Let's go to the palace. You can talk to the emperor...",
+            "cue_start_ms": 4231144
+          },
+          {
+            "text": "...and tell him that Herr Zummer is an awful choice.",
+            "cue_start_ms": 4235357
+          },
+          {
+            "text": "Between us, no one in the world could do musical harm to the princess.",
+            "cue_start_ms": 4242989
+          }
+        ]
+      },
+      "text": "Leopold Mozart suspected Salieri of pulling strings against his son. Music critic Alex Ross says there’s little evidence that Salieri actually plotted against him.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Amadeus (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+          "quote": "Several members of the Mozart family thought that Salieri used his political clout to minimize his professional rival, including Leopold Mozart (who wrote that \"Salieri and all his supporters\" would \"move heaven and earth to ruin [The Marriage of Figaro]\"), Constanze Mozart (who claimed that her husband sometimes doubted Salieri's intentions towards him), and possibly even Mozart himself (he",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Amadeus (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+          "quote": "privately complained to his father about the Italians' excessive influence on the Austrian music industry).",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Amadeus (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+          "quote": "However, Alex Ross cautioned that \"evidence for Salieri's supposed machinations against Mozart is scant\" and that Mozart had a \"tendency to see plots arrayed against him\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "laugh",
+      "start_ms": 5158390,
+      "duration_ms": 8100,
+      "anchor": {
+        "text": "That was not Mozart laughing, Father.",
+        "cue_start_ms": 5153468,
+        "near": [
+          {
+            "text": "Go on. Mock me. Laugh!",
+            "cue_start_ms": 5145627
+          },
+          {
+            "text": "Go on, Signore. Laugh.",
+            "cue_start_ms": 5166316
+          },
+          {
+            "text": "Show my mediocrity for all to see.",
+            "cue_start_ms": 5169027
+          }
+        ]
+      },
+      "text": "Hulce said the key to finding Mozart’s unmistakable laugh was a bottle of whiskey. He had to finish it first.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Amadeus (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+          "quote": "Tom Hulce reportedly used John McEnroe's mood swings as a source of inspiration for his portrayal of Mozart's unpredictable genius. He claimed he did not find Mozart's signature laugh until he downed a bottle of whiskey.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "encores",
+      "start_ms": 6624606,
+      "duration_ms": 11200,
+      "anchor": {
+        "text": "Nine performances! Nine! That's all it's had! Withdrawn!",
+        "cue_start_ms": 6621606,
+        "near": [
+          {
+            "text": "With one yawn, the composer could still get...",
+            "cue_start_ms": 6614932
+          },
+          {
+            "text": "It's outrageous.",
+            "cue_start_ms": 6629155
+          },
+          {
+            "text": "Still, if the public doesn't like one's work...",
+            "cue_start_ms": 6632533
+          }
+        ]
+      },
+      "text": "The film makes Figaro sound like a flop. After the first three performances the emperor actually had to limit encores because audiences kept asking for more.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Amadeus: the fart jokes can't conceal how laughably wrong this is | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/oct/22/amadeus-reel-history",
+          "quote": "At one point, Mozart did believe that a \"cabal\" opposed him, but neither Salieri nor anyone else succeeded in making Mozart's operas fail. So enraptured were the audiences of The Marriage of Figaro, which the film implies was a flop, that the emperor was obliged to restrict its encores after the first three performances.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "patron",
+      "start_ms": 7390978,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "A man who deserved a Requiem Mass and never got one.",
+        "cue_start_ms": 7387978,
+        "near": [
+          {
+            "text": "What dead?",
+            "cue_start_ms": 7383307
+          },
+          {
+            "text": "Who is dead?",
+            "cue_start_ms": 7385684
+          },
+          {
+            "text": "- Who are you? - I am only a messenger.",
+            "cue_start_ms": 7392858
+          }
+        ]
+      },
+      "text": "The secret commission was real. The patron behind the Requiem was Count Franz von Walsegg, who was mourning his wife.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Amadeus (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+          "quote": "Mozart was indeed commissioned to compose a Requiem Mass by an anonymous benefactor. In reality, the patron turned out to be Count Franz von Walsegg, who was grieving after the death of his wife.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Amadeus: the fart jokes can't conceal how laughably wrong this is | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/oct/22/amadeus-reel-history",
+          "quote": "He doesn't, but he does try to freak Mozart out by dressing up as his dead father and commissioning the Requiem. The Requiem was really commissioned by Count Walsegg-Stuppach, who did try to keep it a secret, though Mozart almost certainly knew his identity.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "visitor",
+      "start_ms": 8217999,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What's this? A Requiem Mass?",
+        "cue_start_ms": 8215999,
+        "near": [
+          {
+            "text": "Is he happy with it?",
+            "cue_start_ms": 8210493
+          },
+          {
+            "text": "- You think I'm in the funeral business? - Leave that alone!",
+            "cue_start_ms": 8219210
+          },
+          {
+            "text": "- Put it down! It's nothing for you! - I'm sorry.",
+            "cue_start_ms": 8223632
+          }
+        ]
+      },
+      "text": "Mozart called the visitor who ordered the Requiem the Grey Messenger after the color of his clothes. The man’s identity remains uncertain.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Amadeus: Strange but True | An Historian Goes to the Movies",
+          "url": "https://aelarsen.wordpress.com/2015/06/14/amadeus-strange-but-true/",
+          "quote": "There is some uncertainty about exactly who Walsegg sent to meet with Mozart; Walsegg told his attorney to arrange it, but the attorney probably sent one of his clerks. Mozart referred to his visitor as the Grey Messenger, because the man was dressed all in grey.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Amadeus: Strange but True | An Historian Goes to the Movies",
+          "url": "https://aelarsen.wordpress.com/2015/06/14/amadeus-strange-but-true/",
+          "quote": "It’s not clear whether Mozart understood that Walsegg was the ultimate commissioner or not; he may genuinely not have known whom the work was going to, or he may have simply played along with the ruse to humor his patron.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dictation",
+      "start_ms": 9609223,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Trumpets in D, tonic and dominant, first and third beats.",
+        "cue_start_ms": 9607223,
+        "near": [
+          {
+            "text": "Trumpets and timpani. Trumpets in D. Listen.",
+            "cue_start_ms": 9600675
+          },
+          {
+            "text": "- I don't understand! - Listen!",
+            "cue_start_ms": 9604553
+          },
+          {
+            "text": "It goes with the harmony!",
+            "cue_start_ms": 9612688
+          }
+        ]
+      },
+      "text": "Salieri never helped write these notes. Mozart’s pupil Franz Süssmayr was with him on his last night and eventually finished the Requiem.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Amadeus: the fart jokes can't conceal how laughably wrong this is | Period and historical films | The Guardian",
+          "url": "https://www.theguardian.com/film/2009/oct/22/amadeus-reel-history",
+          "quote": "Salieri did not, as the film suggests, assist in writing it, though Franz Xaver Süssmayr did.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Amadeus: Strange but True | An Historian Goes to the Movies",
+          "url": "https://aelarsen.wordpress.com/2015/06/14/amadeus-strange-but-true/",
+          "quote": "So she passed the manuscript to Franz Süssmayr, who was Mozart’s pupil and assistant but whom Mozart had considerable disdain for. Süssmayr, however, had been with Mozart on his last night, and so might have had known something of Mozart’s intentions for the incomplete portions of the work",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Amadeus: Strange but True | An Historian Goes to the Movies",
+          "url": "https://aelarsen.wordpress.com/2015/06/14/amadeus-strange-but-true/",
+          "quote": "It was Süssmayr who completed the Requiem, although some scholars have detected the hand of other composers in sections of it.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "credits",
+      "start_ms": 10488329,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Mediocrities everywhere...",
+        "cue_start_ms": 10458684
+      },
+      "text": "Mozart’s Masonic Funeral Music was meant to play over the credits. The filmmakers swapped it for the slow movement of his Piano Concerto No. 20.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Amadeus (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391478042",
+          "quote": "The Masonic Funeral Music was originally intended to play over the closing credits, but was replaced in the film by the second movement of the Piano Concerto No. 20 in D minor (included on the Original Soundtrack Recording).",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

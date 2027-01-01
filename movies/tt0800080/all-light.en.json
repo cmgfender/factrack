@@ -1,0 +1,268 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Incredible Hulk",
+  "ids": {
+    "imdb": "tt0800080"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6720000,
+    "release": "The.Incredible.Hulk.2008.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "seventy-minutes",
+      "start_ms": 60000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hey! That's a great punch.",
+        "cue_start_ms": 255714,
+        "near": [
+          {
+            "text": "Fear no good. So emotion and control.",
+            "cue_start_ms": 302719
+          }
+        ]
+      },
+      "text": "This montage squeezes in the origin. Seventy minutes of footage, mostly origin material, didn't make the final cut.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Seventy minutes of footage, mostly dealing with the origin, were not included in the final cut.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stan-lee",
+      "start_ms": 781864,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "A man drank one of those guarana sodas.",
+        "cue_start_ms": 781864,
+        "near": [
+          {
+            "text": "It's a possible gamma sickness. Milwaukee.",
+            "cue_start_ms": 777026
+          },
+          {
+            "text": "Guess it had a little more kick than he was looking for.",
+            "cue_start_ms": 785535
+          }
+        ]
+      },
+      "text": "The Milwaukee man who gets gamma sickness from the soda is Hulk co-creator Stan Lee.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Hulk co-creator Stan Lee cameos as a man who becomes ill when drinking soda that is poisoned with Banner's blood.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leave-me-alone",
+      "start_ms": 1503585,
+      "duration_ms": 6050,
+      "anchor": {
+        "text": "Leave me alone.",
+        "cue_start_ms": 1503585,
+        "near": [
+          {
+            "text": "No! No!",
+            "cue_start_ms": 1577076
+          }
+        ]
+      },
+      "text": "The Hulk's only line was once going to be \"Betty\" at the end. Leterrier added this one because fans wanted him to talk.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Originally, the Hulk's only line was \"Betty\" at the film's ending, which would have been his first word.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Leterrier was aware that fans wanted him to speak normally and added \"Leave me alone!\" and \"Hulk smash!\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ferrigno-guard",
+      "start_ms": 2270518,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'll tell you what. I got an extra medium. Take it on the house.",
+        "cue_start_ms": 2270518,
+        "near": [
+          {
+            "text": "I'm gonna catch hell if I don't collect. You got to let me try.",
+            "cue_start_ms": 2265680
+          },
+          {
+            "text": "You are the man.",
+            "cue_start_ms": 2281029
+          }
+        ]
+      },
+      "text": "The security guard Banner bribes with a pizza is Lou Ferrigno himself.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Ferrigno also has a cameo appearance in the film as a security guard whom Banner bribes with a pizza.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blonsky-speed",
+      "start_ms": 3230728,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Remember me?",
+        "cue_start_ms": 3230728,
+        "near": [
+          {
+            "text": "Cover me.",
+            "cue_start_ms": 3211333
+          },
+          {
+            "text": "My god, he's doing it.",
+            "cue_start_ms": 3252207
+          }
+        ]
+      },
+      "text": "Blonsky's enhanced sprint, about 30 to 40 mph, was shot by pulling Roth on a harness.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "This made it difficult to film some stunts, including being pulled by a harness to show Blonsky's enhanced 30–40 mile-per-hour running speed.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nyc",
+      "start_ms": 4343631,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I think the subway's probably quickest.",
+        "cue_start_ms": 4343631,
+        "near": [
+          {
+            "text": "It is a long way uptown.",
+            "cue_start_ms": 4341963
+          },
+          {
+            "text": "Me in a metal tube, deep underground,",
+            "cue_start_ms": 4347176
+          }
+        ]
+      },
+      "text": "New York got only a week-long shoot. Most of the film was shot in Toronto.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Afterwards, there was a week-long shoot in New York City",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "Shooting primarily took place in Toronto",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "yonge",
+      "start_ms": 5262007,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "General, you should hear this!",
+        "cue_start_ms": 5262007,
+        "near": [
+          {
+            "text": "Something big just went off down here!",
+            "cue_start_ms": 5259546
+          },
+          {
+            "text": "The hulk is in the street! I repeat, the hulk is in the street!",
+            "cue_start_ms": 5264176
+          }
+        ]
+      },
+      "text": "\"Harlem\" is Toronto's Yonge Street, closed four nights in September. Mayor David Miller was a Hulk fan.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "because mayor David Miller was a Hulk fan and promised to be helpful to the crew when closing Yonge Street for four nights in September",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "green-seal",
+      "start_ms": 6400000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Who's \"we\"?",
+        "cue_start_ms": 6327279,
+        "near": [
+          {
+            "text": "What if I told you we were putting a team together?",
+            "cue_start_ms": 6323734
+          }
+        ]
+      },
+      "text": "It was the first blockbuster to earn the Environmental Media Association's Green Seal, shown in these end credits.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • The Incredible Hulk (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392563253",
+          "quote": "It became the first blockbuster film to receive the Environmental Media Association's Green Seal, which is displayed during the end credits.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

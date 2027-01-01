@@ -1,0 +1,226 @@
+{
+  "format": "factrack/0.2",
+  "title": "Gravity",
+  "ids": {
+    "imdb": "tt1454468"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5460000,
+    "release": "Gravity.2013.1080p.BluRay.x265-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "opening-shot",
+      "start_ms": 150233,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "As Houston recalls, she, uh, took off in your '74 GTO.",
+        "cue_start_ms": 149233,
+        "near": [
+          {
+            "text": "Tijuana. You've told this story, Kowalski.",
+            "cue_start_ms": 146314
+          },
+          {
+            "text": "Engineering requests fuel status on the jetpack prototype.",
+            "cue_start_ms": 153363
+          }
+        ]
+      },
+      "text": "This opening shot runs 13 minutes without a visible cut, the longest in the film. Cuarón trimmed it from 17 minutes.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "AWN • Alfonso Cuarón Talks 'Gravity' (Bill Desowitz, 2014)",
+          "url": "https://www.awn.com/vfxworld/alfonso-cuar%C3%B3n-talks-gravity",
+          "quote": "And never more breathtakingly than in the opening 13-minute shot (the longest in the movie)",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "AWN • Alfonso Cuarón Talks 'Gravity' (Bill Desowitz, 2014)",
+          "url": "https://www.awn.com/vfxworld/alfonso-cuar%C3%B3n-talks-gravity",
+          "quote": "he cut back the opening shot from 17 to 13 minutes",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mmu",
+      "start_ms": 1159992,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...then I figure we got about 90 minutes before we get our asses kicked again.",
+        "cue_start_ms": 1158992,
+        "near": [
+          {
+            "text": "If you factor in our current orbit...",
+            "cue_start_ms": 1157032
+          },
+          {
+            "text": "O2 down to 6 percent.",
+            "cue_start_ms": 1162871
+          }
+        ]
+      },
+      "text": "Kowalski's jet-pack joyride drew criticism: real spacewalks are strictly choreographed in advance.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Gravity (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393199678",
+          "quote": "Kowalski's use of the MMU as his personal jet pack while zipping around in a spacewalk was criticized by Time's Jeffery Kluger as being unrealistic.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Gravity (2013 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393199678",
+          "quote": "NASA's spacewalks are strictly choreographed in advance.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "war-horse",
+      "start_ms": 2270000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You have beautiful blue eyes.",
+        "cue_start_ms": 2148814,
+        "near": [
+          {
+            "text": "You have beautiful...",
+            "cue_start_ms": 2146729
+          },
+          {
+            "text": "I have brown eyes.",
+            "cue_start_ms": 2150775
+          }
+        ]
+      },
+      "text": "For floating shots like this, Bullock hung from a 12-wire rig, puppeteered by puppeteers from the play War Horse.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide • Gravity: vfx that's anything but down to earth (Mike Seymour, 2013)",
+          "url": "https://www.fxguide.com/?p=46873",
+          "quote": "we had a crew of puppeteers that had worked on War Horse",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Science Museum blog • Alfonso Cuarón on the making of Gravity (Roger Highfield, 2014)",
+          "url": "https://blog.sciencemuseum.org.uk/alfonso-cuaron-on-the-making-of-gravity/",
+          "quote": "the pain of being suspended on 12 wires like a glorified marionette",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "undocking",
+      "start_ms": 3090087,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Okay, all right.",
+        "cue_start_ms": 3089087,
+        "near": [
+          {
+            "text": "Okay, what do we have?",
+            "cue_start_ms": 3086793
+          },
+          {
+            "text": "Shit.",
+            "cue_start_ms": 3101516
+          }
+        ]
+      },
+      "text": "A real Soyuz undocking takes 50 minutes. The film compresses it, one of the liberties it takes with reality.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "fxguide • Gravity: vfx that's anything but down to earth (Mike Seymour, 2013)",
+          "url": "https://www.fxguide.com/?p=46873",
+          "quote": "There are certain things like the undocking procedure which takes 50 minutes",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tear-3d",
+      "start_ms": 4018056,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Landing... Landing is launching.",
+        "cue_start_ms": 4017056,
+        "near": [
+          {
+            "text": "Landing...",
+            "cue_start_ms": 4013260
+          },
+          {
+            "text": "I said...",
+            "cue_start_ms": 4021644
+          }
+        ]
+      },
+      "text": "Even the floating tear was a scripted 3D moment. The script's original title was Gravity: A Space Suspense in 3-D.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "AWN • Alfonso Cuarón Talks 'Gravity' (Bill Desowitz, 2014)",
+          "url": "https://www.awn.com/vfxworld/alfonso-cuar%C3%B3n-talks-gravity",
+          "quote": "Even the tear drop was a scripted 3-D moment.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "AWN • Alfonso Cuarón Talks 'Gravity' (Bill Desowitz, 2014)",
+          "url": "https://www.awn.com/vfxworld/alfonso-cuar%C3%B3n-talks-gravity",
+          "quote": "The script was originally called Gravity: A Space Suspense in 3-D.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "egypt",
+      "start_ms": 4801550,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Our radar...",
+        "cue_start_ms": 4795000,
+        "near": [
+          {
+            "text": "We've deployed a rescue mission...",
+            "cue_start_ms": 4790829
+          }
+        ]
+      },
+      "text": "Framestore's IT team worked out that on one single-core machine, rendering would have had to start around 5,000 B.C. to finish in time.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide • Gravity: vfx that's anything but down to earth (Mike Seymour, 2013)",
+          "url": "https://www.fxguide.com/?p=46873",
+          "quote": "the rendering would have to have been started at the dawn of the Egyptian civilization to get it finished in time – 5,000 B.C.!",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Reacher: Welcome to Margrave",
+  "ids": {
+    "imdb": "tt9288030"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 3300000,
+    "release": "Reacher.S01E01.Welcome.to.Margrave.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "killing-floor",
+    "neagley",
+    "toronto",
+    "margrave-set",
+    "short-dialogue",
+    "santora",
+    "ritchson",
+    "goodwin",
+    "mcgill",
+    "nielsen",
+    "rotten",
+    "injury",
+    "fitzgerald",
+    "guardian",
+    "renewed"
+  ],
+  "notes": [
+    {
+      "id": "fitzgerald",
+      "start_ms": 2256296,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Roscoe's actually my first name.",
+        "cue_start_ms": 2256296,
+        "near": [
+          {
+            "text": "or just cracks and spills what really went down.",
+            "cue_start_ms": 2249206
+          },
+          {
+            "text": "Smart approach, Officer Roscoe.",
+            "cue_start_ms": 2253085
+          },
+          {
+            "text": "Never met a woman named Roscoe before.",
+            "cue_start_ms": 2260133
+          },
+          {
+            "text": "Yeah, you did.",
+            "cue_start_ms": 2262052
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Roscoe Conklin is Willa Fitzgerald.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "Willa Fitzgerald as Roscoe Conklin, Margrave PD Sergeant",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "goodwin",
+      "start_ms": 330956,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Mr. Reacher, I'm Chief Detective Oscar Finlay.",
+        "cue_start_ms": 330956,
+        "near": [
+          {
+            "text": "No need. I've got it from here.",
+            "cue_start_ms": 321030
+          },
+          {
+            "text": "Take him to the conference room. I'll be in in a moment.",
+            "cue_start_ms": 323407
+          },
+          {
+            "text": "I'll be asking you some questions.",
+            "cue_start_ms": 335044
+          },
+          {
+            "text": "I was informed you were read your rights,",
+            "cue_start_ms": 337713
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Oscar Finlay is Malcolm Goodwin.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "Malcolm Goodwin as Oscar Finlay (guest season 2), Margrave PD Police Captain",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "guardian",
+      "start_ms": 2352601,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Except for my brother Joe.",
+        "cue_start_ms": 2352601,
+        "near": [
+          {
+            "text": "Don't you miss your family?",
+            "cue_start_ms": 2348513
+          },
+          {
+            "text": "I guess so. They're all dead.",
+            "cue_start_ms": 2350307
+          },
+          {
+            "text": "- He's a good guy. - Where's he?",
+            "cue_start_ms": 2354728
+          },
+          {
+            "text": "No idea.",
+            "cue_start_ms": 2358231
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The Guardian called the show far better than Tom Cruise's Reacher movies.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "Lucy Mangan of The Guardian said, \"This rollicking adaptation of Lee Child's man-mountain ex-military sleuth is hugely fun, packed with punchups and far better than Cruise's movie efforts.\"",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "injury",
+      "start_ms": 2007673,
+      "duration_ms": 6600,
+      "anchor": {
+        "text": "What in God's name is a guy like that doing in Margrave?",
+        "cue_start_ms": 2007673,
+        "near": [
+          {
+            "text": "Over 150 closed cases, all successful prosecutions,",
+            "cue_start_ms": 2001250
+          },
+          {
+            "text": "more than 20 fugitives captured.",
+            "cue_start_ms": 2005421
+          },
+          {
+            "text": "What's a guy like that doing in jail?",
+            "cue_start_ms": 2011260
+          },
+          {
+            "text": "Hate to be the one who put him in there.",
+            "cue_start_ms": 2013846
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "During filming Ritchson broke a bone in his shoulder that needed surgery, and tore an abdominal muscle in a fight scene.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "During filming, Ritchson broke a bone in his shoulder, which required surgery. He also tore an abdominal muscle during a fight scene.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "killing-floor",
+      "start_ms": 266642,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Had a passport on him, though.",
+        "cue_start_ms": 266642,
+        "near": [
+          {
+            "text": "So, first things first, what is your name?",
+            "cue_start_ms": 262221
+          },
+          {
+            "text": "Sasquatch don't talk.",
+            "cue_start_ms": 264098
+          },
+          {
+            "text": "Jack Reacher.",
+            "cue_start_ms": 269103
+          },
+          {
+            "text": "- No middle name. - Zip ties?",
+            "cue_start_ms": 270813
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Season one adapts Killing Floor, the very first of Lee Child's Reacher novels.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "a TV series adaptation of Lee Child's Jack Reacher novels was announced by Amazon",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "The first season, based on the first novel in the series, Killing Floor",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "margrave-set",
+      "start_ms": 532616,
+      "duration_ms": 6215,
+      "anchor": {
+        "text": "Greyhound doesn't have a stop in Margrave.",
+        "cue_start_ms": 532616,
+        "near": [
+          {
+            "text": "Well, that's 'cause it was me.",
+            "cue_start_ms": 528195
+          },
+          {
+            "text": "I got off the bus from Tampa and walked to town.",
+            "cue_start_ms": 529738
+          },
+          {
+            "text": "I never said it did.",
+            "cue_start_ms": 533742
+          },
+          {
+            "text": "You just said you got off in Margrave.",
+            "cue_start_ms": 534952
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Margrave doesn't exist. The whole town was built from scratch on a leased farm field in North Pickering, Ontario.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "A temporary townscape was built in North Pickering, Ontario",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "The entire fictional city of Margrave was built from the ground up in a leased farm field in Ontario.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mcgill",
+      "start_ms": 2610984,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "That statue out there? Casper Teale?",
+        "cue_start_ms": 2610984,
+        "near": [
+          {
+            "text": "You name it, Kliner do it.",
+            "cue_start_ms": 2602434
+          },
+          {
+            "text": "Real estate, trucking, chemicals, machine parts.",
+            "cue_start_ms": 2605562
+          },
+          {
+            "text": "His grandson's our mayor.",
+            "cue_start_ms": 2614279
+          },
+          {
+            "text": "He gave Kliner a sweetheart land deal for his factory.",
+            "cue_start_ms": 2616281
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Mayor Grover Teale is Bruce McGill.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "Bruce McGill as Mayor Grover Teale, a crooked politician in league with the Kliner family",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "neagley",
+      "start_ms": 443152,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Commanded the 110th Special Investigations Unit",
+        "cue_start_ms": 443152,
+        "near": [
+          {
+            "text": "One brother, Joe, older by two years.",
+            "cue_start_ms": 439565
+          },
+          {
+            "text": "Retired Army.",
+            "cue_start_ms": 441525
+          },
+          {
+            "text": "of the Military Police.",
+            "cue_start_ms": 445946
+          },
+          {
+            "text": "Took out a few men in the course of your duties.",
+            "cue_start_ms": 448407
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The writers brought in Reacher's old 110th unit comrade Neagley earlier than the books do.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "They also decided to introduce Neagley to the series earlier than in the books.",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "served with Reacher in the Army's 110th Special Investigations Unit as a master sergeant",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nielsen",
+      "start_ms": 2216465,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "No way you could've been in Margrave in time to kill anyone.",
+        "cue_start_ms": 2216465,
+        "near": [
+          {
+            "text": "- That's me. - Greyhound confirmed",
+            "cue_start_ms": 2212544
+          },
+          {
+            "text": "that's their Tampa station two nights ago.",
+            "cue_start_ms": 2214713
+          },
+          {
+            "text": "Common carriers are notoriously difficult.",
+            "cue_start_ms": 2218717
+          },
+          {
+            "text": "N-Nothing without a warrant. How'd you get them to cooperate?",
+            "cue_start_ms": 2221470
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Reacher was Nielsen's most streamed show for its second week, a first for an Amazon production.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "Reacher was the most streamed television series for the week of February 7–13, 2022, according to the Nielsen streaming rankings, the first Amazon production to achieve the feat.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "renewed",
+      "start_ms": 2770310,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I got a town of 1,700 people and two homicides.",
+        "cue_start_ms": 2770310,
+        "near": [
+          {
+            "text": "Easy, Finlay. Watch your language.",
+            "cue_start_ms": 2767474
+          },
+          {
+            "text": "You think this is funny?",
+            "cue_start_ms": 2769017
+          },
+          {
+            "text": "He didn't talk to me the whole time we were in there.",
+            "cue_start_ms": 2772896
+          },
+          {
+            "text": "- I don't believe you. - I don't care.",
+            "cue_start_ms": 2775565
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Amazon renewed the show for a second season just three days after this premiere.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "The first season's episodes were released on February 4, 2022.",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "On February 7, 2022, Amazon Prime Video renewed the series for a second season.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ritchson",
+      "start_ms": 142893,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Coffee-- black-- and peach pie.",
+        "cue_start_ms": 142893,
+        "near": [
+          {
+            "text": "Won't happen again.",
+            "cue_start_ms": 137054
+          },
+          {
+            "text": "♪ Whoo...",
+            "cue_start_ms": 138556
+          },
+          {
+            "text": "Best you're gonna find in Georgia.",
+            "cue_start_ms": 146647
+          },
+          {
+            "text": "...is canceling their enhanced drug enforcement efforts",
+            "cue_start_ms": 153863
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Alan Ritchson was cast as Jack Reacher in September 2020.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "On September 4, 2020, Alan Ritchson was cast in the title role.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rotten",
+      "start_ms": 2537494,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Course, Ms. Roscoe cleared you, so I ain't scared of you none.",
+        "cue_start_ms": 2537494,
+        "near": [
+          {
+            "text": "When a giant stranger gets arrested for murder,",
+            "cue_start_ms": 2531738
+          },
+          {
+            "text": "word gets around.",
+            "cue_start_ms": 2534491
+          },
+          {
+            "text": "My age, I ain't scared of nothing much.",
+            "cue_start_ms": 2542624
+          },
+          {
+            "text": "Yeah, me neither.",
+            "cue_start_ms": 2545252
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Season one scored 92% on Rotten Tomatoes.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "For the first season, the review aggregator website Rotten Tomatoes reported a 92% approval rating",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "santora",
+      "start_ms": 549091,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "So you have no home, no phone.",
+        "cue_start_ms": 549091,
+        "near": [
+          {
+            "text": "I figured I'd learn a bit about him.",
+            "cue_start_ms": 544920
+          },
+          {
+            "text": "I like music.",
+            "cue_start_ms": 547464
+          },
+          {
+            "text": "You get on a bus in Tampa with $212,",
+            "cue_start_ms": 551677
+          },
+          {
+            "text": "a toothbrush and a French war medal",
+            "cue_start_ms": 554638
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Thomas Vincent directed this episode, written by showrunner Nick Santora, who created Scorpion.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "Welcome to Margrave\" Thomas Vincent Nick Santora February 4, 2022",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "Nick Santora, who created Scorpion, was set to write, showrun, and produce the series",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "short-dialogue",
+      "start_ms": 253796,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "But don't worry, I won't kick your ass unless you make me.",
+        "cue_start_ms": 253796,
+        "near": [
+          {
+            "text": "If you step over here, I can process you.",
+            "cue_start_ms": 248624
+          },
+          {
+            "text": "I'm not asking, sir. I'm telling.",
+            "cue_start_ms": 251794
+          },
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 258884
+          },
+          {
+            "text": "All right, I'll be doing your intake.",
+            "cue_start_ms": 260511
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The writers kept Reacher's lines short and direct. He only talks at length to people he respects.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "they would keep his dialogue short and direct and have him only speak longer to people he respects",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "toronto",
+      "start_ms": 773899,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Roscoe, we're taking a ride.",
+        "cue_start_ms": 773899,
+        "near": [
+          {
+            "text": "Preliminary run on your prints turned up nothing.",
+            "cue_start_ms": 768894
+          },
+          {
+            "text": "Bad guys set off bells and whistles right away.",
+            "cue_start_ms": 771730
+          },
+          {
+            "text": "Got a hit on the phone number.",
+            "cue_start_ms": 776318
+          },
+          {
+            "text": "Sorry. Ceramic.",
+            "cue_start_ms": 779988
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Season one was shot around Toronto from April to July 2021.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Reacher (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1392918506",
+          "quote": "Principal photography of the first season took place between April 15 and July 30, 2021, in Toronto.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

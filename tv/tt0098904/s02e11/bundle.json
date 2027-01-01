@@ -1,0 +1,502 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Seinfeld: The Chinese Restaurant",
+  "ids": {
+    "imdb": "tt0098904"
+  },
+  "episode": {
+    "season": 2,
+    "episode": 11
+  },
+  "reference": {
+    "runtime_ms": 1328396,
+    "release": "Seinfeld.S02E11.The.Chinese.Restaurant.720p.WEBrip.AAC.EN-SUB.x264-.MULVAcoded"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "cartwright",
+    "clock",
+    "egg",
+    "sister",
+    "cohen",
+    "holiday",
+    "kramer",
+    "door",
+    "missing",
+    "cards",
+    "fast",
+    "hotel"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 1328396,
+      "notes": {
+        "cards": 1108961,
+        "cartwright": 1257045,
+        "clock": 162638,
+        "cohen": 130059,
+        "door": 1278988,
+        "egg": 443999,
+        "fast": 762819,
+        "holiday": 81796,
+        "hotel": 483793,
+        "kramer": 255910,
+        "missing": 666126,
+        "sister": 916449
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955712313,
+        "release": "Seinfeld.S02E11.The.Chinese.Restaurant.720p.WEBrip.AAC.EN-SUB.x264-.MULVAcoded.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "cards",
+      "start_ms": 1108961,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Your name?",
+        "cue_start_ms": 1102624,
+        "near": [
+          {
+            "text": "My friend here apparently made a mistake.",
+            "cue_start_ms": 1098870
+          },
+          {
+            "text": "Oh, yes, yes.",
+            "cue_start_ms": 1113553
+          },
+          {
+            "text": "Very beautiful girl. Very beautiful. Your girlfriend?",
+            "cue_start_ms": 1115305
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "An early draft let them plan ahead for the next wait. George suggested cards for himself and a jigsaw puzzle for Jerry, entirely penguins.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "In the original draft, the three friends also discussed how to spend the long waiting period in the future, with George suggesting they bring a deck of cards and that Jerry bring a jigsaw puzzle with nothing but penguins.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cartwright",
+      "start_ms": 1257045,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "Well, me either. I'm going to Sky Burger.",
+        "cue_start_ms": 1262180,
+        "near": [
+          {
+            "text": "I missed her.",
+            "cue_start_ms": 1244910
+          },
+          {
+            "text": "Who's Cartwright?",
+            "cue_start_ms": 1246579
+          },
+          {
+            "text": "- You're not Cartwright. - Of course I'm not Cartwright!",
+            "cue_start_ms": 1253045
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Spike Feresten later explained the host’s leap from Costanza to Cartwright. Costanza rhymes with Bonanza, and the family on Bonanza are the Cartwrights.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "Staff writer Spike Feresten later said that the host's calling George \"Cartwright\" instead of \"Costanza\" referenced Bonanza; \"Bonanza\" rhymes with \"Costanza\" and the show's main characters are the Cartwright family.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Classic 'Seinfeld' Joke Is Revealed To Be A Huge Easter Egg | HuffPost Entertainment",
+          "url": "https://www.huffpost.com/entry/seinfeld-easter-egg_n_7426388",
+          "quote": "The Big Reveal: \"Costanza (sounds like) 'Bonanza' = Cartwright\"",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "clock",
+      "start_ms": 162638,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Plan 9 from Outer Space.",
+        "cue_start_ms": 159638,
+        "near": [
+          {
+            "text": "I couldn't have dinner with him.",
+            "cue_start_ms": 157385
+          },
+          {
+            "text": "One night only. The big screen.",
+            "cue_start_ms": 161432
+          },
+          {
+            "text": "You know, it's a public phone. You're not supposed to just chitchat.",
+            "cue_start_ms": 166312
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The movie was a concession to NBC. Writer Larry Charles gave the gang a screening they could miss so the wait would have a deadline.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "NBC disagreed and objected to the broadcast of the episode. To satisfy the executives, staff writer Larry Charles suggested a storyline that entailed the group heading to a one-night screening of Plan 9 from Outer Space, thus introducing a \"ticking clock\" scenario to the story.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cohen",
+      "start_ms": 130059,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "That'll be five, 10 minutes.",
+        "cue_start_ms": 128436,
+        "near": [
+          {
+            "text": "Well, what is it?",
+            "cue_start_ms": 119926
+          },
+          {
+            "text": "- What do you wanna do? - Let's go someplace else.",
+            "cue_start_ms": 135277
+          },
+          {
+            "text": "We haven't got much time before the movie.",
+            "cue_start_ms": 140158
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Larry David got the idea waiting for a table with Jerry Seinfeld. The real place was Genghis Cohen in Los Angeles.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "Larry David came up with the idea while he and Seinfeld were waiting for a table at Genghis Cohen, a Chinese restaurant in the Fairfax District of Los Angeles.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "door",
+      "start_ms": 1278988,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "I guess I'll just go to my uncle's.",
+        "cue_start_ms": 1274611,
+        "near": [
+          {
+            "text": "Well, I can't go to a bad movie by myself.",
+            "cue_start_ms": 1267811
+          },
+          {
+            "text": "What, am I gonna make sarcastic remarks to strangers?",
+            "cue_start_ms": 1270606
+          },
+          {
+            "text": "Hunger will make people do amazing things.",
+            "cue_start_ms": 1289920
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look by the door. Michael Richards missed the episode, but his stand-in Norman Brenner has been sitting there since the gang walked in.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "Norman Brenner, Richards' stand-in, appears as an extra; he is sitting by the door of the restaurant when George, Jerry, and Elaine enter, and is still at the same spot when they leave.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "egg",
+      "start_ms": 443999,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "I'll give you 25 if you let me do it.",
+        "cue_start_ms": 440999,
+        "near": [
+          {
+            "text": "I know this sounds crazy, but the two men standing behind me...",
+            "cue_start_ms": 432447
+          },
+          {
+            "text": "What did she say? What did she say?",
+            "cue_start_ms": 445462
+          },
+          {
+            "text": "- Will someone tell me what she said? - Twenty-five dollars?",
+            "cue_start_ms": 447631
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Listen to the diners trying to work out what Elaine just offered. One of the voices at the table belongs to Larry David.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "Larry David's voice can be heard among the group of elderly people from whom Elaine tries to buy an egg-roll.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fast",
+      "start_ms": 762819,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "Mr. Cohen, very nice man.",
+        "cue_start_ms": 759819,
+        "near": [
+          {
+            "text": "Oh, no. Mr. Cohen always here.",
+            "cue_start_ms": 751809
+          },
+          {
+            "text": "He's always here? What does that mean? What does that mean?",
+            "cue_start_ms": 755647
+          },
+          {
+            "text": "Is this a dream?",
+            "cue_start_ms": 770289
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "All this waiting made for a remarkably quick shoot. Staying in one place cut the usual filming time roughly in half.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "Filming took place at CBS Studio Center in Studio City, Los Angeles, California, where all filming for the second season took place. As only one location was used, it took roughly half of the time it usually took for an episode to be filmed. Cast members have remarked that the filming was shorter than on any other episode.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "holiday",
+      "start_ms": 81796,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "Start sweeping. You sweep, sweep, sweep.",
+        "cue_start_ms": 87348,
+        "near": [
+          {
+            "text": "I tell you what they should do. They should combine the two jobs.",
+            "cue_start_ms": 75501
+          },
+          {
+            "text": "Make it one job. Cop/Garbage man.",
+            "cue_start_ms": 78796
+          },
+          {
+            "text": "I always see cops walking around with nothing to do. Grab a broom.",
+            "cue_start_ms": 83093
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The first draft opened with an conversation about everybody’s least favorite holiday. Somehow the rewrite gave us a cop with a broom.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "A few changes were made; in the first draft of the script, George, Jerry, and Elaine entered the restaurant talking about their least favorite holiday. In the version that aired, they talk about combining the jobs of policemen and garbagemen into a single job.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hotel",
+      "start_ms": 483793,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Well, if you were here first...",
+        "cue_start_ms": 477665,
+        "near": [
+          {
+            "text": "- I won't be long. - That's not the point.",
+            "cue_start_ms": 471784
+          },
+          {
+            "text": "The point is I was here first.",
+            "cue_start_ms": 475162
+          },
+          {
+            "text": "We're supposed to act in a civilized way!",
+            "cue_start_ms": 492349
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "A deleted scene blamed George’s pulled hamstring on hotel sheets tucked too tight. The injury resurfaced in “The Limo,” the sheets in “The Trip.”",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "One scene was cut before broadcast, featuring George explaining that he suffered a pulled hamstring in a hotel bed, with the covers tucked so tightly that he could not kick them loose.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "George's hamstring injury was later worked into \"The Limo\" in season 3, and George is again tormented by tucked hotel bedcovers in \"The Trip\" in season 4.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kramer",
+      "start_ms": 255910,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "- What's your name? - Seinfeld.",
+        "cue_start_ms": 252910,
+        "near": [
+          {
+            "text": "Didn't those people just come in?",
+            "cue_start_ms": 247613
+          },
+          {
+            "text": "- I believe we were ahead of them. - Yeah.",
+            "cue_start_ms": 250241
+          },
+          {
+            "text": "No, no. They were here before.",
+            "cue_start_ms": 264924
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Larry David still thought of Kramer as a guy who never went out with the others. Michael Richards hated missing what he saw as a breakthrough episode.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "David explained that the reason for Kramer's absence was because, during Seinfeld's early seasons, the character never left his apartment and did not go out with the other three. Richards was still displeased with the absence of his character, as he felt the episode was a breakthrough",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "missing",
+      "start_ms": 666126,
+      "duration_ms": 10200,
+      "anchor": {
+        "text": "I hate this place.",
+        "cue_start_ms": 668507,
+        "near": [
+          {
+            "text": "It took me three days of phone calls to get her to agree to see me again.",
+            "cue_start_ms": 659496
+          },
+          {
+            "text": "Now she's waiting for me to call, and she's still on the phone.",
+            "cue_start_ms": 663126
+          },
+          {
+            "text": "I don't know why we came here. I am never coming back here again.",
+            "cue_start_ms": 670676
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "NBC’s Warren Littlefield read this script and thought some pages were missing. To Larry David, just keeping George off the phone was a story.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "Executive Warren Littlefield commented that he thought there were pages missing from the script he had received. David argued that each character had a storyline: Jerry's story was he recognized a woman but did not know from where; Elaine's story was that she was very hungry; and George's story was that he was unable to use the phone.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sister",
+      "start_ms": 916449,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "You don't understand.",
+        "cue_start_ms": 921043,
+        "near": [
+          {
+            "text": "Unfortunately, nobody ever disappears.",
+            "cue_start_ms": 901354
+          },
+          {
+            "text": "- It's just a movie. - Just a movie?",
+            "cue_start_ms": 918332
+          },
+          {
+            "text": "This isn't Plans 1-8 from Outer Space.",
+            "cue_start_ms": 922628
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jerry just mentioned his sister for the only time in the entire series. In real life Jerry Seinfeld has an older sister named Carolyn.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia • The Chinese Restaurant",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388636099",
+          "quote": "At one point in the episode, Jerry mentions having a sister; however, she is never mentioned again in the series. In real life, Seinfeld has an older sister named Carolyn.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

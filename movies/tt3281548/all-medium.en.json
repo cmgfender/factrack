@@ -1,0 +1,690 @@
+{
+  "format": "factrack/0.2",
+  "title": "Little Women",
+  "ids": {
+    "imdb": "tt3281548"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7605272,
+    "release": "Little.Women.2019.eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "seventh-adaptation",
+      "start_ms": 101736,
+      "duration_ms": 8000,
+      "anchor": {
+        "text": "Excuse me. I was looking for the Weekly Volcano office.",
+        "cue_start_ms": 101736,
+        "near": [
+          {
+            "text": "I wish to see Mr. Dashwood.",
+            "cue_start_ms": 105740
+          },
+          {
+            "text": "A friend of mine desired me to offer a story by her.",
+            "cue_start_ms": 110243
+          },
+          {
+            "text": "She... She wrote it.",
+            "cue_start_ms": 114048
+          }
+        ]
+      },
+      "text": "Greta Gerwig both wrote and directed this one, the seventh time Louisa May Alcott's 1868 novel has been turned into a film.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "Little Women is a 2019 American period drama film written and directed by Greta Gerwig. It is the seventh film adaptation of the 1868 novel by Louisa May Alcott.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "arboretum-paris",
+      "start_ms": 477878,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "- Come back this instant! - Oh, Aunt March.",
+        "cue_start_ms": 477878,
+        "near": [
+          {
+            "text": "Don't be, Amy. I... I'm not.",
+            "cue_start_ms": 470304
+          },
+          {
+            "text": "Amy March!",
+            "cue_start_ms": 476544
+          },
+          {
+            "text": "Come. Come on.",
+            "cue_start_ms": 479814
+          },
+          {
+            "text": "- Aren't you looking grand? - Get him off me!",
+            "cue_start_ms": 482283
+          }
+        ]
+      },
+      "text": "This Paris park is no such thing: the scene with Pugh, Chalamet and Streep was shot at Harvard's Arnold Arboretum.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "Harvard University's Arnold Arboretum was used to shoot a scene set in a 19th century Paris park with Pugh, Chalamet, and Streep.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lady-bird-reunion",
+      "start_ms": 839039,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Yes, Mr. Laurence, but I'm not Miss March. I'm only Jo.",
+        "cue_start_ms": 839039,
+        "near": [
+          {
+            "text": "Mm, so do I. Heh.",
+            "cue_start_ms": 834968
+          },
+          {
+            "text": "Miss March, isn't it?",
+            "cue_start_ms": 836937
+          },
+          {
+            "text": "And I'm not Mr. Laurence, I'm only Laurie.",
+            "cue_start_ms": 842009
+          },
+          {
+            "text": "Don't you dance?",
+            "cue_start_ms": 849551
+          }
+        ]
+      },
+      "text": "A reunion: Gerwig had already directed Ronan and Chalamet in her solo debut, Lady Bird.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "Gerwig had previously worked with Ronan and Chalamet in her solo directorial debut film, Lady Bird (2017)",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pugh-lady-macbeth",
+      "start_ms": 1212312,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "- What do you think? - I despise you.",
+        "cue_start_ms": 1212312,
+        "near": [
+          {
+            "text": "Amy, please. Amy.",
+            "cue_start_ms": 1208009
+          },
+          {
+            "text": "Do you want to know what I think of you?",
+            "cue_start_ms": 1210343
+          },
+          {
+            "text": "- Why do you despise me? - With every chance",
+            "cue_start_ms": 1213981
+          },
+          {
+            "text": "of being good, happy and useful,",
+            "cue_start_ms": 1215917
+          }
+        ]
+      },
+      "text": "Pugh was pursued for this cast on the strength of her work in Lady Macbeth.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "she sought to cast Pugh after seeing her in Lady Macbeth (2016)",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "overlapping-lines",
+      "start_ms": 1557024,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "Won't be Christmas without any presents.",
+        "cue_start_ms": 1557024,
+        "near": [
+          {
+            "text": "last night, Poison.",
+            "cue_start_ms": 1554055
+          },
+          {
+            "text": "No, no poison. It's Christmas.",
+            "cue_start_ms": 1555156
+          },
+          {
+            "text": "- It's dreadful being poor. - It's not fair.",
+            "cue_start_ms": 1558993
+          },
+          {
+            "text": "How come some girls have pretty things",
+            "cue_start_ms": 1561228
+          }
+        ]
+      },
+      "text": "The chatter is scripted: the lines were written on top of one another, and each actor was expected to come in on an exact word.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: Greta Gerwig Says Meryl Streep Inspired a Powerful Scene in 'Little Women' (2019)",
+          "url": "https://www.hollywoodreporter.com/news/greta-gerwig-says-meryl-streep-inspired-a-powerful-scene-little-women-1251906",
+          "quote": "there'd be lines on top of one another and exactly where the line was, you'd be expected to come in on that word.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "streep-good-lines",
+      "start_ms": 2107374,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Is there a reason you stopped reading Belsham?",
+        "cue_start_ms": 2107374,
+        "near": [
+          {
+            "text": "- Josephine. - Yes?",
+            "cue_start_ms": 2101401
+          },
+          {
+            "text": "- Oh! Josephine. - Yes? Here.",
+            "cue_start_ms": 2104005
+          },
+          {
+            "text": "I'm sorry. I'll continue.",
+            "cue_start_ms": 2110678
+          },
+          {
+            "text": "You mind yourself, deary. Someday you'll need me",
+            "cue_start_ms": 2114549
+          }
+        ]
+      },
+      "text": "Meryl Streep claimed this part herself. She told Gerwig she would be Aunt March, adding: write me some good lines.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: Greta Gerwig Says Meryl Streep Inspired a Powerful Scene in 'Little Women' (2019)",
+          "url": "https://www.hollywoodreporter.com/news/greta-gerwig-says-meryl-streep-inspired-a-powerful-scene-little-women-1251906",
+          "quote": "Meryl Streep did just tell me that she was going to be in it. Because she loves the book and she told me … 'I'll be Aunt March.' She said, 'Write me some good lines.'",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "evil-fairy",
+      "start_ms": 2881081,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "- I burnt it up! - Marmee!",
+        "cue_start_ms": 2881081,
+        "near": [
+          {
+            "text": "I haven't got it, I don't know where it is, and I don't care.",
+            "cue_start_ms": 2876377
+          },
+          {
+            "text": "- Tell me, or I'll make you! - Ahh!",
+            "cue_start_ms": 2879380
+          },
+          {
+            "text": "I burnt your book. I told you I'd make you pay, and I did!",
+            "cue_start_ms": 2883317
+          },
+          {
+            "text": "All right, Jo! Jo! Jo! Please get off her!",
+            "cue_start_ms": 2887555
+          }
+        ]
+      },
+      "text": "Amy's fairy wings and corset while she burns the book were Florence Pugh's idea. Gerwig loved turning her into a little evil fairy.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: Greta Gerwig Says Meryl Streep Inspired a Powerful Scene in 'Little Women' (2019)",
+          "url": "https://www.hollywoodreporter.com/news/greta-gerwig-says-meryl-streep-inspired-a-powerful-scene-little-women-1251906",
+          "quote": "Pugh came up with the idea of Amy wearing fairy wings and a corset while burning books in one scene. \"She made her into a little evil fairy, which is such a great idea,\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "desplat-mozart-bowie",
+      "start_ms": 3335503,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "You're the musical girl, huh?",
+        "cue_start_ms": 3335503,
+        "near": [
+          {
+            "text": "Oh, sir, they do care.",
+            "cue_start_ms": 3330298
+          },
+          {
+            "text": "Very, very much.",
+            "cue_start_ms": 3333333
+          },
+          {
+            "text": "I love it dearly. And I'll come",
+            "cue_start_ms": 3337171
+          },
+          {
+            "text": "if you are quite sure nobody will hear me and be disturbed.",
+            "cue_start_ms": 3339841
+          }
+        ]
+      },
+      "text": "Alexandre Desplat wrote the score; Gerwig asked for music that was a mix of Mozart meeting Bowie.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "French composer Alexandre Desplat composed the score.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "Desplat said in an interview that Gerwig specified that she would like the music to be \"a mix of Mozart meeting Bowie\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "streep-lunch-speech",
+      "start_ms": 3962129,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "that money would belong to my husband",
+        "cue_start_ms": 3962129,
+        "near": [
+          {
+            "text": "Not enough to earn a living or to support my family.",
+            "cue_start_ms": 3955489
+          },
+          {
+            "text": "If I had my own money, which I don't,",
+            "cue_start_ms": 3959960
+          },
+          {
+            "text": "the moment we got married.",
+            "cue_start_ms": 3963964
+          },
+          {
+            "text": "If we had children, they would be his, not mine.",
+            "cue_start_ms": 3965567
+          }
+        ]
+      },
+      "text": "This speech grew out of a lunch with Meryl Streep. Gerwig says she took Streep's words basically verbatim and gave them to Florence.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: Greta Gerwig Says Meryl Streep Inspired a Powerful Scene in 'Little Women' (2019)",
+          "url": "https://www.hollywoodreporter.com/news/greta-gerwig-says-meryl-streep-inspired-a-powerful-scene-little-women-1251906",
+          "quote": "Greta Gerwig shared that a lunch conversation with Meryl Streep inspired the dialogue for an enlightening scene in Little Women.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "The Hollywood Reporter: Greta Gerwig Says Meryl Streep Inspired a Powerful Scene in 'Little Women' (2019)",
+          "url": "https://www.hollywoodreporter.com/news/greta-gerwig-says-meryl-streep-inspired-a-powerful-scene-little-women-1251906",
+          "quote": "So I basically verbatim took that and gave that to Florence.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lived-together",
+      "start_ms": 4352587,
+      "duration_ms": 6700,
+      "anchor": {
+        "text": "Well, it doesn't affect the fate of the nation, so don't wail.",
+        "cue_start_ms": 4352587,
+        "near": [
+          {
+            "text": "- Oh! - Jo! Your hair!",
+            "cue_start_ms": 4347281
+          },
+          {
+            "text": "- Your one beauty. - You look like a boy.",
+            "cue_start_ms": 4350450
+          },
+          {
+            "text": "Oh, I'm so proud you're my daughter.",
+            "cue_start_ms": 4356858
+          },
+          {
+            "text": "I was just crazy to do something for Father.",
+            "cue_start_ms": 4359392
+          }
+        ]
+      },
+      "text": "To build sibling chemistry, the main cast lived together in one house for a short time before filming.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "the main cast lived together in a house for a short period prior to filming to cultivate sibling-like chemistry.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "35mm",
+      "start_ms": 4749883,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "The piano is yours.",
+        "cue_start_ms": 4749883,
+        "near": [
+          {
+            "text": "You remind me...",
+            "cue_start_ms": 4741643
+          },
+          {
+            "text": "so much of my little girl.",
+            "cue_start_ms": 4744144
+          },
+          {
+            "text": "I should have given it to you long ago.",
+            "cue_start_ms": 4751418
+          },
+          {
+            "text": "My child...",
+            "cue_start_ms": 4756591
+          }
+        ]
+      },
+      "text": "No digital here: cinematographer Yorick Le Saux shot the film on 35 mm film stock.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "Cinematographer Yorick Le Saux shot on 35 mm film.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fruitlands",
+      "start_ms": 5116183,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "I sold the fabric to Sallie.",
+        "cue_start_ms": 5116183,
+        "near": [
+          {
+            "text": "- John, I... - It's all settled.",
+            "cue_start_ms": 5112547
+          },
+          {
+            "text": "John, I really can't.",
+            "cue_start_ms": 5113881
+          },
+          {
+            "text": "You did?",
+            "cue_start_ms": 5120387
+          },
+          {
+            "text": "I don't want you to be unhappy.",
+            "cue_start_ms": 5123791
+          }
+        ]
+      },
+      "text": "Meg and John's home is the Shaker museum at Fruitlands in Harvard, a property where Alcott and her family once lived.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "The Shaker museum in the Fruitlands of Harvard, a property in which Alcott and her family had once resided, was used as the location of Meg and John's home.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "watson-for-stone",
+      "start_ms": 5513180,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "Let's just run away together.",
+        "cue_start_ms": 5513180,
+        "near": [
+          {
+            "text": "- Jo... - And you should be an actress,",
+            "cue_start_ms": 5508943
+          },
+          {
+            "text": "and you should have a life on the stage.",
+            "cue_start_ms": 5511112
+          },
+          {
+            "text": "- I want to get married. - Oh, why?",
+            "cue_start_ms": 5514882
+          },
+          {
+            "text": "Because I love him.",
+            "cue_start_ms": 5517518
+          }
+        ]
+      },
+      "text": "Emma Watson was a replacement: Emma Stone was cast first but dropped out over scheduling clashes with promoting The Favourite.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "Emma Watson joined the cast that same month, replacing Stone who dropped out due to scheduling conflicts with promoting The Favourite.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ronan-nomination",
+      "start_ms": 5908375,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "I'm homely, I'm awkward, and I'm odd.",
+        "cue_start_ms": 5908375,
+        "near": [
+          {
+            "text": "for your fine house, but I wouldn't.",
+            "cue_start_ms": 5904606
+          },
+          {
+            "text": "- Yes, you would, Jo. - Look at me.",
+            "cue_start_ms": 5906875
+          },
+          {
+            "text": "- I love you, Jo. - And you'd be ashamed of me.",
+            "cue_start_ms": 5910344
+          },
+          {
+            "text": "- I love you, Jo. - And we would quarrel",
+            "cue_start_ms": 5912580
+          }
+        ]
+      },
+      "text": "Saoirse Ronan's Jo earned her a Best Actress nomination, one of the film's six at the 92nd Academy Awards.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "At the 92nd Academy Awards, Little Women received six nominations, including for Best Picture, Best Actress (Ronan), Best Supporting Actress (Pugh), Best Adapted Screenplay and Best Original Score",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "It stars an ensemble cast consisting of Saoirse Ronan, Emma Watson, Florence Pugh",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "laurie-dylan",
+      "start_ms": 6349449,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "- Teddy! Oh, you're back. - Are you glad to see me, then?",
+        "cue_start_ms": 6349449,
+        "near": [
+          {
+            "text": "Oh, I was worried.",
+            "cue_start_ms": 6356090
+          },
+          {
+            "text": "Mm. Here, come sit.",
+            "cue_start_ms": 6358593
+          }
+        ]
+      },
+      "text": "Laurie's look borrows from a young Bob Dylan and the Teddy Boy subculture, as well as a James Tissot painting.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "Durran incorporated \"modern references\" and used \"a young Bob Dylan\", the Teddy Boy subculture, and French artist James Tissot's painting The Circle of the Rue Royale as inspirations to style Laurie.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alcott-letters",
+      "start_ms": 6932032,
+      "duration_ms": 6600,
+      "anchor": {
+        "text": "Well, it's just about our little life.",
+        "cue_start_ms": 6932032,
+        "near": [
+          {
+            "text": "I started something, but I don't think it's very good.",
+            "cue_start_ms": 6924191
+          },
+          {
+            "text": "- Everyone likes what you write. - No, they don't.",
+            "cue_start_ms": 6927394
+          },
+          {
+            "text": "I do.",
+            "cue_start_ms": 6930431
+          },
+          {
+            "text": "Well, who will be interested in a story",
+            "cue_start_ms": 6935670
+          }
+        ]
+      },
+      "text": "Gerwig's script drew on Alcott's own letters and diaries, plus 19th-century paintings of young women.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "using Alcott's letters and diaries as well as \"19th-century paintings of young women\" as inspirations",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "different-ending",
+      "start_ms": 7389357,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "No, it isn't the right ending.",
+        "cue_start_ms": 7389357,
+        "near": [
+          {
+            "text": "Who cares?",
+            "cue_start_ms": 7385385
+          },
+          {
+            "text": "Girls want to see women married, not consistent.",
+            "cue_start_ms": 7386988
+          },
+          {
+            "text": "The right ending is the one that sells.",
+            "cue_start_ms": 7391158
+          },
+          {
+            "text": "Trust me. If you decide",
+            "cue_start_ms": 7394595
+          }
+        ]
+      },
+      "text": "The ending departs from the novel, wrapping a romance inside Alcott's artistic ambition; Gerwig felt this honors Alcott, who had to satisfy her era.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: Little Women (2019 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382882430",
+          "quote": "The ending differs from that in the novel by depicting \"the pleasures of a romance inside a story about Alcott realizing her artistic ambitions\", which Gerwig believed honors Alcott's true vision given that Alcott had to \"satisfy the era's narrative expectations\".",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

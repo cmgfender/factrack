@@ -1,0 +1,179 @@
+{
+  "format": "factrack/0.2",
+  "title": "Fargo: The Crocodile's Dilemma",
+  "ids": {
+    "imdb": "tt2802850"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 4080000,
+    "release": "Fargo.S01E01.720p.BluRay.x264-DEMAND"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "true-story",
+      "start_ms": 50920,
+      "duration_ms": 6270,
+      "anchor": {
+        "text": "They won't...",
+        "cue_start_ms": 50920,
+        "near": [
+          {
+            "text": "She won't stop, you know?",
+            "cue_start_ms": 52120
+          },
+          {
+            "text": "Day after...",
+            "cue_start_ms": 54880
+          }
+        ]
+      },
+      "text": "Like the original film, the show opens by claiming \"This is a true story\". As with the film, that claim is untrue.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "As with the original film, each episode begins with the superimposed text: This is a true story.",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "As with the film, this claim is untrue.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "calgary",
+      "start_ms": 1072040,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I was thinking maybe a deer, but couldn't find the evidence, so...",
+        "cue_start_ms": 1072040,
+        "near": [
+          {
+            "text": "There's blood here. Hair, too.",
+            "cue_start_ms": 1067440
+          },
+          {
+            "text": "Yeah, saw that.",
+            "cue_start_ms": 1070000
+          }
+        ]
+      },
+      "text": "Snowbound Minnesota here is really Calgary, Alberta, where the show's first season was filmed.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "Calgary, Alberta (seasons 1–3, 5)",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "The first season, set primarily in Minnesota and North Dakota",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mickey",
+      "start_ms": 2313400,
+      "duration_ms": 6325,
+      "anchor": {
+        "text": "Mr. Mickey, you have a phone call.",
+        "cue_start_ms": 2313400,
+        "near": [
+          {
+            "text": "She said me, you doofus.",
+            "cue_start_ms": 2317680
+          },
+          {
+            "text": "Can I come? No.",
+            "cue_start_ms": 2320960
+          }
+        ]
+      },
+      "text": "This call is Malvo posing as an attorney, telling Mickey that Moe inherited everything. Mickey is Atticus Mitchell.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Malvo calls Mickey pretending to be an attorney, and claims Moe inherited everything",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: The Crocodile's Dilemma",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Crocodile%27s_Dilemma&oldid=1387237656",
+          "quote": "Atticus Mitchell as Mickey Hess",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "coens",
+      "start_ms": 3983200,
+      "duration_ms": 6545,
+      "anchor": {
+        "text": "You know, I've been looking for more help in the restaurant.",
+        "cue_start_ms": 3983200,
+        "near": [
+          {
+            "text": "Tuna's for the fish...",
+            "cue_start_ms": 3977760
+          },
+          {
+            "text": "unless you think they'd think that's cannibalism.",
+            "cue_start_ms": 3979760
+          },
+          {
+            "text": "You know, someone to seat customers and answer the phone.",
+            "cue_start_ms": 3986720
+          },
+          {
+            "text": "A hostess?",
+            "cue_start_ms": 3991320
+          }
+        ]
+      },
+      "text": "Joel and Ethan Coen weren't involved at first, but signed on as executive producers after reading Noah Hawley's script.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "Based on Fargo by Joel and Ethan Coen",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Fargo (TV series)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1393974139",
+          "quote": "were originally uninvolved but joined as executive producers after being impressed by Hawley's script for the first season",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

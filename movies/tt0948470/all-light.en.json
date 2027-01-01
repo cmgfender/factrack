@@ -1,0 +1,289 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Amazing Spider-Man",
+  "ids": {
+    "imdb": "tt0948470"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8160000,
+    "release": "The.Amazing.Spider-Man.2012.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "bosco",
+      "start_ms": 259509,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Good morning, Parker.",
+        "cue_start_ms": 259509,
+        "near": [
+          {
+            "text": "Morning, Flash.",
+            "cue_start_ms": 254963
+          },
+          {
+            "text": "Hey. It's Peter, right?",
+            "cue_start_ms": 267517
+          }
+        ]
+      },
+      "text": "Midtown Science's gym is really St. John Bosco High School in Los Angeles. Much of the city was shot in LA, not New York.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Amazing Spider-Man (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+          "quote": "Locations in Los Angeles included the Henry Fonda Theater in Hollywood, the gym of St. John Bosco High School",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "green-sleeve",
+      "start_ms": 1001501,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Like the Parkinson's patient...",
+        "cue_start_ms": 1001501,
+        "near": [
+          {
+            "text": "That's reptiles, for those of you who don't know.",
+            "cue_start_ms": 998581
+          },
+          {
+            "text": "...who watches on in horror as her body...",
+            "cue_start_ms": 1003127
+          }
+        ]
+      },
+      "text": "Ifans wore a green sleeve over his right arm so it could be erased digitally, making Connors an amputee.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Amazing Spider-Man (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+          "quote": "He wore a motion capture suit, a cardboard head and a green sleeve over his right arm. The sleeve allowed his arm to be erased in post-production, which made Connors appear to be an amputee.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "3d-switch",
+      "start_ms": 2440188,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Peptide algorithm accepted.",
+        "cue_start_ms": 2440188,
+        "near": [
+          {
+            "text": "Subject deceased. Pending.",
+            "cue_start_ms": 2438394
+          },
+          {
+            "text": "Regrowth complete.",
+            "cue_start_ms": 2443108
+          }
+        ]
+      },
+      "text": "The plan was to shoot in 2D and convert. With help from 3ality Technica, they switched to shooting real 3D at the last minute.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Amazing Spider-Man (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+          "quote": "Initially, The Amazing Spider-Man was going to be filmed in 2D, then converted to 3D during post-production. However, with the help of the 3D technology company 3ality Technica, the decision was made at the last minute to shoot the film in 3D instead.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gymnast",
+      "start_ms": 3482941,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm swinging here.",
+        "cue_start_ms": 3485941,
+        "near": [
+          {
+            "text": "Hey, watch out.",
+            "cue_start_ms": 3484690
+          }
+        ]
+      },
+      "text": "Stunt coordinator Andy Armstrong studied an Olympic gymnast for that swing. The crew spent months building rigs to put Andrew Garfield and his doubles in the air.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Amazing Spider-Man (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+          "quote": "To determine how Spider-Man should look when swinging from his webs, stunt coordinator Andy Armstrong studied the movements of an Olympic gymnast.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: The Amazing Spider-Man (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+          "quote": "The crew spent months creating rigs that would allow Garfield and his stunt doubles to swing in a way that was not computer-generated.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-suit-tear",
+      "start_ms": 4497201,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hold my mask.",
+        "cue_start_ms": 4497201,
+        "near": [
+          {
+            "text": "Wanna hold this?",
+            "cue_start_ms": 4494615
+          },
+          {
+            "text": "All right.",
+            "cue_start_ms": 4498619
+          }
+        ]
+      },
+      "text": "Garfield admitted he shed a tear the first time he put on the costume.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Amazing Spider-Man (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+          "quote": "Garfield admitted to shedding a tear when he first wore the Spider-Man costume",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stan-lee",
+      "start_ms": 5280000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm getting stronger every day!",
+        "cue_start_ms": 5266345,
+        "near": [
+          {
+            "text": "You won't stop me again.",
+            "cue_start_ms": 5262007
+          }
+        ]
+      },
+      "text": "Watch the library during this fight: Spider-Man co-creator Stan Lee cameos as the librarian, oblivious with his headphones on.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Amazing Spider-Man (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+          "quote": "Spider-Man co-creator Stan Lee has a cameo appearance as a school librarian",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "imax",
+      "start_ms": 6009712,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oscorp.",
+        "cue_start_ms": 6009712,
+        "near": [
+          {
+            "text": "This is my gift to you.",
+            "cue_start_ms": 5998368
+          },
+          {
+            "text": "- Captain Stacy! - What?",
+            "cue_start_ms": 6013633
+          }
+        ]
+      },
+      "text": "One of the climactic scenes was framed at 1.9:1 to fill IMAX screens.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Amazing Spider-Man (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+          "quote": "One of the film's climactic scenes was filmed at a 1.9:1 aspect ratio to optimize it for IMAX viewing.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "india",
+      "start_ms": 6926420,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "One.",
+        "cue_start_ms": 6926420,
+        "near": [
+          {
+            "text": "Two.",
+            "cue_start_ms": 6924001
+          }
+        ]
+      },
+      "text": "In India it opened to $6 million, a record for a Hollywood film there.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Amazing Spider-Man (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+          "quote": "In India, it earned $6.0 million, a record opening for a Hollywood film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blu-ray-doc",
+      "start_ms": 7720000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's begin on page one.",
+        "cue_start_ms": 7611521,
+        "near": [
+          {
+            "text": "Okay, class, open your books.",
+            "cue_start_ms": 7609519
+          }
+        ]
+      },
+      "text": "Fans who bought the Blu-ray got a behind-the-scenes documentary running 90 minutes.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: The Amazing Spider-Man (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1393281602",
+          "quote": "These releases contain a 90-minute behind-the-scenes documentary",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

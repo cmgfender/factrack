@@ -1,0 +1,369 @@
+{
+  "format": "factrack/0.2",
+  "title": "Beetlejuice",
+  "ids": {
+    "imdb": "tt0094721"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5520000,
+    "release": "Beetlejuice.1988.1080p.BluRay.x264.anoXmous"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "vermont",
+      "start_ms": 202280,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Helen got it for me in Oslo.",
+        "cue_start_ms": 202280,
+        "near": [
+          {
+            "text": "Manchurian tung oil. Where did you get this?",
+            "cue_start_ms": 199320
+          },
+          {
+            "text": "Well, there's enough here to do the whole table and the bureau.",
+            "cue_start_ms": 204400
+          }
+        ]
+      },
+      "text": "Winter River, Connecticut doesn't exist. Every outdoor scene was shot in East Corinth, Vermont.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "While the setting is the fictional village of Winter River, Connecticut, all outdoor scenes were filmed in East Corinth, a village in the town of Corinth, Vermont.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scared-sheetless",
+      "start_ms": 762560,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "In the book, rule number two: \"The living usually won't see the dead.\"",
+        "cue_start_ms": 762560,
+        "near": [
+          {
+            "text": "- Can't see you, right? - U h-uh.",
+            "cue_start_ms": 758280
+          },
+          {
+            "text": "- Won't or can't? - It just says \"won't.\"",
+            "cue_start_ms": 768160
+          }
+        ]
+      },
+      "text": "Warner Bros. hated the title and wanted House Ghosts. Burton joked \"Scared Sheetless\" and was horrified when the studio considered it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "Warner Bros. disliked the title Beetlejuice and wanted to call the film House Ghosts. As a joke, Burton suggested the name Scared Sheetless and was horrified when the studio actually considered using it.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cathy",
+      "start_ms": 1110640,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, I forgot to lock the attic door.",
+        "cue_start_ms": 1110640,
+        "near": [
+          {
+            "text": "- What's on the third floor? - Attic space.",
+            "cue_start_ms": 1107560
+          },
+          {
+            "text": "- Did you feel something? - When?",
+            "cue_start_ms": 1121040
+          }
+        ]
+      },
+      "text": "The early script gave the Deetzes a nine-year-old, Cathy, who could talk to ghosts. Skaaren's rewrite merged her into Lydia.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "the Deetze's having a second child, nine-year-old Cathy, who has the ability to communicate with ghosts and befriends the Maitlands",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "eliminated the character of Cathy and merged her central role with that of her older sister Lydia",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "17-minutes",
+      "start_ms": 1537200,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, come on down and see me, folks, I'm the afterlife's leading bio-exorcist.",
+        "cue_start_ms": 1537200,
+        "near": [
+          {
+            "text": "You want to get rid of them pesky living critters?",
+            "cue_start_ms": 1534800
+          },
+          {
+            "text": "Yes, sirree. Come on down here and I want to tell you, I'll do anything.",
+            "cue_start_ms": 1541280
+          }
+        ]
+      },
+      "text": "The title character is on screen for only about 17 minutes of the film.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "NBC Insider",
+          "url": "https://www.nbc.com/nbc-insider/michael-keaton-jimmy-fallon-beetlejuice-screentime-minutes",
+          "quote": "Keaton's total screen time in the original Beetlejuice was actually 17 minutes",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-weeks",
+      "start_ms": 2251640,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, Adam, that guy's in our Cemetery.",
+        "cue_start_ms": 2251640,
+        "near": [
+          {
+            "text": "Well, how do we contact you if we need you again?",
+            "cue_start_ms": 2238440
+          },
+          {
+            "text": "She's right, honey. We just have to keep this simple. We can do this. Come on.",
+            "cue_start_ms": 2255040
+          }
+        ]
+      },
+      "text": "For all his impact, Michael Keaton was on set for only about two and a half weeks.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Yahoo Entertainment",
+          "url": "https://www.yahoo.com/entertainment/beetlejuice-turns-30-michael-keaton-transformed-makeup-moss-nose-made-lips-134611977.html",
+          "quote": "\"Michael Keaton only worked like two and a half weeks on that movie.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "keaton-unknown",
+      "start_ms": 2717080,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Betelgeuse.",
+        "cue_start_ms": 2717080,
+        "near": [
+          {
+            "text": "It's him. Betelgeuse.",
+            "cue_start_ms": 2713480
+          },
+          {
+            "text": "Go ahead, Barbara, say it.",
+            "cue_start_ms": 2720360
+          }
+        ]
+      },
+      "text": "Burton didn't know Michael Keaton's work when Geffen suggested him, but was quickly convinced.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "Burton was unfamiliar with Keaton's work, but was quickly convinced.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "carpet",
+      "start_ms": 3180680,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Otho, are you doing this?",
+        "cue_start_ms": 3180680,
+        "near": [
+          {
+            "text": "I would rather talk about...",
+            "cue_start_ms": 3149240
+          },
+          {
+            "text": "That's cute, Delia.",
+            "cue_start_ms": 3166520
+          }
+        ]
+      },
+      "text": "In the original script the dinner guests stayed put. The vines on the carpet came alive and tied them to their chairs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "Instead of possessing the Deetzes and forcing them to dance during dinner, the Maitlands cause a vine-patterned carpet to come to life and attack them by lashing them to their chairs.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "winged-demon",
+      "start_ms": 3647720,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Betelgeuse, Betelgeuse, Betelgeuse. - Oh, no.",
+        "cue_start_ms": 3647720,
+        "near": [
+          {
+            "text": "Yeah.",
+            "cue_start_ms": 3641240
+          },
+          {
+            "text": "Why are you doing this?",
+            "cue_start_ms": 3653280
+          }
+        ]
+      },
+      "text": "In the first draft Betelgeuse was a winged demon who took the form of a short man. Saying his name three times summoned him but didn't control him.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "envisioned in the first draft as a winged demon who takes on the form of a short man",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "he can be summoned, but not controlled, by saying his name three times",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "box-office",
+      "start_ms": 4306040,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is a presentation. It requires a sense of occasion, a sense of style.",
+        "cue_start_ms": 4306040,
+        "near": [
+          {
+            "text": "Why can't we bring Maxie up here? - You've got a stake in this too.",
+            "cue_start_ms": 4302480
+          },
+          {
+            "text": "- It's so big. How will we get it out? - It's sectional.",
+            "cue_start_ms": 4310720
+          }
+        ]
+      },
+      "text": "It grossed $75.1 million worldwide, the 10th-highest-grossing film of 1988, on a $15 million budget.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "The film eventually grossed $75.1 million worldwide. Beetlejuice was a financial success, recouping its $15 million budget and becoming the 10th-highest-grossing film of 1988.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "afi",
+      "start_ms": 4733600,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "without further delay...",
+        "cue_start_ms": 4733600,
+        "near": [
+          {
+            "text": "Well, I'm back. I feel real good about myself. You know what I mean? So...",
+            "cue_start_ms": 4728560
+          },
+          {
+            "text": "welcome to Winter River Museum of Natural Greed.",
+            "cue_start_ms": 4736640
+          }
+        ]
+      },
+      "text": "The American Film Institute ranked it 88th on its 100 Years...100 Laughs list.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "Beetlejuice was 88th in the American Film Institute's list of 100 Years...100 Laughs.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rnb",
+      "start_ms": 5187640,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This thing reads like stereo instructions.",
+        "cue_start_ms": 5187640,
+        "near": [
+          {
+            "text": "Sounds like Lydia got an A on the Math test. Jeez!",
+            "cue_start_ms": 5190320
+          }
+        ]
+      },
+      "text": "Skaaren's script used R&B, not Harry Belafonte, and was to end with Lydia dancing to \"When a Man Loves a Woman\".",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Beetlejuice",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392790596",
+          "quote": "although his script specified R&B tunes instead of Harry Belafonte and was to have concluded with Lydia dancing to \"When a Man Loves a Woman\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

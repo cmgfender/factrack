@@ -1,0 +1,73 @@
+{
+  "en": {
+    "tier": "gold",
+    "next": [
+      {
+        "need": "coverage",
+        "window_ms": 180000,
+        "have": 0.75,
+        "want": 0.8,
+        "spoilers": false
+      },
+      {
+        "need": "gap",
+        "from_ms": 4901083,
+        "to_ms": 5493292,
+        "longest_ms": 480000,
+        "spoilers": false
+      },
+      {
+        "need": "facts",
+        "have": 34,
+        "want": 38
+      },
+      {
+        "need": "timing",
+        "notes": [
+          "avco",
+          "bank-opening",
+          "blackout",
+          "box-office",
+          "bronson",
+          "cabbie",
+          "cameron",
+          "chain-of-rocks",
+          "cloverfield",
+          "death-wish",
+          "east-st-louis",
+          "ebert",
+          "eyepatch",
+          "fox-theatre",
+          "goldcrest",
+          "heard-dead",
+          "hubley",
+          "liberty-island",
+          "lockout",
+          "metal-gear",
+          "neuromancer",
+          "nightmare",
+          "no-daylight",
+          "novel-tape",
+          "ox-baker",
+          "russell-prep",
+          "score",
+          "sequel",
+          "sixty-seconds",
+          "too-weird",
+          "two-looks",
+          "union-station",
+          "watergate",
+          "wireframe"
+        ]
+      },
+      {
+        "need": "signoff"
+      },
+      {
+        "need": "people",
+        "have": 0,
+        "want": 10
+      }
+    ]
+  }
+}

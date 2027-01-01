@@ -1,0 +1,146 @@
+{
+  "format": "factrack/0.2",
+  "title": "Prison Break: Pilot",
+  "ids": {
+    "imdb": "tt0455275"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 2640000,
+    "release": "Prison.Break.S01E01.720p.BluRay.ReEnc-DeeJayAhmed"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "joliet",
+      "start_ms": 300091,
+      "duration_ms": 6380,
+      "anchor": {
+        "text": "As I was saying, the closest level one facility would be Fox River State Penitentiary.",
+        "cue_start_ms": 300091,
+        "near": [
+          {
+            "text": "- The closest level one facility... - Level one? That's maximum security.",
+            "cue_start_ms": 292250
+          },
+          {
+            "text": "I would ask counsel to refrain from interrupting me.",
+            "cue_start_ms": 296671
+          },
+          {
+            "text": "As for your sentence, I'm setting it at five years.",
+            "cue_start_ms": 304888
+          },
+          {
+            "text": "You'll be eligible for parole in half that time. Sentence to be carried out immediately.",
+            "cue_start_ms": 308016
+          }
+        ]
+      },
+      "text": "Fox River is the real Joliet Prison, closed in 2002. Lincoln's cell, the infirmary and the yard were all shot there.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Prison Break)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Prison_Break)&oldid=1387939767",
+          "quote": "After it was closed down in 2002, Joliet Prison became the set of Prison Break in 2005, standing in as Fox River State Penitentiary on screen. Scenes set in Lincoln's cell, the infirmary and the prison yard were all shot on location at the prison.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spielberg",
+      "start_ms": 1285283,
+      "duration_ms": 7480,
+      "anchor": {
+        "text": "Shah Jahan built the Taj Mahal",
+        "cue_start_ms": 1285283,
+        "near": [
+          {
+            "text": "That's not true, now, is it?",
+            "cue_start_ms": 1274314
+          },
+          {
+            "text": "I know you're a structural engineer, Scofield.",
+            "cue_start_ms": 1278860
+          },
+          {
+            "text": "as a monument to his undying love for his wife.",
+            "cue_start_ms": 1288036
+          },
+          {
+            "text": "My wife is quite fond of the story.",
+            "cue_start_ms": 1291664
+          }
+        ]
+      },
+      "text": "Before Fox, the idea was considered as a 14-part miniseries and drew Steven Spielberg's interest, until War of the Worlds took him away.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Prison Break)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Prison_Break)&oldid=1387939767",
+          "quote": "Prison Break was later considered as a possible 14-part miniseries, which drew the interest of Steven Spielberg before his departure due to his involvement with War of the Worlds.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ratings",
+      "start_ms": 2209038,
+      "duration_ms": 6545,
+      "anchor": {
+        "text": "Infirmary.",
+        "cue_start_ms": 2209038,
+        "near": [
+          {
+            "text": "- You sure it's type 1 diabetes you've got? - Ever since I was a kid.",
+            "cue_start_ms": 2197151
+          },
+          {
+            "text": "- Any tingling, cold sweats? - (phone rings)",
+            "cue_start_ms": 2202407
+          },
+          {
+            "text": "Yes.",
+            "cue_start_ms": 2210623
+          },
+          {
+            "text": "Yeah, he did.",
+            "cue_start_ms": 2213042
+          }
+        ]
+      },
+      "text": "With the next episode, this premiere drew about 10.5 million viewers, ranking first among 18 to 49 year olds that week.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Prison Break)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Prison_Break)&oldid=1387939767",
+          "quote": "The Pilot, along with the following episode was released on Fox with an estimated audience of 10.5 million viewers",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Pilot (Prison Break)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Pilot_(Prison_Break)&oldid=1387939767",
+          "quote": "ranking first in both the 18–49 and 18–34 demographics",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

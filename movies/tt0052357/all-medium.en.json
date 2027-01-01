@@ -1,0 +1,650 @@
+{
+  "format": "factrack/0.2",
+  "title": "Vertigo",
+  "ids": {
+    "imdb": "tt0052357"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7668410,
+    "release": "Vertigo.1958.1080p.BluRay.x264.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "jc-bach",
+      "start_ms": 443026,
+      "duration_ms": 8900,
+      "anchor": {
+        "text": "Midge, the music. Don't you think it's sort of...",
+        "cue_start_ms": 443026,
+        "near": [
+          {
+            "text": "I'm not gonna crack up.",
+            "cue_start_ms": 435852
+          },
+          {
+            "text": "Have you had any dizzy spells this week?",
+            "cue_start_ms": 437979
+          },
+          {
+            "text": "I'm having one right now.",
+            "cue_start_ms": 440315
+          },
+          {
+            "text": "What's this doohickey?",
+            "cue_start_ms": 449449
+          }
+        ]
+      },
+      "text": "Herrmann's score is silent in Midge's scenes. Instead she plays records: here an overture by J. C. Bach, later Mozart's Symphony No. 34.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Alex Ross, The Rest Is Noise: Vertigo (on Bernard Herrmann's score)",
+          "url": "https://www.therestisnoise.com/2006/07/vertigo.html",
+          "quote": "Scottie's bright, sensible ex-fiancee, played by Barbara Bel Geddes, is twice accompanied by background gramophone music: first an overture by J. C. Bach, then Mozart's Symphony No. 34.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ernies-set",
+      "start_ms": 1004504,
+      "duration_ms": 8600,
+      "anchor": {
+        "text": "We're dining at Ernie's first. You can see her there.",
+        "cue_start_ms": 1004504,
+        "near": [
+          {
+            "text": "Scottie, I need a friend, someone I can trust. I'm in a panic about this.",
+            "cue_start_ms": 992575
+          },
+          {
+            "text": "I'm supposed to be retired. I don't want to get mixed up in this darn thing.",
+            "cue_start_ms": 997455
+          },
+          {
+            "text": "Look, we're going to an opening at the opera tonight.",
+            "cue_start_ms": 1001417
+          }
+        ]
+      },
+      "text": "Ernie's was a real restaurant, but the scene was shot on a Paramount copy of it. The owners and maître d' were flown down to appear.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Vertigo (1958)",
+          "url": "https://catalog.afi.com/Catalog/MovieDetails/52788",
+          "quote": "no filming was done in the actual restaurant; instead, both the exterior and the entire interior, with its signature red-flocked walls, were reproduced at Paramount Studios. According to studio press releases, Roland and Victor Gotti, the co-owners of Ernie's, and maître d' Carlo Dotto were flown down",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "carlotta-portrait",
+      "start_ms": 1641724,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Who's the woman in the painting she's looking at?",
+        "cue_start_ms": 1641724,
+        "near": [
+          {
+            "text": "Say, will you tell me something about the lady sitting in there?",
+            "cue_start_ms": 1637886
+          },
+          {
+            "text": "Oh, that's Carlotta.",
+            "cue_start_ms": 1643892
+          },
+          {
+            "text": "You'll find it in the catalog. Portrait of Carlotta.",
+            "cue_start_ms": 1645394
+          },
+          {
+            "text": "May I have this? Yes.",
+            "cue_start_ms": 1648897
+          }
+        ]
+      },
+      "text": "The museum is the real California Palace of the Legion of Honor. The Carlotta portrait was lost after it left the gallery; the other paintings are still there.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "The gallery where Carlotta's painting appears is the California Palace of the Legion of Honor in San Francisco. The Carlotta Valdes portrait was lost after being removed from the gallery, but many of the other paintings in the background of the portrait scenes are still on view.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "argosy",
+      "start_ms": 1995410,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "Pop Leibel. He owns the Argosy Book Shop.",
+        "cue_start_ms": 1995410,
+        "near": [
+          {
+            "text": "Juicy stories, like who shot who in the Embarcadero in August, 1879.",
+            "cue_start_ms": 1987653
+          },
+          {
+            "text": "Pop Leibel. Who?",
+            "cue_start_ms": 1993742
+          },
+          {
+            "text": "Why, what do you want to know?",
+            "cue_start_ms": 1999247
+          },
+          {
+            "text": "I want to know who shot who in the Embarcadero in August, 1879.",
+            "cue_start_ms": 2000415
+          }
+        ]
+      },
+      "text": "The Argosy bookshop was built on the Paramount lot, modeled on the real Argonaut Book Store, which is still near Sutter and Jones.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "Pop Leibel's bookstore, the Argosy, was not a real location, but one recreated on the Paramount lot in imitation of the real-life Argonaut Book Store, which still exists near Sutter and Jones.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "headstone",
+      "start_ms": 2374622,
+      "duration_ms": 9700,
+      "anchor": {
+        "text": "She knows nothing of a grave out at the Mission Dolores?",
+        "cue_start_ms": 2374622,
+        "near": [
+          {
+            "text": "Anyone could become obsessed with the past with a background like that.",
+            "cue_start_ms": 2365947
+          },
+          {
+            "text": "She never heard of Carlotta Valdes.",
+            "cue_start_ms": 2371453
+          },
+          {
+            "text": "Or that old house on Eddy Street? The...",
+            "cue_start_ms": 2377292
+          },
+          {
+            "text": "The portrait at the Palace of the Legion of... Nothing.",
+            "cue_start_ms": 2380128
+          }
+        ]
+      },
+      "text": "The props department left the Carlotta Valdes headstone at Mission Dolores after filming. The mission later removed it as disrespectful to the dead.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "The Carlotta Valdes headstone featured in the film, created by the props department, was left at Mission Dolores. The headstone was later removed, as the mission considered it disrespectful to the dead.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "novak-strike",
+      "start_ms": 2813895,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "I fell into the Bay and you fished me out?",
+        "cue_start_ms": 2813895,
+        "near": [
+          {
+            "text": "There you are.",
+            "cue_start_ms": 2792039
+          },
+          {
+            "text": "Would you like to have some coffee?",
+            "cue_start_ms": 2801757
+          },
+          {
+            "text": "Here, you'd better have some. Or perhaps you'd like a drink.",
+            "cue_start_ms": 2806721
+          },
+          {
+            "text": "You don't remember?",
+            "cue_start_ms": 2821569
+          }
+        ]
+      },
+      "text": "Novak was earning $1,250 a week from Columbia, so she refused to report for work until she got a raise. It worked.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "TCM: Behind the Camera on Vertigo (John M. Miller)",
+          "url": "https://www.tcm.com/articles/89391/behind-the-camera-6-18-and-12-3-vertigo",
+          "quote": "She was striking for more money from her home studio Columbia, who was paying her $1,250 a week even though they were receiving $250,000 for her loan-out for Vertigo and one more picture. The ploy worked and Novak got a raise.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "coit-tower",
+      "start_ms": 3394308,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "I remembered Coit Tower. It led me straight to you.",
+        "cue_start_ms": 3394308,
+        "near": [
+          {
+            "text": "No. No, thank you.",
+            "cue_start_ms": 3386008
+          },
+          {
+            "text": "Well, I couldn't mail it. I didn't know your address, but I had a landmark.",
+            "cue_start_ms": 3390929
+          },
+          {
+            "text": "Well, that's the first time I've been grateful for Coit Tower.",
+            "cue_start_ms": 3397186
+          },
+          {
+            "text": "I hope we will, too.",
+            "cue_start_ms": 3404610
+          }
+        ]
+      },
+      "text": "Coit Tower shows up in the background of many shots. Hitchcock once said he put it in as a phallic symbol.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "Coit Tower appears in many background shots; Hitchcock once said that he included it as a phallic symbol.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tower-matte",
+      "start_ms": 3850639,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "There's a tower, and a bell and a garden below.",
+        "cue_start_ms": 3850639,
+        "near": [
+          {
+            "text": "Well, what else?",
+            "cue_start_ms": 3844424
+          },
+          {
+            "text": "This part is a dream. I think.",
+            "cue_start_ms": 3846635
+          },
+          {
+            "text": "It seems to be in Spain, a village in Spain.",
+            "cue_start_ms": 3856311
+          },
+          {
+            "text": "It clicks off and it's gone.",
+            "cue_start_ms": 3861608
+          }
+        ]
+      },
+      "text": "The mission never had a bell tower like this. The tower in the film is models and matte paintings.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "TCM: Trivia and Fun Facts on Vertigo (John M. Miller)",
+          "url": "https://www.tcm.com/articles/89394/trivia-6-18-and-12-3-vertigo",
+          "quote": "San Juan Bautista, the Spanish mission that features so prominently in the film, never had a bell tower.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "TCM: Trivia and Fun Facts on Vertigo (John M. Miller)",
+          "url": "https://www.tcm.com/articles/89394/trivia-6-18-and-12-3-vertigo",
+          "quote": "The bell tower exterior as seen in the film was created by models and matte paintings.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "burson-tower",
+      "start_ms": 4522685,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "Look, let me go. Please let me go! Listen to me. Listen to me.",
+        "cue_start_ms": 4522685,
+        "near": [
+          {
+            "text": "Look. It's not fair. It's too late.",
+            "cue_start_ms": 4516053
+          },
+          {
+            "text": "It wasn't supposed to happen this way. It shouldn't have happened.",
+            "cue_start_ms": 4517722
+          },
+          {
+            "text": "It had to happen. We're in love. That's all that counts.",
+            "cue_start_ms": 4520099
+          },
+          {
+            "text": "You believe I love you?",
+            "cue_start_ms": 4531402
+          }
+        ]
+      },
+      "text": "For the fall from the tower, Polly Burson dropped 50 feet into a circus net bought from Ringling Bros. Only a glimpse past a window was used.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "American Cinematographer: Vertigo: Hitchcock's Acrophobic Vision",
+          "url": "https://theasc.com/articles/flashback-vertigo",
+          "quote": "For the scene in which Madeleine apparently jumps from the mission tower, Burson fell 50 feet, turning and twisting, into a big circus net purchased recently from the Ringling Bros.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brief-reviews",
+      "start_ms": 4823360,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "on Mr. Ferguson's lack of initiative. He did nothing.",
+        "cue_start_ms": 4823360,
+        "near": [
+          {
+            "text": "he did not make a greater effort the second time.",
+            "cue_start_ms": 4815561
+          },
+          {
+            "text": "But we are not here to pass judgment",
+            "cue_start_ms": 4821442
+          },
+          {
+            "text": "And the law has little to say on the subject of things left undone.",
+            "cue_start_ms": 4827823
+          },
+          {
+            "text": "Nor does his strange behavior after he saw the body fall",
+            "cue_start_ms": 4831535
+          }
+        ]
+      },
+      "text": "Many critics at the time found it slow. Variety called it too long for 'basically only a psychological murder mystery.'",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "Variety wrote that the film showed Hitchcock's \"mastery\", but felt it was \"too long and slow\" for \"what is basically only a psychological murder mystery\".",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brocklebank",
+      "start_ms": 5404483,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Where'd you get this car?",
+        "cue_start_ms": 5404483,
+        "near": [
+          {
+            "text": "I beg your pardon? This... This car?",
+            "cue_start_ms": 5406026
+          },
+          {
+            "text": "Why, I bought it from a man who used to live here, in this apartment building,",
+            "cue_start_ms": 5407778
+          },
+          {
+            "text": "Mr. Gavin Elster. I bought it from him when he moved away.",
+            "cue_start_ms": 5410697
+          }
+        ]
+      },
+      "text": "Gavin and Madeleine's building is 'The Brocklebank' at 1000 Mason Street on Nob Hill, across from the Fairmont, where the cast and crew stayed.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "Gavin and Madeleine's apartment building \"The Brocklebank\" at 1000 Mason Street on Nob Hill still looks essentially the same. It is across the street from the Fairmont Hotel, where Hitchcock usually stayed when he visited the city and where many of the cast and crew stayed during filming.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "early-reveal",
+      "start_ms": 6003081,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Dearest Scottie.",
+        "cue_start_ms": 6003081,
+        "near": [
+          {
+            "text": "And so you found me.",
+            "cue_start_ms": 6005416
+          },
+          {
+            "text": "This is the moment that I dreaded and hoped for.",
+            "cue_start_ms": 6007669
+          },
+          {
+            "text": "Wondering what I would say and do if I ever saw you again.",
+            "cue_start_ms": 6010338
+          }
+        ]
+      },
+      "text": "The novel saves this secret for the very end. Hitchcock chose to reveal it two-thirds of the way in, favoring suspense over surprise.",
+      "category": "adaptation",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "TCM: Vertigo (1958), AFI's Top 100",
+          "url": "https://www.tcm.com/articles/afi-top-100/64090/vertigo-1958",
+          "quote": "The second, and most controversial, change was to reveal the novel's twist ending two-thirds of the way through the movie. Hitchcock later explained to director Francois Truffaut that the change was made to highlight suspense over surprise.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ransohoffs",
+      "start_ms": 6400519,
+      "duration_ms": 6900,
+      "anchor": {
+        "text": "Honest? Right over there's Ransohoffs.",
+        "cue_start_ms": 6400519,
+        "near": [
+          {
+            "text": "There we are.",
+            "cue_start_ms": 6395639
+          },
+          {
+            "text": "Now, we'll get this, and then we'll buy you those clothes.",
+            "cue_start_ms": 6397224
+          },
+          {
+            "text": "It's the best. How much is that?",
+            "cue_start_ms": 6402855
+          },
+          {
+            "text": "That'll be 50 cents. Thank you.",
+            "cue_start_ms": 6404148
+          }
+        ]
+      },
+      "text": "Ransohoff's was a real San Francisco department store, but its interior was rebuilt on the Paramount lot.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "AFI Catalog of Feature Films: Vertigo (1958)",
+          "url": "https://catalog.afi.com/Catalog/MovieDetails/52788",
+          "quote": "The interior of the famed San Francisco department store Ransohoff's was also recreated on the Paramount lot.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "green-neon",
+      "start_ms": 6849593,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "It should be back from your face and pinned at the neck.",
+        "cue_start_ms": 6849593,
+        "near": [
+          {
+            "text": "We tried it. It just didn't seem to suit me.",
+            "cue_start_ms": 6855224
+          },
+          {
+            "text": "Please, Judy.",
+            "cue_start_ms": 6864566
+          }
+        ]
+      },
+      "text": "The green light comes from the hotel's neon sign, but Ebert calls her walk out of the green fog a dreamlike effect.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "RogerEbert.com: Great Movie: Vertigo (Roger Ebert)",
+          "url": "https://www.rogerebert.com/reviews/great-movie-vertigo-1958",
+          "quote": "She locks herself into the bathroom, does the makeover, opens the door and walks toward Scottie out of a haunting green fog that is apparently explained by the neon sign, but is in fact a dreamlike effect.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "In his 1996 review of the film, critic Roger Ebert gave it four stars out of four and included it in his list of The Great Movies.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tristan",
+      "start_ms": 7280190,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "We stood there, and I kissed her for the last time.",
+        "cue_start_ms": 7280190,
+        "near": [
+          {
+            "text": "I'm scared. Oh, no. I have to tell you about Madeleine now.",
+            "cue_start_ms": 7273266
+          },
+          {
+            "text": "Right there.",
+            "cue_start_ms": 7277604
+          },
+          {
+            "text": "And she said, \"If you lose me,",
+            "cue_start_ms": 7282943
+          },
+          {
+            "text": "\"you'll know that I loved you...\" Scottie.",
+            "cue_start_ms": 7284444
+          }
+        ]
+      },
+      "text": "The love music borrows from Wagner's Tristan und Isolde. Alex Ross: the score is 'not an illustration of the film but a metaphor for it.'",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Alex Ross, The Rest Is Noise: Vertigo (on Bernard Herrmann's score)",
+          "url": "https://www.therestisnoise.com/2006/07/vertigo.html",
+          "quote": "His veiled citations indicate in their own way the unstoppable recurrence of the past. Once again, the score is not an illustration of the film but a metaphor for it.",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "Alex Ross, The Rest Is Noise: Vertigo (on Bernard Herrmann's score)",
+          "url": "https://www.therestisnoise.com/2006/07/vertigo.html",
+          "quote": "In the stretch of music entitled ''Scène d'amour,'' he turns to Wagner's ''Tristan und Isolde'' as an example.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sight-sound",
+      "start_ms": 7631958,
+      "duration_ms": 10100,
+      "anchor": {
+        "text": "I walked into danger and let you change me because I loved you,",
+        "cue_start_ms": 7631958,
+        "near": [
+          {
+            "text": "There was nothing that you could prove.",
+            "cue_start_ms": 7624951
+          },
+          {
+            "text": "When I saw you again, I couldn't run away. I loved you so.",
+            "cue_start_ms": 7627287
+          },
+          {
+            "text": "and I wanted you.",
+            "cue_start_ms": 7634585
+          },
+          {
+            "text": "Oh, Scottie. Oh, Scottie, please.",
+            "cue_start_ms": 7636713
+          }
+        ]
+      },
+      "text": "It first appeared on Sight and Sound's critics' list in 1982, at seventh, after Hitchcock's death. By 2012 it had climbed past Citizen Kane to first place.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Vertigo (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+          "quote": "It first entered the list in 1982, after Hitchcock's death, ranking seventh. By 1992 it had advanced to fourth place, by 2002 to second, and in 2012 to first place in both the crime genre and overall, ahead of previous first-place entry Citizen Kane",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "name": "BBC News: Vertigo is named 'greatest film of all time' (2012)",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-19078948",
+          "quote": "The British Film Institute's Sight and Sound magazine polls a selected panel once a decade and Citizen Kane has been its top pick for the last 50 years.",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

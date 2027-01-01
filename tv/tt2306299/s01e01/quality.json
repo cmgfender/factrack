@@ -1,0 +1,53 @@
+{
+  "en": {
+    "tier": "gold",
+    "next": [
+      {
+        "need": "coverage",
+        "window_ms": 180000,
+        "have": 0.67,
+        "want": 0.8,
+        "spoilers": false
+      },
+      {
+        "need": "gap",
+        "from_ms": 2092120,
+        "to_ms": 2631920,
+        "longest_ms": 480000,
+        "spoilers": false
+      },
+      {
+        "need": "facts",
+        "have": 14,
+        "want": 18
+      },
+      {
+        "need": "timing",
+        "notes": [
+          "autocratic",
+          "bjorn",
+          "byrne",
+          "floki",
+          "ireland",
+          "kattegat",
+          "languages",
+          "luggala",
+          "outdoors",
+          "premiere",
+          "reception",
+          "ribs-first",
+          "rollo",
+          "sagas"
+        ]
+      },
+      {
+        "need": "signoff"
+      },
+      {
+        "need": "people",
+        "have": 0,
+        "want": 10
+      }
+    ]
+  }
+}

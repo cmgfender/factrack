@@ -1,0 +1,384 @@
+{
+  "format": "factrack/0.2",
+  "title": "Chernobyl: 1:23:45",
+  "ids": {
+    "imdb": "tt7366338"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 3603771,
+    "release": "Chernobyl.S01E01.1080p.AMZN-WEBRip.x265-PGW-eng"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "dyatlov-sentence",
+      "start_ms": 130187,
+      "duration_ms": 8500,
+      "anchor": {
+        "text": "But instead, ten years for \"criminal mismanagement.\"",
+        "cue_start_ms": 130187,
+        "near": [
+          {
+            "text": "(recorder clicks)",
+            "cue_start_ms": 118813
+          },
+          {
+            "text": "(clears throat)",
+            "cue_start_ms": 120229
+          },
+          {
+            "text": "What does that mean?",
+            "cue_start_ms": 135187
+          },
+          {
+            "text": "No one knows. It doesn't matter.",
+            "cue_start_ms": 137271
+          }
+        ]
+      },
+      "text": "The real Dyatlov did get ten years, the stiffest sentence of the trial, but was freed in a 1990 amnesty after his health declined.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Anatoly Dyatlov",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383304506",
+          "quote": "Dyatlov was sentenced to ten years' imprisonment, the maximum sentence imposed on the defendants.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Anatoly Dyatlov",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383304506",
+          "quote": "Dyatlov was released from prison in 1990 as part of an amnesty, after his health had deteriorated following the accident.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "day-later",
+      "start_ms": 461146,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Man: Lyudmilla?",
+        "cue_start_ms": 461146,
+        "near": [
+          {
+            "text": "-(distant explosion) -(gasps)",
+            "cue_start_ms": 457271
+          },
+          {
+            "text": "(dogs barking outside)",
+            "cue_start_ms": 462730
+          },
+          {
+            "text": "(barking continuing)",
+            "cue_start_ms": 480438
+          }
+        ]
+      },
+      "text": "The show times Legasov's suicide to the second anniversary, at 1:23:45. In reality he died by suicide a day later.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl (miniseries)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+          "quote": "The first episode depicts Legasov timing his suicide down to the second (1:23:45) to coincide with the second anniversary of the Chernobyl explosion. Legasov actually died by suicide a day later.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "off-scale",
+      "start_ms": 762104,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "What the fuck is this? It's 3.6 roentgen.",
+        "cue_start_ms": 762104,
+        "near": [
+          {
+            "text": "Are they bombing?",
+            "cue_start_ms": 757813
+          },
+          {
+            "text": "(dosimeter beeps)",
+            "cue_start_ms": 760146
+          },
+          {
+            "text": "That's as high as it goes. The good one's locked in a safe.",
+            "cue_start_ms": 765146
+          },
+          {
+            "text": "I don't have a key.",
+            "cue_start_ms": 767771
+          }
+        ]
+      },
+      "text": "Most working dosimeters topped out at 3.6 roentgen an hour, so crews only knew levels were somewhere above that. In places they were vastly higher.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "Most remaining dosimeters had limits of 0.001 R/s and therefore read \"off scale\". The reactor crew could ascertain only that the radiation levels were somewhere above 0.001 R/s (3.6 R/h), while the true levels were vastly higher in some areas.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "taste-metal",
+      "start_ms": 1073813,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "-Yeah, what is that? -I don't know.",
+        "cue_start_ms": 1073813,
+        "near": [
+          {
+            "text": "-Hey, Vasily, what's this? -I don't know, Misha.",
+            "cue_start_ms": 1061438
+          },
+          {
+            "text": "Don't fuck around with it. Hook these up, come on.",
+            "cue_start_ms": 1064187
+          },
+          {
+            "text": "The valves! Come on!",
+            "cue_start_ms": 1080396
+          }
+        ]
+      },
+      "text": "The metallic taste is documented: one firefighter recalled radiation tasting like metal, with a prickling like pins and needles over his face.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388123413",
+          "quote": "One firefighter described his experience of the radiation as \"tasting like metal\", and feeling a sensation similar to pins and needles all over his face.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "toptunov-novice",
+      "start_ms": 1394271,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "Toptunov, take him!",
+        "cue_start_ms": 1394271,
+        "near": [
+          {
+            "text": "Did you lower the control rods or not?",
+            "cue_start_ms": 1385104
+          },
+          {
+            "text": "Take him to the infirmary.",
+            "cue_start_ms": 1390396
+          },
+          {
+            "text": "-Where's Kudryavstev? -He fell.",
+            "cue_start_ms": 1399396
+          },
+          {
+            "text": "-Toptunov: I need a medic! Anyone! -He's delusional.",
+            "cue_start_ms": 1403187
+          }
+        ]
+      },
+      "text": "Toptunov was a novice: only two months at the reactor controls, and this night was his first shutdown as operator.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Leonid Toptunov",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1374809049",
+          "quote": "Toptunov only had two months' experience in operating the reactor, and this was his first shutdown as operator.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "support-town",
+      "start_ms": 1810438,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "No gas, no fire. Just atoms.",
+        "cue_start_ms": 1810438,
+        "near": [
+          {
+            "text": "My friend, Yuri, works at the power plant.",
+            "cue_start_ms": 1806979
+          },
+          {
+            "text": "He says it runs cold.",
+            "cue_start_ms": 1808771
+          },
+          {
+            "text": "Yuri says the only thing is, you can't walk right up to the fuel.",
+            "cue_start_ms": 1813021
+          },
+          {
+            "text": "If you do, a glass of vodka an hour for four hours.",
+            "cue_start_ms": 1815563
+          }
+        ]
+      },
+      "text": "Mazin notes most people in the town were there to support the plant's workers, with no real grasp of nuclear power or radiation's dangers.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter: 'Chernobyl' Creator Reveals Scene He Regrets Cutting (2019)",
+          "url": "https://www.hollywoodreporter.com/news/chernobyl-creator-reveals-scene-he-regrets-cutting-1227778",
+          "quote": "most people who were living in that town were there because they were part of a support community for the people who worked at the nuclear reactor. They had absolutely no understanding of what nuclear power was or how it functioned or the potential dangers of radiation.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "The Hollywood Reporter: 'Chernobyl' Creator Reveals Scene He Regrets Cutting (2019)",
+          "url": "https://www.hollywoodreporter.com/news/chernobyl-creator-reveals-scene-he-regrets-cutting-1227778",
+          "quote": "Series creator Craig Mazin of HBO's 'Chernobyl' talks about",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phone-chain",
+      "start_ms": 2321688,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "and Dolgikh to General Secretary Gorbachev.",
+        "cue_start_ms": 2321688,
+        "near": [
+          {
+            "text": "Now, I have spoken directly to Deputy Secretary Maryin.",
+            "cue_start_ms": 2312313
+          },
+          {
+            "text": "Maryin spoke to Deputy Chief Frolyshev,",
+            "cue_start_ms": 2316062
+          },
+          {
+            "text": "Frolyshev to Central Committee member Dolgikh,",
+            "cue_start_ms": 2318396
+          },
+          {
+            "text": "Because the Central Committee has the greatest respect",
+            "cue_start_ms": 2326979
+          }
+        ]
+      },
+      "text": "This chain of calls is real: Maryin passed the news to Frolyshev, who called Vladimir Dolgikh, who then called Mikhail Gorbachev.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Individual involvement in the Chernobyl disaster",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388357768",
+          "quote": "Maryin sent the message further up the chain of command, to Frolyshev, who then called Vladimir Dolgikh. Dolgikh subsequently called General Secretary Mikhail Gorbachev and other members of the Politburo.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-hundred",
+      "start_ms": 2659438,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Two hundred roentgen.",
+        "cue_start_ms": 2659438,
+        "near": [
+          {
+            "text": "It only goes to 200 roentgen, but it's better than the small ones.",
+            "cue_start_ms": 2652062
+          },
+          {
+            "text": "It maxed out.",
+            "cue_start_ms": 2657479
+          },
+          {
+            "text": "What game are you playing?",
+            "cue_start_ms": 2663521
+          },
+          {
+            "text": "No, I--I--",
+            "cue_start_ms": 2665688
+          }
+        ]
+      },
+      "text": "Bryukhanov really was told this: the civil defense chief reported the military dosimeter had hit its maximum of 200 roentgens per hour.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Viktor Bryukhanov",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387748521",
+          "quote": "The civil defense chief told him that radiation had reached the maximum reading of the military dosimeter of 200 roentgens per hour.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Viktor Bryukhanov",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387748521",
+          "quote": "Bryukhanov, assisted by chief engineer Nikolai Fomin, instructed the operators to maintain and restore coolant supply",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-reactor-expert",
+      "start_ms": 3213605,
+      "duration_ms": 6400,
+      "anchor": {
+        "text": "You're an expert on RBMK reactors, correct?",
+        "cue_start_ms": 3213605,
+        "near": [
+          {
+            "text": "3.6 roentgen per hour.",
+            "cue_start_ms": 3209771
+          },
+          {
+            "text": "That's actually significant. You should evacuate the sur--",
+            "cue_start_ms": 3211354
+          },
+          {
+            "text": "-Yes, I've studied-- -General Secretary Gorbachev has appointed a committee",
+            "cue_start_ms": 3218104
+          },
+          {
+            "text": "to manage the accident. You're on it.",
+            "cue_start_ms": 3222396
+          }
+        ]
+      },
+      "text": "Legasov was the Kurchatov Institute's first deputy director, but he was not a reactor specialist.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Valery Legasov",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385461195",
+          "quote": "By that time, Legasov was the first deputy director of the Kurchatov Institute of Atomic Energy. Although not a reactor specialist, he became a key member of the government commission",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

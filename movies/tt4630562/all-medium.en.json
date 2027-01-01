@@ -1,0 +1,592 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Fate of the Furious",
+  "ids": {
+    "imdb": "tt4630562"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8160000,
+    "release": "The.Fate.of.the.Furious.2017.720p.BluRay.x264-SPARKS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "cars",
+      "start_ms": 303040,
+      "duration_ms": 7645,
+      "anchor": {
+        "text": "Old trick that Buster used to play, in case of emergencies.",
+        "cue_start_ms": 303040,
+        "near": [
+          {
+            "text": "What are you doing?",
+            "cue_start_ms": 297640
+          },
+          {
+            "text": "Poor man's turbo. Pull the vacuum line and hold on.",
+            "cue_start_ms": 298880
+          },
+          {
+            "text": "You know that's way too much boost for that engine.",
+            "cue_start_ms": 306480
+          },
+          {
+            "text": "It's gonna be fast.",
+            "cue_start_ms": 309160
+          }
+        ]
+      },
+      "text": "Spot the cars: Fernando's car is a 1949 Chevrolet Fleetline, Raldo races a 1956 Ford Fairlane Crown Victoria, and Dom bets his 1961 Impala.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "pitting Fernando's 1949 Chevrolet Fleetline against Raldo's 1956 Ford Fairlane Crown Victoria, and wagering his own 1961 Chevrolet Impala",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fast-8",
+      "start_ms": 870000,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "This is fate.",
+        "cue_start_ms": 870000,
+        "near": [
+          {
+            "text": "Oh, this is a very different game, that I can assure you.",
+            "cue_start_ms": 861480
+          },
+          {
+            "text": "This... There's something much greater at work here.",
+            "cue_start_ms": 864960
+          },
+          {
+            "text": "I choose to make my own fate.",
+            "cue_start_ms": 871760
+          },
+          {
+            "text": "Not today.",
+            "cue_start_ms": 873600
+          }
+        ]
+      },
+      "text": "Diesel first called it Fast 8. It became The Fate of the Furious in December 2016.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Diesel gave the film the initial title Fast 8",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "In December 2016, the film was retitled The Fate of the Furious.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wan",
+      "start_ms": 1456040,
+      "duration_ms": 7370,
+      "anchor": {
+        "text": "What? Wait a second, what are you talking about?",
+        "cue_start_ms": 1456040,
+        "near": [
+          {
+            "text": "It is now.",
+            "cue_start_ms": 1447200
+          },
+          {
+            "text": "Dom took the EMP.",
+            "cue_start_ms": 1458200
+          },
+          {
+            "text": "Bullshit.",
+            "cue_start_ms": 1459360
+          }
+        ]
+      },
+      "text": "James Wan, who directed Furious 7, was meant to direct this one too, but the studio let him go when he wanted to make The Conjuring 2.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Furious 7 (2015) film director James Wan was originally contractually hired to direct this film and F9 (2021), but the studio let him go after he told them about his wishes to make The Conjuring 2 (2016)",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "diesel-pay",
+      "start_ms": 2036360,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I said no, Mr. Nobody. I'm not leaving this cell.",
+        "cue_start_ms": 2036360,
+        "near": [
+          {
+            "text": "Oh, you better hope that day never comes.",
+            "cue_start_ms": 2024600
+          },
+          {
+            "text": "I'll get out my way.",
+            "cue_start_ms": 2040160
+          },
+          {
+            "text": "The right way!",
+            "cue_start_ms": 2042880
+          }
+        ]
+      },
+      "text": "Vin Diesel was paid $20 million.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Diesel was paid $20 million for his involvement.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "owen",
+      "start_ms": 2431080,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Ah, yes, brother Owen. Who could forget him, huh?",
+        "cue_start_ms": 2431080,
+        "near": [
+          {
+            "text": "Cipher came to me first. Wanted me to steal Nightshade for her.",
+            "cue_start_ms": 2425920
+          },
+          {
+            "text": "When I said no, she went after my brother.",
+            "cue_start_ms": 2429520
+          },
+          {
+            "text": "Former hell-raiser and current guest",
+            "cue_start_ms": 2434960
+          },
+          {
+            "text": "at a nasty little black site prison.",
+            "cue_start_ms": 2437520
+          }
+        ]
+      },
+      "text": "Owen Shaw is Luke Evans, back from Fast & Furious 6 and Furious 7.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Luke Evans reprises his role from Fast & Furious 6 (2013) and Furious 7 (2015) as Owen Shaw",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "walker",
+      "start_ms": 2849120,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Brian would know what to do.",
+        "cue_start_ms": 2849120,
+        "near": [
+          {
+            "text": "I don't know what she's got on him,",
+            "cue_start_ms": 2842760
+          },
+          {
+            "text": "but that wasn't Dom.",
+            "cue_start_ms": 2845960
+          },
+          {
+            "text": "No!",
+            "cue_start_ms": 2850600
+          },
+          {
+            "text": "We can't bring Brian and Mia into this.",
+            "cue_start_ms": 2855600
+          }
+        ]
+      },
+      "text": "It's the first film since Tokyo Drift without Paul Walker as Brian, after his death in November 2013.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "This is the first film in the series since The Fast and the Furious: Tokyo Drift (2006) not to star Paul Walker as Brian O'Conner, following his death in November 2013.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eastwood",
+      "start_ms": 3301400,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Little Nobody. Don't call me that.",
+        "cue_start_ms": 3301400,
+        "near": [
+          {
+            "text": "Yo, Rules.",
+            "cue_start_ms": 3297360
+          },
+          {
+            "text": "First off, that's not my name.",
+            "cue_start_ms": 3299480
+          },
+          {
+            "text": "Oh, that's definitely sticking.",
+            "cue_start_ms": 3303440
+          },
+          {
+            "text": "Great. Do me a favor",
+            "cue_start_ms": 3304520
+          }
+        ]
+      },
+      "text": "Little Nobody is Scott Eastwood.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Scott Eastwood as Little Nobody",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mirren",
+      "start_ms": 3651400,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "I'll give you until I finish me cuppa.",
+        "cue_start_ms": 3651400,
+        "near": [
+          {
+            "text": "Do you know what I'm capable of?",
+            "cue_start_ms": 3644880
+          },
+          {
+            "text": "It's why I'm here.",
+            "cue_start_ms": 3648600
+          },
+          {
+            "text": "And I'm fucking thirsty.",
+            "cue_start_ms": 3654000
+          },
+          {
+            "text": "I've got limited time,",
+            "cue_start_ms": 3655960
+          }
+        ]
+      },
+      "text": "Magdalene Shaw is Helen Mirren, uncredited. She announced it in an interview with Elle.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Helen Mirren makes an uncredited cameo appearance as Magdalene Shaw",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Helen Mirren announced in an interview with Elle that she would appear in the film",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cleveland",
+      "start_ms": 4185360,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "The motorcade just turned on Seventh.",
+        "cue_start_ms": 4185360,
+        "near": [
+          {
+            "text": "Perfect. Make it rain.",
+            "cue_start_ms": 4186920
+          }
+        ]
+      },
+      "text": "Many of these Manhattan streets are Cleveland, standing in for Manhattan once again.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "In May, filming also took place in Cleveland, once again standing in for Manhattan.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cohen",
+      "start_ms": 4754360,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Letty, stop!",
+        "cue_start_ms": 4754360,
+        "near": [
+          {
+            "text": "What are you gonna do?",
+            "cue_start_ms": 4760520
+          }
+        ]
+      },
+      "text": "Diesel once floated Rob Cohen, director of the first film, to direct this one.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "expressed interest in Rob Cohen, who directed the first film, to direct the eighth installment",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "myvatn",
+      "start_ms": 5413160,
+      "duration_ms": 6875,
+      "anchor": {
+        "text": "I'm freezing, man.",
+        "cue_start_ms": 5413160,
+        "near": [
+          {
+            "text": "I'm gonna put him down.",
+            "cue_start_ms": 5405640
+          },
+          {
+            "text": "Then you might have to take us both down.",
+            "cue_start_ms": 5409840
+          },
+          {
+            "text": "This ain't for me.",
+            "cue_start_ms": 5414920
+          },
+          {
+            "text": "I come from a different kind of lifestyle, brah.",
+            "cue_start_ms": 5416680
+          }
+        ]
+      },
+      "text": "The ice scenes started filming on March 14 at Mývatn, Iceland, where strong winds blew a plastic iceberg prop into a paddock.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Principal photography began on March 14 in Mývatn, Iceland, where strong winds sent a plastic iceberg prop flying into a paddock.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "villain",
+      "start_ms": 5824600,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Oh, she's slick.",
+        "cue_start_ms": 5824600,
+        "near": [
+          {
+            "text": "Pull! Pull!",
+            "cue_start_ms": 5817240
+          },
+          {
+            "text": "Roman, Roman! We gotta find the chip, go!",
+            "cue_start_ms": 5818720
+          },
+          {
+            "text": "Gonna have to do better than that, though.",
+            "cue_start_ms": 5826080
+          },
+          {
+            "text": "Okay, now you're starting to piss me off.",
+            "cue_start_ms": 5829640
+          }
+        ]
+      },
+      "text": "Theron's Cipher was nominated for Choice Movie: Villain at the Teen Choice Awards.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Choice Movie: Villain Charlize Theron Nominated",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "home-media",
+      "start_ms": 6277040,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "All right. I've had enough of this shit!",
+        "cue_start_ms": 6277040,
+        "near": [
+          {
+            "text": "Argh!",
+            "cue_start_ms": 6271880
+          }
+        ]
+      },
+      "text": "Home release: July 11, 2017, on DVD, Blu-ray and Ultra HD Blu-ray.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "The Fate of the Furious was released on Ultra HD Blu-ray, Blu-ray and DVD on July 11, 2017",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "china",
+      "start_ms": 6763560,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "What, is this guy on our side now?",
+        "cue_start_ms": 6763560,
+        "near": [
+          {
+            "text": "Who the hell cares? He just saved our ass!",
+            "cue_start_ms": 6765120
+          },
+          {
+            "text": "Good to be riding with you again, man.",
+            "cue_start_ms": 6770680
+          }
+        ]
+      },
+      "text": "China was by far its biggest market: $392.8 million.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "The biggest-earning markets are China ($392.8 million)",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hobbs-shaw",
+      "start_ms": 7171560,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You're out of bullets, Deckard.",
+        "cue_start_ms": 7171560,
+        "near": [
+          {
+            "text": "Not like I'm gonna need a gun to take care of you.",
+            "cue_start_ms": 7172960
+          },
+          {
+            "text": "How did you find me?",
+            "cue_start_ms": 7176960
+          }
+        ]
+      },
+      "text": "Johnson and Statham's chemistry led to their own spin-off, Hobbs & Shaw, in August 2019.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Following the positive reception of Johnson and Statham's chemistry in this film and the box-office success of this film, Universal released a spin-off, Hobbs & Shaw, in August 2019.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brian",
+      "start_ms": 7557640,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "meet Brian.",
+        "cue_start_ms": 7557640,
+        "near": [
+          {
+            "text": "All right.",
+            "cue_start_ms": 7552640
+          },
+          {
+            "text": "Everyone,",
+            "cue_start_ms": 7554960
+          },
+          {
+            "text": "To Brian!",
+            "cue_start_ms": 7568320
+          }
+        ]
+      },
+      "text": "Dom names his son Brian, after the team's missing member.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: The Fate of the Furious",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Fate_of_the_Furious&oldid=1387492487",
+          "quote": "Dom names his son Brian and celebrates with everyone at a rooftop dinner.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,2255 @@
+{
+  "format": "factrack/0.2",
+  "title": "One Flew Over the Cuckoo's Nest",
+  "ids": {
+    "imdb": "tt0073486"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8040000,
+    "release": "One Flew Over the Cuckoos Nest 1975 1080p BluRay x264-nikt0"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "saw",
+      "start_ms": 40000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Good morning, Miss Ratched. - Good morning.",
+        "cue_start_ms": 136932,
+        "near": [
+          {
+            "text": "- Good morning, Miss Ratched. - Mr. Washington.",
+            "cue_start_ms": 139060
+          }
+        ]
+      },
+      "text": "The eerie opening music is Jack Nitzsche's: a bowed saw, played by Robert Armstrong, plus wine glasses.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "The film opens and closes with original music by composer Jack Nitzsche, featuring an eerie bowed saw (performed by Robert Armstrong) and wine glasses.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-hospital",
+      "start_ms": 136932,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Good morning, Miss Ratched. - Good morning.",
+        "cue_start_ms": 136932,
+        "near": [
+          {
+            "text": "- Good morning, Miss Ratched. - Mr. Washington.",
+            "cue_start_ms": 139060
+          }
+        ]
+      },
+      "text": "This is a real psychiatric hospital: Oregon State Hospital in Salem, the very setting of Kesey's novel.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "The producers decided to shoot the film in the Oregon State Hospital, an actual mental hospital, as this is also the setting of the novel.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "empty-wards",
+      "start_ms": 200000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Good morning, Miss Ratched. - Good morning.",
+        "cue_start_ms": 136932,
+        "near": [
+          {
+            "text": "- Good morning, Miss Ratched. - Mr. Washington.",
+            "cue_start_ms": 139060
+          }
+        ]
+      },
+      "text": "The hospital was down to about six hundred patients from over three thousand, so two empty wards became the set.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "By the mid-1970s, the hospital had only about six hundred patients, a significant decline from the more than three thousand it had in the late 1950s. Two wards, Wards 3 and 4, were empty and could be used for the filming.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ratched-hair",
+      "start_ms": 260000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Good morning, Miss Ratched. - Good morning.",
+        "cue_start_ms": 136932,
+        "near": [
+          {
+            "text": "- Good morning, Miss Ratched. - Mr. Washington.",
+            "cue_start_ms": 139060
+          }
+        ]
+      },
+      "text": "Fletcher said Ratched's 1940s pageboy hairdo signals that life had stopped for her long ago.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Nurse Ratched",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375410385",
+          "quote": "The 1940s pageboy hairstyle was, according to Louise Fletcher, \"a symbol that life had stopped for [Ratched] a long time ago\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kesey-nurse",
+      "start_ms": 300000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Good morning, Miss Ratched. - Good morning.",
+        "cue_start_ms": 136932,
+        "near": [
+          {
+            "text": "- Good morning, Miss Ratched. - Mr. Washington.",
+            "cue_start_ms": 139060
+          }
+        ]
+      },
+      "text": "Kesey based Ratched on the head nurse of the ward where he once worked. Meeting her years later, he found her \"a whole lot more human.\"",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Nurse Ratched",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375410385",
+          "quote": "Author Kesey stated that he based Ratched on the head nurse of the psychiatric ward where he worked.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Nurse Ratched",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375410385",
+          "quote": "\"She was much smaller than I remembered, and a whole lot more human.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nicholson-cast",
+      "start_ms": 339927,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Mr. McMurphy's here. All right.",
+        "cue_start_ms": 339927,
+        "near": [
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 347268
+          }
+        ]
+      },
+      "text": "Brando, Hackman, James Caan and Burt Reynolds were all considered for McMurphy. Forman's first pick was Reynolds; all of them passed.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Gene Hackman, James Caan, Marlon Brando, and Burt Reynolds were all considered for the role of McMurphy.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Forman's first choice was Reynolds. All four turned down the role, which ultimately went to Nicholson.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kirk",
+      "start_ms": 360000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Mr. McMurphy's here. All right.",
+        "cue_start_ms": 339927,
+        "near": [
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 347268
+          }
+        ]
+      },
+      "text": "Kirk Douglas played McMurphy on Broadway and owned the rights, but was judged too old for the film. It strained things with his son, the producer, for years.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "In 1963, he played McMurphy in a Broadway adaptation of the novel",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Ashby and Forman felt Kirk Douglas was too old for the role and decided to recast him. This decision would strain relations between Kirk and Michael Douglas for many years",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sampson",
+      "start_ms": 384722,
+      "duration_ms": 9978,
+      "anchor": {
+        "text": "He-- He can't hear you. He's de-- Deaf and dumb Indian.",
+        "cue_start_ms": 384722,
+        "near": [
+          {
+            "text": "What's your name?",
+            "cue_start_ms": 382887
+          },
+          {
+            "text": "Is that so?",
+            "cue_start_ms": 391812
+          }
+        ]
+      },
+      "text": "Will Sampson was a rodeo bronco buster, 6 ft 7 in tall. His only acting before this was as an extra.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Will Sampson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392951552",
+          "quote": "His specialty was bronco busting",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Will Sampson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392951552",
+          "quote": "Sampson stood 6 ft 7 in (201 cm) tall.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Will Sampson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392951552",
+          "quote": "Sampson's only prior acting experience was as an extra in the B-movie Crazy Mama.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dourif",
+      "start_ms": 418172,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What's your name, son? - Bill-- Billy Bibbit.",
+        "cue_start_ms": 418172,
+        "near": [
+          {
+            "text": "Ha, ha. Uh-oh.",
+            "cue_start_ms": 413334
+          },
+          {
+            "text": "Glad to know you, Bill. McMurphy's mine.",
+            "cue_start_ms": 421467
+          }
+        ]
+      },
+      "text": "Brad Dourif's Billy was his film debut, and earned him an Oscar nomination. Forman spotted him in an off-Broadway play.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Brad Dourif",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389929794",
+          "quote": "For his debut film performance as Billy Bibbit in Miloš Forman's One Flew Over the Cuckoo's Nest (1975), he was nominated for an Academy Award for Best Supporting Actor.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Brad Dourif",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389929794",
+          "quote": "in which he was spotted by director Miloš Forman",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lap",
+      "start_ms": 450000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He-- He can't hear you. He's de-- Deaf and dumb Indian.",
+        "cue_start_ms": 384722,
+        "near": [
+          {
+            "text": "What's your name?",
+            "cue_start_ms": 382887
+          },
+          {
+            "text": "Is that so?",
+            "cue_start_ms": 391812
+          }
+        ]
+      },
+      "text": "Sampson was so big that Nicholson sat in his lap on a small plane, chanting \"It's the Chief, man, it's the Chief!\"",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Sampson was so large that Nicholson sat in his lap on the small plane Michael Douglas and they flew on after their meeting; Douglas recalled Nicholson repeating, \"It's the Chief, man, it's the Chief!\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "billy-douglas",
+      "start_ms": 470000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What's your name, son? - Bill-- Billy Bibbit.",
+        "cue_start_ms": 418172,
+        "near": [
+          {
+            "text": "Ha, ha. Uh-oh.",
+            "cue_start_ms": 413334
+          },
+          {
+            "text": "Glad to know you, Bill. McMurphy's mine.",
+            "cue_start_ms": 421467
+          }
+        ]
+      },
+      "text": "Producer Michael Douglas half-hoped to play Billy himself, until Dourif walked in: \"Well, that's our Billy.\"",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "\"It did cross my mind that maybe I could play Billy Bibbit. Then Brad Dourif came in for an audition, and I just said, 'Well, that's our Billy.'\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "brooks",
+      "start_ms": 523027,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "McMurphy, I'm Dr. Spivey.",
+        "cue_start_ms": 523027,
+        "near": [
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 520315
+          },
+          {
+            "text": "Dr. Spivey, what a pleasure it is to meet you.",
+            "cue_start_ms": 524445
+          }
+        ]
+      },
+      "text": "Dr. Spivey is played by Dean Brooks, the real hospital's superintendent, who welcomed the production.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "The hospital's director, Dean Brooks, was supportive of the filming and eventually ended up playing the character of Dr. John Spivey in the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "psychiatrists",
+      "start_ms": 600000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "McMurphy, I'm Dr. Spivey.",
+        "cue_start_ms": 523027,
+        "near": [
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 520315
+          },
+          {
+            "text": "Dr. Spivey, what a pleasure it is to meet you.",
+            "cue_start_ms": 524445
+          }
+        ]
+      },
+      "text": "Five other real psychiatrists also took small roles.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "Dr. Brooks was cast as the hospital administrator, Dr. Spivey, and five other psychiatrists had minor roles.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "attack",
+      "start_ms": 738867,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now they're telling me I'm crazy over here...",
+        "cue_start_ms": 738867,
+        "near": [
+          {
+            "text": "No man alive could resist that. That's why I got into jail to begin with.",
+            "cue_start_ms": 734821
+          },
+          {
+            "text": "...because I don't sit there like a goddamn vegetable.",
+            "cue_start_ms": 741161
+          }
+        ]
+      },
+      "text": "Asked if the story attacks mental hospitals, Dr. Brooks told a reporter: \"It's an attack on all institutions.\"",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Willamette Week (Ken Margolis, 1975)",
+          "url": "https://www.wweek.com/archive/2025/11/23/salem-hospital-cuckoos-nest",
+          "quote": "\"It's an attack on all institutions.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "three-cameras",
+      "start_ms": 889684,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...we were discussing Mr. Harding's problem concerning his wife.",
+        "cue_start_ms": 889684,
+        "near": [
+          {
+            "text": "At the close of Friday's meeting...",
+            "cue_start_ms": 887891
+          },
+          {
+            "text": "Mr. Harding stated that his wife made him uneasy...",
+            "cue_start_ms": 895065
+          }
+        ]
+      },
+      "text": "Group therapy was filmed with three cameras rolling at once, unusual and pricey then, to catch real reactions.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "For the group therapy scenes, Forman and his cinematographer Haskell Wexler used three cameras to record all shots for the scene simultaneously. Although this was unusual for the time and more expensive, it allowed Forman and Wexler to capture the actors' authentic reactions to each other.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rehearsal-cams",
+      "start_ms": 980000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...we were discussing Mr. Harding's problem concerning his wife.",
+        "cue_start_ms": 889684,
+        "near": [
+          {
+            "text": "At the close of Friday's meeting...",
+            "cue_start_ms": 887891
+          },
+          {
+            "text": "Mr. Harding stated that his wife made him uneasy...",
+            "cue_start_ms": 895065
+          }
+        ]
+      },
+      "text": "Fletcher said one of Forman's tricks was to secretly run the cameras during rehearsals.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Willamette Week (Ken Margolis, 1975)",
+          "url": "https://www.wweek.com/archive/2025/11/23/salem-hospital-cuckoos-nest",
+          "quote": "One of his tricks is to secretly have the cameras going during rehearsal.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fletcher-alabama",
+      "start_ms": 1086840,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...speculate on, Nurse Ratched...",
+        "cue_start_ms": 1086840,
+        "near": [
+          {
+            "text": "Perhaps, but you see, the only thing I can really...",
+            "cue_start_ms": 1083169
+          },
+          {
+            "text": "...is the very existence of my life, with or without my wife...",
+            "cue_start_ms": 1088675
+          }
+        ]
+      },
+      "text": "Fletcher built Ratched out of the condescension she saw growing up in Alabama, in how white people treated Black people.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Louise Fletcher",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390117571",
+          "quote": "She based her performance of the character on the paternalistic way she saw white people treat black people in her native Alabama.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tomlin",
+      "start_ms": 1180000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...speculate on, Nurse Ratched...",
+        "cue_start_ms": 1086840,
+        "near": [
+          {
+            "text": "Perhaps, but you see, the only thing I can really...",
+            "cue_start_ms": 1083169
+          },
+          {
+            "text": "...is the very existence of my life, with or without my wife...",
+            "cue_start_ms": 1088675
+          }
+        ]
+      },
+      "text": "Lily Tomlin was cast as Ratched first. Forman switched to Fletcher after seeing Thieves Like Us, and Tomlin took Fletcher's part in Nashville.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Lily Tomlin was ultimately cast in the role. However, Forman became interested in recasting Tomlin with Louise Fletcher",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Tomlin subsequently left the film to replace Fletcher in Nashville (1975).",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shadow",
+      "start_ms": 1240000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ever play this game, Chief?",
+        "cue_start_ms": 1318279,
+        "near": [
+          {
+            "text": "All nonrestricted patients please report to the bus.",
+            "cue_start_ms": 1290919
+          },
+          {
+            "text": "Come on, I'll show you.",
+            "cue_start_ms": 1324911
+          }
+        ]
+      },
+      "text": "Brooks paired each actor with a patient to shadow, and some cast members slept on the wards.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Brooks identified a patient for each of the actors to shadow, and some of the cast even slept on the wards at night.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "devito",
+      "start_ms": 1530575,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I bet a nickel.",
+        "cue_start_ms": 1530575,
+        "near": [
+          {
+            "text": "It's a dime, Martini.",
+            "cue_start_ms": 1527488
+          },
+          {
+            "text": "A dime's the limit, Martini.",
+            "cue_start_ms": 1532952
+          }
+        ]
+      },
+      "text": "Danny DeVito was the first actor cast, reprising Martini from the off-Broadway stage version.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Danny DeVito was the first to be cast, reprising his role as the patient Martini from the 1971 off-Broadway production.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lloyd",
+      "start_ms": 1600000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I bet a nickel.",
+        "cue_start_ms": 1530575,
+        "near": [
+          {
+            "text": "It's a dime, Martini.",
+            "cue_start_ms": 1527488
+          },
+          {
+            "text": "A dime's the limit, Martini.",
+            "cue_start_ms": 1532952
+          }
+        ]
+      },
+      "text": "Taber was Christopher Lloyd's first film role, alongside future Taxi co-star DeVito.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Christopher Lloyd",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392105988",
+          "quote": "Lloyd's first film role was psychiatric patient Max Taber in One Flew Over the Cuckoo's Nest (1975), alongside future co-star Danny DeVito.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "schiavelli",
+      "start_ms": 1680000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I bet a nickel.",
+        "cue_start_ms": 1530575,
+        "near": [
+          {
+            "text": "It's a dime, Martini.",
+            "cue_start_ms": 1527488
+          },
+          {
+            "text": "A dime's the limit, Martini.",
+            "cue_start_ms": 1532952
+          }
+        ]
+      },
+      "text": "Fredrickson's Vincent Schiavelli became a Forman regular, later in Amadeus and Man on the Moon.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Vincent Schiavelli",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1388182177",
+          "quote": "He was a regular in the films of Miloš Forman including as Fredrickson in One Flew Over the Cuckoo's Nest (1975), Antonio Salieri's valet in Amadeus (1984)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fletcher-pay",
+      "start_ms": 1735196,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Your hand is staining my window.",
+        "cue_start_ms": 1735196,
+        "near": [
+          {
+            "text": "That music is all they have.",
+            "cue_start_ms": 1731317
+          },
+          {
+            "text": "- Oh. I'm sorry, ma'am. Really sorry. All right.",
+            "cue_start_ms": 1738658
+          }
+        ]
+      },
+      "text": "Nicholson's pay was \"enormous\". Fletcher worked 11 weeks for $10,000.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Fletcher recalled that Nicholson's salary was \"enormous\"",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "She put in 11 weeks, grossing US$10,000",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "world-series",
+      "start_ms": 1924593,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "--Is the opening of the World Series.",
+        "cue_start_ms": 1924593,
+        "near": [
+          {
+            "text": "Today, as you may or may not know-- It doesn't matter.",
+            "cue_start_ms": 1921006
+          },
+          {
+            "text": "What I'd like to suggest is that we change the work detail tonight...",
+            "cue_start_ms": 1927888
+          }
+        ]
+      },
+      "text": "The story is set in 1963 Oregon, so the Series the men want to watch is that autumn's.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "In 1963 Oregon, Randle McMurphy is incarcerated",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mccall",
+      "start_ms": 1950000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "--Is the opening of the World Series.",
+        "cue_start_ms": 1924593,
+        "near": [
+          {
+            "text": "Today, as you may or may not know-- It doesn't matter.",
+            "cue_start_ms": 1921006
+          },
+          {
+            "text": "What I'd like to suggest is that we change the work detail tonight...",
+            "cue_start_ms": 1927888
+          }
+        ]
+      },
+      "text": "Oregon Governor Tom McCall has a cameo as an announcer on the ward TV.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "Governor McCall had a brief cameo as an announcer who appeared on a television in the ward.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hydro",
+      "start_ms": 2204206,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm gonna take this, put it through the window...",
+        "cue_start_ms": 2204206,
+        "near": [
+          {
+            "text": "Fuck Sefelt's head, I don't need Sefelt's head.",
+            "cue_start_ms": 2201453
+          },
+          {
+            "text": "...and me and my buddy Cheswick are gonna go out...",
+            "cue_start_ms": 2206625
+          }
+        ]
+      },
+      "text": "The hospital was once known for treatments like ECT, lobotomies and hydrotherapy, the kind of room this fountain stands in.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "OPB (Winston Szeto, 2025)",
+          "url": "https://www.opb.org/article/2025/11/19/cuckoos-nest-film-release-50-anniversary/",
+          "quote": "It was once notorious for controversial treatments such as electroconvulsive therapy, lobotomies and hydrotherapy.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "i-tried",
+      "start_ms": 2344221,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "But I tried, didn't I? Goddamn it.",
+        "cue_start_ms": 2344221,
+        "near": [
+          {
+            "text": "Fucking thing.",
+            "cue_start_ms": 2302513
+          },
+          {
+            "text": "At least I did that.",
+            "cue_start_ms": 2346849
+          }
+        ]
+      },
+      "text": "\"At least I did that.\" Forman never let the actors see dailies, and even Nicholson began to doubt his performance.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Forman's not allowing the actors to see the day's filming led to the cast losing confidence in him, while Nicholson also began to wonder about his performance.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "altman-rushes",
+      "start_ms": 2400000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "But I tried, didn't I? Goddamn it.",
+        "cue_start_ms": 2344221,
+        "near": [
+          {
+            "text": "Fucking thing.",
+            "cue_start_ms": 2302513
+          },
+          {
+            "text": "At least I did that.",
+            "cue_start_ms": 2346849
+          }
+        ]
+      },
+      "text": "Fletcher compared Forman's ban on rushes with Robert Altman, who'd get \"a little hurt\" if you skipped them.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Willamette Week (Ken Margolis, 1975)",
+          "url": "https://www.wweek.com/archive/2025/11/23/salem-hospital-cuckoos-nest",
+          "quote": "Forman doesn't like actors to see daily rushes",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Willamette Week (Ken Margolis, 1975)",
+          "url": "https://www.wweek.com/archive/2025/11/23/salem-hospital-cuckoos-nest",
+          "quote": "\"In fact Bob would get a little hurt if you didn't watch the rushes,\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "broke-character",
+      "start_ms": 2449284,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Your mother told me that you never told her about it.",
+        "cue_start_ms": 2449284,
+        "near": [
+          {
+            "text": "Well, I was in lo-- In love with her.",
+            "cue_start_ms": 2443987
+          },
+          {
+            "text": "Billy, why didn't you tell her about it?",
+            "cue_start_ms": 2461338
+          }
+        ]
+      },
+      "text": "Fletcher said she broke character twice when Nicholson's acting moved her to tears.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Willamette Week (Ken Margolis, 1975)",
+          "url": "https://www.wweek.com/archive/2025/11/23/salem-hospital-cuckoos-nest",
+          "quote": "Louise says she has broken character twice during the shooting, when Nicholson's acting brought her to tears in spite of her character.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fear-of-flying",
+      "start_ms": 2560000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Your mother told me that you never told her about it.",
+        "cue_start_ms": 2449284,
+        "near": [
+          {
+            "text": "Well, I was in lo-- In love with her.",
+            "cue_start_ms": 2443987
+          },
+          {
+            "text": "Billy, why didn't you tell her about it?",
+            "cue_start_ms": 2461338
+          }
+        ]
+      },
+      "text": "Ratched's actress on her co-star: \"He's more real than reality.\"",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Willamette Week (Ken Margolis, 1975)",
+          "url": "https://www.wweek.com/archive/2025/11/23/salem-hospital-cuckoos-nest",
+          "quote": "\"Jack gets right into it. He has no fear of flying, he just takes off right on the set. He's more real than reality.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wexler",
+      "start_ms": 2960336,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Miss Ratched's one of the finest nurses we've got in this institution.",
+        "cue_start_ms": 2960336,
+        "near": [
+          {
+            "text": "Oh, now, look.",
+            "cue_start_ms": 2959127
+          },
+          {
+            "text": "Well, I don't wanna break up the meeting or nothing...",
+            "cue_start_ms": 2967385
+          }
+        ]
+      },
+      "text": "Cinematographer Haskell Wexler was fired mid-shoot and replaced by Bill Butler. Both were Oscar-nominated for it.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Haskell Wexler was fired as cinematographer and replaced by Bill Butler.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Both Wexler and Butler received Academy Award nominations for Best Cinematography",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wexler-claim",
+      "start_ms": 3060000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Miss Ratched's one of the finest nurses we've got in this institution.",
+        "cue_start_ms": 2960336,
+        "near": [
+          {
+            "text": "Oh, now, look.",
+            "cue_start_ms": 2959127
+          },
+          {
+            "text": "Well, I don't wanna break up the meeting or nothing...",
+            "cue_start_ms": 2967385
+          }
+        ]
+      },
+      "text": "Wexler later insisted only a minute or two of the film wasn't his.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "\"[O]nly about a minute or two minutes in that film I didn't shoot.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "butler-jack",
+      "start_ms": 3150000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Miss Ratched's one of the finest nurses we've got in this institution.",
+        "cue_start_ms": 2960336,
+        "near": [
+          {
+            "text": "Oh, now, look.",
+            "cue_start_ms": 2959127
+          },
+          {
+            "text": "Well, I don't wanna break up the meeting or nothing...",
+            "cue_start_ms": 2967385
+          }
+        ]
+      },
+      "text": "Bill Butler said Nicholson never spoke to Forman at all, only to him.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Nicholson refused to speak to Forman: \"...[Jack] never talked to Miloš at all, he only talked to me\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "depoe",
+      "start_ms": 3272857,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...this here is Candy. Candy, this is the boys.",
+        "cue_start_ms": 3272857,
+        "near": [
+          {
+            "text": "Boys...",
+            "cue_start_ms": 3270271
+          }
+        ]
+      },
+      "text": "The fishing trip was the last week of filming, in March, at Depoe Bay on the Oregon coast.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "The final week of filming took place in March in Depoe Bay, where McMurphy, having hijacked a bus, takes his fellow patients on a fishing trip.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "harbor",
+      "start_ms": 3384135,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This is Dr. Cheswick, Dr. Taber, Dr. Fredrickson...",
+        "cue_start_ms": 3384135,
+        "near": [
+          {
+            "text": "...Dr. Scanlon. The famous Dr. Scanlon.",
+            "cue_start_ms": 3389140
+          }
+        ]
+      },
+      "text": "The harbor master is Mel Lambert, the car dealer who found Will Sampson.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Mel Lambert as Harbor Master",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "was referred by Mel Lambert (who portrayed the harbormaster in the fishing scene)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "candy",
+      "start_ms": 3600000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, Candy. Just keep fishing, guys.",
+        "cue_start_ms": 3734944,
+        "near": [
+          {
+            "text": "Understand?",
+            "cue_start_ms": 3733734
+          },
+          {
+            "text": "Don't call me unless you get something really big...",
+            "cue_start_ms": 3738405
+          }
+        ]
+      },
+      "text": "Forman considered Shelley Duvall for Candy. She, Nicholson and Scatman Crothers later reunited in The Shining.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Forman also considered Shelley Duvall for the role of Candy; coincidentally, Nicholson, Scatman Crothers (who portrays Turkle), and she all later appeared as part of the main cast of The Shining.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "schedule",
+      "start_ms": 3734944,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, Candy. Just keep fishing, guys.",
+        "cue_start_ms": 3734944,
+        "near": [
+          {
+            "text": "Understand?",
+            "cue_start_ms": 3733734
+          },
+          {
+            "text": "Don't call me unless you get something really big...",
+            "cue_start_ms": 3738405
+          }
+        ]
+      },
+      "text": "The shoot ran eleven weeks of mostly twelve-hour days, six days a week.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "The eleven-week shooting schedule was grueling, often with twelve-hour days, six days a week.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rain",
+      "start_ms": 3850000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...or we send him up to Disturbed...",
+        "cue_start_ms": 3994536,
+        "near": [
+          {
+            "text": "Well, gentlemen, in my opinion, if we send him back to Pendleton...",
+            "cue_start_ms": 3990908
+          },
+          {
+            "text": "...it's just one more way of passing on our problem to somebody else.",
+            "cue_start_ms": 3998081
+          }
+        ]
+      },
+      "text": "It was an especially dark, rainy Salem winter, which helped the film's somber mood.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "It was a particularly dark and rainy winter in Salem, which contributed to the somber mood of the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "patients-hired",
+      "start_ms": 3994536,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...or we send him up to Disturbed...",
+        "cue_start_ms": 3994536,
+        "near": [
+          {
+            "text": "Well, gentlemen, in my opinion, if we send him back to Pendleton...",
+            "cue_start_ms": 3990908
+          },
+          {
+            "text": "...it's just one more way of passing on our problem to somebody else.",
+            "cue_start_ms": 3998081
+          }
+        ]
+      },
+      "text": "Eighty-nine real patients worked as paid production assistants or extras.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "Eighty-nine patients at the hospital were hired as paid production assistants or were cast as movie extras.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "roles-swap",
+      "start_ms": 4100000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...or we send him up to Disturbed...",
+        "cue_start_ms": 3994536,
+        "near": [
+          {
+            "text": "Well, gentlemen, in my opinion, if we send him back to Pendleton...",
+            "cue_start_ms": 3990908
+          },
+          {
+            "text": "...it's just one more way of passing on our problem to somebody else.",
+            "cue_start_ms": 3998081
+          }
+        ]
+      },
+      "text": "Hierarchies flipped: some patients played doctors or nurses, while real staff played background patients.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "OPB (Winston Szeto, 2025)",
+          "url": "https://www.opb.org/article/2025/11/19/cuckoos-nest-film-release-50-anniversary/",
+          "quote": "Some patients played doctors or nurses, while real staff appeared as patients in background scenes.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "criminally",
+      "start_ms": 4265974,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...and the doctors could keep me here till you're good and ready to turn me loose.",
+        "cue_start_ms": 4265974,
+        "near": [
+          {
+            "text": "...Miss Ratched...",
+            "cue_start_ms": 4264222
+          },
+          {
+            "text": "- That's what I'd like to know. - Well, fine, Randall. That's a good start.",
+            "cue_start_ms": 4271772
+          }
+        ]
+      },
+      "text": "Michael Douglas only learned later that many of the patients on the crew were criminally insane.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Douglas recalls that he did not find out until later that many of them were criminally insane.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pay-matter",
+      "start_ms": 4380000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "May I have my cigarettes, please, Miss Ratched?",
+        "cue_start_ms": 4435852,
+        "near": [
+          {
+            "text": "Yeah. I would like to know about our cigarettes.",
+            "cue_start_ms": 4429137
+          },
+          {
+            "text": "You sit down, Mr. Cheswick, and wait your turn.",
+            "cue_start_ms": 4438855
+          }
+        ]
+      },
+      "text": "For patients, paid work was the big draw: the only other paid job was a summer cannery.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Willamette Week (Ken Margolis, 1975)",
+          "url": "https://www.wweek.com/archive/2025/11/23/salem-hospital-cuckoos-nest",
+          "quote": "Opportunity to work for pay was perhaps the most important thing about the filming to most patients. The only other paying jobs for patients are in a cannery during the summer months.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cleanup",
+      "start_ms": 4600000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "May I have my cigarettes, please, Miss Ratched?",
+        "cue_start_ms": 4435852,
+        "near": [
+          {
+            "text": "Yeah. I would like to know about our cigarettes.",
+            "cue_start_ms": 4429137
+          },
+          {
+            "text": "You sit down, Mr. Cheswick, and wait your turn.",
+            "cue_start_ms": 4438855
+          }
+        ]
+      },
+      "text": "A patient on the cleanup crew said of the film people: \"a little crazy sometimes, but isn't everybody?\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Willamette Week (Ken Margolis, 1975)",
+          "url": "https://www.wweek.com/archive/2025/11/23/salem-hospital-cuckoos-nest",
+          "quote": "\"It's like being in the world around people again. The people are nice, a little crazy sometimes, but isn't everybody?\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "title-character",
+      "start_ms": 4890000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ah, Juicy Fruit.",
+        "cue_start_ms": 4978394,
+        "near": [
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 4954829
+          },
+          {
+            "text": "Well, you sly son of a bitch, Chief. Ha!",
+            "cue_start_ms": 4982732
+          }
+        ]
+      },
+      "text": "So the title character isn't McMurphy at all: it's the Chief.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Chief Bromden (who turns out to be the title character), played by Will Sampson",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chief-narrator",
+      "start_ms": 4978394,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ah, Juicy Fruit.",
+        "cue_start_ms": 4978394,
+        "near": [
+          {
+            "text": "Thank you.",
+            "cue_start_ms": 4954829
+          },
+          {
+            "text": "Well, you sly son of a bitch, Chief. Ha!",
+            "cue_start_ms": 4982732
+          }
+        ]
+      },
+      "text": "In the novel, Chief Bromden is the narrator. Kesey's own script kept his point of view and was rejected.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "his screenplay from the first-person point of view of Chief Bromden was not used.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "indigenous-view",
+      "start_ms": 5043751,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Canada? - Canada.",
+        "cue_start_ms": 5043751,
+        "near": [
+          {
+            "text": "We'll be there before these son of a bitches know what hit them.",
+            "cue_start_ms": 5047797
+          }
+        ]
+      },
+      "text": "The shift from Chief to McMurphy came partly from a belief that 1970s studios wouldn't back an Indigenous perspective.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "OPB (Winston Szeto, 2025)",
+          "url": "https://www.opb.org/article/2025/11/19/cuckoos-nest-film-release-50-anniversary/",
+          "quote": "The decision, she says, stemmed from their belief that studios and distributors in the 1970s would not back a film told from an Indigenous perspective.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ect-watch",
+      "start_ms": 5145895,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Okay, this won't hurt, and it'll be over in just a moment.",
+        "cue_start_ms": 5145895,
+        "near": [
+          {
+            "text": "Out with your gum.",
+            "cue_start_ms": 5140056
+          },
+          {
+            "text": "Uh-huh.",
+            "cue_start_ms": 5148564
+          }
+        ]
+      },
+      "text": "Nicholson and Fletcher watched real electroconvulsive therapy performed on a patient during rehearsals.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Jack Nicholson and Louise Fletcher also witnessed electroconvulsive therapy being performed on a patient.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "forman-prague",
+      "start_ms": 5250000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...during the upcoming Christmas holiday.",
+        "cue_start_ms": 5377126,
+        "near": [
+          {
+            "text": "...in its reaction to a possible opening of the Berlin Wall...",
+            "cue_start_ms": 5374498
+          },
+          {
+            "text": "Good night, gentlemen. See you in the morning.",
+            "cue_start_ms": 5380963
+          }
+        ]
+      },
+      "text": "Forman saw it as his own life: \"The Communist Party was my Nurse Ratched.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "The Communist Party was my Nurse Ratched, telling me what I could and could not do",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stb",
+      "start_ms": 5377126,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...during the upcoming Christmas holiday.",
+        "cue_start_ms": 5377126,
+        "near": [
+          {
+            "text": "...in its reaction to a possible opening of the Berlin Wall...",
+            "cue_start_ms": 5374498
+          },
+          {
+            "text": "Good night, gentlemen. See you in the morning.",
+            "cue_start_ms": 5380963
+          }
+        ]
+      },
+      "text": "Kirk Douglas had picked Forman years earlier in Prague, but Czech secret police intercepted the copy of the novel he mailed him.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Kirk Douglas hired Miloš Forman to direct after meeting him in Prague",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "It also intercepted a copy of the novel Douglas sent to his home in Prague, which meant he was unable to read the book.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "chelsea",
+      "start_ms": 5500000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...during the upcoming Christmas holiday.",
+        "cue_start_ms": 5377126,
+        "near": [
+          {
+            "text": "...in its reaction to a possible opening of the Berlin Wall...",
+            "cue_start_ms": 5374498
+          },
+          {
+            "text": "Good night, gentlemen. See you in the morning.",
+            "cue_start_ms": 5380963
+          }
+        ]
+      },
+      "text": "In New York, Forman was in a mental health crisis, holed up for months in the Hotel Chelsea, when the novel reached him again.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Although Forman was suffering from a mental health crisis and refused to leave his Hotel Chelsea room in New York City for months, Douglas and Zaentz sent him a copy of the novel.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crothers",
+      "start_ms": 5650858,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, uh, my prayers have been answered, Turkle.",
+        "cue_start_ms": 5650858,
+        "near": [
+          {
+            "text": "...and get your ass back in bed. You understand?",
+            "cue_start_ms": 5647980
+          },
+          {
+            "text": "Come on and see.",
+            "cue_start_ms": 5656029
+          }
+        ]
+      },
+      "text": "Turkle is Scatman Crothers, the voice of Hong Kong Phooey. He made four films with Nicholson.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Scatman Crothers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390675200",
+          "quote": "the title character in Hong Kong Phooey",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Scatman Crothers",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390675200",
+          "quote": "Crothers appeared in four films with Jack Nicholson",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "budget",
+      "start_ms": 5792207,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Uh, I'm gonna take Candy for a stroll.",
+        "cue_start_ms": 5792207,
+        "near": [
+          {
+            "text": "- I'm going to take Candy-- - Where you going?",
+            "cue_start_ms": 5789913
+          },
+          {
+            "text": "I got you, I got you.",
+            "cue_start_ms": 5794835
+          }
+        ]
+      },
+      "text": "The budget doubled from $2 million to $4.4 million. Saul Zaentz covered it by borrowing against Fantasy Records.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "The production went over the initial budget of $2 million",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "was able to come up with the difference by borrowing against his company, Fantasy Records. The total production budget came to $4.4 million.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "zaentz-pictures",
+      "start_ms": 5900000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Uh, I'm gonna take Candy for a stroll.",
+        "cue_start_ms": 5792207,
+        "near": [
+          {
+            "text": "- I'm going to take Candy-- - Where you going?",
+            "cue_start_ms": 5789913
+          },
+          {
+            "text": "I got you, I got you.",
+            "cue_start_ms": 5794835
+          }
+        ]
+      },
+      "text": "Zaentz later won Best Picture again with Forman for Amadeus.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • Saul Zaentz",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389533347",
+          "quote": "two of them directed by Miloš Forman—One Flew Over the Cuckoo's Nest (1975) and Amadeus (1984)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kesey-cia",
+      "start_ms": 6126916,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Right out of the Shock Department. I got it from--",
+        "cue_start_ms": 6126916,
+        "near": [
+          {
+            "text": "Make you get up and dance. Okay?",
+            "cue_start_ms": 6115488
+          },
+          {
+            "text": "I got it from Ratched's charts.",
+            "cue_start_ms": 6129502
+          }
+        ]
+      },
+      "text": "Kesey's novel grew partly from his time as a paid guinea pig in drug trials and his work at a veterans' hospital.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Ken Kesey",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385285795",
+          "quote": "Kesey's role as a medical guinea pig, as well as his stint working at the Veterans' Administration hospital, inspired One Flew Over the Cuckoo's Nest.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "juicy",
+      "start_ms": 6200000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "When I get to Canada, I'll write you a postcard...",
+        "cue_start_ms": 6346427,
+        "near": [
+          {
+            "text": "Tell you what we'll do.",
+            "cue_start_ms": 6344926
+          },
+          {
+            "text": "...and I'll put my address on it.",
+            "cue_start_ms": 6348847
+          }
+        ]
+      },
+      "text": "Cult of Chucky borrows the \"Juicy Fruit\" exchange, a nod to Brad Dourif, Chucky's voice.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "This is a reference to the scene when Murphy gives a stick of Juicy Fruit to Chief and he says the same line.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "in which Brad Dourif debuted as Billy Bibbit",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sunny",
+      "start_ms": 6564812,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "When we get to Canada...",
+        "cue_start_ms": 6564812,
+        "near": [
+          {
+            "text": "This ain't gonna take long, Rose, you know what I mean?",
+            "cue_start_ms": 6551299
+          },
+          {
+            "text": "Out of sight, man. Out of sight.",
+            "cue_start_ms": 6673921
+          }
+        ]
+      },
+      "text": "It's Always Sunny parodies the film with DeVito, a character named Martini, and Will Sampson's son Tim as Chief.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Danny DeVito's character Frank Reynolds is part of a subplot that directly parodies the film.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Tim Sampson, son of Will Sampson, plays Chief in mirroring his father's role in the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fletcher-sign",
+      "start_ms": 7109398,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Miss Ratched, please-- Please don't tell my mother.",
+        "cue_start_ms": 7109398,
+        "near": [
+          {
+            "text": "Would you see that the men are washed and ready for the day?",
+            "cue_start_ms": 7106478
+          },
+          {
+            "text": "- Mr. Washington? - Yes?",
+            "cue_start_ms": 7114194
+          }
+        ]
+      },
+      "text": "Fletcher's parents were deaf. Accepting her Oscar, she thanked them in sign language.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Louise Fletcher",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390117571",
+          "quote": "Her parents were deaf and worked with the deaf and hard-of-hearing",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Louise Fletcher",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390117571",
+          "quote": "When Fletcher accepted her Oscar, she used sign language to thank her parents.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "villain",
+      "start_ms": 7219591,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Move away from the window and take that damn Chief with you.",
+        "cue_start_ms": 7219591,
+        "near": [
+          {
+            "text": "Put down those keys and nobody gets hurt.",
+            "cue_start_ms": 7207204
+          }
+        ]
+      },
+      "text": "The American Film Institute ranks Ratched the fifth-greatest screen villain, and the second-greatest villainess after the Wicked Witch of the West.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • Nurse Ratched",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1375410385",
+          "quote": "Ratched was named the fifth-greatest villain in film history (and second-greatest villainess, behind the Wicked Witch of the West of The Wizard of Oz) by the American Film Institute",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lobotomy",
+      "start_ms": 7418874,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "McMurphy has escaped.",
+        "cue_start_ms": 7418874,
+        "near": [
+          {
+            "text": "McMurphy is out.",
+            "cue_start_ms": 7412784
+          },
+          {
+            "text": "They were taking him through the tunnel.",
+            "cue_start_ms": 7422169
+          }
+        ]
+      },
+      "text": "The real hospital did not abolish lobotomy until 1981.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Oregon State Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391612174",
+          "quote": "In 1981 and 1983, respectively, the hospital abolished the practice of lobotomy",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fletcher-triple",
+      "start_ms": 7470000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "McMurphy has escaped.",
+        "cue_start_ms": 7418874,
+        "near": [
+          {
+            "text": "McMurphy is out.",
+            "cue_start_ms": 7412784
+          },
+          {
+            "text": "They were taking him through the tunnel.",
+            "cue_start_ms": 7422169
+          }
+        ]
+      },
+      "text": "She was only the third actress to win the Oscar, BAFTA and Golden Globe for one role, after Audrey Hepburn and Liza Minnelli.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • Louise Fletcher",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390117571",
+          "quote": "She was only the third actress ever to win an Academy Award, BAFTA Award, and Golden Globe Award for a single performance, after Audrey Hepburn and Liza Minnelli.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ebert",
+      "start_ms": 7561933,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I knew you wouldn't leave without me. I was waiting for you.",
+        "cue_start_ms": 7561933,
+        "near": [
+          {
+            "text": "They said you escaped.",
+            "cue_start_ms": 7558055
+          },
+          {
+            "text": "Now we can make it, Mac. I feel big as a damn mountain.",
+            "cue_start_ms": 7566980
+          }
+        ]
+      },
+      "text": "Roger Ebert's first review had reservations, but he later added it to his Great Movies list.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Ebert later put the film on his \"Great Movies\" list.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "douglas-ending",
+      "start_ms": 7623036,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm not going without you, Mac.",
+        "cue_start_ms": 7623036,
+        "near": [
+          {
+            "text": "Oh, no.",
+            "cue_start_ms": 7590003
+          },
+          {
+            "text": "I wouldn't leave you here this way.",
+            "cue_start_ms": 7627958
+          }
+        ]
+      },
+      "text": "Michael Douglas reads the finish as upbeat: the Chief bursting free and Lloyd's Taber whooping make it a hopeful close.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "when the Chief breaks out and Christopher Lloyd is triumphant, it ends on a very positive note.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "big-five",
+      "start_ms": 7690000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's go.",
+        "cue_start_ms": 7663910,
+        "near": [
+          {
+            "text": "You're coming with me.",
+            "cue_start_ms": 7640428
+          }
+        ]
+      },
+      "text": "It won all \"Big Five\" Oscars: Picture, Director, Actor, Actress and Screenplay.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "The film won the \"Big Five\" Academy Awards at the 48th Oscar ceremony.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "41-years",
+      "start_ms": 7720000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's go.",
+        "cue_start_ms": 7663910,
+        "near": [
+          {
+            "text": "You're coming with me.",
+            "cue_start_ms": 7640428
+          }
+        ]
+      },
+      "text": "No film had swept the top Oscars in forty-one years.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "the first time in forty-one years that a film had taken all the top awards.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kesey-oscar",
+      "start_ms": 7750000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's go.",
+        "cue_start_ms": 7663910,
+        "near": [
+          {
+            "text": "You're coming with me.",
+            "cue_start_ms": 7640428
+          }
+        ]
+      },
+      "text": "Kesey claimed never to have seen it. Oscar night, he said, \"should have been one of the great days of my life.\"",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "Though Ken Kesey claimed he never watched the movie",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "\"Oscar night should have been one of the great days of my life, like my wedding,\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "settlement",
+      "start_ms": 7780000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's go.",
+        "cue_start_ms": 7663910,
+        "near": [
+          {
+            "text": "You're coming with me.",
+            "cue_start_ms": 7640428
+          }
+        ]
+      },
+      "text": "He sued and settled out of court for royalties that eventually topped a million dollars.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Oregon Encyclopedia",
+          "url": "https://oregonencyclopedia.org/articles/one-flew-over-the-cuckoos-nest-film/",
+          "quote": "he did benefit from an out-of-court settlement that eventually earned him over a million dollars in royalties.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "salem-screening",
+      "start_ms": 7810000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's go.",
+        "cue_start_ms": 7663910,
+        "near": [
+          {
+            "text": "You're coming with me.",
+            "cue_start_ms": 7640428
+          }
+        ]
+      },
+      "text": "At a private Salem screening for patients and staff, the film met five minutes of silence, then a tearful thank-you.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "OPB (Winston Szeto, 2025)",
+          "url": "https://www.opb.org/article/2025/11/19/cuckoos-nest-film-release-50-anniversary/",
+          "quote": "When the film ended, there was a five-minute silence",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "OPB (Winston Szeto, 2025)",
+          "url": "https://www.opb.org/article/2025/11/19/cuckoos-nest-film-release-50-anniversary/",
+          "quote": "\"Finally, they had a [hospital] spokesperson coming out in tears to tell the filmmakers what a beautiful film it was",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gross",
+      "start_ms": 7840000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's go.",
+        "cue_start_ms": 7663910,
+        "near": [
+          {
+            "text": "You're coming with me.",
+            "cue_start_ms": 7640428
+          }
+        ]
+      },
+      "text": "It grossed $163,250,000 worldwide, then United Artists' biggest hit ever.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Worldwide, One Flew Over the Cuckoo's Nest grossed $163,250,000. It was the highest-grossing film released by UA up to that time.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "museum",
+      "start_ms": 7880000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's go.",
+        "cue_start_ms": 7663910,
+        "near": [
+          {
+            "text": "You're coming with me.",
+            "cue_start_ms": 7640428
+          }
+        ]
+      },
+      "text": "Props, including McMurphy's wooden bench, are on show at the hospital's Museum of Mental Health.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "OPB (Winston Szeto, 2025)",
+          "url": "https://www.opb.org/article/2025/11/19/cuckoos-nest-film-release-50-anniversary/",
+          "quote": "Some props — including the wooden bench where he sat while portraying McMurphy — are now part of a permanent \"Cuckoo's Nest\" exhibit at the Oregon State Hospital Museum of Mental Health.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "registry",
+      "start_ms": 7930000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's go.",
+        "cue_start_ms": 7663910,
+        "near": [
+          {
+            "text": "You're coming with me.",
+            "cue_start_ms": 7640428
+          }
+        ]
+      },
+      "text": "It entered the National Film Registry in 1993.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "In 1993, the film was deemed \"culturally, historically, or aesthetically significant\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "kurosawa",
+      "start_ms": 7970000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Let's go.",
+        "cue_start_ms": 7663910,
+        "near": [
+          {
+            "text": "You're coming with me.",
+            "cue_start_ms": 7640428
+          }
+        ]
+      },
+      "text": "Akira Kurosawa listed it among his 100 favorite films.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • One Flew Over the Cuckoo's Nest (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392778066",
+          "quote": "Japanese filmmaker Akira Kurosawa cited Cuckoo's Nest as one of his 100 favorite films.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

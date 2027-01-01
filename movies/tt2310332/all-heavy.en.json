@@ -1,0 +1,2005 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Hobbit: The Battle of the Five Armies",
+  "ids": {
+    "imdb": "tt2310332"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 9840000,
+    "release": "The.Hobbit.The.Battle.of.the.Five.Armies.2014.EXTENDED.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT",
+    "edition": "Extended Edition"
+  },
+  "editions": [
+    {
+      "edition": "Theatrical Cut",
+      "runtime_ms": 8676788,
+      "map": [
+        [
+          7,
+          240989,
+          -7
+        ],
+        [
+          438190,
+          1624287,
+          -20814
+        ],
+        [
+          1799883,
+          1864444,
+          -77564
+        ],
+        [
+          2051176,
+          2144515,
+          -103397
+        ],
+        [
+          2160077,
+          2170667,
+          -101554
+        ],
+        [
+          2204621,
+          2633462,
+          -134257
+        ],
+        [
+          2675675,
+          3563933,
+          -141640
+        ],
+        [
+          3765347,
+          3801921,
+          -278897
+        ],
+        [
+          3802676,
+          4257251,
+          -252251
+        ],
+        [
+          4318858,
+          4342044,
+          -309618
+        ],
+        [
+          4387719,
+          4475219,
+          -313848
+        ],
+        [
+          4501207,
+          4507626,
+          -329906
+        ],
+        [
+          4696360,
+          4716501,
+          -447539
+        ],
+        [
+          4862777,
+          5090166,
+          -486489
+        ],
+        [
+          5139136,
+          5706490,
+          -516970
+        ],
+        [
+          5807387,
+          5815850,
+          -521090
+        ],
+        [
+          5927132,
+          5954029,
+          -607102
+        ],
+        [
+          6000455,
+          6025100,
+          -624044
+        ],
+        [
+          6321901,
+          6350092,
+          -545373
+        ],
+        [
+          6437058,
+          6776643,
+          -1021477
+        ],
+        [
+          6835372,
+          6902811,
+          -1018892
+        ],
+        [
+          7933886,
+          8285525,
+          -1064666
+        ],
+        [
+          8548667,
+          9840000,
+          -1163212
+        ]
+      ]
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "cold-open",
+      "start_ms": 73490,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I warned you.",
+        "cue_start_ms": 73490,
+        "near": [
+          {
+            "text": "Did I not warn you what would come of dealing with Dwarves?",
+            "cue_start_ms": 74825
+          }
+        ]
+      },
+      "text": "No slow build-up this time: the dragon's assault is already under way before the title card.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Ian Failes)",
+          "url": "https://www.fxguide.com/?p=56314",
+          "quote": "The dragon Smaug is shown attacking Lake-town eve before the opening title.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "four-levels",
+      "start_ms": 102352,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Pile them up!",
+        "cue_start_ms": 102352,
+        "near": [
+          {
+            "text": "Da! Come on.",
+            "cue_start_ms": 99349
+          },
+          {
+            "text": "We have no time. We must leave.",
+            "cue_start_ms": 116033
+          }
+        ]
+      },
+      "text": "Every building was pre-smashed through four levels of destruction to dress the background. Anything Smaug actually touched got its own simulation.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation Magazine (Bill Desowitz)",
+          "url": "https://animationmagazine.net/2015/01/weta-unleashes-new-rendering-power-for-the-hobbit-finale",
+          "quote": "We ran all the buildings through four different levels of destruction",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Animation Magazine (Bill Desowitz)",
+          "url": "https://animationmagazine.net/2015/01/weta-unleashes-new-rendering-power-for-the-hobbit-finale",
+          "quote": "any of the hero action where Smaug came in and touched the buildings, those were custom simulated to work with his destruction",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "master-shot",
+      "start_ms": 153737,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Kili, come on!",
+        "cue_start_ms": 153737,
+        "near": [
+          {
+            "text": "Quickly now. Hurry.",
+            "cue_start_ms": 151902
+          },
+          {
+            "text": "It's around the corner! Keep on going, man!",
+            "cue_start_ms": 155530
+          }
+        ]
+      },
+      "text": "The attack began as one huge master shot of town and dragon. Jackson chose his camera angles inside it afterwards, virtually.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Ian Failes)",
+          "url": "https://www.fxguide.com/?p=56314",
+          "quote": "the layout for Smaug’s attack began as a master shot of Lake-town and the dragon, with Peter Jackson then deciding on cameras and shots via a virtual production approach",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "odin",
+      "start_ms": 210585,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If only we could take...",
+        "cue_start_ms": 210585,
+        "near": [
+          {
+            "text": "Faster! Faster!",
+            "cue_start_ms": 205414
+          },
+          {
+            "text": "...more of these people with us, but they're hardly...",
+            "cue_start_ms": 211962
+          }
+        ]
+      },
+      "text": "The flames come from Odin, Weta's in-house fire simulator, working alongside its Synapse software.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Animation Magazine (Bill Desowitz)",
+          "url": "https://animationmagazine.net/2015/01/weta-unleashes-new-rendering-power-for-the-hobbit-finale",
+          "quote": "Weta used its in-house fire simulation engine called Odin along with the Synapse software for volumetric effects.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "manuka",
+      "start_ms": 235944,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My gold! My gold!",
+        "cue_start_ms": 235944,
+        "near": [
+          {
+            "text": "Come on! Faster!",
+            "cue_start_ms": 233900
+          },
+          {
+            "text": "We're carrying too much.",
+            "cue_start_ms": 237988
+          }
+        ]
+      },
+      "text": "Weta rendered 90 percent of this film in its brand-new Manuka renderer. The Lake-town fires were the exception, still done in RenderMan.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "they rendered 90 percent of the film in Manuka, relying on RenderMan only for the fire elements in Lake-town because they hadn't yet optimized Manuka for volumetrics",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rowing-girls",
+      "start_ms": 328411,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Poor souls.",
+        "cue_start_ms": 328411,
+        "near": [
+          {
+            "text": "Faster! Faster!",
+            "cue_start_ms": 250959
+          }
+        ]
+      },
+      "text": "Among the girls rowing away from the fire are Peter Jackson's and Andy Serkis's daughters.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Peter Jackson's and Andy Serkis's daughters made cameo appearances as girls rowing away during Smaug's attack",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thrush-bain",
+      "start_ms": 504379,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This might.",
+        "cue_start_ms": 504379,
+        "near": [
+          {
+            "text": "Nothing can stop it now.",
+            "cue_start_ms": 502460
+          },
+          {
+            "text": "Bain.",
+            "cue_start_ms": 509175
+          }
+        ]
+      },
+      "text": "In Tolkien's book a thrush tells Bard where to aim, after overhearing Bilbo. Here that job goes to Bain and the Black Arrow.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389764634",
+          "quote": "A thrush overhears Bilbo's report of Smaug's vulnerability and tells a Lake-town resident named Bard.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "colbert-smaug",
+      "start_ms": 560602,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What will you do now...",
+        "cue_start_ms": 560602,
+        "near": [
+          {
+            "text": "Now, that is a pity.",
+            "cue_start_ms": 555722
+          },
+          {
+            "text": "...Bowman?",
+            "cue_start_ms": 563438
+          }
+        ]
+      },
+      "text": "Smaug had one more scene: Weta and Cumberbatch brought him to The Colbert Report in December 2014 to promote the film.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Smaug made a guest appearance, animated by WETA and voiced again by Cumberbatch, on the satire show The Colbert Report on 12 December 2014 to promote the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "third-film",
+      "start_ms": 726351,
+      "duration_ms": 8834,
+      "anchor": {
+        "text": "Smaug is dead.",
+        "cue_start_ms": 726351,
+        "near": [
+          {
+            "text": "It's dead.",
+            "cue_start_ms": 721095
+          },
+          {
+            "text": "By my beard...",
+            "cue_start_ms": 728561
+          }
+        ]
+      },
+      "text": "The Hobbit was meant to be two films. Jackson announced a third in July 2012, drawing on Tolkien's appendices to The Return of the King.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "The Hobbit was originally planned as a two-part film, but Jackson confirmed plans for a third film on 30 July 2012",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "make extensive use of the appendices that Tolkien wrote to expand the story of Middle-earth (published in the back of The Return of the King)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "title-change",
+      "start_ms": 747163,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...the dragon is dead!",
+        "cue_start_ms": 747163,
+        "near": [
+          {
+            "text": "...every soul in Middle-earth will know...",
+            "cue_start_ms": 744118
+          },
+          {
+            "text": "You are not...",
+            "cue_start_ms": 786703
+          }
+        ]
+      },
+      "text": "This film was called There and Back Again until April 2014, when Jackson renamed it. The Tolkien Society backed the change.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "The third film was titled There and Back Again in August 2012.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "In April 2014, Jackson changed the title of the film to The Battle of the Five Armies",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Shaun Gunner, the chairman of The Tolkien Society, supported the decision",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tauriel-role",
+      "start_ms": 859984,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You make me feel alive.",
+        "cue_start_ms": 859984,
+        "near": [
+          {
+            "text": "I know how I feel. I'm not afraid.",
+            "cue_start_ms": 857273
+          },
+          {
+            "text": "I can't.",
+            "cue_start_ms": 861611
+          }
+        ]
+      },
+      "text": "Back when this was planned as the last of two films, Tauriel reportedly had a bigger part in it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Tauriel",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392866384",
+          "quote": "Prior to the decision to have three films instead of two, Tauriel was described as having a more substantial role in what was then the final film",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "avarice",
+      "start_ms": 1267016,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Gold beyond measure.",
+        "cue_start_ms": 1267016,
+        "near": [
+          {
+            "text": "Gold.",
+            "cue_start_ms": 1263304
+          },
+          {
+            "text": "Beyond sorrow...",
+            "cue_start_ms": 1271812
+          }
+        ]
+      },
+      "text": "Tolkien, a Catholic, wrote Thorin's gold-lust as the deadly sin of avarice.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Thorin Oakenshield",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373322387",
+          "quote": "Tolkien was a Roman Catholic; from a Christian perspective, Thorin exemplifies the deadly sin of avarice",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bolg-again",
+      "start_ms": 1570402,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bolg, spawn of Azog the Defiler.",
+        "cue_start_ms": 1570402,
+        "near": [
+          {
+            "text": "The Orc I pursued out of Lake-town, I know who he is.",
+            "cue_start_ms": 1567107
+          },
+          {
+            "text": "A Warg pack was waiting for him on the outskirts of Esgaroth.",
+            "cue_start_ms": 1573864
+          }
+        ]
+      },
+      "text": "Bolg is mostly keyframed animation this time, based on John Tui's work on set. Conan Stevens, once cast as Bolg, plays the Orc jailer holding Gandalf.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "The Art of VFX (Mike Cozens interview)",
+          "url": "https://www.artofvfx.com/?p=10992",
+          "quote": "Bolg was primarily key framed.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Art of VFX (Mike Cozens interview)",
+          "url": "https://www.artofvfx.com/?p=10992",
+          "quote": "This involved blocking in the performance often based on what was done by John Tui or Big Mike on set.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Conan Stevens, who was to play Bolg, appears as the Keeper of the Dungeons, an Orc captain holding Gandalf hostage",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "galadriel",
+      "start_ms": 1753085,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I come for Mithrandir...",
+        "cue_start_ms": 1753085,
+        "near": [
+          {
+            "text": "To Gundabad.",
+            "cue_start_ms": 1626041
+          },
+          {
+            "text": "...and I will leave with him.",
+            "cue_start_ms": 1756880
+          }
+        ]
+      },
+      "text": "Galadriel isn't in Tolkien's The Hobbit at all. The story was changed so she could appear in these films.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Galadriel",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386722581",
+          "quote": "While Galadriel does not feature in Tolkien's The Hobbit, the story was changed so that she could appear in Jackson's films based on the book.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hijaz",
+      "start_ms": 2053176,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...servant of Morgoth.",
+        "cue_start_ms": 2053176,
+        "near": [
+          {
+            "text": "...power here...",
+            "cue_start_ms": 2050423
+          }
+        ]
+      },
+      "text": "Howard Shore built Galadriel's theme on an Arabic scale, the maqam Hijaz, to make her sound ancient.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Galadriel",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386722581",
+          "quote": "Arabic maqam Hijaz scale to create a sense of antiquity",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "gamelan",
+      "start_ms": 2124581,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Take her to Lothlórien.",
+        "cue_start_ms": 2124581,
+        "near": [
+          {
+            "text": "Her strength is failing.",
+            "cue_start_ms": 2122495
+          }
+        ]
+      },
+      "text": "Shore's score for this film adds two gamelan orchestras alongside the New Zealand Symphony Orchestra.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Conrad Pope (who conducted the orchestra) and James Sizemore orchestrated the music for the New Zealand Symphony Orchestra and for two Gamelan orchestra",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "heart-of-mountain",
+      "start_ms": 2240029,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It is The King's Jewel.",
+        "cue_start_ms": 2240029,
+        "near": [
+          {
+            "text": "...is the birthright of our people.",
+            "cue_start_ms": 2237152
+          },
+          {
+            "text": "Am I not the king?",
+            "cue_start_ms": 2244325
+          }
+        ]
+      },
+      "text": "In the book too, the Arkenstone, the Heart of the Mountain, is the treasure Thorin wants above all.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Thorin Oakenshield",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373322387",
+          "quote": "He especially wanted the Arkenstone, the Heart of the Mountain, which was an heirloom of the dwarves' Kingdom.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-planned",
+      "start_ms": 2573696,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Bring more stone to the gate!",
+        "cue_start_ms": 2573696,
+        "near": [
+          {
+            "text": "More stone.",
+            "cue_start_ms": 2569692
+          },
+          {
+            "text": "That's it.",
+            "cue_start_ms": 2576074
+          }
+        ]
+      },
+      "text": "When the cast filmed their scenes, the battles hadn't been planned yet. Jackson designed them later, filming on the motion-capture stage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "In fact, when Jackson filmed on location for Five Armies two years ago, the battles were not planned.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "Peter wanted to go onto the motion-capture stage, load in a scene, and film the shots the way he wanted",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "white-gems",
+      "start_ms": 2735149,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The White Gems of Lasgalen.",
+        "cue_start_ms": 2735149,
+        "near": [
+          {
+            "text": "White gems of pure starlight.",
+            "cue_start_ms": 2731312
+          }
+        ]
+      },
+      "text": "The quarrel over the White Gems is the films' invention, like Azog's role as Thorin's arch-enemy.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Thorin Oakenshield",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373322387",
+          "quote": "The film adaptation adds to Thorin's quest an arch-enemy in the form of the villainous orc leader Azog, as well as a history of enmity with Thranduil, which began with a dispute between his grandfather Thrór and the Elvenking over the White Gems of Lasgalen.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sea-of-spears",
+      "start_ms": 3001332,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We are, in fact, outnumbered.",
+        "cue_start_ms": 3001332,
+        "near": [
+          {
+            "text": "Not to mention several hundred angry fishermen.",
+            "cue_start_ms": 2997661
+          },
+          {
+            "text": "Not for much longer.",
+            "cue_start_ms": 3005461
+          }
+        ]
+      },
+      "text": "Jackson wanted these battles to look designed: a sea of spears and ranks, not one dwarf trading blows with one Orc.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "Peter wanted to see a sea of spears and ranks of people. He didn't want a whole battle with one dwarf fighting an Orc.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "didgeridoo",
+      "start_ms": 3317105,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The ancient kingdom...",
+        "cue_start_ms": 3317105,
+        "near": [
+          {
+            "text": "An old enemy.",
+            "cue_start_ms": 3315103
+          },
+          {
+            "text": "...of Angmar.",
+            "cue_start_ms": 3318440
+          }
+        ]
+      },
+      "text": "Shore gave Gundabad its own theme, sung by a 'chorus' of didgeridoos.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "The score featured a few new themes for Dain, Gundabad (featuring a \"chorus\" of didgeridoos) and the Dwarves' war preparations",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "share-book",
+      "start_ms": 3861608,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I took it as my 14th share of the treasure.",
+        "cue_start_ms": 3861608,
+        "near": [
+          {
+            "text": "...yours to give?",
+            "cue_start_ms": 3860231
+          },
+          {
+            "text": "Why would you do this?",
+            "cue_start_ms": 3865236
+          }
+        ]
+      },
+      "text": "Straight from the book: Bilbo gives up the Arkenstone, and most of his share, to help those in greater need.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389764634",
+          "quote": "In the end Bilbo gives up the precious stone and most of his share of the treasure to help those in greater need.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thrown-out",
+      "start_ms": 4193815,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Throw him from the rampart!",
+        "cue_start_ms": 4193815,
+        "near": [
+          {
+            "text": "...of loyalty.",
+            "cue_start_ms": 4188893
+          },
+          {
+            "text": "Did you not hear me?",
+            "cue_start_ms": 4204325
+          }
+        ]
+      },
+      "text": "In the book, Thorin is just as furious at Bilbo's bargaining chip and sends him away from the Mountain.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Thorin Oakenshield",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373322387",
+          "quote": "Thorin was furious when he discovered that Bilbo had stolen the Arkenstone to use as a bargaining chip, and he sent him from the Mountain.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "connolly",
+      "start_ms": 4379458,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ironfoot has come!",
+        "cue_start_ms": 4379458,
+        "near": [
+          {
+            "text": "Hey, Thorin!",
+            "cue_start_ms": 4376706
+          },
+          {
+            "text": "Who is that?",
+            "cue_start_ms": 4388050
+          }
+        ]
+      },
+      "text": "Dáin is Billy Connolly. Jackson said no one was more fitting for the toughest of dwarves than 'the Big Yin himself'.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Billy Connolly",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392963568",
+          "quote": "We could not think of a more fitting actor to play Dain Ironfoot, the staunchest and toughest of dwarves, than Billy Connolly, the Big Yin himself.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "five-hundred",
+      "start_ms": 4418414,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I have a wee proposition...",
+        "cue_start_ms": 4418414,
+        "near": [
+          {
+            "text": "How are we all?",
+            "cue_start_ms": 4413284
+          },
+          {
+            "text": "...if you wouldn't mind giving me a few moments...",
+            "cue_start_ms": 4420041
+          }
+        ]
+      },
+      "text": "In the book Dáin brings more than 500 dwarves to the fight.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • List of The Hobbit characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385508280",
+          "quote": "Dain son of Nain, a cousin of Thorin, comes to the aid of Thorin's Company at the Battle of Five Armies, leading more than 500 dwarves.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "army-manager",
+      "start_ms": 4569648,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How do you like that, the old twirley-whirlies?",
+        "cue_start_ms": 4569648,
+        "near": [
+          {
+            "text": "This is madness!",
+            "cue_start_ms": 4545583
+          },
+          {
+            "text": "Ha, ha, you buggers!",
+            "cue_start_ms": 4572777
+          }
+        ]
+      },
+      "text": "Weta built a tool called Army Manager so animators could drop thousands of characters into a scene and send Jackson a version within hours.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "Army Manager is basically a previs tool that allows animators to put thousands of characters in a scene",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "so we could send the vignettes to Peter in a few hours",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wormholes",
+      "start_ms": 4640511,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Were-worms.",
+        "cue_start_ms": 4640511,
+        "near": [
+          {
+            "text": "Ha, ha, you buggers!",
+            "cue_start_ms": 4572777
+          },
+          {
+            "text": "Oh, come on.",
+            "cue_start_ms": 4650896
+          }
+        ]
+      },
+      "text": "The worms' tunnels were placed with care as landmarks, so you can always tell where each army is.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "The position of the wormholes relative to the dwarves and elves was carefully thought out,",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "Based on landmarks, you can tell where everyone is.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "thirty-thousand",
+      "start_ms": 4682094,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The hordes of hell are upon us!",
+        "cue_start_ms": 4682094,
+        "near": [
+          {
+            "text": "Oh, come on.",
+            "cue_start_ms": 4650896
+          },
+          {
+            "text": "Fight to the death!",
+            "cue_start_ms": 4685306
+          }
+        ]
+      },
+      "text": "The Orc horde pouring out here is about 30,000 strong.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Ian Failes)",
+          "url": "https://www.fxguide.com/?p=56314",
+          "quote": "pitching dwarves against orcs (30,000 of them!)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "beats",
+      "start_ms": 4704867,
+      "duration_ms": 9334,
+      "anchor": {
+        "text": "Are we to do nothing?",
+        "cue_start_ms": 4704867,
+        "near": [
+          {
+            "text": "Stand down. What?",
+            "cue_start_ms": 4702948
+          },
+          {
+            "text": "I said, stand down!",
+            "cue_start_ms": 4706619
+          }
+        ]
+      },
+      "text": "Each army moves to its own rhythm: Orcs form up in beats of five, elves in threes, and dwarf ranks march off-step from the rank behind.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "Orcs do formations in beats of five.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "And the elves move in beats of three.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "When the dwarves march, they always march off-step relative to the rank behind them",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "all-on-stage",
+      "start_ms": 4776730,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Is this a good place to stand?",
+        "cue_start_ms": 4776730,
+        "near": [
+          {
+            "text": "Uh, Gandalf?",
+            "cue_start_ms": 4775396
+          },
+          {
+            "text": "Azog.",
+            "cue_start_ms": 4861899
+          }
+        ]
+      },
+      "text": "None of this battle was shot on location. Actors worked on greenscreen, and everything else was virtual production on a stage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "For this film, everything [for the battles] was on stage,",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "We had hero actors on greenscreen and used virtual production for everything else.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "massive",
+      "start_ms": 4864777,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He's trying to cut us off.",
+        "cue_start_ms": 4864777,
+        "near": [
+          {
+            "text": "Azog.",
+            "cue_start_ms": 4861899
+          },
+          {
+            "text": "All of you!",
+            "cue_start_ms": 4871158
+          }
+        ]
+      },
+      "text": "Massive, the crowd software made famous by The Lord of the Rings, still fills the far background, where you can't judge each blow.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Ian Failes)",
+          "url": "https://www.fxguide.com/?p=56314",
+          "quote": "Massive – the tool synonymous with the first Lord of the Rings trilogy – was still used for final shots",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "For far to mid-background, where the human eye can't assess the violence of each hit, we used Massive.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-km",
+      "start_ms": 4986190,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Orcs have taken Stone Street!",
+        "cue_start_ms": 4986190,
+        "near": [
+          {
+            "text": "Archers! This way!",
+            "cue_start_ms": 4983937
+          },
+          {
+            "text": "The market's overrun!",
+            "cue_start_ms": 4988650
+          }
+        ]
+      },
+      "text": "Nobody knew where Jackson would point the camera, so Weta built the battlefield at real scale: a two-kilometer square.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "We didn't know where Peter would point the camera.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "So, we had to develop a 3D environment at real scale for a two-kilometer-square area.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "greenscreen",
+      "start_ms": 5018972,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Charge! Onward!",
+        "cue_start_ms": 5018972,
+        "near": [
+          {
+            "text": "...follow me!",
+            "cue_start_ms": 4995449
+          },
+          {
+            "text": "To the death!",
+            "cue_start_ms": 5021350
+          }
+        ]
+      },
+      "text": "The Dale street fighting was barely built: the live-action actors had only minimal set pieces around them.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "fxguide (Ian Failes)",
+          "url": "https://www.fxguide.com/?p=56314",
+          "quote": "Live action actors were filmed mostly on greenscreen stages with minimal set pieces.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "twenty",
+      "start_ms": 5198652,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Abandon the cripples!",
+        "cue_start_ms": 5198652,
+        "near": [
+          {
+            "text": "Out of my way!",
+            "cue_start_ms": 5197234
+          },
+          {
+            "text": "You buggers!",
+            "cue_start_ms": 5261840
+          }
+        ]
+      },
+      "text": "The armies were built from motion capture of about 20 performers at a time, multiplied into thousands.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX (Mike Cozens interview)",
+          "url": "https://www.artofvfx.com/?p=10992",
+          "quote": "There were about 20 men and women being captured at the same time on the stage.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rankin-bass",
+      "start_ms": 5414743,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...Oakenshield.",
+        "cue_start_ms": 5414743,
+        "near": [
+          {
+            "text": "...Thorin...",
+            "cue_start_ms": 5412532
+          },
+          {
+            "text": "- I am your king! - You were always my king.",
+            "cue_start_ms": 5418622
+          }
+        ]
+      },
+      "text": "Armitage isn't the first Thorin: the character is also in the Rankin/Bass cartoon and a 1982 Hobbit game.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia • Thorin Oakenshield",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373322387",
+          "quote": "Thorin appears in Peter Jackson's The Hobbit film series, in the Rankin/Bass animated version, and in the 1982 game of the same name.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-month",
+      "start_ms": 5704490,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...one last time?",
+        "cue_start_ms": 5704490,
+        "near": [
+          {
+            "text": "But will you follow me...",
+            "cue_start_ms": 5701196
+          },
+          {
+            "text": "Thorin.",
+            "cue_start_ms": 5751412
+          }
+        ]
+      },
+      "text": "For this charge, Jackson went back to the motion-capture stage in the final month to capture specific moves.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX (Mike Cozens interview)",
+          "url": "https://www.artofvfx.com/?p=10992",
+          "quote": "In the last month Peter went back down to the stage to capture specific motion for the sequence where Dain’s troops get pushed back to Erebor’s gate and Thorin bursts out of Erebor and leads the charge against the Orcs.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "own-motion",
+      "start_ms": 5813850,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They're rallying to their king.",
+        "cue_start_ms": 5813850,
+        "near": [
+          {
+            "text": "They're rallying.",
+            "cue_start_ms": 5809387
+          },
+          {
+            "text": "Any man who wants to give their last...",
+            "cue_start_ms": 5831117
+          }
+        ]
+      },
+      "text": "Each of those thousands of dwarves has its own edited motion-capture performance, fed through Massive.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX (Mike Cozens interview)",
+          "url": "https://www.artofvfx.com/?p=10992",
+          "quote": "Massive could then “Massify” all this motion and still use the Massive rendering power to generate the final characters.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Art of VFX (Mike Cozens interview)",
+          "url": "https://www.artofvfx.com/?p=10992",
+          "quote": "you had original, edited motion on each of the thousands of characters in shot",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "azog-orders",
+      "start_ms": 6535487,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Thorin is up there.",
+        "cue_start_ms": 6535487,
+        "near": [
+          {
+            "text": "Ravenhill?",
+            "cue_start_ms": 6534194
+          },
+          {
+            "text": "And Fili and Kili. They're all up there.",
+            "cue_start_ms": 6537406
+          }
+        ]
+      },
+      "text": "Jackson wanted the Orcs to read as a thinking, sociopathic army, so they shift formation on Azog's orders from up on Ravenhill.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX (Mike Cozens interview)",
+          "url": "https://www.artofvfx.com/?p=10992",
+          "quote": "the Orc force needed to be a thinking, sociopathic villain",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Art of VFX (Mike Cozens interview)",
+          "url": "https://www.artofvfx.com/?p=10992",
+          "quote": "responding to Azog’s orders from up on Ravenhill",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rated-r",
+      "start_ms": 6814850,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "By Durin, you've lost your ax.",
+        "cue_start_ms": 6814850,
+        "near": [
+          {
+            "text": "Push!",
+            "cue_start_ms": 6798792
+          },
+          {
+            "text": "No, he's not.",
+            "cue_start_ms": 6819646
+          }
+        ]
+      },
+      "text": "The theatrical cut is PG-13, but this extended cut was rated R for violence: the only Middle-earth film with that rating.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Unlike the theatrical version's PG-13 rating, the Extended Edition was rated R by the MPAA for \"some violence\", which makes it the only Middle Earth film to have a restricted rating",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "speed-hits",
+      "start_ms": 7000000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We'll live to fight another day.",
+        "cue_start_ms": 6900811,
+        "near": [
+          {
+            "text": "Do it.",
+            "cue_start_ms": 6897891
+          }
+        ]
+      },
+      "text": "Stunt performers can't really hit each other, so animators sped up the blows and took out the flinch before each impact.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "If you made the motion capture super-violent, you'd hurt people,",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "The animators had to pull all that out and speed up hits.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "weights",
+      "start_ms": 7200000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We'll live to fight another day.",
+        "cue_start_ms": 6900811,
+        "near": [
+          {
+            "text": "Do it.",
+            "cue_start_ms": 6897891
+          }
+        ]
+      },
+      "text": "To make fights look heavier, reshoots put weights on performers' ankles and hands, and on the weapons.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "We'd do re-shoots with weights on the actors' ankles and hands, and we weighted the weapons.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "azog-face",
+      "start_ms": 7450000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Eagles are coming.",
+        "cue_start_ms": 7935886,
+        "near": [
+          {
+            "text": "Tauriel!",
+            "cue_start_ms": 7640341
+          },
+          {
+            "text": "Bilbo.",
+            "cue_start_ms": 7988063
+          }
+        ]
+      },
+      "text": "Azog is Manu Bennett: motion capture for the body, with his face keyframed from witness-camera footage.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "The Art of VFX (Mike Cozens interview)",
+          "url": "https://www.artofvfx.com/?p=10992",
+          "quote": "Azog’s performance was based on the performance by Manu Bennett. We had motion capture for the body and we key framed the facial using witness camera footage as reference.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "beorn-book",
+      "start_ms": 7935886,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Eagles are coming.",
+        "cue_start_ms": 7935886,
+        "near": [
+          {
+            "text": "Tauriel!",
+            "cue_start_ms": 7640341
+          },
+          {
+            "text": "Bilbo.",
+            "cue_start_ms": 7988063
+          }
+        ]
+      },
+      "text": "In the book, the eagles and Beorn arrive just in time, and it's Beorn, in bear form, who kills the goblin general.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389764634",
+          "quote": "only with the timely arrival of the eagles and Beorn, who fights in his bear form and kills the goblin general, do they win the climactic Battle of Five Armies",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "scrooge",
+      "start_ms": 8011504,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You did what only a true friend would do.",
+        "cue_start_ms": 8011504,
+        "near": [
+          {
+            "text": "...my words and my deeds at the Gate.",
+            "cue_start_ms": 8007833
+          },
+          {
+            "text": "Forgive me.",
+            "cue_start_ms": 8015382
+          }
+        ]
+      },
+      "text": "Thorin's deathbed change of heart has been compared to Ebenezer Scrooge's in A Christmas Carol.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Thorin Oakenshield",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373322387",
+          "quote": "This deathbed conversion has been compared to the moral transformation of Ebenezer Scrooge in Charles Dickens's A Christmas Carol.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true,
+      "spoiler": true
+    },
+    {
+      "id": "no-need",
+      "start_ms": 8066225,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If more people...",
+        "cue_start_ms": 8066225,
+        "near": [
+          {
+            "text": "Watch them grow.",
+            "cue_start_ms": 8059510
+          },
+          {
+            "text": "...valued home...",
+            "cue_start_ms": 8069019
+          }
+        ]
+      },
+      "text": "Bilbo lives by this: in the book he takes only a small part of his share, having no want or need for more.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389764634",
+          "quote": "Bilbo accepts only a small portion of his share of the treasure, having no want or need for more",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "buried",
+      "start_ms": 8533442,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The king is dead.",
+        "cue_start_ms": 8533442,
+        "near": [
+          {
+            "text": "Because it was real.",
+            "cue_start_ms": 8283525
+          },
+          {
+            "text": "Long live the king!",
+            "cue_start_ms": 8537195
+          }
+        ]
+      },
+      "text": "In the book, Thorin is buried with the Arkenstone.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Thorin Oakenshield",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373322387",
+          "quote": "When Thorin died, he was buried with the Arkenstone.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "auction-kids",
+      "start_ms": 8828320,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Any bids for this?",
+        "cue_start_ms": 8828320,
+        "near": [
+          {
+            "text": "Somewhere for Fatty to put his feet on.",
+            "cue_start_ms": 8823815
+          },
+          {
+            "text": "This is Shire-made.",
+            "cue_start_ms": 8829612
+          }
+        ]
+      },
+      "text": "The hobbit children at the auction are crew members' sons, including the son of Weta Workshop founder Richard Taylor.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "the sons of key second assistant director Guy Campbell, casting director Miranda Rivers, and Weta Workshop founder Richard Taylor appear as Hobbit children during the auction scene",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "year-month",
+      "start_ms": 8850342,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's been more...",
+        "cue_start_ms": 8850342,
+        "near": [
+          {
+            "text": "This is most irregular. - Excuse me.",
+            "cue_start_ms": 8848465
+          },
+          {
+            "text": "...than 13 months since the disappearance.",
+            "cue_start_ms": 8851426
+          }
+        ]
+      },
+      "text": "The timing checks out: in the book Bilbo gets home roughly a year and a month after he left.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389764634",
+          "quote": "still returns home a very wealthy hobbit roughly a year and a month after he first left",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sixty-years",
+      "start_ms": 9039364,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "One hundred and 11 years old. Who would believe it?",
+        "cue_start_ms": 9039364,
+        "near": [
+          {
+            "text": "It's good to see you.",
+            "cue_start_ms": 9037904
+          },
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "Sixty years later: Bilbo's 111th birthday, the day The Fellowship of the Ring begins.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Sixty years later, Gandalf visits Bilbo on his 111th birthday",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "last-goodbye",
+      "start_ms": 9070000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome. Welcome.",
+        "cue_start_ms": 9049374,
+        "near": [
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "The end-credits song, 'The Last Goodbye', was written and sung by Billy Boyd, Pippin in The Lord of the Rings.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Billy Boyd, who played Peregrin Took in The Lord of the Rings, wrote and recorded the song \"The Last Goodbye\" for the end credits of the film.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "box-office",
+      "start_ms": 9150000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome. Welcome.",
+        "cue_start_ms": 9049374,
+        "near": [
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "The film earned $962.2 million worldwide. In 2014 only Transformers: Age of Extinction made more.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "for a worldwide total of $962.2 million",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "becoming the second-highest-grossing film of 2014 (behind Transformers: Age of Extinction)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "billion",
+      "start_ms": 9230000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome. Welcome.",
+        "cue_start_ms": 9049374,
+        "near": [
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "It missed $1 billion, partly because of plunging exchange rates that year.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "The film failed to earn $1 billion at the box office",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "plunging exchange rates around the globe",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "1031-minutes",
+      "start_ms": 9310000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome. Welcome.",
+        "cue_start_ms": 9049374,
+        "near": [
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "The Hollywood Reporter's verdict after six films, 13 years and 1031 minutes: maybe the most purely entertaining of them all.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "After six films, 13 years and 1031 minutes of accumulated running time, Peter Jackson has concluded his massively remunerative genuflection at the altar of J.R.R. Tolkien with a film that may be the most purely entertaining of any in the collection.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "extended-20",
+      "start_ms": 9390000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome. Welcome.",
+        "cue_start_ms": 9049374,
+        "near": [
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "This extended edition adds 20 minutes of footage and original music.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "An Extended Edition of the film, with 20 minutes of additional footage and original music",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sound-oscar",
+      "start_ms": 9470000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome. Welcome.",
+        "cue_start_ms": 9049374,
+        "near": [
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "Its only Oscar nomination was for Best Sound Editing.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "The film received one Academy Award nomination for Best Sound Editing",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "phoenix-jersey",
+      "start_ms": 9550000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome. Welcome.",
+        "cue_start_ms": 9049374,
+        "near": [
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "Wellington Phoenix football club wore a special Hobbit jersey for the film's opening, just once, on 13 December 2014.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "Wellington-based association football club, Wellington Phoenix, wore a special designed jersey",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "The custom, film-themed jersey was worn only once, on 13 December 2014.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "discs",
+      "start_ms": 9630000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome. Welcome.",
+        "cue_start_ms": 9049374,
+        "near": [
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "On home video it sold 3.4 million copies, the ninth best-selling title of 2015.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia • The Hobbit: The Battle of the Five Armies",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390198075",
+          "quote": "The film earned a revenue of $70.3 million with 3.4 million copies sold, making it the ninth best-selling title of 2015.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mocap-15",
+      "start_ms": 9710000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Welcome. Welcome.",
+        "cue_start_ms": 9049374,
+        "near": [
+          {
+            "text": "Come on, come in!",
+            "cue_start_ms": 9047163
+          }
+        ]
+      },
+      "text": "The battles started with six weeks of capturing 15 performers, and ended with hundreds of thousands of frames of motion capture.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "Notary and Boswell spent six weeks shooting 15 motion-capture performers",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Barbara Robertson)",
+          "url": "https://www.cgw.com/Publications/CGW/2015/Volume-38-Issue-1-Jan-Feb-2015-/Fight-to-the-Finish.aspx",
+          "quote": "We had hundreds of thousands of frames of motion-capture footage.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

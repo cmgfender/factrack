@@ -1,0 +1,616 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Westworld: The Original",
+  "ids": {
+    "imdb": "tt0475784"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 4080000,
+    "release": "Westworld.S01E01.The.Original.720p.BluRay.x264-DEMAND"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "fly",
+    "ign",
+    "budget",
+    "crichton",
+    "paint-it-black",
+    "ranches",
+    "utah",
+    "cash",
+    "djawadi",
+    "modern-songs",
+    "rotten",
+    "old-bill",
+    "rouse",
+    "herthum"
+  ],
+  "notes": [
+    {
+      "id": "budget",
+      "start_ms": 417320,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Well, I have to fetch my horse.",
+        "cue_start_ms": 417320,
+        "near": [
+          {
+            "text": "- Can I see you home? - Well, that all depends.",
+            "cue_start_ms": 412680
+          },
+          {
+            "text": "Can you keep UP?",
+            "cue_start_ms": 415720
+          },
+          {
+            "text": "You better fetch him fast.",
+            "cue_start_ms": 420360
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The premiere's budget was around $25 million.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "The episode had a budget in the range of $25 million.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cash",
+      "start_ms": 3919840,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You heading out to do some more of that painting of yours?",
+        "cue_start_ms": 3919840,
+        "near": [
+          {
+            "text": "Morning, Daddy. You sleep well?",
+            "cue_start_ms": 3914560
+          },
+          {
+            "text": "Well enough.",
+            "cue_start_ms": 3917160
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The end credits ahead play Johnny Cash's Ain't No Grave.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "\"Ain't No Grave\" by Johnny Cash was played over the end credits.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "credits",
+      "start_ms": 122200,
+      "duration_ms": 6050,
+      "anchor": {
+        "text": "I'm sorry. I'm not feeling quite myself.",
+        "cue_start_ms": 122200,
+        "near": [
+          {
+            "text": "Can you hear me?",
+            "cue_start_ms": 118880
+          },
+          {
+            "text": "Do you know where you are?",
+            "cue_start_ms": 126720
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Jonathan Nolan directed this premiere and co-wrote it with Lisa Joy. Michael Crichton shares the story credit.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "The teleplay was written by series co-creators Jonathan Nolan and Lisa Joy, who also receive story credit with Michael Crichton",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "The episode was directed by Nolan",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crichton",
+      "start_ms": 213520,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "My family was here. We went fishing, did the gold hunt in the mountains.",
+        "cue_start_ms": 213520,
+        "near": [
+          {
+            "text": "And last time?",
+            "cue_start_ms": 217520
+          },
+          {
+            "text": "I came alone.",
+            "cue_start_ms": 219320
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The series grows out of Michael Crichton's 1973 film Westworld, which he wrote and directed.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "Michael Crichton, writer and director of the 1973 film upon which the series is based",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "djawadi",
+      "start_ms": 1553920,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Place your bets, gentlemen.",
+        "cue_start_ms": 1553920,
+        "near": [
+          {
+            "text": "You're new. Not much of a--",
+            "cue_start_ms": 1546600
+          },
+          {
+            "text": "Place your bets.",
+            "cue_start_ms": 1555800
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Ramin Djawadi composed the score, which includes a piano and orchestral take on Soundgarden's Black Hole Sun.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "The score is composed by Ramin Djawadi. The episode also features piano and orchestral interpretations of Soundgarden's \"Black Hole Sun\"",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fly",
+      "start_ms": 1742160,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "He literally couldn't hurt a fly.",
+        "cue_start_ms": 1742160,
+        "near": [
+          {
+            "text": "His core code is intact,",
+            "cue_start_ms": 1737720
+          },
+          {
+            "text": "which means he can't hurt a guest.",
+            "cue_start_ms": 1740000
+          },
+          {
+            "text": "All he can do is that.",
+            "cue_start_ms": 1745000
+          },
+          {
+            "text": "All right, Bernie.",
+            "cue_start_ms": 1751560
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Hold on to this line. In the episode's very last moment, Dolores swats and kills a fly on her neck.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "While watching the sunrise, she swats and kills a fly that lands on her neck.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "herthum",
+      "start_ms": 2745680,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "What's wrong, Daddy?",
+        "cue_start_ms": 2745680,
+        "near": [
+          {
+            "text": "Which gave me an answer",
+            "cue_start_ms": 2738680
+          },
+          {
+            "text": "you're not supposed to know.",
+            "cue_start_ms": 2742880
+          },
+          {
+            "text": "(STUTTERING) Would you like to know the question?",
+            "cue_start_ms": 2749280
+          },
+          {
+            "text": "Question?",
+            "cue_start_ms": 2755920
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Dolores's father Peter Abernathy is Louis Herthum.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "Louis Herthum as Peter Abernathy",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ign",
+      "start_ms": 3253960,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "My path is bound with yours.",
+        "cue_start_ms": 3253960,
+        "near": [
+          {
+            "text": "You're not going anywhere, now, hear? (SNIFFLES)",
+            "cue_start_ms": 3247840
+          },
+          {
+            "text": "There's a path for everyone.",
+            "cue_start_ms": 3250680
+          },
+          {
+            "text": "Teddy?",
+            "cue_start_ms": 3265360
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "IGN gave the premiere 9 out of 10, calling it a strong first impression.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "He gave the episode a 9 out of 10.",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "Eric Goldman of IGN wrote in his review of the episode, \"HBO's Westworld makes a strong first impression",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "modern-songs",
+      "start_ms": 3781720,
+      "duration_ms": 6875,
+      "anchor": {
+        "text": "Simply our old work coming back to haunt us.",
+        "cue_start_ms": 3781720,
+        "near": [
+          {
+            "text": "The reveries must be allowing him to access them.",
+            "cue_start_ms": 3777080
+          },
+          {
+            "text": "No cause for alarm, Bernard.",
+            "cue_start_ms": 3779920
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Djawadi says modern songs suit a Western park full of robots, and their familiar tunes hint that everything here is scripted.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "It's a Western theme park, and yet it has robots in it, so why not have modern songs?",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "they are known melodies, which enhances the idea that this is all scripted",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "old-bill",
+      "start_ms": 1300760,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Old Bill here was always a good listener.",
+        "cue_start_ms": 1300760,
+        "near": [
+          {
+            "text": "He was the second host we ever built.",
+            "cue_start_ms": 1303520
+          },
+          {
+            "text": "Were you with us in those days, Bernard, or was that before your time?",
+            "cue_start_ms": 1306200
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Old Bill is Michael Wincott.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "Michael Wincott as Old Bill Eddie Rouse as Kissy",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "paint-it-black",
+      "start_ms": 2895600,
+      "duration_ms": 6820,
+      "anchor": {
+        "text": "It's chilling. You'll see.",
+        "cue_start_ms": 2895600,
+        "near": [
+          {
+            "text": "Oh.",
+            "cue_start_ms": 2889320
+          },
+          {
+            "text": "And I've also punched up the speech he gives after robbing the saloon.",
+            "cue_start_ms": 2890960
+          },
+          {
+            "text": "I can barely contain myself.",
+            "cue_start_ms": 2897600
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The saloon heist ahead plays to an orchestral Paint It Black. Djawadi built the arrangement around the shooting and talking.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "'Paint It Black' happens during a really big action scene, and it has all these great ups and downs — the shooting, the talking — and so I bring it down and then back up a bit",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ranches",
+      "start_ms": 483760,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Same as I knew you'd be back.",
+        "cue_start_ms": 483760,
+        "near": [
+          {
+            "text": "How do you pick him out?",
+            "cue_start_ms": 477760
+          },
+          {
+            "text": "You just know these things.",
+            "cue_start_ms": 479600
+          },
+          {
+            "text": "- You saying I'm predictable? (CHUCKLES)",
+            "cue_start_ms": 487640
+          },
+          {
+            "text": "There's a path for everyone.",
+            "cue_start_ms": 491440
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Sweetwater was filmed in California at Melody Ranch in Newhall and Paramount Ranch in Agoura.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "Locations in California included Santa Clarita, at Melody Ranch in Newhall and at Paramount Ranch in Agoura.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ratings",
+      "start_ms": 3866360,
+      "duration_ms": 6655,
+      "anchor": {
+        "text": "You don't think any of that had an impact on her core code?",
+        "cue_start_ms": 3866360,
+        "near": [
+          {
+            "text": "(DEVICE WHIRRING)",
+            "cue_start_ms": 3858880
+          },
+          {
+            "text": "Not good old Dolores.",
+            "cue_start_ms": 3869440
+          },
+          {
+            "text": "You know why she's special?",
+            "cue_start_ms": 3872120
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "3.3 million watched that night across three airings and early streaming, HBO's best series premiere since True Detective.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "The premiere drew 3.3 million viewers over three airings that night and early viewing on HBO’s streaming platforms, making it the most viewed series premiere HBO has had since True Detective.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rotten",
+      "start_ms": 3466120,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "It didn't look like anything to me.",
+        "cue_start_ms": 3466120,
+        "near": [
+          {
+            "text": "If it breached, he needs to be put down.",
+            "cue_start_ms": 3474040
+          },
+          {
+            "text": "That's the policy.",
+            "cue_start_ms": 3476240
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "This episode has a perfect 100% on Rotten Tomatoes from 26 reviews.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "The episode currently has a score of 100% on Rotten Tomatoes and has an average rating of 9.2 out of 10 based on 26 reviews.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rouse",
+      "start_ms": 2182960,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Forgetting something, Kissy?",
+        "cue_start_ms": 2182960,
+        "near": [
+          {
+            "text": "Clementine can pick up the slack.",
+            "cue_start_ms": 2176240
+          },
+          {
+            "text": "Night.",
+            "cue_start_ms": 2181760
+          },
+          {
+            "text": "I'm beginning to think you're getting sweet on me.",
+            "cue_start_ms": 2192760
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Kissy is Eddie Rouse. The episode is dedicated to his memory.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "is dedicated to the memory of Eddie Rouse, who played Kissy.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "utah",
+      "start_ms": 187160,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "You headed out to set down some of this natural splendor?",
+        "cue_start_ms": 187160,
+        "near": [
+          {
+            "text": "Morning, Daddy. You sleep well?",
+            "cue_start_ms": 182920
+          },
+          {
+            "text": "Well enough.",
+            "cue_start_ms": 185480
+          },
+          {
+            "text": "Thought I might.",
+            "cue_start_ms": 191440
+          },
+          {
+            "text": "To believe there is an order to our days,",
+            "cue_start_ms": 194600
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "These big valley vistas are southern Utah, in Castle Valley and Fisher Valley.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: The Original (Westworld)",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Original_(Westworld)&oldid=1372781673",
+          "quote": "The episode was also filmed in southern Utah, specially Castle Valley and Fisher Valley.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

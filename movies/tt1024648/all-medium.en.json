@@ -1,0 +1,555 @@
+{
+  "format": "factrack/0.2",
+  "title": "Argo",
+  "ids": {
+    "imdb": "tt1024648"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7200000,
+    "release": "Argo.2012.2160p.4K.BluRay.x265.10bit.AAC5.1-[YTS.MX]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "seniors",
+      "start_ms": 232000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The carnival's a little bigger today, huh?",
+        "cue_start_ms": 219510,
+        "near": [
+          {
+            "text": "Windows are supposed to be bulletproof, right?",
+            "cue_start_ms": 224015
+          }
+        ]
+      },
+      "text": "Every protester here is a real person. Affleck refused digital crowds and wanted over 2,000 extras, but with Turkish students in class, most who signed up were over 65.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+          "url": "https://www.npr.org/transcripts/167719729",
+          "quote": "I was really convinced that we didn't want to use digital extras",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+          "url": "https://www.npr.org/transcripts/167719729",
+          "quote": "We wanted over 2,000 people for the takeover",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+          "url": "https://www.npr.org/transcripts/167719729",
+          "quote": "So the only people that were available to us were folks over 65. So we turned it into a bit of a seniors' revolution.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "days",
+      "start_ms": 682182,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No, I was screaming his name because I was fucking him.",
+        "cue_start_ms": 679804,
+        "near": [
+          {
+            "text": "- Schafer! You still haven't found Schafer?",
+            "cue_start_ms": 677593
+          },
+          {
+            "text": "CANADIAN AMBASSADOR'S RESIDENCE, TEHRAN",
+            "cue_start_ms": 682181
+          }
+        ]
+      },
+      "text": "Bob Anders, the Lijeks and the Staffords spent six days on the run before they reached Canadian safety. The film skips that stretch.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The screenplay does not include the six days Bob Anders, Mark and Cora Lijek and Joe and Kathy Stafford were on the run before taking refuge with the Canadians nor where Lee Schatz was until he joined the group at John and Zena Sheardown's home.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "homes",
+      "start_ms": 1009700,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They're in hiding at the Canadian ambassador's residence.",
+        "cue_start_ms": 1006338,
+        "near": [
+          {
+            "text": "...oldest of the group and most likely to be group leader.",
+            "cue_start_ms": 1003585
+          },
+          {
+            "text": "Fortunately, we do not believe the Iranians are aware the six have escaped.",
+            "cue_start_ms": 1009383
+          }
+        ]
+      },
+      "text": "Putting everybody under the same roof makes the arguments more dramatic. The escapees were actually split between Ken Taylor’s house and the home of Canadian diplomat John Sheardown.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "The screenplay has the escapees - Mark and Cora Lijek, Bob Anders, Lee Schatz and Joe and Kathy Stafford - settling down to enforced cohabitation at the residence of the Canadian ambassador Ken Taylor. In reality, after several nights - including one spent in the UK residential compound - the group was split between the Taylor house and the home of another Canadian official, John Sheardown.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "Mark Lijek says he can see why Argo makes the switch. \"That group dynamic builds the tension, I suppose, and makes it seem more dramatic when there's disagreement.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mad-as-hell",
+      "start_ms": 1319000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm mad as hell.",
+        "cue_start_ms": 1317941,
+        "near": [
+          {
+            "text": "Men who served in Vietnam for what they believed was right are angry.",
+            "cue_start_ms": 1314771
+          },
+          {
+            "text": "I'm like the guy screaming on that movie program in Network, you know? I've had it.",
+            "cue_start_ms": 1319192
+          }
+        ]
+      },
+      "text": "This man really said it. Terrio’s research turned up the clip of a man quoting Network, and it blew Affleck’s mind enough to put it in the film.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+          "url": "https://www.npr.org/transcripts/167719729",
+          "quote": "it included like the footage of the guy who says, you know, he's mad as hell, and he references \"Network,\"",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+          "url": "https://www.npr.org/transcripts/167719729",
+          "quote": "And it really blew my mind",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "limp",
+      "start_ms": 1632500,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Talk to me.",
+        "cue_start_ms": 1631129,
+        "near": [
+          {
+            "text": "People with eyes.",
+            "cue_start_ms": 1626916
+          },
+          {
+            "text": "It's an exfil.",
+            "cue_start_ms": 1634341
+          }
+        ]
+      },
+      "text": "People who knew the real makeup artist say John Goodman is his double, down to the limp. Goodman insists the limp was just his own sciatica.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+          "url": "https://www.npr.org/transcripts/167719729",
+          "quote": "And John looks just like Chambers.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+          "url": "https://www.npr.org/transcripts/167719729",
+          "quote": "You know, you even had his limp. John's like: That's my own sciatica, I'm not trying to do his limp.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "beatty",
+      "start_ms": 2060000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...when my pal Warren Beatty comes in.",
+        "cue_start_ms": 2059015,
+        "near": [
+          {
+            "text": "Couple of weeks ago, I was sitting at Trader Vic's, I was enjoying a Mai Tai...",
+            "cue_start_ms": 2055094
+          },
+          {
+            "text": "He wishes me well, we had a little chat.",
+            "cue_start_ms": 2060892
+          }
+        ]
+      },
+      "text": "Don't believe the name-dropping. Affleck admits the real man behind this producer was a lot less bombastic and never met Warren Beatty.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+          "url": "https://www.npr.org/transcripts/167719729",
+          "quote": "The Alan Arkin character is not quite so sexy and bombastic in real life",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "NPR • Fresh Air: Ben Affleck on Argo (Terry Gross, 2013)",
+          "url": "https://www.npr.org/transcripts/167719729",
+          "quote": "he never met Warren Beatty, you know.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "knock-knock",
+      "start_ms": 2385500,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It means \"Argo fuck yourself.\"",
+        "cue_start_ms": 2383798,
+        "near": [
+          {
+            "text": "You don't know?",
+            "cue_start_ms": 2382546
+          },
+          {
+            "text": "Excuse me. May I have your attention, ladies and gentlemen?",
+            "cue_start_ms": 2388386
+          }
+        ]
+      },
+      "text": "This one is close to the truth. Mendez named the film Argo as a sly nod to a crude knock-knock joke the makeup artist liked to tell.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Canadian Caper",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392453932",
+          "quote": "Mendez renamed the film Argo in a sly reference to a coarse knock-knock joke Chambers liked to tell",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "paperwork",
+      "start_ms": 2976138,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...to verify you came into the country when you say you did.",
+        "cue_start_ms": 2975138,
+        "near": [
+          {
+            "text": "When you leave, they match them up. ..",
+            "cue_start_ms": 2973428
+          },
+          {
+            "text": "So if they look, they'll see I didn't come into the country with six people.",
+            "cue_start_ms": 2977683
+          }
+        ]
+      },
+      "text": "The paperwork worried the real escapees too. Mark Lijek says the CIA had checked and found the border officers routinely skipped matching up the documents.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Argo: The true story behind Ben Affleck's Globe-winning film - BBC News",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-21003432",
+          "quote": "\"It's true there could have been problems with documentation - it was our biggest vulnerability. \"But the Agency had done its homework and knew the Iranian border authorities habitually made no attempt to reconcile documents.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "leaving",
+      "start_ms": 3501579,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We've got orders to close the embassy and go back. There's nowhere for them to stay.",
+        "cue_start_ms": 3499579,
+        "near": [
+          {
+            "text": "But it is time to go.",
+            "cue_start_ms": 3495408
+          },
+          {
+            "text": "We will never make it through immigration at the airport. I'm serious.",
+            "cue_start_ms": 3505710
+          }
+        ]
+      },
+      "text": "The order to close the Canadian embassy adds a deadline that never existed. The Canadians never considered leaving the Americans behind.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "But I realize this is a movie and you have to keep the audience on the edge of their seats.\" In the film, Taylor is shown as having been ordered to close down the Canadian embassy. This did not happen, and the Canadians never considered abandoning the six Americans who had taken refuge under their protection.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "crew",
+      "start_ms": 4143000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "All right. Let's go make a movie.",
+        "cue_start_ms": 4141428,
+        "near": [
+          {
+            "text": "Sean Bissett, associate producer.",
+            "cue_start_ms": 4139552
+          }
+        ]
+      },
+      "text": "The real cover crew was billed as six Canadians, one Irishman and one Latin American. The Irishman and the Latin American were the CIA men.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Canadian Caper",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392453932",
+          "quote": "It was purportedly made up of six Canadians, one Irishman and one Latin American, who were finishing scouting for an appropriate location to shoot a scene for the science-fiction film Argo, production of which had in fact been abandoned.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "veto",
+      "start_ms": 4625911,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- It's over, Tony. - If they stay here, they will be taken.",
+        "cue_start_ms": 4624911,
+        "near": [
+          {
+            "text": "Fuck. Goddamn it. I never would have exposed them if I wasn't authorized to get them out.",
+            "cue_start_ms": 4621033
+          },
+          {
+            "text": "- Probably not alive. - Listen to me. The thinking has changed.",
+            "cue_start_ms": 4627789
+          }
+        ]
+      },
+      "text": "President Carter’s last-minute reversal is fiction. The real delay lasted 30 minutes, while Mendez was still in Europe.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The film depicts a dramatic last-minute cancellation of the mission by the Carter administration and Mendez declaring he will proceed with the mission. Carter delayed authorization by only 30 minutes, and that was before Mendez had left Europe for Iran.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eight",
+      "start_ms": 4965500,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Alan. Alan. We need to confirm those seven tickets out of Tehran on Swissair.",
+        "cue_start_ms": 4963875,
+        "near": [
+          {
+            "text": "- I'm taking them through. - Tony?",
+            "cue_start_ms": 4951363
+          },
+          {
+            "text": "- N.E. shut that down. - I say it's back on.",
+            "cue_start_ms": 4968463
+          }
+        ]
+      },
+      "text": "The real party flying out numbered eight: the diplomats plus both CIA officers.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia: Canadian Caper",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392453932",
+          "quote": "On the morning of Sunday, January 27, 1980, the full eight-person party passed through passport control at Mehrabad Airport in Tehran, boarded a Swissair flight to Zürich and escaped Iran.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "drawings",
+      "start_ms": 5591127,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "These are the drawings that show what we will film for the movie.",
+        "cue_start_ms": 5591127,
+        "near": [
+          {
+            "text": "Kevin, give me the storyboards.",
+            "cue_start_ms": 5588666
+          },
+          {
+            "text": "Alien villains have taken over the hero's planet.",
+            "cue_start_ms": 5595339
+          }
+        ]
+      },
+      "text": "These drawings predate the hostage crisis. Comic artist Jack Kirby made designs for a real attempt to film Lord of Light years before the CIA needed them.",
+      "category": "factual-error",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "Comic book artist Jack Kirby did not do storyboard work for the fabricated CIA film production. Kirby created concept art for a proposed production of Lord of Light a few years before the Iranian hostage situation.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "The Odd Hollywood History Behind Ben Affleck’s ‘Argo’",
+          "url": "https://www.hollywoodreporter.com/news/ben-affleck-argo-odd-hollywood-history-374054",
+          "quote": "Armed with a script he wrote and Kirby’s Middle Eastern- and Hindu-influenced designs, Geller began raising money.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "aircraft",
+      "start_ms": 6027925,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Ladies and gentlemen, from the flight deck, we are number two for takeoff.",
+        "cue_start_ms": 6014925,
+        "near": [
+          {
+            "text": "Swissair 363, you are number two for departure.",
+            "cue_start_ms": 6004081
+          }
+        ]
+      },
+      "text": "That Swissair 747-300 wouldn’t enter service until 1983. The real escape plane was a DC-8 with a remarkably fitting name, Aargau.",
+      "category": "anachronism",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "The Swissair flight that took Mendez and the hostage group out of Tehran is shown operated with a Boeing 747 -300, a type which entered service in 1983, and is painted in a livery that Swissair introduced in 1980. In real life, the group departed Iran on a Swissair Douglas DC-8 coincidentally named \"Aargau\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hero",
+      "start_ms": 6402644,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"You see what those Canadians pulled off? Why can't we do something like that?\"",
+        "cue_start_ms": 6400644,
+        "near": [
+          {
+            "text": "Waitress comes over to me, she's waving a newspaper, and she says:",
+            "cue_start_ms": 6397391
+          },
+          {
+            "text": "And I said to her-- Do you know what I said?",
+            "cue_start_ms": 6404815
+          }
+        ]
+      },
+      "text": "Jimmy Carter called Ambassador Ken Taylor the real hero of the escape. Ronald Reagan presented Taylor with the Congressional Gold Medal in 1981.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "In a CNN interview, former U.S. president Jimmy Carter addressed the controversy:",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "And the main hero, in my opinion, was Ken Taylor, who was the Canadian ambassador who orchestrated the entire process.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "In 1981, Taylor was presented with the Congressional Gold Medal by President Ronald Reagan.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "box-office",
+      "start_ms": 6722000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He lives in rural Maryland with his family.",
+        "cue_start_ms": 6685720,
+        "near": []
+      },
+      "text": "The film made $232.3 million worldwide, and it actually took first place in its third weekend.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "for a worldwide total of $232.3 million",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Argo (2012 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391154698",
+          "quote": "In its third weekend the film made $12.1 million, finishing in first place.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

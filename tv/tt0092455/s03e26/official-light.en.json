@@ -1,0 +1,151 @@
+{
+  "format": "factrack/0.2",
+  "title": "Star Trek: The Next Generation: The Best of Both Worlds",
+  "ids": {
+    "imdb": "tt0092455"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 26
+  },
+  "reference": {
+    "runtime_ms": 2720000,
+    "release": "Star.Trek.The.Next.Generation.S03E26.The.Best.of.Both.Worlds.1080p.BluRay.x264-OFT"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "first-cliffhanger",
+      "start_ms": 3090,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Captain's log, stardate 43989.1.",
+        "cue_start_ms": 3090,
+        "near": [
+          {
+            "text": "The Enterprise has arrived at Jouret IV",
+            "cue_start_ms": 6761
+          }
+        ]
+      },
+      "text": "You're watching Star Trek's first ever cliffhanger. Showrunner Michael Piller wanted the season to take risks and end on one.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Best of Both Worlds (Star Trek: The Next Generation)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392878912",
+          "quote": "decided he wanted the series to take some risks, and that the season would end on a cliffhanger, something Star Trek had not done before",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "model-kit-cube",
+      "start_ms": 1097934,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Magnify.",
+        "cue_start_ms": 1097934,
+        "near": [
+          {
+            "text": "- Entering visual range. - On-screen.",
+            "cue_start_ms": 1089843
+          },
+          {
+            "text": "Mr. Worf, dispatch a subspace message to Admiral Hanson.",
+            "cue_start_ms": 1104691
+          }
+        ]
+      },
+      "text": "There was no money for a model maker, so effects coordinator Gary Hutzel built the cube himself: chickenwire stapled to a frame, covered in model-kit parts.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Best of Both Worlds (Star Trek: The Next Generation)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392878912",
+          "quote": "Hutzel built it himself. He stapled chickenwire to a framework and then stuck boards covered in the various bits to it.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: The Best of Both Worlds (Star Trek: The Next Generation)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392878912",
+          "quote": "The Borg cube was created by visual effects coordinator Gary Hutzel using parts from off-the-shelf model kits.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "production-line",
+      "start_ms": 1838966,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Direct hit, Deck 9. - Damage report.",
+        "cue_start_ms": 1838966,
+        "near": [
+          {
+            "text": "Acknowledged.",
+            "cue_start_ms": 1835796
+          },
+          {
+            "text": "Structural latching system integrity breached.",
+            "cue_start_ms": 1841635
+          }
+        ]
+      },
+      "text": "Each Borg took at least three hours in makeup, done as a production line. Michael Westmore took an airbrush course to keep the faces consistent.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Best of Both Worlds (Star Trek: The Next Generation)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392878912",
+          "quote": "At that time the process took at least three hours to apply the makeup and costumes. They had it organized into a production line",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: The Best of Both Worlds (Star Trek: The Next Generation)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392878912",
+          "quote": "This laborious process prompted Westmore to take an airbrush course",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "greatest-cliffhanger",
+      "start_ms": 2667544,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Mr. Worf, fire.",
+        "cue_start_ms": 2667544,
+        "near": [
+          {
+            "text": "From this time forward, you will service us.",
+            "cue_start_ms": 2650068
+          }
+        ]
+      },
+      "text": "No TV cliffhanger has ever beaten this one, according to The Washington Post, which also rates it the best Star Trek episode of all.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: The Best of Both Worlds (Star Trek: The Next Generation)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392878912",
+          "quote": "The Washington Post ranked it the best episode of all Star Trek and said it had the greatest cliffhanger in television history.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

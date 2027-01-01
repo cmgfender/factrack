@@ -1,0 +1,133 @@
+{
+  "format": "factrack/0.2",
+  "title": "Breaking Bad: Crawl Space",
+  "ids": {
+    "imdb": "tt0903747"
+  },
+  "episode": {
+    "season": 4,
+    "episode": 11
+  },
+  "reference": {
+    "runtime_ms": 2738037,
+    "release": "Breaking.Bad.S04E11.720p.WEB-DL.ReEnc-Max"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "hector",
+      "start_ms": 1216190,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "Now the Salamanca name",
+        "cue_start_ms": 1199589,
+        "near": [
+          {
+            "text": "He was the only family you had left.",
+            "cue_start_ms": 1195145
+          }
+        ]
+      },
+      "text": "Gus has to do the talking, but watch Hector’s face. This nearly silent part earned Mark Margolis an Emmy nomination for guest actor.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Mark Margolis",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380191928",
+          "quote": "Mark Margolis (/mɑːrˈɡoʊlɪs/, mar-GOH-liss; November 26, 1939 – August 3, 2023) was an American actor best known for his portrayal of the character Héctor Salamanca in Breaking Bad (2009–2011) and Better Call Saul (2016–2022). His performance in Breaking Bad was nominated for an Emmy Award in 2012.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Mark Margolis",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1380191928",
+          "quote": "For his role in Breaking Bad as Héctor Salamanca, Margolis received a nomination for a Primetime Emmy Award for Outstanding Guest Actor in a Drama Series.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "blueprints",
+      "start_ms": 1951579,
+      "duration_ms": 11300,
+      "anchor": {
+        "text": "Who cooked? Who was here?",
+        "cue_start_ms": 1948579,
+        "near": [
+          {
+            "text": "You've been out of commission four days.",
+            "cue_start_ms": 1941293
+          },
+          {
+            "text": "Think we're gonna shut down the whole operation",
+            "cue_start_ms": 1944469
+          },
+          {
+            "text": "[Jesse] Now, how are you doing all those backflips?",
+            "cue_start_ms": 1960203
+          }
+        ]
+      },
+      "text": "The writers could check the geography of Walt’s workplace as easily as the geography of Albuquerque. They had maps of the city and a schematic of the superlab.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Breaking Bad",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391454795",
+          "quote": "The writers also used maps of New Mexico and Albuquerque and a schematic of Walter's fictional superlab while developing story material.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "frame",
+      "start_ms": 2729679,
+      "duration_ms": 6500,
+      "anchor": {
+        "text": "When is this going to end?",
+        "cue_start_ms": 2725679,
+        "near": [
+          {
+            "text": "Oh, God.",
+            "cue_start_ms": 2714788
+          },
+          {
+            "text": "They're sending agents to--",
+            "cue_start_ms": 2717395
+          },
+          {
+            "text": "Tell me exactly what happened.",
+            "cue_start_ms": 2735466
+          }
+        ]
+      },
+      "text": "Watch the camera rise above Walt. The series finale, “Felina,” echoes this framing.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia • Crawl Space (Breaking Bad)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1362948619",
+          "quote": "Sean Hutchinson of Inverse analyzed the final shot of \"Crawl Space\", in which the camera pans upwards from Walter laughing in the crawl space. Pulsating music ends with a feedback screech and cut to black. The shot's framing mirrors that of Walt's final scene in the Breaking Bad finale \"Felina\".",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "All of 'Breaking Bad' Boils Down to the Final Shot of \"Crawl Space\" | MONEY SHOT",
+          "url": "https://www.inverse.com/article/15968-all-of-breaking-bad-boils-down-to-the-final-shot-of-crawl-space-money-shot",
+          "quote": "Walt is seen through the open door of the crawl space, while the camera slowly pulls up.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true,
+      "spoiler": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "The Long Kiss Goodnight",
+  "ids": {
+    "imdb": "tt0116908"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6833659,
+    "release": "The.Long.Kiss.Goodnight.1996.720p.BluRay.x264-SiNNERS"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "chef"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 6833659,
+      "notes": {
+        "chef": 1064060
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1953204652,
+        "release": "The.Long.Kiss.Goodnight.1996.720p.BluRay.x264-SiNNERS.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "chef",
+      "start_ms": 1064060,
+      "duration_ms": 9800,
+      "anchor": {
+        "text": "Chefs do that.",
+        "cue_start_ms": 1061060,
+        "near": [
+          {
+            "text": "One more tomato.",
+            "cue_start_ms": 1046838
+          },
+          {
+            "text": "Look at this. Look at this woman. She's amazing!",
+            "cue_start_ms": 1048840
+          },
+          {
+            "text": "Timothy, I know you're gonna kill me. I know you're gonna kill me.",
+            "cue_start_ms": 1070361
+          },
+          {
+            "text": "Please use the gun, not the knife.",
+            "cue_start_ms": 1073740
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "It took a French assassin to change the lead in this spy movie. Shane Black decided his hero would be a woman after seeing La Femme Nikita.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • The Long Kiss Goodnight",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390357775",
+          "quote": "Following the release of The Last Boy Scout, screenwriter Shane Black wanted to write a revisionist espionage film inspired by the James Bond franchise and films such as Magnum Force, Dirty Harry. Black decided to have the main protagonist be female after watching the 1990 French film La Femme Nikita.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

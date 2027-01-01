@@ -1,0 +1,90 @@
+{
+  "format": "factrack/0.2",
+  "title": "Home Alone 3",
+  "ids": {
+    "imdb": "tt0119303"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 5785360,
+    "release": "Home.Alone.3[1997]DvDrip[Eng]-Toxic3"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "terminal",
+      "start_ms": 230920,
+      "duration_ms": 9300,
+      "anchor": {
+        "text": "Welcome to San Francisco International Airport.",
+        "cue_start_ms": 227920,
+        "near": [
+          {
+            "text": "Do not leave your bags unattended.",
+            "cue_start_ms": 231200
+          },
+          {
+            "text": "Please remove your jewelry.",
+            "cue_start_ms": 247480
+          }
+        ]
+      },
+      "text": "Welcome to San Francisco, by way of Chicago. The production used two different concourses at O’Hare for the opening airport scenes.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Home Alone 3",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391703600",
+          "quote": "Filming occurred in Chicago and Evanston, Illinois, with the airport scenes at the beginning of the film shot at two different concourses at O'Hare International Airport.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fuller",
+      "start_ms": 599160,
+      "duration_ms": 9900,
+      "anchor": {
+        "text": "Good night, Alex.",
+        "cue_start_ms": 596160,
+        "near": [
+          {
+            "text": "Consider this your payment. I have no use for it.",
+            "cue_start_ms": 582160
+          },
+          {
+            "text": "And have your mother teach you...",
+            "cue_start_ms": 586640
+          },
+          {
+            "text": "...that it is rude to scratch yourself in front of a lady.",
+            "cue_start_ms": 588800
+          },
+          {
+            "text": "What a grouch.",
+            "cue_start_ms": 601040
+          }
+        ]
+      },
+      "text": "Kieran Culkin, who played cousin Fuller, was in the running to play Kevin. He doubted he could live up to his brother Macaulay’s performance.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Home Alone 3",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391703600",
+          "quote": "Kieran Culkin, Macaulay's younger brother who played Kevin's cousin Fuller in the first two films, was considered to replace him in his role as Kevin. However, the idea was scrapped, as Kieran doubted he could live up to Macaulay's performance in the previous two films.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

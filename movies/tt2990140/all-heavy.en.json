@@ -1,0 +1,51 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Christmas Chronicles",
+  "ids": {
+    "imdb": "tt2990140"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6051505,
+    "release": "720p.NF.WEB-DL.DD5.1.H264-CMRG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "band",
+      "start_ms": 4153880,
+      "duration_ms": 8300,
+      "anchor": {
+        "text": "...let's get this party started.",
+        "cue_start_ms": 4144880,
+        "near": [
+          {
+            "text": "- What am I supposed to do with this, man? - Play it.",
+            "cue_start_ms": 4123088
+          },
+          {
+            "text": "- I can't play this thing! - Are you sure?",
+            "cue_start_ms": 4125797
+          }
+        ]
+      },
+      "text": "That’s Kurt Russell himself belting out an Elvis number. Listen for the E Street Band’s Stevie Van Zandt on guitar.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • The Christmas Chronicles",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392462444",
+          "quote": "The film features a cover of Elvis Presley's Santa Claus Is Back in Town, performed by Little Steven and the Disciples of Soul, with actor Kurt Russell on lead vocals. The lineup includes Stevie Van Zandt (of Springsteen's E Street Band) and Marc Ribler on guitar.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

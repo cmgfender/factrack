@@ -1,0 +1,744 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Usual Suspects",
+  "ids": {
+    "imdb": "tt0114814"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6137917,
+    "release": "The.Usual.Suspects.1995.REMASTERED.720p.BluRay.x264.6CH-Pahe.in"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "heavy"
+  },
+  "notes": [
+    {
+      "id": "spy-title",
+      "start_ms": 204917,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "How you doing, Keaton?",
+        "cue_start_ms": 204917,
+        "near": [
+          {
+            "text": "I can't feel my legs",
+            "cue_start_ms": 210250
+          }
+        ]
+      },
+      "text": "The title came from a Spy magazine column called The Usual Suspects, itself named after Claude Rains' line in Casablanca. Singer felt it would make a good film title.",
+      "category": "reference",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Singer read a column in Spy magazine called \"The Usual Suspects\" after Claude Rains' line in Casablanca. Singer thought that it would be a good title for a film.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lineup-laughs",
+      "start_ms": 499917,
+      "duration_ms": 10900,
+      "anchor": {
+        "text": "step forward and repeat the phrase you've been given. Understand?",
+        "cue_start_ms": 499917,
+        "near": [
+          {
+            "text": "I got to make like I was notorious.",
+            "cue_start_ms": 493625
+          },
+          {
+            "text": "All right, you all know the drill.",
+            "cue_start_ms": 497000
+          },
+          {
+            "text": "When your number is called,",
+            "cue_start_ms": 498708
+          },
+          {
+            "text": "Number one, step forward.",
+            "cue_start_ms": 503750
+          }
+        ]
+      },
+      "text": "The lineup was improvised: McQuarrie fed the actors questions off-camera. They kept cracking up, and the director finally used a take where they couldn't stay serious.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Screenwriter Christopher McQuarrie would feed the actors questions off-camera and they improvised their lines.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Byrne remembers, \"Finally, Bryan just used one of the takes where we couldn't stay serious.\"",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "what-did-you-say",
+      "start_ms": 851750,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "- What did you say? - Who stole the fucking truck?",
+        "cue_start_ms": 851750,
+        "near": [
+          {
+            "text": "You want a piece? Jump in. I'll love you.",
+            "cue_start_ms": 843958
+          },
+          {
+            "text": "So who in the goddamn piss hell stole that fucking truck?",
+            "cue_start_ms": 847208
+          },
+          {
+            "text": "- I don't want to know. - Who asked you, working man?",
+            "cue_start_ms": 854917
+          },
+          {
+            "text": "Fuck who did it. What I want to know is, who's the gimp?",
+            "cue_start_ms": 858083
+          }
+        ]
+      },
+      "text": "Kevin Pollak's 'What did you say?' was improvised. In their first scene together, none of the cast could understand what Del Toro was saying.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "This led to the inclusion of Kevin Pollak's improvised line, \"What did you say?\"",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "in their first scene together none of them understood what Del Toro was saying.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pacino-regret",
+      "start_ms": 1071542,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "This is Dave Kujan. I'll be in Los Angeles until Tuesday.",
+        "cue_start_ms": 1071542,
+        "near": [
+          {
+            "text": "If you need to reach me, contact Jeff Rabin",
+            "cue_start_ms": 1075083
+          },
+          {
+            "text": "of the San Pedro Police Department at extension 112.",
+            "cue_start_ms": 1077292
+          },
+          {
+            "text": "Have a nice day.",
+            "cue_start_ms": 1080875
+          }
+        ]
+      },
+      "text": "Al Pacino read for this role but passed because he had just played a cop in Heat. He later called it the one film he most regretted turning down.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "The filmmakers even had Al Pacino come in and read for the part, but he decided not to do it because he had just played a cop in Heat. Pacino would later say it was the one film he has most regretted turning down.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cerebral-palsy",
+      "start_ms": 1391083,
+      "duration_ms": 9100,
+      "anchor": {
+        "text": "I would've liked to have been a fed myself, but my CP always...",
+        "cue_start_ms": 1391083,
+        "near": [
+          {
+            "text": "Sure, and I appreciate that.",
+            "cue_start_ms": 1385958
+          },
+          {
+            "text": "And I wanna help you, Agent Kujan. I like cops.",
+            "cue_start_ms": 1387875
+          },
+          {
+            "text": "Verbal, you're not telling us everything. I know you know something.",
+            "cue_start_ms": 1393750
+          },
+          {
+            "text": "I told the DA everything I know.",
+            "cue_start_ms": 1397917
+          }
+        ]
+      },
+      "text": "To prepare, Spacey met doctors and experts on cerebral palsy, and he and Singer agreed the condition would affect only one side of his body.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "To research his role, Spacey met doctors and experts on cerebral palsy and talked with Singer about how it would fit dramatically in the film. They decided that it would affect only one side of his body.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "real-emeralds",
+      "start_ms": 1990958,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Afternoon, my little pork chops. Now give me the shit.",
+        "cue_start_ms": 1990958,
+        "near": [
+          {
+            "text": "Shut up!",
+            "cue_start_ms": 1983417
+          },
+          {
+            "text": "Oh, Fuck!",
+            "cue_start_ms": 1986375
+          },
+          {
+            "text": "- Don't move! - Give him the fucking shit!",
+            "cue_start_ms": 1993458
+          },
+          {
+            "text": "Give him the fucking thing! Give him the fucking thing!",
+            "cue_start_ms": 1995208
+          }
+        ]
+      },
+      "text": "The emeralds taken in this heist were real gemstones, lent to the production.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "The stolen emeralds were real gemstones on loan for the film.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "interrogation-first",
+      "start_ms": 2286917,
+      "duration_ms": 7700,
+      "anchor": {
+        "text": "I've been investigating him for the past three years.",
+        "cue_start_ms": 2286917,
+        "near": [
+          {
+            "text": "Let me tell you something,",
+            "cue_start_ms": 2283292
+          },
+          {
+            "text": "I know Dean Keaton.",
+            "cue_start_ms": 2285167
+          },
+          {
+            "text": "The guy I know was a cold-blooded bastard.",
+            "cue_start_ms": 2289750
+          },
+          {
+            "text": "IAD indicted him on three counts of murder",
+            "cue_start_ms": 2292750
+          }
+        ]
+      },
+      "text": "Palminteri was free for only a week, so his interrogation scenes with Spacey were filmed first, over five to six days.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Palminteri became available, but only for a week.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Spacey said that they shot the interrogation scenes with Palminteri over a span of five to six days. These scenes were also shot before the rest of the film.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "garage-day",
+      "start_ms": 2787750,
+      "duration_ms": 10800,
+      "anchor": {
+        "text": "Freeze, motherfucker, freeze! Stay right there!",
+        "cue_start_ms": 2787750,
+        "near": [
+          {
+            "text": "So anyways, I get out of my car and the thing is wrecked.",
+            "cue_start_ms": 2778083
+          },
+          {
+            "text": "I look in the backseat of the other car and this woman's totally naked.",
+            "cue_start_ms": 2780875
+          },
+          {
+            "text": "- I'm laughing so hard I can't breathe. - Get in the car, Saul.",
+            "cue_start_ms": 2784167
+          },
+          {
+            "text": "There's a second one here somewhere.",
+            "cue_start_ms": 2792125
+          }
+        ]
+      },
+      "text": "This robbery took Singer an 18-hour day. Even then he lacked footage he wanted and kept shooting, despite the bonding company threatening to shut the production down.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Singer spent an 18-hour day shooting the underground parking garage robbery. According to Byrne, by the next day Singer still did not have all of the footage that he wanted, and refused to stop filming in spite of the bonding company's threat to shut down the production.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "redfoot-cigarette",
+      "start_ms": 2991542,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "You're such a tough guy, McManus. But do me a favor, all right?",
+        "cue_start_ms": 2991542,
+        "near": [
+          {
+            "text": "- Do that. No problem. - I don't like it, Dean.",
+            "cue_start_ms": 2982583
+          },
+          {
+            "text": "I don't like it. Wait a minute. One more thing, tough guy.",
+            "cue_start_ms": 2984167
+          },
+          {
+            "text": "Any more surprises, and I'm gonna kill you.",
+            "cue_start_ms": 2987417
+          },
+          {
+            "text": "- Get the fuck off my dick. - Fuck!",
+            "cue_start_ms": 2994708
+          }
+        ]
+      },
+      "text": "Redfoot's cigarette was meant to hit McManus in the chest. The actor missed and struck Baldwin in the face, so Baldwin's reaction is real.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "The scene was originally to have Redfoot flick the cigarette at McManus's chest, but the actor missed and hit Baldwin's face by accident. Baldwin's reaction is genuine.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "law-firm-names",
+      "start_ms": 3137917,
+      "duration_ms": 7200,
+      "anchor": {
+        "text": "as well as Mr. McManus. I can only assume that you are Mr. Kint,",
+        "cue_start_ms": 3137917,
+        "near": [
+          {
+            "text": "Mr. Keaton.",
+            "cue_start_ms": 3133750
+          },
+          {
+            "text": "Mr. Fenster I recognize from his mug shots,",
+            "cue_start_ms": 3135542
+          },
+          {
+            "text": "the gentleman who disposed of Saul Berg.",
+            "cue_start_ms": 3142125
+          },
+          {
+            "text": "My employer sends his gratitude, a most unexpected benefit.",
+            "cue_start_ms": 3144875
+          }
+        ]
+      },
+      "text": "Every character in the film is named after someone on the staff of the law firm where the writer used to work.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "All the characters' names are taken from staff members of the law firm at the time of his employment.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "soze-word",
+      "start_ms": 3309167,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Because you have stolen from Mr. Soze, Mr. Fenster.",
+        "cue_start_ms": 3309167,
+        "near": [
+          {
+            "text": "and they never know who they're working for.",
+            "cue_start_ms": 3299833
+          },
+          {
+            "text": "One cannot be betrayed if one has no people.",
+            "cue_start_ms": 3302833
+          },
+          {
+            "text": "So, why are you telling us?",
+            "cue_start_ms": 3306750
+          },
+          {
+            "text": "That you did not know you stole from him",
+            "cue_start_ms": 3314708
+          }
+        ]
+      },
+      "text": "The villain's surname came out of a Turkish dictionary owned by the writer's roommate. Fittingly, söze roughly means to talk too much.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "He found the word söze in his roommate's English-to-Turkish dictionary, which translates as \"talk too much\".",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "john-list",
+      "start_ms": 3694417,
+      "duration_ms": 10400,
+      "anchor": {
+        "text": "Nobody's ever seen him since. He becomes a myth.",
+        "cue_start_ms": 3694417,
+        "near": [
+          {
+            "text": "He kills people that owe them money. And like that,",
+            "cue_start_ms": 3687500
+          },
+          {
+            "text": "he's gone, underground.",
+            "cue_start_ms": 3692375
+          },
+          {
+            "text": "A spook story that criminals tell their kids at night.",
+            "cue_start_ms": 3697000
+          },
+          {
+            "text": "\"Rat on your pop, and Keyser Soze will get you.\"",
+            "cue_start_ms": 3700125
+          }
+        ]
+      },
+      "text": "Söze draws on John List, a New Jersey accountant who murdered his family in 1971, then vanished under a new identity for almost two decades before his capture.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Söze's character is based on John List, a New Jersey accountant who murdered his family in 1971 and then disappeared for almost two decades, assuming a new identity before he was ultimately apprehended.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "fenster-speech",
+      "start_ms": 3910042,
+      "duration_ms": 10500,
+      "anchor": {
+        "text": "We gotta Bury him.",
+        "cue_start_ms": 3910042,
+        "near": [
+          {
+            "text": "Kobayashi told us where we could find Fenster.",
+            "cue_start_ms": 3895583
+          },
+          {
+            "text": "All right, let's get the fuck outta here.",
+            "cue_start_ms": 3906000
+          },
+          {
+            "text": "With what?",
+            "cue_start_ms": 3911833
+          },
+          {
+            "text": "With our hands.",
+            "cue_start_ms": 3913583
+          }
+        ]
+      },
+      "text": "Del Toro invented Fenster's garbled speech after realizing the character existed only to be killed off. Since it didn't matter what he said, he could go far out.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "According to the actor, the source of his character's unusual speech patterns came from the realization that \"the purpose of my character was to die.\" Del Toro told Singer, \"It really doesn't matter what I say, so I can go really far out with this and really make it uncomprehensible.\"",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "As a result, del Toro developed Fenster's unique, garbled speech pattern to make him more memorable as a character.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tchaikovsky",
+      "start_ms": 4530875,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "The package has arrived, gentlemen.",
+        "cue_start_ms": 4530875,
+        "near": [
+          {
+            "text": "You kids ready?",
+            "cue_start_ms": 4553250
+          },
+          {
+            "text": "I would be if I didn't have to stop and answer you.",
+            "cue_start_ms": 4555292
+          }
+        ]
+      },
+      "text": "Singer asked for the boat raid's score to sound like Tchaikovsky's Piano Concerto No. 1.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Singer wanted the music for the boat heist to resemble Tchaikovsky's Piano Concerto No. 1.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "who-is-soze",
+      "start_ms": 4958333,
+      "duration_ms": 11000,
+      "anchor": {
+        "text": "A boy came across a body on the beach this morning.",
+        "cue_start_ms": 4958333,
+        "near": [
+          {
+            "text": "I froze up.",
+            "cue_start_ms": 4941917
+          },
+          {
+            "text": "I thought about Fenster and how he looked when we buried him.",
+            "cue_start_ms": 4944083
+          },
+          {
+            "text": "And then I thought about Keaton, it looked like he might pull it off.",
+            "cue_start_ms": 4947583
+          },
+          {
+            "text": "Two guys from the Bureau just identified him.",
+            "cue_start_ms": 4962458
+          }
+        ]
+      },
+      "text": "Gramercy feared audiences couldn't pronounce Keyser Söze, so two weeks before release it put Who is Keyser Söze? posters at bus stops and ran TV spots teaching the name.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Early on, executives at Gramercy had problems pronouncing the name Keyser Söze and were worried that audiences would have the same problem. The studio decided to promote the character's name. Two weeks before the film debuted in theaters, \"Who is Keyser Söze?\" posters appeared at bus stops, and TV spots told people how to say the character's name.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "keaton-montage",
+      "start_ms": 5721167,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "He programmed you to tell us just what he wanted you to.",
+        "cue_start_ms": 5721167,
+        "near": [
+          {
+            "text": "but you didn't see him die.",
+            "cue_start_ms": 5716000
+          },
+          {
+            "text": "- I knew him. He would never... - He programmed you.",
+            "cue_start_ms": 5718292
+          },
+          {
+            "text": "He knew we were close, you said it yourself.",
+            "cue_start_ms": 5723958
+          },
+          {
+            "text": "Where was the political pressure coming from?",
+            "cue_start_ms": 5726167
+          }
+        ]
+      },
+      "text": "In the edit, Singer realized he still needed a sequence selling Keaton as Söze, then one doing the same for Verbal. Ottman's voice-over montage made it work.",
+      "category": "production",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Singer thought that they had completed the film two weeks early, but woke up one morning and realized that they needed that time to put together a sequence that convinced the audience that Dean Keaton was Söze—and then do the same for Verbal Kint",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "According to Ottman, he assembled the footage as a montage but it still did not work until he added an overlapping voice-over montage featuring key dialogue from several characters",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "spacey-trick",
+      "start_ms": 5865375,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Excuse me, can I use your fax machine?",
+        "cue_start_ms": 5865375,
+        "near": [
+          {
+            "text": "Fucking cops.",
+            "cue_start_ms": 5839292
+          },
+          {
+            "text": "You'll have to sign for these, Mr. Kint.",
+            "cue_start_ms": 5871833
+          },
+          {
+            "text": "One watch, gold.",
+            "cue_start_ms": 5876667
+          },
+          {
+            "text": "One cigarette lighter, gold.",
+            "cue_start_ms": 5878750
+          }
+        ]
+      },
+      "text": "McQuarrie's view of the real trick: casting a then little-known Kevin as Keyser, since viewers would spot a star coming and subconsciously dismissed him.",
+      "category": "cast",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Creative Screenwriting: \"Every Studio, Major and Minor, Rejected It\" – Christopher McQuarrie on 'The Usual Suspects' (2015)",
+          "url": "https://www.creativescreenwriting.com/cswcms/every-studio-major-and-minor-rejected-it-mcquarrie-on-the-usual-suspects/",
+          "quote": "At the time he was relatively unknown in the mainstream, and we knew that casting him as Keyser was key, that an educated audience would see a name actor coming from the first act. That is the real trick behind Suspects, I think. People subconsciously dismissed Kevin.",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: Keyser Söze",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1387134764",
+          "quote": "McQuarrie said he wanted audiences to dismiss Kint as a minor character, as Spacey was not yet well-known.",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oscar-speech",
+      "start_ms": 6103417,
+      "duration_ms": 9500,
+      "anchor": {
+        "text": "my guess is you'll never hear from him again.",
+        "cue_start_ms": 6103417,
+        "near": [
+          {
+            "text": "- Yeah. - Did he mention Keyser Soze?",
+            "cue_start_ms": 6097958
+          },
+          {
+            "text": "After that,",
+            "cue_start_ms": 6101417
+          },
+          {
+            "text": "The greatest trick the Devil ever pulled",
+            "cue_start_ms": 6126750
+          },
+          {
+            "text": "was convincing the world he didn't exist.",
+            "cue_start_ms": 6129417
+          }
+        ]
+      },
+      "text": "Spacey won the Academy Award for Best Supporting Actor and joked in his speech that whoever Keyser Söze is, he'd get gloriously drunk that night.",
+      "category": "reception",
+      "spoiler": true,
+      "sources": [
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "In his acceptance speech, Spacey said, \"Well, whoever Keyser Söze is, I can tell you he's gonna get gloriously drunk tonight.\"",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "name": "Wikipedia: The Usual Suspects",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389154748",
+          "quote": "Kevin Spacey won the Academy Award for Best Supporting Actor",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "format": "factrack/0.2",
+  "title": "Toy Story 3",
+  "ids": {
+    "imdb": "tt0435761",
+    "tmdb": 10193
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6180000,
+    "edition": "theatrical",
+    "release": "Region 1 DVD (DUQA)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "sky",
+      "start_ms": 120962,
+      "duration_ms": 8800,
+      "anchor": {
+        "text": "Oh no! - The orphans!",
+        "cue_start_ms": 120962,
+        "near": [
+          {
+            "text": "Jessie? - Give it up, Bart. You've reached the end of the line.",
+            "cue_start_ms": 105194
+          },
+          {
+            "text": "I always wanted to go out with a bang.",
+            "cue_start_ms": 108599
+          },
+          {
+            "text": "Hate to leave early, but our ride is here.",
+            "cue_start_ms": 123964
+          },
+          {
+            "text": "It's me or the kiddies, Sheriff. Take your pick.",
+            "cue_start_ms": 131761
+          }
+        ]
+      },
+      "text": "The stretch of blue over the runaway train comes from somewhere much smaller. The artists took their cue from Andy’s old wallpaper.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Pixar: Toy Story 3",
+          "url": "https://www.pixar.com/toy-story-3",
+          "quote": "Taking a visual cue from the original wallpaper in Andy’s bedroom, the big blue sky provided the canopy for Woody’s heroic runaway train rescue set in the desert Southwest.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sid",
+      "start_ms": 954182,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Push! Push! - I can hear the garbage truck!",
+        "cue_start_ms": 954182,
+        "near": [
+          {
+            "text": "There's gotta be a way out. - Oh Andy doesn't want us. What's the point?",
+            "cue_start_ms": 946378
+          },
+          {
+            "text": "Point, point, point!",
+            "cue_start_ms": 949512
+          },
+          {
+            "text": "It's getting closer.",
+            "cue_start_ms": 958505
+          }
+        ]
+      },
+      "text": "The garbage collector has grown a beard, but his shirt gives him away. That’s Sid.",
+      "category": "easter-egg",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Toy Story characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391384745",
+          "quote": "In the third film, Sid makes brief cameo appearances in two scenes, with von Detten reprising his role. He is shown working as a garbage collector and has grown a small beard, though he remains recognizable by his distinctive T-shirt.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rejected-score",
+      "start_ms": 1944841,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "Uh Rex ... - Come to Poppa.",
+        "cue_start_ms": 1944841,
+        "near": [
+          {
+            "text": "At last I'm going to get played with.",
+            "cue_start_ms": 1942020
+          }
+        ]
+      },
+      "text": "Listen for a bit of Air Force One. Music from Newman’s rejected score found its way into “Come to Papa” and “Cowboy!”",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Toy Story 3 (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390885729",
+          "quote": "Furthermore, tracks \"Cowboy!\" and \"Come to Papa\" included material from Newman's rejected score to Air Force One.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alcatraz",
+      "start_ms": 2873051,
+      "duration_ms": 7000,
+      "anchor": {
+        "text": "But if you break our rules, step out of line ...",
+        "cue_start_ms": 2873051,
+        "near": [
+          {
+            "text": "Listen up folks. We got a way of doing things here at Sunnyside.",
+            "cue_start_ms": 2862383
+          },
+          {
+            "text": "If you start at the bottom, pay your dues, life here can be a dream come true.",
+            "cue_start_ms": 2866730
+          },
+          {
+            "text": "try to checkout early, well, you're just hurting yourself.",
+            "cue_start_ms": 2876431
+          },
+          {
+            "text": "Woody! What did you do to him? - You all get a good night's rest ...",
+            "cue_start_ms": 2883706
+          }
+        ]
+      },
+      "text": "The Sunnyside research itinerary included day care centers and one prison. Pixar took a trip to Alcatraz.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Pixar: Toy Story 3",
+          "url": "https://www.pixar.com/toy-story-3",
+          "quote": "With much of the film taking place at Sunnyside, the filmmakers toured multiple day care centers. Figuring that a day care center might feel like prison to a toy, they also took an outing to Alcatraz.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "keaton",
+      "start_ms": 3689596,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "No one. - Ken, would you model a few outfits for me?",
+        "cue_start_ms": 3689596,
+        "near": [
+          {
+            "text": "Flower Power. Oh, Ken!",
+            "cue_start_ms": 3682878
+          },
+          {
+            "text": "No one appreciates clothes here, Barbie.",
+            "cue_start_ms": 3687002
+          }
+        ]
+      },
+      "text": "Meet Kenneth Carson, better known as Ken. That’s Michael Keaton behind the fashion show.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Toy Story characters",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391384745",
+          "quote": "Kenneth \"Ken\" Carson (voiced by Michael Keaton) is a smooth-talking Ken doll, who falls in love with Barbie at first sight.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "simulation",
+      "start_ms": 4719145,
+      "duration_ms": 7300,
+      "anchor": {
+        "text": "It's a magnet. Watch out!",
+        "cue_start_ms": 4719145,
+        "near": [
+          {
+            "text": "Woody, what do we do? - We'll be ok if we stay together.",
+            "cue_start_ms": 4711917
+          },
+          {
+            "text": "Don't worry, Slink. We'll get you down.",
+            "cue_start_ms": 4721934
+          },
+          {
+            "text": "I don't wanna take a look at this.",
+            "cue_start_ms": 4723784
+          }
+        ]
+      },
+      "text": "Just developing the computer systems to simulate the chaos in this junkyard took more than a year and a half.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Toy Story 3",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389196909",
+          "quote": "To create the chaotic and complex junkyard scene near the film's end, more than a year and a half was invested on research and development to create the simulation systems required for the sequence.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "duet",
+      "start_ms": 5624165,
+      "duration_ms": 7800,
+      "anchor": {
+        "text": "So long, partner.",
+        "cue_start_ms": 5624165,
+        "near": []
+      },
+      "text": "“We Belong Together” almost paired John Mayer with Lady Gaga or Katy Perry. Randy Newman ended up singing it himself.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Toy Story 3 (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390885729",
+          "quote": "The score album, featuring an original song \"We Belong Together\" performed by Newman, and instrumental tracks were released on June 15, 2010 by Walt Disney Records.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Toy Story 3 (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390885729",
+          "quote": "The track \"We Belong Together\" was initially planned as a duet song, featuring popular singers Lady Gaga or Katy Perry, and John Mayer performing the track.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

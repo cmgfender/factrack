@@ -1,0 +1,153 @@
+{
+  "format": "factrack/0.2",
+  "title": "Corpse Bride",
+  "ids": {
+    "imdb": "tt0121164"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 4630000,
+    "release": "Corpse.Bride.2005.1080p.BrRip.x264.BOKUTOX.YIFY"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "canon",
+      "start_ms": 743160,
+      "duration_ms": 6545,
+      "anchor": {
+        "text": "Let's try it again, shall we, Master Van Dort?",
+        "cue_start_ms": 743160,
+        "near": [
+          {
+            "text": "Emil, a seat for Lord Barkis.",
+            "cue_start_ms": 732650
+          },
+          {
+            "text": "Do carry on.",
+            "cue_start_ms": 740741
+          },
+          {
+            "text": "- Yes. Yes, sir. Certainly. - Right.",
+            "cue_start_ms": 748207
+          },
+          {
+            "text": "Right. Oh, right!",
+            "cue_start_ms": 752586
+          }
+        ]
+      },
+      "text": "Instead of 35 mm film like Nightmare Before Christmas, it was shot frame by frame on Canon EOS-1D Mark II digital SLRs.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Corpse Bride",
+          "url": "https://en.wikipedia.org/w/index.php?title=Corpse_Bride&oldid=1390613627",
+          "quote": "It was shot with Canon EOS-1D Mark II digital SLRs, rather than the 35 mm film cameras used for The Nightmare Before Christmas.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "venice",
+      "start_ms": 2017266,
+      "duration_ms": 6710,
+      "anchor": {
+        "text": "I spent so long in the darkness...",
+        "cue_start_ms": 2017266,
+        "near": [
+          {
+            "text": "I'd almost forgotten how beautiful the moonlight is.",
+            "cue_start_ms": 2019644
+          }
+        ]
+      },
+      "text": "It was first shown to the world at the 62nd Venice festival on September 7, 2005, before its U.S. release on September 23.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Corpse Bride",
+          "url": "https://en.wikipedia.org/w/index.php?title=Corpse_Bride&oldid=1390613627",
+          "quote": "The film was released on September 23, 2005, in United States",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "name": "Wikipedia: Corpse Bride",
+          "url": "https://en.wikipedia.org/w/index.php?title=Corpse_Bride&oldid=1390613627",
+          "quote": "Corpse Bride had its world premiere at the 62nd Venice International Film Festival on September 7, 2005.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wine-of-ages",
+      "start_ms": 3377167,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "and drink from the wine of ages.",
+        "cue_start_ms": 3377167,
+        "near": [
+          {
+            "text": "Victor would have to give up the life he had forever.",
+            "cue_start_ms": 3368033
+          },
+          {
+            "text": "He would need to repeat his vows in the land of the living...",
+            "cue_start_ms": 3373163
+          },
+          {
+            "text": "Poison!",
+            "cue_start_ms": 3381296
+          },
+          {
+            "text": "This would stop his heart forever.",
+            "cue_start_ms": 3382797
+          }
+        ]
+      },
+      "text": "Elfman's score has four songs with lyrics, all sung by the voice actors.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Corpse Bride",
+          "url": "https://en.wikipedia.org/w/index.php?title=Corpse_Bride&oldid=1390613627",
+          "quote": "It contains all of the music from the film including score music and four songs with lyrics sung by voice actors.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "uk-chart",
+      "start_ms": 4366000,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Now I can do the same for you.",
+        "cue_start_ms": 4312559,
+        "near": []
+      },
+      "text": "The soundtrack album reached number 13 on the UK Soundtrack Albums Chart.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Tim Burton's Corpse Bride (soundtrack)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Tim_Burton%27s_Corpse_Bride_(soundtrack)&oldid=1371020087",
+          "quote": "the album peaked at number 13 on the Soundtrack Albums Chart on 30 October 2005",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

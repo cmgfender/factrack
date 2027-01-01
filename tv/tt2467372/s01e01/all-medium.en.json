@@ -1,0 +1,114 @@
+{
+  "format": "factrack/0.2",
+  "title": "Brooklyn Nine-Nine: Pilot",
+  "ids": {
+    "imdb": "tt2467372"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1365000,
+    "release": "Brooklyn.Nine-Nine.S01E01.1080p.BluRay.x264-BORDURE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "lord-miller",
+      "start_ms": 3044,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "This job is eating me alive.",
+        "cue_start_ms": 3044,
+        "near": [
+          {
+            "text": "I can't breathe anymore.",
+            "cue_start_ms": 5588
+          }
+        ]
+      },
+      "text": "The pilot was directed by Phil Lord and Christopher Miller, the duo behind 21 Jump Street, so an undercover-cop spoof is right in their wheelhouse. They later directed Project Hail Mary.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Pilot (Brooklyn Nine-Nine)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1382892184",
+          "quote": "directed by Phil Lord and Christopher Miller",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Phil Lord and Christopher Miller",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389542863",
+          "quote": "They were the directors of the live-action comedy films 21 Jump Street (2012) and 22 Jump Street (2014), and the science fiction adventure film Project Hail Mary (2026).",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "film-forum",
+      "start_ms": 610278,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "playing at the Film Forum this week.",
+        "cue_start_ms": 610278,
+        "near": [
+          {
+            "text": "there's an old movie festival",
+            "cue_start_ms": 608193
+          },
+          {
+            "text": "You want to go?",
+            "cue_start_ms": 613491
+          }
+        ]
+      },
+      "text": "Film Forum is real: a nonprofit cinema on West Houston Street, founded in 1970 and known for its revival programs.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Film Forum",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1372176177",
+          "quote": "The Film Forum is a nonprofit movie theater at 209 West Houston Street in Greenwich Village, Manhattan, New York City. Founded in 1970, it screens first-run independent and foreign films alongside a repertory program of revivals",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "holt-gay",
+      "start_ms": 1138435,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Because I'm gay.",
+        "cue_start_ms": 1138435,
+        "near": [
+          {
+            "text": "why'd it take you so long to get your first command?",
+            "cue_start_ms": 1134638
+          }
+        ]
+      },
+      "text": "This reveal set up a TV first: a lead character who is an openly gay, no-nonsense black captain in a same-sex interracial marriage.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Brooklyn Nine-Nine",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391520835",
+          "quote": "Portraying Captain Raymond Holt, a lead character, as an openly gay, no-nonsense black man in a same-sex interracial marriage is unprecedented in cinema and television.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

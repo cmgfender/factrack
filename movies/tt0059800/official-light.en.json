@@ -1,0 +1,290 @@
+{
+  "format": "factrack/0.2",
+  "title": "Thunderball",
+  "ids": {
+    "imdb": "tt0059800"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7800000,
+    "release": "Thunderball.1965.1080p.Blu-ray.Remux.AVC.DTS-HD.MA.5.1-KRaLiMaRKo"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "jetpack",
+      "start_ms": 255760,
+      "duration_ms": 5940,
+      "anchor": {
+        "text": "No well-dressed man should be without one.",
+        "cue_start_ms": 255760,
+        "near": [
+          {
+            "text": "- Yes, very practical. - Get inside.",
+            "cue_start_ms": 257680
+          }
+        ]
+      },
+      "text": "The jet pack was real: the Bell Rocket Belt, later flown at Super Bowl I and the 1964–1965 New York World's Fair.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Thunderball (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391650904",
+          "quote": "The rocket belt Bond uses to escape the château actually worked, and was used many times, before and after, for entertainment, most notably at Super Bowl I",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Thunderball (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391650904",
+          "quote": "the 1964–1965 New York World's Fair",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "boren",
+      "start_ms": 1793240,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Switch on the underwater landing lights.",
+        "cue_start_ms": 1793240,
+        "near": [
+          {
+            "text": "- Is there anything else in sight? - No, all clear.",
+            "cue_start_ms": 1789600
+          },
+          {
+            "text": "- Open the underwater hatch. - Open underwater hatch.",
+            "cue_start_ms": 1874640
+          }
+        ]
+      },
+      "text": "Underwater photographer Lamar Boren was hired to shoot all the underwater sequences.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • Thunderball (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391650904",
+          "quote": "Lamar Boren, an underwater photographer, was hired to shoot all of the sequences.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nsna",
+      "start_ms": 2530000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Code name, Thunderball.",
+        "cue_start_ms": 2501840,
+        "near": [
+          {
+            "text": "You may now open the folders in front of you.",
+            "cue_start_ms": 2490120
+          },
+          {
+            "text": "As you can see, we've very little to go on.",
+            "cue_start_ms": 2507200
+          }
+        ]
+      },
+      "text": "McClory got to make this story again: Never Say Never Again (1983), with Connery back as Bond, outside Eon.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia • Never Say Never Again",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392286442",
+          "quote": "Never Say Never Again is a 1983 spy film directed by Irvin Kershner.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Thunderball (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391650904",
+          "quote": "the 1983 Jack Schwartzman-produced Never Say Never Again features Sean Connery as James Bond, but is not an Eon production",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "beswick",
+      "start_ms": 3440000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fine way to treat the CIA!",
+        "cue_start_ms": 3422280,
+        "near": [
+          {
+            "text": "Sorry about that, Felix, but you were just about to say 007.",
+            "cue_start_ms": 3424120
+          }
+        ]
+      },
+      "text": "Paula is Martine Beswick, also in From Russia with Love. She had to sunbathe for two weeks before filming to look like a local.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Martine Beswick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383488470",
+          "quote": "Beswick then appeared as the ill-fated Paula Caplan in Thunderball (1965).",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Martine Beswick",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383488470",
+          "quote": "she was required to sunbathe constantly for two weeks before filming, to look like a local",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shark-pool",
+      "start_ms": 4252080,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "A separate pool. For sharks, no less. Move in.",
+        "cue_start_ms": 4252080,
+        "near": [
+          {
+            "text": "I shall kill him.",
+            "cue_start_ms": 4245920
+          },
+          {
+            "text": "Hold on that line.",
+            "cue_start_ms": 4257560
+          }
+        ]
+      },
+      "text": "Connery insisted on a Plexiglas partition in the shark pool. It wasn't fixed, a shark got through, and he fled the pool seconds from attack.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Thunderball (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391650904",
+          "quote": "insisted that production designer Ken Adam build a Plexiglas partition inside the pool",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Thunderball (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391650904",
+          "quote": "when one of the sharks managed to pass through it, Connery fled the pool, seconds away from attack",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "quist-stunt",
+      "start_ms": 5193520,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Go after him! Get him!",
+        "cue_start_ms": 5193520,
+        "near": [
+          {
+            "text": "Have a sip. It can't harm you, ma'am.",
+            "cue_start_ms": 5184560
+          },
+          {
+            "text": "- You haven't seen anything? - No.",
+            "cue_start_ms": 5212040
+          }
+        ]
+      },
+      "text": "The stuntman doubling Quist for his drop into the shark pool demanded an extra £250 for the danger.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Thunderball (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391650904",
+          "quote": "stuntman Bill Cummings demanded an extra fee of £250 to double for Largo's sidekick Quist as he was dropped into the pool of sharks",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "browning",
+      "start_ms": 6194920,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Put on your equipment.",
+        "cue_start_ms": 6194920,
+        "near": [
+          {
+            "text": "Perhaps it is important, after all.",
+            "cue_start_ms": 6101560
+          },
+          {
+            "text": "Did we get a message saying the girl went on board the Disco?",
+            "cue_start_ms": 6214120
+          }
+        ]
+      },
+      "text": "The underwater battle was directed by Ricou Browning, who played the Gill-man underwater in Creature from the Black Lagoon. He co-created Flipper too.",
+      "category": "crew-visible",
+      "sources": [
+        {
+          "name": "Wikipedia • Ricou Browning",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1363023610",
+          "quote": "in which he portrayed the titular Gill-man during the film's underwater scenes",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Ricou Browning",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1363023610",
+          "quote": "He was also the co-creator of the Flipper media franchise.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bridge-fight",
+      "start_ms": 7511120,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "He's gone mad!",
+        "cue_start_ms": 7511120,
+        "near": [
+          {
+            "text": "We've still got one bomb aboard.",
+            "cue_start_ms": 7507920
+          },
+          {
+            "text": "Please talk to them for me.",
+            "cue_start_ms": 7513240
+          }
+        ]
+      },
+      "text": "The very last scene filmed in the Bahamas was this fistfight on the Disco Volante's bridge, in late May 1965.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Thunderball (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391650904",
+          "quote": "Filming in the Bahamas ceased in late May 1965, and the final scene shot was the physical fight on the bridge of Disco Volante.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

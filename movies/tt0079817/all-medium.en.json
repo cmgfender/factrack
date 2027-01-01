@@ -1,0 +1,566 @@
+{
+  "format": "factrack/0.2",
+  "title": "Rocky II",
+  "ids": {
+    "imdb": "tt0079817"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7140000,
+    "release": "Rocky.II.1979.2160p.UHD.BluRay.x265.10bit.HDR.DTS-HD.MA.5.1-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "recap",
+      "start_ms": 44044,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Apollo is saying, \"Come on, come on, come on!\"",
+        "cue_start_ms": 44044,
+        "near": [
+          {
+            "text": "Apollo is going left. He's going for another left. Another left.",
+            "cue_start_ms": 46338
+          }
+        ]
+      },
+      "text": "The sequel opens by replaying the end of the first film: the final round of Rocky's title fight with Apollo Creed.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "TCM (Rob Nixon)",
+          "url": "https://www.tcm.com/articles/70911/rocky-ii",
+          "quote": "Rocky II begins where its predecessor ended, in the 15th round of the unknown Philadelphia boxer's fight against Champion Apollo Creed.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "retina",
+      "start_ms": 604396,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "We'll fix that all right. It's the eye that concerns me.",
+        "cue_start_ms": 604396,
+        "near": [
+          {
+            "text": "I'm a little depressed about my nose.",
+            "cue_start_ms": 601184
+          },
+          {
+            "text": "The eye's great.",
+            "cue_start_ms": 609067
+          }
+        ]
+      },
+      "text": "The eye trouble is a detached retina, and it could leave Rocky permanently blind if he keeps fighting.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky Balboa",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392867806",
+          "quote": "having surgery for retinal detachment, a condition that could lead to permanent blindness",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-kinds",
+      "start_ms": 1117000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, you know, I just got a little married, you know.",
+        "cue_start_ms": 1106689,
+        "near": [
+          {
+            "text": "Hey, Rock! What's happening, man?",
+            "cue_start_ms": 1104103
+          },
+          {
+            "text": "Hey, Rock, congratulations!",
+            "cue_start_ms": 1109192
+          }
+        ]
+      },
+      "text": "The song at the party, 'Two Kinds of Love', is sung by Sylvester Stallone's younger brother Frank.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia • Frank Stallone",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389579769",
+          "quote": "He is the younger brother of actor and filmmaker Sylvester Stallone and has written music for Sylvester's movies.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Rocky II",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384940716",
+          "quote": "Frank Stallone – vocals (7)",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Frank Stallone",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389579769",
+          "quote": "Na Na Ninni / Two Kinds of Love",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hate-mail",
+      "start_ms": 1618075,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "\"The fight was a fake. Go kill yourself.\"",
+        "cue_start_ms": 1618075,
+        "near": [
+          {
+            "text": "\"You call yourself the champ. You're a fake.",
+            "cue_start_ms": 1615447
+          },
+          {
+            "text": "Wouldn't you rather play with the children than read hate mail?",
+            "cue_start_ms": 1620452
+          }
+        ]
+      },
+      "text": "This is what drives Apollo: the public believes he fixed the first fight to keep his belt.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • Apollo Creed",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392788725",
+          "quote": "Public opinion in the film is that Creed fixed the fight against Balboa to retain his title",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "shamrock",
+      "start_ms": 2273647,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Quitting time!",
+        "cue_start_ms": 2273647,
+        "near": [
+          {
+            "text": "Hey, thanks a lot, Paulie, and you don't have to thank me for the watch, either.",
+            "cue_start_ms": 2211626
+          },
+          {
+            "text": "Hey, there's the best-looking thing I seen all day.",
+            "cue_start_ms": 2301716
+          }
+        ]
+      },
+      "text": "This job at the Shamrock meat-packing plant won't last either: Rocky is soon laid off.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky Balboa",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392867806",
+          "quote": "even laid off at the Shamrock meat packing facility",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jm-tropical",
+      "start_ms": 2633756,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Oh, sure. I can get my job back, you know, part-time, at the pet shop.",
+        "cue_start_ms": 2633756,
+        "near": [
+          {
+            "text": "You don't have to do that.",
+            "cue_start_ms": 2630253
+          },
+          {
+            "text": "But I'm the one who's supposed to support.",
+            "cue_start_ms": 2646185
+          }
+        ]
+      },
+      "text": "Adrian goes back part-time to J&M Tropical Fish, the pet shop where she first met Rocky.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky Balboa",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392867806",
+          "quote": "Adrian reclaims her part-time job at the J&M Tropical Fish pet shop",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Rocky Balboa",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392867806",
+          "quote": "Adrian returns to work at the J&M Tropical Fish pet shop, where she was employed where she first met Rocky",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "let-it-go",
+      "start_ms": 3050798,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What are you afraid of, Tony?",
+        "cue_start_ms": 3050798,
+        "near": [
+          {
+            "text": "Man, I won, but I didn't beat him!",
+            "cue_start_ms": 3046711
+          },
+          {
+            "text": "Honest? Yeah, honest.",
+            "cue_start_ms": 3054468
+          }
+        ]
+      },
+      "text": "Duke is the one voice telling Apollo to drop it. Apollo won't.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • Apollo Creed",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392788725",
+          "quote": "which leads to Creed's intensified desire for a rematch against the pleas of Duke, who tells him to \"let it go\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "cuff-link",
+      "start_ms": 3445317,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, Cuff. Hey, Link, what, you drowning down there?",
+        "cue_start_ms": 3445317,
+        "near": [
+          {
+            "text": "Would you like a little snacklet or something? Here you go.",
+            "cue_start_ms": 3442231
+          },
+          {
+            "text": "Hey, want to hear some TV? Want to hear some TV?",
+            "cue_start_ms": 3449363
+          }
+        ]
+      },
+      "text": "On premiere day in Philadelphia, Stallone donated Cuff and Link themselves to the city's Academy of Natural Sciences.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Roger Ebert (1979 Stallone interview)",
+          "url": "https://www.rogerebert.com/interviews/interview-with-sylvester-stallone",
+          "quote": "Next he was going to visit the Academy of Natural Sciences to donate Rocky’s two pet turtles.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Roger Ebert (1979 Stallone interview)",
+          "url": "https://www.rogerebert.com/interviews/interview-with-sylvester-stallone",
+          "quote": "these turtles, they’re named Cuff and Link",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bench-press",
+      "start_ms": 3909381,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I can't learn how to fight right-handed no more.",
+        "cue_start_ms": 3909030,
+        "near": [
+          {
+            "text": "Now, this will confuse Apollo, and it'll protect that bad eye.",
+            "cue_start_ms": 3903984
+          },
+          {
+            "text": "What's \"can't\"? There ain't no \"can'ts\"! There's no \"can'ts.\"",
+            "cue_start_ms": 3911741
+          }
+        ]
+      },
+      "text": "The injury: Stallone almost completely tore a chest muscle bench-pressing 100 kg alongside bodybuilder Franco Columbu, about a month and a half before production.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky II",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384940716",
+          "quote": "Stallone experienced an almost complete tear on his right pectoralis major muscle while trying to bench press 100 kg with bodybuilder Franco Columbu",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Yahoo (The Blast)",
+          "url": "https://www.yahoo.com/entertainment/sylvester-stallone-recalls-almost-missing-134514119.html",
+          "quote": "a gruesome injury that occurred a month-and-a-half before the production",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "argument",
+      "start_ms": 4368489,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "If he goes blind, you walk away. I can't. I love him. You don't!",
+        "cue_start_ms": 4368489,
+        "near": [
+          {
+            "text": "It's not all right, Paulie.",
+            "cue_start_ms": 4367155
+          },
+          {
+            "text": "What are you doing?",
+            "cue_start_ms": 4378041
+          }
+        ]
+      },
+      "text": "This fight with Paulie, after all the lifting at the pet shop, is what sends Adrian into early labor.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia • Adrian Pennino",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392867718",
+          "quote": "Due to the amount of lifting with her job and after a heated argument with Paulie about her refusal to stand by Rocky, she goes into premature labor",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "meredith",
+      "start_ms": 4809221,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'll stay and pray. What have I got to lose?",
+        "cue_start_ms": 4809221,
+        "near": [
+          {
+            "text": "Yeah.",
+            "cue_start_ms": 4804842
+          },
+          {
+            "text": "It's gonna be okay.",
+            "cue_start_ms": 4836332
+          }
+        ]
+      },
+      "text": "Mickey's Burgess Meredith was TV's Penguin in the 1960s Batman series, and got an Oscar nomination for this role in the first Rocky.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Burgess Meredith",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389702882",
+          "quote": "portraying The Penguin in the 1960s TV series Batman and boxing trainer Mickey Goldmill in the Rocky film series",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Burgess Meredith",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389702882",
+          "quote": "For his performances in The Day of the Locust (1975) and Rocky (1976), he received nominations for the Academy Award for Best Supporting Actor.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "conti",
+      "start_ms": 5246783,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Fifty-eight, 59...",
+        "cue_start_ms": 5246783,
+        "near": [
+          {
+            "text": "Don't be a slouch.",
+            "cue_start_ms": 5245240
+          },
+          {
+            "text": "One more! Come on, man!",
+            "cue_start_ms": 5248243
+          }
+        ]
+      },
+      "text": "Composer Bill Conti came back reluctantly. He didn't want to do the same thing again, and at first he didn't get the sequel.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Ultimate Classic Rock (Corey Irwin)",
+          "url": "https://ultimateclassicrock.com/rocky-ii-anniversary/",
+          "quote": "\"I did not want to do the same thing,\" the composer admitted. \"I reluctantly went into Rocky II. I didn't get it.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "father-carmine",
+      "start_ms": 5702697,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hey, yo, Father Carmine! Father Carmine!",
+        "cue_start_ms": 5702697,
+        "near": [
+          {
+            "text": "Carmine!",
+            "cue_start_ms": 5699778
+          },
+          {
+            "text": "Hey, Father Carmine, are you home?",
+            "cue_start_ms": 5706284
+          }
+        ]
+      },
+      "text": "Father Carmine shares a name with Talia Shire's father, composer Carmine Coppola. Her mother was born a Pennino, like Adrian.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Talia Shire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392950345",
+          "quote": "Shire is the only daughter of Italia (née Pennino) and arranger/composer Carmine Coppola.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Talia Shire",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392950345",
+          "quote": "Adrian Pennino Balboa in the Rocky series",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eight-times",
+      "start_ms": 6061264,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Okay, boys, I'm gonna give you the instructions now,",
+        "cue_start_ms": 6061264,
+        "near": [
+          {
+            "text": "Referee Lou Filippo will give the instructions.",
+            "cue_start_ms": 6047917
+          },
+          {
+            "text": "and I expect you to follow them.",
+            "cue_start_ms": 6064642
+          }
+        ]
+      },
+      "text": "Stallone said this fight runs four times as long as the first film's, with eight times as many punches.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Roger Ebert (1979 Stallone interview)",
+          "url": "https://www.rogerebert.com/interviews/interview-with-sylvester-stallone",
+          "quote": "The fight’s four times as long and has eight times as many punches as the first one.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "nahan",
+      "start_ms": 6405733,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Everybody in the audience better get ready for World War III.",
+        "cue_start_ms": 6405733,
+        "near": [
+          {
+            "text": "The bell, the round is over, but they're taunting each other.",
+            "cue_start_ms": 6402229
+          },
+          {
+            "text": "I ain't going down no more.",
+            "cue_start_ms": 6411322
+          }
+        ]
+      },
+      "text": "The commentator is Stu Nahan, a real Los Angeles sportscaster who called the fights in the first six Rocky films.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Stu Nahan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392460259",
+          "quote": "was an American television sportscaster in Los Angeles from the 1950s through the 1990s",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Stu Nahan",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392460259",
+          "quote": "He is also remembered for his role as a boxing commentator in the first six Rocky films.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "old-boyfriends",
+      "start_ms": 6952154,
+      "duration_ms": 6540,
+      "anchor": {
+        "text": "I just want to say one thing to my wife who's home.",
+        "cue_start_ms": 6952154,
+        "near": [
+          {
+            "text": "this is the greatest night in the history of my life.",
+            "cue_start_ms": 6947190
+          },
+          {
+            "text": "Yo, Adrian! I did it!",
+            "cue_start_ms": 6958994
+          }
+        ]
+      },
+      "text": "Adrian watches from home because Talia Shire was busy making Old Boyfriends. Her fight-night scenes were among the last filmed.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Rocky II",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1384940716",
+          "quote": "at the time Talia Shire was busy making the drama Old Boyfriends and couldn't be on the set",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Ultimate Classic Rock (Corey Irwin)",
+          "url": "https://ultimateclassicrock.com/rocky-ii-anniversary/",
+          "quote": "These scenes were some of the last shot for the movie.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

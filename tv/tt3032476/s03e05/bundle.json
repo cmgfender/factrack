@@ -1,0 +1,162 @@
+{
+  "format": "factrack-bundle/0.2",
+  "title": "Better Call Saul: Chicanery",
+  "ids": {
+    "imdb": "tt3032476"
+  },
+  "episode": {
+    "season": 3,
+    "episode": 5
+  },
+  "reference": {
+    "runtime_ms": 2894023,
+    "release": "Better.Call.Saul.S03E05.1080p.WEB-DL.DD5.1.H264-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "official": [
+    "huell",
+    "panel",
+    "mike"
+  ],
+  "checks": {
+    "timing": {
+      "checked": "2026-12-22",
+      "runtime_ms": 2894023,
+      "notes": {
+        "huell": 2748844,
+        "mike": 1159890,
+        "panel": 2870367
+      },
+      "quiet": [],
+      "subtitles": {
+        "source": "opensubtitles",
+        "file_id": 1955602568,
+        "release": "Better.Call.Saul.S03E05.1080p.WEB-DL.DD5.1.H264-RARBG.srt"
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "huell",
+      "start_ms": 2748844,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "His name is huell babineaux. He's on our witness list.",
+        "cue_start_ms": 2745844,
+        "near": [
+          {
+            "text": "Do you recognize that man in back?",
+            "cue_start_ms": 2744142
+          },
+          {
+            "text": "You bumped into him in the stairway.",
+            "cue_start_ms": 2748413
+          },
+          {
+            "text": "He'll testify he planted this fully charged battery on you",
+            "cue_start_ms": 2750381
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "The last time viewers saw Lavell Crawford as Huell, Hank had him in a DEA safe house in Breaking Bad’s “To’hajiilee.”",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Chicanery (Better Call Saul)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386896196",
+          "quote": "Lavell Crawford reprises his role as Huell Babineaux from Breaking Bad after last appearing in the season 5 episode \"To'hajiilee\".",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • To'hajiilee",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383473014",
+          "quote": "At Jesse's lead, Hank visits Huell Babineaux at a Drug Enforcement Administration (DEA) safe house and tricks him into cooperating by having him believe that Walt plans to kill him to cover up Walt's poisoning of Brock Cantillo.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true,
+      "spoiler": true
+    },
+    {
+      "id": "mike",
+      "start_ms": 1159890,
+      "duration_ms": 10300,
+      "anchor": {
+        "text": "Mr. alley, call your witness.",
+        "cue_start_ms": 1156890,
+        "near": [
+          {
+            "text": "Hamlin: Bang! Bang! Bang!",
+            "cue_start_ms": 1159225
+          },
+          {
+            "text": "Then he kicked down the door.",
+            "cue_start_ms": 1160827
+          },
+          {
+            "text": "Jimmy was very agitated. He was shouting.",
+            "cue_start_ms": 1162629
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "One regular won’t be called to the stand. This is the first Better Call Saul without Jonathan Banks, who’d played Mike in every episode so far.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia • Chicanery (Better Call Saul)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386896196",
+          "quote": "This episode is the first time Jonathan Banks, who had appeared in every episode in the series up to that point, did not make an appearance as Mike.",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "panel",
+      "start_ms": 2870367,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I apologize.",
+        "cue_start_ms": 2869367,
+        "near": [
+          {
+            "text": "I lost my train of thought.",
+            "cue_start_ms": 2873103
+          },
+          {
+            "text": "I got carried away.",
+            "cue_start_ms": 2878976
+          },
+          {
+            "text": "No. Nothing further.",
+            "cue_start_ms": 2890520
+          }
+        ]
+      },
+      "lang": "en",
+      "text": "Look at the three faces behind the bench. They mirror the judges in The Caine Mutiny, the movie Mike watches in Breaking Bad’s “Madrigal.”",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia • Chicanery (Better Call Saul)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386896196",
+          "quote": "The episode's final scene is an homage to the climactic courtroom scene in The Caine Mutiny, in which a suspicious, authoritarian, by-the-book Navy captain cracks under cross-examination. Uproxx noted that even the facial expressions of \"Chicanery's\" three committee members mirror those of three judges in Caine.",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "name": "Wikipedia • Chicanery (Better Call Saul)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1386896196",
+          "quote": "(The film—which Vince Gilligan counts among his favorites—is also referenced in the Breaking Bad episode \"Madrigal\", in which Mike can be seen watching it.)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true,
+      "spoiler": true
+    }
+  ]
+}

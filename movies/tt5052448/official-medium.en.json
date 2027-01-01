@@ -1,0 +1,435 @@
+{
+  "format": "factrack/0.2",
+  "title": "Get Out",
+  "ids": {
+    "imdb": "tt5052448"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 6240000,
+    "release": "Get.Out.2017.1080p.BluRay.x264-[YTS.AG]"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "redbone",
+      "start_ms": 200000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "How's it going over there?",
+        "cue_start_ms": 401300,
+        "near": [
+          {
+            "text": "Sid, Sid, Sid.",
+            "cue_start_ms": 399733
+          }
+        ]
+      },
+      "text": "The song over the opening titles is Childish Gambino's \"Redbone\".",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Get Out",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391411802",
+          "quote": "The song \"Redbone\" by Childish Gambino appears at the beginning of the film.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Redbone (song)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390841324",
+          "quote": "features the song during the film's opening scene",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "deer-voice",
+      "start_ms": 664663,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "What are you doing?",
+        "cue_start_ms": 664663,
+        "near": [
+          {
+            "text": "- Stay here. - What?",
+            "cue_start_ms": 662361
+          },
+          {
+            "text": "I don't know.",
+            "cue_start_ms": 668667
+          }
+        ]
+      },
+      "text": "The sounds of the wounded deer are made by Jordan Peele himself.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Get Out",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391411802",
+          "quote": "Writer-director Jordan Peele voices the sounds made by the wounded deer",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "out-of-order",
+      "start_ms": 1006405,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's pretty eclectic. I'm a traveler and I can't help it.",
+        "cue_start_ms": 1006405,
+        "near": [
+          {
+            "text": "I picked these up in Bali.",
+            "cue_start_ms": 1002368
+          }
+        ]
+      },
+      "text": "On a $4.5 million budget there was no shooting in story order, so Peele kept reminding the cast what the audience knew at each point.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "DGA Quarterly",
+          "url": "https://www.dga.org/craft/dgaq/issues/1704-fall-2017/gen-next-jordan-peele",
+          "quote": "We shot this for $4.5 million, so you don't have the luxury of shooting in order,",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "DGA Quarterly",
+          "url": "https://www.dga.org/craft/dgaq/issues/1704-fall-2017/gen-next-jordan-peele",
+          "quote": "'Look, the audience knows this much up till this point in the film.'",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "first-draft",
+      "start_ms": 1350048,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "So Conner's from my lacrosse team, right? Huge kid, like 6'3\".",
+        "cue_start_ms": 1350048,
+        "near": [
+          {
+            "text": "And he's pretty dumb, right? So we threw this party.",
+            "cue_start_ms": 1352450
+          }
+        ]
+      },
+      "text": "Once McKittrick commissioned the script, Peele wrote the first draft in about two months.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Get Out",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391411802",
+          "quote": "Peele completed the first draft in about two months",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "london",
+      "start_ms": 1690000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "That's the fucking bummer of it all.",
+        "cue_start_ms": 1603969,
+        "near": [
+          {
+            "text": "How are they different than that cop?",
+            "cue_start_ms": 1599231
+          }
+        ]
+      },
+      "text": "Kaluuya, who plays this American everyman, was born in London to Ugandan parents.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Daniel Kaluuya",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390361722",
+          "quote": "Kaluuya was born on 24 February 1989 in London to Ugandan parents",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wires",
+      "start_ms": 2150000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Now you're in the Sunken Place.",
+        "cue_start_ms": 2194291,
+        "near": []
+      },
+      "text": "Kaluuya spent a whole day hanging on wires for this, shot in super slow motion with fans blowing on him.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "DGA Quarterly",
+          "url": "https://www.dga.org/craft/dgaq/issues/1704-fall-2017/gen-next-jordan-peele",
+          "quote": "we shot for a whole day with Daniel hanging there, uncomfortably, on wires; we're over-cranking it, so it's super slow-motion, we have fans blowing on him",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "planting-clues",
+      "start_ms": 2481145,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's not what he says. It's how he says it, you know?",
+        "cue_start_ms": 2481145,
+        "near": [
+          {
+            "text": "Did he say something?",
+            "cue_start_ms": 2477241
+          }
+        ]
+      },
+      "text": "Pay attention. Modelled on films like The Sixth Sense, Peele hid the twists in plain sight: protect the reveal, but plant clues.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "DGA Quarterly",
+          "url": "https://www.dga.org/craft/dgaq/issues/1704-fall-2017/gen-next-jordan-peele",
+          "quote": "I put my entire comedic brain onto this idea of protecting the reveal, while also planting clues.",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "DGA Quarterly",
+          "url": "https://www.dga.org/craft/dgaq/issues/1704-fall-2017/gen-next-jordan-peele",
+          "quote": "But he also had in mind M. Night Shyamalan's The Sixth Sense",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hudson",
+      "start_ms": 2824888,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Believe me, the irony of being a blind art dealer isn't lost on me.",
+        "cue_start_ms": 2824888,
+        "near": [
+          {
+            "text": "Wait, Jim Hudson? Hudson Galleries?",
+            "cue_start_ms": 2820251
+          },
+          {
+            "text": "How'd you do it?",
+            "cue_start_ms": 2830294
+          }
+        ]
+      },
+      "text": "Peele says Hudson, literally colorblind, \"still plays a part in the system of racism\".",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Get Out",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391411802",
+          "quote": "Peele stated that the character of Hudson, who literally is colorblind due to his physical blindness, \"still plays a part in the system of racism\"",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "tightrope",
+      "start_ms": 3464995,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "My dad's a neurosurgeon.",
+        "cue_start_ms": 3464995,
+        "near": [
+          {
+            "text": "And thatʼs what he said it was. Iʼm inclined to trust...",
+            "cue_start_ms": 3466797
+          },
+          {
+            "text": "That wasn't a seizure, right?",
+            "cue_start_ms": 3461491
+          }
+        ]
+      },
+      "text": "With the characters guarding the film's secrets, Peele said one notch either way could topple everything. Directing it was a tightrope walk.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "DGA Quarterly",
+          "url": "https://www.dga.org/craft/dgaq/issues/1704-fall-2017/gen-next-jordan-peele",
+          "quote": "you have to be mindful because one notch one way or the other the whole thing could topple over",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "DGA Quarterly",
+          "url": "https://www.dga.org/craft/dgaq/issues/1704-fall-2017/gen-next-jordan-peele",
+          "quote": "This was like walking a tightrope.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "williams-cast",
+      "start_ms": 4157052,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You know I can't give you the keys, right, babe?",
+        "cue_start_ms": 4157052,
+        "near": [
+          {
+            "text": "Where are those keys, Rose?",
+            "cue_start_ms": 4151514
+          }
+        ]
+      },
+      "text": "Peele cast Allison Williams partly to play against the image from her earlier roles, so Rose would seem trustworthy at first.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Get Out",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391411802",
+          "quote": "Peele has said he cast Williams partly to play against audience expectations formed by her earlier roles, making Rose initially appear more trustworthy.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "milk",
+      "start_ms": 4735000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Hey, what up? Rose, it's me, Rod.",
+        "cue_start_ms": 4757286,
+        "near": [
+          {
+            "text": "(STUTTERS)꞉ Hey, what up？ Rose, itʼs me, Rod.",
+            "cue_start_ms": 4757286
+          }
+        ]
+      },
+      "text": "Rose's milk-and-cereal moment was added shortly before shooting, to show how detached she is.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Get Out",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391411802",
+          "quote": "The moment in which Rose drinks milk while browsing potential victims was added shortly before shooting to heighten the character's detachment",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "eyesight",
+      "start_ms": 5113442,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I want your eye, man.",
+        "cue_start_ms": 5113442,
+        "near": [
+          {
+            "text": "I want those things you see through.",
+            "cue_start_ms": 5118847
+          }
+        ]
+      },
+      "text": "Hudson insists he only wants Chris's eyes, as if that kept race out of it.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Get Out",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391411802",
+          "quote": "Hudson distances himself from the racial context of taking Chris's body, claiming to be only interested in his eyesight",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alt-endings",
+      "start_ms": 5600094,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "911. What's your emergency?",
+        "cue_start_ms": 5600094,
+        "near": [
+          {
+            "text": "I'm at the Armitage house. My name is Chris.",
+            "cue_start_ms": 5601562
+          }
+        ]
+      },
+      "text": "Another ending Peele considered: Rod gets to the estate, only to realize his friend is gone.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Get Out",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391411802",
+          "quote": "Peele considered several other endings, including one in which Rod finds Chris at the estate but realizes Chris is no longer himself.",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "oscar-screenplay",
+      "start_ms": 6000000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Consider this situation fuckin' handled.",
+        "cue_start_ms": 5979807,
+        "near": [
+          {
+            "text": "That's what we do.",
+            "cue_start_ms": 5975669
+          }
+        ]
+      },
+      "text": "Peele won the Oscar for Best Original Screenplay, the first African-American winner in that category.",
+      "category": "reception",
+      "sources": [
+        {
+          "name": "Wikipedia: Get Out",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391411802",
+          "quote": "the film won an Oscar for Best Original Screenplay",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "name": "Wikipedia: Get Out",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391411802",
+          "quote": "the first African-American winner for Best Original Screenplay",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

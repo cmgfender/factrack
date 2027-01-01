@@ -1,0 +1,300 @@
+{
+  "format": "factrack/0.2",
+  "title": "Mission: Impossible III",
+  "ids": {
+    "imdb": "tt0317919"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7560000,
+    "release": "Mission.Impossible.III.2006.2160p.BluRay.Remux"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "debut",
+      "start_ms": 30197,
+      "duration_ms": 8375,
+      "anchor": {
+        "text": "We've put an explosive charge in your head.",
+        "cue_start_ms": 30197,
+        "near": [
+          {
+            "text": "Does that sound familiar?",
+            "cue_start_ms": 38872
+          }
+        ]
+      },
+      "text": "This is J.J. Abrams's first feature as a director. Until now he was a TV creator: Felicity, Alias and Lost.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Mission: Impossible III",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391955917",
+          "quote": "Abrams (in his feature film directorial debut)",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • J. J. Abrams",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390547614",
+          "quote": "Abrams has created numerous television series, including Felicity (co-creator, 1998–2002), Alias (2001–2006), Lost (co-creator, 2004–2010)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alias-binge",
+      "start_ms": 756714,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, well, well.",
+        "cue_start_ms": 756714,
+        "near": [
+          {
+            "text": "- It's so last-minute. - I know.",
+            "cue_start_ms": 726476
+          },
+          {
+            "text": "Now, if it isn't Mr. \"Those Who Can't Do, Teach\"",
+            "cue_start_ms": 758466
+          }
+        ]
+      },
+      "text": "Cruise found his director by binge-watching the first two seasons of Alias, then calling J.J. Abrams.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Mission: Impossible III",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391955917",
+          "quote": "Tom Cruise then called J. J. Abrams, offering the directorial role for the film after having binge-watched the first two seasons of Alias.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "pay-cut",
+      "start_ms": 1917499,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "It's a microdot.",
+        "cue_start_ms": 1917499,
+        "near": [
+          {
+            "text": "- This right here. - Thanks.",
+            "cue_start_ms": 1897979
+          },
+          {
+            "text": "A microdot with nothing on it. This is unusual.",
+            "cue_start_ms": 1918917
+          }
+        ]
+      },
+      "text": "Paramount only gave the green light on June 8, 2005, after recasting and reworking the budget. Cruise took a major pay cut.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Mission: Impossible III",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391955917",
+          "quote": "On June 8, 2005, Paramount Pictures gave the film the green light after a new cast of actors was hired and the film's budget was redeveloped, and Cruise took a major pay cut.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mask-trick",
+      "start_ms": 3200000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Quiet. Read this.",
+        "cue_start_ms": 3168832,
+        "near": [
+          {
+            "text": "He's going in.",
+            "cue_start_ms": 3140304
+          },
+          {
+            "text": "Slowly.",
+            "cue_start_ms": 3171543
+          }
+        ]
+      },
+      "text": "The mask switch: Cruise put on a prosthetic of Hoffman's face, Hoffman repeated his moves, and a CG mask blends the pair. The shot took five months.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "AWN VFXWorld (Alain Bielik, 2006)",
+          "url": "https://www.awn.com/vfxworld/miiii-vfx-go-undercover",
+          "quote": "In a shot that required no less than five months of work, Cruise puts on a mask and becomes villain Philip Seymour Hoffman.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Roger Guyett interview, 2006)",
+          "url": "https://www.cgw.com/Publications/CGW/2006/Volume-29-Issue-5-May-2006-/Mission-Possible.aspx",
+          "quote": "Then we filmed Philip Seymour Hoffman doing the same motions, and used a CG mask to blend the two.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "drone",
+      "start_ms": 3997160,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Turn the drone around. There's an IMF agent in the truck.",
+        "cue_start_ms": 3997160,
+        "near": [
+          {
+            "text": "I know! I know!",
+            "cue_start_ms": 3964377
+          },
+          {
+            "text": "Ethan! Get out of the truck!",
+            "cue_start_ms": 4006628
+          }
+        ]
+      },
+      "text": "The rockets and the drone are CG, mixed with real explosions shot on the set.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "AWN VFXWorld (Alain Bielik, 2006)",
+          "url": "https://www.awn.com/vfxworld/miiii-vfx-go-undercover",
+          "quote": "Finally, we also added CG rockets and a digital unmanned aircraft.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "AWN VFXWorld (Alain Bielik, 2006)",
+          "url": "https://www.awn.com/vfxworld/miiii-vfx-go-undercover",
+          "quote": "combining it with the practical explosions that had been shot on set",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "jump",
+      "start_ms": 5098010,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Batter up.",
+        "cue_start_ms": 5098010,
+        "near": [
+          {
+            "text": "That's my job.",
+            "cue_start_ms": 5060264
+          },
+          {
+            "text": "Yeah. They're freaking out. Hit them again.",
+            "cue_start_ms": 5127164
+          }
+        ]
+      },
+      "text": "Cruise really made this jump, but not in Shanghai: he leapt from a set built on top of a parking garage at Universal Studios.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Computer Graphics World (Roger Guyett interview, 2006)",
+          "url": "https://www.cgw.com/Publications/CGW/2006/Volume-29-Issue-5-May-2006-/Mission-Possible.aspx",
+          "quote": "Tom physically jumped off a building, but it wasn’t a building in Shanghai.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Computer Graphics World (Roger Guyett interview, 2006)",
+          "url": "https://www.cgw.com/Publications/CGW/2006/Volume-29-Issue-5-May-2006-/Mission-Possible.aspx",
+          "quote": "He jumped off a matching foreground set built on top of the car park at Universal Studios.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "xitang",
+      "start_ms": 6288365,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Make a left. Go three-quarters of a mile along the river.",
+        "cue_start_ms": 6288365,
+        "near": [
+          {
+            "text": "Okay, there's a bridge. Get to it, cross it.",
+            "cue_start_ms": 6285905
+          },
+          {
+            "text": "I got it. I got it.",
+            "cue_start_ms": 6291827
+          }
+        ]
+      },
+      "text": "This canal chase was filmed in Xitang, an old water town laced with nine rivers.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia • Xitang",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385237832",
+          "quote": "Xitang is a water town crisscrossed by nine rivers.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia • Xitang",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385237832",
+          "quote": "Xitang locations were featured in the final sequences of the motion picture Mission: Impossible III.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "rabbits-foot",
+      "start_ms": 7091418,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "The Rabbit's Foot. What is it?",
+        "cue_start_ms": 7091418,
+        "near": [
+          {
+            "text": "Hey, one thing.",
+            "cue_start_ms": 7088290
+          },
+          {
+            "text": "Promise me you'll stay, I'll tell you.",
+            "cue_start_ms": 7097132
+          }
+        ]
+      },
+      "text": "Don't hold your breath. The Rabbit's Foot is a pure MacGuffin, and the film never says what it is.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia • Mission: Impossible III",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1391955917",
+          "quote": "This film shows the mysterious \"Rabbit's Foot\" as a 'MacGuffin' - unknown and mysterious object undetailed in the film's plot.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "/Film (Jacob Knight)",
+          "url": "https://slashfilm.com/mission-impossible-3-jj-abrams",
+          "quote": "just know that you'll frustratingly never be filled in",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

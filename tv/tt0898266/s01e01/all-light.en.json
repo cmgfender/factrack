@@ -1,0 +1,101 @@
+{
+  "format": "factrack/0.2",
+  "title": "The Big Bang Theory: Pilot",
+  "ids": {
+    "imdb": "tt0898266"
+  },
+  "episode": {
+    "season": 1,
+    "episode": 1
+  },
+  "reference": {
+    "runtime_ms": 1380000,
+    "release": "The.Big.Bang.Theory.S01E01.Pilot.1080p.BluRay.x264-CiNEFiLE"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "stairs",
+      "start_ms": 163246,
+      "duration_ms": 6875,
+      "anchor": {
+        "text": "You wanna hear an interesting thing about stairs?",
+        "cue_start_ms": 163246,
+        "near": [
+          {
+            "text": "Nice meeting you.",
+            "cue_start_ms": 155029
+          },
+          {
+            "text": "- Are you still mad about the sperm bank? - No.",
+            "cue_start_ms": 158992
+          },
+          {
+            "text": "Not really.",
+            "cue_start_ms": 166541
+          },
+          {
+            "text": "If the height of a step is off by as little as two millimeters...",
+            "cue_start_ms": 168084
+          }
+        ]
+      },
+      "text": "The building's elevator stays broken for most of the series, so stairway chats like this one turn up in almost every episode.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: The Big Bang Theory",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Big_Bang_Theory&oldid=1393963817",
+          "quote": "the elevator has been out of order throughout most of the series, forcing characters to have to use the stairs. Stairway conversations between the characters as they walk up the three flights to their apartments occur in almost every episode",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lorre-sucked",
+      "start_ms": 1110609,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "We should be able to figure out how to get into a stupid building.",
+        "cue_start_ms": 1110609,
+        "near": [
+          {
+            "text": "It's just a privilege to watch your mind at work.",
+            "cue_start_ms": 1104186
+          },
+          {
+            "text": "Come on, we have a combined IQ of 360.",
+            "cue_start_ms": 1107981
+          },
+          {
+            "text": "(BUZZES)",
+            "cue_start_ms": 1116031
+          },
+          {
+            "text": "- What do you think their combined IQ is? - Just grab the door.",
+            "cue_start_ms": 1118033
+          }
+        ]
+      },
+      "text": "Chuck Lorre later said the first pilot \"sucked\", but two things worked perfectly: Johnny and Jim.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Big Bang Theory",
+          "url": "https://en.wikipedia.org/w/index.php?title=The_Big_Bang_Theory&oldid=1393963817",
+          "quote": "On the evolution of the show, Chuck Lorre said, \"We did the 'Big Bang Pilot' about two and a half years ago, and it sucked ... but there were two remarkable things that worked perfectly, and that was Johnny and Jim.",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

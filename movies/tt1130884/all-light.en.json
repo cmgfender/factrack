@@ -1,0 +1,318 @@
+{
+  "format": "factrack/0.2",
+  "title": "Shutter Island",
+  "ids": {
+    "imdb": "tt1130884"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 8280000,
+    "release": "Shutter.Island.2010.1080p.BluRay.H264.AAC-RARBG"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "all",
+    "level": "light"
+  },
+  "notes": [
+    {
+      "id": "lehane-blizzard",
+      "start_ms": 72864,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Pull yourself together, Teddy. Pull yourself together.",
+        "cue_start_ms": 72864,
+        "near": [
+          {
+            "text": "It's just water.",
+            "cue_start_ms": 82832
+          }
+        ]
+      },
+      "text": "Dennis Lehane based the island on Long Island in Boston Harbor, which he visited as a boy with his uncle and family during the blizzard of 1978.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "Lehane's inspiration for the hospital and island setting was Long Island in Boston Harbor, which he had visited as a child with his uncle and family during the blizzard of 1978.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mahler-quartet",
+      "start_ms": 1289663,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Quartet for Piano and Strings in A minor.",
+        "cue_start_ms": 1289663,
+        "near": [
+          {
+            "text": "Forgive me, gentlemen. My colleague, Dr. Jeremiah Naehring.",
+            "cue_start_ms": 1277109
+          },
+          {
+            "text": "Your poison, gentlemen?",
+            "cue_start_ms": 1296044
+          }
+        ]
+      },
+      "text": "That record is real Mahler, and rare: the piano quartet movement is one of his few early works, written as a student in Vienna. Almost all his music is for large orchestras.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "\"Quartet for Strings and Piano in A Minor\" (Gustav Mahler)",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Gustav Mahler",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389353730",
+          "quote": "Aside from early works such as a movement from a piano quartet composed when he was a student in Vienna, Mahler's works are generally designed for large orchestral forces",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dachau-reprisals",
+      "start_ms": 2545417,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "When we got through the gates at Dachau, the SS guards surrendered.",
+        "cue_start_ms": 2545417,
+        "near": [
+          {
+            "text": "Twice.",
+            "cue_start_ms": 2533656
+          },
+          {
+            "text": "The Kommandant tried to kill himself before we got there, but he...",
+            "cue_start_ms": 2558639
+          }
+        ]
+      },
+      "text": "The shootings Teddy describes echo real events. On April 29, 1945, US soldiers and prisoners killed SS guards at Dachau, most estimates say around 35 to 50.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: Dachau liberation reprisals",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383068076",
+          "quote": "German SS troops were killed by outraged U.S. soldiers and concentration camp prisoners at the Dachau concentration camp on April 29, 1945",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Dachau liberation reprisals",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1383068076",
+          "quote": "most estimates place the number killed at around 35 to 50",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "dicaprio-nightmares",
+      "start_ms": 3798711,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Laeddis isn't dead.",
+        "cue_start_ms": 3798711,
+        "near": [
+          {
+            "text": "Why are you all wet, baby?",
+            "cue_start_ms": 3793915
+          },
+          {
+            "text": "He isn't gone.",
+            "cue_start_ms": 3801756
+          }
+        ]
+      },
+      "text": "The dark material followed DiCaprio home: he had nightmares of mass murder during the shoot and treated time with friends as therapy.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Leonardo DiCaprio",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389466766",
+          "quote": "Because of the film's disturbing scenes, DiCaprio had nightmares of mass murder during production and considered relaxing with his friends a form of therapy.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "clarkson-cave",
+      "start_ms": 5003415,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I'm Teddy Daniels. I'm a cop.",
+        "cue_start_ms": 5003415,
+        "near": [
+          {
+            "text": "Who are you?",
+            "cue_start_ms": 4999911
+          },
+          {
+            "text": "You're the marshal.",
+            "cue_start_ms": 5007627
+          }
+        ]
+      },
+      "text": "Patricia Clarkson danced around her apartment when Scorsese called, then heard it was \"just one scene\": \"you and Leonardo DiCaprio in a cave\".",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Patricia Clarkson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389876090",
+          "quote": "Recounting being cast in the part, Clarkson said",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Patricia Clarkson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389876090",
+          "quote": "And I do what I call the little 'Martin Scorsese dance' around my apartment.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Patricia Clarkson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389876090",
+          "quote": "Then I hear back, 'But it's just one scene.'",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Patricia Clarkson",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389876090",
+          "quote": "Then I hear, 'It's you and Leonardo DiCaprio in a cave,'",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "medfield-closed",
+      "start_ms": 5788824,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "No, thanks. I quit.",
+        "cue_start_ms": 5788824,
+        "near": [
+          {
+            "text": "Cigarette?",
+            "cue_start_ms": 5785613
+          },
+          {
+            "text": "- So you're taking the ferry? - Yes, absolutely.",
+            "cue_start_ms": 5791702
+          }
+        ]
+      },
+      "text": "Medfield State Hospital closed in April 2003. Its grounds have since been restored and opened to the public.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "The old Medfield State Hospital in Medfield, Massachusetts, was another key location.",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Medfield State Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373381712",
+          "quote": "the property was closed in April 2003",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Medfield State Hospital",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1373381712",
+          "quote": "The grounds have been restored and opened to the public",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lehane-adaptations",
+      "start_ms": 6593211,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Edward Daniels has exactly the same 13 letters as Andrew Laeddis.",
+        "cue_start_ms": 6593211,
+        "near": [
+          {
+            "text": "The names have the same letters.",
+            "cue_start_ms": 6589833
+          },
+          {
+            "text": "The same as Rachel Solando and Dolores Chanal.",
+            "cue_start_ms": 6596715
+          }
+        ]
+      },
+      "text": "Lehane has seen four novels filmed under their own titles: Mystic River, Gone Baby Gone, Shutter Island and Live by Night.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Dennis Lehane",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390974073",
+          "quote": "Four of his novels have been adapted into films of the same name: Clint Eastwood's Mystic River (2003), Martin Scorsese's Shutter Island (2010), and Gone Baby Gone (2007) and Live by Night (2016)",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "not-in-book",
+      "start_ms": 7762171,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "to live as a monster or to die as a good man?",
+        "cue_start_ms": 7762171,
+        "near": [
+          {
+            "text": "Which would be worse,",
+            "cue_start_ms": 7759376
+          },
+          {
+            "text": "Teddy?",
+            "cue_start_ms": 7776143
+          }
+        ]
+      },
+      "text": "This line isn't in Lehane's novel. Scorsese's psychiatric adviser James Gilligan read it as Andrew choosing the lobotomy out of guilt.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "a line that does not appear in the book",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "Professor James Gilligan of New York University was Scorsese's psychiatric adviser",
+          "retrieved": "2026-12-10"
+        },
+        {
+          "name": "Wikipedia: Shutter Island (film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390843420",
+          "quote": "I'm going to vicariously commit suicide by handing myself over to these people who're going to lobotomize me.",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "format": "factrack/0.2",
+  "title": "Game of Thrones: The Winds of Winter",
+  "ids": {
+    "imdb": "tt0944947"
+  },
+  "episode": {
+    "season": 6,
+    "episode": 10
+  },
+  "reference": {
+    "runtime_ms": 4215336,
+    "release": "Game of Thrones 6x10 - The Winds of Winter"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "feast",
+      "start_ms": 41663,
+      "duration_ms": 9000,
+      "anchor": {
+        "text": "at the Red Wedding in the first place.",
+        "cue_start_ms": 41663,
+        "near": [
+          {
+            "text": "He'll never yield, father.",
+            "cue_start_ms": 37393
+          },
+          {
+            "text": "You'll remind him who it was that got married",
+            "cue_start_ms": 39161
+          },
+          {
+            "text": "Command all the forces within the castle",
+            "cue_start_ms": 45434
+          },
+          {
+            "text": "to lay down their arms. Open the gates.",
+            "cue_start_ms": 47169
+          }
+        ]
+      },
+      "text": "One inspiration for the Red Wedding was Scotland’s Black Dinner. The last course served to the Douglas chiefs was a black bull’s head.",
+      "category": "history",
+      "sources": [
+        {
+          "name": "Wikipedia: The Rains of Castamere",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392510507",
+          "quote": "Martin was particularly inspired by two events in Scottish history. One of them was the 15th century historical event known as the \"Black Dinner\", where King James II of Scotland invited the chieftains of the powerful Clan Douglas to a feast at Edinburgh Castle.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: The Rains of Castamere",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392510507",
+          "quote": "A black bull's head, the symbol of death, was served as the last course of the dinner while a single drum was playing in the background, and the Douglases were murdered.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "keys",
+      "start_ms": 397100,
+      "duration_ms": 7400,
+      "anchor": {
+        "text": "Your Grace.",
+        "cue_start_ms": 397100,
+        "near": [
+          {
+            "text": "The trial will be getting under way soon.",
+            "cue_start_ms": 398568
+          }
+        ]
+      },
+      "text": "The composer tried a harp. Piano sounded eerier, and a familiar character theme might have given the game away.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "'Game of Thrones' Finale: Composer on 'Light of the Seven'",
+          "url": "https://www.hollywoodreporter.com/live-feed/game-thrones-finale-composer-light-907084",
+          "quote": "When we started the season, [showrunners David Benioff and Dan Weiss] and Miguel Sapochnik, the director of the episode, reached out to me and said, “There’s something coming up in episode 10.” We talked about “The Light of the Seven,” and how it needed to be a new piece of music. Any kind of character theme could tip it, and we didn’t want to tip the audience.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "'Game of Thrones' Finale: Composer on 'Light of the Seven'",
+          "url": "https://www.hollywoodreporter.com/live-feed/game-thrones-finale-composer-light-907084",
+          "quote": "We even experimented with the harp, but the harp was not as haunting as the piano.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "missing",
+      "start_ms": 753758,
+      "duration_ms": 9400,
+      "anchor": {
+        "text": "And where is the queen mother?",
+        "cue_start_ms": 753758,
+        "near": [
+          {
+            "text": "Once the queen mother's trial is concluded,",
+            "cue_start_ms": 748753
+          },
+          {
+            "text": "Brother Loras is free to leave.",
+            "cue_start_ms": 751623
+          },
+          {
+            "text": "Her litter never left the Red Keep.",
+            "cue_start_ms": 755760
+          },
+          {
+            "text": "It appears the queen mother doesn't wish to attend her own trial.",
+            "cue_start_ms": 759131
+          }
+        ]
+      },
+      "text": "A Lannister tune is conspicuously absent. Ramin Djawadi deliberately left “The Rains of Castamere” out of this sequence to keep us guessing.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: The Winds of Winter (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389884186",
+          "quote": "Let notes ring, then give it space, and build up the anticipation from there, without tipping in either direction.\" Djawadi stated that he refrained from using the typical Lannister theme, \"The Rains of Castamere\", in order to create more of a mystery.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "candle",
+      "start_ms": 1108179,
+      "duration_ms": 9600,
+      "anchor": {
+        "text": "We all need to leave now!",
+        "cue_start_ms": 1108179,
+        "near": []
+      },
+      "text": "The fiddliest shot for Miguel Sapochnik involved getting the candles, the wildfire, Lancel and a retreating camera to hit their marks together.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Director Miguel Sapochnik on the Most Difficult Shot in the Game of Thrones Finale",
+          "url": "https://www.vulture.com/2016/06/miguel-sapochnik-game-of-thrones-finale-director.html",
+          "quote": "The most fiddly shot was getting the candles in the green goo to go out and the wildfire itself to light up at the same time as Lancel performs, and the camera pulls away from us. That took a very lengthy number of tries before everything lined up and we got the shot.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "ring",
+      "start_ms": 1447218,
+      "duration_ms": 8400,
+      "anchor": {
+        "text": "Shame.",
+        "cue_start_ms": 1447218,
+        "near": [
+          {
+            "text": "I'm very sorry, Your Grace.",
+            "cue_start_ms": 1462499
+          }
+        ]
+      },
+      "text": "Septa Unella got to keep the bell. The crew gave Hannah Waddingham the instrument of Cersei’s humiliation as a farewell gift.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Hannah Waddingham",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390364395",
+          "quote": "Hannah Waddingham (born 28 July 1974) is an English actress, singer, and television presenter.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Hannah Waddingham",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390364395",
+          "quote": "Waddingham portrayed the \"Shame Nun\", Septa Unella, in season 5 and 6 of Game of Thrones.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Hannah Waddingham",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1390364395",
+          "quote": "She was given the role's iconic \"shame bell\" as a parting gift.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "twice",
+      "start_ms": 1767738,
+      "duration_ms": 7500,
+      "anchor": {
+        "text": "What are your thoughts concerning the king's funeral?",
+        "cue_start_ms": 1767738,
+        "near": [
+          {
+            "text": "As the Sept of Baelor is no longer an option,",
+            "cue_start_ms": 1771242
+          },
+          {
+            "text": "perhaps a ceremony in the throne room?",
+            "cue_start_ms": 1774011
+          }
+        ]
+      },
+      "text": "Chapman has already died once as a Lannister. He played Martyn in the third season before taking over as Tommen.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Winds of Winter (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389884186",
+          "quote": "Before appearing in the role of Tommen, which was originally portrayed by actor Callum Wharry, Chapman appeared in the third season of the series as Martyn Lannister, a minor character who was also killed off.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "princess",
+      "start_ms": 2123126,
+      "duration_ms": 7600,
+      "anchor": {
+        "text": "The Princess Shireen.",
+        "cue_start_ms": 2123126,
+        "near": [
+          {
+            "text": "Tell him who it belonged to.",
+            "cue_start_ms": 2116052
+          },
+          {
+            "text": "Tell him what you did to her.",
+            "cue_start_ms": 2124828
+          },
+          {
+            "text": "We burned her at the stake.",
+            "cue_start_ms": 2137007
+          }
+        ]
+      },
+      "text": "Shireen’s death came from George R. R. Martin. He told the writers what he had planned for her in a future novel.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Dance of Dragons",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1385418677",
+          "quote": "Martin confirmed to Benioff and Weiss Shireen would be burned to death as a sacrifice in an unpublished future novel.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "winter",
+      "start_ms": 2433136,
+      "duration_ms": 8700,
+      "anchor": {
+        "text": "Winter is here.",
+        "cue_start_ms": 2433136,
+        "near": [
+          {
+            "text": "A raven came from the Citadel.",
+            "cue_start_ms": 2424995
+          },
+          {
+            "text": "A white raven.",
+            "cue_start_ms": 2428531
+          },
+          {
+            "text": "Well, Father always promised, didn't he?",
+            "cue_start_ms": 2446950
+          }
+        ]
+      },
+      "text": "The white raven delivers the episode title. “The Winds of Winter” borrows its name from Martin’s book as the season finally turns.",
+      "category": "adaptation",
+      "sources": [
+        {
+          "name": "Wikipedia: The Winds of Winter (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389884186",
+          "quote": "The title of the episode, named for the book, references the awaited winter finally beginning in Westeros.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "hand",
+      "start_ms": 2964867,
+      "duration_ms": 8200,
+      "anchor": {
+        "text": "I name you Hand of the Queen.",
+        "cue_start_ms": 2964867,
+        "near": [
+          {
+            "text": "I'm not sure if it's right.",
+            "cue_start_ms": 2950220
+          },
+          {
+            "text": "Tyrion Lannister,",
+            "cue_start_ms": 2962064
+          }
+        ]
+      },
+      "text": "The last time Tyrion got this job his father sent him to rein in Joffrey and Cersei. This time a queen chooses him herself.",
+      "category": "continuity",
+      "sources": [
+        {
+          "name": "Wikipedia: Tyrion Lannister",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389325792",
+          "quote": "Tywin sends Tyrion to King's Landing to act as Hand of the King.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: Tyrion Lannister",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389325792",
+          "quote": "Impressed with Tyrion's capabilities, Tywin dispatches Tyrion to the capital city King's Landing as the acting Hand of the King in an attempt to control King Joffrey and Queen Cersei's political recklessness.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "lyanna",
+      "start_ms": 3442974,
+      "duration_ms": 6000,
+      "anchor": {
+        "text": "Ned?",
+        "cue_start_ms": 3442974,
+        "near": [
+          {
+            "text": "Is that really you?",
+            "cue_start_ms": 3453555
+          }
+        ]
+      },
+      "text": "That’s Aisling Franciosi playing Lyanna Stark in the Tower of Joy.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: The Winds of Winter (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389884186",
+          "quote": "For the scene at the Tower of Joy, Lyanna Stark was portrayed by actress Aisling Franciosi.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "echo",
+      "start_ms": 3802337,
+      "duration_ms": 9200,
+      "anchor": {
+        "text": "the King in the North!",
+        "cue_start_ms": 3802337,
+        "near": [
+          {
+            "text": "as we have for a thousand years.",
+            "cue_start_ms": 3793529
+          },
+          {
+            "text": "And I will stand behind Jon Snow...",
+            "cue_start_ms": 3797666
+          },
+          {
+            "text": "The King in the North!",
+            "cue_start_ms": 3806308
+          },
+          {
+            "text": "The King in the North! The King in the North!",
+            "cue_start_ms": 3809311
+          }
+        ]
+      },
+      "text": "The echo of Robb’s coronation was meant to put a little fear into this triumph. The writers wanted us to remember how the last one ended.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: The Winds of Winter (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389884186",
+          "quote": "So I think there's a little bit of anger about that and a little bit of jealousy, and that relationship will be crucial to watch.\" Benioff continued by referencing the declaration of Jon Snow as King of the North, noting \"We see the second 'King in the North!' scene with Jon and I think it was important to us that it evoked in that first 'King in the North!' scene.",
+          "retrieved": "2026-12-20"
+        },
+        {
+          "name": "Wikipedia: The Winds of Winter (Game of Thrones)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1389884186",
+          "quote": "In some ways, the evocation of the first one is meant to be a little worrisome because it was a very triumphant moment when Robb is named King in the North but it didn't go so well for the previous King in the North.",
+          "retrieved": "2026-12-20"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}

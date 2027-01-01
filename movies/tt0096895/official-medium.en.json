@@ -1,0 +1,606 @@
+{
+  "format": "factrack/0.2",
+  "title": "Batman",
+  "ids": {
+    "imdb": "tt0096895"
+  },
+  "episode": null,
+  "reference": {
+    "runtime_ms": 7560000,
+    "edition": "theatrical",
+    "release": "Batman.1989.REMUX.1080p.Bluray.VC-1.DTS-HD.MA.5.1-LEGi0N"
+  },
+  "license": "CC-BY-SA-4.0",
+  "language": "en",
+  "selection": {
+    "set": "official",
+    "level": "medium"
+  },
+  "notes": [
+    {
+      "id": "pinewood",
+      "start_ms": 177052,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Thank you. Hi.",
+        "cue_start_ms": 177052,
+        "near": [
+          {
+            "text": "I'd like to go to the Adelphi Hotel, and that's...",
+            "cue_start_ms": 178512
+          }
+        ]
+      },
+      "text": "This American city is really in England: filming ran at Pinewood Studios from October 1988 to February 1989.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "It was shot at Pinewood Studios in England from October 10, 1988, to February 14, 1989",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "two-face",
+      "start_ms": 685602,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Harvey Dent has been sniffing around one of our front companies.",
+        "cue_start_ms": 685602,
+        "near": [
+          {
+            "text": "Shut up and listen.",
+            "cue_start_ms": 681514
+          },
+          {
+            "text": "That's my territory. If there's a problem, I deal with it.",
+            "cue_start_ms": 689564
+          }
+        ]
+      },
+      "text": "Burton cast Billy Dee Williams as Harvey Dent planning a future Two-Face. Tommy Lee Jones got the part in Batman Forever instead.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "Burton chose Billy Dee Williams as Harvey Dent because he wanted to include the villain Two-Face in a future film",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "but Tommy Lee Jones was later cast in the role for Batman Forever (1995), which disappointed Williams.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "wayne-manor",
+      "start_ms": 1064146,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Can I help you, sir?",
+        "cue_start_ms": 1064146,
+        "near": [
+          {
+            "text": "Oh, thanks. Thank you very much. It's very nice of you.",
+            "cue_start_ms": 1066148
+          }
+        ]
+      },
+      "text": "Wayne Manor is really Knebworth House and Hatfield House, a pair of English stately homes.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "Locations included Knebworth House and Hatfield House doubling for Wayne Manor",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "aliens-sets",
+      "start_ms": 1427426,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, let's go. Let's go.",
+        "cue_start_ms": 1427426,
+        "near": [
+          {
+            "text": "- Eckhardt, sir. - Oh, my God.",
+            "cue_start_ms": 1424590
+          }
+        ]
+      },
+      "text": "Axis Chemicals is a real London power station, dressed with interior sets reused from Aliens.",
+      "category": "location",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "For the production at Acton Lane Power Station, the power plant and alien nest sets from Aliens (1986) were reused as interiors for Axis Chemicals.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "sean-young",
+      "start_ms": 1919126,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- No, it was no problem. - Good.",
+        "cue_start_ms": 1919126,
+        "near": [
+          {
+            "text": "Oh, no.",
+            "cue_start_ms": 1917791
+          },
+          {
+            "text": "Do you like eating in here?",
+            "cue_start_ms": 1925841
+          }
+        ]
+      },
+      "text": "Vicki Vale was first Sean Young, until a horse-riding accident. Keaton vetoed Michelle Pfeiffer, and Kim Basinger joined right away.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "Sean Young was originally cast as Vicki Vale, but was injured in a horse-riding accident prior to commencement of filming.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "Michelle Pfeiffer was considered for the role, but Keaton vetoed the choice. Peters suggested Kim Basinger: she was able to join the production immediately and was cast.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "duel-of-freaks",
+      "start_ms": 2375790,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...terrorizes...\"",
+        "cue_start_ms": 2375790,
+        "near": [
+          {
+            "text": "Always brings a smile to my face.",
+            "cue_start_ms": 2363111
+          },
+          {
+            "text": "Wait till they get a load of me.",
+            "cue_start_ms": 2381129
+          }
+        ]
+      },
+      "text": "Burton called the film \"a complete duel of the freaks... a fight between two disturbed people.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "\"the whole film and mythology of the character is a complete duel of the freaks. It's a fight between two disturbed people\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "no-origin",
+      "start_ms": 2848179,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "They should be out any second.",
+        "cue_start_ms": 2848179,
+        "near": [
+          {
+            "text": "Forget about Bruce Wayne. I'm on to Batman.",
+            "cue_start_ms": 2733731
+          },
+          {
+            "text": "I can't wait to hear the explanation for this one.",
+            "cue_start_ms": 2849889
+          }
+        ]
+      },
+      "text": "Sam Hamm refused to show Bruce Wayne becoming Batman: \"You totally destroy your credibility if you show the literal process.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "\"You totally destroy your credibility if you show the literal process by which Bruce Wayne becomes Batman.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "stolen-reels",
+      "start_ms": 3233772,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...to get a new girl, Bobby.",
+        "cue_start_ms": 3233772,
+        "near": [
+          {
+            "text": "I'm about...",
+            "cue_start_ms": 3230853
+          },
+          {
+            "text": "I'm of a mind to make some mookie.",
+            "cue_start_ms": 3237484
+          }
+        ]
+      },
+      "text": "Filming was so secret that the publicist turned down £10,000 for the first photos of Nicholson's Joker. Police were called when two reels of footage were stolen.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "The unit publicist was offered and refused £10,000 for the first pictures of Nicholson as the Joker. The police were later called in when two reels of footage (about 20 minutes' worth) were stolen.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "prince",
+      "start_ms": 3710285,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...let's broaden our minds. Lawrence.",
+        "cue_start_ms": 3705285,
+        "near": [
+          {
+            "text": "Gentlemen...",
+            "cue_start_ms": 3703491
+          }
+        ]
+      },
+      "text": "The producers wanted to split the soundtrack between Prince for the Joker and Michael Jackson for the love songs. Prince got both jobs.",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "In addition, producer Jon Peters was skeptical of hiring Elfman, but was later convinced when he heard the opening number. Peters and Peter Guber wanted Prince to write music for the Joker and Michael Jackson to do the romance songs.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "At the encouragement of Prince's then-manager Albert Magnoli, it was agreed that Prince himself would write and sing the film's songs.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "impala",
+      "start_ms": 4053003,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "- Get in the car. - Which one?",
+        "cue_start_ms": 4049003,
+        "near": [
+          {
+            "text": "Where does he get those wonderful toys?",
+            "cue_start_ms": 4042997
+          }
+        ]
+      },
+      "text": "Underneath the Batmobile is a Chevrolet Impala. The team tried a Jaguar and a Ford Mustang before finding a car that worked.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "On designing the Batmobile, Furst explained, \"We looked at jet aircraft components, we looked at war machines, we looked at all sorts of things. In the end, we went into pure expressionism, taking the Salt Flat Racers of the 30s and the Sting Ray macho machines of the 50s\".",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "The car was built upon a Chevrolet Impala when previous development with a Jaguar and Ford Mustang failed.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "alfred-batcave",
+      "start_ms": 4452031,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Be careful.",
+        "cue_start_ms": 4452031,
+        "near": [
+          {
+            "text": "Where are we going?",
+            "cue_start_ms": 4370867
+          }
+        ]
+      },
+      "text": "Sam Hamm denies writing Alfred letting Vicki into the Batcave: \"That would have been Alfred's last day of employment.\"",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "I also hold innocent to Alfred letting Vicki Vale into the Batcave.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "That would have been Alfred's last day of employment at Wayne Manor,\" Hamm said.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "mr-mom",
+      "start_ms": 4823819,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "...and goes downstairs...",
+        "cue_start_ms": 4823819,
+        "near": [
+          {
+            "text": "All right, listen. You know how a normal person gets up...",
+            "cue_start_ms": 4817771
+          },
+          {
+            "text": "...eats breakfast...",
+            "cue_start_ms": 4826238
+          }
+        ]
+      },
+      "text": "Fans feared a campy Batman. Keaton was known for Mr. Mom and Night Shift, and the 1960s TV show loomed large.",
+      "category": "cast",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "I think they thought we were going to make it like the 1960s TV series, and make it campy, because they thought of Michael Keaton from Mr. Mom and Night Shift and stuff like that.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "murray-murphy",
+      "start_ms": 5140052,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Well, while you were out entertaining...",
+        "cue_start_ms": 5140052,
+        "near": [
+          {
+            "text": "...I've been here finding out about your street corner.",
+            "cue_start_ms": 5142554
+          }
+        ]
+      },
+      "text": "Earlier versions nearly happened: Ivan Reitman wanted Bill Murray as Batman and Eddie Murphy as Robin.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "Reitman wanted to cast Bill Murray as Batman and Eddie Murphy as Robin",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "beetlejuice-green",
+      "start_ms": 5571941,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Why won't you let me in?",
+        "cue_start_ms": 5571941,
+        "near": [
+          {
+            "text": "I mean, we both got to each other, didn't we?",
+            "cue_start_ms": 5564476
+          }
+        ]
+      },
+      "text": "Warner Bros. only said yes to filming in April 1988, once Burton's Beetlejuice turned into a hit.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "Batman was finally given the greenlight to commence pre-production in April 1988, after the success of Burton's Beetlejuice the same year.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "elfman-mix",
+      "start_ms": 5885380,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Get them. Take the pictures.",
+        "cue_start_ms": 5885380,
+        "near": [
+          {
+            "text": "Gotham's greed.",
+            "cue_start_ms": 5889133
+          }
+        ]
+      },
+      "text": "Elfman hated the sound mix of his score: \"Batman was done in England by technicians who didn't care.\"",
+      "category": "music",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "\"Batman was done in England by technicians who didn't care, and the non-caring showed,\" he stated.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "vicki-dies",
+      "start_ms": 6250411,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Come on, you gruesome son of a bitch. Come to me.",
+        "cue_start_ms": 6250411,
+        "near": [
+          {
+            "text": "Come on, get out of here!",
+            "cue_start_ms": 6196107
+          },
+          {
+            "text": "Come on.",
+            "cue_start_ms": 6255207
+          }
+        ]
+      },
+      "text": "The ending was meant to be different: the Joker was going to kill Vicki Vale, sending Batman into a vengeful fury.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "Originally in the climax, the Joker was meant to kill Vicki Vale, sending Batman into a vengeful fury.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "staircase",
+      "start_ms": 6597416,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "You men point those searchlights up on the tower right now. Move! Move!",
+        "cue_start_ms": 6597132,
+        "near": [
+          {
+            "text": "Let's go.",
+            "cue_start_ms": 6588290
+          }
+        ]
+      },
+      "text": "Jack Nicholson asked Tim Burton where all these stairs were taking him. Burton told him they’d talk at the top. He didn’t know how the scene would end yet.",
+      "category": "production",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "Jon Peters reworked the climax without telling Burton and commissioned production designer Anton Furst to create a 38-foot (12 m) model of the cathedral.",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "Burton disliked the idea, having no clue how the scene would end: \"Here were Jack Nicholson and Kim Basinger walking up this cathedral, and halfway up Jack turns around and says, 'Why am I walking up all these stairs? Where am I going?' 'We'll talk about it when you get to the top!' I had to tell him that I didn't know.\"",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "bbfc-12",
+      "start_ms": 7046248,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "Sometimes I just kill myself!",
+        "cue_start_ms": 7046248,
+        "near": [
+          {
+            "text": "Feel free to drop in.",
+            "cue_start_ms": 7034611
+          },
+          {
+            "text": "- Come on. Now. - Hold on!",
+            "cue_start_ms": 7052629
+          }
+        ]
+      },
+      "text": "In the UK, this film led to a new \"12\" age rating, since it fell between a PG and a 15.",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "The film was responsible for the British Board of Film Classification introducing its \"12\" age rating, as its content fell between what was expected for a \"PG\" or \"15\" certificate.",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    },
+    {
+      "id": "popcorns",
+      "start_ms": 7500000,
+      "duration_ms": 10000,
+      "anchor": {
+        "text": "I thought champagne would be in order, ma'am.",
+        "cue_start_ms": 7286279,
+        "near": [
+          {
+            "text": "He gave us a signal.",
+            "cue_start_ms": 7248825
+          },
+          {
+            "text": "Hi, Alfred.",
+            "cue_start_ms": 7289365
+          }
+        ]
+      },
+      "text": "The two producers who first bought the rights sued. Warner's settlement offer was described by their lawyer as \"two popcorns and two Cokes\".",
+      "category": "other",
+      "sources": [
+        {
+          "name": "Wikipedia: Batman (1989 film)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392507896",
+          "quote": "a sum described by Melniker and Uslan's attorney as \"two popcorns and two Cokes\".",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "origin": "ai",
+      "reviewed": true
+    }
+  ]
+}
